@@ -1,0 +1,193 @@
+"""Herramientas locales del aula. Python 3.10+."""
+import argparse
+import json
+import re
+import unicodedata
+from datetime import date, timedelta
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parent
+AULA = ROOT / "aula"
+STATE = AULA / "avance.json"
+STEPS = (1, 3, 7, 14, 30)
+MARK = "<!-- Generado por estudio.py -->"
+
+
+def normal(text):
+    return "".join(c for c in unicodedata.normalize("NFD", text.lower())
+                   if not unicodedata.combining(c))
+
+
+def save(path, value):
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(value, encoding="utf8")
+    tmp.replace(path)
+
+
+def sources(original=True):
+    for p in sorted((AULA / "fuentes").glob("*.md")):
+        section = p.stem
+        for line in p.read_text(encoding="utf8").splitlines():
+            if line.startswith("## "):
+                section = line[3:]
+            elif line.startswith("- ["):
+                match = re.fullmatch(r"- \[([^\]]+)\]\((https?://\S+)\)", line)
+                if not match:
+                    raise SystemExit(f"Revisa el enlace en {p}: {line}")
+                yield section, *match.groups()
+    if not original:
+        return
+    for item in json.loads((ROOT / "biblioteca/biblioteca.json").read_text(encoding="utf8")):
+        yield "Biblioteca original", item["title"], item.get("URL", "")
+
+
+def add_source(title, url, topic):
+    if not url.startswith(("https://", "http://")) or not urlsplit(url).hostname:
+        raise SystemExit("Se necesita una URL http o https")
+    if re.search(r"[\s<>]", url) or re.search(r"[\[\]\r\n#|]", title + topic):
+        raise SystemExit("Revisa título, tema o URL")
+    if url.rstrip("/") in {u.rstrip("/") for _, _, u in sources()}:
+        raise SystemExit("La URL ya figura en el catálogo")
+    with (AULA / "fuentes/Mis fuentes.md").open("a", encoding="utf8") as f:
+        f.write(f"\n## {topic}\n- [{title}]({url})\n\n")
+
+
+def catalog():
+    out = ["# Catálogo", "[[Hoy]] · [[Itinerario]] · [[Mis fuentes]] · [[Selección]] · [[Índice por área]]",
+           "Busca con Ctrl+F. Las lecturas de Selección son candidatas. Consulta las fichas originales para acceso y procedencia."]
+    last = None
+    for topic, title, url in sources(False):
+        if last != topic:
+            out.append(f"\n## {topic}")
+            last = topic
+        out.append(f"- [{title}]({url})")
+    out.append("\n## Biblioteca original")
+    for item in sorted(json.loads((ROOT / "biblioteca/biblioteca.json").read_text(encoding="utf8")),
+                       key=lambda x: normal(x["title"])):
+        out.append(f"- [[{item['id']}|{item['title'].replace('|', '·')}]]")
+    return "\n".join(out)
+
+
+def record(state, key, evidence, today, passed):
+    old = state.get(key, {})
+    stage = min(old.get("etapa", -1) + 1, len(STEPS) - 1) if passed else -1
+    delay = STEPS[stage] if passed else 1
+    history = old.get("historial", [])
+    history.append([today.isoformat(), passed, evidence])
+    state[key] = dict(etapa=stage, repaso=str(today + timedelta(days=delay)), historial=history)
+
+
+def dashboard(units, state, today):
+    pending = [k for k in units if k not in state]
+    due = sorted((v["repaso"], k) for k, v in state.items() if v["repaso"] <= str(today))
+    next_key = due[0][1] if due else next(iter(pending), None)
+    out = ["# Hoy", f"Actualizado el {today} · Ejecuta `python3 estudio.py hoy` al abrir el día.",
+           "## Una tarea", f"Abre [[{units[next_key]}]]." if next_key else "Día libre para tu proyecto.",
+           "1. Predice en papel.\n2. Ejecuta el experimento.\n3. Cierra las notas y resuelve la variante."]
+    if next_key:
+        out.append(f'Guarda tu prueba con `python3 estudio.py listo {next_key} "mi evidencia"` o usa `reintentar` si necesitas volver.')
+    out += ["[[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]",
+            f"## Repasos pendientes ({len(due)})"]
+    out.extend(f"- {d} · [[{units[k]}]]" for d, k in due)
+    out.append(f"## Próximos siete días · {sum(v['etapa'] >= 0 for v in state.values())}/{len(units)} retos con última prueba superada")
+    for d, k in sorted((v["repaso"], k) for k, v in state.items()):
+        if str(today) < d <= str(today + timedelta(days=7)):
+            out.append(f"- {d} · [[{units[k]}]]")
+    out.append("## Siguientes retos nuevos")
+    out.extend(f"- [[{units[k]}]]" for k in pending[:3])
+    return "\n\n".join(out)
+
+
+def wiki():
+    from sistema.motor import roadmap
+    _, root = roadmap.scan(ROOT)
+    out = ["# Índice por área", "[[Inicio]] · [[Catálogo]] · [[Itinerario]]",
+           "Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta directamente a una unidad."]
+    for branch in root["hijos"]:
+        out.append(f"\n## {branch['titulo']}")
+        for area in branch["hijos"]:
+            out.append(f"\n### [[{area['path'].stem}]]")
+            out.extend(f"- [[{unit['path'].stem}]]" for unit in area["hijos"])
+    return "\n".join(out)
+
+
+def check_urls():
+    from concurrent.futures import ThreadPoolExecutor
+    from urllib.request import Request, urlopen
+
+    def check(url):
+        try:
+            with urlopen(Request(url, method="HEAD"), timeout=8) as response:
+                return response.status, url
+        except (OSError, ValueError) as exc:
+            return str(exc), url
+
+    urls = sorted({u for _, _, u in sources() if u.startswith(("http://", "https://"))})
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for status, url in pool.map(check, urls):
+            print(status, url, flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="cmd", required=True)
+    for cmd in ("enlaces", "hoy", "validar", "progreso", "repasar"):
+        commands.add_parser(cmd)
+    for cmd in ("listo", "reintentar"):
+        sub = commands.add_parser(cmd)
+        sub.add_argument("numero", type=int)
+        sub.add_argument("evidencia")
+    commands.add_parser("buscar").add_argument("texto")
+    sub = commands.add_parser("fuente")
+    for name in ("titulo", "url", "tema"):
+        sub.add_argument(name)
+    a = parser.parse_args()
+    if a.cmd == "enlaces":
+        return check_urls()
+    today = date.today()
+    units = {}
+    for p in sorted((AULA / "retos").glob("*.md")):
+        key = str(int(p.stem.split()[0]))
+        if key in units:
+            raise SystemExit(f"Número repetido {key}")
+        units[key] = p.stem
+    state = json.loads(STATE.read_text(encoding="utf8")) if STATE.exists() else {}
+    if state.keys() - units.keys():
+        raise SystemExit("Faltan retos con avances guardados")
+    if a.cmd == "buscar":
+        for topic, title, url in sources():
+            if normal(a.texto) in normal(f"{topic} {title} {url}"):
+                print(topic, title, url)
+        for p in sorted(ROOT.rglob("*.md")):
+            if ".obsidian" not in p.parts and normal(a.texto) in normal(p.stem):
+                print(p.relative_to(ROOT))
+        return
+    if a.cmd == "fuente":
+        add_source(a.titulo, a.url, a.tema)
+    if a.cmd in ("listo", "reintentar"):
+        key = str(a.numero)
+        if key not in units or not a.evidencia.strip():
+            parser.error("Indica un reto existente y una evidencia")
+        record(state, key, a.evidencia, today, a.cmd == "listo")
+        save(STATE, json.dumps(state, ensure_ascii=False, indent=2) + "\n")
+    if a.cmd == "progreso":
+        for k, v in state.items():
+            print(units[k], v["historial"][-1], "repaso", v["repaso"])
+    page = dashboard(units, state, today)
+    for name, body in (("Índice por área", wiki()), ("Catálogo", catalog()), ("Hoy", page)):
+        path = AULA / (name + ".md")
+        content = MARK + "\n" + body + "\n"
+        if a.cmd == "validar":
+            if name != "Hoy" and path.read_text(encoding="utf8") != content:
+                raise SystemExit("Regenera los índices con hoy")
+        else:
+            save(path, content)
+    if a.cmd == "validar":
+        print(len(units), "retos,", len(list(sources())), "entradas")
+    else:
+        print(page)
+
+
+if __name__ == "__main__":
+    main()

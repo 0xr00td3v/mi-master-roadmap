@@ -1,0 +1,51 @@
+import subprocess
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+from shutil import copytree
+
+import estudio
+
+
+class Aula(unittest.TestCase):
+    def test_intervalos(self):
+        data = {}
+        for day, expected, passed in [(1, 2, True), (2, 5, True), (5, 6, False), (6, 7, True)]:
+            estudio.record(data, "1", "prueba", date(2026, 1, day), passed)
+            self.assertEqual(data["1"]["repaso"], str(date(2026, 1, expected)))
+        self.assertEqual(len(data["1"]["historial"]), 4)
+        self.assertIn("Abre [[Uno]]", estudio.dashboard({"1": "Uno"}, data, date(2026, 1, 7)))
+
+    def test_flujo(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ("aula", "biblioteca", "roadmap", "sistema"):
+                copytree(estudio.ROOT / name, root / name)
+            (root / "aula/avance.json").unlink(missing_ok=True)
+            (root / "estudio.py").write_bytes(Path(estudio.__file__).read_bytes())
+
+            def cli(*args, ok=True):
+                result = subprocess.run(["python3", "-B", "estudio.py", *args], cwd=root,
+                                        text=True, capture_output=True)
+                self.assertEqual(result.returncode == 0, ok, result.stderr)
+                return result.stdout
+
+            self.assertIn("Abre [[01", cli("hoy"))
+            self.assertIn("Abre [[02", cli("listo", "1", "salida 6"))
+            cli("reintentar", "2", "revisar índices")
+            cli("listo", "9999", "inválido", ok=False)
+            args = ("fuente", "Ábaco", "https://example.org/abaco", "Historia")
+            cli(*args)
+            cli(*args, ok=False)
+            self.assertIn("Ábaco", cli("buscar", "abaco"))
+            cli("validar")
+
+    def test_primer_programa(self):
+        note = next((estudio.AULA / "retos").glob("01 *.md")).read_text(encoding="utf8")
+        code = note.split("```c\n")[1].split("```")[0]
+        with tempfile.TemporaryDirectory() as folder:
+            for limit, answer in [(4, 6), (1, 0), (0, 0)]:
+                subprocess.run(["cc", "-std=c17", "-Wall", "-Wextra", "-x", "c", "-", "-o", "cuenta"],
+                               cwd=folder, input=code.replace("< 4", f"< {limit}"), text=True, check=True)
+                self.assertEqual(subprocess.check_output(["./cuenta"], cwd=folder, text=True), f"{answer}\n")
