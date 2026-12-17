@@ -21,6 +21,11 @@
 - [[14 · Física y simulación]]
 - [[15 · Aprendizaje automático]]
 
+## Lecturas para conectar ideas
+- [[Del archivo al proceso]]
+- [[Del puntero a la memoria física]]
+- [[El tamaño de un paso]]
+
 ## Todas las rutas originales
 - [[Ruta - Empezar aquí]]
 - [[Ruta - Números y lenguaje algebraico]]

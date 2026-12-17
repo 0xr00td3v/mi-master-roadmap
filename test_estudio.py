@@ -40,6 +40,16 @@ class Aula(unittest.TestCase):
             cli(*args, ok=False)
             self.assertIn("Ábaco", cli("buscar", "abaco"))
             cli("validar")
+            self.assertIn("Puntero —", cli("definir", "POINTER"))
+            self.assertIn("Página —", cli("definir", "pagina"))
+            note = root / "aula/conceptos/Def · Prueba local.md"
+            content = "# Prueba local\n\nUna definición propia.\n"
+            note.write_text(content, encoding="utf8")
+            cli("validar", ok=False)
+            cli("hoy")
+            cli("validar")
+            self.assertIn("definición propia", cli("definir", "prueba local"))
+            self.assertEqual(note.read_text(encoding="utf8"), content)
 
     def test_primer_programa(self):
         note = next((estudio.AULA / "retos").glob("01 *.md")).read_text(encoding="utf8")

@@ -10,6 +10,8 @@ titulo: Master Roadmap
 
 Primera vez → [[01 · Terminal y primer programa]]. Necesitas una terminal y un compilador de C. En 20 minutos intenta explicar por qué puede ejecutarse una versión antigua de tu programa.
 
+**[[Glosario|Consultar una palabra]]** · Prueba con [[Def · Compilador|compilador]], [[Def · Puntero|puntero]] o [[Def · Gradiente|gradiente]].
+
 ## Elegir otro camino
 - [[Itinerario]] · todos los retos y las 34 rutas en una sola página.
 - [[Catálogo]] · libros, PDF, cursos y código. [[Mis fuentes|Añade tus descubrimientos]].

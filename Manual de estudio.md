@@ -55,6 +55,31 @@ Usa el cuaderno para predicciones y errores, las hojas sueltas para cálculos y 
 | [[Bitácora de laboratorio]] | Del experimento a un artículo o vídeo. |
 | [[Guía de uso]] | Mantenimiento del motor, mapas y unidades originales. |
 
+## Consulta una palabra sin perder el hilo
+
+En Obsidian, coloca el cursor sobre [[Def · Puntero|puntero]]. En modo edición mantén Ctrl o Cmd si la vista previa lo requiere. Si no aparece, activa el complemento principal Vista previa de página. Un clic abre la ficha completa. Vuelve con el historial o usa el enlace de práctica de la ficha.
+
+Abre [[Glosario]] para ver definiciones en orden alfabético. También puedes ejecutar `python3 estudio.py definir pointer` o `python3 estudio.py definir pagina`. La búsqueda reconoce alias, ignora acentos y prioriza coincidencias exactas. Si te faltan tres conceptos a la vez, consulta solo el que impide hacer la próxima prueba y anota los demás.
+
+### Añade tus propias definiciones
+
+Crea una nota en aula/conceptos con el nombre Def · Caché.md. Conserva el formato de este ejemplo, con una sola línea para la definición. Los alias son opcionales.
+
+```markdown
+---
+aliases:
+- cache memory
+---
+
+# Caché
+
+Memoria que conserva copias de datos para reducir el coste de accesos posteriores.
+
+**Ejemplo** · Al recorrer un array dos veces, ¿en qué condiciones sería más rápida la segunda pasada?
+```
+
+Añade una referencia y un enlace al reto relacionado. Escribe dos corchetes de apertura en tu nota de estudio, busca Def · Caché y usa la barra vertical para mostrar la palabra en contexto. Enlaza la primera aparición útil. Ejecuta `python3 estudio.py hoy` para actualizar el índice. Las fichas se conservan y los enlaces en el texto se eligen a mano para evitar confundir términos con varios significados.
+
 ## Haz crecer la wiki
 
 Para añadir una fuente ejecuta esta orden con tu propio título, dirección y tema, o edita [[Mis fuentes]] directamente.
@@ -68,7 +93,7 @@ El comando rechaza URL repetidas literalmente salvo la barra final. Para editar 
 
 Prioriza una lectura principal accesible y otra alternativa por pregunta. Anota autor, institución, edición, fecha, páginas, licencia, qué afirmación apoya y qué queda por comprobar. Guarda PDF autorizados en Zotero y conserva DOI o URL estable aquí. Las fichas originales tienen sus propios criterios de verificación. La selección nueva son referencias propuestas, con posibles solapamientos. En la prueba de red 12 enlaces de GitHub respondieron 200 y la red impidió comprobar los otros 111. Una respuesta HTTP tampoco certifica calidad o contenido.
 
-Para crear un reto copia uno de aula/retos, usa un número nuevo de dos cifras seguido de espacio y título único, adapta pregunta, lectura, prueba y contraste, y enlázalo en [[Itinerario]]. Mantén los números existentes para conservar el historial. Ejecuta hoy para reconstruir el panel y los índices. Solo Hoy, Catálogo e Índice por área se reemplazan con este comando.
+Para crear un reto copia uno de aula/retos, usa un número nuevo de dos cifras seguido de espacio y título único, adapta pregunta, lectura, prueba y contraste, y enlázalo en [[Itinerario]]. Mantén los números existentes para conservar el historial. Ejecuta hoy para reconstruir el panel y los índices. Solo Hoy, Glosario, Catálogo e Índice por área se reemplazan con este comando.
 
 ## Comandos de mantenimiento
 

@@ -5,7 +5,7 @@ tipo: informe
 # Recorridos simulados
 
 %% gen:inicio %%
-*Sección generada por `sistema/motor/recorridos.py` el 2026-12-17 23:30. Recorre las rutas reales del vault con cada perfil y comprueba condiciones concretas (ver el encabezado del script). Prueba la coherencia de las rutas con su uso previsto; la lectura humana de las notas está en [[Limitaciones y mejoras]] (punto 16). Granularidad gruesa: un paso de un área la da por cubierta.*
+*Sección generada por `sistema/motor/recorridos.py` el 2026-12-17 23:35. Recorre las rutas reales del vault con cada perfil y comprueba condiciones concretas (ver el encabezado del script). Prueba la coherencia de las rutas con su uso previsto; la lectura humana de las notas está en [[Limitaciones y mejoras]] (punto 16). Granularidad gruesa: un paso de un área la da por cubierta.*
 
 **Resultado:** SIN ERRORES · rutas=34 · máximo de pasos por nivel=9
 

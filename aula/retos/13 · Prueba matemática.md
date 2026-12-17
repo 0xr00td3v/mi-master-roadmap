@@ -1,4 +1,4 @@
-[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Ruta - Algoritmos y estructuras de datos]]
+[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Glosario]] · [[Ruta - Algoritmos y estructuras de datos]]
 
 # ¿Por qué la búsqueda binaria termina?
 
@@ -8,7 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Un invariante expresa qué candidatos quedan. Con intervalo semiabierto la diferencia entre extremos mide cuánto trabajo queda.
+Un [[Def · Invariante|invariante]] expresa qué candidatos quedan. Con [[Def · Intervalo semiabierto|intervalo semiabierto]] la diferencia entre extremos mide cuánto trabajo queda.
+
+La [[Def · Búsqueda binaria|búsqueda binaria]] explota el orden. Rompe el orden de una pareja y busca un contraejemplo al invariante.
 
 **Lectura focal** · [MIT · búsqueda](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/). Busca el mecanismo que explica tu predicción.
 

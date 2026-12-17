@@ -13,7 +13,7 @@ Abre [[01 · Terminal y primer programa]].
 
 Guarda tu prueba con `python3 estudio.py listo 1 "mi evidencia"` o usa `reintentar` si necesitas volver.
 
-[[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]
+[[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]
 
 ## Repasos pendientes (0)
 

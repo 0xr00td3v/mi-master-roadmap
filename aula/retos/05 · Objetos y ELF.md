@@ -1,4 +1,4 @@
-[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Ruta - Del programa a la máquina]]
+[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Glosario]] · [[Ruta - Del programa a la máquina]]
 
 # ¿Dónde se resuelve el nombre de una función externa?
 
@@ -8,7 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Un objeto puede dejar símbolos pendientes. El enlazador combina definiciones y referencias. La cabecera ELF indica clase, arquitectura y ubicación de varias tablas.
+Un objeto puede dejar [[Def · Símbolo|símbolos]] pendientes. El [[Def · Enlazador|enlazador]] combina definiciones y referencias. La cabecera [[Def · ELF|ELF]] indica clase, arquitectura y ubicación de varias tablas.
+
+Relaciona el símbolo que falta con el [[Def · Archivo objeto|archivo objeto]] que lo define. ¿Qué papel tiene el enlazador?
 
 **Lectura focal** · [elf(5) · encabezado](https://man7.org/linux/man-pages/man5/elf.5.html). Busca el mecanismo que explica tu predicción.
 
@@ -22,3 +24,5 @@ Omite el objeto que define suma. Clasifica la etapa que falla.
 > Guarda ambas tablas y escribe un lector de los primeros cuatro bytes que rechace archivos truncados y reconozca 7f 45 4c 46 como firma, sin afirmar que valida todo ELF.
 
 Guarda tu prueba en [[Bitácora de laboratorio]] o en tu proyecto. Para registrar el resultado usa el número 5 en [[Manual de estudio]].
+
+**Para profundizar** · [[Del archivo al proceso]]

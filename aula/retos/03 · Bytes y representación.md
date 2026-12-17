@@ -1,4 +1,4 @@
-[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Ruta - Del programa a la máquina]]
+[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Glosario]] · [[Ruta - Del programa a la máquina]]
 
 # ¿Cómo se guarda 258?
 
@@ -8,7 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-258 equivale a 256 + 2. En una máquina de bytes de ocho bits, los dos dígitos hexadecimales inferiores son 02. El orden de las direcciones determina qué byte observas primero.
+258 equivale a 256 + 2. En una máquina de [[Def · Byte|bytes]] de ocho [[Def · Bit|bits]], los dos dígitos [[Def · Hexadecimal|hexadecimales]] inferiores son 02. Al recorrer la memoria desde la dirección menor puedes encontrar primero el byte de mayor o de menor peso.
+
+El [[Def · Endianness|endianness]] se observa recorriendo direcciones crecientes. Compara dos bytes distintos para que el orden sea visible.
 
 **Lectura focal** · [C11 N1570 §6.2.6.1 y §6.5 p7](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf). Busca el mecanismo que explica tu predicción.
 

@@ -1,4 +1,4 @@
-[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Ruta - Concurrencia]]
+[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Glosario]] · [[Ruta - Concurrencia]]
 
 # ¿Cómo se pierde una actualización?
 
@@ -8,7 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Leer, incrementar y guardar son pasos separados. Dos trabajadores pueden leer el mismo valor. En C una carrera sobre un entero ordinario tiene comportamiento indefinido.
+Leer, incrementar y guardar son pasos separados. Dos trabajadores pueden leer el mismo valor. En C una [[Def · Carrera de datos|carrera]] sobre un entero ordinario tiene [[Def · Comportamiento indefinido|comportamiento indefinido]].
+
+Cada [[Def · Hilo|hilo]] debe usar el mismo [[Def · Mutex|mutex]] al consultar o modificar el estado compartido. Compara el acceso al contador con el acceso al [[Def · Búfer|búfer]].
 
 **Lectura focal** · [OSTEP 28 · locks](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf). Busca el mecanismo que explica tu predicción.
 

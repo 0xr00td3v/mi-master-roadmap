@@ -87,7 +87,7 @@ def dashboard(units, state, today):
            "1. Predice en papel.\n2. Ejecuta el experimento.\n3. Cierra las notas y resuelve la variante."]
     if next_key:
         out.append(f'Guarda tu prueba con `python3 estudio.py listo {next_key} "mi evidencia"` o usa `reintentar` si necesitas volver.')
-    out += ["[[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]",
+    out += ["[[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]",
             f"## Repasos pendientes ({len(due)})"]
     out.extend(f"- {d} · [[{units[k]}]]" for d, k in due)
     out.append(f"## Próximos siete días · {sum(v['etapa'] >= 0 for v in state.values())}/{len(units)} retos con última prueba superada")
@@ -99,10 +99,56 @@ def dashboard(units, state, today):
     return "\n\n".join(out)
 
 
+def conceptos():
+    """Lee notas editables. La primera línea tras el título es la definición."""
+    entries = {}
+    for path in (AULA / "conceptos").glob("Def · *.md"):
+        lines = path.read_text(encoding="utf8").splitlines()
+        name = path.stem.removeprefix("Def · ")
+        header = "# " + name
+        if header not in lines:
+            raise SystemExit(f"Falta el encabezado {header} en {path}")
+        intro = next((s for s in lines[lines.index(header)+1:] if s.strip()), "")
+        if not intro:
+            raise SystemExit(f"Falta la definición de {name}")
+        aliases = [s[2:] for s in lines[:lines.index(header)] if s.startswith("- ")]
+        plain = re.sub(r"\[\[([^\]|]+\|)?([^\]]+)\]\]", r"\2", intro)
+        entries[name] = (aliases, plain)
+    return entries
+
+
+def glosario():
+    out = ["# Glosario", "[[Inicio]] · [[Itinerario]] · [[Manual de estudio]]",
+           "Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y practicar."]
+    letter = ""
+    for name, (aliases, intro) in sorted(conceptos().items(), key=lambda item: normal(item[0])):
+        if name[0].upper() != letter:
+            letter = name[0].upper()
+            out.append("## " + letter)
+        synonyms = f" ({', '.join(aliases)})" if aliases else ""
+        out.append(f"- **[[Def · {name}|{name}]]**{synonyms} — {intro}")
+    return "\n".join(out)
+
+
+def definir(query):
+    key = normal(query.strip())
+    matches = []
+    for name, (aliases, intro) in conceptos().items():
+        terms = [normal(t) for t in [name, *aliases]]
+        if key and any(key in t for t in terms):
+            matches.append((key not in terms, name, intro))
+    if not matches:
+        raise SystemExit("Sin definición. Prueba con el comando buscar.")
+    for partial, name, intro in sorted(matches):
+        if partial and not min(matches)[0]:
+            break
+        print(f"{name} — {intro}\n  aula/conceptos/Def · {name}.md")
+
+
 def wiki():
     from sistema.motor import roadmap
     _, root = roadmap.scan(ROOT)
-    out = ["# Índice por área", "[[Inicio]] · [[Catálogo]] · [[Itinerario]]",
+    out = ["# Índice por área", "[[Glosario]] · [[Inicio]] · [[Catálogo]] · [[Itinerario]]",
            "Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta directamente a una unidad."]
     for branch in root["hijos"]:
         out.append(f"\n## {branch['titulo']}")
@@ -138,11 +184,14 @@ def main():
         sub = commands.add_parser(cmd)
         sub.add_argument("numero", type=int)
         sub.add_argument("evidencia")
+    commands.add_parser("definir").add_argument("texto")
     commands.add_parser("buscar").add_argument("texto")
     sub = commands.add_parser("fuente")
     for name in ("titulo", "url", "tema"):
         sub.add_argument(name)
     a = parser.parse_args()
+    if a.cmd == "definir":
+        return definir(a.texto)
     if a.cmd == "enlaces":
         return check_urls()
     today = date.today()
@@ -175,7 +224,7 @@ def main():
         for k, v in state.items():
             print(units[k], v["historial"][-1], "repaso", v["repaso"])
     page = dashboard(units, state, today)
-    for name, body in (("Índice por área", wiki()), ("Catálogo", catalog()), ("Hoy", page)):
+    for name, body in (("Glosario", glosario()), ("Índice por área", wiki()), ("Catálogo", catalog()), ("Hoy", page)):
         path = AULA / (name + ".md")
         content = MARK + "\n" + body + "\n"
         if a.cmd == "validar":

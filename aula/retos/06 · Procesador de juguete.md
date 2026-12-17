@@ -1,4 +1,4 @@
-[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Ruta - Del programa a la máquina]]
+[[Hoy]] · [[Itinerario]] · [[Catálogo]] · [[Glosario]] · [[Ruta - Del programa a la máquina]]
 
 # ¿Cómo se convierte una instrucción en un cambio de estado?
 
@@ -8,7 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-El contador de programa selecciona la instrucción. La decodificación separa operación y operando. Define un acumulador de ocho bits que desborda módulo 256.
+El [[Def · Contador de programa|contador de programa]] selecciona la instrucción. La decodificación separa operación y [[Def · Operando|operando]]. Define un [[Def · Acumulador|acumulador]] de ocho [[Def · Bit|bits]] que desborda [[Def · Módulo|módulo]] 256.
+
+Anota el contador de programa antes y después de cada instrucción. ¿Qué [[Def · Registro|registro]] conserva el resultado parcial?
 
 **Lectura focal** · [Berkeley · instrucciones y registros](https://cs61c.org/). Busca el mecanismo que explica tu predicción.
 

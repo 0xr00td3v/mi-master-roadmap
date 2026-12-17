@@ -1,6 +1,6 @@
 <!-- Generado por estudio.py -->
 # Índice por área
-[[Inicio]] · [[Catálogo]] · [[Itinerario]]
+[[Glosario]] · [[Inicio]] · [[Catálogo]] · [[Itinerario]]
 Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta directamente a una unidad.
 
 ## Fundamentos formales
