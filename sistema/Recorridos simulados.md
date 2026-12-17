@@ -5,7 +5,7 @@ tipo: informe
 # Recorridos simulados
 
 %% gen:inicio %%
-*Sección generada por `sistema/motor/recorridos.py` el 2026-12-12 17:33. Recorre las rutas reales del vault con cada perfil y comprueba condiciones concretas (ver el encabezado del script). Prueba la coherencia de las rutas con su uso previsto; la lectura humana de las notas está en [[Limitaciones y mejoras]] (punto 16). Granularidad gruesa: un paso de un área la da por cubierta.*
+*Sección generada por `sistema/motor/recorridos.py` el 2026-12-17 23:30. Recorre las rutas reales del vault con cada perfil y comprueba condiciones concretas (ver el encabezado del script). Prueba la coherencia de las rutas con su uso previsto; la lectura humana de las notas está en [[Limitaciones y mejoras]] (punto 16). Granularidad gruesa: un paso de un área la da por cubierta.*
 
 **Resultado:** SIN ERRORES · rutas=34 · máximo de pasos por nivel=9
 
@@ -15,12 +15,12 @@ No domina el álgebra escolar, no programa y no ha estudiado razonamiento formal
 
 - Áreas que trae: ninguna
 - Profundidad máxima alcanzada: 4 niveles de subruta
-- Áreas cubiertas al terminar: 23
+- Áreas cubiertas al terminar: 22
 - Problemas: 0
 
 Recorrido:
 
-- Empezar aquí (4 pasos)
+- Empezar aquí (0 pasos)
 - Fundamentos desde cero (6 pasos)
   - Números y lenguaje algebraico (2 pasos)
   - Primeros programas (2 pasos)
@@ -54,12 +54,12 @@ Programa con soltura (scripts, funciones, listas) pero no domina el álgebra ni 
 
 - Áreas que trae: fundamentos-de-programacion
 - Profundidad máxima alcanzada: 4 niveles de subruta
-- Áreas cubiertas al terminar: 23
+- Áreas cubiertas al terminar: 22
 - Problemas: 0
 
 Recorrido:
 
-- Empezar aquí (4 pasos)
+- Empezar aquí (0 pasos)
 - Números y lenguaje algebraico (2 pasos)
 - Gráficas, polinomios y ecuaciones cuadráticas (3 pasos)
 - Funciones, exponenciales y trigonometría (5 pasos)
