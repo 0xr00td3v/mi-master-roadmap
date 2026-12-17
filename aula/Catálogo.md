@@ -1,0 +1,296 @@
+<!-- Generado por estudio.py -->
+# Catálogo
+[[Hoy]] · [[Itinerario]] · [[Mis fuentes]] · [[Selección]] · [[Índice por área]]
+Busca con Ctrl+F. Las lecturas de Selección son candidatas. Consulta las fichas originales para acceso y procedencia.
+
+## C y herramientas
+- [Beej · C](https://beej.us/guide/bgc/)
+- [C11 · borrador N1570 PDF](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
+- [MIT · shell](https://missing.csail.mit.edu/2020/course-shell/)
+- [MIT · depuración](https://missing.csail.mit.edu/2020/debugging-profiling/)
+- [Pro Git español](https://git-scm.com/book/es/v2/)
+- [GDB · manual](https://sourceware.org/gdb/current/onlinedocs/gdb.html/)
+- [Compiler Explorer](https://godbolt.org/)
+- [Valgrind · Memcheck](https://valgrind.org/docs/manual/mc-manual.html)
+- [Harvard · CS50](https://cs50.harvard.edu/x/)
+- [C · referencia](https://en.cppreference.com/w/c.html)
+- [Clang · AddressSanitizer](https://clang.llvm.org/docs/AddressSanitizer.html)
+- [GNU Make](https://www.gnu.org/software/make/manual/)
+- [Linux man-pages](https://man7.org/linux/man-pages/)
+
+## Arquitectura y electrónica
+- [Berkeley CS61C](https://cs61c.org/)
+- [MIT 6.004](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/)
+- [Nand2Tetris · puertas](https://www.nand2tetris.org/project01)
+- [Nand2Tetris · ALU](https://www.nand2tetris.org/project02)
+- [Nand2Tetris · CPU](https://www.nand2tetris.org/project05)
+- [RISC-V · ISA](https://docs.riscv.org/reference/isa/unpriv/unpriv-index.html)
+- [ELF](https://man7.org/linux/man-pages/man5/elf.5.html)
+- [CMU · laboratorios CSAPP](https://csapp.cs.cmu.edu/3e/labs.html)
+- [Simulador de circuitos](https://www.falstad.com/circuit/)
+- [MIT · circuitos](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/)
+- [Digital · simulador](https://github.com/hneemann/Digital)
+
+## Sistemas y Linux
+- [OSTEP · intro PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf)
+- [OSTEP · cpu-intro PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)
+- [OSTEP · cpu-api PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf)
+- [OSTEP · cpu-sched PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf)
+- [OSTEP · vm-intro PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf)
+- [OSTEP · vm-api PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf)
+- [OSTEP · vm-freespace PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-freespace.pdf)
+- [OSTEP · vm-paging PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf)
+- [OSTEP · vm-tlbs PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf)
+- [OSTEP · vm-beyondphys PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf)
+- [OSTEP · threads-intro PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf)
+- [OSTEP · threads-locks PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf)
+- [OSTEP · threads-cv PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf)
+- [OSTEP · threads-sema PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf)
+- [OSTEP · file-intro PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf)
+- [OSTEP · file-implementation PDF](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf)
+- [MIT xv6 · código](https://github.com/mit-pdos/xv6-riscv)
+- [MIT 6.1810 · prácticas](https://pdos.csail.mit.edu/6.1810/2024/)
+- [MIT xv6 · libro PDF](https://pdos.csail.mit.edu/6.1810/2024/xv6/book-riscv-rev4.pdf)
+- [OSTEP · proyectos](https://github.com/remzi-arpacidusseau/ostep-projects)
+- [OSTEP · simuladores](https://github.com/remzi-arpacidusseau/ostep-homework)
+- [Berkeley CS162](https://cs162.org/)
+- [Linux · arquitectura](https://docs.kernel.org/core-api/index.html)
+- [Linux · primeros pasos](https://docs.kernel.org/process/howto.html)
+- [Linux · parches](https://docs.kernel.org/process/submitting-patches.html)
+- [Linux · pruebas](https://docs.kernel.org/dev-tools/kunit/index.html)
+- [Linux · fuentes](https://github.com/torvalds/linux)
+- [Bootlin · navegación](https://elixir.bootlin.com/linux/latest/source)
+- [Bootlin · cursos](https://bootlin.com/training/)
+- [QEMU · manual](https://www.qemu.org/docs/master/)
+
+## Matemáticas
+- [MIT · discretas](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
+- [MIT · discretas PDF](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf)
+- [MIT · cálculo](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
+- [MIT · cálculo multivariable](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/)
+- [MIT · álgebra lineal](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)
+- [Harvard · probabilidad](https://stat110.hsites.harvard.edu/)
+- [Seeing Theory](https://seeing-theory.brown.edu/)
+- [Álgebra visual](https://www.3blue1brown.com/topics/linear-algebra)
+- [OpenStax · matemáticas](https://openstax.org/subjects/math)
+- [Book of Proof PDF](https://richardhammack.github.io/BookOfProof/Main.pdf)
+- [Álgebra interactiva](https://textbooks.math.gatech.edu/ila/)
+- [Paul · cálculo](https://tutorial.math.lamar.edu/)
+
+## Física y métodos numéricos
+- [MIT · mecánica](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
+- [MIT · electromagnetismo](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/)
+- [Feynman · física](https://www.feynmanlectures.caltech.edu/)
+- [PhET · simulaciones](https://phet.colorado.edu/es/)
+- [OpenStax · mecánica](https://openstax.org/details/books/university-physics-volume-1)
+- [OpenStax · campos](https://openstax.org/details/books/university-physics-volume-2)
+- [OpenStax · moderna](https://openstax.org/details/books/university-physics-volume-3)
+- [SciPy · integración](https://docs.scipy.org/doc/scipy/reference/integrate.html)
+- [Métodos numéricos](https://fncbook.com/)
+
+## Algoritmos y lenguajes
+- [MIT 6.006](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
+- [MIT 6.046J](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/)
+- [Erickson · Algorithms PDF](https://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf)
+- [Open Data Structures](https://opendatastructures.org/)
+- [Visualización](https://visualgo.net/en)
+- [Práctica CSES](https://cses.fi/problemset/)
+- [Intérpretes](https://craftinginterpreters.com/contents.html)
+- [LLVM · tutorial](https://llvm.org/docs/tutorial/)
+- [CPython · guía](https://devguide.python.org/)
+- [Lua · fuentes](https://www.lua.org/source/)
+- [Berkeley · SICP](https://www.composingprograms.com/)
+
+## Redes y datos
+- [Beej · sockets](https://beej.us/guide/bgnet/)
+- [HTTP · RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)
+- [TCP · RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html)
+- [Stanford · CS144](https://cs144.github.io/)
+- [MIT · distribuidos](https://pdos.csail.mit.edu/6.824/)
+- [Raft · artículo PDF](https://raft.github.io/raft.pdf)
+- [MapReduce PDF](https://research.google.com/archive/mapreduce-osdi04.pdf)
+- [SQLite · arquitectura](https://www.sqlite.org/arch.html)
+- [PostgreSQL · tutorial](https://www.postgresql.org/docs/current/tutorial.html)
+- [CMU · bases de datos](https://15445.courses.cs.cmu.edu/)
+
+## Aprendizaje automático
+- [Matemáticas para ML PDF](https://mml-book.github.io/book/mml-book.pdf)
+- [D2L · regresión](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html)
+- [Stanford CS229](https://cs229.stanford.edu/)
+- [Stanford CS231n](https://cs231n.stanford.edu/)
+- [ISL · estadística](https://www.statlearning.com/)
+- [Deep Learning](https://www.deeplearningbook.org/)
+- [Understanding Deep Learning](https://udlbook.github.io/udlbook/)
+- [Redes desde cero](https://github.com/karpathy/micrograd)
+- [PyTorch · tutoriales](https://docs.pytorch.org/tutorials/)
+- [NumPy · guía](https://numpy.org/doc/stable/user/)
+- [fast.ai](https://course.fast.ai/)
+- [Transformer · artículo PDF](https://arxiv.org/pdf/1706.03762)
+- [Distill · visualizaciones](https://distill.pub/)
+- [scikit-learn · errores comunes](https://scikit-learn.org/stable/common_pitfalls.html)
+
+## Investigación y proyectos
+- [OSSU](https://github.com/ossu/computer-science)
+- [Construye tu propia herramienta](https://github.com/codecrafters-io/build-your-own-x)
+- [Proyectos guiados](https://github.com/practical-tutorials/project-based-learning)
+- [Papers We Love](https://github.com/papers-we-love/papers-we-love)
+- [Libros abiertos](https://github.com/EbookFoundation/free-programming-books)
+- [DBLP](https://dblp.org/)
+- [OpenAlex](https://openalex.org/)
+- [USENIX](https://www.usenix.org/publications)
+- [Zotero](https://www.zotero.org/)
+- [Unpaywall](https://unpaywall.org/)
+- [Cómo leer un paper PDF](https://blizzard.cs.uwaterloo.ca/keshav/home/Papers/data/07/paper-reading.pdf)
+- [Git · contribuir](https://github.com/git/git)
+- [Guía de código abierto](https://opensource.guide/es/how-to-contribute/)
+
+## Biblioteca original
+- [[missing-semester|2020 Lectures · Missing Semester]]
+- [[boneh-shoup|A Graduate Course in Applied Cryptography]]
+- [[shannon-1948|A Mathematical Theory of Communication]]
+- [[rsa-1978|A method for obtaining digital signatures and public-key cryptosystems]]
+- [[ousterhout-posd|A Philosophy of Software Design]]
+- [[cerf-kahn-1974|A Protocol for Packet Network Intercommunication]]
+- [[codd-1970|A relational model of data for large shared data banks]]
+- [[shannon-1938|A symbolic analysis of relay and switching circuits]]
+- [[swe-at-google|abseil / Software Engineering at Google]]
+- [[higham-accuracy|Accuracy and Stability of Numerical Algorithms: Second Edition]]
+- [[freeman-2014|Active learning increases student performance in science, engineering, and mathematics]]
+- [[lehmann-2024|AI Meets the Classroom: When Do Large Language Models Harm Learning?]]
+- [[kestin-2025|AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting]]
+- [[erickson-algorithms|Algorithms by Jeff Erickson]]
+- [[hoare-1969|An axiomatic basis for computer programming]]
+- [[aima4|Artificial Intelligence: A Modern Approach]]
+- [[vaswani-2017|Attention Is All You Need]]
+- [[zimmerman-2002|Becoming a Self-Regulated Learner: An Overview]]
+- [[fan-2024|Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance]]
+- [[backus-1978|Can programming be liberated from the von Neumann style?: a functional style and its algebra of programs]]
+- [[ce2016|CE Mockup - CS2023]]
+- [[kazemitabaar-2024|CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs]]
+- [[sweller-1988|Cognitive Load During Problem Solving: Effects on Learning]]
+- [[risko-gilbert-2016|Cognitive Offloading]]
+- [[shannon-1949|Communication in the Presence of Noise]]
+- [[kurose-ross8|Computer Networking [RENTAL EDITION]]]
+- [[peterson-davie|Computer Networks: A Systems Approach (6th Edition) - Computer Networks: A Systems Approach Version 6.2-dev documentation]]
+- [[patterson-hennessy-riscv|Computer Organization and Design RISC-V Edition: The Hardware Software Interface]]
+- [[roadmap-sh|Computer Science Roadmap: Curriculum for the self taught developer]]
+- [[csapp3|Computer Systems: A Programmer's Perspective (3rd Edition)]]
+- [[concrete-math|Concrete mathematics: a foundation for computer science]]
+- [[crafting-interpreters|Crafting Interpreters]]
+- [[csec2017|Cybersecurity Curricula 2017: Curriculum Guidelines for Post-Secondary Degree Programs in Cybersecurity]]
+- [[silberschatz-db7|Database System Concepts]]
+- [[mccauley-2008|Debugging: a review of the literature from an educational perspective]]
+- [[goodfellow-dl|Deep Learning]]
+- [[macnamara-2014|Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis]]
+- [[ddia|Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems]]
+- [[harris-ddca-riscv|Digital Design and Computer Architecture: RISC-V Edition]]
+- [[cepeda-2006|Distributed practice in verbal recall tasks: A review and quantitative synthesis.]]
+- [[van-steen-ds|DISTRIBUTED-SYSTEMS.NET - Maarten van Steen]]
+- [[d2l|Dive into Deep Learning]]
+- [[fiorella-zhang-2018|Drawing Boundary Conditions for Learning by Drawing]]
+- [[ewd-archive|E.W.Dijkstra Archive: Home page]]
+- [[fiorella-mayer-2016|Eight Ways to Promote Generative Learning]]
+- [[saltzer-1984|End-to-end arguments in system design]]
+- [[cooper-eac3|Engineering a Compiler]]
+- [[dym-2005|Engineering Design Thinking, Teaching, and Learning]]
+- [[hamming-1950|Error Detecting and Error Correcting Codes]]
+- [[von-neumann-1945|First draft of a report on the EDVAC]]
+- [[frascati2015|Frascati Manual 2015: Guidelines for Collecting and Reporting Data on Research and Experimental Development]]
+- [[bastani-2025|Generative AI without guardrails can harm learning: Evidence from high school mathematics]]
+- [[pro-git|Git]]
+- [[ossu-cs|GitHub - ossu/computer-science: 🎓 Path to a free self-taught education in Computer Science! · GitHub]]
+- [[sre-book|Google SRE book- Comprehensive guide to site reliability]]
+- [[nand2tetris|Home · nand2tetris]]
+- [[shen-tamkin-2026|How AI Impacts Skill Formation]]
+- [[htdp|How to Design Programs]]
+- [[velleman-prove|How to Prove It: A Structured Approach]]
+- [[keshav-2007|How to read a paper]]
+- [[polya-htsi|How to Solve It: A New Aspect of Mathematical Method]]
+- [[turing-1950|I.—COMPUTING MACHINERY AND INTELLIGENCE]]
+- [[darvishi-2024|Impact of AI assistance on student agency]]
+- [[dunlosky-2013|Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology]]
+- [[buchheim-2002|Improving Walker’s Algorithm to Run in Linear Time]]
+- [[bisra-2018|Inducing Self-Explanation: a Meta-Analysis]]
+- [[rfc8446|Internet Engineering Task Force (IETF) E. Rescorla Request for Comments: 8446 Mozilla Obsoletes: 5077 , 5246 , 6961 Augu]]
+- [[clrs4|Introduction to Algorithms]]
+- [[blitzstein-prob|Introduction to Probability]]
+- [[sipser3|Introduction to the theory of computation]]
+- [[landauer-1961|Irreversibility and Heat Generation in the Computing Process]]
+- [[jsoncanvas|JSON Canvas - JSON Canvas Spec]]
+- [[cs2023|Knowledge Areas - CS2023]]
+- [[dijkstra-1968|Letters to the editor: go to statement considered harmful]]
+- [[axler-ladr|Linear Algebra Done Right]]
+- [[knuth-1984|Literate Programming]]
+- [[white-embedded|Making Embedded Systems: Design Patterns for Great Software]]
+- [[dean-ghemawat-2008|MapReduce: simplified data processing on large clusters]]
+- [[lehman-mcs|Mathematics for Computer Science · Electrical Engineering and Computer Science · MIT OpenCourseWare]]
+- [[mdn|MDN Web Docs]]
+- [[sugiyama-1981|Methods for Visual Understanding of Hierarchical System Structures]]
+- [[fips203|Module-lattice-based key-encapsulation mechanism standard]]
+- [[diffie-hellman-1976|New directions in cryptography]]
+- [[luhmann-archiv|Niklas Luhmann-Archiv]]
+- [[brooks-1987|No Silver Bullet Essence and Accidents of Software Engineering]]
+- [[sorva-2013|Notional machines and introductory programming education]]
+- [[turing-1936|On Computable Numbers, with an Application to the Entscheidungsproblem]]
+- [[parnas-1972|On the criteria to be used in decomposing systems into modules]]
+- [[ostep|Operating Systems: Three Easy Pieces]]
+- [[bishop-prml|Pattern Recognition and Machine Learning (Information Science and Statistics)]]
+- [[openstax-calc1|Preface - Calculus Volume 1 · OpenStax]]
+- [[openstax-calc2|Preface - Calculus Volume 2 · OpenStax]]
+- [[openstax-calc3|Preface - Calculus Volume 3 · OpenStax]]
+- [[openstax-elemalgebra2e|Preface - Elementary Algebra 2e · OpenStax]]
+- [[openstax-intalgebra2e|Preface - Intermediate Algebra 2e · OpenStax]]
+- [[openstax-introstats2e|Preface - Introductory Statistics 2e · OpenStax]]
+- [[openstax-prealgebra2e|Preface - Prealgebra 2e · OpenStax]]
+- [[openstax-precalc2e|Preface - Precalculus 2e · OpenStax]]
+- [[openstax-uphys1|Preface - University Physics Volume 1 · OpenStax]]
+- [[openstax-uphys2|Preface - University Physics Volume 2 · OpenStax]]
+- [[openstax-uphys3|Preface - University Physics Volume 3 · OpenStax]]
+- [[raft-2014|Raft Consensus Algorithm]]
+- [[real-time-rendering4|Real-Time Rendering, Fourth Edition]]
+- [[mccarthy-1960|Recursive functions of symbolic expressions and their computation by machine, Part I]]
+- [[thompson-1984|Reflections on trusting trust]]
+- [[adesope-2017|Rethinking the Use of Tests: A Meta-Analysis of Practice Testing]]
+- [[rfc9000|RFC 9000: QUIC: A UDP-Based Multiplexed and Secure Transport]]
+- [[rfc9293|RFC 9293: Transmission Control Protocol (TCP)]]
+- [[anderson-se3|Security Engineering - A Guide to Building Dependable Distributed Systems]]
+- [[chi-1989|Self‐Explanations: How Students Study and Use Examples in Learning to Solve Problems]]
+- [[skos|SKOS Simple Knowledge Organization System Reference]]
+- [[swebok4|Software Engineering Body of Knowledge (SWEBOK)]]
+- [[software-foundations|Software Foundations]]
+- [[kazemitabaar-2023|Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming]]
+- [[tycs|Teach Yourself Computer Science]]
+- [[roediger-karpicke-2006|Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention]]
+- [[bloom-1984|The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring]]
+- [[horowitz-hill|The art of electronics]]
+- [[cook-1971|The complexity of theorem-proving procedures]]
+- [[norman-doet|The Design of Everyday Things]]
+- [[zimmerman-2007|The development of scientific thinking skills in elementary and middle school]]
+- [[bangert-drowns-2004|The Effects of School-Based Writing-to-Learn Interventions on Academic Achievement: A Meta-Analysis]]
+- [[kalyuga-2003|The Expertise Reversal Effect]]
+- [[feynman-lectures|The Feynman lectures on physics: New Millenium Edition]]
+- [[chi-wylie-2014|The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes]]
+- [[lee-2025|The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers]]
+- [[brooks-mmm|The Mythical Man-Month: Essays on Software Engineering]]
+- [[lamport-1998|The part-time parliament]]
+- [[vanlehn-2011|The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems]]
+- [[ericsson-1993|The role of deliberate practice in the acquisition of expert performance.]]
+- [[dspguide|The Scientist and Engineer's Guide to Digital Signal Processing]]
+- [[rohrer-taylor-2007|The shuffling of mathematics problems improves learning]]
+- [[ritchie-thompson-1974|The UNIX time-sharing system]]
+- [[prather-2024|The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers]]
+- [[thinkpython3|Think Python, 3rd edition - Think Python]]
+- [[reingold-tilford-1981|Tidier Drawings of Trees]]
+- [[lamport-1978|Time, clocks, and the ordering of events in a distributed system]]
+- [[pierce-tapl|Types and Programming Languages]]
+- [[wcag22|Web Content Accessibility Guidelines (WCAG) 2.2]]
+- [[sicp|Welcome to the SICP Web Site]]
+- [[chm-timeline|Welcome · Timeline of Computer History · Computer History Museum]]
+- [[goldberg-float|What every computer scientist should know about floating-point arithmetic]]
+- [[barnett-ceci-2002|When and where do we apply what we learn?: A taxonomy for far transfer.]]
+- [[sinha-kapur-2021|When Problem Solving Followed by Instruction Works: Evidence for Productive Failure]]
+- [[purchase-1997|Which aesthetic has the greatest effect on human understanding?]]
+- [[kirschner-2006|Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching]]
+- [[hamming-1986|You and Your Research]]
+- [[kosmyna-2025|Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task]]
+- [[sp800-207|Zero Trust Architecture]]

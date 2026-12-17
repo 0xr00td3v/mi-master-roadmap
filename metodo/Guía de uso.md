@@ -6,12 +6,7 @@ titulo: Guía de uso
 
 # Guía de uso
 
-> [!important] Dónde escribir
-> En el repositorio hay dos vaults. **`mi-master-roadmap/`** es el tuyo: ábrelo en Obsidian, escribe y estudia ahí.
-> **`master-roadmap-generado/`** es el resultado de las herramientas a partir de los datos de investigación: no se edita a mano. Cuando el
-> sistema mejora, `python3 herramientas/sincronizar.py` (desde la raíz del repositorio) lleva los cambios a tu vault **sin tocar tu trabajo**:
-> solo actualiza bloques generados, claves del sistema, código, fichas nuevas y documentos que no hayas editado (si editaste uno, te avisa y
-> conserva tu versión). `trabajo/` nunca se toca.
+Para estudiar ahora abre [[Hoy]]. Consulta [[Manual de estudio]] para añadir fuentes y registrar avances. Abre la raíz del repositorio en Obsidian. Guarda tus propias notas en trabajo/ y tus lecturas en [[Mis fuentes]].
 
 ## Qué hay en este vault
 | Carpeta | Qué es | Quién lo escribe |
@@ -78,7 +73,7 @@ python3 sistema/motor/validar.py            # validación completa del vault
 ## Ampliar el roadmap
 - **Nueva unidad o área:** crea la carpeta o la nota con frontmatter (`id` único, `tipo`, `titulo`, `orden`) y vuelve a ejecutar el motor; aparece en los mapas.
   Puedes copiar una nota existente como plantilla.
-- **Nueva fuente:** plantilla **Fuente rápida**; si merece entrar en la biblioteca, añádela a `investigacion/datos/candidatas.yaml` del repositorio, ejecuta `python3 herramientas/biblioteca/verificar.py` (actualiza el vault generado) y después `python3 herramientas/sincronizar.py`.
+- **Nueva fuente:** sigue [[Manual de estudio]].
 - **Mover o renombrar:** Obsidian actualiza los enlaces; el motor usa el `id`, que no cambia.
 
 ## Configuración de Obsidian (una vez)
