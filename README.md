@@ -3,3 +3,20 @@
 Abre esta carpeta en Obsidian y empieza por [Inicio](Inicio.md). Consulta el [manual de estudio](Manual%20de%20estudio.md) para organizar la semana, registrar pruebas y ampliar la biblioteca.
 
 Con Python 3.10+ ejecuta `python3 estudio.py hoy`. El [primer laboratorio](aula/retos/01%20·%20Terminal%20y%20primer%20programa.md) requiere un compilador de C.
+
+[Guía completa por capítulos](guia/00%20·%20Guía%20completa.md) · [Primera sesión](guia/01%20·%20Primer%20día.md)
+
+## Capítulos de la guía
+
+- [01 · Primer día](guia/01%20%C2%B7%20Primer%20d%C3%ADa.md)
+- [02 · Dónde está cada cosa](guia/02%20%C2%B7%20D%C3%B3nde%20est%C3%A1%20cada%20cosa.md)
+- [03 · Rutina y semana](guia/03%20%C2%B7%20Rutina%20y%20semana.md)
+- [04 · Laboratorio de compilación](guia/04%20%C2%B7%20Laboratorio%20de%20compilaci%C3%B3n.md)
+- [05 · Progreso y repasos](guia/05%20%C2%B7%20Progreso%20y%20repasos.md)
+- [06 · Cuaderno, hojas y Post-it](guia/06%20%C2%B7%20Cuaderno%2C%20hojas%20y%20Post-it.md)
+- [07 · Consultar y ampliar la wiki](guia/07%20%C2%B7%20Consultar%20y%20ampliar%20la%20wiki.md)
+- [08 · Libros, PDF y fuentes propias](guia/08%20%C2%B7%20Libros%2C%20PDF%20y%20fuentes%20propias.md)
+- [09 · Aprender con IA sin delegar](guia/09%20%C2%B7%20Aprender%20con%20IA%20sin%20delegar.md)
+- [10 · De una pregunta a una publicación](guia/10%20%C2%B7%20De%20una%20pregunta%20a%20una%20publicaci%C3%B3n.md)
+- [11 · Comandos, mantenimiento y Git](guia/11%20%C2%B7%20Comandos%2C%20mantenimiento%20y%20Git.md)
+- [12 · Qué funciona y qué falta](guia/12%20%C2%B7%20Qu%C3%A9%20funciona%20y%20qu%C3%A9%20falta.md)

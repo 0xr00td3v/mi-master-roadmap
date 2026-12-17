@@ -6,6 +6,8 @@ titulo: Master Roadmap
 
 # ¿Qué voy a probar hoy?
 
+**[[00 · Guía completa|Guía completa por capítulos]]** · [[01 · Primer día|Primera sesión]]
+
 **[[Hoy|Continuar estudiando]]** · [[Manual de estudio|Cómo usar el aula]]
 
 Primera vez → [[01 · Terminal y primer programa]]. Necesitas una terminal y un compilador de C. En 20 minutos intenta explicar por qué puede ejecutarse una versión antigua de tu programa.
