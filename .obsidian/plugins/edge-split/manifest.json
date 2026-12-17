@@ -1,0 +1,9 @@
+{
+  "id": "edge-split",
+  "name": "Edge Split",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Arrastra un link o archivo al borde izquierdo/derecho de una nota para abrirlo en un split, y Ctrl+Tab salta entre los espacios divididos.",
+  "author": "local",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,49 @@
+/* Performance + polish tweaks (complementa el tema Mono High Contrast) */
+
+/* El scroll lo maneja el plugin physics-scroll: evitar que el CSS compita */
+html, body, .cm-scroller, .markdown-preview-view, .nav-files-container,
+.workspace-leaf-content, .vertical-tab-content { scroll-behavior: auto !important; }
+
+/* Los scrollers se promueven a su propia capa y no propagan el scroll al padre */
+.cm-scroller,
+.markdown-preview-view,
+.nav-files-container,
+.workspace-leaf-content[data-type="search"] .search-results-container,
+.workspace-leaf-content[data-type="outline"] .view-content {
+  overscroll-behavior: contain;
+}
+
+/* Aísla el layout del contenido para que un cambio no re-layoutee toda la app */
+.markdown-preview-sizer,
+.cm-content { contain: layout style; }
+
+/* Imágenes/embeds pesados: se decodifican fuera del hilo principal */
+.markdown-rendered img, .markdown-rendered canvas { decoding: async; }
+
+/* Scrollbar fina y discreta */
+.cm-scroller::-webkit-scrollbar,
+.markdown-preview-view::-webkit-scrollbar,
+.nav-files-container::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { border-radius: 0; }
+
+/* El tema usaba `transition: opacity ease-in-out` sin duración (= sin animación) */
+.nav-folder-children .nav-file-title { transition: opacity 120ms ease-out; }
+
+/* Hover de resultados de búsqueda: el original era invisible en modo oscuro */
+.search-result-file-match.tappable:hover { background-color: var(--background-modifier-form-field-highlighted); }
+
+/* Respeta "reducir movimiento" del sistema */
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+/* ---------- Minimalismo: se ocultan, NO se desinstalan (siguen funcionando) ---------- */
+
+/* Barra de estado inferior (Sync, conteo de palabras, etc.) */
+.status-bar { display: none !important; }
+
+/* Controles de ventana arriba a la derecha (minimizar / maximizar / cerrar) */
+.titlebar-button-container,
+.workspace-tabs .titlebar-button-container,
+.mod-top-right-space .titlebar-button-container { display: none !important; }
+.mod-top-right-space .workspace-tab-header-container { padding-right: 0 !important; }

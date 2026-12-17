@@ -1,0 +1,9 @@
+{
+  "id": "tab-preview-switcher",
+  "name": "Tab Preview Switcher",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Ctrl+Tab muestra un recuadro con la vista previa de las pestañas abiertas, como Alt+Tab de Windows. Mantén Ctrl y pulsa Tab para moverte; al soltar Ctrl se abre la elegida.",
+  "author": "local",
+  "isDesktopOnly": true
+}

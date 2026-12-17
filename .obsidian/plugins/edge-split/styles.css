@@ -1,0 +1,11 @@
+.edge-split-overlay {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  box-sizing: border-box;
+  border: 1px solid var(--text-normal);
+  background: color-mix(in srgb, var(--text-normal) 10%, transparent);
+  opacity: 0;
+  transition: opacity 120ms ease-out;
+}
+.edge-split-overlay.is-visible { opacity: 1; }

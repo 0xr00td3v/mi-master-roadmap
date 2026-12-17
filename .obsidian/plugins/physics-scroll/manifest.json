@@ -1,0 +1,9 @@
+{
+  "id": "physics-scroll",
+  "name": "Physics Scroll",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Scroll fluido con física de resorte (inercia y amortiguación) para toda la interfaz.",
+  "author": "local",
+  "isDesktopOnly": true
+}

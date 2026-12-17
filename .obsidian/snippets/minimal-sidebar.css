@@ -1,0 +1,34 @@
+/* Sidebar izquierda colapsada: sale por encima al pasar el mouse por el borde izquierdo.
+   En Obsidian 1.15 el panel izquierdo es .mod-sidedock.mod-primary-split (se acepta también .mod-left-split). */
+
+/* Sin la barra de iconos (archivos/buscar/marcadores) ni las pestañas de archivos abiertos */
+.workspace-split.mod-sidedock:is(.mod-primary-split, .mod-left-split) .workspace-tab-header-container,
+.mod-root .workspace-tab-header-container {
+  display: none !important;
+}
+
+/* El panel sale del flujo (la nota ocupa todo el ancho); quedan 8px visibles como zona de activación */
+.workspace-split.mod-sidedock:is(.mod-primary-split, .mod-left-split) {
+  position: fixed !important;
+  top: 0; bottom: 0; left: 0;
+  z-index: 50;
+  transform: translateX(calc(-100% + 8px));
+  transition: transform 180ms cubic-bezier(.2,.8,.2,1) 120ms; /* 120ms de retardo al salir: evita parpadeos */
+  background: var(--background-primary);
+  border: 0 !important;
+  box-shadow: 8px 0 24px rgba(0,0,0,.35);
+  --divider-color: transparent;
+  --divider-color-hover: transparent;
+}
+.workspace-split.mod-sidedock:is(.mod-primary-split, .mod-left-split):hover,
+.workspace-split.mod-sidedock:is(.mod-primary-split, .mod-left-split):focus-within {
+  transform: translateX(0);
+  transition-delay: 0ms;
+}
+
+/* Mientras arrastras algo, la sidebar se esconde para dejar libre el borde izquierdo de la nota */
+body.is-grabbing .workspace-split.mod-sidedock:is(.mod-primary-split, .mod-left-split) {
+  transform: translateX(calc(-100% + 8px)) !important;
+  transition-delay: 0ms;
+  pointer-events: none;
+}

@@ -1,0 +1,14 @@
+/* Minimal extra: limpieza más agresiva. Desactiva este snippet para recuperar todo. */
+
+/* 6. Pestaña vacía sin botones de acción */
+.empty-state-action-list { display: none !important; }
+
+/* 7. X de cerrar pestaña: solo en la activa o con hover */
+.workspace-tab-header:not(.is-active):not(:hover) .workspace-tab-header-inner-close-button { opacity: 0; }
+
+/* 8. Scrollbars invisibles (el scroll sigue funcionando) */
+::-webkit-scrollbar { width: 0 !important; height: 0 !important; background: transparent !important; }
+* { scrollbar-width: none !important; }
+
+/* 9. Sin título inline (las propiedades/metadata se muestran de nuevo) */
+.inline-title { display: none !important; }

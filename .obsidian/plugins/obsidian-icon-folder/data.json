@@ -1,0 +1,102 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [],
+    "recentlyUsedIconsSize": 5,
+    "rules": [
+      {
+        "rule": "^.*$",
+        "for": "folders",
+        "icon": "LiFolder",
+        "order": 0,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.canvas$",
+        "for": "files",
+        "icon": "LiLayoutDashboard",
+        "order": 1,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.svg$",
+        "for": "files",
+        "icon": "LiPenTool",
+        "order": 2,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.base$",
+        "for": "files",
+        "icon": "LiTable",
+        "order": 3,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.py$",
+        "for": "files",
+        "icon": "LiFileCode",
+        "order": 4,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.pyc$",
+        "for": "files",
+        "icon": "LiBinary",
+        "order": 5,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.json$",
+        "for": "files",
+        "icon": "LiBraces",
+        "order": 6,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.opml$",
+        "for": "files",
+        "icon": "LiListTree",
+        "order": 7,
+        "useFilePath": false
+      },
+      {
+        "rule": "\\.md$",
+        "for": "files",
+        "icon": "LiFileText",
+        "order": 8,
+        "useFilePath": false
+      },
+      {
+        "rule": "^.*$",
+        "for": "files",
+        "icon": "LiFile",
+        "order": 9,
+        "useFilePath": false
+      }
+    ],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "debugMode": false,
+    "useInternalPlugins": false
+  }
+}

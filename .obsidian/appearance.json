@@ -1,0 +1,18 @@
+{
+  "showRibbon": false,
+  "nativeMenus": false,
+  "theme": "obsidian",
+  "accentColor": "#006eff",
+  "interfaceFontFamily": "",
+  "textFontFamily": "Liberation Serif",
+  "baseFontSizeAction": true,
+  "cssTheme": "Mono High Contrast",
+  "enabledCssSnippets": [
+    "performance-tweaks",
+    "minimal-core",
+    "minimal-extra",
+    "minimal-sidebar",
+    "minimal-header",
+    "reading-typography"
+  ]
+}

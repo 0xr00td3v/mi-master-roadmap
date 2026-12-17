@@ -1,0 +1,37 @@
+/* Cabecera de la nota: en reposo solo el nombre del archivo, centrado.
+   Con hover aparecen la ruta (carpeta / archivo), las flechas y las acciones. */
+
+.view-header {
+  position: relative;
+  border-bottom: 0 !important;
+  --file-header-border: none;
+  --file-header-justify: center;   /* nombre centrado */
+}
+
+/* Flechas y acciones salen del flujo para que el nombre quede centrado de verdad */
+.view-header .view-header-left {
+  position: absolute; left: var(--size-4-3); top: 0; z-index: 2;
+}
+.view-header .view-actions {
+  position: absolute; right: var(--size-4-3); top: 0; z-index: 2;
+}
+
+.view-header .view-header-title-container {
+  justify-content: center !important;
+  padding: 0 !important;
+  width: 100%;
+}
+
+/* Ruta (carpetas): colapsada y transparente en reposo, se despliega con hover */
+.view-header .view-header-title-parent {
+  max-width: 0;
+  opacity: 0;
+  transition: max-width 220ms cubic-bezier(.2,.8,.2,1), opacity 160ms ease-out;
+}
+.view-header:hover .view-header-title-parent {
+  max-width: 70%;
+  opacity: 1;
+}
+
+/* El nombre del archivo siempre visible y legible */
+.view-header .view-header-title { color: var(--text-normal); }
