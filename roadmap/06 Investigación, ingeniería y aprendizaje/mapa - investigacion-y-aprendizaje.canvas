@@ -14,7 +14,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/Investigación, ingeniería y aprendizaje.md",
    "x": 38,
-   "y": 616,
+   "y": 649,
    "width": 547,
    "height": 50
   },
@@ -122,8 +122,17 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/Filosofía e historia de la ciencia.md",
    "x": 696,
-   "y": 534,
+   "y": 666,
    "width": 449,
+   "height": 50
+  },
+  {
+   "id": "f06861b102543aba",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/FIL-01 - Predicciones rivales y evidencia.md",
+   "x": 1356,
+   "y": 666,
+   "width": 453,
    "height": 50
   },
   {
@@ -131,7 +140,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/Aprender a aprender.md",
    "x": 696,
-   "y": 798,
+   "y": 864,
    "width": 260,
    "height": 50
   },
@@ -140,7 +149,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-01 - Recuperación y práctica distribuida.md",
    "x": 1356,
-   "y": 666,
+   "y": 732,
    "width": 485,
    "height": 50
   },
@@ -149,7 +158,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-02 - Comprensión profunda.md",
    "x": 1356,
-   "y": 732,
+   "y": 798,
    "width": 323,
    "height": 50
   },
@@ -158,7 +167,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-03 - Guía, carga cognitiva y fracaso productivo.md",
    "x": 1356,
-   "y": 798,
+   "y": 864,
    "width": 561,
    "height": 50
   },
@@ -167,7 +176,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-04 - Metacognición y práctica deliberada.md",
    "x": 1356,
-   "y": 864,
+   "y": 930,
    "width": 485,
    "height": 50
   },
@@ -176,7 +185,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-05 - Aprender con IA sin delegar el razonamiento.md",
    "x": 1356,
-   "y": 930,
+   "y": 996,
    "width": 571,
    "height": 50
   },
@@ -185,7 +194,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/Lectura, escritura y registro del trabajo.md",
    "x": 696,
-   "y": 1062,
+   "y": 1128,
    "width": 537,
    "height": 50
   },
@@ -194,7 +203,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-01 - Leer artículos y documentación técnica.md",
    "x": 1356,
-   "y": 996,
+   "y": 1062,
    "width": 517,
    "height": 50
   },
@@ -203,7 +212,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-02 - Escribir para pensar y para comunicar.md",
    "x": 1356,
-   "y": 1062,
+   "y": 1128,
    "width": 507,
    "height": 50
   },
@@ -212,7 +221,7 @@
    "type": "file",
    "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-03 - Cuaderno de investigación, errores y diagramas propios.md",
    "x": 1356,
-   "y": 1128,
+   "y": 1194,
    "width": 690,
    "height": 50
   }
@@ -327,6 +336,14 @@
    "fromNode": "d51bfbaf4e9f7e73",
    "fromSide": "right",
    "toNode": "1815de969de25c7e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e187ae8619106e90",
+   "fromNode": "9b2d9a2449baca13",
+   "fromSide": "right",
+   "toNode": "f06861b102543aba",
    "toSide": "left",
    "toEnd": "none"
   },

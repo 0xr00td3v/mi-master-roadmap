@@ -21,13 +21,13 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
 
 *Capas calculadas solo con los prerrequisitos de tipo **requiere** (lo necesario para empezar). Los de tipo *recomienda* y *completa* (por ejemplo, los requisitos matemáticos de CS2023 para el área completa) no bloquean el inicio: consulta cada área. Áreas con borde discontinuo en los mapas = cobertura en esqueleto.*
 
-**Capa 0:** [[Matemáticas elementales]] · [[Lógica y demostración]] · [[Matemáticas discretas]] · [[Diseño digital]] · [[Fundamentos de programación]] · [[Fundamentos de sistemas]] · [[Redes y comunicaciones]] · [[Gestión de datos]] · [[Interacción persona-computador]] · [[Seguridad]] · [[Requisitos]] · [[Arquitectura y diseño de software]] · [[Gestión, procesos y modelos]] · [[Economía de la ingeniería de software]] · [[Práctica profesional]] · [[Ingeniería de sistemas]] *(esqueleto)* · [[Historia de la computación]] · [[Ética, sociedad y derecho]] · [[Método científico e investigación empírica]] · [[La ingeniería como disciplina]] · [[Aprender a aprender]] · [[Filosofía e historia de la ciencia]] *(esqueleto)* · [[Lectura, escritura y registro del trabajo]] · [[Química]] *(esqueleto)* · [[Biología]] *(esqueleto)* · [[Ciencias cognitivas]] *(esqueleto)*
+**Capa 0:** [[Matemáticas elementales]] · [[Lógica y demostración]] · [[Matemáticas discretas]] · [[Diseño digital]] · [[Fundamentos de programación]] · [[Fundamentos de sistemas]] · [[Redes y comunicaciones]] · [[Gestión de datos]] · [[Interacción persona-computador]] · [[Seguridad]] · [[Requisitos]] · [[Arquitectura y diseño de software]] · [[Gestión, procesos y modelos]] · [[Economía de la ingeniería de software]] · [[Práctica profesional]] · [[Ingeniería de sistemas]] · [[Historia de la computación]] · [[Ética, sociedad y derecho]] · [[Método científico e investigación empírica]] · [[La ingeniería como disciplina]] · [[Aprender a aprender]] · [[Filosofía e historia de la ciencia]] · [[Lectura, escritura y registro del trabajo]] · [[Química]] · [[Biología]] · [[Ciencias cognitivas]]
 
 **Capa 1:** [[Álgebra lineal]] · [[Cálculo y análisis]] · [[Física para la computación]] · [[Probabilidad y estadística]] · [[Teoría de la computación]] · [[Algoritmos y estructuras de datos]] · [[Arquitectura de computadores]] · [[Construcción de software]] · [[Paradigmas y lenguajes de programación]] · [[Plataformas especializadas]]
 
-**Capa 2:** [[Computación cuántica]] *(esqueleto)* · [[Gráficos y técnicas interactivas]] · [[Robótica]] *(esqueleto)* · [[Análisis numérico]] · [[Control y automatización]] *(esqueleto)* · [[Señales y sistemas]] · [[Circuitos y electrónica]] · [[Ciencia de datos]] *(esqueleto)* · [[Telecomunicaciones y teoría de la información]] *(esqueleto)* · [[Bioinformática y biología computacional]] *(esqueleto)* · [[Inteligencia artificial]] · [[Sistemas embebidos y tiempo real]] · [[Sistemas operativos]] · [[Operaciones, mantenimiento y configuración]] · [[Pruebas y calidad]] · [[Seguridad del software]] · [[Compiladores e implementación de lenguajes]]
+**Capa 2:** [[Computación cuántica]] · [[Gráficos y técnicas interactivas]] · [[Robótica]] · [[Análisis numérico]] · [[Control y automatización]] · [[Señales y sistemas]] · [[Circuitos y electrónica]] · [[Ciencia de datos]] · [[Telecomunicaciones y teoría de la información]] · [[Bioinformática y biología computacional]] · [[Inteligencia artificial]] · [[Sistemas embebidos y tiempo real]] · [[Sistemas operativos]] · [[Operaciones, mantenimiento y configuración]] · [[Pruebas y calidad]] · [[Seguridad del software]] · [[Compiladores e implementación de lenguajes]]
 
-**Capa 3:** [[Computación científica]] *(esqueleto)* · [[Computación paralela y distribuida]]
+**Capa 3:** [[Computación científica]] · [[Computación paralela y distribuida]]
 
 - [[Fundamentos formales|Fundamentos formales]]
   - [[Matemáticas elementales|Matemáticas elementales]]
@@ -91,8 +91,11 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[EMB-01 - Microcontroladores y periféricos|EMB-01  Microcontroladores y periféricos]] — 4 temas
     - [[EMB-02 - Sistemas operativos de tiempo real|EMB-02  Sistemas operativos de tiempo real]] — 3 temas
   - [[Telecomunicaciones y teoría de la información|Telecomunicaciones y teoría de la información]]
+    - [[TEL-01 - Información media de una fuente|TEL-01  Información media de una fuente]] — 3 temas
   - [[Control y automatización|Control y automatización]]
+    - [[CTL-01 - Estabilidad de una corrección proporcional|CTL-01  Estabilidad de una corrección proporcional]] — 3 temas
   - [[Robótica|Robótica]]
+    - [[ROB-01 - Odometría de un robot diferencial|ROB-01  Odometría de un robot diferencial]] — 3 temas
 - [[Ciencias de la computación|Ciencias de la computación]]
   - [[Fundamentos de programación|Fundamentos de programación]]
     - [[SDF-Fundamentals - Conceptos y prácticas fundamentales de programación|SDF-Fundamentals  Conceptos y prácticas fundamentales de programación]] — 12 temas
@@ -238,9 +241,13 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SPD-Game - Plataformas de videojuegos|SPD-Game  Plataformas de videojuegos]] — 5 temas
     - [[SPD-Interactive - Plataformas de computación interactiva|SPD-Interactive  Plataformas de computación interactiva]] — 3 temas
   - [[Computación científica|Computación científica]]
+    - [[SCI-01 - Diferencias finitas y error de redondeo|SCI-01  Diferencias finitas y error de redondeo]] — 3 temas
   - [[Computación cuántica|Computación cuántica]]
+    - [[QUB-01 - Amplitud y medición de un cúbit|QUB-01  Amplitud y medición de un cúbit]] — 3 temas
   - [[Ciencia de datos|Ciencia de datos]]
+    - [[DAT-01 - Evaluación temporal sin fuga de información|DAT-01  Evaluación temporal sin fuga de información]] — 3 temas
   - [[Bioinformática y biología computacional|Bioinformática y biología computacional]]
+    - [[BIOINF-01 - Interpretación de una matriz de datos agregados|BIOINF-01  Interpretación de una matriz de datos agregados]] — 3 temas
 - [[Ingeniería de software|Ingeniería de software]]
   - [[Requisitos|Requisitos]]
     - [[SWE 1.1 - Fundamentos de requisitos|SWE 1.1  Fundamentos de requisitos]] — 11 temas
@@ -338,6 +345,7 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 14.2 - Dinámica de grupos y psicología|SWE 14.2  Dinámica de grupos y psicología]] — 6 temas
     - [[SWE 14.3 - Habilidades de comunicación|SWE 14.3  Habilidades de comunicación]] — 4 temas
   - [[Ingeniería de sistemas|Ingeniería de sistemas]]
+    - [[ISYS-01 - Presupuestos de latencia y verificación|ISYS-01  Presupuestos de latencia y verificación]] — 3 temas
 - [[Ciencia, sociedad e historia de la computación|Ciencia, sociedad e historia de la computación]]
   - [[Historia de la computación|Historia de la computación]]
     - [[SEP-History - Historia de la computación (CS2023)|SEP-History  Historia de la computación (CS2023)]] — 8 temas
@@ -367,6 +375,7 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 18.6 - Modelado, simulación y prototipado|SWE 18.6  Modelado, simulación y prototipado]] — 3 temas
     - [[SWE 18.8 - Normas|SWE 18.8  Normas]] — 2 temas
   - [[Filosofía e historia de la ciencia|Filosofía e historia de la ciencia]]
+    - [[FIL-01 - Predicciones rivales y evidencia|FIL-01  Predicciones rivales y evidencia]] — 3 temas
   - [[Aprender a aprender|Aprender a aprender]]
     - [[APR-01 - Recuperación y práctica distribuida|APR-01  Recuperación y práctica distribuida]] — 3 temas
     - [[APR-02 - Comprensión profunda|APR-02  Comprensión profunda]] — 3 temas
@@ -379,5 +388,8 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[LEC-03 - Cuaderno de investigación, errores y diagramas propios|LEC-03  Cuaderno de investigación, errores y diagramas propios]] — 4 temas
 - [[Ciencias naturales y cognitivas|Ciencias naturales y cognitivas]]
   - [[Química|Química]]
+    - [[QUI-01 - Energía de un fotón y espectros|QUI-01  Energía de un fotón y espectros]] — 3 temas
   - [[Biología|Biología]]
+    - [[BIO-01 - Escala y geometría de los organismos|BIO-01  Escala y geometría de los organismos]] — 3 temas
   - [[Ciencias cognitivas|Ciencias cognitivas]]
+    - [[COG-01 - Recuerdo diferido y calibración de confianza|COG-01  Recuerdo diferido y calibración de confianza]] — 3 temas

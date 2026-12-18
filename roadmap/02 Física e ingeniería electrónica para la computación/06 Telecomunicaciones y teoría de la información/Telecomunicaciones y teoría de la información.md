@@ -12,7 +12,7 @@ requiere:
 recomienda:
 - senales-y-sistemas
 completa_con: []
-cobertura: esqueleto
+cobertura: basica
 correspondencias:
 - arXiv cs.IT
 - arXiv eess.SP
@@ -24,7 +24,7 @@ estado: sin-empezar
 
 %% gen:inicio %%
 > [!info] Ficha
-> **Rama:** [[Física e ingeniería electrónica para la computación]] · **Procedencia:** `decision` · **Cobertura:** `esqueleto` — solo correspondencias, preguntas y líneas de investigación; pendiente de desarrollo
+> **Rama:** [[Física e ingeniería electrónica para la computación]] · **Procedencia:** `decision` · **Cobertura:** `basica` · unidad introductoria de diseño propio
 
 ## Correspondencias
 
@@ -47,7 +47,7 @@ estado: sin-empezar
 
 ## Unidades
 
-*Área en **esqueleto**: todavía no tiene unidades investigadas. Las correspondencias, la línea de investigación y las fuentes de abajo son el punto de partida para desarrollarla.*
+- [[TEL-01 - Información media de una fuente]]
 
 ## Preguntas para empezar a investigar
 

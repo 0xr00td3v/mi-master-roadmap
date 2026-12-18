@@ -16,7 +16,7 @@ correspondencias:
 > [!info] Ficha
 > **Campo OCDE (FORD):** 1.4 Chemical sciences, 1.6 Biological sciences, 5.1 Psychology (etiquetas FORD de 2.º nivel no verificadas en la fuente primaria) · **Procedencia:** `sintesis`
 
-Ciencias que la computación usa, modela o estudia; incluye la ciencia cognitiva, que fundamenta cómo aprendemos. Cobertura en esqueleto.
+Ciencias que la computación usa, modela o estudia; incluye la ciencia cognitiva, que fundamenta cómo aprendemos. Cada área tiene una unidad introductoria.
 
 ## Correspondencias
 
@@ -24,9 +24,9 @@ FORD 1.4, FORD 1.6, FORD 5.1
 
 ## Áreas
 
-- [[Química]] · cobertura `esqueleto`
-- [[Biología]] · cobertura `esqueleto`
-- [[Ciencias cognitivas]] · cobertura `esqueleto`
+- [[Química]] · cobertura `basica`
+- [[Biología]] · cobertura `basica`
+- [[Ciencias cognitivas]] · cobertura `basica`
 
 ## Mapa
 

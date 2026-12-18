@@ -31,9 +31,9 @@ FORD 1.3 2.2, CE2016 CE-CAE CE-DIG CE-SGP CE-ESY, PhySH, ETH año básico, MIT 6
 - [[Diseño digital]] · cobertura `profunda`
 - [[Señales y sistemas]] · cobertura `basica`
 - [[Sistemas embebidos y tiempo real]] · cobertura `profunda`
-- [[Telecomunicaciones y teoría de la información]] · cobertura `esqueleto`
-- [[Control y automatización]] · cobertura `esqueleto`
-- [[Robótica]] · cobertura `esqueleto`
+- [[Telecomunicaciones y teoría de la información]] · cobertura `basica`
+- [[Control y automatización]] · cobertura `basica`
+- [[Robótica]] · cobertura `basica`
 
 ## Mapa
 

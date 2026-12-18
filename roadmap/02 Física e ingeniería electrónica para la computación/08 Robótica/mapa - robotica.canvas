@@ -17,7 +17,25 @@
    "y": 72,
    "width": 160,
    "height": 50
+  },
+  {
+   "id": "b41f514d2fef6c6f",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/ROB-01 - Odometría de un robot diferencial.md",
+   "x": 249,
+   "y": 72,
+   "width": 537,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "91a76b10c8c3cb5a",
+   "fromNode": "e60992007eb92b94",
+   "fromSide": "right",
+   "toNode": "b41f514d2fef6c6f",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

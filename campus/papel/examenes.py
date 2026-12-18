@@ -47,12 +47,12 @@ def index():
     write(f"{len(units)} unidades. Usa la misma página y el mismo número en ambos cuadernos.",720)
     write("Haz una predicción, justifícala y prueba una variante antes de corregir.",701)
     for i,(label,a,b) in enumerate(areas):
-        y = 669 - i*14.1
+        y = 672 - i*11.3
         start, end = a//SLOTS+2,b//SLOTS+2
-        write(f"{a+1:03}–{b+1:03}",y,size=8)
-        write(label,y,LEFT+68,size=9)
+        write(f"{a+1:03}" if a == b else f"{a+1:03}–{b+1:03}",y,size=8)
+        write(label,y,LEFT+68,size=8.5)
         write(str(start) if start==end else f"{start}–{end}", y, RIGHT-40, font="Bold",size=8)
-        c.linkRect("", f"p{start}", (LEFT,y-3,RIGHT,y+10),relative=0,thickness=0)
+        c.linkRect("", f"p{start}", (LEFT,y-2,RIGHT,y+9),relative=0,thickness=0)
     c.showPage()
 
 
@@ -94,7 +94,7 @@ if __name__=="__main__":
             units.extend(n["hijos"])
             areas.append((n["titulo"],start,len(units)-1))
     pages=1+ceil(len(units)/SLOTS)
-    if len(areas)>44:
+    if len(areas)>55:
         raise SystemExit("Amplía el índice antes de añadir más áreas")
     for side,title in enumerate(("Preguntas","Contrastes")):
         c=Canvas(str(HERE/(title+".pdf")),pagesize=A4,invariant=1)

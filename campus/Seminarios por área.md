@@ -157,6 +157,36 @@ En tiempo real importa terminar dentro del plazo.
 - [[EMB-01 - Microcontroladores y periféricos]]
 - [[EMB-02 - Sistemas operativos de tiempo real]]
 
+## Telecomunicaciones y teoría de la información
+
+[[Telecomunicaciones y teoría de la información]] · [Bit](https://es.wikipedia.org/wiki/Special:Search?search=Bit) · [[03 · Bytes y representación]]
+
+Un símbolo menos probable aporta más sorpresa cuando aparece.
+
+[[Observatorio arXiv]] · [cs.IT](https://arxiv.org/list/cs.IT/recent) · [channel capacity](https://arxiv.org/search/?query=channel+capacity&searchtype=all)
+
+- [[TEL-01 - Información media de una fuente]]
+
+## Control y automatización
+
+[[Control y automatización]] · [Estado](https://es.wikipedia.org/wiki/Special:Search?search=Estado) · [[14 · Física y simulación]]
+
+Corregir todo el error en un paso exige conocer el modelo.
+
+[[Observatorio arXiv]] · [eess.SY](https://arxiv.org/list/eess.SY/recent) · [feedback stability](https://arxiv.org/search/?query=feedback+stability&searchtype=all)
+
+- [[CTL-01 - Estabilidad de una corrección proporcional]]
+
+## Robótica
+
+[[Robótica]] · [Coordenadas homogéneas](https://es.wikipedia.org/wiki/Special:Search?search=Coordenadas%20homog%C3%A9neas) · [[14 · Física y simulación]]
+
+Los desplazamientos dependen del marco en que se expresan.
+
+[[Observatorio arXiv]] · [cs.RO](https://arxiv.org/list/cs.RO/recent) · [robot localization](https://arxiv.org/search/?query=robot+localization&searchtype=all)
+
+- [[ROB-01 - Odometría de un robot diferencial]]
+
 ## Fundamentos de programación
 
 [[Fundamentos de programación]] · [Estado](https://es.wikipedia.org/wiki/Special:Search?search=Estado) · [[01 · Terminal y primer programa]]
@@ -428,6 +458,46 @@ La frecuencia de presentación limita el tiempo por fotograma.
 - [[SPD-Game - Plataformas de videojuegos]]
 - [[SPD-Interactive - Plataformas de computación interactiva]]
 
+## Computación científica
+
+[[Computación científica]] · [Cancelación](https://es.wikipedia.org/wiki/Special:Search?search=Cancelaci%C3%B3n) · [[14 · Física y simulación]]
+
+La precisión de máquina impone un límite útil al refinamiento.
+
+[[Observatorio arXiv]] · [cs.CE](https://arxiv.org/list/cs.CE/recent) · [scientific computing](https://arxiv.org/search/?query=scientific+computing&searchtype=all)
+
+- [[SCI-01 - Diferencias finitas y error de redondeo]]
+
+## Computación cuántica
+
+[[Computación cuántica]] · [Transformación lineal](https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal) · [[13 · Prueba matemática]]
+
+La fase relativa cambia cómo se combinan las amplitudes.
+
+[[Observatorio arXiv]] · [quant-ph](https://arxiv.org/list/quant-ph/recent) · [quantum circuits](https://arxiv.org/search/?query=quantum+circuits&searchtype=all)
+
+- [[QUB-01 - Amplitud y medición de un cúbit]]
+
+## Ciencia de datos
+
+[[Ciencia de datos]] · [Generalización](https://es.wikipedia.org/wiki/Special:Search?search=Generalizaci%C3%B3n) · [[15 · Aprendizaje automático]]
+
+Un buen marcador exige respetar el orden temporal.
+
+[[Observatorio arXiv]] · [stat.ML](https://arxiv.org/list/stat.ML/recent) · [model selection](https://arxiv.org/search/?query=model+selection&searchtype=all)
+
+- [[DAT-01 - Evaluación temporal sin fuga de información]]
+
+## Bioinformática y biología computacional
+
+[[Bioinformática y biología computacional]] · [Proporciones](https://es.wikipedia.org/wiki/Special:Search?search=Proporciones) · [[13 · Prueba matemática]]
+
+Los porcentajes dependen de la cobertura del archivo.
+
+[[Observatorio arXiv]] · [q-bio.QM](https://arxiv.org/list/q-bio.QM/recent) · [statistical visualization](https://arxiv.org/search/?query=statistical+visualization&searchtype=all)
+
+- [[BIOINF-01 - Interpretación de una matriz de datos agregados]]
+
 ## Requisitos
 
 [[Requisitos]] · [Criterio de aceptación](https://es.wikipedia.org/wiki/Special:Search?search=Criterio%20de%20aceptaci%C3%B3n) · [[12 · Primera contribución a Linux]]
@@ -595,6 +665,16 @@ Un segundo lector busca supuestos y evidencia ausente.
 - [[SWE 14.2 - Dinámica de grupos y psicología]]
 - [[SWE 14.3 - Habilidades de comunicación]]
 
+## Ingeniería de sistemas
+
+[[Ingeniería de sistemas]] · [Latencia](https://es.wikipedia.org/wiki/Special:Search?search=Latencia) · [[08 · Procesos y shell]]
+
+El alcance de una medición depende de sus dos marcas de tiempo.
+
+[[Observatorio arXiv]] · [eess.SY](https://arxiv.org/list/eess.SY/recent) · [systems modeling](https://arxiv.org/search/?query=systems+modeling&searchtype=all)
+
+- [[ISYS-01 - Presupuestos de latencia y verificación]]
+
 ## Historia de la computación
 
 [[Historia de la computación]] · [Fuente primaria](https://es.wikipedia.org/wiki/Special:Search?search=Fuente%20primaria) · [[11 · Laboratorio xv6]]
@@ -667,6 +747,16 @@ Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
 - [[APR-04 - Metacognición y práctica deliberada]]
 - [[APR-05 - Aprender con IA sin delegar el razonamiento]]
 
+## Filosofía e historia de la ciencia
+
+[[Filosofía e historia de la ciencia]] · [Control experimental](https://es.wikipedia.org/wiki/Special:Search?search=Control%20experimental) · [[13 · Prueba matemática]]
+
+Para distinguir hipótesis necesitas una predicción que no compartan.
+
+[[Observatorio arXiv]] · [physics.hist-ph](https://arxiv.org/list/physics.hist-ph/recent) · [history of physics](https://arxiv.org/search/?query=history+of+physics&searchtype=all)
+
+- [[FIL-01 - Predicciones rivales y evidencia]]
+
 ## Lectura, escritura y registro del trabajo
 
 [[Lectura, escritura y registro del trabajo]] · [Trazabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Trazabilidad) · [[12 · Primera contribución a Linux]]
@@ -678,3 +768,33 @@ Una afirmación verificable conserva la ruta de vuelta a su evidencia.
 - [[LEC-01 - Leer artículos y documentación técnica]]
 - [[LEC-02 - Escribir para pensar y para comunicar]]
 - [[LEC-03 - Cuaderno de investigación, errores y diagramas propios]]
+
+## Química
+
+[[Química]] · [Energía](https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa) · [[14 · Física y simulación]]
+
+La frecuencia de la radiación determina la energía de cada fotón.
+
+[[Observatorio arXiv]] · [physics.chem-ph](https://arxiv.org/list/physics.chem-ph/recent) · [molecular spectra](https://arxiv.org/search/?query=molecular+spectra&searchtype=all)
+
+- [[QUI-01 - Energía de un fotón y espectros]]
+
+## Biología
+
+[[Biología]] · [Proporciones](https://es.wikipedia.org/wiki/Special:Search?search=Proporciones) · [[13 · Prueba matemática]]
+
+La comparación de tamaños requiere indicar qué forma se conserva.
+
+[[Observatorio arXiv]] · [q-bio.PE](https://arxiv.org/list/q-bio.PE/recent) · [population dynamics](https://arxiv.org/search/?query=population+dynamics&searchtype=all)
+
+- [[BIO-01 - Escala y geometría de los organismos]]
+
+## Ciencias cognitivas
+
+[[Ciencias cognitivas]] · [Recuperación activa](https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa) · [[13 · Prueba matemática]]
+
+La familiaridad de una página puede facilitar el reconocimiento sin garantizar el recuerdo.
+
+[[Observatorio arXiv]] · [q-bio.NC](https://arxiv.org/list/q-bio.NC/recent) · [perception models](https://arxiv.org/search/?query=perception+models&searchtype=all)
+
+- [[COG-01 - Recuerdo diferido y calibración de confianza]]

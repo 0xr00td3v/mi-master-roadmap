@@ -79,10 +79,13 @@ Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta direct
 - [[EMB-02 - Sistemas operativos de tiempo real]]
 
 ### [[Telecomunicaciones y teoría de la información]]
+- [[TEL-01 - Información media de una fuente]]
 
 ### [[Control y automatización]]
+- [[CTL-01 - Estabilidad de una corrección proporcional]]
 
 ### [[Robótica]]
+- [[ROB-01 - Odometría de un robot diferencial]]
 
 ## Ciencias de la computación
 
@@ -246,12 +249,16 @@ Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta direct
 - [[SPD-Interactive - Plataformas de computación interactiva]]
 
 ### [[Computación científica]]
+- [[SCI-01 - Diferencias finitas y error de redondeo]]
 
 ### [[Computación cuántica]]
+- [[QUB-01 - Amplitud y medición de un cúbit]]
 
 ### [[Ciencia de datos]]
+- [[DAT-01 - Evaluación temporal sin fuga de información]]
 
 ### [[Bioinformática y biología computacional]]
+- [[BIOINF-01 - Interpretación de una matriz de datos agregados]]
 
 ## Ingeniería de software
 
@@ -360,6 +367,7 @@ Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta direct
 - [[SWE 14.3 - Habilidades de comunicación]]
 
 ### [[Ingeniería de sistemas]]
+- [[ISYS-01 - Presupuestos de latencia y verificación]]
 
 ## Ciencia, sociedad e historia de la computación
 
@@ -396,6 +404,7 @@ Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta direct
 - [[SWE 18.8 - Normas]]
 
 ### [[Filosofía e historia de la ciencia]]
+- [[FIL-01 - Predicciones rivales y evidencia]]
 
 ### [[Aprender a aprender]]
 - [[APR-01 - Recuperación y práctica distribuida]]
@@ -412,7 +421,10 @@ Busca una palabra con Ctrl+F. Abre el área para ver dependencias o salta direct
 ## Ciencias naturales y cognitivas
 
 ### [[Química]]
+- [[QUI-01 - Energía de un fotón y espectros]]
 
 ### [[Biología]]
+- [[BIO-01 - Escala y geometría de los organismos]]
 
 ### [[Ciencias cognitivas]]
+- [[COG-01 - Recuerdo diferido y calibración de confianza]]

@@ -92,7 +92,10 @@ class Campus(unittest.TestCase):
     def test_materiales(self):
         nodes,_ = roadmap.scan(estudio.ROOT)
         units = [n for n in nodes.values() if n["tipo"]=="unidad"]
-        self.assertGreaterEqual(len(units),290)
+        self.assertGreaterEqual(len(units),302)
+        for area in nodes.values():
+            if area["tipo"] == "area":
+                self.assertTrue(area["hijos"], area["id"])
         for unit in units:
             self.assertTrue(unit["temas"])
             s=unit["path"].read_text(encoding="utf8")

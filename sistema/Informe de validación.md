@@ -5,7 +5,7 @@ tipo: informe
 # Informe de validación
 
 %% gen:inicio %%
-*Sección generada por `sistema/motor/validar.py` el 2026-12-18 00:33.*
+*Sección generada por `sistema/motor/validar.py` el 2026-12-18 00:37.*
 
 **Resultado:** SIN ERRORES · 0 avisos
 
@@ -15,14 +15,14 @@ tipo: informe
 |---|---|
 | ramas | 7 |
 | areas | 55 |
-| unidades | 290 |
-| temas | 1836 |
-| unidades por procedencia | {'sintesis': 33, 'fuente': 255, 'decision': 2} |
-| areas por cobertura | {'profunda': 40, 'basica': 3, 'esqueleto': 12} |
+| unidades | 302 |
+| temas | 1872 |
+| unidades por procedencia | {'sintesis': 33, 'fuente': 255, 'decision': 14} |
+| areas por cobertura | {'profunda': 40, 'basica': 15} |
 | rutas | 34 |
 | fuentes | 149 |
 | fuentes por acceso | {'restringido': 80, 'abierto': 69} |
-| enlaces comprobados | 9432 |
+| enlaces comprobados | 9672 |
 | mapas | 198 |
 | prerrequisitos entre areas | 105 |
 %% gen:fin %%

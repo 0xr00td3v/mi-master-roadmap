@@ -14,9 +14,9 @@ rutas/  (pedagógica: por dónde empezar, en qué orden, cómo comprobar el domi
                          │
 roadmap/ (base científica: clasificación sin orden pedagógico)
 Ramas (7, alineadas con los campos FORD de la OCDE)
- └─ Áreas (55, con cobertura profunda / básica / esqueleto)
-     └─ Unidades (290, de CS2023, SWEBOK v4, CE2016, OpenStax o propias marcadas)
-         └─ Temas (≈1.800 hojas dentro de cada unidad, enlazables con #^tNN)
+ └─ Áreas (55, con cobertura profunda / básica)
+     └─ Unidades (302, de CS2023, SWEBOK v4, CE2016, OpenStax o propias marcadas)
+         └─ Temas (1.872 en total, repartidos entre las unidades, enlazables con #^tNN)
 + prerrequisitos entre áreas: requiere · recomienda · completa_con   + ver también (asociativa)   + lecturas por capítulo   + biblioteca
 ```
 - **Representación canónica:** las carpetas (jerarquía) y el frontmatter de cada nota. No hay base de datos: el motor lee el vault.

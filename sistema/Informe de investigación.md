@@ -108,6 +108,8 @@ Se usan como inspiración para las plantillas, no como métodos de eficacia prob
   extraído es de la v4.0.
 
 ### Vacíos tras la ronda 3
+
+Nota posterior. Las 12 áreas enumeradas abajo ya tienen una primera unidad de diseño propio. Se conserva el diagnóstico histórico de esta ronda.
 - Especializaciones y roadmaps profesionales: solo esqueleto; falta el contraste detallado con roadmap.sh.
 - Áreas en esqueleto (12): telecomunicaciones, control, robótica, computación científica y cuántica, ciencia de datos, bioinformática,
   ingeniería de sistemas, filosofía de la ciencia, química, biología y ciencias cognitivas.

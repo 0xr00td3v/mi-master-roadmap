@@ -23,7 +23,7 @@ La tabla propone puertas de entrada a las ocho familias. Consulta la taxonomía 
 
 ## Búsqueda desde la terminal
 
-Desde la raíz ejecuta la primera orden para ver las 55 áreas del atlas con una categoría sugerida y una frase en inglés por área. Puedes cambiar estas asociaciones en campus/investigacion/temas.tsv y regenerar los talleres. Las áreas aún sin unidades se pueden explorar por este índice.
+Desde la raíz ejecuta la primera orden para ver las 55 áreas del atlas con una categoría sugerida y una frase en inglés por área. Puedes cambiar estas asociaciones en campus/investigacion/temas.tsv y regenerar los talleres. Todas las áreas cuentan al menos con una práctica inicial.
 
 ```bash
 python3 estudio.py arxiv temas

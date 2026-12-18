@@ -17,7 +17,25 @@
    "y": 72,
    "width": 318,
    "height": 50
+  },
+  {
+   "id": "bd1bc9df77c51d01",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/17 Computación científica/SCI-01 - Diferencias finitas y error de redondeo.md",
+   "x": 451,
+   "y": 72,
+   "width": 613,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "7524e9021996c32e",
+   "fromNode": "57be51dbaa068648",
+   "fromSide": "right",
+   "toNode": "bd1bc9df77c51d01",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

@@ -17,7 +17,25 @@
    "y": 72,
    "width": 291,
    "height": 50
+  },
+  {
+   "id": "88f6457af3d21af3",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/18 Computación cuántica/QUB-01 - Amplitud y medición de un cúbit.md",
+   "x": 422,
+   "y": 72,
+   "width": 512,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "6065fa3e13d36827",
+   "fromNode": "c0750d2c4fe87be2",
+   "fromSide": "right",
+   "toNode": "88f6457af3d21af3",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

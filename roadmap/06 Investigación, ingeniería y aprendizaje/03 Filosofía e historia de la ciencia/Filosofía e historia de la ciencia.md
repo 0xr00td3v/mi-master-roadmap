@@ -8,7 +8,7 @@ prerrequisitos: []
 requiere: []
 recomienda: []
 completa_con: []
-cobertura: esqueleto
+cobertura: basica
 correspondencias:
 - arXiv physics.hist-ph
 - arXiv math.HO
@@ -19,7 +19,7 @@ estado: sin-empezar
 
 %% gen:inicio %%
 > [!info] Ficha
-> **Rama:** [[Investigación, ingeniería y aprendizaje]] · **Procedencia:** `decision` · **Cobertura:** `esqueleto` — solo correspondencias, preguntas y líneas de investigación; pendiente de desarrollo
+> **Rama:** [[Investigación, ingeniería y aprendizaje]] · **Procedencia:** `decision` · **Cobertura:** `basica` · unidad introductoria de diseño propio
 
 ## Correspondencias
 
@@ -32,7 +32,7 @@ estado: sin-empezar
 
 ## Unidades
 
-*Área en **esqueleto**: todavía no tiene unidades investigadas. Las correspondencias, la línea de investigación y las fuentes de abajo son el punto de partida para desarrollarla.*
+- [[FIL-01 - Predicciones rivales y evidencia]]
 
 ## Preguntas para empezar a investigar
 

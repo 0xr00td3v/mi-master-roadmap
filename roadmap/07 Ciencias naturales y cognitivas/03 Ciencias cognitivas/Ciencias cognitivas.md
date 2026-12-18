@@ -10,7 +10,7 @@ requiere: []
 recomienda:
 - aprender-a-aprender
 completa_con: []
-cobertura: esqueleto
+cobertura: basica
 correspondencias:
 - arXiv q-bio.NC
 - arXiv cs.NE
@@ -22,7 +22,7 @@ estado: sin-empezar
 
 %% gen:inicio %%
 > [!info] Ficha
-> **Rama:** [[Ciencias naturales y cognitivas]] · **Procedencia:** `decision` · **Cobertura:** `esqueleto` — solo correspondencias, preguntas y líneas de investigación; pendiente de desarrollo
+> **Rama:** [[Ciencias naturales y cognitivas]] · **Procedencia:** `decision` · **Cobertura:** `basica` · unidad introductoria de diseño propio
 
 ## Correspondencias
 
@@ -44,7 +44,7 @@ estado: sin-empezar
 
 ## Unidades
 
-*Área en **esqueleto**: todavía no tiene unidades investigadas. Las correspondencias, la línea de investigación y las fuentes de abajo son el punto de partida para desarrollarla.*
+- [[COG-01 - Recuerdo diferido y calibración de confianza]]
 
 ## Preguntas para empezar a investigar
 

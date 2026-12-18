@@ -34,7 +34,7 @@ SWEBOK 1-15, CS2023 SE, CCS2012 Software and its engineering, OSSU core applicat
 - [[Economía de la ingeniería de software]] · cobertura `profunda`
 - [[Seguridad del software]] · cobertura `profunda`
 - [[Práctica profesional]] · cobertura `profunda`
-- [[Ingeniería de sistemas]] · cobertura `esqueleto`
+- [[Ingeniería de sistemas]] · cobertura `basica`
 
 ## Mapa
 

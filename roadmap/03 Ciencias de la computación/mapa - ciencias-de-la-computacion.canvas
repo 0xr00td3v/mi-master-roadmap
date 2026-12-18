@@ -14,7 +14,7 @@
    "type": "file",
    "file": "roadmap/03 Ciencias de la computación/Ciencias de la computación.md",
    "x": 38,
-   "y": 4345,
+   "y": 4411,
    "width": 372,
    "height": 50
   },
@@ -1310,8 +1310,17 @@
    "type": "file",
    "file": "roadmap/03 Ciencias de la computación/17 Computación científica/Computación científica.md",
    "x": 508,
-   "y": 8322,
+   "y": 8454,
    "width": 298,
+   "height": 50
+  },
+  {
+   "id": "bd1bc9df77c51d01",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/17 Computación científica/SCI-01 - Diferencias finitas y error de redondeo.md",
+   "x": 1169,
+   "y": 8454,
+   "width": 528,
    "height": 50
   },
   {
@@ -1319,8 +1328,17 @@
    "type": "file",
    "file": "roadmap/03 Ciencias de la computación/18 Computación cuántica/Computación cuántica.md",
    "x": 508,
-   "y": 8388,
+   "y": 8520,
    "width": 273,
+   "height": 50
+  },
+  {
+   "id": "88f6457af3d21af3",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/18 Computación cuántica/QUB-01 - Amplitud y medición de un cúbit.md",
+   "x": 1169,
+   "y": 8520,
+   "width": 442,
    "height": 50
   },
   {
@@ -1328,8 +1346,17 @@
    "type": "file",
    "file": "roadmap/03 Ciencias de la computación/19 Ciencia de datos/Ciencia de datos.md",
    "x": 508,
-   "y": 8454,
+   "y": 8586,
    "width": 222,
+   "height": 50
+  },
+  {
+   "id": "9d95a7313eebc000",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/19 Ciencia de datos/DAT-01 - Evaluación temporal sin fuga de información.md",
+   "x": 1169,
+   "y": 8586,
+   "width": 571,
    "height": 50
   },
   {
@@ -1337,8 +1364,17 @@
    "type": "file",
    "file": "roadmap/03 Ciencias de la computación/20 Bioinformática y biología computacional/Bioinformática y biología computacional.md",
    "x": 508,
-   "y": 8520,
+   "y": 8652,
    "width": 512,
+   "height": 50
+  },
+  {
+   "id": "bfa974d1d1e5b944",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/20 Bioinformática y biología computacional/BIOINF-01 - Interpretación de una matriz de datos agregados.md",
+   "x": 1169,
+   "y": 8652,
+   "width": 647,
    "height": 50
   }
  ],
@@ -2516,6 +2552,38 @@
    "fromNode": "894c096690451f91",
    "fromSide": "right",
    "toNode": "61463401f69668e0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7524e9021996c32e",
+   "fromNode": "57be51dbaa068648",
+   "fromSide": "right",
+   "toNode": "bd1bc9df77c51d01",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6065fa3e13d36827",
+   "fromNode": "c0750d2c4fe87be2",
+   "fromSide": "right",
+   "toNode": "88f6457af3d21af3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9d49212891511f54",
+   "fromNode": "aa8574cd0dc758b7",
+   "fromSide": "right",
+   "toNode": "9d95a7313eebc000",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ec61d7ccd2e5c887",
+   "fromNode": "fc4499a93cd736ad",
+   "fromSide": "right",
+   "toNode": "bfa974d1d1e5b944",
    "toSide": "left",
    "toEnd": "none"
   }

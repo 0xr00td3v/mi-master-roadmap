@@ -26,7 +26,7 @@ SWEBOK 18, CS2023 SEP-Communication, OSSU final project
 
 - [[Método científico e investigación empírica]] · cobertura `profunda`
 - [[La ingeniería como disciplina]] · cobertura `profunda`
-- [[Filosofía e historia de la ciencia]] · cobertura `esqueleto`
+- [[Filosofía e historia de la ciencia]] · cobertura `basica`
 - [[Aprender a aprender]] · cobertura `profunda`
 - [[Lectura, escritura y registro del trabajo]] · cobertura `basica`
 

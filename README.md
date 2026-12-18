@@ -4,7 +4,7 @@
 
 [Observatorio arXiv](campus/investigacion/Observatorio%20arXiv.md) · [De un PDF a una ecuación en Python](campus/investigacion/Del%20PDF%20a%20la%20ecuaci%C3%B3n.md) · [Hojas para artículos](campus/papel/Articulos.pdf)
 
-[Práctica por unidad](campus/Pr%C3%A1ctica%20por%20unidad.md) · [290 preguntas en PDF](campus/papel/Preguntas.pdf) · [Respuestas en PDF](campus/papel/Contrastes.pdf)
+[Práctica por unidad](campus/Pr%C3%A1ctica%20por%20unidad.md) · [302 preguntas en PDF](campus/papel/Preguntas.pdf) · [Respuestas en PDF](campus/papel/Contrastes.pdf)
 
 Abre esta carpeta como bóveda de Obsidian para seguir los enlaces internos. El PDF se puede imprimir directamente. Usa Python 3.10+ para el aula. Poppler permite buscar en PDF y ReportLab solo se necesita si regeneras las plantillas. El ejemplo de proyecto independiente requiere Git, make, un shell POSIX y cc.
 
