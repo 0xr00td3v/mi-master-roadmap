@@ -5,7 +5,7 @@ tipo: informe
 # Limitaciones conocidas y propuestas de mejora
 
 ## Limitaciones de la v1
-1. **Alcance.** Desarrollo profundo en matemáticas (incluida la base elemental), ciencias de la computación e ingeniería de software; básico en física, electrónica, historia y aprendizaje; **esqueleto** en 12 áreas (telecomunicaciones, control, robótica, computación científica y cuántica, ciencia de datos, bioinformática, ingeniería de sistemas, filosofía de la ciencia, química, biología, ciencias cognitivas). Ciencias de la Tierra, medicina, agricultura y otras ingenierías quedan fuera.
+1. **Alcance.** Desarrollo profundo en matemáticas (incluida la base elemental), ciencias de la computación e ingeniería de software; básico en física, electrónica, historia y aprendizaje; una unidad introductoria propia en otras 12 áreas (telecomunicaciones, control, robótica, computación científica y cuántica, ciencia de datos, bioinformática, ingeniería de sistemas, filosofía de la ciencia, química, biología, ciencias cognitivas). Ciencias de la Tierra, medicina, agricultura y otras ingenierías quedan fuera.
 2. **Temas en inglés.** Los temas y objetivos de CS2023 y SWEBOK son literales, en el idioma original; solo los títulos de áreas y unidades están traducidos.
 3. **Unidades propias.** Las de física, electrónica, señales, embebidos, cálculo, análisis numérico, historia y aprendizaje son síntesis propia, porque CE2016 publica solo 3 de sus 135 unidades. Están marcadas con procedencia `sintesis` o `decision` en [[Trazabilidad]].
 4. **Copyright (ver `docs/legal.md` del repositorio).** Los temas y objetivos literales de CS2023 (© ACM, IEEE, AAAI) y las secciones de SWEBOK v4 (© IEEE) están en el vault y en git para estudio personal, con atribución. **No publiques el vault ni el repositorio** sin revisar ese punto. El HTML completo de CS2023 se guarda fuera de git.
@@ -34,8 +34,7 @@ tipo: informe
     las rutas encontró y corrigió tres problemas (fuentes irrelevantes por defecto, secciones descartadas, texto de procedencia incorrecto).
 17. **Lecturas por capítulo.** Solo para libros con índice descargable (33 nodos). La correspondencia capítulo → nodo es decisión propia a
     partir de los títulos; no se han leído los capítulos.
-18. **Áreas en esqueleto.** 12 áreas y la rama *Ciencias naturales y cognitivas* solo tienen correspondencias (arXiv verificado), preguntas
-    propuestas y líneas de investigación.
+18. **Unidades introductorias.** Las 12 áreas que antes eran esquemas incluyen una primera práctica y lecturas sugeridas pendientes de contraste curricular.
 19. **SWEBOK v4.0a.** Desde el 25-09-2025 hay una revisión menor; el índice del vault es el de la v4.0.
 
 ## Propuestas de mejora continua
@@ -46,7 +45,7 @@ tipo: informe
 5. **Integración con Zotero** mediante `biblioteca/biblioteca.json` (CSL-JSON) y Better BibTeX.
 6. **Calibración de la metodología** con tus propias evidencias de aprendizaje, por ejemplo midiendo si las comprobaciones sin ayuda mejoran con el tiempo.
 7. **Revisión anual de la taxonomía** frente a nuevos marcos (CS2023+, SWEBOK v5) con el mismo método de convergencia.
-7. **Desarrollar las áreas en esqueleto** con unidades de currículos verificados (por ejemplo, currículos de ingeniería eléctrica o de ciencia de
+7. **Ampliar las doce introducciones** con unidades de currículos verificados (por ejemplo, currículos de ingeniería eléctrica o de ciencia de
    datos) y rutas propias.
 8. **Línea temporal histórica** como preguntas («¿qué problema motivó…?») enlazadas a los artículos fundacionales ya verificados.
 9. **Incorporar la investigación de Claude Duet** cuando esté disponible, pasando cada fuente por `herramientas/biblioteca/verificar.py`.

@@ -31,6 +31,46 @@ titulo_original: Set, Relation, Function
 - [[lehman-mcs|Mathematics for Computer Science – Electrical Engineering and Computer Science – MIT OpenCourseWare]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[MSF-Discrete - Matemáticas discretas (CS2023)]] · [[SWE 17.4 - Grafos y árboles]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+En los enteros, ¿tener el mismo resto al dividir por tres es relación de equivalencia?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Sí. La igualdad de restos es reflexiva, simétrica y transitiva. Las clases corresponden a 0, 1 y 2.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Conjuntos, relaciones y funciones](https://es.wikipedia.org/wiki/Special:Search?search=Conjuntos%2C%20relaciones%20y%20funciones) · Set, Relation, Function · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Set Operations» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Conteo
+> El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+>
+> Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
+>
+> **Prueba** · Enumera las cadenas de cuatro bits sin dos unos consecutivos y deduce una recurrencia.
+>
+> **Lectura de contraste** · MIT Mathematics for Computer Science, Counting Rules. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Relation and Function». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

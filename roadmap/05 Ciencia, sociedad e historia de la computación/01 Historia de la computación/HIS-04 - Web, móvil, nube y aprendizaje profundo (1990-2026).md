@@ -41,6 +41,46 @@ estado: sin-empezar
 - [[von-neumann-1945|First draft of a report on the EDVAC]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[HIS-03 - Microprocesadores, computación personal e Internet (1970-1995)]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué cambió entre entrenar un modelo en un servidor y servirlo en un móvil?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El dispositivo impone límites de memoria, energía y latencia. La inferencia local también cambia qué datos necesitan viajar.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-his-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Web, móvil, nube y aprendizaje profundo (1990-2026)](https://es.wikipedia.org/wiki/Special:Search?search=Web%2C%20m%C3%B3vil%2C%20nube%20y%20aprendizaje%20profundo%20%281990-2026%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «The World Wide Web» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Fuente primaria
+> Un documento contemporáneo permite distinguir objetivos originales de interpretaciones posteriores.
+>
+> El artículo de UNIX de 1974 describe decisiones de su época. No documenta por sí solo el Linux actual.
+>
+> **Prueba** · Contrasta una llamada histórica con la documentación actual y fecha ambas fuentes.
+>
+> **Lectura de contraste** · Ritchie y Thompson, The UNIX Time-Sharing System, 1974. **Práctica relacionada** · [[11 · Laboratorio xv6]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Deep learning and large language models». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GL](https://arxiv.org/list/cs.GL/recent) · [history of computing](https://arxiv.org/search/?query=history+of+computing&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

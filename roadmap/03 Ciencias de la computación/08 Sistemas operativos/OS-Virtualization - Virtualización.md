@@ -57,6 +57,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[ritchie-thompson-1974|The UNIX time-sharing system]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[OS-Files - Sistemas de archivos]] · [[OS-Faults - Tolerancia a fallos]]
+
+**Entrada** · [[Arquitectura de computadores]]
+
+### Prueba sin apuntes
+
+¿Qué diferencia de aislamiento hay entre dos máquinas virtuales completas y dos contenedores convencionales?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Las máquinas virtuales pueden ejecutar núcleos invitados distintos. Los contenedores del mismo anfitrión comparten su núcleo.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-virtualization --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Virtualización](https://es.wikipedia.org/wiki/Special:Search?search=Virtualizaci%C3%B3n) · Virtualization · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Using virtualization and isolation to achieve protection and predictable performance.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Paginación
+> La tabla de páginas cambia la base física conservando el desplazamiento.
+>
+> Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
+>
+> **Prueba** · Cambia una sola entrada y demuestra qué direcciones dejan de ser contiguas.
+>
+> **Lectura de contraste** · OSTEP, cap. 18. **Práctica relacionada** · [[09 · Páginas y traducción]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Hypervisors- hardware virtual machine extensions, hosts with kernel support, QEMU KVM». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

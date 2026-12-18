@@ -56,6 +56,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[shannon-1938|A symbolic analysis of relay and switching circuits]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[DIG-02 - Lógica secuencial y máquinas de estados]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué puerta reconoce que dos bits son diferentes? Justifica con sus cuatro salidas.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> XOR da 0,1,1,0 para 00,01,10,11. OR falla en el último caso.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ar-logic --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Lógica digital y sistemas digitales](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20digital%20y%20sistemas%20digitales) · Digital Logic and Digital Systems · [[Def · Álgebra de Boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Combinational vs sequential logic/field programmable gate arrays (FPGAs)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Álgebra de Boole
+> Una función lógica se especifica por su tabla de verdad.
+>
+> XOR da uno en 01 y 10. OR además acepta 11.
+>
+> **Prueba** · Construye XOR con AND, OR y NOT y verifica cuatro casos.
+>
+> **Lectura de contraste** · Nand2Tetris, proyecto 1. **Práctica relacionada** · [[07 · Lógica digital]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Physical constraints». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [logic synthesis](https://arxiv.org/search/?query=logic+synthesis&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

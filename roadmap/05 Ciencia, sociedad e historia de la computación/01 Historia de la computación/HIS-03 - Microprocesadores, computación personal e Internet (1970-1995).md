@@ -43,6 +43,46 @@ estado: sin-empezar
 - [[von-neumann-1945|First draft of a report on the EDVAC]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[HIS-02 - Lenguajes, sistemas operativos y la industria del software (1950-1975)]] · [[HIS-04 - Web, móvil, nube y aprendizaje profundo (1990-2026)]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Por qué distinguir Internet de la Web al construir una cronología?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Internet conecta redes mediante protocolos. La Web es un sistema posterior de documentos y servicios que usa esa infraestructura.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-his-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Microprocesadores, computación personal e Internet (1970-1995)](https://es.wikipedia.org/wiki/Special:Search?search=Microprocesadores%2C%20computaci%C3%B3n%20personal%20e%20Internet%20%281970-1995%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «The microprocessor» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Fuente primaria
+> Un documento contemporáneo permite distinguir objetivos originales de interpretaciones posteriores.
+>
+> El artículo de UNIX de 1974 describe decisiones de su época. No documenta por sí solo el Linux actual.
+>
+> **Prueba** · Contrasta una llamada histórica con la documentación actual y fecha ambas fuentes.
+>
+> **Lectura de contraste** · Ritchie y Thompson, The UNIX Time-Sharing System, 1974. **Práctica relacionada** · [[11 · Laboratorio xv6]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Open source and Unix lineages». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GL](https://arxiv.org/list/cs.GL/recent) · [history of computing](https://arxiv.org/search/?query=history+of+computing&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

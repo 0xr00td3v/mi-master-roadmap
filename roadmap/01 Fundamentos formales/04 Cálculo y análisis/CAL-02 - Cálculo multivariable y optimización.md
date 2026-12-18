@@ -45,6 +45,46 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 3* © OpenStax (
 - [[openstax-calc2|Preface - Calculus Volume 2 – OpenStax]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 17.12 - Cálculo para ingeniería]] · [[CAL-03 - Ecuaciones diferenciales]]
+
+**Entrada** · [[Matemáticas elementales]]
+
+### Prueba sin apuntes
+
+Para f(x,y)=x²+3y², ¿en qué dirección desciende más rápido en (1,1)?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> En la dirección de (−2,−6), el opuesto del gradiente. Divide por √40 para longitud unitaria.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-cal-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Cálculo multivariable y optimización](https://es.wikipedia.org/wiki/Special:Search?search=C%C3%A1lculo%20multivariable%20y%20optimizaci%C3%B3n) · [[Def · Derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Partial derivatives and gradients» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Derivada
+> La pendiente local predice cambios pequeños.
+>
+> Para f(x)=x² en 3, la pendiente es 6. Con paso 0,1 predice 0,6 frente al cambio real 0,61.
+>
+> **Prueba** · Reduce el paso a la mitad y cuantifica el error absoluto.
+>
+> **Lectura de contraste** · OpenStax Calculus 1 §3.1. **Práctica relacionada** · [[14 · Física y simulación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Multiple integrals». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CA](https://arxiv.org/list/math.CA/recent) · [approximation of functions](https://arxiv.org/search/?query=approximation+of+functions&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

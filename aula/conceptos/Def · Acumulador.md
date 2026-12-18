@@ -14,3 +14,15 @@ aliases:
 **Practica** · [[06 · Procesador de juguete]] · [[Glosario]]
 
 **Para ampliar** · [Berkeley · instrucciones y registros](https://cs61c.org/)
+
+## Comprueba el contexto
+
+**Antes** · Suma binaria y estado. Dibuja el lugar que ocupa Acumulador en el esquema del reto.
+
+> leer → decodificar → ejecutar → actualizar
+
+**Caso límite del reto** · No toda instrucción modifica el acumulador. Una parada puede conservarlo.
+
+**Pista histórica** · El informe sobre EDVAC de 1945 permite estudiar la idea de programa almacenado.
+
+[Buscar Acumulador en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acumulador) · [[Seminarios por área]]

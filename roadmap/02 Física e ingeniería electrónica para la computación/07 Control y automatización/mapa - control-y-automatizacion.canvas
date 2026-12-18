@@ -17,7 +17,25 @@
    "y": 72,
    "width": 345,
    "height": 50
+  },
+  {
+   "id": "b298bc99e57931b4",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/CTL-01 - Estabilidad de una corrección proporcional.md",
+   "x": 480,
+   "y": 72,
+   "width": 651,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "ee2f102340d35c21",
+   "fromNode": "b45f36affa8ffb67",
+   "fromSide": "right",
+   "toNode": "b298bc99e57931b4",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

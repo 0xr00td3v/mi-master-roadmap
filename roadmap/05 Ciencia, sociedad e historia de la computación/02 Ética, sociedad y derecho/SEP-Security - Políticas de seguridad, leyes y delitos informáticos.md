@@ -46,6 +46,46 @@ titulo_original: Security Policies, Laws and Computer Crimes
 - International and local laws and how they intersect · *KA Core* ^t10
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SEP-Economies - Economías de la computación]] · [[SEP-DEIA - Diversidad, equidad, inclusión y accesibilidad]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué debe aclarar una política de uso de registros antes de habilitar su recogida?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Finalidad, base aplicable, alcance, acceso, conservación y mecanismo de revisión. Comprueba la jurisdicción pertinente.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sep-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Políticas de seguridad, leyes y delitos informáticos](https://es.wikipedia.org/wiki/Special:Search?search=Pol%C3%ADticas%20de%20seguridad%2C%20leyes%20y%20delitos%20inform%C3%A1ticos) · Security Policies, Laws and Computer Crimes · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Computer crimes, legal redress for computer criminals and impact on victims and society» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Minimización de datos
+> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+>
+> Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
+>
+> **Prueba** · Diseña una exportación pública de progreso con ejemplos ficticios.
+>
+> **Lectura de contraste** · ACM Code of Ethics, §1.6. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «International and local laws and how they intersect». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [algorithmic fairness](https://arxiv.org/search/?query=algorithmic+fairness&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -21,13 +21,56 @@ titulo_original: Software Maintenance Tools
 
 ## Temas
 
-- *La fuente no publica temas para esta unidad; consulta los objetivos y las fuentes.*
+*Ampliación didáctica propia. La fuente curricular no enumera subtemas para esta unidad.*
+
+- Análisis de impacto mediante el grafo de dependencias ^t01
+- Comparación de versiones para localizar una regresión ^t02
 
 ## Fuentes para investigar
 
 - [[pro-git|Git]] · acceso: abierto
 - [[sre-book|Google SRE book- Comprehensive guide to site reliability]] · acceso: abierto
 %% gen:fin %%
+
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 7.4 - Técnicas de mantenimiento]] · [[SWE 8.1 - Gestión del proceso de configuración]]
+
+**Entrada** · [[Construcción de software]]
+
+### Prueba sin apuntes
+
+Sabes que una versión antigua funciona y la actual falla. ¿Qué requiere usar una búsqueda binaria en el historial?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Un criterio reproducible para clasificar revisiones intermedias y un intervalo adecuado. Los fallos intermitentes dificultan localizar la transición.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-7-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Herramientas de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20mantenimiento) · Software Maintenance Tools · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Análisis de impacto mediante el grafo de dependencias» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Reproducibilidad
+> Versionar configuración y dependencias facilita reconstruir una ejecución.
+>
+> Dos builds del mismo commit con opciones de compilación distintas pueden diferir en tamaño.
+>
+> **Prueba** · Compara -O0 y -O2 registrando versión, tamaño y resultados.
+>
+> **Lectura de contraste** · SWEBOK v4, caps. 6–8. **Práctica relacionada** · [[05 · Objetos y ELF]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Comparación de versiones para localizar una regresión». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
+%% taller:fin %%
 
 ## Mis preguntas
 

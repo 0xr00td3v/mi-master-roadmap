@@ -1,0 +1,26 @@
+name: Validar campus
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Preparar pruebas de PDF y C
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils build-essential
+          command -v pdftotext
+          command -v cc
+          command -v make
+      - name: Verificar el aula, las prácticas y los mapas
+        run: python3 -B sistema/comprobar.py

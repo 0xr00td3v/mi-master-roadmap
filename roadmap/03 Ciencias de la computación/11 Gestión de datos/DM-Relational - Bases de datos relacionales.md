@@ -58,6 +58,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[silberschatz-db7|Database System Concepts]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[DM-Modeling - Modelado de datos]] · [[DM-Querying - Construcción de consultas]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué evita una clave foránea desde pedido a cliente?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Impide referenciar un cliente inexistente cuando la restricción está activa y el valor no es nulo.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-dm-relational --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Bases de datos relacionales](https://es.wikipedia.org/wiki/Special:Search?search=Bases%20de%20datos%20relacionales) · Relational Databases · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Entity and referential integrity: Candidate key, superkeys» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Índice
+> Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenimiento.
+>
+> Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
+>
+> **Prueba** · Contrasta EXPLAIN QUERY PLAN con y sin índice en una tabla sintética.
+>
+> **Lectura de contraste** · SQLite Query Planner §1.3. **Práctica relacionada** · [[05 · Objetos y ELF]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Normalization theory». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DB](https://arxiv.org/list/cs.DB/recent) · [query optimization](https://arxiv.org/search/?query=query+optimization&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

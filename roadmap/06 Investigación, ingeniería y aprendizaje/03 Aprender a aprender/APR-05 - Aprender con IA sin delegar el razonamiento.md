@@ -56,6 +56,46 @@ estado: sin-empezar
 - [[vanlehn-2011|The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[APR-04 - Metacognición y práctica deliberada]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué prueba separa una respuesta producida con ayuda de una habilidad adquirida?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Después de una demora, resuelve sin asistencia un problema equivalente con parámetros distintos y justifica la decisión clave.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-apr-05 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Aprender con IA sin delegar el razonamiento](https://es.wikipedia.org/wiki/Special:Search?search=Aprender%20con%20IA%20sin%20delegar%20el%20razonamiento) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Cognitive offloading» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Recuperación activa
+> Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+>
+> Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
+>
+> **Prueba** · Compara tu dibujo de hoy con uno de mañana y clasifica las omisiones.
+>
+> **Lectura de contraste** · Dunlosky et al., 2013, Practice Testing. **Práctica relacionada** · [[01 · Terminal y primer programa]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Assessment without assistance». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [spaced repetition](https://arxiv.org/search/?query=spaced+repetition&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

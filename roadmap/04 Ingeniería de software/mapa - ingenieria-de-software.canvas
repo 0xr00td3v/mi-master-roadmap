@@ -14,7 +14,7 @@
    "type": "file",
    "file": "roadmap/04 Ingeniería de software/Ingeniería de software.md",
    "x": 38,
-   "y": 2992,
+   "y": 3025,
    "width": 318,
    "height": 50
   },
@@ -878,8 +878,17 @@
    "type": "file",
    "file": "roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/Ingeniería de sistemas.md",
    "x": 451,
-   "y": 5682,
+   "y": 5748,
    "width": 298,
+   "height": 50
+  },
+  {
+   "id": "9d674b88690a5e46",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/ISYS-01 - Presupuestos de latencia y verificación.md",
+   "x": 1111,
+   "y": 5748,
+   "width": 539,
    "height": 50
   }
  ],
@@ -1649,6 +1658,14 @@
    "fromNode": "c728300bef2cb936",
    "fromSide": "right",
    "toNode": "de46585932d8a96a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a663d87841c43048",
+   "fromNode": "4552adb0b7eadad8",
+   "fromSide": "right",
+   "toNode": "9d674b88690a5e46",
    "toSide": "left",
    "toEnd": "none"
   }

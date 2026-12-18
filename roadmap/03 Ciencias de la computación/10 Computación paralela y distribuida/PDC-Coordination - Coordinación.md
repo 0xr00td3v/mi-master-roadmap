@@ -36,6 +36,46 @@ titulo_original: Coordination
 - [[van-steen-ds|DISTRIBUTED-SYSTEMS.NET - Maarten van Steen]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[PDC-Communication - Comunicación]] · [[PDC-Evaluation - Evaluación]]
+
+**Entrada** · [[Sistemas operativos]]
+
+### Prueba sin apuntes
+
+¿Por qué una barrera necesita conocer a los participantes de una fase?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Solo se libera cuando llegan todos los esperados. Si uno abandona sin avisar, los demás podrían esperar indefinidamente.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-pdc-coordination --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Coordinación](https://es.wikipedia.org/wiki/Special:Search?search=Coordinaci%C3%B3n) · Coordination · [[Def · Exclusión mutua|Exclusión mutua]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Dependencies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Exclusión mutua
+> Una sección crítica puede impedir intercalaciones que rompen un invariante.
+>
+> Dos tareas leen el saldo 5 y ambas escriben 6. La secuencia protegida de dos incrementos termina en 7.
+>
+> **Prueba** · Representa con carriles las dos ejecuciones del modelo abstracto.
+>
+> **Lectura de contraste** · OSTEP, cap. 28. **Práctica relacionada** · [[10 · Concurrencia y tareas]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «One or more of the following properties and extensions». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DC](https://arxiv.org/list/cs.DC/recent) · [consensus protocols](https://arxiv.org/search/?query=consensus+protocols&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

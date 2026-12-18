@@ -53,6 +53,46 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 - [[openstax-uphys3|Preface - University Physics Volume 3 – OpenStax]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[FIS-02 - Ondas y propagación de señales]]
+
+**Entrada** · [[Matemáticas elementales]]
+
+### Prueba sin apuntes
+
+¿Cuánto trabajo realiza un campo al mover 2 C por una caída de potencial de 3 V?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Para carga positiva W=qΔV de caída, es decir 6 J. Invertir el recorrido invierte el signo.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-fis-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Electricidad y magnetismo](https://es.wikipedia.org/wiki/Special:Search?search=Electricidad%20y%20magnetismo) · [[Def · Conservación de energía|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Electric charge, field and potential» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Conservación de energía
+> Un balance de energía permite detectar errores de integración.
+>
+> En un resorte con k=2 N/m y elongación 3 m, la energía elástica es 9 J.
+>
+> **Prueba** · Predice la rapidez al pasar por el equilibrio para una masa de 2 kg sin rozamiento.
+>
+> **Lectura de contraste** · OpenStax University Physics 1 §15.2. **Práctica relacionada** · [[14 · Física y simulación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Maxwell's equations (overview)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.comp-ph](https://arxiv.org/list/physics.comp-ph/recent) · [harmonic oscillator simulation](https://arxiv.org/search/?query=harmonic+oscillator+simulation&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

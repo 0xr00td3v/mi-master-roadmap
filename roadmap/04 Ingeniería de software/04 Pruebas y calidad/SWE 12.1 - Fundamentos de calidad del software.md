@@ -33,6 +33,46 @@ titulo_original: Software Quality Fundamentals
 - [[swe-at-google|abseil / Software Engineering at Google]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 5.8 - Herramientas de prueba]] · [[SWE 12.2 - Gestión de la calidad]]
+
+**Entrada** · [[Construcción de software]]
+
+### Prueba sin apuntes
+
+Un programa cumple todos los requisitos escritos y aun así resulta difícil de usar. ¿Qué investigarías?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Si los requisitos omitieron tareas reales o atributos de usabilidad. Observa errores y tiempo de trabajo con usuarios representativos.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-12-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Fundamentos de calidad del software](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20calidad%20del%20software) · Software Quality Fundamentals · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Software Engineering Culture and Ethics» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Cobertura
+> Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron los resultados.
+>
+> Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
+>
+> **Prueba** · Cambia el operador en una copia y comprueba si tu prueba lo detecta.
+>
+> **Lectura de contraste** · SWEBOK v4, caps. 5 y 12. **Práctica relacionada** · [[02 · C y contratos]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Software Dependability and Integrity Levels 1.4.1. Dependability 1.4.2. Integrity Levels of Software». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

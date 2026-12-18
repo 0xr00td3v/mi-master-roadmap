@@ -68,6 +68,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[vaswani-2017|Attention Is All You Need]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AI-KRR - Representación del conocimiento y razonamiento]] · [[AI-Probability - Representación y razonamiento probabilísticos]]
+
+**Entrada** · [[Algoritmos y estructuras de datos]]
+
+### Prueba sin apuntes
+
+De P implica Q y Q verdadera, ¿puedes deducir P?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> No. El caso P falsa y Q verdadera satisface ambas premisas.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ai-lrr --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Representación y razonamiento lógicos](https://es.wikipedia.org/wiki/Special:Search?search=Representaci%C3%B3n%20y%20razonamiento%20l%C3%B3gicos) · Logical Representation and Reasoning · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Review of propositional and predicate logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Generalización
+> El desempeño en ejemplos nuevos puede diferir del ajuste observado.
+>
+> Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
+>
+> **Prueba** · Compara predicción por media y recta sobre la misma partición reservada.
+>
+> **Lectura de contraste** · Dive into Deep Learning §3.6. **Práctica relacionada** · [[15 · Aprendizaje automático]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Model-based and Case-based reasoning». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -31,6 +31,46 @@ estado: sin-empezar
 - [[horowitz-hill|The art of electronics]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[ELE-04 - Análisis de circuitos]]
+
+**Entrada** · [[Física para la computación]]
+
+### Prueba sin apuntes
+
+Una etapa ideal de ganancia 10 tiene salida limitada a ±5 V. ¿Puede reproducir una entrada de 0,8 V sin recorte?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Pediría 8 V y saturará. El límite de amplitud de entrada en el modelo es 0,5 V.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-ele-05 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Dispositivos semiconductores y circuitos analógicos](https://es.wikipedia.org/wiki/Special:Search?search=Dispositivos%20semiconductores%20y%20circuitos%20anal%C3%B3gicos) · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Diodes» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Ley de Ohm
+> En una resistencia ideal la corriente es proporcional a la diferencia de potencial.
+>
+> En simulación, 3 V sobre 1 kΩ producen 3 mA y disipan 9 mW.
+>
+> **Prueba** · Duplica la tensión en el simulador y comprueba cómo escala la potencia.
+>
+> **Lectura de contraste** · OpenStax University Physics 2 §§9.4–9.5. **Práctica relacionada** · [[07 · Lógica digital]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Analog-to-digital and digital-to-analog conversion». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.ins-det](https://arxiv.org/list/physics.ins-det/recent) · [electronic noise measurement](https://arxiv.org/search/?query=electronic+noise+measurement&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

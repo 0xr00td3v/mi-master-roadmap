@@ -30,6 +30,46 @@ titulo_original: Identifying and Characterizing Intangible Assets
 - Decision-Making ^t07
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 15.6 - Decisiones multiatributo]] · [[SWE 15.8 - Estimación]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Cómo estudiar el valor de una mejor documentación interna?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Mide tiempo de incorporación, consultas repetidas y errores antes y después. Reconoce beneficios que no se monetizan fácilmente.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Activos intangibles](https://es.wikipedia.org/wiki/Special:Search?search=Activos%20intangibles) · Identifying and Characterizing Intangible Assets · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Identify Processes and Define Business Goals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Coste de oportunidad
+> Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
+>
+> Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
+>
+> **Prueba** · Añade mantenimiento mensual y analiza cuándo compensa.
+>
+> **Lectura de contraste** · SWEBOK v4, cap. 15. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Decision-Making». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

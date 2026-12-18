@@ -31,6 +31,46 @@ estado: sin-empezar
 - [[white-embedded|Making Embedded Systems: Design Patterns for Great Software]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SPD-Robot - Plataformas robóticas]] · [[EMB-02 - Sistemas operativos de tiempo real]]
+
+**Entrada** · [[Arquitectura de computadores]]
+
+### Prueba sin apuntes
+
+Un temporizador recibe 1 MHz y divide por 100. ¿Cuántos pulsos divididos forman 10 ms?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Quedan 10000 pulsos por segundo. Se necesitan 100 pulsos, o contar de 0 a 99.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-emb-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Microcontroladores y periféricos](https://es.wikipedia.org/wiki/Special:Search?search=Microcontroladores%20y%20perif%C3%A9ricos) · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Microcontroller architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Plazo de ejecución
+> En tiempo real importa terminar dentro del plazo.
+>
+> Un ciclo de 10 ms con 3 ms de lectura y 6 de cálculo deja 1 ms para salida.
+>
+> **Prueba** · Simula un retardo adicional de 2 ms y registra plazos perdidos.
+>
+> **Lectura de contraste** · FreeRTOS Kernel Book, Task Management. **Práctica relacionada** · [[06 · Procesador de juguete]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Timers and watchdogs». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SY](https://arxiv.org/list/cs.SY/recent) · [real time scheduling](https://arxiv.org/search/?query=real+time+scheduling&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

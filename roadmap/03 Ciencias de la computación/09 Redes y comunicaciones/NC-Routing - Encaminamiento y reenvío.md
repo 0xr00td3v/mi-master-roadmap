@@ -44,6 +44,46 @@ titulo_original: Routing and Forwarding
 - [[saltzer-1984|End-to-end arguments in system design]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[NC-Reliability - Soporte de fiabilidad]] · [[NC-SingleHop - Comunicación de un salto]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+Hay caminos A–B–D de coste 2+3 y A–C–D de coste 1+5. ¿Qué siguiente salto minimiza coste?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> B, porque el total es 5 frente a 6. Elegir solo el primer tramo más barato falla.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-nc-routing --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Encaminamiento y reenvío](https://es.wikipedia.org/wiki/Special:Search?search=Encaminamiento%20y%20reenv%C3%ADo) · Routing and Forwarding · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Routing paradigms and hierarchy (e.g., intra/inter domain, centralized and decentralized, source routing, virtual circuits, QoS)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Latencia
+> Serializar bits y propagarlos son costes distintos.
+>
+> 1000 bytes a 1 Mbit/s requieren 8 ms de transmisión. Con propagación de 2 ms el último bit llega tras 10 ms sin colas.
+>
+> **Prueba** · Calcula el efecto de duplicar solo la tasa de transmisión.
+>
+> **Lectura de contraste** · Kurose y Ross, Computer Networking §1.4. **Práctica relacionada** · [[08 · Procesos y shell]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «IP and Scalability issues (e.g., NAT, CIDR, BGP, different versions of IP)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.NI](https://arxiv.org/list/cs.NI/recent) · [congestion control](https://arxiv.org/search/?query=congestion+control&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

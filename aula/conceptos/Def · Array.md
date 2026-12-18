@@ -15,3 +15,15 @@ Secuencia contigua de elementos del mismo tipo con índices que en C comienzan e
 **Practica** · [[02 · C y contratos]] · [[Glosario]]
 
 **Para ampliar** · [Beej · arrays y cadenas](https://beej.us/guide/bgc/html/split/)
+
+## Comprueba el contexto
+
+**Antes** · Índices y condiciones booleanas. Dibuja el lugar que ocupa Array en el esquema del reto.
+
+> base + índice → elemento → comparación
+
+**Caso límite del reto** · Un array lleno de letras sin terminador no es una cadena de C. Disponer de una dirección no demuestra que la lectura sea válida.
+
+**Pista histórica** · El estándar ANSI C de 1989 formalizó interfaces portables entre implementaciones de C.
+
+[Buscar Array en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Array) · [[Seminarios por área]]

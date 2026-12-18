@@ -50,7 +50,7 @@ Matriz entre **decisiones, componentes, nodos y fuentes**, con la procedencia en
 | Recorridos simulados | `sistema/motor/recorridos.py` → [[Recorridos simulados]] | decision |
 
 %% gen:inicio %%
-*Sección generada por `sistema/motor/validar.py` a partir del frontmatter real de los nodos (2026-12-17).*
+*Sección generada por `sistema/motor/validar.py` a partir del frontmatter real de los nodos (2026-12-18).*
 
 ## B. Áreas → correspondencias y su nivel de lectura
 
@@ -151,13 +151,25 @@ Son síntesis o decisiones propias; sus temas no son literales y deben contrasta
 | [[SEN-03 - Análisis en frecuencia y filtrado]] | `sintesis` | Unidad propia (sintesis) a partir de: CE2016 CE-SGP |
 | [[EMB-01 - Microcontroladores y periféricos]] | `sintesis` | Unidad propia (sintesis) a partir de: CE2016 CE-ESY |
 | [[EMB-02 - Sistemas operativos de tiempo real]] | `sintesis` | Unidad propia (sintesis) a partir de: CE2016 CE-ESY |
+| [[TEL-01 - Información media de una fuente]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[CTL-01 - Estabilidad de una corrección proporcional]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[ROB-01 - Odometría de un robot diferencial]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[SCI-01 - Diferencias finitas y error de redondeo]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[QUB-01 - Amplitud y medición de un cúbit]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[DAT-01 - Evaluación temporal sin fuga de información]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[BIOINF-01 - Interpretación de una matriz de datos agregados]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[ISYS-01 - Presupuestos de latencia y verificación]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
 | [[HIS-01 - Fundamentos teóricos (1936-1950)]] | `sintesis` | Unidad propia (sintesis) a partir de: Turing 1936, Shannon 1948, von Neumann 1945, Computer History Museum |
 | [[HIS-02 - Lenguajes, sistemas operativos y la industria del software (1950-1975)]] | `sintesis` | Unidad propia (sintesis) a partir de: Computer History Museum |
 | [[HIS-03 - Microprocesadores, computación personal e Internet (1970-1995)]] | `sintesis` | Unidad propia (sintesis) a partir de: Computer History Museum |
 | [[HIS-04 - Web, móvil, nube y aprendizaje profundo (1990-2026)]] | `sintesis` | Unidad propia (sintesis) a partir de: Computer History Museum |
 | [[INV-01 - Revisión de literatura y lectura crítica]] | `sintesis` | Unidad propia (sintesis) a partir de: Hamming 1986, MMAT 2018 (vfinal-notebook-guia) |
 | [[APR-04 - Metacognición y práctica deliberada]] | `sintesis` | Unidad propia (sintesis) a partir de: Macnamara et al. 2014, Prather et al. 2024 |
+| [[FIL-01 - Predicciones rivales y evidencia]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
 | [[LEC-01 - Leer artículos y documentación técnica]] | `sintesis` | Unidad propia (sintesis) a partir de: Keshav 2007 (How to Read a Paper) |
 | [[LEC-02 - Escribir para pensar y para comunicar]] | `sintesis` | Unidad propia (sintesis) a partir de: Pólya 1945, Knuth 1984 |
 | [[LEC-03 - Cuaderno de investigación, errores y diagramas propios]] | `decision` | Unidad propia (decision) a partir de: Luhmann-Archiv, Hamming 1986 |
+| [[QUI-01 - Energía de un fotón y espectros]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[BIO-01 - Escala y geometría de los organismos]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
+| [[COG-01 - Recuerdo diferido y calibración de confianza]] | `decision` | Diseño introductorio propio. La lectura sugerida queda pendiente de contraste. |
 %% gen:fin %%

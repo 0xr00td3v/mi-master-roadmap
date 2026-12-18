@@ -14,3 +14,15 @@ Representación de los cambios que se quieren aplicar a una versión de archivos
 **Practica** · [[12 · Primera contribución a Linux]] · [[Glosario]]
 
 **Para ampliar** · [Linux · preparar cambios](https://docs.kernel.org/process/submitting-patches.html)
+
+## Comprueba el contexto
+
+**Antes** · Diferencia entre dos versiones. Dibuja el lugar que ocupa Parche en el esquema del reto.
+
+> caso reproducible → cambio → revisión → prueba
+
+**Caso límite del reto** · Una compilación satisfactoria no demuestra que el comportamiento reportado se haya corregido.
+
+**Pista histórica** · En 2005 comenzó el desarrollo de Git para atender las necesidades del proyecto Linux.
+
+[Buscar Parche en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Parche) · [[Seminarios por área]]

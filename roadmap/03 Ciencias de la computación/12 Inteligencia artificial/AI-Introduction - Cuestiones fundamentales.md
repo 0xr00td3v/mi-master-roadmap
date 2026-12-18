@@ -52,6 +52,46 @@ titulo_original: Fundamental Issues
 - [[vaswani-2017|Attention Is All You Need]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AI-Search - Búsqueda]]
+
+**Entrada** · [[Algoritmos y estructuras de datos]]
+
+### Prueba sin apuntes
+
+¿Por qué una única cifra de acierto no basta para valorar un agente?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Hay que fijar tarea, entorno, coste de errores y recursos. Compara con una línea base bajo las mismas condiciones.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ai-introduction --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Cuestiones fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Cuestiones%20fundamentales) · Fundamental Issues · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Overview of AI problems, Examples of successful recent AI applications» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Generalización
+> El desempeño en ejemplos nuevos puede diferir del ajuste observado.
+>
+> Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
+>
+> **Prueba** · Compara predicción por media y recta sobre la misma partición reservada.
+>
+> **Lectura de contraste** · Dive into Deep Learning §3.6. **Práctica relacionada** · [[15 · Aprendizaje automático]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «History of AI». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

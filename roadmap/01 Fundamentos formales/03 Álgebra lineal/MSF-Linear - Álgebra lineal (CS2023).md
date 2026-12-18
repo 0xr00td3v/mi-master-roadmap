@@ -48,6 +48,46 @@ titulo_original: Linear Algebra
 - [[axler-ladr|Linear Algebra Done Right]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[Álgebra lineal]]
+
+**Entrada** · [[Matemáticas elementales]]
+
+### Prueba sin apuntes
+
+Un sistema tiene filas (1,2) y (2,4), con resultados 3 y 7. ¿Tiene solución?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La segunda fila duplica la primera, pero 7 no duplica 3. Las ecuaciones son incompatibles.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-msf-linear --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Álgebra lineal (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81lgebra%20lineal%20%28CS2023%29) · Linear Algebra · [[Def · Transformación lineal|Transformación lineal]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Vectors: definitions, vector operations, geometric interpretation, angles: Matrices: definition, matrix operations, meaning of Ax=b.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Transformación lineal
+> Una matriz queda determinada por las imágenes de los vectores de una base.
+>
+> La matriz diagonal (2,3) lleva (1,1) a (2,3) y multiplica áreas por seis.
+>
+> **Prueba** · Dibuja las imágenes del cuadrado unidad al anular el segundo factor.
+>
+> **Lectura de contraste** · MIT 18.06, clase 30, transformaciones lineales. **Práctica relacionada** · [[15 · Aprendizaje automático]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Applications to computer science: Principal Components Analysis (PCA), Singular Value Decomposition (SVD), page-rank, graphics». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.NA](https://arxiv.org/list/math.NA/recent) · [low rank approximation](https://arxiv.org/search/?query=low+rank+approximation&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

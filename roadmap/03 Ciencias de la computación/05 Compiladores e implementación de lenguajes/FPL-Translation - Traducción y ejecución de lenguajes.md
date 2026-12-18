@@ -60,6 +60,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[thompson-1984|Reflections on trusting trust]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[FPL-Abstraction - Abstracción y representación de programas]]
+
+**Entrada** · [[Paradigmas y lenguajes de programación]]
+
+### Prueba sin apuntes
+
+¿Qué etapa separa los caracteres de suma(12) en unidades reconocibles?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El analizador léxico produce identificador, paréntesis, literal y cierre. El parser determina la estructura de llamada.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-translation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Traducción y ejecución de lenguajes](https://es.wikipedia.org/wiki/Special:Search?search=Traducci%C3%B3n%20y%20ejecuci%C3%B3n%20de%20lenguajes) · Language Translation and Execution · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Execution models for JIT (Just-In-Time), compiler, interpreter» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Árbol sintáctico
+> El árbol fija la precedencia antes de evaluar.
+>
+> 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
+>
+> **Prueba** · Escribe ambos árboles en notación prefija y evalúalos recursivamente.
+>
+> **Lectura de contraste** · Crafting Interpreters, caps. 5–7. **Práctica relacionada** · [[05 · Objetos y ELF]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Secure compiler development». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PL](https://arxiv.org/list/cs.PL/recent) · [compiler optimization](https://arxiv.org/search/?query=compiler+optimization&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

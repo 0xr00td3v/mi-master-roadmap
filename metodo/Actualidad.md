@@ -16,9 +16,11 @@ titulo: Actualidad científica y tecnológica
 - **noticia:** LWN.net, Quanta Magazine (Computer Science), IEEE Spectrum (Computing), Hacker News (agregador: contrastar siempre).
 No respondieron: Communications of the ACM (bloquea descargas automáticas) y el feed de publicaciones de NIST CSRC (404). Puedes importar el OPML en cualquier lector RSS.
 
-## Jerarquía de confianza
-1. Estándar publicado o artículo revisado por pares → hecho establecido (con sus límites).
-2. Preprint → resultado preliminar: puede cambiar o no sostenerse.
+En [[Observatorio arXiv]] puedes pasar de un titular a una ficha versionada y luego probar [[Del PDF a la ecuación]]. Las comprobaciones de arriba son históricas.
+
+## Cómo interpretar las fuentes
+1. Un estándar documenta un acuerdo técnico. Un artículo revisado aporta evidencia que hay que evaluar según su método, datos y replicación.
+2. Comprueba si el preprint tiene una versión publicada, cambios o retiradas. El depósito por sí solo no acredita revisión.
 3. Lanzamiento → hecho técnico (existe una versión) pero no una evaluación.
 4. Noticia o agregador → pista para investigar, nunca fuente final.
 5. Predicción → opinión; anótala como tal.

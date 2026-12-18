@@ -66,6 +66,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[von-neumann-1945|First draft of a report on the EDVAC]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AR-Assembly - Organización de la máquina a nivel de ensamblador]] · [[AR-IO - Interfaces y comunicación]]
+
+**Entrada** · [[Fundamentos de programación]]
+
+### Prueba sin apuntes
+
+Una caché tiene 4 líneas directas. ¿Qué ocurre al alternar bloques 0 y 4 desde vacío?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Ambos índices son cero al tomar módulo 4. Cada referencia expulsa al otro bloque, por lo que todas fallan.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ar-memory --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Jerarquía de memoria](https://es.wikipedia.org/wiki/Special:Search?search=Jerarqu%C3%ADa%20de%20memoria) · Memory Hierarchy · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Memory hierarchy: the importance of temporal and spatial locality» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Localidad espacial
+> Accesos próximos aprovechan líneas contiguas de caché.
+>
+> Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
+>
+> **Prueba** · Calcula cuántas líneas tocan 32 enteros desde los desplazamientos 0 y 4.
+>
+> **Lectura de contraste** · CSAPP 3, §6.2. **Práctica relacionada** · [[03 · Bytes y representación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Processing In-Memory (PIM)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [cache replacement](https://arxiv.org/search/?query=cache+replacement&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

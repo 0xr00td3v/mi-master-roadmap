@@ -14,3 +14,15 @@ Propiedad que se cumple en puntos determinados de todas las iteraciones y permit
 **Practica** · [[13 · Prueba matemática]] · [[Glosario]]
 
 **Para ampliar** · [MIT · búsqueda](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
+
+## Comprueba el contexto
+
+**Antes** · Orden y desigualdades. Dibuja el lugar que ocupa Invariante en el esquema del reto.
+
+> intervalo inicial → descarte → intervalo menor
+
+**Caso límite del reto** · Una secuencia desordenada puede hacer que la búsqueda descarte la respuesta correcta.
+
+**Pista histórica** · La obra de Hoare de 1969 sobre razonamiento axiomático es un antecedente para justificar bucles.
+
+[Buscar Invariante en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Invariante) · [[Seminarios por área]]

@@ -15,3 +15,15 @@ Bloque de tamaño fijo del espacio virtual para una traducción dada.
 **Practica** · [[09 · Páginas y traducción]] · [[Glosario]]
 
 **Para ampliar** · [OSTEP 18 · traducción](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf)
+
+## Comprueba el contexto
+
+**Antes** · División entera y resto. Dibuja el lugar que ocupa Página en el esquema del reto.
+
+> dirección → página y desplazamiento → marco
+
+**Caso límite del reto** · Dos páginas virtuales consecutivas pueden residir en marcos físicos separados.
+
+**Pista histórica** · El sistema Atlas de Manchester incorporó en 1962 una memoria de un solo nivel con paginación.
+
+[Buscar Página en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=P%C3%A1gina) · [[Seminarios por área]]

@@ -60,6 +60,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[ritchie-thompson-1974|The UNIX time-sharing system]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[OS-Principles - Principios de los sistemas operativos]]
+
+**Entrada** · [[Arquitectura de computadores]]
+
+### Prueba sin apuntes
+
+¿Qué abstrae el sistema operativo al ofrecer un archivo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Presenta datos con nombre y operaciones de acceso sin exigir que cada aplicación gestione bloques físicos y controladores.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-purpose --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Papel y propósito de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Papel%20y%20prop%C3%B3sito%20de%20los%20sistemas%20operativos) · Role and Purpose of Operating Systems · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Operating systems mediate between general purpose hardware and application-specific software.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Paginación
+> La tabla de páginas cambia la base física conservando el desplazamiento.
+>
+> Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
+>
+> **Prueba** · Cambia una sola entrada y demuestra qué direcciones dejan de ser contiguas.
+>
+> **Lectura de contraste** · OSTEP, cap. 18. **Práctica relacionada** · [[09 · Páginas y traducción]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Exposure of operating systems functions in shells and systems programming.». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -17,7 +17,25 @@
    "y": 72,
    "width": 628,
    "height": 50
+  },
+  {
+   "id": "af1d3d1e02a1ab97",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/TEL-01 - Información media de una fuente.md",
+   "x": 782,
+   "y": 72,
+   "width": 512,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "ce0a1035d009ec74",
+   "fromNode": "306cd7d134e910d9",
+   "fromSide": "right",
+   "toNode": "af1d3d1e02a1ab97",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

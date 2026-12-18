@@ -67,6 +67,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[thompson-1984|Reflections on trusting trust]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SEC-Coding - Programación segura]] · [[SEC-Engineering - Análisis, diseño e ingeniería de seguridad]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Es equivalente guardar la huella pública de un archivo a autenticar al autor?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La huella sola permite comparar con una referencia fiable. La autoría requiere un mecanismo autenticado, como una firma verificada.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sec-crypto --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Criptografía](https://es.wikipedia.org/wiki/Special:Search?search=Criptograf%C3%ADa) · Cryptography · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Differences between algorithmic, applied, and mathematical views of cryptography» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Mínimo privilegio
+> Cada tarea debe recibir solo los permisos necesarios.
+>
+> Un visor de informes necesita leer los informes pero no modificarlos.
+>
+> **Prueba** · Dibuja una matriz de operaciones permitidas y denegadas con roles ficticios.
+>
+> **Lectura de contraste** · Saltzer y Schroeder, The Protection of Information in Computer Systems, principios. **Práctica relacionada** · [[11 · Laboratorio xv6]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Blockchain and cryptocurrencies». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CR](https://arxiv.org/list/cs.CR/recent) · [access control](https://arxiv.org/search/?query=access+control&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

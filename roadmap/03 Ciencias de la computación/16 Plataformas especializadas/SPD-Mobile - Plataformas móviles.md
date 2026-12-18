@@ -68,6 +68,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[wcag22|Web Content Accessibility Guidelines (WCAG) 2.2]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SPD-Web - Plataformas web]] · [[SPD-Game - Plataformas de videojuegos]]
+
+**Entrada** · [[Fundamentos de programación]]
+
+### Prueba sin apuntes
+
+Una aplicación se suspende mientras se rellena un formulario. ¿Qué estado debería poder recuperar?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Conserva el borrador necesario según consentimiento, protege datos sensibles y prueba reanudación y descarte.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-spd-mobile --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Plataformas móviles](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20m%C3%B3viles) · Mobile Platforms · [[Def · Presupuesto de cuadro|Presupuesto de cuadro]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Development with» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Presupuesto de cuadro
+> La frecuencia de presentación limita el tiempo por fotograma.
+>
+> A 60 Hz hay unos 16,67 ms por cuadro. Trabajo secuencial de 19 ms excede el presupuesto.
+>
+> **Prueba** · Dibuja cinco cuadros y señala dónde reducirías latencia.
+>
+> **Lectura de contraste** · MDN, Animation performance and frame rate. **Práctica relacionada** · [[06 · Procesador de juguete]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Asynchronous computing». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [hardware accelerators](https://arxiv.org/search/?query=hardware+accelerators&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

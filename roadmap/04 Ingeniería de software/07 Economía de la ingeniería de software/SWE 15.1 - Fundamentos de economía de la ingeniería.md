@@ -31,6 +31,46 @@ titulo_original: Software Engineering Economics Fundamentals
 - Business Model ^t08
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 15.2 - Proceso de toma de decisiones]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+Un proyecto consume dos horas que habrían producido una entrega de valor 40. ¿Qué representa ese valor sacrificado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El coste de oportunidad de la mejor alternativa abandonada, si realmente era viable.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Fundamentos de economía de la ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20econom%C3%ADa%20de%20la%20ingenier%C3%ADa) · Software Engineering Economics Fundamentals · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Proposals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Coste de oportunidad
+> Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
+>
+> Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
+>
+> **Prueba** · Añade mantenimiento mensual y analiza cuándo compensa.
+>
+> **Lectura de contraste** · SWEBOK v4, cap. 15. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Business Model». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

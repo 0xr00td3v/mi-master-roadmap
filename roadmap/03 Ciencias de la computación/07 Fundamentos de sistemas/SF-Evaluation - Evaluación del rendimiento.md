@@ -64,6 +64,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[saltzer-1984|End-to-end arguments in system design]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SF-Performance - Rendimiento del sistema]] · [[SF-Reliability - Fiabilidad del sistema]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Por qué medir la mediana y el percentil 99 de un servicio?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La mediana describe el centro y el percentil alto revela esperas largas que el centro puede ocultar.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sf-evaluation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Evaluación del rendimiento](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20del%20rendimiento) · Performance Evaluation · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Performance figures of merit» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Ley de Amdahl
+> La parte sin mejorar limita la aceleración global.
+>
+> Si se duplica la velocidad del 80 % del trabajo, el tiempo normalizado queda en 0,6 y la aceleración es 1,67.
+>
+> **Prueba** · Calcula el límite cuando esa parte se hace instantánea.
+>
+> **Lectura de contraste** · CSAPP 3, §1.9.1. **Práctica relacionada** · [[06 · Procesador de juguete]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Microbenchmark pitfalls». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PF](https://arxiv.org/list/cs.PF/recent) · [performance modeling](https://arxiv.org/search/?query=performance+modeling&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

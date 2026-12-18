@@ -32,6 +32,46 @@ titulo_original: Software Engineering Measurement
 - [[brooks-mmm|The Mythical Man-Month: Essays on Software Engineering]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 9.5 - Cierre]] · [[SWE 9.7 - Herramientas de gestión]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Cuál es el tiempo de ciclo si una tarea comienza el día 2 a las 9 y termina el día 5 a las 9 sin excluir fines de semana?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 72 horas de calendario. El esfuerzo efectivo de trabajo puede ser distinto.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-9-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Medición en ingeniería de software](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n%20en%20ingenier%C3%ADa%20de%20software) · Software Engineering Measurement · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Establish and Sustain Measurement Commitment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Camino crítico
+> La cadena de dependencias de mayor duración limita la entrega.
+>
+> Dos tareas paralelas de 3 y 5 días seguidas por una de 2 requieren al menos 7 días.
+>
+> **Prueba** · Dibuja el grafo y calcula qué reducción cambia la fecha final.
+>
+> **Lectura de contraste** · SWEBOK v4, caps. 9–11. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Evaluate Measurement». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

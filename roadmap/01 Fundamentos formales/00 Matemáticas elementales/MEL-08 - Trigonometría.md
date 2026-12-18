@@ -63,6 +63,46 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 - [[rohrer-taylor-2007|The shuffling of mathematics problems improves learning]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[MEL-07 - Funciones exponenciales y logarítmicas]] · [[MEL-09 - Geometría y geometría analítica]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué componentes tiene un vector de módulo 10 con ángulo de 30° desde el eje x?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> x=10 cos 30°=5√3 e y=10 sen 30°=5. La suma de cuadrados devuelve 100.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-08 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Trigonometría](https://es.wikipedia.org/wiki/Special:Search?search=Trigonometr%C3%ADa) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Angles (Precalculus §5.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Proporciones
+> Un cambio relativo depende de la base.
+>
+> 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
+>
+> **Prueba** · ¿Qué descuento deshace el aumento?
+>
+> **Lectura de contraste** · OpenStax Prealgebra 2e §6.3. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Vectors (Precalculus §8.8)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

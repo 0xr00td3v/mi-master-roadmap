@@ -21,7 +21,10 @@ titulo_original: Numerical Precision, Accuracy, and Error
 
 ## Temas
 
-- *La fuente no publica temas para esta unidad; consulta los objetivos y las fuentes.*
+*Ampliación didáctica propia. La fuente curricular no enumera subtemas para esta unidad.*
+
+- Error absoluto, relativo y cifras significativas ^t01
+- Redondeo y pérdida de precisión por cancelación ^t02
 
 ## Fuentes para investigar
 
@@ -29,6 +32,46 @@ titulo_original: Numerical Precision, Accuracy, and Error
 - [[goldberg-float|What every computer scientist should know about floating-point arithmetic]] · acceso: restringido
 - [[higham-accuracy|Accuracy and Stability of Numerical Algorithms: Second Edition]] · acceso: restringido
 %% gen:fin %%
+
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[NUM-02 - Métodos numéricos fundamentales]]
+
+**Entrada** · [[Álgebra lineal]] · [[Cálculo y análisis]]
+
+### Prueba sin apuntes
+
+Un sensor siempre lee 9,8 cuando la referencia es 10. ¿Qué tipo de error sugiere?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Alta repetibilidad con sesgo de −0,2. La magnitud del error relativo es 2 %.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-10 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Precisión, exactitud y error numérico](https://es.wikipedia.org/wiki/Special:Search?search=Precisi%C3%B3n%2C%20exactitud%20y%20error%20num%C3%A9rico) · Numerical Precision, Accuracy, and Error · [[Def · Cancelación|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Error absoluto, relativo y cifras significativas» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Cancelación
+> Restar aproximaciones cercanas puede amplificar el error relativo.
+>
+> Al redondear 1,004 y 1,003 a dos decimales se obtiene diferencia cero en lugar de 0,001.
+>
+> **Prueba** · Repite con tres precisiones y grafica el error relativo.
+>
+> **Lectura de contraste** · Goldberg, What Every Computer Scientist Should Know About Floating-Point Arithmetic, Cancellation. **Práctica relacionada** · [[14 · Física y simulación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Redondeo y pérdida de precisión por cancelación». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.NA](https://arxiv.org/list/math.NA/recent) · [floating point error](https://arxiv.org/search/?query=floating+point+error&searchtype=all)
+%% taller:fin %%
 
 ## Mis preguntas
 

@@ -17,7 +17,25 @@
    "y": 72,
    "width": 160,
    "height": 50
+  },
+  {
+   "id": "615122c5d5be8ffe",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/02 Biología/BIO-01 - Escala y geometría de los organismos.md",
+   "x": 249,
+   "y": 72,
+   "width": 575,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "9bc55fec1f437fe3",
+   "fromNode": "7d2f10ddf6bced00",
+   "fromSide": "right",
+   "toNode": "615122c5d5be8ffe",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

@@ -35,6 +35,46 @@ titulo_original: Software Construction Fundamentals
 - [[swe-at-google|abseil / Software Engineering at Google]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 4.2 - Gestión de la construcción]]
+
+**Entrada** · [[Fundamentos de programación]]
+
+### Prueba sin apuntes
+
+¿Por qué preferir una función que recibe explícitamente la fecha a leer siempre el reloj global?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Permite probar días límite de manera reproducible y hace visible la dependencia.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-4-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Fundamentos de construcción](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20construcci%C3%B3n) · Software Construction Fundamentals · [[Def · Contrato|Contrato]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Minimizing Complexity» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Contrato
+> Precondiciones y resultados delimitan la responsabilidad de una función.
+>
+> Una longitud acotada nunca supera n. Con n=0 no necesita leer ningún carácter.
+>
+> **Prueba** · Formula una postcondición comprobable y un caso de frontera.
+>
+> **Lectura de contraste** · SWEBOK v4, cap. 4. **Práctica relacionada** · [[02 · C y contratos]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Applying Standards in Construction». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [code review](https://arxiv.org/search/?query=code+review&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

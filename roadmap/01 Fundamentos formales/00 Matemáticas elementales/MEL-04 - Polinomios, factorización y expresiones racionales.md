@@ -63,6 +63,46 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 - [[rohrer-taylor-2007|The shuffling of mathematics problems improves learning]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[MEL-03 - Gráficas y sistemas de ecuaciones lineales]] · [[MEL-05 - Raíces y ecuaciones cuadráticas]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Puedes sustituir (x²−9)/(x−3) por x+3 para todo x?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El factor x−3 se cancela solo si x≠3. La fracción original no está definida en 3.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Polinomios, factorización y expresiones racionales](https://es.wikipedia.org/wiki/Special:Search?search=Polinomios%2C%20factorizaci%C3%B3n%20y%20expresiones%20racionales) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Add and Subtract Polynomials (Elementary Algebra §6.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Proporciones
+> Un cambio relativo depende de la base.
+>
+> 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
+>
+> **Prueba** · ¿Qué descuento deshace el aumento?
+>
+> **Lectura de contraste** · OpenStax Prealgebra 2e §6.3. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Use Direct and Inverse Variation (Elementary Algebra §8.9)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -45,6 +45,46 @@ titulo_original: Communication
 - Communicating to solve problems or make recommendations in the workplace, such as raising ethical concerns or addressing accessibility issues · *KA Core* ^t08
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SEP-DEIA - Diversidad, equidad, inclusión y accesibilidad]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Cómo presentarías un error de 2 % a un público no especialista?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Explica el denominador y un caso concreto, por ejemplo dos fallos por cien intentos observados, junto con incertidumbre y condiciones.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sep-communication --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Comunicaci%C3%B3n) · Communication · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Oral, written, and electronic team and group communication» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Minimización de datos
+> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+>
+> Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
+>
+> **Prueba** · Diseña una exportación pública de progreso con ejemplos ficticios.
+>
+> **Lectura de contraste** · ACM Code of Ethics, §1.6. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Communicating to solve problems or make recommendations in the workplace, such as raising ethical concerns or addressing accessibility issues». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [algorithmic fairness](https://arxiv.org/search/?query=algorithmic+fairness&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

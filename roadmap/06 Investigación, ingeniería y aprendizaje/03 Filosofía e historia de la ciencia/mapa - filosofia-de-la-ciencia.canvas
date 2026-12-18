@@ -17,7 +17,25 @@
    "y": 72,
    "width": 480,
    "height": 50
+  },
+  {
+   "id": "f06861b102543aba",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/FIL-01 - Predicciones rivales y evidencia.md",
+   "x": 624,
+   "y": 72,
+   "width": 525,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "e187ae8619106e90",
+   "fromNode": "9b2d9a2449baca13",
+   "fromSide": "right",
+   "toNode": "f06861b102543aba",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

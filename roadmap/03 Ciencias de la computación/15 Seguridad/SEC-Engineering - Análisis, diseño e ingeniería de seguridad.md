@@ -62,6 +62,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[thompson-1984|Reflections on trusting trust]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SEC-Crypto - Criptografía]] · [[SEC-Forensics - Informática forense]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué límite de confianza separarías entre una aplicación y un archivo importado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El contenido externo requiere validación de formato y límites antes de incorporarlo al estado interno.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sec-engineering --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Análisis, diseño e ingeniería de seguridad](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%2C%20dise%C3%B1o%20e%20ingenier%C3%ADa%20de%20seguridad) · Security Analysis, Design, and Engineering · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Security engineering goals: building systems that remain dependable despite errors, accidents, or malicious adversaries (See also: SE-Construction, SE-Validation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Mínimo privilegio
+> Cada tarea debe recibir solo los permisos necesarios.
+>
+> Un visor de informes necesita leer los informes pero no modificarlos.
+>
+> **Prueba** · Dibuja una matriz de operaciones permitidas y denegadas con roles ficticios.
+>
+> **Lectura de contraste** · Saltzer y Schroeder, The Protection of Information in Computer Systems, principios. **Práctica relacionada** · [[11 · Laboratorio xv6]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Considerations for trustworthy computing, e.g., tamper resistant packaging, trusted boot, trusted kernel, hardware root of trust, software signing and verification». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CR](https://arxiv.org/list/cs.CR/recent) · [access control](https://arxiv.org/search/?query=access+control&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

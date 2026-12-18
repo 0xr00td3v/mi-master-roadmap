@@ -15,3 +15,15 @@ Archivo con código o datos traducidos y metadatos que permiten enlazarlos.
 **Practica** · [[05 · Objetos y ELF]] · [[Glosario]]
 
 **Para ampliar** · [elf(5) · encabezado](https://man7.org/linux/man-pages/man5/elf.5.html)
+
+## Comprueba el contexto
+
+**Antes** · Compilación separada. Dibuja el lugar que ocupa Archivo objeto en el esquema del reto.
+
+> referencia → resolución → dirección
+
+**Caso límite del reto** · Un archivo con firma ELF puede ser un objeto reubicable. Encontrar la firma no demuestra que sea ejecutable.
+
+**Pista histórica** · La ABI de System V documentó ELF para interoperar entre herramientas y arquitecturas.
+
+[Buscar Archivo objeto en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Archivo%20objeto) · [[Seminarios por área]]

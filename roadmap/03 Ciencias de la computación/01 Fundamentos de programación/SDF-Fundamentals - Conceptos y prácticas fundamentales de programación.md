@@ -87,6 +87,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[sicp|Welcome to the SICP Web Site]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SDF-Algorithms - Algoritmos en la programación básica]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué devuelve un contador que inicia en cero e incrementa mientras sea menor que tres?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Se ejecutan tres incrementos y termina en 3. La condición se evalúa cuatro veces.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-fundamentals --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Conceptos y prácticas fundamentales de programación](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20y%20pr%C3%A1cticas%20fundamentales%20de%20programaci%C3%B3n) · Fundamental Programming Concepts and Practices · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Basic concepts such as variables, primitive data types, expressions, and their evaluation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Estado
+> Una asignación usa el estado previo y produce un valor nuevo.
+>
+> Con x=2, ejecutar dos veces x=x+3 deja 8. La expresión no es una igualdad algebraica.
+>
+> **Prueba** · Reconstruye una traza con cero, una y cuatro iteraciones.
+>
+> **Lectura de contraste** · Think Python 3, cap. 2. **Práctica relacionada** · [[01 · Terminal y primer programa]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Develop a security mindset.». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [programming education](https://arxiv.org/search/?query=programming+education&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -44,10 +44,10 @@ FORD 1.2, CS2023, CCS2012, OSSU, TYCS, MIT 6-3, ETH
 - [[Interacción persona-computador]] · cobertura `profunda`
 - [[Seguridad]] · cobertura `profunda`
 - [[Plataformas especializadas]] · cobertura `profunda`
-- [[Computación científica]] · cobertura `esqueleto`
-- [[Computación cuántica]] · cobertura `esqueleto`
-- [[Ciencia de datos]] · cobertura `esqueleto`
-- [[Bioinformática y biología computacional]] · cobertura `esqueleto`
+- [[Computación científica]] · cobertura `basica`
+- [[Computación cuántica]] · cobertura `basica`
+- [[Ciencia de datos]] · cobertura `basica`
+- [[Bioinformática y biología computacional]] · cobertura `basica`
 
 ## Mapa
 

@@ -17,7 +17,25 @@
    "y": 72,
    "width": 160,
    "height": 50
+  },
+  {
+   "id": "36f6fe893cabd836",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/01 Química/QUI-01 - Energía de un fotón y espectros.md",
+   "x": 235,
+   "y": 72,
+   "width": 512,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "d33ad90fd83355cf",
+   "fromNode": "80fcecd1b419840f",
+   "fromSide": "right",
+   "toNode": "36f6fe893cabd836",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

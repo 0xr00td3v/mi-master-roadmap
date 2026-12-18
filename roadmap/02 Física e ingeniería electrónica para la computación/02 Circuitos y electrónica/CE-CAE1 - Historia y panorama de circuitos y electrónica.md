@@ -32,7 +32,10 @@ titulo_original: History and Overview
 
 ## Temas
 
-- *La fuente no publica temas para esta unidad; consulta los objetivos y las fuentes.*
+*Ampliación didáctica propia. La fuente curricular no enumera subtemas para esta unidad.*
+
+- De los componentes discretos al circuito integrado ^t01
+- Conmutación digital frente a amplificación analógica ^t02
 
 ## Dónde leer
 
@@ -48,6 +51,46 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 - [[openstax-uphys2|Preface - University Physics Volume 2 – OpenStax]] · acceso: abierto
 - [[horowitz-hill|The art of electronics]] · acceso: restringido
 %% gen:fin %%
+
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[CE-CAE2 - Herramientas, normas y restricciones de ingeniería]]
+
+**Entrada** · [[Física para la computación]]
+
+### Prueba sin apuntes
+
+¿Qué cambió al integrar varios transistores en una pastilla frente a montarlos por separado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Se trasladaron muchas conexiones a la fabricación del chip. Esto acortó interconexiones y permitió mayor densidad.
+
+Practica en la terminal con `python3 estudio.py examen --tema ce-cae1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Historia y panorama de circuitos y electrónica](https://es.wikipedia.org/wiki/Special:Search?search=Historia%20y%20panorama%20de%20circuitos%20y%20electr%C3%B3nica) · History and Overview · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «De los componentes discretos al circuito integrado» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Ley de Ohm
+> En una resistencia ideal la corriente es proporcional a la diferencia de potencial.
+>
+> En simulación, 3 V sobre 1 kΩ producen 3 mA y disipan 9 mW.
+>
+> **Prueba** · Duplica la tensión en el simulador y comprueba cómo escala la potencia.
+>
+> **Lectura de contraste** · OpenStax University Physics 2 §§9.4–9.5. **Práctica relacionada** · [[07 · Lógica digital]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Conmutación digital frente a amplificación analógica». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.ins-det](https://arxiv.org/list/physics.ins-det/recent) · [electronic noise measurement](https://arxiv.org/search/?query=electronic+noise+measurement&searchtype=all)
+%% taller:fin %%
 
 ## Mis preguntas
 

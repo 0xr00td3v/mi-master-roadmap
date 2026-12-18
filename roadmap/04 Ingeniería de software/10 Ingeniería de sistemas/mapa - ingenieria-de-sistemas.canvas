@@ -17,7 +17,25 @@
    "y": 72,
    "width": 318,
    "height": 50
+  },
+  {
+   "id": "9d674b88690a5e46",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/ISYS-01 - Presupuestos de latencia y verificación.md",
+   "x": 451,
+   "y": 72,
+   "width": 625,
+   "height": 50
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "id": "a663d87841c43048",
+   "fromNode": "4552adb0b7eadad8",
+   "fromSide": "right",
+   "toNode": "9d674b88690a5e46",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
 }

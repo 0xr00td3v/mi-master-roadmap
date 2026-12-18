@@ -51,6 +51,46 @@ titulo_original: Software Development Practices
 - [[thinkpython3|Think Python, 3rd edition - Think Python]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SDF-Algorithms - Algoritmos en la programación básica]] · [[SDF-SEP - Sociedad, ética y profesión en el desarrollo]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+Una prueba pasa en tu equipo pero falla en CI. ¿Qué compararías primero?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Reproduce el comando con el mismo commit y compara versiones, directorio y datos. Cambia una condición por vez.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-practices --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Prácticas de desarrollo de software](https://es.wikipedia.org/wiki/Special:Search?search=Pr%C3%A1cticas%20de%20desarrollo%20de%20software) · Software Development Practices · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Basic testing, including test case design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Estado
+> Una asignación usa el estado previo y produce un valor nuevo.
+>
+> Con x=2, ejecutar dos veces x=x+3 deja 8. La expresión no es una igualdad algebraica.
+>
+> **Prueba** · Reconstruye una traza con cero, una y cuatro iteraciones.
+>
+> **Lectura de contraste** · Think Python 3, cap. 2. **Práctica relacionada** · [[01 · Terminal y primer programa]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Specifying functionality of a module in a natural language. Illustrative». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [programming education](https://arxiv.org/search/?query=programming+education&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

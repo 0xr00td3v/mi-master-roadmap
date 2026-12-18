@@ -1,0 +1,303 @@
+unidad	pregunta	contraste
+own-mel-01	Si un disco pasa de 80 a 100 GB, ¿qué fracción del tamaño inicial ganó?	Ganó 20/80 = 1/4, un 25 %. Dividir por 100 usaría el tamaño final.
+own-mel-02	Un servidor cobra 5 más 2 por hora. ¿Cuántas horas cuesta 19?	Resta el coste fijo antes de dividir. (19−5)/2 = 7 horas.
+own-mel-03	Compara los costes 2x+4 y 3x. ¿Cuándo se cruzan y cuál conviene después?	Coinciden en (4,12). Para x mayor que 4, la pendiente 2 crece menos.
+own-mel-04	¿Puedes sustituir (x²−9)/(x−3) por x+3 para todo x?	El factor x−3 se cancela solo si x≠3. La fracción original no está definida en 3.
+own-mel-05	Un área cuadrada mide 49. ¿Qué soluciones algebraicas y físicas hay para su lado?	x²=49 admite ±7. Una longitud selecciona 7.
+own-mel-06	¿Tiene f(x)=x² una inversa como función sobre todos los reales?	2 y −2 dan 4. Al restringir dominio y codominio a reales no negativos la raíz es su inversa.
+own-mel-07	Una tabla duplica su tamaño desde 8 hasta 1024. ¿Cuántas ampliaciones hace?	1024/8=128=2⁷. Son siete duplicaciones y ocho tamaños si cuentas el inicial.
+own-mel-08	¿Qué componentes tiene un vector de módulo 10 con ángulo de 30° desde el eje x?	x=10 cos 30°=5√3 e y=10 sen 30°=5. La suma de cuadrados devuelve 100.
+own-mel-09	Calcula la distancia y el punto medio entre (1,2) y (4,6).	Las diferencias son 3 y 4. La distancia es 5 y el punto medio (2,5 ; 4).
+own-mel-10	¿Cuántas cadenas binarias de longitud 3 tienen exactamente dos unos? ¿Qué probabilidad suman si son equiprobables?	110, 101 y 011. Son tres de ocho resultados, de modo que suman 3/8.
+swe-17-1	¿Cuándo es falsa la proposición «si compila, pasa las pruebas»?	Solo si compila y falla alguna prueba. Una compilación fallida no refuta esa implicación lógica.
+swe-17-2	Demuestra que la suma de dos impares es par sin probar casos individuales.	Escribe 2a+1 y 2b+1. Su suma es 2(a+b+1), múltiplo entero de dos.
+cs-msf-discrete	¿Puede un grafo simple no dirigido tener grados 3, 2, 2 y 2?	La suma 9 es impar y cada arista aporta dos al total. Es imposible.
+swe-17-3	En los enteros, ¿tener el mismo resto al dividir por tres es relación de equivalencia?	Sí. La igualdad de restos es reflexiva, simétrica y transitiva. Las clases corresponden a 0, 1 y 2.
+swe-17-4	Un árbol con ocho vértices recibe una arista nueva entre vértices no adyacentes. ¿Cuántos ciclos simples aparecen?	Uno. Ya existía un único camino entre los extremos y la nueva arista lo cierra.
+swe-17-7	Dos tareas periódicas se activan juntas y se repiten cada 12 y 18 segundos. ¿Cuándo volverán a coincidir?	A los 36 segundos, mínimo común múltiplo. Los múltiplos positivos anteriores no son comunes.
+swe-17-8	Elige dos revisores entre cinco. ¿Qué cambia si uno debe presidir?	Sin cargos hay 5×4/2=10 parejas. Con presidencia hay 20 asignaciones.
+swe-17-11	¿Forman los naturales positivos un grupo bajo suma?	Falta el neutro 0 y tampoco hay inversos aditivos. La asociatividad por sí sola no basta.
+cs-msf-linear	Un sistema tiene filas (1,2) y (2,4), con resultados 3 y 7. ¿Tiene solución?	La segunda fila duplica la primera, pero 7 no duplica 3. Las ecuaciones son incompatibles.
+swe-17-12	La potencia es P(t)=2t vatios durante tres segundos. ¿Cuánta energía se consume?	La integral de 0 a 3 es 9 julios. Multiplicar por la potencia final daría el doble.
+own-cal-02	Para f(x,y)=x²+3y², ¿en qué dirección desciende más rápido en (1,1)?	En la dirección de (−2,−6), el opuesto del gradiente. Divide por √40 para longitud unitaria.
+own-cal-03	Verifica si y=5e^(−2t) satisface y′=−2y con y(0)=5.	Al derivar aparece el factor −2 y al evaluar en cero la exponencial vale uno.
+cs-msf-probability	Si P(A)=0,6, P(B)=0,5 y P(A y B)=0,3, ¿son independientes?	Sí, la intersección coincide con 0,6×0,5. No son excluyentes.
+cs-msf-statistics	Mide la latencia típica en 1, 2, 2, 3 y 92 ms. ¿Por qué informar dos medidas?	La mediana es 2 ms y la media 20 ms. La demora extrema pesa mucho en la segunda.
+swe-17-9	Con dos dados justos independientes, ¿qué probabilidad tiene sumar siete?	Seis pares ordenados de los 36 equiprobables. La probabilidad es 1/6.
+swe-18-5	Dos versiones se prueban en los mismos diez equipos. ¿Qué observación usarías por equipo?	La diferencia pareada de tiempos reduce variación entre máquinas. Alterna el orden para controlar calentamiento.
+swe-17-10	Un sensor siempre lee 9,8 cuando la referencia es 10. ¿Qué tipo de error sugiere?	Alta repetibilidad con sesgo de −0,2. La magnitud del error relativo es 2 %.
+own-num-02	Para acotar √2 por bisección desde [1,2], ¿qué intervalo queda tras dos pasos?	1,5² supera 2 y 1,25² queda debajo. El intervalo es desde 1,25 hasta 1,5.
+own-fis-01	¿Cuánto trabajo realiza un campo al mover 2 C por una caída de potencial de 3 V?	Para carga positiva W=qΔV de caída, es decir 6 J. Invertir el recorrido invierte el signo.
+own-fis-02	Una señal viaja a 2×10⁸ m/s por 100 km de fibra. ¿Cuál es la demora mínima en un sentido?	100000 dividido por la velocidad da 0,0005 s, es decir 0,5 ms sin equipos intermedios.
+own-fis-03	¿Qué portadores predominan en silicio dopado con donantes y por qué sigue siendo neutro el conjunto?	Predominan electrones móviles. Los donantes ionizados dejan carga positiva que los compensa en el volumen neutro.
+own-fis-04	Un procesador disipa 20 W durante cinco minutos. ¿Qué energía debe evacuar a temperatura estable?	20 J/s por 300 s son 6000 J. En equilibrio térmico no se acumula energía neta.
+ce-cae1	¿Qué cambió al integrar varios transistores en una pastilla frente a montarlos por separado?	Se trasladaron muchas conexiones a la fabricación del chip. Esto acortó interconexiones y permitió mayor densidad.
+ce-cae2	Una resistencia de 100 Ω con tolerancia del 5 % mide 104 Ω. ¿Está dentro del intervalo nominal?	El intervalo es 95 a 105 Ω. La lectura es compatible si la incertidumbre instrumental no cambia la conclusión.
+ce-cae3	¿Qué corriente pasa por 2 kΩ con una caída de 5 V?	5/2000 A equivale a 2,5 mA. Comprueba el prefijo kilo.
+own-ele-04	Dos resistencias iguales en serie dividen 10 V. ¿Qué pasa si pones otra igual en paralelo con la inferior?	La rama inferior pasa a R/2. Sin otra carga la salida cae de 5 V a 10/3 V.
+own-ele-05	Una etapa ideal de ganancia 10 tiene salida limitada a ±5 V. ¿Puede reproducir una entrada de 0,8 V sin recorte?	Pediría 8 V y saturará. El límite de amplitud de entrada en el modelo es 0,5 V.
+cs-ar-logic	¿Qué puerta reconoce que dos bits son diferentes? Justifica con sus cuatro salidas.	XOR da 0,1,1,0 para 00,01,10,11. OR falla en el último caso.
+own-dig-02	Diseña una máquina que marque si ha recibido una cantidad impar de unos.	Dos estados, par inicial e impar. Un uno conmuta y un cero mantiene el estado.
+own-dig-03	En Verilog secuencial, ¿qué hace un flanco con a <= b y b <= a si a=1 y b=0?	Las asignaciones no bloqueantes toman valores previos. Tras actualizar quedan a=0 y b=1.
+own-sen-01	¿Es lineal el sistema y=2x+1?	Con entrada cero da uno. Incumple la condición de homogeneidad.
+own-sen-02	¿Cuántos niveles tiene un ADC ideal de ocho bits? ¿Qué paso da en un rango de 4 V con 256 intervalos iguales?	256 códigos y 4/256 V por intervalo, unos 15,625 mV.
+own-sen-03	¿Qué hace el promedio de dos muestras consecutivas con una señal alternante +1,−1?	Cancela la alternancia tras la primera pareja y conserva constantes. Es un filtro de paso bajo elemental.
+cs-spd-embedded	Cabían 500 muestras de 16 bits en 1 KiB de RAM. ¿Cuánto queda antes de contar otras estructuras?	1024−1000=24 bytes. Pila y metadatos pueden hacer inviable el diseño.
+cs-spd-robot	Un robot de dos ruedas iguales avanza con la derecha más rápida que la izquierda. ¿Hacia dónde gira sin deslizamiento?	Hacia la izquierda. El lado más lento recorre el arco interior.
+own-emb-01	Un temporizador recibe 1 MHz y divide por 100. ¿Cuántos pulsos divididos forman 10 ms?	Quedan 10000 pulsos por segundo. Se necesitan 100 pulsos, o contar de 0 a 99.
+own-emb-02	Una tarea tarda hasta 3 ms y otra la bloquea 4 ms. ¿Puedes garantizar un plazo de 6 ms si ambas cotas coinciden?	No. Solo bloqueo y ejecución pueden sumar 7 ms, incluso antes de otros costes.
+cs-sdf-fundamentals	¿Qué devuelve un contador que inicia en cero e incrementa mientras sea menor que tres?	Se ejecutan tres incrementos y termina en 3. La condición se evalúa cuatro veces.
+cs-sdf-algorithms	¿Por qué inicializar el máximo de una lista con cero falla en [−5,−2]?	Ningún elemento supera cero. Inicia con el primero y especifica el caso vacío.
+cs-sdf-practices	Una prueba pasa en tu equipo pero falla en CI. ¿Qué compararías primero?	Reproduce el comando con el mismo commit y compara versiones, directorio y datos. Cambia una condición por vez.
+cs-sdf-sep	¿Necesitas registrar el texto completo de cada nota para medir minutos estudiados?	Bastan duraciones y, si procede, identificadores mínimos. Justifica cualquier dato adicional y su retención.
+cs-al-foundational	Inserta A, B y C. ¿Qué devuelve la primera extracción en pila y en cola?	La pila devuelve C por orden inverso. La cola devuelve A por orden de llegada.
+cs-al-strategies	Con monedas 1, 3 y 4, ¿es óptimo tomar siempre la mayor para formar 6?	El método voraz da 4+1+1. Dos monedas de 3 mejoran la solución.
+cs-al-sep	Dos solicitudes empatan. ¿Qué sesgo puede introducir ordenar siempre por antigüedad del registro?	Quien llegó antes recibe ventaja persistente. Compara esperas por cohorte y declara el criterio de desempate.
+cs-al-complexity	Si duplicas n, ¿cómo cambia el término dominante n² frente a n?	El cuadrático se multiplica por cuatro y el lineal por dos. No predice por sí solo el tiempo a tamaño pequeño.
+cs-al-models	¿Qué memoria necesita un autómata para aceptar cadenas que terminan en 01?	Puede mantener el sufijo útil vacío, 0 o 01. Distingue así tres estados sin guardar la cadena completa.
+cs-fpl-oop	Un rectángulo mutable permite cambiar ancho sin tocar altura. ¿Qué contrato rompe un cuadrado que fuerza ambos lados iguales?	Viola la independencia prometida por el tipo base. Un cliente puede observar el cambio de altura inesperado.
+cs-fpl-functional	Evalúa filtrar pares y luego duplicar en [1,2,3]. ¿Conmutan ambas operaciones?	Primero filtrar da [4]. Duplicar antes hace pares todos los elementos y produce [2,4,6].
+cs-fpl-logic	De padre(A,B) y padre(B,C), ¿qué regla permite deducir abuelo(A,C)?	Busca un mismo intermediario Y en padre(X,Y) y padre(Y,Z). Sin esa variable compartida habría falsos positivos.
+cs-fpl-scripting	¿Por qué encerrar entre comillas una variable de shell que contiene un nombre con espacios?	La expansión entre comillas conserva un argumento único y evita la separación de palabras y la expansión de patrones.
+cs-fpl-parallel	Separa una suma de ocho valores en dos tareas. ¿Qué comunicación necesitas al final?	Cada tarea emite su suma parcial y una reducción combina ambas. Evita actualizar un acumulador común por elemento.
+cs-fpl-aspect	¿Qué riesgo introduce registrar tiempos mediante un aspecto aplicado a todos los métodos públicos?	Incluye métodos no previstos y puede contar llamadas anidadas varias veces. Delimita los puntos de unión.
+cs-fpl-types	¿Qué diferencia hay entre aceptar un entero opcional y usar −1 como ausencia?	Un tipo opcional mantiene distinguibles la ausencia y cualquier entero legítimo, incluido −1.
+cs-fpl-constructs	Una clausura captura un contador mutable. ¿Qué debe persistir tras terminar la función creadora?	El entorno de la variable capturada debe sobrevivir mientras la clausura lo use.
+cs-fpl-pragmatics	Dos lenguajes permiten el mismo algoritmo. ¿Qué medirías antes de elegir uno para un servicio?	Prueba carga representativa, memoria, arranque y disponibilidad de bibliotecas con criterios fijados antes de medir.
+cs-fpl-design	¿Qué coste tiene permitir conversiones implícitas entre texto y números?	Reduce escritura pero puede volver ambiguo el significado de una suma. Define y prueba el caso de un número y una cadena.
+cs-fpl-sep	¿Por qué incluir mensajes de error claros al evaluar un lenguaje para principiantes?	El diagnóstico afecta la capacidad de corregir sin ayuda. Compara tiempos y errores repetidos en tareas equivalentes.
+cs-fpl-translation	¿Qué etapa separa los caracteres de suma(12) en unidades reconocibles?	El analizador léxico produce identificador, paréntesis, literal y cierre. El parser determina la estructura de llamada.
+cs-fpl-abstraction	¿Por qué puede omitirse un paréntesis en un AST y conservarse el significado?	La estructura del árbol ya fija la agrupación. Para reconstruir el formato original sí puede hacer falta el texto.
+cs-fpl-syntax	¿Cómo debe agruparse 8−3−2 con asociatividad izquierda?	Primero 8−3 y luego menos 2, resultado 3. La agrupación derecha produciría 7.
+cs-fpl-semantics	Un nombre bien escrito en sintaxis nunca se declaró. ¿Cuándo lo detectaría un lenguaje de declaraciones obligatorias?	La resolución de nombres consulta el entorno del ámbito durante el análisis semántico.
+cs-fpl-analysis	Una variable se inicializa solo en una rama de un condicional. ¿Es seguro leerla al salir?	No en general. Para asignación definida se necesita la propiedad en todos los caminos alcanzables.
+cs-fpl-code	Genera instrucciones de pila para (2+3)×4.	Apila 2 y 3, suma, apila 4 y multiplica. Al final queda 20.
+cs-fpl-systems	¿Por qué cada llamada recursiva necesita su propio estado local en el modelo de pila?	El retorno debe recuperar parámetros y temporales de la llamada suspendida. Un único espacio podría sobrescribirlos.
+cs-fpl-formalism	¿Qué regla de evaluación distingue cortocircuito de evaluación estricta en falso Y expresión?	El cortocircuito devuelve falso sin evaluar el segundo operando. Esto importa si tiene efectos o no termina.
+cs-fpl-methodologies	Para sumar los primeros k elementos, ¿qué invariante relaciona acumulador e índice?	Antes de procesar i el acumulador equivale a la suma de los índices menores que i. En i=0 la suma es vacía.
+cs-ar-representation	Interpreta 11111110 como entero sin signo de ocho bits y como complemento a dos.	Sin signo vale 254. En complemento a dos se resta 256 y resulta −2.
+cs-ar-assembly	¿Por qué guardar un registro antes de llamar a otra función?	Si la convención permite al llamado sobrescribirlo, el llamador debe preservar cualquier valor que necesite después.
+cs-ar-memory	Una caché tiene 4 líneas directas. ¿Qué ocurre al alternar bloques 0 y 4 desde vacío?	Ambos índices son cero al tomar módulo 4. Cada referencia expulsa al otro bloque, por lo que todas fallan.
+cs-ar-io	¿Qué trabajo ahorra DMA al transferir un bloque de disco?	El controlador mueve el bloque sin una instrucción de CPU por palabra. El procesador aún configura y gestiona la finalización.
+cs-ar-organization	Una instrucción necesita el resultado de la anterior. ¿Qué problema surge en una tubería?	Una dependencia de lectura tras escritura puede exigir reenvío del resultado o esperar ciclos hasta que esté listo.
+cs-ar-heterogeneity	La CPU tarda 10 ms. La GPU calcula en 2 ms pero transferir cuesta 9 ms. ¿Conviene una sola operación?	El tiempo total sin solapamiento es 11 ms. Reutilizar datos en varios cálculos podría cambiar el balance.
+cs-ar-security	¿Por qué una aplicación normal no debería poder cambiar la tabla de páginas del sistema?	Podría invalidar el aislamiento. El hardware reserva esa operación al nivel privilegiado y el núcleo media las solicitudes.
+cs-ar-quantum	Un qubit se prepara con amplitudes reales 3/5 y 4/5. ¿Qué probabilidades se observan en esa base?	Los cuadrados son 9/25 y 16/25. Suman uno y cada medición produce un solo resultado.
+cs-ar-sep	Fabricar un equipo cuesta 300 kg de CO₂ equivalente y usarlo ahorra 50 kg anuales. ¿Cuándo compensa?	Seis años en el modelo lineal, suponiendo ahorro constante y sin otros cambios de ciclo de vida.
+cs-sf-overview	Describe el viaje de un carácter desde una aplicación hasta un archivo.	La biblioteca puede almacenarlo en un búfer, el núcleo procesa la escritura y el almacenamiento puede completarse después. Escribir no garantiza persistencia inmediata.
+cs-sf-foundations	¿Cuál es la diferencia entre la interfaz de una pila y su representación?	La interfaz define apilar y retirar en orden LIFO. Un array o una lista pueden implementar el mismo contrato.
+cs-sf-resource	Una cola recibe 120 tareas por segundo y atiende 100. ¿Cuánto crece en medio minuto?	A carga constante, sin descartes ni límites, suma 20 por segundo, es decir 600 tareas.
+cs-sf-performance	Dos etapas en serie tardan 2 y 5 ms. ¿Qué tasa alcanza una tubería ideal tras llenarse?	La etapa lenta limita a un resultado cada 5 ms, unos 200 por segundo. La latencia inicial sigue siendo 7 ms.
+cs-sf-evaluation	¿Por qué medir la mediana y el percentil 99 de un servicio?	La mediana describe el centro y el percentil alto revela esperas largas que el centro puede ocultar.
+cs-sf-reliability	Dos componentes independientes en serie tienen disponibilidad 0,99 cada uno. ¿Cuál es la conjunta?	Ambos deben estar disponibles. El producto es 0,9801.
+cs-sf-security	¿Qué diferencia hay entre identificar a un usuario y permitirle editar una nota?	Autenticar comprueba la identidad declarada. Autorizar evalúa el permiso concreto sobre la nota.
+cs-sf-design	Un cliente repite una solicitud tras un corte. ¿Cómo evitar registrar dos veces la misma compra?	Usa un identificador estable por operación y registra atómicamente su resultado para reutilizarlo ante reintentos.
+cs-sf-sep	¿Por qué revisar consumos y tiempos por grupo de usuarios además del promedio global?	Un agregado puede ocultar degradación concentrada en conexiones lentas o dispositivos modestos.
+cs-os-purpose	¿Qué abstrae el sistema operativo al ofrecer un archivo?	Presenta datos con nombre y operaciones de acceso sin exigir que cada aplicación gestione bloques físicos y controladores.
+cs-os-principles	¿Por qué separar mecanismo y política en un planificador?	El cambio de contexto es el mecanismo. Elegir qué tarea sigue es la política, que puede variar sin rehacer todo el cambio.
+cs-os-concurrency	¿Qué puede pasar si dos hilos adquieren dos bloqueos en orden inverso?	Cada uno puede esperar al otro. Un orden global uniforme elimina ese ciclo de espera.
+cs-os-protection	Un archivo solo permite lectura a un rol. ¿Qué dos pruebas mínimas requiere el contrato?	Comprueba lectura correcta y rechazo de escritura con ese rol, verificando que el contenido permanece igual.
+cs-os-scheduling	Llegan juntas tareas de 8 y 2 ms. ¿Qué espera media da ejecutar primero la corta frente a la larga?	Sin interrupciones ni sobrecoste, la corta primero da (0+2)/2=1 ms y la larga primero da 4 ms.
+cs-os-process	Un proceso ejecuta fork dos veces y todos continúan. ¿Cuántos procesos llegan al final si todo funciona?	Se duplica la población en cada llamada. Terminan cuatro, contando al original.
+cs-os-memory	Con páginas de 4 KiB, ¿qué página y desplazamiento corresponden a 8195?	8195=2×4096+3. Es la página 2 y el desplazamiento 3 contando desde cero.
+cs-os-devices	¿Cuándo puede convenir una interrupción frente a consultar repetidamente un dispositivo?	Con sucesos infrecuentes ahorra consultas vacías. A tasas altas debe medirse el coste de manejar cada interrupción.
+cs-os-files	En Unix se borra el último nombre de un archivo abierto. ¿Qué ocurre con el descriptor existente?	Puede seguir usándose. El espacio se libera cuando desaparecen las últimas referencias pertinentes.
+cs-os-virtualization	¿Qué diferencia de aislamiento hay entre dos máquinas virtuales completas y dos contenedores convencionales?	Las máquinas virtuales pueden ejecutar núcleos invitados distintos. Los contenedores del mismo anfitrión comparten su núcleo.
+cs-os-faults	¿Por qué ensayar la restauración si ya existe una copia de seguridad?	La copia podría estar incompleta o no ser recuperable. Una restauración aislada mide integridad y tiempo real de recuperación.
+cs-os-sep	¿Qué coste social tiene dejar sin actualizaciones un sistema operativo de uso extendido?	Traslada riesgos y costes de sustitución, especialmente a quien depende de hardware antiguo. Examina plazos y alternativas de soporte.
+cs-nc-fundamentals	¿Cuánto tarda en serializarse una trama de 1500 bytes a 100 Mbit/s sin otros costes?	Son 12000 bits divididos por 100 millones por segundo, 120 microsegundos.
+cs-nc-applications	¿Qué pregunta responde DNS y cuál responde HTTP al abrir una página?	DNS puede localizar la dirección asociada al nombre. HTTP expresa la solicitud del recurso y devuelve una respuesta.
+cs-nc-reliability	Si se pierde el acuse de un mensaje entregado, ¿por qué puede llegar un duplicado?	El emisor puede retransmitir al vencer el plazo. La identidad del mensaje permite reconocer la repetición.
+cs-nc-routing	Hay caminos A–B–D de coste 2+3 y A–C–D de coste 1+5. ¿Qué siguiente salto minimiza coste?	B, porque el total es 5 frente a 6. Elegir solo el primer tramo más barato falla.
+cs-nc-singlehop	¿Qué sucede si dos estaciones transmiten a la vez por un medio compartido sin coordinación?	Las señales pueden interferir y obligar a retransmitir. Un reparto temporal evita esa coincidencia.
+cs-nc-security	¿Qué se pierde al omitir la validación del certificado de un servidor?	Se pierde la garantía de identidad del extremo. El cifrado por sí solo no autentica al destinatario esperado.
+cs-nc-mobility	¿Por qué cambiar de punto de acceso no siempre cambia la dirección IP?	El nuevo enlace puede seguir dentro de la misma subred. El cambio físico y el cambio de red IP son distintos.
+cs-nc-emerging	¿Qué compararías al decidir entre computación en el borde y en la nube?	Mide latencia completa, tráfico, privacidad y coste con la misma tarea, incluyendo los tiempos de transferencia.
+cs-pdc-programs	¿Qué dependencia impide calcular en paralelo todos los elementos de a[i]=a[i−1]+1 de forma directa?	Cada iteración lee el resultado de la previa. Reformular mediante el valor inicial puede eliminar la dependencia.
+cs-pdc-communication	Enviar diez mensajes cuesta 2 ms fijos por envío más 1 ms por dato. ¿Qué ahorra agrupar diez datos?	Separados cuestan 30 ms. Juntos 12 ms. Se ahorran 18 ms si la parte variable es lineal.
+cs-pdc-coordination	¿Por qué una barrera necesita conocer a los participantes de una fase?	Solo se libera cuando llegan todos los esperados. Si uno abandona sin avisar, los demás podrían esperar indefinidamente.
+cs-pdc-evaluation	Una tarea tarda 80 s en serie y 25 s con cuatro trabajadores. Calcula aceleración y eficiencia.	La aceleración es 80/25=3,2 y la eficiencia 3,2/4=80 %.
+cs-pdc-algorithms	¿Cuántas rondas requiere sumar 16 números por parejas en un árbol equilibrado?	Cuatro rondas paralelas, con 8, 4, 2 y 1 sumas. El trabajo total sigue siendo 15 sumas.
+cs-dm-data	Si corriges un dato de origen, ¿qué informes debes revisar?	Sigue las dependencias desde la fuente hacia transformaciones, agregados y salidas materializadas. Registra la versión corregida.
+cs-dm-core	Una transferencia descuenta saldo y falla antes de abonarlo. ¿Qué garantiza la atomicidad?	Que el conjunto se confirma entero o se revierte. El descuento aislado no debe persistir.
+cs-dm-modeling	¿Cómo representarías alumnos que cursan varias materias con varios alumnos cada una?	Crea una entidad de matrícula con referencias a alumno y materia, incluyendo periodo si hay repeticiones.
+cs-dm-relational	¿Qué evita una clave foránea desde pedido a cliente?	Impide referenciar un cliente inexistente cuando la restricción está activa y el valor no es nulo.
+cs-dm-querying	¿Qué diferencia hay entre COUNT(*) y COUNT(columna) con tres filas y un nulo?	La primera expresión cuenta tres filas y la segunda dos valores no nulos.
+cs-dm-processing	¿Por qué una consulta que devuelve casi todas las filas podría ignorar un índice?	Recorrer la tabla de forma secuencial puede costar menos que buscar casi todas las filas mediante accesos adicionales.
+cs-dm-internals	¿Cuántas filas de 100 bytes caben en una página de 4096 bytes sin cabecera ni fragmentación?	Caben 40 filas enteras y sobran 96 bytes. El espacio de gestión reduciría la capacidad.
+cs-dm-nosql	¿Cuándo facilita las lecturas almacenar un pedido y sus líneas en un solo documento?	Cuando se consultan juntos y su tamaño es acotado. Una línea compartida y mutable introduce costes de consistencia.
+cs-dm-security	¿Por qué retirar el nombre de una tabla de personas puede ser insuficiente para anonimizarla?	Combinaciones raras de edad, localidad y fecha aún pueden identificar a alguien. Evalúa la necesidad de cada atributo.
+cs-dm-analytics	Una tienda vende 1 artículo a 100 y otra 9 a 10. ¿Qué precio medio por artículo se obtuvo?	Los ingresos suman 190 para 10 artículos. El promedio ponderado es 19, no 55.
+cs-dm-distributed	Una lectura desde una réplica devuelve el valor anterior tras escribir. ¿Qué garantía falta?	Falta lectura de las propias escrituras para esa sesión. La propagación asíncrona puede explicar el retraso.
+cs-dm-unstructured	En JSON, ¿equivale un atributo ausente a uno presente con valor null?	Son estados distintos. Define en el esquema si significan desconocido, borrado o falta de envío.
+cs-dm-sep	¿Qué sesgo puede introducir borrar todas las filas incompletas?	Si la ausencia se concentra en un grupo, su representación se reduce. Compara las distribuciones antes y después.
+cs-ai-introduction	¿Por qué una única cifra de acierto no basta para valorar un agente?	Hay que fijar tarea, entorno, coste de errores y recursos. Compara con una línea base bajo las mismas condiciones.
+cs-ai-search	¿Garantiza la búsqueda en anchura el camino de menor coste si las aristas tienen pesos distintos?	Minimiza saltos, no coste arbitrario. Un tramo de coste 10 pierde frente a dos de coste 2.
+cs-ai-krr	¿Cómo representarías que un canario es ave y que las aves tienen alas sin repetir propiedades?	Una relación de clase permite herencia. Declara excepciones cuando la propiedad tenga carácter típico.
+cs-ai-lrr	De P implica Q y Q verdadera, ¿puedes deducir P?	No. El caso P falsa y Q verdadera satisface ambas premisas.
+cs-ai-probability	Una enfermedad afecta al 1 %. Una prueba detecta todos los casos y da 10 % de positivos falsos entre sanos. ¿Qué fracción de positivos son casos?	En 1000 personas se esperan 10 verdaderos y 99 falsos. La fracción es 10/109, cerca de 9,2 %.
+cs-ai-ml	¿Qué problema hay si normalizas usando todo el conjunto antes de separar la evaluación?	Las estadísticas del conjunto reservado influyen en el ajuste. Estima media y escala en entrenamiento y aplícalas sin recalcular.
+cs-ai-planning	Una puerta requiere llave y la llave está en otra sala. ¿Qué condición debe resolver primero el plan?	Debe alcanzar la llave, recogerla y llegar a la puerta antes de desbloquear. Verifica los efectos de cada acción.
+cs-ai-agents	¿Por qué un agente con sensores parciales mantiene un estado interno?	Dos situaciones distintas pueden producir la misma observación. El historial ayuda a distinguirlas.
+cs-ai-nlp	¿Por qué una bolsa de palabras puede confundir «Ana llama a Luis» y «Luis llama a Ana»?	Las frecuencias son iguales pero el orden cambia los roles. Una representación secuencial conserva esa información.
+cs-ai-robotics	El robot cree estar en x=2 y mide x=3 con ruido. ¿Por qué no sustituir siempre la estimación por 3?	Ambas estimaciones tienen incertidumbre. La actualización debe ponderar su fiabilidad relativa.
+cs-ai-vision	¿Qué salida da un filtro de diferencias entre píxeles vecinos en una región uniforme?	Cero en el interior, porque resta valores iguales. Un cambio de intensidad produce respuesta distinta.
+cs-ai-sep	¿Qué dos errores compararías antes de desplegar un clasificador de ayuda estudiantil?	Denegar ayuda a quien la necesita y otorgarla indebidamente tienen costes distintos. Evalúa tasas por grupo y posibilidad de apelación.
+cs-git-fundamentals	En una imagen de 800 por 600 con cuatro bytes por píxel, ¿cuánta memoria plana necesitas?	800×600×4=1920000 bytes sin compresión ni relleno.
+cs-git-visualization	¿Por qué un eje vertical que empieza en 99 puede exagerar la diferencia entre 100 y 101 en barras?	Las alturas visibles quedan en proporción uno a dos. Muestra el origen o cambia a un gráfico de puntos con escala explícita.
+cs-git-rendering	Dos fragmentos opacos cubren el mismo píxel. ¿Cómo decide el búfer de profundidad cuál queda?	Compara la profundidad almacenada con la entrante según la convención y conserva la más cercana.
+cs-git-modeling	¿Cuántos triángulos hacen falta para representar las seis caras planas de un cubo sin subdivisiones adicionales?	Dos por cuadrado, doce en total. Hay varias diagonales posibles.
+cs-git-shading	¿Qué ocurre con la componente difusa de Lambert si la luz es perpendicular a la normal?	El producto escalar es cero, de modo que la contribución difusa directa de esa luz se anula.
+cs-git-animation	Interpola linealmente entre las posiciones 2 y 10 al recorrer una cuarta parte del intervalo.	2+0,25×(10−2)=4. La velocidad es constante dentro del tramo.
+cs-git-simulation	Para una velocidad constante de 3 m/s, ¿qué desplazamiento corresponde a un paso de 20 ms?	3×0,020=0,06 m. Confundir milisegundos con segundos multiplica el resultado por mil.
+cs-git-immersion	¿Por qué medir la latencia entre mover la cabeza y actualizar la imagen en realidad virtual?	Un desfase entre movimiento percibido y visualizado puede causar incomodidad aun con buena resolución.
+cs-git-interaction	Un elemento visual se desplaza pero el clic sigue activo en la ubicación anterior. ¿Qué revisarías?	Comprueba si dibujo y detección de entrada usan la misma transformación de coordenadas.
+cs-git-image	Aplica una media de tres muestras a 0, 90 y 0. ¿Qué ocurre con el pico?	La salida central es 30. El suavizado reduce picos y puede borrar detalles.
+cs-git-physical	Un botón físico genera varios cambios al pulsarlo una vez. ¿Cómo distinguir pulsación y rebote?	Registra tiempos y exige estabilidad durante un intervalo justificado por las mediciones. Prueba también pulsaciones consecutivas reales.
+cs-git-sep	¿Cómo comunicar categorías de una figura a quien no distingue sus colores?	Añade patrones, formas o etiquetas y una descripción textual. Comprueba que siga siendo legible en gris.
+cs-hci-user	¿Qué pregunta revela mejor el uso real de una herramienta que preguntar si gusta?	Pide reconstruir la última vez que intentó una tarea y observar dónde se interrumpió, con consentimiento.
+cs-hci-accountability	¿Por qué incluir una vía para revisar una decisión automática?	Permite corregir errores, identificar responsables y conservar trazabilidad de cambios sin exponer datos innecesarios.
+cs-hci-accessibility	¿Cómo verificar que un diálogo se puede cerrar sin ratón?	Recórrelo con teclado, identifica el foco, activa el cierre y comprueba que el foco vuelva a un lugar útil.
+cs-hci-evaluation	Cinco de ocho personas terminan una tarea. ¿Cuál es la tasa observada y qué no puedes concluir?	Es 62,5 %. Sin revisar selección y tamaño de muestra no se puede generalizar a toda la población.
+cs-hci-design	¿Qué permite evaluar un prototipo de papel de una pantalla de búsqueda?	La secuencia, etiquetas y comprensión de acciones. No reproduce con fidelidad el tiempo del servidor.
+cs-hci-sep	¿Por qué ofrecer rechazar y aceptar con visibilidad comparable?	Reduce presión inducida por el diseño y permite una elección informada. Comprueba que ambas acciones sean comprensibles.
+cs-sec-foundations	Una copia de seguridad recupera datos tras un corte. ¿Qué propiedad protege principalmente?	Disponibilidad. Para proteger confidencialidad e integridad hacen falta controles adicionales.
+cs-sec-coding	¿Cuántos caracteres útiles admite un búfer de ocho bytes para una cadena C de caracteres de un byte?	Como máximo siete, reservando uno para el terminador. Comprueba la longitud antes de escribir.
+cs-sec-crypto	¿Es equivalente guardar la huella pública de un archivo a autenticar al autor?	La huella sola permite comparar con una referencia fiable. La autoría requiere un mecanismo autenticado, como una firma verificada.
+cs-sec-engineering	¿Qué límite de confianza separarías entre una aplicación y un archivo importado?	El contenido externo requiere validación de formato y límites antes de incorporarlo al estado interno.
+cs-sec-forensics	En un ejercicio con archivos ficticios, ¿por qué registrar la huella antes y después de copiar?	Ayuda a comprobar que la copia coincide con el original. Registra también fechas y responsable de custodia.
+cs-sec-governance	¿Qué debe especificar una política de revisión de permisos?	Alcance, responsable, frecuencia, evidencia y proceso para corregir permisos innecesarios.
+cs-sec-sep	¿Qué deberías hacer si una revisión autorizada descubre datos personales que no necesitas?	Detén la exposición, evita copiarlos y sigue el canal interno de notificación y minimización.
+cs-spd-common	Dos plataformas usan finales de línea diferentes. ¿Cómo evitar que se confundan con cambios de contenido?	Define una política de normalización para texto y prueba archivos de ambas procedencias. Conserva los binarios sin conversión.
+cs-spd-web	¿Qué separa la estructura, la presentación y el comportamiento en una página sencilla?	HTML proporciona estructura, CSS presentación y JavaScript puede añadir interacción. Comprueba el contenido sin scripts.
+cs-spd-mobile	Una aplicación se suspende mientras se rellena un formulario. ¿Qué estado debería poder recuperar?	Conserva el borrador necesario según consentimiento, protege datos sensibles y prueba reanudación y descarte.
+cs-spd-game	Un objeto avanza un píxel por cuadro. ¿Qué cambia al pasar de 30 a 60 cuadros por segundo?	Se duplica la velocidad por segundo. Integra velocidad por tiempo transcurrido para independizarla del refresco.
+cs-spd-interactive	¿Por qué una operación larga congela un bucle de eventos de un solo hilo?	Mientras no devuelve el control, se acumulan eventos. Divide el trabajo o ejecútalo en segundo plano y actualiza la interfaz de forma segura.
+swe-1-1	Distingue «exportar notas» de «exportar 500 notas en menos de cinco segundos».	El primero describe una función. El segundo añade una condición medible de rendimiento que necesita un entorno definido.
+swe-1-2	¿Qué pedirías a un docente que solicita una pantalla «más intuitiva»?	Que muestre una tarea real, los pasos donde se equivoca y cómo reconoce el éxito. Convierte la observación en criterio verificable.
+swe-1-3	Un requisito pide borrar todos los datos y otro conservar auditorías durante un año. ¿Cómo analizar el conflicto?	Identifica qué campos y obligaciones cubre cada requisito, negocia alcance y documenta excepciones y responsables.
+swe-1-4	Reescribe «la búsqueda es rápida» como requisito medible.	Por ejemplo, en un equipo definido con mil notas, al menos 95 de 100 consultas del conjunto de referencia terminan en 200 ms o menos.
+swe-1-5	¿Cómo validarías que la exportación sirve a quien edita con una hoja de cálculo?	Pide importar un ejemplo con tildes, comas y campos vacíos en la herramienta real y comprobar la interpretación con el usuario.
+swe-1-6	Cambia el máximo de minutos diarios de una aplicación. ¿Qué debe enlazar tu análisis de impacto?	La regla, sus formularios, validaciones, datos anteriores, documentación y pruebas de frontera.
+swe-1-7	Solo cabe una función antes de la entrega. ¿Cómo priorizar sin elegir por volumen de peticiones?	Compara valor, coste del retraso, dependencias y riesgo con criterios acordados y deja registrada la decisión.
+swe-1-8	¿Cómo detectarías requisitos sin prueba asignada usando una hoja de cálculo?	Una fila por identificador, columna de prueba y filtro de conexiones vacías. Revisa además si la prueba cubre el comportamiento.
+swe-2-1	¿Por qué separar persistencia y presentación en el planificador?	Permite cambiar de JSON a otra representación sin modificar la vista si se conserva el contrato de acceso.
+swe-2-2	¿Qué dos diagramas usarías para mostrar módulos y el orden de una importación?	Uno de componentes describe dependencias estáticas. Uno de secuencia muestra llamadas, respuestas y errores en el tiempo.
+swe-2-3	Antes de dividir un servicio, ¿qué incertidumbre resolverías con un prototipo?	Mide si el componente requiere escala independiente y cuánto cuestan las llamadas adicionales a igual carga.
+swe-2-4	Un cambio mejora la latencia y duplica el coste. ¿Cómo justificar aceptarlo?	Compara el resultado con escenarios prioritarios, límites presupuestarios y alternativas medidas bajo las mismas condiciones.
+swe-3-1	¿Qué indica que una función valida entradas, escribe archivos y además decide colores?	Mezcla responsabilidades con razones de cambio distintas. Separa transformación, persistencia y presentación y prueba sus contratos.
+swe-3-2	¿Cómo reducirías el riesgo al rediseñar la lectura de notas existentes?	Fija ejemplos de compatibilidad, construye un lector alternativo y compara ambas salidas antes de sustituir el anterior.
+swe-3-3	¿Qué favorece que un cambio de formato solo afecte a un módulo?	Alta cohesión en el lector y dependencias mediante una interfaz pequeña. Comprueba el alcance con una variante real.
+swe-3-4	¿Qué perderías si un registro de decisión solo guardara la opción ganadora?	Faltarían contexto, restricciones, opciones rechazadas y condiciones que justificarían reabrir la decisión.
+swe-3-5	Dos proveedores de calendario usan formatos distintos. ¿Qué patrón permitiría una interfaz común?	Un adaptador por proveedor traduce las representaciones externas al contrato interno.
+swe-3-6	¿Cómo medirías si una separación de módulos mejoró la mantenibilidad?	Aplica cambios equivalentes y compara módulos tocados, esfuerzo, pruebas necesarias y regresiones, indicando los posibles sesgos.
+swe-4-1	¿Por qué preferir una función que recibe explícitamente la fecha a leer siempre el reloj global?	Permite probar días límite de manera reproducible y hace visible la dependencia.
+swe-4-2	Tres funciones dependen de un lector común todavía incompleto. ¿Cómo avanzar sin bloquear todo el trabajo?	Acordar su interfaz y ejemplos, probar consumidores con una implementación mínima y programar pronto una integración real.
+swe-4-3	¿Qué debe hacer un importador si la tercera entrada es inválida?	Depende del contrato. Puede rechazar el lote antes de escribir o importar válidas y detallar omisiones. Una actualización parcial silenciosa es problemática.
+swe-4-4	¿Cuándo conviene generar código desde un esquema?	Cuando varias representaciones deben mantenerse sincronizadas y el coste del generador y su revisión queda compensado por menor duplicación.
+swe-4-5	¿Por qué make puede omitir una recompilación al cambiar una cabecera?	Si la cabecera no está declarada como dependencia, su cambio no invalida el objetivo. Declárala o genera dependencias automáticamente.
+swe-5-1	¿Una batería que pasa demuestra ausencia de defectos?	Solo aporta evidencia para las entradas, propiedades y condiciones observadas. Busca casos fuera de esa cobertura.
+swe-5-2	¿Dónde probarías que el archivo escrito por el exportador se vuelve a leer sin pérdidas?	En integración entre escritor y lector, además de las pruebas unitarias de cada componente.
+swe-5-3	El rango permitido es de 1 a 60. ¿Qué extremos probarías junto a un valor interior?	0, 1, 60 y 61 cubren ambos límites y sus vecinos exteriores. Un valor como 30 representa el interior.
+swe-5-4	Una suite recorre 18 de 20 ramas. ¿Qué porcentaje cubre y qué falta saber?	90 %. No indica si las verificaciones detectan respuestas incorrectas o si las dos ramas restantes son críticas.
+swe-5-5	¿Cuándo escribirías la prueba que reproduce una regresión?	Antes de arreglarla para demostrar que falla por la razón correcta. Consérvala tras comprobar la corrección.
+swe-5-6	¿Por qué una prueba de interfaz de escritorio no cubre completamente una aplicación móvil?	Cambian ciclo de vida, permisos, orientación y conectividad. Añade interrupciones y reanudación en el entorno objetivo.
+swe-5-7	¿Cómo evaluarías un modelo con resultados variables sin comparar un único texto exacto?	Define propiedades de salida, conjunto de casos, repeticiones, tolerancia y revisión de errores relevantes.
+swe-5-8	¿Cómo distinguir un fallo intermitente de una dependencia de orden en pruebas?	Ejecuta el caso aislado, repite con orden aleatorio y registra semillas. Revisa el estado compartido.
+swe-12-1	Un programa cumple todos los requisitos escritos y aun así resulta difícil de usar. ¿Qué investigarías?	Si los requisitos omitieron tareas reales o atributos de usabilidad. Observa errores y tiempo de trabajo con usuarios representativos.
+swe-12-2	¿Qué debe incluir un objetivo de calidad para fallos de importación?	Una definición de fallo, denominador, periodo, umbral y responsable de seguimiento.
+swe-12-3	¿Cómo mostrarías que se revisaron todas las entregas críticas?	Relaciona cada versión con criterios, resultados, revisiones y excepciones aprobadas. Comprueba una muestra contra los artefactos reales.
+swe-12-4	Un analizador estático señala cien avisos. ¿Cómo evitar convertir ese número en una falsa medida de riesgo?	Clasifica por impacto, valida una muestra y documenta falsos positivos. Sigue tendencias con versión y reglas constantes.
+swe-6-1	¿Qué tres datos necesita alguien que recibe una alerta de servicio?	Síntoma e impacto, primera comprobación segura y ruta de escalado con responsable.
+swe-6-2	Una restauración tarda dos horas y las copias son diarias. ¿Qué objetivos distintos representan estas cifras?	Tiempo de recuperación y pérdida potencial de datos. Contrasta los resultados medidos con RTO y RPO acordados.
+swe-6-3	¿Qué ventaja ofrece desplegar primero a un grupo pequeño?	Permite comparar indicadores y detener la expansión si hay regresiones. Define antes umbrales y procedimiento de reversión.
+swe-6-4	¿Por qué una alerta sobre fallos por minuto puede engañar cuando crece el tráfico?	El número bruto puede crecer aunque la proporción sea estable. Examina también solicitudes totales y efecto sobre usuarios.
+swe-6-5	¿Qué comprobar antes de dar por resuelto un incidente?	Recuperación sostenida del servicio, integridad de datos, tareas pendientes y comunicación a afectados.
+swe-6-6	Un usuario reporta un error concreto. ¿Qué aporta vincular métricas, registros y trazas?	Las métricas muestran alcance, los registros dan eventos y la traza conecta las etapas de una operación.
+swe-7-1	Actualizar el lector porque cambió el formato externo, ¿qué tipo de mantenimiento representa?	Adaptativo. Se conserva la utilidad ante un cambio del entorno.
+swe-7-2	¿Por qué puede ser costoso cambiar una constante que aparece en muchos módulos?	Puede representar contratos distintos y datos históricos. Identifica el significado de cada uso antes de centralizarla.
+swe-7-3	Ordena reproducción, clasificación, corrección y verificación de un defecto reportado.	Registra y clasifica el impacto, reproduce con datos mínimos, corrige y verifica tanto el caso como las funciones próximas.
+swe-7-4	¿Cómo distinguir una refactorización de un cambio funcional?	La primera preserva el comportamiento externo acordado. Compara entradas y salidas antes y después.
+swe-7-5	Sabes que una versión antigua funciona y la actual falla. ¿Qué requiere usar una búsqueda binaria en el historial?	Un criterio reproducible para clasificar revisiones intermedias y un intervalo adecuado. Los fallos intermitentes dificultan localizar la transición.
+swe-8-1	¿Qué debe definir un plan de gestión de configuración antes de la primera entrega?	Elementos bajo control, responsables, identificación de versiones, revisión y forma de reconstruir una entrega.
+swe-8-2	¿Por qué el nombre final.zip identifica mal un producto?	Es reutilizable y ambiguo. Registra versión, commit, procedencia y una huella de integridad.
+swe-8-3	Un cambio urgente omite la revisión habitual. ¿Qué trazabilidad conservarías?	Motivo, autorización, alcance, pruebas mínimas, reversión y revisión posterior con fecha.
+swe-8-4	¿Cómo responder qué correcciones incluye una entrega?	Relaciona solicitudes aprobadas, commits incorporados, estado de pruebas y versión publicada.
+swe-8-5	Un binario tiene la etiqueta correcta. ¿Qué comprobarías en una auditoría de configuración?	Contrasta su origen, dependencias, configuración de compilación y evidencia de construcción con la línea base aprobada.
+swe-8-6	¿Por qué publicar notas de compatibilidad al cambiar un formato de datos?	Quien actualiza necesita saber qué se puede abrir, cómo migrar y si es posible regresar a la versión previa.
+swe-8-7	¿Qué diferencia hay entre una rama de desarrollo y una etiqueta de versión en Git?	La rama avanza con nuevos commits. Una etiqueta suele mantenerse fija para identificar una entrega.
+swe-9-1	Define una exclusión explícita para un primer buscador local de PDF.	Por ejemplo, admite texto extraíble y excluye OCR. Así se pueden probar expectativas sobre archivos escaneados.
+swe-9-2	Dos tareas de tres días requieren a la misma persona a jornada completa. ¿Pueden acabar en tres días solo porque son independientes?	No con esa capacidad. La restricción de recurso exige seis jornadas o una reasignación.
+swe-9-3	Una tarea bloqueada impide tres entregas. ¿Qué revisarías antes de iniciar otra tarea?	Causa, responsable, dependencia y coste del retraso. Desbloquear puede aportar más valor que ampliar el trabajo en curso.
+swe-9-4	Una entrega está al 90 % según su autor. ¿Qué evidencia pedirías?	Criterios de aceptación superados, demostración reproducible y riesgos o tareas concretas que faltan.
+swe-9-5	¿Qué conservar al cerrar un proyecto de investigación de software?	Versión final, resultados y datos permitidos, instrucciones de reproducción, decisiones, limitaciones y responsable de mantenimiento.
+swe-9-6	¿Cuál es el tiempo de ciclo si una tarea comienza el día 2 a las 9 y termina el día 5 a las 9 sin excluir fines de semana?	72 horas de calendario. El esfuerzo efectivo de trabajo puede ser distinto.
+swe-9-7	Dos tarjetas del tablero llevan diez días en curso. ¿Qué indicador usarías antes de asignar más?	Edad del trabajo en curso y bloqueos. Revisa dependencias y límites de capacidad.
+swe-10-1	¿Qué diferencia un proceso definido de una simple lista de actividades?	Entradas, responsables, salidas y condiciones para pasar a la siguiente actividad permiten repetirlo y evaluarlo.
+swe-10-2	¿Cuándo escogerías entregas incrementales para un producto?	Cuando obtener respuesta temprana sobre partes utilizables reduce incertidumbre. Cada incremento necesita criterios de integración.
+swe-10-3	¿Cómo evaluar si una nueva revisión reduce defectos escapados?	Compara periodos con definición constante de defecto y normalización por entregas. Controla cambios de tamaño y equipo.
+swe-11-1	¿Qué omitirías en un modelo para estimar tiempos de espera en una cola?	Los colores de la pantalla. Conserva tasas de llegada, servicio, capacidad y disciplina de atención.
+swe-11-2	¿Qué describe mejor los estados de un pedido y qué describe sus campos?	Una máquina de estados explica transiciones. Un modelo de datos representa atributos y relaciones.
+swe-11-3	¿Cómo detectarías un estado de pedido del que no se puede salir?	Examina nodos alcanzables sin ruta hacia un estado terminal previsto. Distingue terminales legítimos de bloqueos.
+swe-11-4	¿Qué resultado aportaría un método de desarrollo guiado por contratos?	Precondiciones, resultados esperados e invariantes que se pueden revisar y traducir en comprobaciones.
+swe-15-1	Un proyecto consume dos horas que habrían producido una entrega de valor 40. ¿Qué representa ese valor sacrificado?	El coste de oportunidad de la mejor alternativa abandonada, si realmente era viable.
+swe-15-2	Dos opciones satisfacen los requisitos. ¿Qué definir antes de puntuar cada una?	Criterios, pesos, restricciones obligatorias, escalas y cómo resolver incertidumbres.
+swe-15-3	Un producto cuesta 600 al mes y deja margen de 12 por usuario. ¿Cuál es el umbral de equilibrio?	50 usuarios cubren el coste fijo. Se necesitan más para obtener beneficio positivo.
+swe-15-4	Dos iniciativas cuestan lo mismo y atienden a grupos diferentes. ¿Cómo decidir sin usar ingresos?	Compara resultados por recurso, necesidad, equidad y objetivos de la institución. Declara qué priorizas.
+swe-15-5	¿Qué vale hoy recibir 110 dentro de un año a una tasa anual del 10 %?	110 dividido por 1,10 equivale a 100 hoy en ese modelo.
+swe-15-6	Una opción puntúa 8 en fiabilidad y 5 en coste favorable con pesos 0,7 y 0,3. ¿Qué obtiene?	0,7×8+0,3×5=7,1 en escalas comparables. Revisa sensibilidad a los pesos.
+swe-15-7	¿Cómo estudiar el valor de una mejor documentación interna?	Mide tiempo de incorporación, consultas repetidas y errores antes y después. Reconoce beneficios que no se monetizan fácilmente.
+swe-15-8	¿Por qué comunicar una estimación de 3 a 6 días en vez de una cifra única?	Muestra incertidumbre. Incluye supuestos y qué descubrimiento obligaría a actualizar el intervalo.
+swe-15-9	Un proveedor cobra poco al entrar pero mucho por exportar datos. ¿Qué comparación falta?	Coste total de operación y salida durante el horizonte de uso, incluyendo migración y dependencia.
+swe-15-10	Ya se gastaron 100 horas irrecuperables. ¿Justifica eso invertir otras 40?	El gasto hundido no determina la decisión. Compara costes y beneficios futuros de continuar o abandonar.
+swe-13-1	¿Qué propiedad debe mantener un exportador de notas privadas?	Solo incluir registros que el usuario esté autorizado a leer y haya elegido exportar. Verifica el alcance con datos ficticios.
+swe-13-2	¿Quién debería aprobar una excepción temporal a un control de seguridad?	El responsable autorizado del riesgo, con alcance, fecha de caducidad y medidas compensatorias documentadas.
+swe-13-3	¿Cómo llevar «solo el dueño puede editar» desde requisito hasta verificación?	Define identidad y propiedad, aplica la regla en el servicio y prueba edición propia, ajena y sin sesión.
+swe-13-4	¿Por qué el servidor debe aplicar permisos aunque la interfaz oculte ciertas acciones?	La interfaz es una representación del estado. La decisión de acceso debe residir en el límite que controla los datos.
+swe-13-5	Una herramienta indica que una dependencia necesita revisión. ¿Qué verificar antes de cerrar el aviso?	Versión instalada, alcance de uso, recomendación oficial y pruebas después de actualizar. Documenta la decisión.
+swe-13-6	¿Qué requisito adicional considerar en software que muestra historias clínicas?	Limita el acceso por función, registra accesos apropiadamente y protege datos sensibles según las obligaciones aplicables.
+swe-14-1	Descubres una limitación que invalida una medición publicada. ¿Qué harías?	Documenta el problema, notifica a quienes dependen del resultado y publica una corrección trazable con el alcance del cambio.
+swe-14-2	¿Cómo reducirías el efecto de que siempre hable primero la persona más veterana?	Recoge propuestas independientes antes del debate y contrasta todas con los mismos criterios.
+swe-14-3	Explica 99,9 % de disponibilidad en un mes de 30 días usando tiempo total.	El 0,1 % de 43200 minutos son 43,2 minutos de indisponibilidad. Declara qué interrupciones cuenta el acuerdo.
+cs-sep-history	¿Por qué conviene comparar una máquina histórica con las restricciones de su época?	El coste, la memoria y las necesidades disponibles condicionaban el diseño. Evita atribuirle objetivos posteriores sin evidencia.
+own-his-01	¿Qué distingue la máquina abstracta de Turing de 1936 de un computador electrónico concreto?	Es un modelo matemático de cómputo para razonar sobre procedimientos y límites. No especifica un circuito físico particular.
+own-his-02	¿Qué ventaja histórica aportó reescribir gran parte de UNIX en C frente a mantenerlo todo en ensamblador?	Facilitó trasladar código entre arquitecturas, aunque continuaron existiendo componentes dependientes del hardware.
+own-his-03	¿Por qué distinguir Internet de la Web al construir una cronología?	Internet conecta redes mediante protocolos. La Web es un sistema posterior de documentos y servicios que usa esa infraestructura.
+own-his-04	¿Qué cambió entre entrenar un modelo en un servidor y servirlo en un móvil?	El dispositivo impone límites de memoria, energía y latencia. La inferencia local también cambia qué datos necesitan viajar.
+cs-sep-context	¿Qué grupo podría quedar excluido al exigir conectividad continua para estudiar?	Quienes tienen red inestable o costosa. Compara la experiencia con una copia local y sincronización diferida.
+cs-sep-ip	¿Que un repositorio sea visible significa que puedes redistribuir todo su contenido?	No necesariamente. Revisa licencia, atribución, dependencias y condiciones específicas de datos y materiales.
+cs-sep-privacy	¿Qué información mínima necesita el calendario para recordar un repaso?	Identificador y vencimiento pueden bastar. Evita incluir contenido sensible en títulos visibles de calendarios compartidos.
+cs-sep-sustainability	¿Cómo comparar consumo eléctrico de dos algoritmos con tiempos distintos?	Integra potencia durante la ejecución de la misma tarea y controla el equipo y carga de fondo. Menor tiempo no garantiza menor energía.
+cs-sep-economies	¿Por qué un servicio gratuito puede tener costes para quien lo usa?	Puede requerir tiempo, datos, publicidad o dependencia del proveedor. Evalúa también coste de abandonar el servicio.
+cs-sep-security	¿Qué debe aclarar una política de uso de registros antes de habilitar su recogida?	Finalidad, base aplicable, alcance, acceso, conservación y mecanismo de revisión. Comprueba la jurisdicción pertinente.
+cs-sep-deia	¿Qué barrera introduce un vídeo técnico sin transcripción ni descripción de los diagramas?	Parte del contenido depende de oír o ver. Ofrece subtítulos, transcripción y descripción equivalente de la información visual.
+cs-sep-communication	¿Cómo presentarías un error de 2 % a un público no especialista?	Explica el denominador y un caso concreto, por ejemplo dos fallos por cien intentos observados, junto con incertidumbre y condiciones.
+swe-18-4	¿Por qué alternar el orden de dos programas al medirlos en el mismo equipo?	Reduce la confusión por calentamiento, caché y deriva temporal. Registra el orden para poder reproducirlo.
+swe-18-7	Un instrumento muestra tres decimales. ¿Garantiza esa exactitud?	Los dígitos indican resolución de lectura. La exactitud requiere referencia, calibración y caracterización del error.
+swe-18-9	Un fallo desaparece al reiniciar. ¿Demuestra eso su causa?	Solo identifica una acción que cambió el estado. Aísla variables, reproduce el síntoma y prueba una predicción causal.
+own-inv-01	¿Cómo distinguir un artículo que demuestra un resultado de otro que solo lo cita?	Sigue la referencia y localiza método, datos o demostración en la fuente original. Anota limitaciones de acceso.
+swe-18-1	¿Qué pasos unen una necesidad de bajo consumo con la aceptación de un prototipo?	Fijar presupuesto y condiciones, comparar alternativas, medir un prototipo y contrastar resultados con el umbral.
+swe-18-2	Dos diseños satisfacen el límite de memoria. ¿Qué otra dimensión usarías para elegir y por qué?	Por ejemplo tiempo máximo de respuesta si hay plazos. Compáralos bajo las mismas entradas y explicita tu prioridad.
+swe-18-3	¿Cómo cambiarías de array a lista sin afectar a los clientes de una pila?	Oculta la representación y conserva el contrato observable de insertar, retirar y consultar vacío. Revisa también garantías de coste.
+swe-18-6	¿Cómo comprobar si un simulador de caída libre sirve para un experimento corto?	Compara con una solución analítica o mediciones independientes, reduce el paso temporal y declara el rango donde ignorar rozamiento es razonable.
+swe-18-8	¿Qué diferencia una afirmación de conformidad de una declaración vaga de buenas prácticas?	Identifica norma, versión, requisitos aplicables, evidencia de cada comprobación y excepciones justificadas.
+own-apr-01	¿Cómo distinguir familiaridad al releer de recuperación sin apoyo?	Cierra la fuente, reconstruye el ejemplo tras una demora y contrasta omisiones antes de estudiar otra vez.
+own-apr-02	¿Cómo comprobar que entiendes un esquema de memoria más allá de repetirlo?	Cambia el tamaño de página y predice qué dirección se modifica. Justifica cada paso con el mecanismo.
+own-apr-03	Un principiante se bloquea antes de empezar un problema. ¿Cómo graduarías la ayuda?	Muestra un ejemplo análogo, deja un paso para completar y retira pistas al aumentar la autonomía. Evalúa con otra variante.
+own-apr-04	Predijiste 90 % de acierto y lograste 6 de 10. ¿Qué diferencia hay y qué harías?	Sobreestimación de 30 puntos porcentuales en esa prueba. Clasifica los fallos y vuelve a predecir en una tarea comparable.
+own-apr-05	¿Qué prueba separa una respuesta producida con ayuda de una habilidad adquirida?	Después de una demora, resuelve sin asistencia un problema equivalente con parámetros distintos y justifica la decisión clave.
+own-lec-01	Un resumen promete una mejora de 40 %. ¿Qué buscarías en el texto completo?	Métrica, línea base, tamaño de muestra, variación, condiciones de ejecución y límites de generalización.
+own-lec-02	Reformula «el nuevo método es mucho mejor» como afirmación verificable.	Por ejemplo, en 20 ejecuciones del mismo caso la mediana bajó de 10 a 8 ms. Enlaza los datos y declara el entorno.
+own-lec-03	¿Qué registrarías antes de medir para evitar reinterpretar la predicción después?	Fecha, hipótesis, resultado esperado, criterio de refutación y protocolo. Añade observaciones posteriores sin reescribir la predicción.
+own-tel-01	¿Qué entropía tiene una moneda que siempre da cara? ¿Y una moneda justa?	La primera tiene cero bits por lanzamiento porque el resultado es seguro. La justa aporta un bit de media, con dos resultados equiprobables.
+own-ctl-01	Con referencia 10, estado 0 y k=1,5, ¿cuáles son los dos siguientes estados?	Primero 15 y luego 7,5. Se cruza la referencia y la magnitud del error se reduce a la mitad en cada paso.
+own-rob-01	Las ruedas recorren 0,2 y 0,3 m en un giro con separación 0,5 m. ¿Qué cambio de orientación predices?	Con la izquierda en 0,2 m y la derecha en 0,3 m, el cambio es +0,2 rad hacia la izquierda. El centro recorre 0,25 m de arco.
+own-sci-01	En x=3 y h=0,25, ¿cuánto dan las diferencias hacia delante y centrada para x² en aritmética exacta?	La primera da 6,25. La centrada divide f(3+h)−f(3−h) entre 2h y da 6. Se cancelan los términos pares.
+own-qub-01	Al aplicar H dos veces a (1,0) sin medir entre medias, ¿con qué probabilidad se lee 0?	Después de la primera H ambos componentes son 1/√2. La segunda devuelve (1,0), así que se obtiene 0 con probabilidad uno.
+own-dat-01	Si las observaciones son 4, 7, 7 y 10, ¿qué error absoluto medio logra predecir siempre el dato anterior?	Desde la segunda fecha los errores son 3, 0 y 3. Su media es 2. La primera fecha carece de antecedente.
+own-bioinf-01	Dos catálogos incluyen 12 registros de una clase. Sus totales son 60 y 120. ¿Qué puedes afirmar?	La representación pasa de 20 % a 10 %. El recuento es igual. Estos datos solos no permiten inferir un cambio poblacional.
+own-isys-01	El presupuesto es 100 ms. Dos partes secuenciales consumen 35 y 40 ms. ¿Cuánto queda para red y cola si reservas 10 ms de margen?	Quedan 15 ms. El margen de 10 ms sigue intacto. Esta cuenta supone que no hay solapamiento.
+own-fil-01	¿Qué predice cada modelo para n=4? ¿Puede una medición de 8 ± 1 distinguirlos si ese es el único error posible?	A predice 8 y B predice 14. El intervalo de 7 a 9 excluye 14 bajo el supuesto indicado. No establece que A sea universalmente correcto.
+own-qui-01	¿Qué energía aproximada corresponde a 620 nm y qué ocurre al reducir la longitud de onda a la mitad?	1240/620 da 2 eV por fotón. A 310 nm son 4 eV. El cociente conserva las unidades de energía.
+own-bio-01	Al triplicar el lado de un cubo, ¿por qué factor cambia su superficie por unidad de volumen?	La superficie se multiplica por 9 y el volumen por 27. El cociente queda en un tercio del original.
+own-cog-01	Predijiste 0,8 y 0,6 para dos preguntas. Acertaste la primera y fallaste la segunda. ¿Qué puntuación de Brier obtienes?	Los errores cuadrados son 0,04 y 0,36. La media es 0,20. Las dos observaciones no bastan para evaluar calibración general.

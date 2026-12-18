@@ -56,6 +56,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[sugiyama-1981|Methods for Visual Understanding of Hierarchical System Structures]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[GIT-Interaction - Interacción]] · [[GIT-Physical - Computación tangible y física]]
+
+**Entrada** · [[Álgebra lineal]]
+
+### Prueba sin apuntes
+
+Aplica una media de tres muestras a 0, 90 y 0. ¿Qué ocurre con el pico?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La salida central es 30. El suavizado reduce picos y puede borrar detalles.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-image --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Procesamiento de imágenes](https://es.wikipedia.org/wiki/Special:Search?search=Procesamiento%20de%20im%C3%A1genes) · Image Processing · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Morphological operations» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Coordenadas homogéneas
+> Una coordenada adicional permite representar traslaciones por matrices.
+>
+> Trasladar (2,1) por (3,4) da (5,5). Un vector de dirección con w=0 conserva su dirección.
+>
+> **Prueba** · Compara trasladar y luego escalar con invertir ese orden.
+>
+> **Lectura de contraste** · LearnOpenGL, Transformations. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Connections to deep learning (e.g., Convolutional Neural Networks)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

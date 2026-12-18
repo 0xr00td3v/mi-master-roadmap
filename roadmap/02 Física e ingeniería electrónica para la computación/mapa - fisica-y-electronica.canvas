@@ -14,7 +14,7 @@
    "type": "file",
    "file": "roadmap/02 Física e ingeniería electrónica para la computación/Física e ingeniería electrónica para la computación.md",
    "x": 38,
-   "y": 765,
+   "y": 814,
    "width": 709,
    "height": 50
   },
@@ -239,8 +239,17 @@
    "type": "file",
    "file": "roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/Telecomunicaciones y teoría de la información.md",
    "x": 868,
-   "y": 1227,
+   "y": 1326,
    "width": 588,
+   "height": 50
+  },
+  {
+   "id": "af1d3d1e02a1ab97",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/TEL-01 - Información media de una fuente.md",
+   "x": 1569,
+   "y": 1326,
+   "width": 442,
    "height": 50
   },
   {
@@ -248,8 +257,17 @@
    "type": "file",
    "file": "roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/Control y automatización.md",
    "x": 868,
-   "y": 1293,
+   "y": 1392,
    "width": 323,
+   "height": 50
+  },
+  {
+   "id": "b298bc99e57931b4",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/CTL-01 - Estabilidad de una corrección proporcional.md",
+   "x": 1569,
+   "y": 1392,
+   "width": 561,
    "height": 50
   },
   {
@@ -257,8 +275,17 @@
    "type": "file",
    "file": "roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/Robótica.md",
    "x": 868,
-   "y": 1359,
+   "y": 1458,
    "width": 160,
+   "height": 50
+  },
+  {
+   "id": "b41f514d2fef6c6f",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/ROB-01 - Odometría de un robot diferencial.md",
+   "x": 1569,
+   "y": 1458,
+   "width": 463,
    "height": 50
   }
  ],
@@ -476,6 +503,30 @@
    "fromNode": "4e088ec181038596",
    "fromSide": "right",
    "toNode": "8951bc1b16b3c0a2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ce0a1035d009ec74",
+   "fromNode": "306cd7d134e910d9",
+   "fromSide": "right",
+   "toNode": "af1d3d1e02a1ab97",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ee2f102340d35c21",
+   "fromNode": "b45f36affa8ffb67",
+   "fromSide": "right",
+   "toNode": "b298bc99e57931b4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "91a76b10c8c3cb5a",
+   "fromNode": "e60992007eb92b94",
+   "fromSide": "right",
+   "toNode": "b41f514d2fef6c6f",
    "toSide": "left",
    "toEnd": "none"
   }

@@ -48,6 +48,46 @@ titulo_original: Discrete Mathematics
 - [[lehman-mcs|Mathematics for Computer Science – Electrical Engineering and Computer Science – MIT OpenCourseWare]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 17.3 - Conjuntos, relaciones y funciones]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Puede un grafo simple no dirigido tener grados 3, 2, 2 y 2?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La suma 9 es impar y cada arista aporta dos al total. Es imposible.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-msf-discrete --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Matemáticas discretas (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=Matem%C3%A1ticas%20discretas%20%28CS2023%29) · Discrete Mathematics · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Sets, relations, functions, cardinality» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Conteo
+> El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+>
+> Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
+>
+> **Prueba** · Enumera las cadenas de cuatro bits sin dos unos consecutivos y deduce una recurrencia.
+>
+> **Lectura de contraste** · MIT Mathematics for Computer Science, Counting Rules. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Order notation». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -27,7 +27,7 @@ previo y están **pendientes de verificar** en el manual.
 
 **Por qué este alcance:** la directiva pide partir de las grandes ramas y profundizar en las disciplinas de la computación. La v2 desarrolla
 las ramas que la sostienen directamente (matemáticas, física, electrónica) y las humanas que la contextualizan (historia, ética, aprendizaje).
-Las áreas en **esqueleto** (borde discontinuo en los mapas) tienen correspondencias, preguntas y líneas de investigación, pero aún no unidades.
+Las 55 áreas tienen al menos una unidad. Las marcadas como básicas incluyen propuestas de estudio propias. Comprueba las fuentes antes de atribuir el contenido a un currículo.
 Las demás quedan como puntos de partida explícitos para versiones futuras: añadir una rama es crear su carpeta y sus notas.
 
 **Una rama puede estar en dos campos** (p. ej. la electrónica en 1.3 y 2.2). El árbol del roadmap da a cada nodo **un solo padre** para navegar;

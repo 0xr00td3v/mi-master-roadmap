@@ -49,6 +49,46 @@ titulo_original: Probabilistic Representation and Reasoning
 - [[vaswani-2017|Attention Is All You Need]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AI-LRR - Representación y razonamiento lógicos]] · [[AI-ML - Aprendizaje automático]]
+
+**Entrada** · [[Algoritmos y estructuras de datos]]
+
+### Prueba sin apuntes
+
+Una enfermedad afecta al 1 %. Una prueba detecta todos los casos y da 10 % de positivos falsos entre sanos. ¿Qué fracción de positivos son casos?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> En 1000 personas se esperan 10 verdaderos y 99 falsos. La fracción es 10/109, cerca de 9,2 %.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ai-probability --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Representación y razonamiento probabilísticos](https://es.wikipedia.org/wiki/Special:Search?search=Representaci%C3%B3n%20y%20razonamiento%20probabil%C3%ADsticos) · Probabilistic Representation and Reasoning · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Conditional Independence review» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Generalización
+> El desempeño en ejemplos nuevos puede diferir del ajuste observado.
+>
+> Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
+>
+> **Prueba** · Compara predicción por media y recta sobre la misma partición reservada.
+>
+> **Lectura de contraste** · Dive into Deep Learning §3.6. **Práctica relacionada** · [[15 · Aprendizaje automático]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Decision Theory». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

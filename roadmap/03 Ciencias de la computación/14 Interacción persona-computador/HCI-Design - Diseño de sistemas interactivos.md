@@ -72,6 +72,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[wcag22|Web Content Accessibility Guidelines (WCAG) 2.2]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[HCI-Evaluation - Evaluación del diseño]] · [[HCI-SEP - Sociedad, ética y profesión en HCI]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+### Prueba sin apuntes
+
+¿Qué permite evaluar un prototipo de papel de una pantalla de búsqueda?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La secuencia, etiquetas y comprensión de acciones. No reproduce con fidelidad el tiempo del servidor.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-hci-design --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Diseño de sistemas interactivos](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20sistemas%20interactivos) · System Design � · [[Def · Accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Prototyping techniques and tools» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Accesibilidad
+> Una interfaz debe comunicar estado por vías perceptibles para distintos usuarios.
+>
+> Un aviso solo rojo pierde significado sin color. Añadir texto de error identifica la causa.
+>
+> **Prueba** · Recorre un formulario solo con teclado y anota el orden de foco.
+>
+> **Lectura de contraste** · WCAG 2.2, criterios 1.4.1 y 2.1.1. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Voice UI designs». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [accessible interfaces](https://arxiv.org/search/?query=accessible+interfaces&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

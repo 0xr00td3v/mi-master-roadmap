@@ -10,7 +10,7 @@ requiere: []
 recomienda:
 - requisitos
 completa_con: []
-cobertura: esqueleto
+cobertura: basica
 correspondencias:
 - arXiv eess.SY
 - SWEBOK 18.1-18.2
@@ -21,7 +21,7 @@ estado: sin-empezar
 
 %% gen:inicio %%
 > [!info] Ficha
-> **Rama:** [[Ingeniería de software]] · **Procedencia:** `decision` · **Cobertura:** `esqueleto` — solo correspondencias, preguntas y líneas de investigación; pendiente de desarrollo
+> **Rama:** [[Ingeniería de software]] · **Procedencia:** `decision` · **Cobertura:** `basica` · unidad introductoria de diseño propio
 
 ## Correspondencias
 
@@ -42,7 +42,7 @@ estado: sin-empezar
 
 ## Unidades
 
-*Área en **esqueleto**: todavía no tiene unidades investigadas. Las correspondencias, la línea de investigación y las fuentes de abajo son el punto de partida para desarrollarla.*
+- [[ISYS-01 - Presupuestos de latencia y verificación]]
 
 ## Preguntas para empezar a investigar
 

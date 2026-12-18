@@ -3,7 +3,7 @@
 [[Inicio]] · [[Hoy]] · [[Itinerario]]
 
 Infraestructura personal para **aprender e investigar** ciencia e ingeniería a partir de fuentes humanas verificables.
-No contiene artículos que te expliquen las cosas: contiene **rutas, mapas, preguntas, objetivos, fuentes concretas y el espacio para tu trabajo**.
+Combina rutas, mapas y fuentes con los talleres de [[Práctica por unidad]] y el [[Observatorio arXiv]].
 
 > [!tip] Elige cómo quieres entrar
 > **Aprender progresivamente** — sigue una ruta desde tu nivel actual. Cada ruta te dice por dónde empezar, qué leer (capítulos concretos),
@@ -33,7 +33,7 @@ No contiene artículos que te expliquen las cosas: contiene **rutas, mapas, preg
   - [[Ingeniería de software]]
   - [[Ciencia, sociedad e historia de la computación]]
   - [[Investigación, ingeniería y aprendizaje]]
-  - [[Ciencias naturales y cognitivas]] *(esqueleto)*
+  - [[Ciencias naturales y cognitivas]] *(introducción)*
 
 ## Tu espacio
 - `trabajo/`: notas propias, diagramas, experimentos, proyectos, preguntas, errores, lecturas, diario y evidencias de aprendizaje.

@@ -73,6 +73,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[turing-1936|On Computable Numbers, with an Application to the Entscheidungsproblem]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AL-Complexity - Complejidad]]
+
+**Entrada** · [[Lógica y demostración]]
+
+### Prueba sin apuntes
+
+¿Qué memoria necesita un autómata para aceptar cadenas que terminan en 01?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Puede mantener el sufijo útil vacío, 0 o 01. Distingue así tres estados sin guardar la cadena completa.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-al-models --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Modelos computacionales y lenguajes formales](https://es.wikipedia.org/wiki/Special:Search?search=Modelos%20computacionales%20y%20lenguajes%20formales) · Computational Models and Formal Languages · [[Def · Autómata finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Formal automata» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Autómata finito
+> El estado resume la parte relevante del prefijo leído.
+>
+> Dos estados bastan para la paridad de unos. 101 termina en par.
+>
+> **Prueba** · Define la transición para cada bit y demuestra el invariante por inducción.
+>
+> **Lectura de contraste** · Sipser, Introduction to the Theory of Computation §1.1. **Práctica relacionada** · [[06 · Procesador de juguete]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Quantum computation». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CC](https://arxiv.org/list/cs.CC/recent) · [computational complexity](https://arxiv.org/search/?query=computational+complexity&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

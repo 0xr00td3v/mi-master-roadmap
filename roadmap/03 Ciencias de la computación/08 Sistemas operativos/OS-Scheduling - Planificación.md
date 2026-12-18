@@ -72,6 +72,46 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[ritchie-thompson-1974|The UNIX time-sharing system]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[OS-Protection - Protección y seguridad]] · [[OS-Process - Modelo de procesos]]
+
+**Entrada** · [[Arquitectura de computadores]]
+
+### Prueba sin apuntes
+
+Llegan juntas tareas de 8 y 2 ms. ¿Qué espera media da ejecutar primero la corta frente a la larga?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Sin interrupciones ni sobrecoste, la corta primero da (0+2)/2=1 ms y la larga primero da 4 ms.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-scheduling --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
+**Vocabulario** · [Planificación](https://es.wikipedia.org/wiki/Special:Search?search=Planificaci%C3%B3n) · Scheduling · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Preemptive and non-preemptive scheduling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Paginación
+> La tabla de páginas cambia la base física conservando el desplazamiento.
+>
+> Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
+>
+> **Prueba** · Cambia una sola entrada y demuestra qué direcciones dejan de ser contiguas.
+>
+> **Lectura de contraste** · OSTEP, cap. 18. **Práctica relacionada** · [[09 · Páginas y traducción]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Cooperative scheduling, such as Linux futexes and userland scheduling.». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 
