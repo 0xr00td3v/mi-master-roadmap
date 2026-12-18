@@ -53,6 +53,18 @@ titulo_original: Privacy and Civil Liberties
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Quién queda excluido por una decisión aparentemente técnica y qué evidencia permitiría detectarlo? [[wcag22|Lectura de contexto]]
+
+**Idea de base** · ¿Qué debería importar al decidir?
+
+Traza un dato desde su recogida hasta su eliminación. ¿Qué propósito justifica conservarlo y durante cuánto tiempo?
+
+**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-privacy --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Privacy.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué información mínima necesita el calendario para recordar un repaso?
@@ -67,7 +79,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sep-privacy --c
 **Meta** · explica con un ejemplo «Privacy implications of widespread data collection including but not limited to transactional databases, data warehouses, surveillance systems, cloud computing, and artificial intelligence» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Minimización de datos
-> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+> {'id': 'valor', 'nombre': 'Juicio de valor', 'alias': ['ética', 'filosofía moral'], 'base': ['objeto'], 'ayuda': ['evidencia'], 'debajo': ['objeto'], 'problema': '¿Qué debería importar al decidir?', 'mecanismo': 'Explicita afectados, principios en conflicto y consecuencias previsibles.', 'prueba': '¿Una medición de rapidez basta para justificar una política?', 'contraste': 'Falta justificar el peso de rapidez frente a privacidad, equidad u otros fines.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Juicio%20de%20valor'}
 >
 > Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
 >

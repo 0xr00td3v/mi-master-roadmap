@@ -53,6 +53,18 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 3* © 
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si una operación parece puramente simbólica, ¿qué límites de tiempo, energía y material impone realizarla en un dispositivo? [[landauer-1961|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo controlar una corriente con otra señal?
+
+Dibuja material, portadores y campo. Distingue qué se desplaza de qué controla el movimiento en un transistor de efecto de campo.
+
+**Si te atascas** · [[Atlas por capas#Transistor|Transistor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-03 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja el sistema y su frontera. Enumera unidades, fuerzas o flujos y una idealización. Deduce una predicción dimensionalmente coherente y estima su incertidumbre. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FIS-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué portadores predominan en silicio dopado con donantes y por qué sigue siendo neutro el conjunto?
@@ -67,7 +79,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-fis-03 --canti
 **Meta** · explica con un ejemplo «Band structure and doping» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conservación de energía
-> Un balance de energía permite detectar errores de integración.
+> {'id': 'transistor', 'nombre': 'Transistor', 'alias': ['MOSFET', 'semiconductor'], 'base': ['circuito'], 'ayuda': ['modelo'], 'debajo': ['carga'], 'problema': '¿Cómo controlar una corriente con otra señal?', 'mecanismo': 'En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.', 'prueba': '¿Por qué un interruptor ideal oculta consumo real?', 'contraste': 'Ignora fugas, capacitancias y transiciones finitas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transistor'}
 >
 > En un resorte con k=2 N/m y elongación 3 m, la energía elástica es 9 J.
 >

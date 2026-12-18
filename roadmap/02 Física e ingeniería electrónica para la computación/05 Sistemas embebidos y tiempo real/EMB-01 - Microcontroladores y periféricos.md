@@ -38,6 +38,18 @@ estado: sin-empezar
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué cambia si obtener una respuesta correcta demasiado tarde equivale a fallar? [[white-embedded|Lectura de contexto]]
+
+**Idea de base** · ¿Dónde guardar un operando inmediato del cálculo?
+
+Traza desde un pulso de reloj hasta un desbordamiento. ¿Qué cambia con el prescalador y qué permanece fijo?
+
+**Si te atascas** · [[Atlas por capas#Registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-emb-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa el comportamiento lógico del tiempo disponible. Traza una entrada, una interrupción y una salida. Calcula el margen cuando coinciden dos eventos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "EMB-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un temporizador recibe 1 MHz y divide por 100. ¿Cuántos pulsos divididos forman 10 ms?
@@ -52,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-emb-01 --canti
 **Meta** · explica con un ejemplo «Microcontroller architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Plazo de ejecución
-> En tiempo real importa terminar dentro del plazo.
+> {'id': 'registro', 'nombre': 'Registro', 'alias': ['registro de procesador'], 'base': ['estado', 'bit'], 'ayuda': [], 'debajo': ['puerta'], 'problema': '¿Dónde guardar un operando inmediato del cálculo?', 'mecanismo': 'Un registro de datos mantiene bits que una instrucción puede consultar o cambiar. El diseño físico puede usar biestables.', 'prueba': '¿Un registro de ocho bits distingue 300 estados a la vez?', 'contraste': 'Puede codificar 256 patrones, insuficientes para identificar 300 valores distintos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Registro'}
 >
 > Un ciclo de 10 ms con 3 ms de lectura y 6 de cálculo deja 1 ms para salida.
 >

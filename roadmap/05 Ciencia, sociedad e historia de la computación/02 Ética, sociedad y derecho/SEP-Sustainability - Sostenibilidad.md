@@ -49,6 +49,18 @@ titulo_original: Sustainability
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Quién queda excluido por una decisión aparentemente técnica y qué evidencia permitiría detectarlo? [[wcag22|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo llevar la cuenta de cambios físicos distintos?
+
+Separa energía por operación de consumo total. Inventa una reducción por tarea que coincida con mayor demanda total.
+
+**Si te atascas** · [[Atlas por capas#Energía|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-sustainability --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Sustainability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cómo comparar consumo eléctrico de dos algoritmos con tiempos distintos?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sep-sustainabil
 **Meta** · explica con un ejemplo «Environmental, social, and cultural impacts of implementation decisions (e.g., sustainability goals, algorithmic bias/outcomes, economic viability, and resource consumption)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Minimización de datos
-> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+> {'id': 'energia', 'nombre': 'Energía', 'alias': ['trabajo mecánico'], 'base': ['medida', 'modelo'], 'ayuda': ['integral'], 'debajo': ['medida'], 'problema': '¿Cómo llevar la cuenta de cambios físicos distintos?', 'mecanismo': 'Elige el sistema y registra almacenamiento y transferencias. Una fuerza constante en la dirección del desplazamiento realiza trabajo igual a fuerza por distancia.', 'prueba': '¿Pierde energía total un péndulo ideal aislado al subir?', 'contraste': 'Disminuye la cinética y aumenta la potencial en el sistema péndulo y Tierra.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa'}
 >
 > Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
 >

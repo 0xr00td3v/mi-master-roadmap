@@ -62,6 +62,18 @@ titulo_original: Computing History
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué distingue proponer una idea, construirla, difundirla y convertirla en una práctica común? [[chm-timeline|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo distinguir lo que se dijo entonces de una lectura posterior?
+
+Elige una invención y distingue idea, demostración, producción y adopción. Localiza qué fecha respalda cada fuente.
+
+**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-history --niveles 1`.
+
+**Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-History.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué conviene comparar una máquina histórica con las restricciones de su época?
@@ -76,7 +88,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sep-history --c
 **Meta** · explica con un ejemplo «The history of computing: hardware, software, and human/organizational.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Fuente primaria
-> Un documento contemporáneo permite distinguir objetivos originales de interpretaciones posteriores.
+> {'id': 'historica', 'nombre': 'Fuente primaria', 'alias': ['historia', 'fuentes primarias'], 'base': ['evidencia'], 'ayuda': [], 'debajo': ['evidencia'], 'problema': '¿Cómo distinguir lo que se dijo entonces de una lectura posterior?', 'mecanismo': 'Identifica fecha, autoría, destinatario y contexto. Una fuente es primaria respecto a una pregunta concreta.', 'prueba': '¿Una patente demuestra adopción comercial?', 'contraste': 'Documenta una reivindicación registrada. La adopción requiere otra evidencia.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fuente%20primaria'}
 >
 > El artículo de UNIX de 1974 describe decisiones de su época. No documenta por sí solo el Linux actual.
 >

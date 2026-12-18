@@ -51,6 +51,18 @@ titulo_original: Routing and Forwarding
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo comunicar dos redes cuyas reglas internas y medios de transporte no coinciden? [[cerf-kahn-1974|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo mover información entre nodos?
+
+Separa construir una tabla de rutas de consultarla por paquete. Cambia el coste de un enlace y actualiza las decisiones.
+
+**Si te atascas** · [[Atlas por capas#Red de computadores|Red de computadores]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-routing --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Routing.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Hay caminos A–B–D de coste 2+3 y A–C–D de coste 1+5. ¿Qué siguiente salto minimiza coste?
@@ -65,7 +77,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-nc-routing --ca
 **Meta** · explica con un ejemplo «Routing paradigms and hierarchy (e.g., intra/inter domain, centralized and decentralized, source routing, virtual circuits, QoS)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Latencia
-> Serializar bits y propagarlos son costes distintos.
+> {'id': 'red', 'nombre': 'Red de computadores', 'alias': ['redes', 'internet', 'paquete'], 'base': ['estado'], 'ayuda': ['onda'], 'debajo': ['bit', 'onda'], 'problema': '¿Cómo mover información entre nodos?', 'mecanismo': 'Los protocolos definen representación y entrega en cada tramo. Distingue la ruta lógica del medio físico.', 'prueba': '¿Dos paquetes del mismo origen requieren la misma ruta?', 'contraste': 'La red puede cambiar de ruta durante el envío.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Red%20de%20computadores'}
 >
 > 1000 bytes a 1 Mbit/s requieren 8 ms de transmisión. Con propagación de 2 ms el último bit llega tras 10 ms sin colas.
 >

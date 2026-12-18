@@ -41,6 +41,18 @@ titulo_original: Software Construction Tools
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo hacer visible la intención de un programa para que otra persona pueda revisarlo y cambiarlo años después? [[knuth-1984|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo pasar de expresiones a operaciones ejecutables?
+
+Separa el trabajo del editor, compilador y enlazador. Predice qué artefacto cambiará si editas un comentario.
+
+**Si te atascas** · [[Atlas por capas#Compilador|Compilador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-4-5 --niveles 1`.
+
+**Para estudiar un tema concreto** · Explica qué propiedad hace comprensible una modificación pequeña. Compara dos versiones con el mismo comportamiento y razona sobre lectura, prueba y mantenimiento. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 4.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué make puede omitir una recompilación al cambiar una cabecera?
@@ -55,7 +67,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-4-5 --cantidad
 **Meta** · explica con un ejemplo «Development Environments» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Contrato
-> Precondiciones y resultados delimitan la responsabilidad de una función.
+> {'id': 'compilador', 'nombre': 'Compilador', 'alias': ['compiladores', 'compilación'], 'base': ['algoritmo'], 'ayuda': ['arbol'], 'debajo': ['cpu', 'arbol'], 'problema': '¿Cómo pasar de expresiones a operaciones ejecutables?', 'mecanismo': 'Un compilador analiza la estructura, comprueba reglas y genera otra representación. Un destino posible es código de máquina.', 'prueba': '¿Qué debe agruparse antes en 2+3×4?', 'contraste': 'El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Compilador'}
 >
 > Una longitud acotada nunca supera n. Con n=0 no necesita leer ningún carácter.
 >

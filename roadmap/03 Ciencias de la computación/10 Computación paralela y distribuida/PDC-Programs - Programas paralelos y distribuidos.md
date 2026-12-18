@@ -71,6 +71,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Sistemas operativos]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué significa afirmar que un evento sucedió antes que otro cuando los observadores carecen de un reloj compartido fiable? [[lamport-1978|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo coordinar operaciones que se solapan?
+
+Dibuja qué tareas comparten memoria y cuáles intercambian mensajes. ¿Qué cambia si una deja de responder?
+
+**Si te atascas** · [[Atlas por capas#Concurrencia|Concurrencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-pdc-programs --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe qué eventos deben preceder a otros. Construye dos órdenes compatibles y compara el resultado. Declara qué garantía exige coordinación adicional. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "PDC-Programs.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué dependencia impide calcular en paralelo todos los elementos de a[i]=a[i−1]+1 de forma directa?
@@ -85,7 +97,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-pdc-programs --
 **Meta** · explica con un ejemplo «Parallelism» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Exclusión mutua
-> Una sección crítica puede impedir intercalaciones que rompen un invariante.
+> {'id': 'paralelo', 'nombre': 'Concurrencia', 'alias': ['hilo', 'mutex', 'exclusión mutua', 'paralelismo'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['so', 'estado'], 'problema': '¿Cómo coordinar operaciones que se solapan?', 'mecanismo': 'Traza intercalados y recursos compartidos. Un mutex protege una sección cuando todos los participantes respetan el protocolo.', 'prueba': '¿Dos incrementos de una misma variable siempre suman dos?', 'contraste': 'Dos lecturas del mismo valor seguidas de escrituras pueden perder una actualización en un modelo de pasos separados.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia'}
 >
 > Dos tareas leen el saldo 5 y ambas escriben 6. La secuencia protegida de dos incrementos termina en 7.
 >

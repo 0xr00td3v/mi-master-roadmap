@@ -73,6 +73,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo permitir a varios programas usar la misma máquina sin que cada uno deba administrar los dispositivos de los demás? [[ritchie-thompson-1974|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo limitar el daño accidental?
+
+Construye una matriz de permisos para lector y bibliotecario. Justifica cada casilla con una tarea observable.
+
+**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-protection --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Protection.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un archivo solo permite lectura a un rol. ¿Qué dos pruebas mínimas requiere el contrato?
@@ -87,7 +99,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-os-protection -
 **Meta** · explica con un ejemplo «Overview of operating system security mechanisms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> La tabla de páginas cambia la base física conservando el desplazamiento.
+> {'id': 'priv', 'nombre': 'Mínimo privilegio', 'alias': ['seguridad', 'permisos'], 'base': ['contrato'], 'ayuda': ['valor'], 'debajo': ['contrato'], 'problema': '¿Cómo limitar el daño accidental?', 'mecanismo': 'Asigna a cada función solo los recursos, acciones y duración que necesita.', 'prueba': '¿Un visor de informes necesita modificar originales?', 'contraste': 'Si solo consulta, el permiso de escritura excede su tarea.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=M%C3%ADnimo%20privilegio'}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

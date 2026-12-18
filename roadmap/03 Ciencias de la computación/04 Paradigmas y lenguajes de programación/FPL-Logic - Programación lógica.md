@@ -63,6 +63,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué cambia al describir el resultado mediante expresiones en lugar de una sucesión de cambios de estado? [[backus-1978|Lectura de contexto]]
+
+**Idea de base** · ¿Cuándo falla una garantía condicional?
+
+Dibuja hechos y variables compartidas en una regla. Elimina una coincidencia y construye una conclusión espuria.
+
+**Si te atascas** · [[Atlas por capas#Implicación|Implicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-logic --niveles 1`.
+
+**Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Logic.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 De padre(A,B) y padre(B,C), ¿qué regla permite deducir abuelo(A,C)?
@@ -77,7 +89,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-logic --can
 **Meta** · explica con un ejemplo «Universal vs existential quantifiers.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transparencia referencial
-> Una expresión pura puede sustituirse por su valor sin cambiar el resultado observable.
+> {'id': 'imp', 'nombre': 'Implicación', 'alias': ['condicional lógico'], 'base': ['logica'], 'ayuda': [], 'debajo': ['logica'], 'problema': '¿Cuándo falla una garantía condicional?', 'mecanismo': 'P implica Q descarta el caso P verdadera y Q falsa.', 'prueba': '¿Q verdadera obliga a P?', 'contraste': 'No. Un número puede ser par sin ser múltiplo de cuatro.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Implicaci%C3%B3n'}
 >
 > Duplicar una llamada a cuadrado(3) es inocuo si es pura. Leer dos veces un contador mutable puede diferir.
 >

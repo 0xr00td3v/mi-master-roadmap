@@ -71,6 +71,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Paradigmas y lenguajes de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo trasladar una descripción humana a otra máquina respetando el significado de sus operaciones? [[cooper-eac3|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo hace una máquina varios cálculos sin recablearse?
+
+Traduce una expresión a operaciones con solo dos registros. Anota cuándo necesitas preservar un resultado parcial.
+
+**Si te atascas** · [[Atlas por capas#Procesador|Procesador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-code --niveles 1`.
+
+**Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Code.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Genera instrucciones de pila para (2+3)×4.
@@ -85,7 +97,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-code --cant
 **Meta** · explica con un ejemplo «Instruction sets» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Árbol sintáctico
-> El árbol fija la precedencia antes de evaluar.
+> {'id': 'cpu', 'nombre': 'Procesador', 'alias': ['CPU', 'arquitectura de computadores', 'ensamblador'], 'base': ['estado', 'bit'], 'ayuda': ['algoritmo'], 'debajo': ['registro', 'puerta'], 'problema': '¿Cómo hace una máquina varios cálculos sin recablearse?', 'mecanismo': 'En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.', 'prueba': '¿Una suma del lenguaje equivale siempre a una instrucción?', 'contraste': 'El compilador puede plegarla, eliminarla o traducirla en varias operaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Procesador'}
 >
 > 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
 >

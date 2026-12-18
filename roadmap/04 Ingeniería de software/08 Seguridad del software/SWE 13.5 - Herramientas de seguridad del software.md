@@ -36,6 +36,18 @@ titulo_original: Software Security Tools
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿En qué partes de la cadena de construcción se deposita confianza además del código fuente que leemos? [[thompson-1984|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo convertir una comparación en un dato reproducible?
+
+Clasifica avisos de una herramienta defensiva según revisión independiente. Distingue precisión de cobertura.
+
+**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-5 --niveles 1`.
+
+**Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Una herramienta indica que una dependencia necesita revisión. ¿Qué verificar antes de cerrar el aviso?
@@ -50,7 +62,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-13-5 --cantida
 **Meta** · explica con un ejemplo «Security Vulnerability Checking Tools» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Validación de entradas
-> Antes de usar un dato comprueba si cumple el contrato del dominio.
+> {'id': 'medida', 'nombre': 'Medición', 'alias': ['magnitud', 'unidades'], 'base': ['numero', 'objeto'], 'ayuda': ['modelo'], 'debajo': ['numero', 'evidencia'], 'problema': '¿Cómo convertir una comparación en un dato reproducible?', 'mecanismo': 'Define magnitud, unidad, instrumento, procedimiento e incertidumbre.', 'prueba': '¿Un termómetro con más decimales garantiza mayor exactitud?', 'contraste': 'Puede mostrar una lectura fina manteniendo un sesgo sistemático.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n'}
 >
 > Una duración de sesión de 1500 minutos contradice un límite diario de 1440.
 >

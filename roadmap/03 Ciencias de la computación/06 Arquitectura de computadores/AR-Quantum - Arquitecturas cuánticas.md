@@ -71,6 +71,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué hace posible cambiar de tarea conservando el circuito y cambiando solo la información almacenada? [[von-neumann-1945|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo reunir cantidades que se combinan linealmente?
+
+Distingue amplitud, probabilidad y resultado de una medida. Cambia una fase relativa y predice qué base la detecta.
+
+**Si te atascas** · [[Atlas por capas#Vector|Vector]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-quantum --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Quantum.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un qubit se prepara con amplitudes reales 3/5 y 4/5. ¿Qué probabilidades se observan en esa base?
@@ -85,7 +97,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-quantum --ca
 **Meta** · explica con un ejemplo «Principles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> Accesos próximos aprovechan líneas contiguas de caché.
+> {'id': 'vector', 'nombre': 'Vector', 'alias': ['vectores', 'álgebra lineal'], 'base': ['suma'], 'ayuda': ['algebra'], 'debajo': ['suma'], 'problema': '¿Cómo reunir cantidades que se combinan linealmente?', 'mecanismo': 'En el plano suma pares por componentes y escala ambas con el mismo número. Una base permite asignar coordenadas.', 'prueba': '¿Cambiar la base cambia el desplazamiento físico?', 'contraste': 'Cambia los números que lo representan, manteniendo el vector.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Vector'}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

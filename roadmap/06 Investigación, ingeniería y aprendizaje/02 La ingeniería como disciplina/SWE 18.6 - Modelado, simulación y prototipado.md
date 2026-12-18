@@ -37,6 +37,18 @@ titulo_original: Modeling, Simulation, and Prototyping
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo elegir entre soluciones funcionales cuando fiabilidad, coste y tiempo apuntan en direcciones distintas? [[dym-2005|Lectura de contexto]]
+
+**Idea de base** · ¿Qué observación separa dos explicaciones?
+
+Distingue verificar que el simulador cumple su ecuación de validar la ecuación contra mediciones.
+
+**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-6 --niveles 1`.
+
+**Para estudiar un tema concreto** · Explicita objetivo, restricciones y margen de error. Compara dos diseños bajo la misma carga y muestra una condición en que cambie tu preferencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cómo comprobar si un simulador de caída libre sirve para un experimento corto?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-18-6 --cantida
 **Meta** · explica con un ejemplo «Modeling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Restricción de diseño
-> Una solución aceptable satisface límites simultáneos que pueden entrar en tensión.
+> {'id': 'experimento', 'nombre': 'Control experimental', 'alias': ['experimento', 'método científico'], 'base': ['modelo', 'evidencia'], 'ayuda': ['datos', 'hipotesis'], 'debajo': ['hipotesis', 'evidencia'], 'problema': '¿Qué observación separa dos explicaciones?', 'mecanismo': 'Compara condiciones controladas y anticipa fuentes de confusión y error.', 'prueba': '¿Medir de nuevo con otro equipo y otro algoritmo aísla la mejora?', 'contraste': 'No permite atribuirla a uno solo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Control%20experimental'}
 >
 > Un búfer de 512 bytes no cabe en un presupuesto libre de 384 aunque mejore la velocidad.
 >

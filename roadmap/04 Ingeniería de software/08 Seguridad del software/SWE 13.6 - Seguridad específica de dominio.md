@@ -37,6 +37,18 @@ titulo_original: Domain-Specific Software Security
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿En qué partes de la cadena de construcción se deposita confianza además del código fuente que leemos? [[thompson-1984|Lectura de contexto]]
+
+**Idea de base** · ¿Qué debería importar al decidir?
+
+Compara requisitos de conservación de datos de dos contextos distintos. ¿Qué decisión exige consultar la normativa local?
+
+**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-6 --niveles 1`.
+
+**Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué requisito adicional considerar en software que muestra historias clínicas?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-13-6 --cantida
 **Meta** · explica con un ejemplo «Security for Container and Cloud» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Validación de entradas
-> Antes de usar un dato comprueba si cumple el contrato del dominio.
+> {'id': 'valor', 'nombre': 'Juicio de valor', 'alias': ['ética', 'filosofía moral'], 'base': ['objeto'], 'ayuda': ['evidencia'], 'debajo': ['objeto'], 'problema': '¿Qué debería importar al decidir?', 'mecanismo': 'Explicita afectados, principios en conflicto y consecuencias previsibles.', 'prueba': '¿Una medición de rapidez basta para justificar una política?', 'contraste': 'Falta justificar el peso de rapidez frente a privacidad, equidad u otros fines.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Juicio%20de%20valor'}
 >
 > Una duración de sesión de 1500 minutos contradice un límite diario de 1440.
 >

@@ -58,6 +58,18 @@ titulo_original: Planning
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué comportamiento observable aceptarías como evidencia de una capacidad que no puedes inspeccionar directamente? [[turing-1950|Lectura de contexto]]
+
+**Idea de base** · ¿Qué parte del pasado influye en la siguiente decisión?
+
+Define acciones como precondiciones y efectos. Invierte dos pasos y encuentra la condición que deja de cumplirse.
+
+**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-planning --niveles 1`.
+
+**Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-Planning.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Una puerta requiere llave y la llave está en otra sala. ¿Qué condición debe resolver primero el plan?
@@ -72,7 +84,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ai-planning --c
 **Meta** · explica con un ejemplo «Review of propositional and first-order logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Generalización
-> El desempeño en ejemplos nuevos puede diferir del ajuste observado.
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
 >

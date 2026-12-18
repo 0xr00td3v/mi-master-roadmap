@@ -37,6 +37,18 @@ titulo_original: Algebraic Structures
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si contamos configuraciones, ¿cómo asegurarnos de no omitir ni duplicar una sola sin enumerarlas todas? [[lehman-mcs|Lectura de contexto]]
+
+**Idea de base** · ¿Qué significa agrupar sin atender al orden?
+
+Construye la tabla de suma módulo tres. Identifica cierre, neutro e inversos. ¿Qué propiedad requiere comprobar ternas?
+
+**Si te atascas** · [[Atlas por capas#Conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-11 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.11.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Forman los naturales positivos un grupo bajo suma?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-11 --cantid
 **Meta** · explica con un ejemplo «Group» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conteo
-> El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+> {'id': 'conjunto', 'nombre': 'Conjunto', 'alias': ['conjuntos'], 'base': ['objeto'], 'ayuda': ['logica'], 'debajo': ['objeto'], 'problema': '¿Qué significa agrupar sin atender al orden?', 'mecanismo': 'La pertenencia determina la igualdad de conjuntos. Enumerar dos veces un miembro no cambia el conjunto.', 'prueba': '¿Qué se pierde al convertir una lista en conjunto?', 'contraste': 'Multiplicidades y orden de aparición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Conjunto'}
 >
 > Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
 >

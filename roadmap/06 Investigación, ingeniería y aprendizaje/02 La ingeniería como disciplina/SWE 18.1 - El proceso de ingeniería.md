@@ -38,6 +38,18 @@ titulo_original: The Engineering Process
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo elegir entre soluciones funcionales cuando fiabilidad, coste y tiempo apuntan en direcciones distintas? [[dym-2005|Lectura de contexto]]
+
+**Idea de base** · ¿Qué alternativa satisface una necesidad con restricciones?
+
+Distingue problema, restricciones y solución. Retira una restricción y explica qué alternativa antes inviable aparece.
+
+**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-1 --niveles 1`.
+
+**Para estudiar un tema concreto** · Explicita objetivo, restricciones y margen de error. Compara dos diseños bajo la misma carga y muestra una condición en que cambie tu preferencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué pasos unen una necesidad de bajo consumo con la aceptación de un prototipo?
@@ -52,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-18-1 --cantida
 **Meta** · explica con un ejemplo «Descomposición de necesidades en restricciones medibles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Restricción de diseño
-> Una solución aceptable satisface límites simultáneos que pueden entrar en tensión.
+> {'id': 'diseno', 'nombre': 'Diseño de ingeniería', 'alias': ['ingeniería', 'arquitectura de software'], 'base': ['modelo', 'contrato'], 'ayuda': ['valor'], 'debajo': ['contrato', 'modelo'], 'problema': '¿Qué alternativa satisface una necesidad con restricciones?', 'mecanismo': 'Compara opciones bajo una misma carga y documenta qué sacrificas y qué conservarías al sustituir una parte.', 'prueba': '¿Reducir piezas implica mayor fiabilidad?', 'contraste': 'Falta analizar dependencias, redundancia y modos de fallo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20ingenier%C3%ADa'}
 >
 > Un búfer de 512 bytes no cabe en un presupuesto libre de 384 aunque mejore la velocidad.
 >

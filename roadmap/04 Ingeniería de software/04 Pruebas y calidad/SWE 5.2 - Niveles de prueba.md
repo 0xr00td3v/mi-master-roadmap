@@ -37,6 +37,18 @@ titulo_original: Test Levels
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué relación existe entre un requisito universal y una colección finita de ejemplos que han pasado? [[hoare-1969|Lectura de contexto]]
+
+**Idea de base** · ¿Qué puede esperar alguien que usa un componente?
+
+Aísla una función y luego conéctala a otra. Inventa un desacuerdo de unidades que sobreviva a pruebas individuales.
+
+**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-2 --niveles 1`.
+
+**Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 5.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Dónde probarías que el archivo escrito por el exportador se vuelve a leer sin pérdidas?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-5-2 --cantidad
 **Meta** · explica con un ejemplo «The Target of the Test 2.1.1. Unit Testing 2.1.2. Integration Testing 2.1.3. System Testing 2.1.4. Acceptance Testing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cobertura
-> Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron los resultados.
+> {'id': 'contrato', 'nombre': 'Contrato', 'alias': ['requisito', 'especificación'], 'base': ['imp'], 'ayuda': ['modelo'], 'debajo': ['imp'], 'problema': '¿Qué puede esperar alguien que usa un componente?', 'mecanismo': 'Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio.', 'prueba': '¿Qué falta en «procesar rápido»?', 'contraste': 'Carga, entorno, métrica, umbral y forma de comprobarlos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Contrato'}
 >
 > Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
 >

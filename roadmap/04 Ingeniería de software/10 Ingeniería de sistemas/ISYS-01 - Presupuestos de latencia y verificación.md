@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Por qué puede fallar el conjunto aun si cada subsistema pasó su prueba local? [[ce2016|Lectura de contexto]]
+
+**Idea de base** · ¿Qué espera realmente un usuario?
+
+Dibuja un tramo en paralelo seguido de uno en serie. ¿Cuándo debes tomar el máximo y cuándo sumar tiempos?
+
+**Si te atascas** · [[Atlas por capas#Latencia|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-isys-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja fronteras e interfaces. Traza un requisito hasta su verificación y construye un ejemplo en que cada parte cumpla su contrato local y falle el conjunto. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "ISYS-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 El presupuesto es 100 ms. Dos partes secuenciales consumen 35 y 40 ms. ¿Cuánto queda para red y cola si reservas 10 ms de margen?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-isys-01 --cant
 **Meta** · explica con un ejemplo «Límite del sistema» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Latencia
-> El alcance de una medición depende de sus dos marcas de tiempo.
+> {'id': 'tiempo', 'nombre': 'Latencia', 'alias': ['rendimiento', 'tiempo de respuesta'], 'base': ['medida'], 'ayuda': ['datos'], 'debajo': ['medida'], 'problema': '¿Qué espera realmente un usuario?', 'mecanismo': 'Define inicio y fin de la misma operación. Distingue duración individual y operaciones completadas por segundo.', 'prueba': '¿Duplicar trabajadores reduce a la mitad cada espera?', 'contraste': 'Puede aumentar la capacidad sin cambiar el tiempo de servicio individual.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Latencia'}
 >
 > Un registro del servidor puede omitir toda la espera en el cliente.
 >

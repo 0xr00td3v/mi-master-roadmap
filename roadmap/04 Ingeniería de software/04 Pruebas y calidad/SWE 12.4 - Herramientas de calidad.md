@@ -40,6 +40,18 @@ titulo_original: Software Quality Tools
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué relación existe entre un requisito universal y una colección finita de ejemplos que han pasado? [[hoare-1969|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo convertir una comparación en un dato reproducible?
+
+Compara avisos de un analizador con defectos confirmados. Dibuja las cuatro combinaciones posibles.
+
+**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-4 --niveles 1`.
+
+**Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 12.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un analizador estático señala cien avisos. ¿Cómo evitar convertir ese número en una falsa medida de riesgo?
@@ -54,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-12-4 --cantida
 **Meta** · explica con un ejemplo «Análisis estático y clasificación de diagnósticos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cobertura
-> Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron los resultados.
+> {'id': 'medida', 'nombre': 'Medición', 'alias': ['magnitud', 'unidades'], 'base': ['numero', 'objeto'], 'ayuda': ['modelo'], 'debajo': ['numero', 'evidencia'], 'problema': '¿Cómo convertir una comparación en un dato reproducible?', 'mecanismo': 'Define magnitud, unidad, instrumento, procedimiento e incertidumbre.', 'prueba': '¿Un termómetro con más decimales garantiza mayor exactitud?', 'contraste': 'Puede mostrar una lectura fina manteniendo un sesgo sistemático.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n'}
 >
 > Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
 >

@@ -32,6 +32,18 @@ titulo_original: Multiple-Attribute Decision-Making
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo decidir entre construir y reutilizar algo cuando el coste inicial oculta el mantenimiento futuro? [[swebok4|Lectura de contexto]]
+
+**Idea de base** · ¿Cuándo podemos juntar dos conteos?
+
+Normaliza dos escalas con unidades distintas antes de ponderar. Localiza el peso que invierte la elección.
+
+**Si te atascas** · [[Atlas por capas#Suma|Suma]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-6 --niveles 1`.
+
+**Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Una opción puntúa 8 en fiabilidad y 5 en coste favorable con pesos 0,7 y 0,3. ¿Qué obtiene?
@@ -46,7 +58,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-15-6 --cantida
 **Meta** · explica con un ejemplo «Compensatory Techniques» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coste de oportunidad
-> Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
+> {'id': 'suma', 'nombre': 'Suma', 'alias': ['adición'], 'base': ['numero'], 'ayuda': [], 'debajo': ['numero'], 'problema': '¿Cuándo podemos juntar dos conteos?', 'mecanismo': 'Para conjuntos disjuntos suma sus cantidades. Con solapamiento, descuenta lo contado dos veces.', 'prueba': 'Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?', 'contraste': 'Cinco. La suma directa cuenta seis participaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Suma'}
 >
 > Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
 >

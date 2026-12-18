@@ -42,6 +42,18 @@ titulo_original: Software Project Planning
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Por qué duplicar el equipo puede no reducir el tiempo de entrega a la mitad? [[brooks-mmm|Lectura de contexto]]
+
+**Idea de base** · ¿Qué espera realmente un usuario?
+
+Dibuja dos cadenas de tareas simultáneas. Acorta la menor y demuestra por qué la fecha final puede quedar igual.
+
+**Si te atascas** · [[Atlas por capas#Latencia|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-2 --niveles 1`.
+
+**Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 9.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Dos tareas de tres días requieren a la misma persona a jornada completa. ¿Pueden acabar en tres días solo porque son independientes?
@@ -56,7 +68,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-9-2 --cantidad
 **Meta** · explica con un ejemplo «Process Planning» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Camino crítico
-> La cadena de dependencias de mayor duración limita la entrega.
+> {'id': 'tiempo', 'nombre': 'Latencia', 'alias': ['rendimiento', 'tiempo de respuesta'], 'base': ['medida'], 'ayuda': ['datos'], 'debajo': ['medida'], 'problema': '¿Qué espera realmente un usuario?', 'mecanismo': 'Define inicio y fin de la misma operación. Distingue duración individual y operaciones completadas por segundo.', 'prueba': '¿Duplicar trabajadores reduce a la mitad cada espera?', 'contraste': 'Puede aumentar la capacidad sin cambiar el tiempo de servicio individual.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Latencia'}
 >
 > Dos tareas paralelas de 3 y 5 días seguidas por una de 2 requieren al menos 7 días.
 >

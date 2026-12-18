@@ -8,7 +8,17 @@
 
 ## Empieza en 20 minutos
 
-Abre la carpeta que contiene Inicio.md como bóveda de Obsidian. El aula utiliza Markdown y enlaces internos. Puedes trabajar con los complementos comunitarios desactivados. Para los comandos abre la terminal en esa misma carpeta. Usa Python 3.10 o posterior, sin paquetes extra. El primer ejercicio requiere un compilador de C con el comando cc en Linux, macOS o WSL.
+Abre la carpeta que contiene Inicio.md como bóveda de Obsidian. El aula utiliza Markdown y enlaces internos. Puedes trabajar con los complementos comunitarios desactivados. Para los comandos abre la terminal en esa misma carpeta. Usa Python 3.10 o posterior, sin paquetes extra. El primer ejercicio requiere dos trozos de papel.
+
+1. **Cinco minutos**. Abre [[F1 · Objeto e identidad]]. Predice qué va a contar una biblioteca y qué va a contar un traductor.
+2. **Diez minutos**. Simula un préstamo y cambia una etiqueta. Explica qué información perdiste y construye un contraejemplo.
+3. **Cinco minutos**. Cierra la nota. Transfiere el criterio a dos copias de una foto. Contrasta al terminar y deja el folio en tu registro.
+
+Activa `python3 estudio.py hoy --privado`. Si superaste la defensa, usa `python3 estudio.py listo F1 "folio y conclusión real"`. Si necesitas otra prueba usa `reintentar` en lugar de `listo`. Sigue [[Antes de programar]] hasta F7. Para una duda en cualquier disciplina consulta [[Estudiar por capas]] y guarda el paso exacto. [[Capas.pdf]] incluye hojas para demostrar, medir, argumentar y defender.
+
+## Después de F7 · Primer laboratorio de C
+
+Necesitas un compilador de C con el comando cc en Linux, macOS o WSL.
 
 1. Abre [[01 · Terminal y primer programa]]. Tapa el código después de leerlo y predice qué imprime.
 2. Crea una carpeta para el experimento en trabajo/proyectos. Allí escribe cuenta.c, compila y cambia el límite. Guarda el diagnóstico del error intencional.
@@ -22,7 +32,7 @@ python3 estudio.py progreso
 
 **Sin terminal para el seguimiento** puedes dejar un enlace al siguiente reto en [[Bitácora de laboratorio]] y llevar las fechas en papel. El panel automático solo conoce los registros hechos por comando.
 
-## Orientación inicial y semana
+## Semana de programación tras las bases
 
 ¿Puedes compilar en dos etapas, recorrer un array sin salir de sus límites y dibujar la representación de 258? Intenta las pruebas de los retos 1 a 3. Si ya las dominas, registra una evidencia por reto y pasa al primero que te cueste. Si todavía no entiendes un bucle, intercala [[Ruta - Primeros programas]]. Elige por conocimiento previo, sin obligación de leer el atlas.
 

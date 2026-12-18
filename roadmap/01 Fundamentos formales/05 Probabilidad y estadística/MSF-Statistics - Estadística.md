@@ -68,6 +68,18 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo cuantificar incertidumbre antes de observar y qué modificar al recibir una evidencia parcial? [[blitzstein-prob|Lectura de contexto]]
+
+**Idea de base** · ¿Qué distingue dos distribuciones con la misma media?
+
+Construye dos muestras con media idéntica y dispersión diferente. Explica qué información destruye el promedio y qué decisión podría cambiar.
+
+**Si te atascas** · [[Atlas por capas#Varianza|Varianza]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-statistics --niveles 1`.
+
+**Para estudiar un tema concreto** · Indica la población o el espacio de resultados. Construye una tabla pequeña y cambia el mecanismo de selección. ¿Qué frecuencia o estimación deja de ser comparable? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MSF-Statistics.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Mide la latencia típica en 1, 2, 2, 3 y 92 ms. ¿Por qué informar dos medidas?
@@ -82,7 +94,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-msf-statistics 
 **Meta** · explica con un ejemplo «Basic definitions and concepts: populations, samples, measures of central tendency, variance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Probabilidad condicional
-> Condicionar restringe el espacio de resultados.
+> {'id': 'varianza', 'nombre': 'Varianza', 'alias': ['desviación típica', 'dispersión'], 'base': ['datos', 'potencia'], 'ayuda': ['prob'], 'debajo': ['suma', 'potencia'], 'problema': '¿Qué distingue dos distribuciones con la misma media?', 'mecanismo': 'Para una población finita equiponderada calcula la media de los cuadrados de las distancias a la media. Al elevar al cuadrado evitas la cancelación de desviaciones opuestas.', 'prueba': 'Compara los pares (0, 4) y (2, 2) como dos poblaciones de dos valores.', 'contraste': 'Ambas medias valen 2. Las varianzas poblacionales son 4 y 0, respectivamente.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Varianza'}
 >
 > Entre los resultados pares de un dado justo, solo 6 supera 4. La probabilidad condicionada es 1/3.
 >

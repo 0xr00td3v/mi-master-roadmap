@@ -61,6 +61,18 @@ titulo_original: Algorithmic Strategies
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si dos métodos devuelven lo mismo para diez fichas, ¿cómo anticipar cuál sigue siendo viable para diez millones? [[clrs4|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo justificar una conclusión para todos los casos?
+
+Separa la intuición voraz de una justificación. Busca un conjunto de monedas que permita resolver localmente cada paso y falle globalmente.
+
+**Si te atascas** · [[Atlas por capas#Demostración|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-strategies --niveles 1`.
+
+**Para estudiar un tema concreto** · Fija el tamaño de entrada y la operación que vas a contar. Traza un caso mínimo y uno desfavorable. Justifica una propiedad que conserve cada paso. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Strategies.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Con monedas 1, 3 y 4, ¿es óptimo tomar siempre la mayor para formar 6?
@@ -75,7 +87,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-al-strategies -
 **Meta** · explica con un ejemplo «Paradigms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Invariante
-> Una condición preservada permite justificar el resultado de un algoritmo.
+> {'id': 'prueba', 'nombre': 'Demostración', 'alias': ['prueba matemática', 'teorema'], 'base': ['imp', 'axioma'], 'ayuda': ['conjunto', 'contraejemplo'], 'debajo': ['imp', 'axioma'], 'problema': '¿Cómo justificar una conclusión para todos los casos?', 'mecanismo': 'Separa definiciones, axiomas y pasos permitidos. Una deducción preserva verdad bajo sus hipótesis.', 'prueba': '¿Bastan cien ejemplos para todo natural?', 'contraste': 'Faltan los demás casos o un argumento que los cubra.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n'}
 >
 > Tras procesar 2 y 5, el máximo parcial es 5. Añadir 1 conserva el máximo.
 >

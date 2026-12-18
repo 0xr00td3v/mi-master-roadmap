@@ -44,6 +44,18 @@ titulo_original: Related Concepts
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo decidir entre construir y reutilizar algo cuando el coste inicial oculta el mantenimiento futuro? [[swebok4|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo asignar peso a eventos inciertos?
+
+Construye dos decisiones con igual valor esperado y pérdidas máximas distintas. ¿Por qué una restricción de caja importa?
+
+**Si te atascas** · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-10 --niveles 1`.
+
+**Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.10.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Ya se gastaron 100 horas irrecuperables. ¿Justifica eso invertir otras 40?
@@ -58,7 +70,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-15-10 --cantid
 **Meta** · explica con un ejemplo «Accounting» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coste de oportunidad
-> Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
+> {'id': 'prob', 'nombre': 'Probabilidad', 'alias': ['probabilidades', 'azar'], 'base': ['conjunto', 'fraccion'], 'ayuda': ['modelo'], 'debajo': ['fraccion', 'conjunto'], 'problema': '¿Cómo asignar peso a eventos inciertos?', 'mecanismo': 'En un espacio finito distribuye masa no negativa de suma uno y suma los pesos de los resultados del evento.', 'prueba': '¿Cuándo vale contar favorables entre posibles?', 'contraste': 'Cuando todos los resultados elementales son equiprobables.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad'}
 >
 > Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
 >

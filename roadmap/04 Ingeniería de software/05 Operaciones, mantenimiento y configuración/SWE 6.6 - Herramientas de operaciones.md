@@ -39,6 +39,18 @@ titulo_original: Software Engineering Operations Tools
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo detectar que una versión perjudica a sus usuarios cuando todos los procesos siguen activos? [[sre-book|Lectura de contexto]]
+
+**Idea de base** · ¿A quién representan las mediciones?
+
+Contrasta registros de eventos, métricas agregadas y trazas de una solicitud. ¿Qué detalle se pierde al agregar?
+
+**Si te atascas** · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-6-6 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 6.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un usuario reporta un error concreto. ¿Qué aporta vincular métricas, registros y trazas?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-6-6 --cantidad
 **Meta** · explica con un ejemplo «Containers and Virtualization» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Reproducibilidad
-> Versionar configuración y dependencias facilita reconstruir una ejecución.
+> {'id': 'datos', 'nombre': 'Muestra estadística', 'alias': ['estadística', 'datos', 'muestra'], 'base': ['conjunto', 'modelo'], 'ayuda': ['prob'], 'debajo': ['conjunto', 'evidencia'], 'problema': '¿A quién representan las mediciones?', 'mecanismo': 'Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.', 'prueba': '¿Más respuestas voluntarias eliminan el sesgo de selección?', 'contraste': 'Pueden reducir variación sin corregir quién participa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Muestra%20estad%C3%ADstica'}
 >
 > Dos builds del mismo commit con opciones de compilación distintas pueden diferir en tamaño.
 >

@@ -121,13 +121,14 @@ def stats(log, today):
     return out
 
 
-def schedule(budgets, today, state, units, topics, course, exams=None):
+def schedule(budgets, today, state, units, topics, course, exams=None, gaps=()):
     """Plan móvil. Vencimientos, dificultades y práctica nueva comparten el presupuesto."""
-    new = [v for k,v in units.items() if k not in state]
+    new = [k for k in units if k not in state]
     due = [(v["repaso"], 15, "Repaso sin mirar · " + units[k]) for k,v in state.items()]
     due.extend((v["vence"], 10, "Prueba · python3 estudio.py examen --tema " + k + " --cantidad 1")
                for k,v in (exams or {}).items())
     due.sort()
+    questions = list(gaps)
     weak = sorted((rows[-1]["nota"], topic) for topic,rows in topics.items()
                   if rows[-1]["nota"] < 2)
     for i, budget in enumerate(budgets):
@@ -139,17 +140,26 @@ def schedule(budgets, today, state, units, topics, course, exams=None):
             minutes = min(length, remaining)
             blocks.append((minutes, label))
             remaining -= minutes
+        if questions and remaining >= 10:
+            d = questions.pop(0)
+            blocks.append((10, f'Duda #{d["id"]} · {d["tema"]}'))
+            remaining -= 10
         if remaining and weak:
             _, topic = weak.pop(0)
             minutes = min(25, remaining)
             blocks.append((minutes, "Rehacer caso básico · " + topic))
             remaining -= minutes
-        # Si se indicó curso, reserva un bloque antes de asignar material nuevo.
-        available = remaining - min(20, remaining) if course else remaining
-        if available >= 30 and new:
-            minutes = min(45, available)
-            blocks.append((minutes, "Intentar · " + new.pop(0)))
+        # Un día corto permite hacer una defensa en papel aunque se haya elegido curso.
+        if new and new[0].startswith("F") and remaining >= 15:
+            minutes = min(25, remaining)
+            blocks.append((minutes, "En papel · " + units[new.pop(0)]))
             remaining -= minutes
+        elif new:
+            available = max(0, remaining - 20) if course else remaining
+            if available >= 30:
+                minutes = min(45, available)
+                blocks.append((minutes, "Intentar · " + units[new.pop(0)]))
+                remaining -= minutes
         if remaining:
             blocks.append((remaining, "Práctica y evidencia · " + (course or "Proyecto libre")))
         yield day, blocks
@@ -198,6 +208,10 @@ def planner(args, aula, state, units, today, save):
                         min=args.minutos, nota=args.nota, evidencia=args.evidencia))
         save(path, json.dumps(log, ensure_ascii=False, indent=2)+"\n")
     topics = stats(log, today)
+    from sistema import pausas
+    gaps = pausas.opened(pausas.load(aula))
+    if args.cmd == "estadisticas":
+        print("Dudas abiertas", len(gaps), "· altas", sum(d["prioridad"] == "alta" for d in gaps))
     if args.cmd == "semana":
         if not re.fullmatch(r"\d{1,4}(,\d{1,4}){6}", args.minutos):
             raise SystemExit("Se necesitan siete cantidades de minutos separadas por comas")
@@ -206,7 +220,8 @@ def planner(args, aula, state, units, today, save):
             raise SystemExit("Un día tiene 1440 minutos")
         exam_path = folder/"examen.json"
         exams = json.loads(exam_path.read_text(encoding="utf8")) if exam_path.exists() else {}
-        plan = schedule(budgets, today, state, units, topics, " ".join(args.curso.split()), exams)
+        plan = schedule(budgets, today, state, units, topics, " ".join(args.curso.split()), exams,
+                        [d for d in gaps if d["prioridad"] != "baja"])
         write_plan(folder, plan, save)
 
 

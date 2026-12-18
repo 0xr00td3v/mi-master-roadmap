@@ -47,6 +47,18 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué registro necesita otra persona para reconstruir tu argumento y localizar el paso que no comparte? [[keshav-2007|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo distinguir lo que se dijo entonces de una lectura posterior?
+
+Distingue la pregunta del artículo, el método y la conclusión. Identifica qué dato necesitarías para cuestionar el salto entre ambos.
+
+**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-lec-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Aísla una afirmación y su evidencia. Redáctala sin copiar, registra la ubicación y vuelve al original. Señala una salvedad que tu versión haya perdido. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "LEC-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un resumen promete una mejora de 40 %. ¿Qué buscarías en el texto completo?
@@ -61,7 +73,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-lec-01 --canti
 **Meta** · explica con un ejemplo «Multiple-pass reading» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Trazabilidad
-> Una afirmación verificable conserva la ruta de vuelta a su evidencia.
+> {'id': 'historica', 'nombre': 'Fuente primaria', 'alias': ['historia', 'fuentes primarias'], 'base': ['evidencia'], 'ayuda': [], 'debajo': ['evidencia'], 'problema': '¿Cómo distinguir lo que se dijo entonces de una lectura posterior?', 'mecanismo': 'Identifica fecha, autoría, destinatario y contexto. Una fuente es primaria respecto a una pregunta concreta.', 'prueba': '¿Una patente demuestra adopción comercial?', 'contraste': 'Documenta una reivindicación registrada. La adopción requiere otra evidencia.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fuente%20primaria'}
 >
 > «Mejoró» es difícil de verificar. «Mediana de 8 ms a 6 ms en 20 pruebas» admite revisión si guardas datos y entorno.
 >

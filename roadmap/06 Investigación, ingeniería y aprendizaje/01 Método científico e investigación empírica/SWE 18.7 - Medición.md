@@ -41,6 +41,18 @@ titulo_original: Measurement
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué observación te obligaría a revisar la explicación que más te convence? [[swebok4|Lectura de contexto]]
+
+**Idea de base** · ¿Qué valores puede sostener una lectura experimental?
+
+Repite una lectura con el mismo instrumento y luego con un patrón. Distingue reproducibilidad y calibración.
+
+**Si te atascas** · [[Atlas por capas#Incertidumbre de medida|Incertidumbre de medida]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-7 --niveles 1`.
+
+**Para estudiar un tema concreto** · Plantea dos hipótesis que expliquen el mismo dato. Diseña una observación en que difieran, fija el criterio antes de mirar y declara una explicación alternativa. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un instrumento muestra tres decimales. ¿Garantiza esa exactitud?
@@ -55,7 +67,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-18-7 --cantida
 **Meta** · explica con un ejemplo «Levels (Scales) of Measurement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Control experimental
-> Aislar una variable facilita evaluar explicaciones alternativas.
+> {'id': 'incertidumbre', 'nombre': 'Incertidumbre de medida', 'alias': ['incertidumbre', 'resolución instrumental'], 'base': ['medida', 'datos'], 'ayuda': ['varianza'], 'debajo': ['medida', 'datos'], 'problema': '¿Qué valores puede sostener una lectura experimental?', 'mecanismo': 'Declara la resolución del instrumento, la variación entre réplicas y las fuentes de sesgo. Una estimación de incertidumbre requiere un modelo que indique cómo se combinan esas contribuciones.', 'prueba': '¿Diez lecturas idénticas garantizan que una balanza está bien calibrada?', 'contraste': 'Un desplazamiento constante puede afectar a todas. Hace falta una referencia independiente.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Incertidumbre%20de%20medida'}
 >
 > Dos recorridos de matrices con tamaños distintos confunden el efecto del orden de visita y el tamaño.
 >

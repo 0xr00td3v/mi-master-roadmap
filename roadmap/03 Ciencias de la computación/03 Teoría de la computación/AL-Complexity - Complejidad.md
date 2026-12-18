@@ -68,6 +68,18 @@ titulo_original: Complexity
 
 **Entrada** · [[Lógica y demostración]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Existe una receta mecánica para cada problema que se pueda formular con precisión? [[turing-1936|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo ejecutar una regla sin decisiones implícitas?
+
+Define el tamaño de entrada y la operación contada. ¿Cómo cambia la interpretación si mides un entero por valor o por número de dígitos?
+
+**Si te atascas** · [[Atlas por capas#Algoritmo|Algoritmo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-complexity --niveles 1`.
+
+**Para estudiar un tema concreto** · Define el modelo de cómputo y sus recursos. Distingue una instancia concreta de la afirmación sobre todas las entradas. Señala qué requeriría una demostración general. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Complexity.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Si duplicas n, ¿cómo cambia el término dominante n² frente a n?
@@ -82,7 +94,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-al-complexity -
 **Meta** · explica con un ejemplo «Complexity Analysis Framework» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Autómata finito
-> El estado resume la parte relevante del prefijo leído.
+> {'id': 'algoritmo', 'nombre': 'Algoritmo', 'alias': ['algoritmos', 'procedimiento'], 'base': ['estado', 'logica'], 'ayuda': ['prueba'], 'debajo': ['estado', 'logica'], 'problema': '¿Cómo ejecutar una regla sin decisiones implícitas?', 'mecanismo': 'Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.', 'prueba': '¿Por qué restar dos hasta llegar exactamente a cero puede fallar?', 'contraste': 'Desde un entero positivo impar nunca se alcanza cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo'}
 >
 > Dos estados bastan para la paridad de unos. 101 termina en par.
 >

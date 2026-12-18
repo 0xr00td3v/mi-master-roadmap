@@ -42,6 +42,18 @@ titulo_original: Test Techniques
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué relación existe entre un requisito universal y una colección finita de ejemplos que han pasado? [[hoare-1969|Lectura de contexto]]
+
+**Idea de base** · ¿Qué significa agrupar sin atender al orden?
+
+Divide las entradas en clases y comprueba los bordes. ¿Qué supuesto hace representativo a un ejemplo por clase?
+
+**Si te atascas** · [[Atlas por capas#Conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-3 --niveles 1`.
+
+**Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 5.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 El rango permitido es de 1 a 60. ¿Qué extremos probarías junto a un valor interior?
@@ -56,7 +68,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-5-3 --cantidad
 **Meta** · explica con un ejemplo «Experience-Based Techniques 3.3.1. Error Guessing 3.3.2. Exploratory Testing 3.3.3. Further Experience-Based Techniques» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cobertura
-> Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron los resultados.
+> {'id': 'conjunto', 'nombre': 'Conjunto', 'alias': ['conjuntos'], 'base': ['objeto'], 'ayuda': ['logica'], 'debajo': ['objeto'], 'problema': '¿Qué significa agrupar sin atender al orden?', 'mecanismo': 'La pertenencia determina la igualdad de conjuntos. Enumerar dos veces un miembro no cambia el conjunto.', 'prueba': '¿Qué se pierde al convertir una lista en conjunto?', 'contraste': 'Multiplicidades y orden de aparición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Conjunto'}
 >
 > Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
 >

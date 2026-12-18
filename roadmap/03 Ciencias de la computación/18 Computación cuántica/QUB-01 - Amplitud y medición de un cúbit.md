@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · [[Álgebra lineal]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo representar efectos de interferencia que no distingue una lista de probabilidades de medición en una única base? [[openstax-uphys3|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo predecir el efecto sobre cualquier vector a partir de una base?
+
+Descompón la matriz de Hadamard por columnas. Verifica norma y ortogonalidad antes de aplicarla dos veces.
+
+**Si te atascas** · [[Atlas por capas#Transformación lineal|Transformación lineal]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-qub-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe el estado, la base de medida y las probabilidades. Comprueba la normalización y compara dos preparaciones al cambiar de base. Distingue amplitudes de frecuencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "QUB-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Al aplicar H dos veces a (1,0) sin medir entre medias, ¿con qué probabilidad se lee 0?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-qub-01 --canti
 **Meta** · explica con un ejemplo «Vector de estado» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transformación lineal
-> La fase relativa cambia cómo se combinan las amplitudes.
+> {'id': 'matriz', 'nombre': 'Transformación lineal', 'alias': ['matriz', 'matrices'], 'base': ['vector', 'funcion'], 'ayuda': ['base'], 'debajo': ['vector', 'funcion'], 'problema': '¿Cómo predecir el efecto sobre cualquier vector a partir de una base?', 'mecanismo': 'Conserva sumas y escalas. En bases fijas, cada columna de la matriz representa la imagen de un vector de la base de partida.', 'prueba': '¿Sumar un desplazamiento fijo no nulo es lineal?', 'contraste': 'No. La imagen del cero dejaría de ser cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal'}
 >
 > Los estados (1,1)/√2 y (1,−1)/√2 dan las mismas probabilidades en la base computacional, pero H los distingue.
 >

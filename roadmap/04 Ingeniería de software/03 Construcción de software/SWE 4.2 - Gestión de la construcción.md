@@ -41,6 +41,18 @@ titulo_original: Managing Construction
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo hacer visible la intención de un programa para que otra persona pueda revisarlo y cambiarlo años después? [[knuth-1984|Lectura de contexto]]
+
+**Idea de base** · ¿Qué estructura representa una jerarquía sin ciclos?
+
+Dibuja dependencias entre tres tareas de construcción. ¿Qué puede avanzar en paralelo sin rehacer trabajo?
+
+**Si te atascas** · [[Atlas por capas#Árbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-4-2 --niveles 1`.
+
+**Para estudiar un tema concreto** · Explica qué propiedad hace comprensible una modificación pequeña. Compara dos versiones con el mismo comportamiento y razona sobre lectura, prueba y mantenimiento. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 4.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Tres funciones dependen de un lector común todavía incompleto. ¿Cómo avanzar sin bloquear todo el trabajo?
@@ -55,7 +67,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-4-2 --cantidad
 **Meta** · explica con un ejemplo «Construction in Life Cycle Models» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Contrato
-> Precondiciones y resultados delimitan la responsabilidad de una función.
+> {'id': 'arbol', 'nombre': 'Árbol', 'alias': ['árboles', 'estructura de datos'], 'base': ['grafo'], 'ayuda': ['orden'], 'debajo': ['grafo'], 'problema': '¿Qué estructura representa una jerarquía sin ciclos?', 'mecanismo': 'En un árbol no dirigido conexo y sin ciclos existe un camino simple único entre dos vértices.', 'prueba': '¿Qué crea una arista nueva entre vértices distintos que no eran vecinos?', 'contraste': 'Un ciclo al sumarla al camino anterior.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol'}
 >
 > Una longitud acotada nunca supera n. Con n=0 no necesita leer ningún carácter.
 >

@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué propiedad geométrica cambia al crecer un organismo que conserva su forma? [[openstax-precalc2e|Lectura de contexto]]
+
+**Idea de base** · ¿Qué cambia al multiplicar todas las longitudes por el mismo factor?
+
+Cuenta caras expuestas antes y después de reunir ocho cubos. ¿Qué se conserva y qué cambia con la forma externa?
+
+**Si te atascas** · [[Atlas por capas#Escala|Escala]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-bio-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja dos escalas de organización. Separa estructura observada de función propuesta y busca una explicación alternativa. Especifica qué comparación discriminaría entre ambas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "BIO-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Al triplicar el lado de un cubo, ¿por qué factor cambia su superficie por unidad de volumen?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-bio-01 --canti
 **Meta** · explica con un ejemplo «Semejanza geométrica» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> La comparación de tamaños requiere indicar qué forma se conserva.
+> {'id': 'escala', 'nombre': 'Escala', 'alias': ['semejanza geométrica', 'escalado'], 'base': ['producto', 'medida'], 'ayuda': ['potencia'], 'debajo': ['producto', 'medida'], 'problema': '¿Qué cambia al multiplicar todas las longitudes por el mismo factor?', 'mecanismo': 'Para un cubo de lado L compara 6L² con L³. Aplica el factor a cada dimensión. El cociente superficie entre volumen cambia en proporción inversa al lado.', 'prueba': 'Si se duplica el lado, ¿qué ocurre con el cociente?', 'contraste': 'La superficie se cuadruplica y el volumen se multiplica por ocho. El cociente se reduce a la mitad.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Escala'}
 >
 > Un cubo de lado dos tiene superficie 24 y volumen 8, así que su cociente es 3 en unidades inversas.
 >

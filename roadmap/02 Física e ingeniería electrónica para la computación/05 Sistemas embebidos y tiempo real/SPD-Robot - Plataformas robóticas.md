@@ -68,6 +68,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué cambia si obtener una respuesta correcta demasiado tarde equivale a fallar? [[white-embedded|Lectura de contexto]]
+
+**Idea de base** · ¿Qué parte del pasado influye en la siguiente decisión?
+
+Separa sensor, estimador y actuador. Identifica qué variable puede seguir siendo desconocida incluso si el sensor funciona.
+
+**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-robot --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa el comportamiento lógico del tiempo disponible. Traza una entrada, una interrupción y una salida. Calcula el margen cuando coinciden dos eventos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SPD-Robot.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un robot de dos ruedas iguales avanza con la derecha más rápida que la izquierda. ¿Hacia dónde gira sin deslizamiento?
@@ -82,7 +94,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-spd-robot --can
 **Meta** · explica con un ejemplo «Types of robotic platforms and devices» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Plazo de ejecución
-> En tiempo real importa terminar dentro del plazo.
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Un ciclo de 10 ms con 3 ms de lectura y 6 de cálculo deja 1 ms para salida.
 >

@@ -40,6 +40,18 @@ titulo_original: Software Architecture Description
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo repartir decisiones para que cambiar una de ellas exija revisar el menor número posible de componentes? [[parnas-1972|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo razonar sin reproducir el mundo entero?
+
+Dibuja una vista de despliegue y otra de llamadas. ¿Qué pregunta solo puede contestar una de las dos?
+
+**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-2-2 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 2.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué dos diagramas usarías para mostrar módulos y el orden de una importación?
@@ -54,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-2-2 --cantidad
 **Meta** · explica con un ejemplo «Architecture Views and Viewpoints» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Acoplamiento
-> Cambios que se propagan entre componentes revelan dependencias.
+> {'id': 'modelo', 'nombre': 'Modelo', 'alias': ['abstracción', 'modelado'], 'base': ['objeto'], 'ayuda': ['evidencia'], 'debajo': ['objeto'], 'problema': '¿Cómo razonar sin reproducir el mundo entero?', 'mecanismo': 'Selecciona variables, relaciones y un dominio de validez.', 'prueba': '¿Puede un mapa del metro predecir distancias a pie?', 'contraste': 'Puede conservar conexiones perdiendo escala y posición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Modelo'}
 >
 > Si tres pantallas leen directamente un formato de disco, renombrar un campo puede romper las tres.
 >

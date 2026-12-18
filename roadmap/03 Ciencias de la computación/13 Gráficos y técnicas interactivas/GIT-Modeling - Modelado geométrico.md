@@ -61,6 +61,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo transformar una escena tridimensional continua en puntos visibles dentro de un tiempo limitado? [[real-time-rendering4|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo reunir cantidades que se combinan linealmente?
+
+Aproxima una curva por segmentos. Define un criterio de error que justifique añadir un vértice.
+
+**Si te atascas** · [[Atlas por capas#Vector|Vector]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-modeling --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Modeling.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cuántos triángulos hacen falta para representar las seis caras planas de un cubo sin subdivisiones adicionales?
@@ -75,7 +87,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-git-modeling --
 **Meta** · explica con un ejemplo «Basic geometric operations such as intersection calculation and proximity tests on 2D objects» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coordenadas homogéneas
-> Una coordenada adicional permite representar traslaciones por matrices.
+> {'id': 'vector', 'nombre': 'Vector', 'alias': ['vectores', 'álgebra lineal'], 'base': ['suma'], 'ayuda': ['algebra'], 'debajo': ['suma'], 'problema': '¿Cómo reunir cantidades que se combinan linealmente?', 'mecanismo': 'En el plano suma pares por componentes y escala ambas con el mismo número. Una base permite asignar coordenadas.', 'prueba': '¿Cambiar la base cambia el desplazamiento físico?', 'contraste': 'Cambia los números que lo representan, manteniendo el vector.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Vector'}
 >
 > Trasladar (2,1) por (3,4) da (5,5). Un vector de dirección con w=0 conserva su dirección.
 >

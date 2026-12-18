@@ -102,6 +102,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué comportamiento observable aceptarías como evidencia de una capacidad que no puedes inspeccionar directamente? [[turing-1950|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo ajustar una regla a ejemplos sin confundir recuerdo con generalización?
+
+Sigue una observación desde la recolección hasta el cálculo de pérdida. Marca qué parámetros solo deberían aprenderse en entrenamiento.
+
+**Si te atascas** · [[Atlas por capas#Aprendizaje automático|Aprendizaje automático]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-ml --niveles 1`.
+
+**Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-ML.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué problema hay si normalizas usando todo el conjunto antes de separar la evaluación?
@@ -116,7 +128,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ai-ml --cantida
 **Meta** · explica con un ejemplo «Definition and examples of a broad variety of machine learning tasks» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Generalización
-> El desempeño en ejemplos nuevos puede diferir del ajuste observado.
+> {'id': 'ml', 'nombre': 'Aprendizaje automático', 'alias': ['machine learning', 'inteligencia artificial', 'generalización', 'IA'], 'base': ['funcion', 'datos'], 'ayuda': ['grad', 'prob'], 'debajo': ['grad', 'datos'], 'problema': '¿Cómo ajustar una regla a ejemplos sin confundir recuerdo con generalización?', 'mecanismo': 'Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.', 'prueba': '¿Qué demuestra acierto perfecto en entrenamiento?', 'contraste': 'Que se acertó ese conjunto. Falta comprobar casos independientes representativos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico'}
 >
 > Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
 >

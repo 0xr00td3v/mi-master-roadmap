@@ -70,6 +70,18 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si dos comerciantes usan unidades distintas, ¿cómo podrían comprobar que entregan la misma cantidad sin confiar en las cifras escritas? [[openstax-prealgebra2e|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo predecir la componente vertical de un giro?
+
+Compara dos triángulos semejantes. ¿Por qué el seno conserva una razón al cambiar la escala? Busca un ángulo donde el cociente de la tangente falle.
+
+**Si te atascas** · [[Atlas por capas#Seno|Seno]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-08 --niveles 1`.
+
+**Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-08.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué componentes tiene un vector de módulo 10 con ángulo de 30° desde el eje x?
@@ -84,7 +96,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-08 --canti
 **Meta** · explica con un ejemplo «Angles (Precalculus §5.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> Un cambio relativo depende de la base.
+> {'id': 'seno', 'nombre': 'Seno', 'alias': ['trigonometría', 'coseno', 'función seno'], 'base': ['angulo', 'funcion'], 'ayuda': ['pi'], 'debajo': ['angulo', 'funcion'], 'problema': '¿Cómo predecir la componente vertical de un giro?', 'mecanismo': 'Mide desde el eje horizontal positivo en sentido antihorario. En el círculo unidad, seno es la coordenada vertical y coseno la horizontal. Para otro radio se escalan ambas.', 'prueba': '¿Qué cambia al pasar de un cuarto de vuelta a tres cuartos?', 'contraste': 'La coordenada horizontal sigue siendo cero y la vertical pasa de 1 a −1.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Seno'}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

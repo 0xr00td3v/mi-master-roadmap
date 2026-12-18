@@ -8,6 +8,8 @@
 
 Abre [[Hoy]] para estudiar. Si es tu primera sesión, ve a [[01 · Primer día|Primer día]]. Puedes cerrar esta guía en cuanto sepas qué hacer a continuación.
 
+[[Antes de programar]] · [[Estudiar por capas]] · [[Atlas por capas]] · [[Capas.pdf]]
+
 ## Elige según lo que necesitas
 
 - [[01 · Primer día]]

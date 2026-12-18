@@ -2,7 +2,7 @@
 id: ruta-programar-con-metodo
 tipo: ruta
 titulo: Programar con método
-orden: 4
+orden: 6
 procedencia: sintesis
 cobertura: profunda
 pasos:
@@ -58,7 +58,8 @@ Versión editable: [[mapa - ruta-programar-con-metodo.canvas]]
 
 ## Después
 
-- **Siguiente:** [[Ruta - Funciones, exponenciales y trigonometría]]
+- **Siguiente** · [[Ruta - Ciencias de la computación]]
+
 - **Vuelve a:** [[Ruta - Fundamentos desde cero]]
 %% gen:fin %%
 

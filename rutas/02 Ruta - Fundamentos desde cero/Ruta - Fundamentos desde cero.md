@@ -7,11 +7,11 @@ procedencia: sintesis
 cobertura: profunda
 pasos:
 - ruta-numeros-y-algebra-1
-- ruta-primeros-programas
 - ruta-algebra-2
-- ruta-programar-con-metodo
 - ruta-funciones-y-trigonometria
 - ruta-razonar-y-demostrar
+- ruta-primeros-programas
+- ruta-programar-con-metodo
 entrada_requiere: []
 entrada_recomienda:
 - ruta-empezar
@@ -23,7 +23,7 @@ estado: sin-empezar
 %% gen:inicio %%
 > [!info] Ruta de aprendizaje
 > **Estás en:** [[Rutas]] › **Fundamentos desde cero**
-> **Procedencia del orden:** `sintesis` — Secuencia OpenStax (Prealgebra → Elementary Algebra → Precalculus) intercalada con programación desde el principio, como OSSU, TYCS y MIT 6.100A; la intercalación es decisión propia
+> **Orden de estudio** · Propuesta propia. Primero abordamos cantidades, gráficas, funciones y demostraciones. Después traducimos los argumentos a programas.
 > **Cobertura:** `profunda`
 
 **Para quién:** Quien no domina todavía el álgebra escolar, la programación ni el razonamiento formal.
@@ -32,6 +32,8 @@ estado: sin-empezar
 
 ## Antes de empezar
 
+Abre [[Antes de programar]] y recorre F1 a F7 en papel. Usa las cuatro primeras subrutas para ampliar la base matemática antes de la programación.
+
 - **Conviene antes** (recomienda): [[Ruta - Empezar aquí]]
 
 ## Pasos
@@ -39,11 +41,11 @@ estado: sin-empezar
 *Sigue el orden; los pasos son enlaces a la base científica (no copias). Cada uno indica qué leer y cómo comprobar, sin ayuda, que lo dominas.*
 
 1. **Subruta:** [[Ruta - Números y lenguaje algebraico]] — Operar con enteros, fracciones, decimales y porcentajes; traducir enunciados a ecuaciones lineales y resolverlas.
-2. **Subruta:** [[Ruta - Primeros programas]] — Escribir funciones, condicionales, recursión e iteración en Python y razonar qué hace un programa antes de ejecutarlo.
-3. **Subruta:** [[Ruta - Gráficas, polinomios y ecuaciones cuadráticas]] — Representar rectas y sistemas lineales, manipular polinomios y expresiones racionales y resolver ecuaciones cuadráticas.
-4. **Subruta:** [[Ruta - Programar con método]] — Usar listas, diccionarios, cadenas y archivos; diseñar, probar y depurar programas con un método explícito.
-5. **Subruta:** [[Ruta - Funciones, exponenciales y trigonometría]] — Entender las funciones como objetos (composición, inversa, gráfica), exponenciales y logaritmos, trigonometría y conteo elemental.
-6. **Subruta:** [[Ruta - Razonar y demostrar]] — Leer y escribir demostraciones (directa, contraposición, contradicción, inducción) y usar la lógica proposicional y de predicados.
+2. **Subruta:** [[Ruta - Gráficas, polinomios y ecuaciones cuadráticas]] — Representar rectas y sistemas lineales, manipular polinomios y expresiones racionales y resolver ecuaciones cuadráticas.
+3. **Subruta:** [[Ruta - Funciones, exponenciales y trigonometría]] — Entender las funciones como objetos (composición, inversa, gráfica), exponenciales y logaritmos, trigonometría y conteo elemental.
+4. **Subruta:** [[Ruta - Razonar y demostrar]] — Leer y escribir demostraciones (directa, contraposición, contradicción, inducción) y usar la lógica proposicional y de predicados.
+5. **Subruta:** [[Ruta - Primeros programas]] — Escribir funciones, condicionales, recursión e iteración en Python y razonar qué hace un programa antes de ejecutarlo.
+6. **Subruta:** [[Ruta - Programar con método]] — Usar listas, diccionarios, cadenas y archivos; diseñar, probar y depurar programas con un método explícito.
 
 ## Cómo saber que dominas esta ruta
 

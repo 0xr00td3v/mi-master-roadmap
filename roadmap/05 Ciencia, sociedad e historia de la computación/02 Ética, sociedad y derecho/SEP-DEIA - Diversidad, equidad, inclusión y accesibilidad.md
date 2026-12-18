@@ -55,6 +55,18 @@ titulo_original: Diversity, Equity, Inclusion, and Accessibility
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Quién queda excluido por una decisión aparentemente técnica y qué evidencia permitiría detectarlo? [[wcag22|Lectura de contexto]]
+
+**Idea de base** · ¿A quién representan las mediciones?
+
+Desagrega una tasa global de finalización por grupo. Construye un caso donde el promedio oculte una barrera.
+
+**Si te atascas** · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-deia --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-DEIA.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué barrera introduce un vídeo técnico sin transcripción ni descripción de los diagramas?
@@ -69,7 +81,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sep-deia --cant
 **Meta** · explica con un ejemplo «How identity impacts and is impacted by computing technologies and environments (academic and professional)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Minimización de datos
-> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+> {'id': 'datos', 'nombre': 'Muestra estadística', 'alias': ['estadística', 'datos', 'muestra'], 'base': ['conjunto', 'modelo'], 'ayuda': ['prob'], 'debajo': ['conjunto', 'evidencia'], 'problema': '¿A quién representan las mediciones?', 'mecanismo': 'Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.', 'prueba': '¿Más respuestas voluntarias eliminan el sesgo de selección?', 'contraste': 'Pueden reducir variación sin corregir quién participa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Muestra%20estad%C3%ADstica'}
 >
 > Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
 >

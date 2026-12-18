@@ -4,10 +4,13 @@
 
 ## Haz una sola cosa hoy
 
-Prueba [[01 · Terminal y primer programa]] en papel, verifica tu predicción y escribe el resultado. Si ya programas, usa [[Evaluación y calendario]] para elegir el primer punto débil. Abre solo el material que necesites para esa prueba.
+¿Dos copias de una obra son uno o dos libros? Abre [[F1 · Objeto e identidad]] y defiende una respuesta en papel. Continúa en [[Antes de programar]]. Si ya dominas las bases, usa [[Evaluación y calendario]] para elegir el primer punto débil.
 
 | Quiero… | Abrir | Entrega |
 |---|---|---|
+| Entender una idea desde sus bases | [[Estudiar por capas]] · [[Atlas por capas]] · [Explorar](Capas.html) | Ejemplo reconstruido y caso límite |
+| Volver tras una duda | [[Registro de un bloqueo]] · [[Capas.pdf]] | Folio y paso recuperado |
+| Demostrar o medir | [[Del conteo al límite]] · [[Cómo contrastar un modelo]] | Justificación o medición con incertidumbre |
 | Preparar mi espacio | [[Archivo físico y pared]] | Hoja con código de archivo |
 | Organizar los próximos siete días | [[Evaluación y calendario]] | Semana en Markdown e iCalendar |
 | Probar lo que recuerdo | [[Práctica por unidad]] | Intento y fecha de repaso |
@@ -37,7 +40,8 @@ flowchart LR
 ## Comandos de arranque
 
 ```bash
-python3 estudio.py hoy
+python3 estudio.py hoy --privado
+python3 estudio.py profundidad derivada
 python3 estudio.py definir caché
 python3 estudio.py semana 45,60,0,60,45,90,15 --curso "Platzi Git"
 python3 estudio.py pdf "predicción" campus/papel

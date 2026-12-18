@@ -83,6 +83,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué cambia si obtener una respuesta correcta demasiado tarde equivale a fallar? [[white-embedded|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo recuperar un dato escrito antes?
+
+Separa memoria fija, pila y buffers en un dibujo de RAM. Aumenta una muestra hasta agotar el margen y justifica el límite.
+
+**Si te atascas** · [[Atlas por capas#Memoria|Memoria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-embedded --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa el comportamiento lógico del tiempo disponible. Traza una entrada, una interrupción y una salida. Calcula el margen cuando coinciden dos eventos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SPD-Embedded.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Cabían 500 muestras de 16 bits en 1 KiB de RAM. ¿Cuánto queda antes de contar otras estructuras?
@@ -97,7 +109,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-spd-embedded --
 **Meta** · explica con un ejemplo «Introduction to the unique characteristics of embedded systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Plazo de ejecución
-> En tiempo real importa terminar dentro del plazo.
+> {'id': 'memoria', 'nombre': 'Memoria', 'alias': ['RAM', 'memoria del computador'], 'base': ['byte', 'estado'], 'ayuda': ['cpu'], 'debajo': ['bit'], 'problema': '¿Cómo recuperar un dato escrito antes?', 'mecanismo': 'En un modelo de memoria direccionable usas una dirección para seleccionar una unidad. La tecnología de almacenamiento puede variar.', 'prueba': '¿Es la dirección lo mismo que el contenido?', 'contraste': 'La dirección identifica una ubicación en un espacio. El contenido puede variar.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Memoria'}
 >
 > Un ciclo de 10 ms con 3 ms de lectura y 6 de cálculo deja 1 ms para salida.
 >

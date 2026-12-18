@@ -59,6 +59,18 @@ Títulos de capítulos y secciones tomados de: *Prealgebra 2e* © OpenStax (Rice
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si dos comerciantes usan unidades distintas, ¿cómo podrían comprobar que entregan la misma cantidad sin confiar en las cifras escritas? [[openstax-prealgebra2e|Lectura de contexto]]
+
+**Idea de base** · ¿Qué significa estar cerca?
+
+Obtén la distancia entre dos coordenadas dibujando un triángulo rectángulo. ¿Qué supuesto deja de cumplirse si solo puedes recorrer calles en cuadrícula?
+
+**Si te atascas** · [[Atlas por capas#Distancia|Distancia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-09 --niveles 1`.
+
+**Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-09.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Calcula la distancia y el punto medio entre (1,2) y (4,6).
@@ -73,7 +85,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-09 --canti
 **Meta** · explica con un ejemplo «Use a Problem Solving Strategy (Prealgebra §9.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> Un cambio relativo depende de la base.
+> {'id': 'distancia', 'nombre': 'Distancia', 'alias': ['métrica', 'valor absoluto'], 'base': ['numero'], 'ayuda': ['fraccion'], 'debajo': ['numero'], 'problema': '¿Qué significa estar cerca?', 'mecanismo': 'En la recta real usa el valor absoluto de la diferencia. La distancia no es negativa y respeta la desigualdad triangular.', 'prueba': '¿Cuánto separa −2 de 3?', 'contraste': 'Cinco unidades en ambas direcciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Distancia'}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

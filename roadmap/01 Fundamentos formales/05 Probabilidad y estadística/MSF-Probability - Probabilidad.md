@@ -64,6 +64,18 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo cuantificar incertidumbre antes de observar y qué modificar al recibir una evidencia parcial? [[blitzstein-prob|Lectura de contexto]]
+
+**Idea de base** · ¿Qué cambia al saber que ocurrió B?
+
+Construye una tabla de cien personas ficticias. Intercambia la condición y el evento. ¿Qué denominador usaste en cada dirección?
+
+**Si te atascas** · [[Atlas por capas#Probabilidad condicional|Probabilidad condicional]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-probability --niveles 1`.
+
+**Para estudiar un tema concreto** · Indica la población o el espacio de resultados. Construye una tabla pequeña y cambia el mecanismo de selección. ¿Qué frecuencia o estimación deja de ser comparable? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MSF-Probability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Si P(A)=0,6, P(B)=0,5 y P(A y B)=0,3, ¿son independientes?
@@ -78,7 +90,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-msf-probability
 **Meta** · explica con un ejemplo «Basic notions: sample spaces, events, probability, conditional probability, Bayes rule» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Probabilidad condicional
-> Condicionar restringe el espacio de resultados.
+> {'id': 'cond', 'nombre': 'Probabilidad condicional', 'alias': ['bayes', 'probabilidad condicionada'], 'base': ['prob'], 'ayuda': [], 'debajo': ['prob'], 'problema': '¿Qué cambia al saber que ocurrió B?', 'mecanismo': 'Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.', 'prueba': 'En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?', 'contraste': 'Un tercio. Los resultados restantes son 2, 4 y 6.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional'}
 >
 > Entre los resultados pares de un dado justo, solo 6 supera 4. La probabilidad condicionada es 1/3.
 >

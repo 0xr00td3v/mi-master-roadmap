@@ -80,6 +80,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Lógica y demostración]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Existe una receta mecánica para cada problema que se pueda formular con precisión? [[turing-1936|Lectura de contexto]]
+
+**Idea de base** · ¿Qué parte del pasado influye en la siguiente decisión?
+
+Dibuja estados para recordar si una palabra termina en 01. Encuentra dos prefijos que exijan estados diferentes mediante un sufijo común.
+
+**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-models --niveles 1`.
+
+**Para estudiar un tema concreto** · Define el modelo de cómputo y sus recursos. Distingue una instancia concreta de la afirmación sobre todas las entradas. Señala qué requeriría una demostración general. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Models.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué memoria necesita un autómata para aceptar cadenas que terminan en 01?
@@ -94,7 +106,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-al-models --can
 **Meta** · explica con un ejemplo «Formal automata» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Autómata finito
-> El estado resume la parte relevante del prefijo leído.
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Dos estados bastan para la paridad de unos. 101 termina en par.
 >

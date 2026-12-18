@@ -62,6 +62,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué hace posible cambiar de tarea conservando el circuito y cambiando solo la información almacenada? [[von-neumann-1945|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo hace una máquina varios cálculos sin recablearse?
+
+Sigue una instrucción desde lectura hasta escritura. Localiza qué depende de la instrucción anterior.
+
+**Si te atascas** · [[Atlas por capas#Procesador|Procesador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-organization --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Organization.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Una instrucción necesita el resultado de la anterior. ¿Qué problema surge en una tubería?
@@ -76,7 +88,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-organization
 **Meta** · explica con un ejemplo «Implementation of simple datapaths, including instruction pipelining, hazard detection, and resolution (e.g., stalls, forwarding)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> Accesos próximos aprovechan líneas contiguas de caché.
+> {'id': 'cpu', 'nombre': 'Procesador', 'alias': ['CPU', 'arquitectura de computadores', 'ensamblador'], 'base': ['estado', 'bit'], 'ayuda': ['algoritmo'], 'debajo': ['registro', 'puerta'], 'problema': '¿Cómo hace una máquina varios cálculos sin recablearse?', 'mecanismo': 'En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.', 'prueba': '¿Una suma del lenguaje equivale siempre a una instrucción?', 'contraste': 'El compilador puede plegarla, eliminarla o traducirla en varias operaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Procesador'}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

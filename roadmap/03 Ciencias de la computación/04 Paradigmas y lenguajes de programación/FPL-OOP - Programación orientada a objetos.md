@@ -86,6 +86,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué cambia al describir el resultado mediante expresiones en lugar de una sucesión de cambios de estado? [[backus-1978|Lectura de contexto]]
+
+**Idea de base** · ¿Qué dos cosas estamos tratando como la misma?
+
+Compara dos instancias con iguales atributos. Distingue identidad, igualdad y el comportamiento que un cliente espera al reemplazarlas.
+
+**Si te atascas** · [[Atlas por capas#Objeto|Objeto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-oop --niveles 1`.
+
+**Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-OOP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un rectángulo mutable permite cambiar ancho sin tocar altura. ¿Qué contrato rompe un cuadrado que fuerza ambos lados iguales?
@@ -100,7 +112,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-oop --canti
 **Meta** · explica con un ejemplo «Imperative programming as a subset of object-oriented programming.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transparencia referencial
-> Una expresión pura puede sustituirse por su valor sin cambiar el resultado observable.
+> {'id': 'objeto', 'nombre': 'Objeto', 'alias': ['identidad', 'ontología', 'objeto de estudio'], 'base': [], 'ayuda': [], 'debajo': [], 'problema': '¿Qué dos cosas estamos tratando como la misma?', 'mecanismo': 'Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad.', 'prueba': '¿Dos copias de una foto son una o dos?', 'contraste': 'Pueden ser dos archivos con el mismo contenido. Explicita el criterio.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Objeto'}
 >
 > Duplicar una llamada a cuadrado(3) es inocuo si es pura. Leer dos veces un contador mutable puede diferir.
 >

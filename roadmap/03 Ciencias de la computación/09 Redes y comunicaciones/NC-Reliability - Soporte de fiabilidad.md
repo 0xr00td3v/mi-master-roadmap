@@ -62,6 +62,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo comunicar dos redes cuyas reglas internas y medios de transporte no coinciden? [[cerf-kahn-1974|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo entregar un flujo ordenado pese a pérdidas?
+
+Desordena cuatro segmentos en papel. ¿Qué información permite reordenar y cómo distinguirías un duplicado?
+
+**Si te atascas** · [[Atlas por capas#TCP|TCP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-reliability --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Reliability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Si se pierde el acuse de un mensaje entregado, ¿por qué puede llegar un duplicado?
@@ -76,7 +88,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-nc-reliability 
 **Meta** · explica con un ejemplo «Unreliable delivery (e.g., UDP)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Latencia
-> Serializar bits y propagarlos son costes distintos.
+> {'id': 'tcp', 'nombre': 'TCP', 'alias': ['protocolo TCP'], 'base': ['red'], 'ayuda': ['estado'], 'debajo': ['red'], 'problema': '¿Cómo entregar un flujo ordenado pese a pérdidas?', 'mecanismo': 'Usa números de secuencia, confirmaciones y retransmisiones, entre otros mecanismos. Puede informar un fallo si se pierde la conexión.', 'prueba': '¿Cada envío coincide con una lectura?', 'contraste': 'El receptor puede leer fragmentos o varios envíos juntos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=TCP'}
 >
 > 1000 bytes a 1 Mbit/s requieren 8 ms de transmisión. Con propagación de 2 ms el último bit llega tras 10 ms sin colas.
 >

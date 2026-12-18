@@ -39,6 +39,18 @@ titulo_original: Basics of Counting
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si contamos configuraciones, ¿cómo asegurarnos de no omitir ni duplicar una sola sin enumerarlas todas? [[lehman-mcs|Lectura de contexto]]
+
+**Idea de base** · ¿Qué cuenta el producto de dos naturales?
+
+Construye un árbol de decisiones con dos opciones y luego tres por rama. ¿Cuándo debes sumar hojas en lugar de multiplicar por tres?
+
+**Si te atascas** · [[Atlas por capas#Multiplicación|Multiplicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-8 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.8.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Elige dos revisores entre cinco. ¿Qué cambia si uno debe presidir?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-8 --cantida
 **Meta** · explica con un ejemplo «Principios de suma y producto con conjuntos disjuntos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conteo
-> El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+> {'id': 'producto', 'nombre': 'Multiplicación', 'alias': ['producto', 'productos', 'producto cartesiano'], 'base': ['suma', 'numero'], 'ayuda': ['conjunto'], 'debajo': ['suma'], 'problema': '¿Qué cuenta el producto de dos naturales?', 'mecanismo': 'Forma pares eligiendo una fila y una columna. Cada una de m filas aporta n posiciones. Intercambiar las coordenadas empareja las posiciones de ambos rectángulos.', 'prueba': '¿Cuántos pares puedes formar con tres filas y cero columnas?', 'contraste': 'Ninguno. Falta una segunda coordenada para cada posible par.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Multiplicaci%C3%B3n'}
 >
 > Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
 >

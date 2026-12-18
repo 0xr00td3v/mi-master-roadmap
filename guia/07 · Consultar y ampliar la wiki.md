@@ -18,6 +18,10 @@ python3 -B estudio.py buscar memoria
 
 Definir prioriza términos y alias exactos e ignora acentos y mayúsculas. Buscar consulta títulos de notas y datos del catálogo. Para el contenido completo de las notas usa la búsqueda global de Obsidian.
 
+## Desmontar la palabra
+
+`python3 estudio.py detectar "La derivada usa un límite"` sugiere enlaces a términos conocidos y búsquedas en Wikipedia. Elige solo las palabras que obstaculizan el razonamiento. Prueba `python3 estudio.py requisitos derivada --niveles 2` y dibuja la relación. Explica luego el caso con `python3 estudio.py explicar derivada`. [[Estudiar por capas]] explica cómo volver y cómo ampliar los recorridos con tus propios conceptos.
+
 ## Cuándo basta con un enlace externo
 
 Con `python3 estudio.py wiki "coherencia de caché"` obtienes un enlace Markdown a Wikipedia. Pégalo sobre el primer término que necesites explicar. Usa `--leer` para solicitar un extracto si tienes red. Puedes guardar el enlace del artículo concreto cuando confirmes el significado. Reserva las notas locales para tus propios modelos, experimentos y errores. Abre [[Def · Caché]] como ejemplo y [[Entrada de enciclopedia]] para copiar la estructura.

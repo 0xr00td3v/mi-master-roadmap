@@ -38,6 +38,18 @@ titulo_original: Basic Logic
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo decidir si un argumento se sostiene aunque cambien las cosas de las que habla? [[velleman-prove|Lectura de contexto]]
+
+**Idea de base** · ¿Cuándo falla una garantía condicional?
+
+Traduce «solo si» y «si» en dos flechas. Construye la fila que distingue una afirmación de su recíproca.
+
+**Si te atascas** · [[Atlas por capas#Implicación|Implicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-1 --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe la proposición con sus cuantificadores, formula su negación y marca la regla de cada paso. Busca una interpretación que invalide una premisa omitida. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cuándo es falsa la proposición «si compila, pasa las pruebas»?
@@ -52,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-1 --cantida
 **Meta** · explica con un ejemplo «Propositional Logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Implicación
-> Para refutar una implicación basta un antecedente verdadero y un consecuente falso.
+> {'id': 'imp', 'nombre': 'Implicación', 'alias': ['condicional lógico'], 'base': ['logica'], 'ayuda': [], 'debajo': ['logica'], 'problema': '¿Cuándo falla una garantía condicional?', 'mecanismo': 'P implica Q descarta el caso P verdadera y Q falsa.', 'prueba': '¿Q verdadera obliga a P?', 'contraste': 'No. Un número puede ser par sin ser múltiplo de cuatro.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Implicaci%C3%B3n'}
 >
 > Si n es múltiplo de 4, es par. El 6 refuta la recíproca.
 >

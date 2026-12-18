@@ -37,6 +37,18 @@ titulo_original: Graph and Tree
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si contamos configuraciones, ¿cómo asegurarnos de no omitir ni duplicar una sola sin enumerarlas todas? [[lehman-mcs|Lectura de contexto]]
+
+**Idea de base** · ¿Qué estructura representa una jerarquía sin ciclos?
+
+Une cuatro puntos sin ciclos. Elimina una arista y explica qué propiedad conecta la unicidad de caminos con la pérdida de conectividad.
+
+**Si te atascas** · [[Atlas por capas#Árbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-4 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un árbol con ocho vértices recibe una arista nueva entre vértices no adyacentes. ¿Cuántos ciclos simples aparecen?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-4 --cantida
 **Meta** · explica con un ejemplo «Graph» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conteo
-> El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+> {'id': 'arbol', 'nombre': 'Árbol', 'alias': ['árboles', 'estructura de datos'], 'base': ['grafo'], 'ayuda': ['orden'], 'debajo': ['grafo'], 'problema': '¿Qué estructura representa una jerarquía sin ciclos?', 'mecanismo': 'En un árbol no dirigido conexo y sin ciclos existe un camino simple único entre dos vértices.', 'prueba': '¿Qué crea una arista nueva entre vértices distintos que no eran vecinos?', 'contraste': 'Un ciclo al sumarla al camino anterior.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol'}
 >
 > Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
 >

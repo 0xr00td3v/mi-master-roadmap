@@ -58,6 +58,18 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 1* © OpenStax (
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Una velocidad media usa dos instantes. ¿Qué podría significar la velocidad en un instante y cómo recuperar el desplazamiento? [[openstax-calc1|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?
+
+Calcula el cambio medio de x² entre 2 y 2+h. Cancela con h distinto de cero y justifica el paso al límite. ¿Dónde usaste continuidad?
+
+**Si te atascas** · [[Atlas por capas#Derivada|Derivada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-12 --niveles 1`.
+
+**Para estudiar un tema concreto** · Fija dominio y cuantificadores. Dibuja un caso regular y otro de frontera. Justifica el paso al límite o identifica el supuesto exacto que lo impide. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.12.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 La potencia es P(t)=2t vatios durante tres segundos. ¿Cuánta energía se consume?
@@ -72,7 +84,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-12 --cantid
 **Meta** · explica con un ejemplo «Tasa de cambio de una señal y unidades de la derivada» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Derivada
-> La pendiente local predice cambios pequeños.
+> {'id': 'derivada', 'nombre': 'Derivada', 'alias': ['derivadas', 'cálculo', 'diferenciación'], 'base': ['limite', 'fraccion'], 'ayuda': ['algebra', 'continuidad'], 'debajo': ['limite'], 'problema': '¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?', 'mecanismo': 'Toma el límite del cociente de incrementos con paso distinto de cero.', 'prueba': '¿Qué falla para el valor absoluto en cero?', 'contraste': 'Los cocientes laterales tienden a −1 y 1, sin derivada bilateral.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Derivada'}
 >
 > Para f(x)=x² en 3, la pendiente es 6. Con paso 0,1 predice 0,6 frente al cambio real 0,61.
 >

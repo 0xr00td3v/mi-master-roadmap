@@ -38,6 +38,18 @@ estado: sin-empezar
 
 **Entrada** · [[Física para la computación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo predecir una corriente antes de construir el circuito y decidir qué puede ignorar el modelo ideal? [[horowitz-hill|Lectura de contexto]]
+
+**Idea de base** · ¿Qué limita la corriente en una trayectoria cerrada?
+
+Dibuja un nodo con dos salidas. Deduce la suma de corrientes suponiendo que no se acumula carga y explica cuándo revisar ese supuesto.
+
+**Si te atascas** · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ele-04 --niveles 1`.
+
+**Para estudiar un tema concreto** · Marca referencias de tensión y sentidos de corriente. Justifica el balance en un nodo. Cambia una carga en el esquema y predice qué lectura variará antes de simular. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "ELE-04.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Dos resistencias iguales en serie dividen 10 V. ¿Qué pasa si pones otra igual en paralelo con la inferior?
@@ -52,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-ele-04 --canti
 **Meta** · explica con un ejemplo «Kirchhoff's laws» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Ley de Ohm
-> En una resistencia ideal la corriente es proporcional a la diferencia de potencial.
+> {'id': 'circuito', 'nombre': 'Circuito eléctrico', 'alias': ['ley de Ohm', 'voltaje'], 'base': ['carga', 'energia'], 'ayuda': ['algebra'], 'debajo': ['carga', 'energia'], 'problema': '¿Qué limita la corriente en una trayectoria cerrada?', 'mecanismo': 'En una resistencia ideal la caída de tensión es proporcional a la corriente. El voltio expresa energía por unidad de carga.', 'prueba': '¿Qué intensidad predice una resistencia de 2 Ω con 4 V?', 'contraste': '2 A en el modelo óhmico. No supone que todos los dispositivos sean lineales.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Circuito%20el%C3%A9ctrico'}
 >
 > En simulación, 3 V sobre 1 kΩ producen 3 mA y disipan 9 mW.
 >

@@ -45,6 +45,18 @@ titulo_original: Economies of Computing
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Quién queda excluido por una decisión aparentemente técnica y qué evidencia permitiría detectarlo? [[wcag22|Lectura de contexto]]
+
+**Idea de base** · ¿Qué se sacrifica al elegir?
+
+Dibuja quién entrega tiempo, dinero o datos al usar una plataforma. ¿Qué precio no aparece en la factura?
+
+**Si te atascas** · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-economies --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Economies.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué un servicio gratuito puede tener costes para quien lo usa?
@@ -59,7 +71,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sep-economies -
 **Meta** · explica con un ejemplo «Economic models: regulated and unregulated, monopolies, network effects, and open market; knowledge and attention economies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Minimización de datos
-> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+> {'id': 'coste', 'nombre': 'Coste de oportunidad', 'alias': ['economía'], 'base': ['valor'], 'ayuda': ['medida'], 'debajo': ['valor'], 'problema': '¿Qué se sacrifica al elegir?', 'mecanismo': 'Identifica la mejor alternativa viable descartada y su beneficio perdido.', 'prueba': '¿Una herramienta gratuita tiene coste de oportunidad?', 'contraste': 'Aprenderla ocupa tiempo que podrías dedicar a otra alternativa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Coste%20de%20oportunidad'}
 >
 > Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
 >

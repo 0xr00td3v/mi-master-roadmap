@@ -48,6 +48,18 @@ titulo_original: Relevant tools, standards, and/or engineering constraints
 
 **Entrada** · [[Física para la computación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo predecir una corriente antes de construir el circuito y decidir qué puede ignorar el modelo ideal? [[horowitz-hill|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo convertir una comparación en un dato reproducible?
+
+Modela un voltímetro como una resistencia en paralelo. ¿Qué condición debe cumplir para alterar poco la lectura?
+
+**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad ce-cae2 --niveles 1`.
+
+**Para estudiar un tema concreto** · Marca referencias de tensión y sentidos de corriente. Justifica el balance en un nodo. Cambia una carga en el esquema y predice qué lectura variará antes de simular. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CE-CAE2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Una resistencia de 100 Ω con tolerancia del 5 % mide 104 Ω. ¿Está dentro del intervalo nominal?
@@ -62,7 +74,7 @@ Practica en la terminal con `python3 estudio.py examen --tema ce-cae2 --cantidad
 **Meta** · explica con un ejemplo «Lectura de una hoja de datos y valores máximos absolutos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Ley de Ohm
-> En una resistencia ideal la corriente es proporcional a la diferencia de potencial.
+> {'id': 'medida', 'nombre': 'Medición', 'alias': ['magnitud', 'unidades'], 'base': ['numero', 'objeto'], 'ayuda': ['modelo'], 'debajo': ['numero', 'evidencia'], 'problema': '¿Cómo convertir una comparación en un dato reproducible?', 'mecanismo': 'Define magnitud, unidad, instrumento, procedimiento e incertidumbre.', 'prueba': '¿Un termómetro con más decimales garantiza mayor exactitud?', 'contraste': 'Puede mostrar una lectura fina manteniendo un sesgo sistemático.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n'}
 >
 > En simulación, 3 V sobre 1 kΩ producen 3 mA y disipan 9 mW.
 >

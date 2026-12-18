@@ -63,7 +63,7 @@ Versión editable: [[mapa - ruta-empezar.canvas]]
 
 ## Después
 
-- **Siguiente:** [[Ruta - Fundamentos desde cero]]
+- **Siguiente** · [[Antes de programar]] y [[Ruta - Fundamentos desde cero]]
 - **Vuelve a:** [[Rutas]]
 %% gen:fin %%
 

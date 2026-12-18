@@ -1,6 +1,6 @@
 """Herramientas locales del aula. Python 3.10+."""
 import argparse
-from sistema import campus, arxiv
+from sistema import campus, arxiv, pausas, capas
 import json
 import re
 import unicodedata
@@ -79,16 +79,46 @@ def record(state, key, evidence, today, passed):
     state[key] = dict(etapa=stage, repaso=str(today + timedelta(days=delay)), historial=history)
 
 
+def task_id(value):
+    value = value.strip().upper()
+    if re.fullmatch(r"F[1-9][0-9]*", value):
+        return value
+    if value.isdecimal():
+        return str(int(value))
+    raise argparse.ArgumentTypeError("Usa un número de reto o un código como F1.")
+
+
+def tasks():
+    units = {}
+    for folder, prefix in (("bases", "F"), ("retos", "")):
+        entries = {}
+        for p in (AULA/folder).glob("*.md"):
+            match = re.fullmatch(prefix + r"0*([1-9][0-9]*) .+", p.stem)
+            if not match:
+                raise SystemExit(f"Revisa el identificador en {p.name}")
+            number = int(match[1])
+            if number in entries:
+                raise SystemExit(f"Número repetido {prefix}{number}")
+            entries[number] = p.stem
+        if not entries:
+            raise SystemExit(f"Faltan las fichas de aula/{folder}")
+        for number in sorted(entries):
+            units[prefix + str(number)] = entries[number]
+    return units
+
+
 def dashboard(units, state, today):
     pending = [k for k in units if k not in state]
     due = sorted((v["repaso"], k) for k, v in state.items() if v["repaso"] <= str(today))
     next_key = due[0][1] if due else next(iter(pending), None)
+    on_paper = next_key and next_key.startswith("F")
     out = ["# Hoy", f"Actualizado el {today} · Ejecuta `python3 estudio.py hoy` al abrir el día.",
            "## Una tarea", f"Abre [[{units[next_key]}]]." if next_key else "Día libre para tu proyecto.",
-           "1. Predice en papel.\n2. Ejecuta el experimento.\n3. Cierra las notas y resuelve la variante."]
+           "1. Dibuja el caso en papel.\n2. Explicita los supuestos.\n3. Intenta la defensa sin mirar el contraste."
+           if on_paper else "1. Predice en papel.\n2. Ejecuta el experimento.\n3. Cierra las notas y resuelve la variante."]
     if next_key:
         out.append(f'Guarda tu prueba con `python3 estudio.py listo {next_key} "mi evidencia"` o usa `reintentar` si necesitas volver.')
-    out += ["[[Campus]] · [[Evaluación y calendario]] · [[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]",
+    out += ["[[Antes de programar]] · [[Estudiar por capas]] · [[Campus]] · [[Evaluación y calendario]] · [[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]",
             f"## Repasos pendientes ({len(due)})"]
     out.extend(f"- {d} · [[{units[k]}]]" for d, k in due)
     out.append(f"## Próximos siete días · {sum(v['etapa'] >= 0 for v in state.values())}/{len(units)} retos con última prueba superada")
@@ -121,13 +151,15 @@ def conceptos():
 def glosario():
     out = ["# Glosario", "[[Inicio]] · [[Itinerario]] · [[Manual de estudio]]",
            "Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y practicar."]
+    ideas, lookup = capas.graph()
     letter = ""
     for name, (aliases, intro) in sorted(conceptos().items(), key=lambda item: normal(item[0])):
         if name[0].upper() != letter:
             letter = name[0].upper()
             out.append("## " + letter)
         synonyms = f" ({', '.join(aliases)})" if aliases else ""
-        out.append(f"- **[[Def · {name}|{name}]]**{synonyms} — {intro}")
+        link = " · " + capas.ref(ideas[lookup[normal(name)]]) if normal(name) in lookup else ""
+        out.append(f"- **[[Def · {name}|{name}]]**{synonyms} — {intro}{link}")
     return "\n".join(out)
 
 
@@ -139,6 +171,13 @@ def definir(query):
         if key and any(key in t for t in terms):
             matches.append((key not in terms, name, intro))
     campus.wikipedia(query)
+    ideas, lookup = capas.graph()
+    if key in lookup:
+        idea = ideas[lookup[key]]
+        print("Explora ·", capas.ref(idea), "·", idea["mecanismo"])
+        print(f'python3 estudio.py profundidad "{idea["nombre"]}"')
+        if not any(not partial for partial, _, _ in matches):
+            return
     if not matches:
         print("Sin ficha local. Consulta Wikipedia o usa wiki --leer.")
         return
@@ -187,9 +226,11 @@ def main():
     panel.add_argument("--privado", action="store_true", help="Usar Mi día.md en aula/privado")
     panel.add_argument("--compartido", action="store_true", help="Volver a escribir en Hoy.md")
     arxiv.register(commands)
+    pausas.register(commands)
+    capas.register(commands)
     for cmd in ("listo", "reintentar"):
         sub = commands.add_parser(cmd)
-        sub.add_argument("numero", type=int)
+        sub.add_argument("numero", type=task_id)
         sub.add_argument("evidencia")
     quiz = commands.add_parser("examen", help="Recuperación activa por unidad o área")
     quiz.add_argument("--tema", default="")
@@ -203,6 +244,10 @@ def main():
     for name in ("titulo", "url", "tema"):
         sub.add_argument(name)
     a = parser.parse_args()
+    if a.cmd in capas.COMMANDS:
+        return capas.run(a, conceptos)
+    if a.cmd in pausas.COMANDOS:
+        return pausas.run(a, AULA, save)
     if a.cmd == "arxiv":
         arxiv.run(a, AULA, add_source)
         if not getattr(a, "catalogo", False):
@@ -225,12 +270,7 @@ def main():
     if a.cmd == "enlaces":
         return check_urls()
     today = date.today()
-    units = {}
-    for p in sorted((AULA / "retos").glob("*.md")):
-        key = str(int(p.stem.split()[0]))
-        if key in units:
-            raise SystemExit(f"Número repetido {key}")
-        units[key] = p.stem
+    units = tasks()
     state = json.loads(STATE.read_text(encoding="utf8")) if STATE.exists() else {}
     if state.keys() - units.keys():
         raise SystemExit("Faltan retos con avances guardados")
@@ -262,6 +302,11 @@ def main():
     if a.cmd == "hoy" and a.compartido:
         mode.unlink(missing_ok=True)
     page = dashboard(units, state, today)
+    if mode.exists():
+        pauses = pausas.load(AULA)
+        if pauses["hilo"] or pausas.opened(pauses):
+            page += "\n\n## Retomar la investigación\n\n" + pausas.context(pauses)
+            page += f'\n\n{len(pausas.opened(pauses))} dudas abiertas · `python3 estudio.py deudas`'
     for name, body in (("Glosario", glosario()), ("Índice por área", wiki()), ("Catálogo", catalog()), ("Hoy", page)):
         path = AULA / (name + ".md")
         if name == "Hoy" and mode.exists():
@@ -275,7 +320,8 @@ def main():
         else:
             save(path, content)
     if a.cmd == "validar":
-        print(len(units), "retos,", len(list(sources())), "entradas")
+        bases = sum(k.startswith("F") for k in units)
+        print(bases, "fundamentos,", len(units)-bases, "retos,", len(list(sources())), "entradas")
     else:
         print(page)
 

@@ -14,7 +14,11 @@ titulo: Master Roadmap
 
 **[[Hoy|Continuar estudiando]]** · [[Manual de estudio|Cómo usar el aula]]
 
-Primera vez → [[01 · Terminal y primer programa]]. Necesitas una terminal y un compilador de C. En 20 minutos intenta explicar por qué puede ejecutarse una versión antigua de tu programa.
+**Primera vez** → [[F1 · Objeto e identidad]]. Pon dos ejemplares de un mismo libro sobre la mesa. ¿Cuántos libros tienes si vas a prestarlos? ¿Y si vas a traducirlos? Dibuja la diferencia y pon a prueba tu criterio.
+
+[[Antes de programar|Siete sesiones en papel]] · [[Estudiar por capas|Cómo desmontar una idea]] · [[Capas.pdf|Hojas de trabajo]]
+
+Para explorar cualquier materia abre [[Atlas por capas]] o el [explorador interactivo](campus/Capas.html). Si una idea te frena, guarda el punto de retorno con [[Registro de un bloqueo]].
 
 **[[Glosario|Consultar una palabra]]** · Prueba con [[Def · Compilador|compilador]], [[Def · Puntero|puntero]] o [[Def · Gradiente|gradiente]].
 

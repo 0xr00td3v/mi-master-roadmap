@@ -66,6 +66,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué hace posible cambiar de tarea conservando el circuito y cambiando solo la información almacenada? [[von-neumann-1945|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo codificar una elección entre dos alternativas?
+
+Interpreta el patrón 11111111 con y sin signo en complemento a dos. Señala qué dato falta para elegir la lectura.
+
+**Si te atascas** · [[Atlas por capas#Bit|Bit]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-representation --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Representation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Interpreta 11111110 como entero sin signo de ocho bits y como complemento a dos.
@@ -80,7 +92,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-representati
 **Meta** · explica con un ejemplo «Overview and history of computer architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> Accesos próximos aprovechan líneas contiguas de caché.
+> {'id': 'bit', 'nombre': 'Bit', 'alias': ['binario', 'bits', 'información'], 'base': ['numero'], 'ayuda': ['logica'], 'debajo': ['puerta'], 'problema': '¿Cómo codificar una elección entre dos alternativas?', 'mecanismo': 'Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.', 'prueba': '¿Cuántas palabras distintas producen tres posiciones binarias libres?', 'contraste': 'Ocho. Cada posición duplica las combinaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Bit'}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

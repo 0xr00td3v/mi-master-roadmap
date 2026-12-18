@@ -106,6 +106,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si dos métodos devuelven lo mismo para diez fichas, ¿cómo anticipar cuál sigue siendo viable para diez millones? [[clrs4|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo descartar candidatos sin visitarlos todos?
+
+Dibuja las comparaciones de una búsqueda lineal y una binaria sobre las mismas ocho claves. Identifica la propiedad que autoriza descartar la mitad.
+
+**Si te atascas** · [[Atlas por capas#Orden|Orden]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-foundational --niveles 1`.
+
+**Para estudiar un tema concreto** · Fija el tamaño de entrada y la operación que vas a contar. Traza un caso mínimo y uno desfavorable. Justifica una propiedad que conserve cada paso. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Foundational.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Inserta A, B y C. ¿Qué devuelve la primera extracción en pila y en cola?
@@ -120,7 +132,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-al-foundational
 **Meta** · explica con un ejemplo «Abstract Data Type (ADT) and operations on an ADT» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Invariante
-> Una condición preservada permite justificar el resultado de un algoritmo.
+> {'id': 'orden', 'nombre': 'Orden', 'alias': ['comparación', 'orden total'], 'base': ['relacion'], 'ayuda': ['prueba'], 'debajo': ['relacion'], 'problema': '¿Cómo descartar candidatos sin visitarlos todos?', 'mecanismo': 'Un orden total permite comparar cada pareja con una regla consistente.', 'prueba': '¿Ser de la misma edad ordena a las personas sin empates?', 'contraste': 'No. Para distinguir identidades necesitas una regla de desempate.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Orden'}
 >
 > Tras procesar 2 y 5, el máximo parcial es 5. Añadir 1 conserva el máximo.
 >

@@ -39,6 +39,18 @@ titulo_original: Number Theory
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si contamos configuraciones, ¿cómo asegurarnos de no omitir ni duplicar una sola sin enumerarlas todas? [[lehman-mcs|Lectura de contexto]]
+
+**Idea de base** · ¿Cuántos grupos completos caben y qué queda fuera?
+
+Reparte 17 fichas en grupos de cinco y prueba que dos restos distintos entre cero y cuatro no pueden corresponder al mismo dividendo y divisor.
+
+**Si te atascas** · [[Atlas por capas#División|División]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-7 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Dos tareas periódicas se activan juntas y se repiten cada 12 y 18 segundos. ¿Cuándo volverán a coincidir?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-7 --cantida
 **Meta** · explica con un ejemplo «Types of Numbers» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conteo
-> El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+> {'id': 'division', 'nombre': 'División', 'alias': ['cociente', 'resto', 'división euclídea'], 'base': ['producto', 'cero'], 'ayuda': ['orden'], 'debajo': ['producto'], 'problema': '¿Cuántos grupos completos caben y qué queda fuera?', 'mecanismo': 'Para n natural y d positivo, busca el mayor múltiplo de d que no exceda n. Escribe n=dq+r. El resto cumple 0 ≤ r < d. Con d=0 ese intervalo es vacío.', 'prueba': '¿Es 23=5×3+8 una división euclídea válida?', 'contraste': 'La igualdad es cierta. Aún cabe un grupo. La descomposición pedida es 5×4+3.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Divisi%C3%B3n'}
 >
 > Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
 >

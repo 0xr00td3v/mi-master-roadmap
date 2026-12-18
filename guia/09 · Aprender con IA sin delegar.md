@@ -38,6 +38,12 @@ Registra hasta qué paso llegaste. Si pudiste seguir una solución pero todavía
 
 > Distingue hechos observados de inferencias. Señala una afirmación demasiado amplia y el experimento que permitiría acotarla. Conserva mi voz y deja que yo haga la reescritura.
 
+## Aplicar el mismo método a cualquier materia
+
+> Estoy en este paso y quiero volver aquí después de resolver la duda. Clasifica mi afirmación como definición, deducción, predicción empírica o juicio de valor. Pregúntame por la premisa que falta y espera. Pide un contraejemplo, una observación que discrimine o una objeción, según corresponda. Al volver al problema inicial, cambia una sola condición.
+
+Usa la hoja adecuada de [[Capas.pdf]]. Consulta [[Estudiar por capas]] para defender tu respuesta con fuentes de NotebookLM.
+
 ## Comprueba la independencia
 
 Repite la tarea con otra entrada, explica un contraejemplo y localiza la fuente que justifica la respuesta. Si una cita propuesta por la IA no aparece en el documento, márcala como pendiente. Consulta [[Metodología de aprendizaje con IA]] para entender las bases y límites de estas técnicas.

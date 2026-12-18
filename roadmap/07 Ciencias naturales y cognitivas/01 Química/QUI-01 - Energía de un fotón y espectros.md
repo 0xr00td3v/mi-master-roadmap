@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Por qué ciertas sustancias emiten luz en líneas discretas y qué se puede deducir de su posición? [[openstax-uphys3|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo describir una perturbación que cambia en espacio y tiempo?
+
+Sustituye frecuencia por velocidad entre longitud de onda en la energía del fotón. Comprueba las dimensiones antes de calcular.
+
+**Si te atascas** · [[Atlas por capas#Onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-qui-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Distingue la lectura macroscópica, el modelo microscópico y el símbolo. Comprueba unidades y conservación en un ejemplo. Señala qué parte del dibujo es inferida. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "QUI-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué energía aproximada corresponde a 620 nm y qué ocurre al reducir la longitud de onda a la mitad?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-qui-01 --canti
 **Meta** · explica con un ejemplo «Longitud de onda» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Energía
-> La frecuencia de la radiación determina la energía de cada fotón.
+> {'id': 'onda', 'nombre': 'Onda', 'alias': ['frecuencia', 'señal', 'ondas'], 'base': ['funcion', 'medida'], 'ayuda': [], 'debajo': ['funcion', 'medida'], 'problema': '¿Cómo describir una perturbación que cambia en espacio y tiempo?', 'mecanismo': 'Para una onda periódica viajera, un periodo desplaza el patrón una longitud de onda.', 'prueba': 'Si avanza a 10 m/s con frecuencia 2 Hz, ¿qué longitud tiene?', 'contraste': '5 m porque tarda medio segundo por ciclo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Onda'}
 >
 > Dos haces con la misma longitud de onda pueden transportar distinta potencia.
 >

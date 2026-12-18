@@ -34,6 +34,18 @@ titulo_original: Requirements Analysis
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué evidencia permitiría decidir si resolvimos el problema de quien lo sufre incluso antes de acordar la herramienta? [[swebok4|Lectura de contexto]]
+
+**Idea de base** · ¿Qué podría ser verdadero o falso?
+
+Traduce dos restricciones a predicados. Encuentra una entrada que cumpla ambas o explica por qué son incompatibles.
+
+**Si te atascas** · [[Atlas por capas#Proposición|Proposición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-3 --niveles 1`.
+
+**Para estudiar un tema concreto** · Transforma una frase ambigua en dos interpretaciones. Identifica quién decide y escribe una prueba de aceptación que produzca resultados distintos para cada una. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 1.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un requisito pide borrar todos los datos y otro conservar auditorías durante un año. ¿Cómo analizar el conflicto?
@@ -48,7 +60,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-1-3 --cantidad
 **Meta** · explica con un ejemplo «Basic Requirements Analysis» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Criterio de aceptación
-> Un requisito comprobable identifica actor, condición y resultado observable.
+> {'id': 'logica', 'nombre': 'Proposición', 'alias': ['lógica', 'proposiciones'], 'base': ['objeto'], 'ayuda': [], 'debajo': [], 'problema': '¿Qué podría ser verdadero o falso?', 'mecanismo': 'Fija una interpretación y las condiciones de verdad. En lógica clásica hay dos valores.', 'prueba': '¿Es «abre la puerta» una proposición?', 'contraste': 'Es una orden. «La puerta está abierta» admite una evaluación en un contexto.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Proposici%C3%B3n'}
 >
 > «Rápido» es ambiguo. «95 de 100 búsquedas locales terminan en 200 ms o menos» se puede medir.
 >

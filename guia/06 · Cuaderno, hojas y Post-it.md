@@ -4,6 +4,8 @@
 
 Usa el cuaderno para el razonamiento que querrás recuperar, las hojas para ensayar y Obsidian para encontrar después el resultado. No necesitas transcribir dos veces la misma explicación.
 
+[[Capas.pdf]] añade fichas por tipo de razonamiento. Mira [[Archivo físico y pared]] para archivarlas y [[Registro de un bloqueo]] para conectar el folio con una duda.
+
 ## Página de cuaderno para copiar
 
 ```text

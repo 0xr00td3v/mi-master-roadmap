@@ -1,5 +1,11 @@
 # Mi Master Roadmap
 
+**Empieza en papel** con [dos ejemplares de un libro](aula/bases/F1%20%C2%B7%20Objeto%20e%20identidad.md). ¿Qué cambia en tu manera de contarlos si quieres prestarlos o traducirlos? Las [siete sesiones iniciales](aula/Antes%20de%20programar.md) llevan de la identidad y la evidencia a las relaciones, las funciones y la demostración.
+
+[Estudiar por capas](campus/Estudiar%20por%20capas.md) · [Explorador interactivo](campus/Capas.html) · [Siete fichas para imprimir](campus/papel/Capas.pdf) · [Laboratorio de matemáticas](campus/laboratorios/Del%20conteo%20al%20l%C3%ADmite.md)
+
+Abre `campus/Capas.html` en tu navegador desde la copia local. Busca «derivada», entra en «Límite», intenta el ejercicio y vuelve a la pregunta inicial. Puedes empezar por cualquiera de las 302 unidades o buscar entre sus 1.872 temas. Prueba `MEL-01.t04` para investigar la multiplicación. Las consultas externas como Wikipedia requieren conexión.
+
 [Campus](campus/Campus.md) · [Cuaderno imprimible A4](campus/papel/Cuaderno.pdf) · [Calendario y evaluación](campus/Evaluaci%C3%B3n%20y%20calendario.md) · [Proyectos externos](campus/ingenieria/Proyectos%20externos%20y%20Git.md) · [Platzi](campus/cursos/Platzi%20y%20cursos%20universitarios.md)
 
 [Observatorio arXiv](campus/investigacion/Observatorio%20arXiv.md) · [De un PDF a una ecuación en Python](campus/investigacion/Del%20PDF%20a%20la%20ecuaci%C3%B3n.md) · [Hojas para artículos](campus/papel/Articulos.pdf)
@@ -17,6 +23,9 @@ Para mantener tu panel diario fuera de Git, ejecuta `python3 estudio.py hoy --pr
 ## Prueba una sesión
 
 ```bash
+python3 estudio.py hoy --privado
+python3 estudio.py requisitos derivada --niveles 2
+python3 estudio.py explicar límite
 python3 estudio.py definir caché
 python3 estudio.py examen --tema OS-Memory --cantidad 1
 python3 estudio.py semana 45,60,0,60,45,90,15 --curso "Platzi Git"

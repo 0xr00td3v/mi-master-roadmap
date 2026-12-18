@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · [[Análisis numérico]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo extraer predicciones útiles de una ecuación para la que solo podemos calcular aproximaciones? [[higham-accuracy|Lectura de contexto]]
+
+**Idea de base** · ¿Qué precisión de una respuesta está justificada?
+
+Separa en una diferencia finita el error de aproximación del de representar números. ¿Por qué reducir el paso puede empeorar el total?
+
+**Si te atascas** · [[Atlas por capas#Error numérico|Error numérico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sci-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Deriva una predicción con un modelo de solución conocida. Cambia resolución y precisión por separado. Distingue convergencia numérica de validez del modelo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SCI-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 En x=3 y h=0,25, ¿cuánto dan las diferencias hacia delante y centrada para x² en aritmética exacta?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-sci-01 --canti
 **Meta** · explica con un ejemplo «Derivada numérica» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cancelación
-> La precisión de máquina impone un límite útil al refinamiento.
+> {'id': 'error', 'nombre': 'Error numérico', 'alias': ['redondeo', 'aproximación', 'error absoluto'], 'base': ['distancia', 'real'], 'ayuda': ['limite'], 'debajo': ['distancia'], 'problema': '¿Qué precisión de una respuesta está justificada?', 'mecanismo': 'Compara el valor calculado con una referencia. El error absoluto es la distancia entre ambos. Dividir por el valor absoluto de la referencia no nula da el error relativo.', 'prueba': '¿Qué sucede con la medida relativa cuando la referencia es cero?', 'contraste': 'El cociente queda indefinido. Informa del error absoluto o justifica una escala alternativa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Error%20num%C3%A9rico'}
 >
 > En doble precisión habitual, 1,0 + 10⁻²⁰ se redondea a 1,0.
 >

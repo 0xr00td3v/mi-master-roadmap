@@ -70,6 +70,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo permitir a varios programas usar la misma máquina sin que cada uno deba administrar los dispositivos de los demás? [[ritchie-thompson-1974|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo solicita un programa un servicio protegido?
+
+Compara espera activa e interrupciones para un dispositivo lento. ¿Qué trabajo hace la CPU entre dos eventos?
+
+**Si te atascas** · [[Atlas por capas#Llamada al sistema|Llamada al sistema]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-devices --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Devices.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cuándo puede convenir una interrupción frente a consultar repetidamente un dispositivo?
@@ -84,7 +96,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-os-devices --ca
 **Meta** · explica con un ejemplo «Buffering strategies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> La tabla de páginas cambia la base física conservando el desplazamiento.
+> {'id': 'sys', 'nombre': 'Llamada al sistema', 'alias': ['syscall', 'syscalls'], 'base': ['so'], 'ayuda': ['puntero'], 'debajo': ['so'], 'problema': '¿Cómo solicita un programa un servicio protegido?', 'mecanismo': 'En Linux una interfaz definida permite pasar de código de usuario al núcleo para pedir una operación y recibir un resultado.', 'prueba': '¿Toda función de biblioteca entra en el núcleo?', 'contraste': 'Una suma local o un cálculo de longitud pueden completarse en modo usuario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Llamada%20al%20sistema'}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

@@ -4,6 +4,8 @@
 
 ## Después de cada intento
 
+Usa F1 a F7 para las sesiones de [[Antes de programar]]. Por ejemplo, `python3 estudio.py listo F1 "folio 2, distinguí obra y ejemplar"`. Usa los números 1 a 15 para los retos posteriores. Si ya tenías progreso numérico se conserva. Los repasos vencidos siguen teniendo prioridad sobre las bases nuevas.
+
 Vuelve a la carpeta que contiene estudio.py. Elige **una** de las dos órdenes según tu resultado y reemplaza el texto por tu evidencia real.
 
 ```bash

@@ -36,6 +36,18 @@ titulo_original: Software Security Engineering and Processes
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿En qué partes de la cadena de construcción se deposita confianza además del código fuente que leemos? [[thompson-1984|Lectura de contexto]]
+
+**Idea de base** · ¿Qué respalda una afirmación?
+
+Vincula una exigencia de protección a una revisión de diseño y una prueba de aceptación defensiva.
+
+**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-3 --niveles 1`.
+
+**Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cómo llevar «solo el dueño puede editar» desde requisito hasta verificación?
@@ -50,7 +62,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-13-3 --cantida
 **Meta** · explica con un ejemplo «Security Engineering and Secure Development Life Cycle (SDLC)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Validación de entradas
-> Antes de usar un dato comprueba si cumple el contrato del dominio.
+> {'id': 'evidencia', 'nombre': 'Evidencia', 'alias': ['epistemología'], 'base': ['objeto'], 'ayuda': [], 'debajo': [], 'problema': '¿Qué respalda una afirmación?', 'mecanismo': 'Conserva procedencia, observación y paso inferencial por separado.', 'prueba': '¿Dos artículos que citan el mismo ensayo son dos ensayos?', 'contraste': 'Ambos dependen de una misma medición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Evidencia'}
 >
 > Una duración de sesión de 1500 minutos contradice un límite diario de 1440.
 >

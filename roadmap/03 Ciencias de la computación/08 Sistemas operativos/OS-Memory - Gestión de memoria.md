@@ -86,6 +86,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo permitir a varios programas usar la misma máquina sin que cada uno deba administrar los dispositivos de los demás? [[ritchie-thompson-1974|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo dar espacios de direcciones diferentes a los procesos?
+
+Descompón una dirección en cociente y resto. Cambia el marco físico y prueba qué parte debe conservarse.
+
+**Si te atascas** · [[Atlas por capas#Memoria virtual|Memoria virtual]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-memory --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Memory.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Con páginas de 4 KiB, ¿qué página y desplazamiento corresponden a 8195?
@@ -100,7 +112,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-os-memory --can
 **Meta** · explica con un ejemplo «Review of physical memory, address translation and memory management hardware» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> La tabla de páginas cambia la base física conservando el desplazamiento.
+> {'id': 'virtual', 'nombre': 'Memoria virtual', 'alias': ['dirección virtual', 'virtualización de memoria', 'paginación', 'MMU'], 'base': ['memoria'], 'ayuda': ['funcion'], 'debajo': ['memoria', 'cpu'], 'problema': '¿Cómo dar espacios de direcciones diferentes a los procesos?', 'mecanismo': 'En paginación, traduce página virtual a marco físico, conserva el desplazamiento y comprueba permisos.', 'prueba': 'Con páginas de 16 bytes, ¿qué representa 35?', 'contraste': 'Página 2 y desplazamiento 3. Aún falta la traducción para saber la dirección física.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Memoria%20virtual'}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

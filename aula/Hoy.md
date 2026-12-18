@@ -5,24 +5,24 @@ Actualizado el 2026-12-18 · Ejecuta `python3 estudio.py hoy` al abrir el día.
 
 ## Una tarea
 
-Abre [[01 · Terminal y primer programa]].
+Abre [[F1 · Objeto e identidad]].
 
-1. Predice en papel.
-2. Ejecuta el experimento.
-3. Cierra las notas y resuelve la variante.
+1. Dibuja el caso en papel.
+2. Explicita los supuestos.
+3. Intenta la defensa sin mirar el contraste.
 
-Guarda tu prueba con `python3 estudio.py listo 1 "mi evidencia"` o usa `reintentar` si necesitas volver.
+Guarda tu prueba con `python3 estudio.py listo F1 "mi evidencia"` o usa `reintentar` si necesitas volver.
 
-[[Campus]] · [[Evaluación y calendario]] · [[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]
+[[Antes de programar]] · [[Estudiar por capas]] · [[Campus]] · [[Evaluación y calendario]] · [[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]
 
 ## Repasos pendientes (0)
 
-## Próximos siete días · 0/15 retos con última prueba superada
+## Próximos siete días · 0/22 retos con última prueba superada
 
 ## Siguientes retos nuevos
 
-- [[01 · Terminal y primer programa]]
+- [[F1 · Objeto e identidad]]
 
-- [[02 · C y contratos]]
+- [[F2 · Evidencia y modelos]]
 
-- [[03 · Bytes y representación]]
+- [[F3 · Lógica y condiciones]]

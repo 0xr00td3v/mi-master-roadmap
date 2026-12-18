@@ -18,6 +18,12 @@ Imprime en blanco y negro, A4 y tamaño real. Para medir 5 mm usa la página 11 
 
 Para investigar imprime [[Articulos.pdf]]. Usa la primera hoja para la referencia y tu hipótesis, la segunda para símbolos y ecuaciones y la tercera para resultados. Las páginas 4 y 5 contienen el ejercicio y su solución. Para regenerarlo ejecuta `python3 campus/papel/articulos.py` con ReportLab y DejaVu Sans.
 
+## Hojas para entender una idea
+
+Imprime [[Capas.pdf]] a una cara y a tamaño real. Guarda la primera hoja a la vista con el punto de retorno. En el cuaderno apunta el folio y la pregunta. Elige la hoja 2 para una definición, 3 para demostrar, 4 para medir, 5 para reconstruir un mecanismo y 6 para evaluar un argumento. Termina con la 7 al defender tu explicación.
+
+Ejemplo de archivo · En la carpeta Matemáticas guarda la demostración detrás de MAT-014. Pega en la pared «MAT-014 · ¿qué sucede si h vale cero?». Registra el mismo folio en [[Registro de un bloqueo]]. Cuando puedas defender la variante, retira el recordatorio y archiva juntas prueba y defensa. Para regenerar las fichas usa `python3 campus/papel/fichas.py` con ReportLab y DejaVu Sans.
+
 ## Archivo
 
 Numera las carpetas 01 matemáticas, 02 física y electrónica, 03 programación, 04 sistemas, 05 IA, 06 investigación y 07 proyectos. Dentro coloca separadores de teoría, ejercicios, laboratorio y pruebas. Identifica cada hoja por carpeta, sección y folio, por ejemplo 04-L-012. Conserva los folios aunque cambies su posición. En tu cuaderno numera en orden continuo, fecha las correcciones y apunta la referencia física en [[Bitácora de laboratorio]].

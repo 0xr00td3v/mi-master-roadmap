@@ -70,6 +70,18 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si dos comerciantes usan unidades distintas, ¿cómo podrían comprobar que entregan la misma cantidad sin confiar en las cifras escritas? [[openstax-prealgebra2e|Lectura de contexto]]
+
+**Idea de base** · ¿Qué valor hace verdadera una igualdad?
+
+Construye x²−1 como diferencia de dos áreas. Justifica la factorización y señala el valor prohibido al dividir por x−1.
+
+**Si te atascas** · [[Atlas por capas#Ecuación|Ecuación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-04 --niveles 1`.
+
+**Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-04.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Puedes sustituir (x²−9)/(x−3) por x+3 para todo x?
@@ -84,7 +96,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-04 --canti
 **Meta** · explica con un ejemplo «Add and Subtract Polynomials (Elementary Algebra §6.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> Un cambio relativo depende de la base.
+> {'id': 'algebra', 'nombre': 'Ecuación', 'alias': ['álgebra', 'ecuaciones'], 'base': ['suma'], 'ayuda': ['prueba'], 'debajo': ['suma'], 'problema': '¿Qué valor hace verdadera una igualdad?', 'mecanismo': 'Busca el conjunto de soluciones. Aplicar una transformación reversible a ambos lados lo conserva.', 'prueba': '¿Por qué al elevar al cuadrado aparecen soluciones extra?', 'contraste': '1 y −1 tienen el mismo cuadrado. La operación pierde el signo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Ecuaci%C3%B3n'}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

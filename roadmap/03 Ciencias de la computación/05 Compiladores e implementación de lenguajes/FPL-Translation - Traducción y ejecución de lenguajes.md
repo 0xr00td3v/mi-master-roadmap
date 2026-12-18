@@ -67,6 +67,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Paradigmas y lenguajes de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo trasladar una descripción humana a otra máquina respetando el significado de sus operaciones? [[cooper-eac3|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo pasar de expresiones a operaciones ejecutables?
+
+Separa texto, representación intermedia y ejecución. Indica qué etapa puede detectar cada error de un ejemplo.
+
+**Si te atascas** · [[Atlas por capas#Compilador|Compilador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-translation --niveles 1`.
+
+**Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Translation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué etapa separa los caracteres de suma(12) en unidades reconocibles?
@@ -81,7 +93,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-translation
 **Meta** · explica con un ejemplo «Execution models for JIT (Just-In-Time), compiler, interpreter» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Árbol sintáctico
-> El árbol fija la precedencia antes de evaluar.
+> {'id': 'compilador', 'nombre': 'Compilador', 'alias': ['compiladores', 'compilación'], 'base': ['algoritmo'], 'ayuda': ['arbol'], 'debajo': ['cpu', 'arbol'], 'problema': '¿Cómo pasar de expresiones a operaciones ejecutables?', 'mecanismo': 'Un compilador analiza la estructura, comprueba reglas y genera otra representación. Un destino posible es código de máquina.', 'prueba': '¿Qué debe agruparse antes en 2+3×4?', 'contraste': 'El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Compilador'}
 >
 > 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
 >

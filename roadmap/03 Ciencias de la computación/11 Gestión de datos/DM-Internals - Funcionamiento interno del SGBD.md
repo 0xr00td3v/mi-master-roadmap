@@ -63,6 +63,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué problemas de mantenimiento surgen si cada consulta tiene que conocer el recorrido físico hasta sus datos? [[codd-1970|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo reducir el número de páginas en un camino de búsqueda?
+
+Sigue una clave desde la raíz hasta una página. Cambia el tamaño disponible y predice cómo afecta al número de hijos.
+
+**Si te atascas** · [[Atlas por capas#Árbol B|Árbol B]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-internals --niveles 1`.
+
+**Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Internals.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cuántas filas de 100 bytes caben en una página de 4096 bytes sin cabecera ni fragmentación?
@@ -77,7 +89,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-dm-internals --
 **Meta** · explica con un ejemplo «DB Buffer Management» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenimiento.
+> {'id': 'btree', 'nombre': 'Árbol B', 'alias': ['B-tree', 'B tree', 'BTree', 'árbol B+'], 'base': ['arbol', 'orden'], 'ayuda': ['pagina'], 'debajo': ['pagina', 'arbol'], 'problema': '¿Cómo reducir el número de páginas en un camino de búsqueda?', 'mecanismo': 'Cada nodo ordena claves y separa varios subárboles. Los árboles B mantienen las hojas a igual profundidad. Hay variantes en la ubicación de los registros.', 'prueba': '¿Un nodo interno con tres claves separadoras puede tener cuatro hijos?', 'contraste': 'Sí, separa cuatro intervalos. La política para claves iguales depende del diseño.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol%20B'}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

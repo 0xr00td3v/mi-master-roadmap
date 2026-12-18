@@ -16,7 +16,11 @@
 
 Para 45 minutos usa 5 de recuperación, 10 de lectura, 20 de práctica y 10 de contraste. Si el problema es nuevo, estudia un ejemplo resuelto y tapa solo el último paso. Retira otra pista en el siguiente intento.
 
-## Semana de ejemplo con tres bloques diarios de hasta una hora
+## Primera semana en papel
+
+Empieza con [[Antes de programar]]. Prueba F1 y F2 en sesiones distintas, recupera el ejemplo de memoria y contrasta F3. Dedica las siguientes sesiones a contar, representar y modelar el préstamo. Al final intenta F6 y F7 si tienes claras las bases. Si una duda bloquea el argumento, sigue [[Estudiar por capas]] y vuelve al folio. Puedes repartir estos pasos en varias semanas.
+
+## Semana de programación después de las bases
 
 | Día | Fundamentos | Práctica | Cierre |
 |---|---|---|---|

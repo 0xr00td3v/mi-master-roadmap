@@ -60,6 +60,18 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si dos comerciantes usan unidades distintas, ¿cómo podrían comprobar que entregan la misma cantidad sin confiar en las cifras escritas? [[openstax-prealgebra2e|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo recuperar el lado a partir del área de un cuadrado?
+
+Parte de un cuadrado de lado desconocido. ¿Por qué el área elimina el signo y por qué la raíz principal recupera un solo valor?
+
+**Si te atascas** · [[Atlas por capas#Raíz cuadrada|Raíz cuadrada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-05 --niveles 1`.
+
+**Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-05.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un área cuadrada mide 49. ¿Qué soluciones algebraicas y físicas hay para su lado?
@@ -74,7 +86,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-05 --canti
 **Meta** · explica con un ejemplo «Simplify and Use Square Roots (Elementary Algebra §9.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> Un cambio relativo depende de la base.
+> {'id': 'raiz', 'nombre': 'Raíz cuadrada', 'alias': ['raíz', 'raíces', 'radical'], 'base': ['potencia', 'funcion'], 'ayuda': ['algebra'], 'debajo': ['potencia'], 'problema': '¿Cómo recuperar el lado a partir del área de un cuadrado?', 'mecanismo': 'Sobre los números no negativos, elevar al cuadrado conserva el orden y cada área no negativa tiene una única raíz no negativa. Una ecuación cuadrática puede admitir más soluciones.', 'prueba': '¿Cuánto vale la raíz principal del cuadrado de −3?', 'contraste': 'Tres. La ecuación x²=9 tiene dos soluciones reales y la raíz principal elige la no negativa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Ra%C3%ADz%20cuadrada'}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

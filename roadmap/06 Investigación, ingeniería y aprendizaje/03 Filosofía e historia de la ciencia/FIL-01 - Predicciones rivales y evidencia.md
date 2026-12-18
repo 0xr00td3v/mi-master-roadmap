@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué razones tenemos para preferir un modelo si dos explican todos los datos que hemos visto? [[turing-1950|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo distinguir dos explicaciones del mismo dato?
+
+Inventa dos curvas que pasen por las mismas observaciones. Elige un nuevo punto donde discrepen más que el error de medida.
+
+**Si te atascas** · [[Atlas por capas#Hipótesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fil-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe tesis, premisas y criterio de justificación. Propón una explicación rival compatible con la evidencia y explica qué observación o argumento cambiaría tu posición. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FIL-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué predice cada modelo para n=4? ¿Puede una medición de 8 ± 1 distinguirlos si ese es el único error posible?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-fil-01 --canti
 **Meta** · explica con un ejemplo «Hipótesis auxiliares» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Control experimental
-> Para distinguir hipótesis necesitas una predicción que no compartan.
+> {'id': 'hipotesis', 'nombre': 'Hipótesis', 'alias': ['hipótesis científica', 'predicción'], 'base': ['modelo', 'evidencia'], 'ayuda': ['logica'], 'debajo': ['modelo', 'evidencia'], 'problema': '¿Cómo distinguir dos explicaciones del mismo dato?', 'mecanismo': 'Deriva una predicción para una situación nueva bajo cada explicación. Explicita las condiciones auxiliares. Elige una observación en la que las predicciones difieran.', 'prueba': 'Un reloj parado y otro exacto coinciden al mediodía. ¿Cómo separarlos?', 'contraste': 'Observa ambos un minuto después frente a una referencia independiente con resolución suficiente.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Hip%C3%B3tesis'}
 >
 > Medir diez veces donde las curvas coinciden mejora precisión sin separar sus predicciones.
 >
