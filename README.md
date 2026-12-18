@@ -24,6 +24,7 @@ python3 estudio.py arxiv buscar "virtual memory" --categoria cs.OS
 ```
 
 Usa `python3 -B sistema/comprobar.py` para verificar en una copia temporal las pruebas, índices, mapas, talleres y enlaces internos. Instala Git, make, cc y Poppler para cubrir las pruebas de proyectos y PDF.
+Si GitHub Actions está habilitado, el flujo **Validar campus** ejecuta estas comprobaciones en cada solicitud de cambios hacia main. Revisa el resultado en la pestaña Checks antes de integrar. Las consultas externas a los catálogos y a arXiv quedan fuera del flujo.
 
 ## Capítulos de la guía
 
