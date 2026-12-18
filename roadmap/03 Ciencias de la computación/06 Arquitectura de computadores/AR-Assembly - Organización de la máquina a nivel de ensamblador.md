@@ -69,6 +69,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[von-neumann-1945|First draft of a report on the EDVAC]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AR-Representation - Representación de datos a nivel de máquina]] · [[AR-Memory - Jerarquía de memoria]]
+
+**Entrada** · [[Fundamentos de programación]]
+
+**Vocabulario** · [Organización de la máquina a nivel de ensamblador](https://es.wikipedia.org/wiki/Special:Search?search=Organizaci%C3%B3n%20de%20la%20m%C3%A1quina%20a%20nivel%20de%20ensamblador) · Assembly Level Machine Organization · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «von Neumann machine architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Localidad espacial
+> Accesos próximos aprovechan líneas contiguas de caché.
+>
+> Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
+>
+> **Prueba** · Calcula cuántas líneas tocan 32 enteros desde los desplazamientos 0 y 4.
+>
+> **Lectura de contraste** · CSAPP 3, §6.2. **Práctica relacionada** · [[03 · Bytes y representación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Heap, static, stack, and code segments». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

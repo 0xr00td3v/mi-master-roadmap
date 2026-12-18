@@ -53,6 +53,35 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 - [[rohrer-taylor-2007|The shuffling of mathematics problems improves learning]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[MEL-04 - Polinomios, factorización y expresiones racionales]] · [[MEL-06 - Funciones]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Raíces y ecuaciones cuadráticas](https://es.wikipedia.org/wiki/Special:Search?search=Ra%C3%ADces%20y%20ecuaciones%20cuadr%C3%A1ticas) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Simplify and Use Square Roots (Elementary Algebra §9.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Proporciones
+> Un cambio relativo depende de la base.
+>
+> 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
+>
+> **Prueba** · ¿Qué descuento deshace el aumento?
+>
+> **Lectura de contraste** · OpenStax Prealgebra 2e §6.3. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Graphing Quadratic Equations in Two Variables (Elementary Algebra §10.5)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

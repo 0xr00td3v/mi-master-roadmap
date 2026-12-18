@@ -31,12 +31,44 @@ titulo_original: Relevant tools, standards, and/or engineering constraints
 
 ## Temas
 
-- *La fuente no publica temas para esta unidad; consulta los objetivos y las fuentes.*
+*Ampliación didáctica propia. La fuente curricular no enumera subtemas para esta unidad.*
+
+- Lectura de una hoja de datos y valores máximos absolutos ^t01
+- Presupuesto térmico y tolerancias en simulación ^t02
 
 ## Fuentes para investigar
 
 - [[horowitz-hill|The art of electronics]] · acceso: restringido
 %% gen:fin %%
+
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[CE-CAE1 - Historia y panorama de circuitos y electrónica]] · [[CE-CAE3 - Magnitudes eléctricas y elementos básicos]]
+
+**Entrada** · [[Física para la computación]]
+
+**Vocabulario** · [Herramientas, normas y restricciones de ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%2C%20normas%20y%20restricciones%20de%20ingenier%C3%ADa) · Relevant tools, standards, and/or engineering constraints · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Lectura de una hoja de datos y valores máximos absolutos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Ley de Ohm
+> En una resistencia ideal la corriente es proporcional a la diferencia de potencial.
+>
+> En simulación, 3 V sobre 1 kΩ producen 3 mA y disipan 9 mW.
+>
+> **Prueba** · Duplica la tensión en el simulador y comprueba cómo escala la potencia.
+>
+> **Lectura de contraste** · OpenStax University Physics 2 §§9.4–9.5. **Práctica relacionada** · [[07 · Lógica digital]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Presupuesto térmico y tolerancias en simulación». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
 
 ## Mis preguntas
 

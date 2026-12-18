@@ -56,6 +56,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[erickson-algorithms|Algorithms by Jeff Erickson]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AL-Strategies - Estrategias algorítmicas]]
+
+**Entrada** · [[Fundamentos de programación]]
+
+**Vocabulario** · [Sociedad, ética y profesión en algoritmia](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20algoritmia) · Society, Ethics, and the Profession · [[Def · Invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Social, ethical, and secure algorithms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Invariante
+> Una condición preservada permite justificar el resultado de un algoritmo.
+>
+> Tras procesar 2 y 5, el máximo parcial es 5. Añadir 1 conserva el máximo.
+>
+> **Prueba** · Prueba datos negativos y explica por qué iniciar el máximo en cero falla.
+>
+> **Lectura de contraste** · MIT 6.006, clase 2, Data Structures. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Context aware computing». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

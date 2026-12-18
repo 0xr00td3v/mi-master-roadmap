@@ -45,6 +45,35 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 - [[openstax-uphys3|Preface - University Physics Volume 3 – OpenStax]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[FIS-03 - Física de semiconductores]]
+
+**Entrada** · [[Matemáticas elementales]]
+
+**Vocabulario** · [Termodinámica y límites físicos de la computación](https://es.wikipedia.org/wiki/Special:Search?search=Termodin%C3%A1mica%20y%20l%C3%ADmites%20f%C3%ADsicos%20de%20la%20computaci%C3%B3n) · [[Def · Conservación de energía|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Energy, power and heat dissipation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Conservación de energía
+> Un balance de energía permite detectar errores de integración.
+>
+> En un resorte con k=2 N/m y elongación 3 m, la energía elástica es 9 J.
+>
+> **Prueba** · Predice la rapidez al pasar por el equilibrio para una masa de 2 kg sin rozamiento.
+>
+> **Lectura de contraste** · OpenStax University Physics 1 §15.2. **Práctica relacionada** · [[14 · Física y simulación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Physical limits of computation». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

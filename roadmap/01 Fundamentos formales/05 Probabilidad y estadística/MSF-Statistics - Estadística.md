@@ -61,6 +61,35 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 - [[lehman-mcs|Mathematics for Computer Science – Electrical Engineering and Computer Science – MIT OpenCourseWare]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[MSF-Probability - Probabilidad]] · [[SWE 17.9 - Probabilidad discreta]]
+
+**Entrada** · [[Matemáticas elementales]]
+
+**Vocabulario** · [Estadística](https://es.wikipedia.org/wiki/Special:Search?search=Estad%C3%ADstica) · Statistics · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Basic definitions and concepts: populations, samples, measures of central tendency, variance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Probabilidad condicional
+> Condicionar restringe el espacio de resultados.
+>
+> Entre los resultados pares de un dado justo, solo 6 supera 4. La probabilidad condicionada es 1/3.
+>
+> **Prueba** · Construye una tabla de frecuencias y compara con la probabilidad sin condicionar.
+>
+> **Lectura de contraste** · OpenStax Introductory Statistics 2e §3.1. **Práctica relacionada** · [[15 · Aprendizaje automático]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Hypothesis testing». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -14,3 +14,15 @@ Parte de un sistema organizada alrededor de una responsabilidad y unas interface
 **Practica** · [[12 · Primera contribución a Linux]] · [[Glosario]]
 
 **Para ampliar** · [Linux · preparar cambios](https://docs.kernel.org/process/submitting-patches.html)
+
+## Comprueba el contexto
+
+**Antes** · Diferencia entre dos versiones. Dibuja el lugar que ocupa Subsistema en el esquema del reto.
+
+> caso reproducible → cambio → revisión → prueba
+
+**Caso límite del reto** · Una compilación satisfactoria no demuestra que el comportamiento reportado se haya corregido.
+
+**Pista histórica** · En 2005 comenzó el desarrollo de Git para atender las necesidades del proyecto Linux.
+
+[Buscar Subsistema en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Subsistema) · [[Seminarios por área]]

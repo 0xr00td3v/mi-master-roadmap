@@ -30,6 +30,35 @@ titulo_original: The Engineering Decision-Making Process
 - Monitor the Performance of the Selected Alternative ^t07
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 15.1 - Fundamentos de economía de la ingeniería]] · [[SWE 15.3 - Decisiones con ánimo de lucro]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Proceso de toma de decisiones](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20toma%20de%20decisiones) · The Engineering Decision-Making Process · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Process Overview» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Coste de oportunidad
+> Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
+>
+> Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
+>
+> **Prueba** · Añade mantenimiento mensual y analiza cuándo compensa.
+>
+> **Lectura de contraste** · SWEBOK v4, cap. 15. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Monitor the Performance of the Selected Alternative». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

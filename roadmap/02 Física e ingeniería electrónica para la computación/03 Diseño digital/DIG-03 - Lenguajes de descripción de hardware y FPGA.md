@@ -32,6 +32,35 @@ estado: sin-empezar
 - [[shannon-1938|A symbolic analysis of relay and switching circuits]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[DIG-02 - Lógica secuencial y máquinas de estados]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Lenguajes de descripción de hardware y FPGA](https://es.wikipedia.org/wiki/Special:Search?search=Lenguajes%20de%20descripci%C3%B3n%20de%20hardware%20y%20FPGA) · [[Def · Álgebra de Boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Hardware description languages (Verilog, VHDL)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Álgebra de Boole
+> Una función lógica se especifica por su tabla de verdad.
+>
+> XOR da uno en 01 y 10. OR además acepta 11.
+>
+> **Prueba** · Construye XOR con AND, OR y NOT y verifica cuatro casos.
+>
+> **Lectura de contraste** · Nand2Tetris, proyecto 1. **Práctica relacionada** · [[07 · Lógica digital]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «FPGA architecture». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

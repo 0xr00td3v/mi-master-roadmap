@@ -46,6 +46,6 @@ Sustituye la dirección de ejemplo. Regenera con `python3 -B estudio.py hoy`. An
 4. En la nota conserva el DOI o enlace estable, la página del PDF y la sección impresa. Evita depender de una ruta absoluta de tu equipo.
 5. Antes de publicar, revisa licencias y permisos. Un enlace de acceso libre no implica permiso para redistribuir el contenido.
 
-La descarga, la organización en Zotero y la búsqueda dentro de PDF son externas al script. El catálogo puede contener referencias repetidas y enlaces aún sin comprobar.
+Consulta [[Biblioteca híbrida]] para importar una colección CSL JSON y buscar por página con Poppler. La descarga y organización de los adjuntos permanecen en Zotero. El catálogo puede contener referencias repetidas y enlaces aún sin comprobar.
 
 [[00 · Guía completa|Índice]] · [[07 · Consultar y ampliar la wiki|Anterior]] · [[09 · Aprender con IA sin delegar|Siguiente]] · [[Hoy]]

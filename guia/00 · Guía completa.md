@@ -1,5 +1,7 @@
 # 00 · Guía completa
 
+**[[Campus|Campus y herramientas]]** · [[Cuaderno.pdf|Plantillas en PDF]] · [[Evaluación y calendario|Organizar mi semana]]
+
 [[01 · Primer día|Siguiente]] · [[Hoy]]
 
 Abre [[Hoy]] para estudiar. Si es tu primera sesión, ve a [[01 · Primer día|Primer día]]. Puedes cerrar esta guía en cuanto sepas qué hacer a continuación.

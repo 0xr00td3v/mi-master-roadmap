@@ -58,6 +58,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[ritchie-thompson-1974|The UNIX time-sharing system]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[OS-Purpose - Papel y propósito de los sistemas operativos]] · [[OS-Concurrency - Concurrencia]]
+
+**Entrada** · [[Arquitectura de computadores]]
+
+**Vocabulario** · [Principios de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Principios%20de%20los%20sistemas%20operativos) · Principles of Operating System · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Operating system software design and approaches (e.g., monolithic, layered, modular, micro-kernel, unikernel)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Paginación
+> La tabla de páginas cambia la base física conservando el desplazamiento.
+>
+> Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
+>
+> **Prueba** · Cambia una sola entrada y demuestra qué direcciones dejan de ser contiguas.
+>
+> **Lectura de contraste** · OSTEP, cap. 18. **Práctica relacionada** · [[09 · Páginas y traducción]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Performance costs of context switches and associated cache flushes when performing process switches in Spectre-mitigated environments.». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

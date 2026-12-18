@@ -61,6 +61,35 @@ titulo_original: Complexity
 - [[turing-1936|On Computable Numbers, with an Application to the Entscheidungsproblem]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AL-Models - Modelos computacionales y lenguajes formales]]
+
+**Entrada** · [[Lógica y demostración]]
+
+**Vocabulario** · [Complejidad](https://es.wikipedia.org/wiki/Special:Search?search=Complejidad) · Complexity · [[Def · Autómata finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Complexity Analysis Framework» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Autómata finito
+> El estado resume la parte relevante del prefijo leído.
+>
+> Dos estados bastan para la paridad de unos. 101 termina en par.
+>
+> **Prueba** · Define la transición para cada bit y demuestra el invariante por inducción.
+>
+> **Lectura de contraste** · Sipser, Introduction to the Theory of Computation §1.1. **Práctica relacionada** · [[06 · Procesador de juguete]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Turing Machine-based models of complexity». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

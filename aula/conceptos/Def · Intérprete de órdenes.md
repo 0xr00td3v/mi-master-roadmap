@@ -14,3 +14,15 @@ Programa que interpreta tus órdenes y organiza la ejecución de otros programas
 **Practica** · [[01 · Terminal y primer programa]] · [[Glosario]]
 
 **Para ampliar** · [MIT · rutas y ejecución](https://missing.csail.mit.edu/2020/course-shell/)
+
+## Comprueba el contexto
+
+**Antes** · Un archivo fuente y una orden de terminal. Dibuja el lugar que ocupa Intérprete de órdenes en el esquema del reto.
+
+> fuente → objeto → ejecutable → proceso
+
+**Caso límite del reto** · Editar el texto no cambia un objeto ya creado. La marca de tiempo sola tampoco prueba que se usó ese texto.
+
+**Pista histórica** · Ritchie y Thompson describieron en 1974 el papel de la shell de UNIX en The UNIX Time-Sharing System.
+
+[Buscar Intérprete de órdenes en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Int%C3%A9rprete%20de%20%C3%B3rdenes) · [[Seminarios por área]]

@@ -49,21 +49,21 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 17.3 - Conjuntos, relaciones y funciones|SWE 17.3  Conjuntos, relaciones y funciones]] — 3 temas
     - [[SWE 17.4 - Grafos y árboles|SWE 17.4  Grafos y árboles]] — 2 temas
     - [[SWE 17.7 - Teoría de números|SWE 17.7  Teoría de números]] — 4 temas
-    - [[SWE 17.8 - Fundamentos de conteo|SWE 17.8  Fundamentos de conteo]]
+    - [[SWE 17.8 - Fundamentos de conteo|SWE 17.8  Fundamentos de conteo]] — 2 temas
     - [[SWE 17.11 - Estructuras algebraicas|SWE 17.11  Estructuras algebraicas]] — 2 temas
   - [[Álgebra lineal|Álgebra lineal]]
     - [[MSF-Linear - Álgebra lineal (CS2023)|MSF-Linear  Álgebra lineal (CS2023)]] — 8 temas
   - [[Cálculo y análisis|Cálculo y análisis]]
-    - [[SWE 17.12 - Cálculo para ingeniería|SWE 17.12  Cálculo para ingeniería]]
+    - [[SWE 17.12 - Cálculo para ingeniería|SWE 17.12  Cálculo para ingeniería]] — 2 temas
     - [[CAL-02 - Cálculo multivariable y optimización|CAL-02  Cálculo multivariable y optimización]] — 4 temas
     - [[CAL-03 - Ecuaciones diferenciales|CAL-03  Ecuaciones diferenciales]] — 4 temas
   - [[Probabilidad y estadística|Probabilidad y estadística]]
     - [[MSF-Probability - Probabilidad|MSF-Probability  Probabilidad]] — 6 temas
     - [[MSF-Statistics - Estadística|MSF-Statistics  Estadística]] — 6 temas
-    - [[SWE 17.9 - Probabilidad discreta|SWE 17.9  Probabilidad discreta]]
+    - [[SWE 17.9 - Probabilidad discreta|SWE 17.9  Probabilidad discreta]] — 2 temas
     - [[SWE 18.5 - Análisis estadístico en ingeniería|SWE 18.5  Análisis estadístico en ingeniería]] — 2 temas
   - [[Análisis numérico|Análisis numérico]]
-    - [[SWE 17.10 - Precisión, exactitud y error numérico|SWE 17.10  Precisión, exactitud y error numérico]]
+    - [[SWE 17.10 - Precisión, exactitud y error numérico|SWE 17.10  Precisión, exactitud y error numérico]] — 2 temas
     - [[NUM-02 - Métodos numéricos fundamentales|NUM-02  Métodos numéricos fundamentales]] — 5 temas
 - [[Física e ingeniería electrónica para la computación|Física e ingeniería electrónica para la computación]]
   - [[Física para la computación|Física para la computación]]
@@ -72,9 +72,9 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[FIS-03 - Física de semiconductores|FIS-03  Física de semiconductores]] — 4 temas
     - [[FIS-04 - Termodinámica y límites físicos de la computación|FIS-04  Termodinámica y límites físicos de la computación]] — 3 temas
   - [[Circuitos y electrónica|Circuitos y electrónica]]
-    - [[CE-CAE1 - Historia y panorama de circuitos y electrónica|CE-CAE1  Historia y panorama de circuitos y electrónica]]
-    - [[CE-CAE2 - Herramientas, normas y restricciones de ingeniería|CE-CAE2  Herramientas, normas y restricciones de ingeniería]]
-    - [[CE-CAE3 - Magnitudes eléctricas y elementos básicos|CE-CAE3  Magnitudes eléctricas y elementos básicos]]
+    - [[CE-CAE1 - Historia y panorama de circuitos y electrónica|CE-CAE1  Historia y panorama de circuitos y electrónica]] — 2 temas
+    - [[CE-CAE2 - Herramientas, normas y restricciones de ingeniería|CE-CAE2  Herramientas, normas y restricciones de ingeniería]] — 2 temas
+    - [[CE-CAE3 - Magnitudes eléctricas y elementos básicos|CE-CAE3  Magnitudes eléctricas y elementos básicos]] — 2 temas
     - [[ELE-04 - Análisis de circuitos|ELE-04  Análisis de circuitos]] — 4 temas
     - [[ELE-05 - Dispositivos semiconductores y circuitos analógicos|ELE-05  Dispositivos semiconductores y circuitos analógicos]] — 4 temas
   - [[Diseño digital|Diseño digital]]
@@ -127,7 +127,7 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[FPL-Code - Generación de código|FPL-Code  Generación de código]] — 10 temas
     - [[FPL-Systems - Modelo de ejecución y de memoria|FPL-Systems  Modelo de ejecución y de memoria]] — 7 temas
     - [[FPL-Formalism - Semántica formal|FPL-Formalism  Semántica formal]] — 7 temas
-    - [[FPL-Methodologies - Metodologías de desarrollo formal|FPL-Methodologies  Metodologías de desarrollo formal]]
+    - [[FPL-Methodologies - Metodologías de desarrollo formal|FPL-Methodologies  Metodologías de desarrollo formal]] — 2 temas
   - [[Arquitectura de computadores|Arquitectura de computadores]]
     - [[AR-Representation - Representación de datos a nivel de máquina|AR-Representation  Representación de datos a nivel de máquina]] — 6 temas
     - [[AR-Assembly - Organización de la máquina a nivel de ensamblador|AR-Assembly  Organización de la máquina a nivel de ensamblador]] — 8 temas
@@ -272,7 +272,7 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 5.1 - Fundamentos de pruebas|SWE 5.1  Fundamentos de pruebas]] — 1 temas
     - [[SWE 5.2 - Niveles de prueba|SWE 5.2  Niveles de prueba]] — 1 temas
     - [[SWE 5.3 - Técnicas de prueba|SWE 5.3  Técnicas de prueba]] — 6 temas
-    - [[SWE 5.4 - Medidas de las pruebas|SWE 5.4  Medidas de las pruebas]]
+    - [[SWE 5.4 - Medidas de las pruebas|SWE 5.4  Medidas de las pruebas]] — 2 temas
     - [[SWE 5.5 - Proceso de pruebas|SWE 5.5  Proceso de pruebas]] — 1 temas
     - [[SWE 5.6 - Pruebas en procesos y dominios|SWE 5.6  Pruebas en procesos y dominios]] — 2 temas
     - [[SWE 5.7 - Pruebas y tecnologías emergentes|SWE 5.7  Pruebas y tecnologías emergentes]] — 2 temas
@@ -280,7 +280,7 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 12.1 - Fundamentos de calidad del software|SWE 12.1  Fundamentos de calidad del software]] — 4 temas
     - [[SWE 12.2 - Gestión de la calidad|SWE 12.2  Gestión de la calidad]] — 4 temas
     - [[SWE 12.3 - Aseguramiento de la calidad|SWE 12.3  Aseguramiento de la calidad]] — 3 temas
-    - [[SWE 12.4 - Herramientas de calidad|SWE 12.4  Herramientas de calidad]]
+    - [[SWE 12.4 - Herramientas de calidad|SWE 12.4  Herramientas de calidad]] — 2 temas
   - [[Operaciones, mantenimiento y configuración|Operaciones, mantenimiento y configuración]]
     - [[SWE 6.1 - Fundamentos de operaciones|SWE 6.1  Fundamentos de operaciones]] — 6 temas
     - [[SWE 6.2 - Planificación de operaciones|SWE 6.2  Planificación de operaciones]] — 6 temas
@@ -292,14 +292,14 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 7.2 - Cuestiones clave del mantenimiento|SWE 7.2  Cuestiones clave del mantenimiento]] — 3 temas
     - [[SWE 7.3 - Procesos de mantenimiento|SWE 7.3  Procesos de mantenimiento]] — 1 temas
     - [[SWE 7.4 - Técnicas de mantenimiento|SWE 7.4  Técnicas de mantenimiento]] — 5 temas
-    - [[SWE 7.5 - Herramientas de mantenimiento|SWE 7.5  Herramientas de mantenimiento]]
+    - [[SWE 7.5 - Herramientas de mantenimiento|SWE 7.5  Herramientas de mantenimiento]] — 2 temas
     - [[SWE 8.1 - Gestión del proceso de configuración|SWE 8.1  Gestión del proceso de configuración]] — 4 temas
     - [[SWE 8.2 - Identificación de la configuración|SWE 8.2  Identificación de la configuración]] — 6 temas
     - [[SWE 8.3 - Control de cambios|SWE 8.3  Control de cambios]] — 2 temas
     - [[SWE 8.4 - Contabilidad del estado de la configuración|SWE 8.4  Contabilidad del estado de la configuración]] — 2 temas
     - [[SWE 8.5 - Auditoría de la configuración|SWE 8.5  Auditoría de la configuración]] — 3 temas
     - [[SWE 8.6 - Gestión de versiones y entrega|SWE 8.6  Gestión de versiones y entrega]] — 2 temas
-    - [[SWE 8.7 - Herramientas de gestión de la configuración|SWE 8.7  Herramientas de gestión de la configuración]]
+    - [[SWE 8.7 - Herramientas de gestión de la configuración|SWE 8.7  Herramientas de gestión de la configuración]] — 2 temas
   - [[Gestión, procesos y modelos|Gestión, procesos y modelos]]
     - [[SWE 9.1 - Inicio y definición del alcance|SWE 9.1  Inicio y definición del alcance]] — 3 temas
     - [[SWE 9.2 - Planificación del proyecto|SWE 9.2  Planificación del proyecto]] — 7 temas
@@ -307,7 +307,7 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 9.4 - Revisión y evaluación|SWE 9.4  Revisión y evaluación]] — 2 temas
     - [[SWE 9.5 - Cierre|SWE 9.5  Cierre]] — 2 temas
     - [[SWE 9.6 - Medición en ingeniería de software|SWE 9.6  Medición en ingeniería de software]] — 4 temas
-    - [[SWE 9.7 - Herramientas de gestión|SWE 9.7  Herramientas de gestión]]
+    - [[SWE 9.7 - Herramientas de gestión|SWE 9.7  Herramientas de gestión]] — 2 temas
     - [[SWE 10.1 - Fundamentos de procesos|SWE 10.1  Fundamentos de procesos]] — 2 temas
     - [[SWE 10.2 - Ciclos de vida|SWE 10.2  Ciclos de vida]] — 11 temas
     - [[SWE 10.3 - Evaluación y mejora de procesos|SWE 10.3  Evaluación y mejora de procesos]] — 4 temas
@@ -361,11 +361,11 @@ Versión con todos los temas: [[Mapa maestro completo.svg]] · Prerrequisitos: [
     - [[SWE 18.9 - Análisis de causa raíz|SWE 18.9  Análisis de causa raíz]] — 2 temas
     - [[INV-01 - Revisión de literatura y lectura crítica|INV-01  Revisión de literatura y lectura crítica]] — 4 temas
   - [[La ingeniería como disciplina|La ingeniería como disciplina]]
-    - [[SWE 18.1 - El proceso de ingeniería|SWE 18.1  El proceso de ingeniería]]
+    - [[SWE 18.1 - El proceso de ingeniería|SWE 18.1  El proceso de ingeniería]] — 2 temas
     - [[SWE 18.2 - Diseño en ingeniería|SWE 18.2  Diseño en ingeniería]] — 2 temas
     - [[SWE 18.3 - Abstracción y encapsulación|SWE 18.3  Abstracción y encapsulación]] — 4 temas
     - [[SWE 18.6 - Modelado, simulación y prototipado|SWE 18.6  Modelado, simulación y prototipado]] — 3 temas
-    - [[SWE 18.8 - Normas|SWE 18.8  Normas]]
+    - [[SWE 18.8 - Normas|SWE 18.8  Normas]] — 2 temas
   - [[Filosofía e historia de la ciencia|Filosofía e historia de la ciencia]]
   - [[Aprender a aprender|Aprender a aprender]]
     - [[APR-01 - Recuperación y práctica distribuida|APR-01  Recuperación y práctica distribuida]] — 3 temas

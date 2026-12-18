@@ -1,5 +1,9 @@
 # Mi Master Roadmap
 
+[Campus](campus/Campus.md) · [Cuaderno imprimible A4](campus/papel/Cuaderno.pdf) · [Calendario y evaluación](campus/Evaluaci%C3%B3n%20y%20calendario.md) · [Proyectos externos](campus/ingenieria/Proyectos%20externos%20y%20Git.md) · [Platzi](campus/cursos/Platzi%20y%20cursos%20universitarios.md)
+
+Abre esta carpeta como bóveda de Obsidian para seguir los enlaces internos. El PDF se puede imprimir directamente. Usa Python 3.10+ para el aula. Poppler permite buscar en PDF y ReportLab solo se necesita si regeneras las plantillas. El ejemplo de proyecto independiente requiere Git, make, un shell POSIX y cc.
+
 Abre esta carpeta en Obsidian y empieza por [Inicio](Inicio.md). Consulta el [manual de estudio](Manual%20de%20estudio.md) para organizar la semana, registrar pruebas y ampliar la biblioteca.
 
 Con Python 3.10+ ejecuta `python3 estudio.py hoy`. El [primer laboratorio](aula/retos/01%20·%20Terminal%20y%20primer%20programa.md) requiere un compilador de C.

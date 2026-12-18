@@ -21,7 +21,10 @@ titulo_original: Discrete Probability
 
 ## Temas
 
-- *La fuente no publica temas para esta unidad; consulta los objetivos y las fuentes.*
+*Ampliación didáctica propia. La fuente curricular no enumera subtemas para esta unidad.*
+
+- Espacio muestral de dos lanzamientos de dados ^t01
+- Independencia frente a eventos mutuamente excluyentes ^t02
 
 ## Fuentes para investigar
 
@@ -30,6 +33,35 @@ titulo_original: Discrete Probability
 - [[lehman-mcs|Mathematics for Computer Science – Electrical Engineering and Computer Science – MIT OpenCourseWare]] · acceso: abierto
 - [[openstax-introstats2e|Preface - Introductory Statistics 2e – OpenStax]] · acceso: abierto
 %% gen:fin %%
+
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[MSF-Statistics - Estadística]] · [[SWE 18.5 - Análisis estadístico en ingeniería]]
+
+**Entrada** · [[Matemáticas elementales]]
+
+**Vocabulario** · [Probabilidad discreta](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20discreta) · Discrete Probability · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Espacio muestral de dos lanzamientos de dados» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Probabilidad condicional
+> Condicionar restringe el espacio de resultados.
+>
+> Entre los resultados pares de un dado justo, solo 6 supera 4. La probabilidad condicionada es 1/3.
+>
+> **Prueba** · Construye una tabla de frecuencias y compara con la probabilidad sin condicionar.
+>
+> **Lectura de contraste** · OpenStax Introductory Statistics 2e §3.1. **Práctica relacionada** · [[15 · Aprendizaje automático]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Independencia frente a eventos mutuamente excluyentes». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
 
 ## Mis preguntas
 

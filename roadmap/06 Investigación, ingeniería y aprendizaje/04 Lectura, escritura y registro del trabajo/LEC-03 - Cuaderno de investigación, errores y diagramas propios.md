@@ -42,6 +42,35 @@ estado: sin-empezar
 - [[skos|SKOS Simple Knowledge Organization System Reference]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[LEC-02 - Escribir para pensar y para comunicar]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Cuaderno de investigación, errores y diagramas propios](https://es.wikipedia.org/wiki/Special:Search?search=Cuaderno%20de%20investigaci%C3%B3n%2C%20errores%20y%20diagramas%20propios) · [[Def · Trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Laboratory notebooks» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Trazabilidad
+> Una afirmación verificable conserva la ruta de vuelta a su evidencia.
+>
+> «Mejoró» es difícil de verificar. «Mediana de 8 ms a 6 ms en 20 pruebas» admite revisión si guardas datos y entorno.
+>
+> **Prueba** · Escribe un párrafo con una observación, una inferencia y una limitación separadas.
+>
+> **Lectura de contraste** · Keshav, How to Read a Paper, §2. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Linking notes to sources». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

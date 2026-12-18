@@ -60,6 +60,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[saltzer-1984|End-to-end arguments in system design]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[NC-Applications - Aplicaciones en red]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Fundamentos de redes](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20redes) · Fundamentals · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Importance of networking in contemporary computing, and associated challenges.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Latencia
+> Serializar bits y propagarlos son costes distintos.
+>
+> 1000 bytes a 1 Mbit/s requieren 8 ms de transmisión. Con propagación de 2 ms el último bit llega tras 10 ms sin colas.
+>
+> **Prueba** · Calcula el efecto de duplicar solo la tasa de transmisión.
+>
+> **Lectura de contraste** · Kurose y Ross, Computer Networking §1.4. **Práctica relacionada** · [[08 · Procesos y shell]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Basic queueing concepts (e.g., relationship with latency, congestion, service levels, etc.)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

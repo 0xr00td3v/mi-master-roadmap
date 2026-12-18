@@ -33,6 +33,35 @@ titulo_original: Software Quality Management Process
 - [[swe-at-google|abseil / Software Engineering at Google]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 12.1 - Fundamentos de calidad del software]] · [[SWE 12.3 - Aseguramiento de la calidad]]
+
+**Entrada** · [[Construcción de software]]
+
+**Vocabulario** · [Gestión de la calidad](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20la%20calidad) · Software Quality Management Process · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Software Quality Improvement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Cobertura
+> Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron los resultados.
+>
+> Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
+>
+> **Prueba** · Cambia el operador en una copia y comprueba si tu prueba lo detecta.
+>
+> **Lectura de contraste** · SWEBOK v4, caps. 5 y 12. **Práctica relacionada** · [[02 · C y contratos]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Perform Corrective and Preventive Actions 2.4.1. Defect Characterization». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

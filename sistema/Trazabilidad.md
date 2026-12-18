@@ -50,7 +50,7 @@ Matriz entre **decisiones, componentes, nodos y fuentes**, con la procedencia en
 | Recorridos simulados | `sistema/motor/recorridos.py` → [[Recorridos simulados]] | decision |
 
 %% gen:inicio %%
-*Sección generada por `sistema/motor/validar.py` a partir del frontmatter real de los nodos (2026-12-17).*
+*Sección generada por `sistema/motor/validar.py` a partir del frontmatter real de los nodos (2026-12-18).*
 
 ## B. Áreas → correspondencias y su nivel de lectura
 

@@ -31,6 +31,35 @@ titulo_original: Basic Logic
 - [[velleman-prove|How to Prove It: A Structured Approach]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 17.2 - Técnicas de demostración]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Lógica básica](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20b%C3%A1sica) · Basic Logic · [[Def · Implicación|Implicación]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Propositional Logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Implicación
+> Para refutar una implicación basta un antecedente verdadero y un consecuente falso.
+>
+> Si n es múltiplo de 4, es par. El 6 refuta la recíproca.
+>
+> **Prueba** · Dibuja las cuatro filas de la tabla de verdad y encuentra la contrapositiva.
+>
+> **Lectura de contraste** · MIT Mathematics for Computer Science, cap. 3. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Predicate Logic». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

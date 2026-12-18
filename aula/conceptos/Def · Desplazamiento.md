@@ -14,3 +14,15 @@ Distancia en unidades de dirección desde el comienzo de una región.
 **Practica** · [[09 · Páginas y traducción]] · [[Glosario]]
 
 **Para ampliar** · [OSTEP 18 · traducción](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf)
+
+## Comprueba el contexto
+
+**Antes** · División entera y resto. Dibuja el lugar que ocupa Desplazamiento en el esquema del reto.
+
+> dirección → página y desplazamiento → marco
+
+**Caso límite del reto** · Dos páginas virtuales consecutivas pueden residir en marcos físicos separados.
+
+**Pista histórica** · El sistema Atlas de Manchester incorporó en 1962 una memoria de un solo nivel con paginación.
+
+[Buscar Desplazamiento en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Desplazamiento) · [[Seminarios por área]]

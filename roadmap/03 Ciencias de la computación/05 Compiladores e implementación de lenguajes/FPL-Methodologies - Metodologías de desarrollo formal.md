@@ -23,7 +23,10 @@ titulo_original: Formal Development Methodologies
 
 ## Temas
 
-- *La fuente no publica temas para esta unidad; consulta los objetivos y las fuentes.*
+*Ampliación didáctica propia. La fuente curricular no enumera subtemas para esta unidad.*
+
+- Especificación por precondiciones y postcondiciones ^t01
+- Verificación de invariantes en una suma iterativa ^t02
 
 ## Relaciones
 
@@ -40,6 +43,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[software-foundations|Software Foundations]] · acceso: abierto
 - [[thompson-1984|Reflections on trusting trust]] · acceso: restringido
 %% gen:fin %%
+
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[FPL-Formalism - Semántica formal]]
+
+**Entrada** · [[Paradigmas y lenguajes de programación]]
+
+**Vocabulario** · [Metodologías de desarrollo formal](https://es.wikipedia.org/wiki/Special:Search?search=Metodolog%C3%ADas%20de%20desarrollo%20formal) · Formal Development Methodologies · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Especificación por precondiciones y postcondiciones» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Árbol sintáctico
+> El árbol fija la precedencia antes de evaluar.
+>
+> 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
+>
+> **Prueba** · Escribe ambos árboles en notación prefija y evalúalos recursivamente.
+>
+> **Lectura de contraste** · Crafting Interpreters, caps. 5–7. **Práctica relacionada** · [[05 · Objetos y ELF]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Verificación de invariantes en una suma iterativa». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
 
 ## Mis preguntas
 

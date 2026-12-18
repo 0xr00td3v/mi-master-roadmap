@@ -29,6 +29,35 @@ titulo_original: Engineering Design
 - [[dym-2005|Engineering Design Thinking, Teaching, and Learning]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 18.1 - El proceso de ingeniería]] · [[SWE 18.3 - Abstracción y encapsulación]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Diseño en ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20en%20ingenier%C3%ADa) · Engineering Design · [[Def · Restricción de diseño|Restricción de diseño]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Engineering Design in Engineering Education» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Restricción de diseño
+> Una solución aceptable satisface límites simultáneos que pueden entrar en tensión.
+>
+> Un búfer de 512 bytes no cabe en un presupuesto libre de 384 aunque mejore la velocidad.
+>
+> **Prueba** · Diseña dos alternativas y justifica cuál conserva margen de memoria.
+>
+> **Lectura de contraste** · SWEBOK v4, cap. 18. **Práctica relacionada** · [[04 · Punteros y reserva]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Design as a Problem-Solving Activity». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

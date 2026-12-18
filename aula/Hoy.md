@@ -1,7 +1,7 @@
 <!-- Generado por estudio.py -->
 # Hoy
 
-Actualizado el 2026-12-17 · Ejecuta `python3 estudio.py hoy` al abrir el día.
+Actualizado el 2026-12-18 · Ejecuta `python3 estudio.py hoy` al abrir el día.
 
 ## Una tarea
 
@@ -13,7 +13,7 @@ Abre [[01 · Terminal y primer programa]].
 
 Guarda tu prueba con `python3 estudio.py listo 1 "mi evidencia"` o usa `reintentar` si necesitas volver.
 
-[[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]
+[[Campus]] · [[Evaluación y calendario]] · [[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]
 
 ## Repasos pendientes (0)
 

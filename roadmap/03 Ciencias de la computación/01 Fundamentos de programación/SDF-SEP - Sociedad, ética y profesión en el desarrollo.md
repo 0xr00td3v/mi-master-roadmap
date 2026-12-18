@@ -43,6 +43,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[thinkpython3|Think Python, 3rd edition - Think Python]] · acceso: abierto
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SDF-Practices - Prácticas de desarrollo de software]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Sociedad, ética y profesión en el desarrollo](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20el%20desarrollo) · Society, Ethics, and the Profession · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Intellectual property rights of programmers for programs they develop.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Estado
+> Una asignación usa el estado previo y produce un valor nuevo.
+>
+> Con x=2, ejecutar dos veces x=x+3 deja 8. La expresión no es una igualdad algebraica.
+>
+> **Prueba** · Reconstruye una traza con cero, una y cuatro iteraciones.
+>
+> **Lectura de contraste** · Think Python 3, cap. 2. **Práctica relacionada** · [[01 · Terminal y primer programa]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Basic professional work ethics of programmers. Illustrative». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

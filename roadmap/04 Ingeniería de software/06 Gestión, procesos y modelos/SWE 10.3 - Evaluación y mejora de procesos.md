@@ -32,6 +32,35 @@ titulo_original: Software Process Assessment and Improvement
 - [[brooks-mmm|The Mythical Man-Month: Essays on Software Engineering]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 10.2 - Ciclos de vida]] · [[SWE 11.1 - Modelado]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Evaluación y mejora de procesos](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20y%20mejora%20de%20procesos) · Software Process Assessment and Improvement · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Overview of Software Process Assessment and Improvement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Camino crítico
+> La cadena de dependencias de mayor duración limita la entrega.
+>
+> Dos tareas paralelas de 3 y 5 días seguidas por una de 2 requieren al menos 7 días.
+>
+> **Prueba** · Dibuja el grafo y calcula qué reducción cambia la fecha final.
+>
+> **Lectura de contraste** · SWEBOK v4, caps. 9–11. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Process Assessment and Improvement in Agile». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

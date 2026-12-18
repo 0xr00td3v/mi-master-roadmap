@@ -14,3 +14,15 @@ Para un entero no negativo y divisor positivo, valor del resto de la división e
 **Practica** · [[06 · Procesador de juguete]] · [[Glosario]]
 
 **Para ampliar** · [Berkeley · instrucciones y registros](https://cs61c.org/)
+
+## Comprueba el contexto
+
+**Antes** · Suma binaria y estado. Dibuja el lugar que ocupa Módulo en el esquema del reto.
+
+> leer → decodificar → ejecutar → actualizar
+
+**Caso límite del reto** · No toda instrucción modifica el acumulador. Una parada puede conservarlo.
+
+**Pista histórica** · El informe sobre EDVAC de 1945 permite estudiar la idea de programa almacenado.
+
+[Buscar Módulo en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%B3dulo) · [[Seminarios por área]]

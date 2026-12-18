@@ -33,6 +33,35 @@ titulo_original: Analysis of Models
 - [[brooks-mmm|The Mythical Man-Month: Essays on Software Engineering]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 11.2 - Tipos de modelos]] · [[SWE 11.4 - Métodos de ingeniería de software]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Análisis de modelos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20modelos) · Analysis of Models · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Analyzing for Completeness» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Camino crítico
+> La cadena de dependencias de mayor duración limita la entrega.
+>
+> Dos tareas paralelas de 3 y 5 días seguidas por una de 2 requieren al menos 7 días.
+>
+> **Prueba** · Dibuja el grafo y calcula qué reducción cambia la fecha final.
+>
+> **Lectura de contraste** · SWEBOK v4, caps. 9–11. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Analyzing for Interaction». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

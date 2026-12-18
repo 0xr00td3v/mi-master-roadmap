@@ -54,6 +54,35 @@ estado: sin-empezar
 - [[vanlehn-2011|The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[APR-03 - Guía, carga cognitiva y fracaso productivo]] · [[APR-05 - Aprender con IA sin delegar el razonamiento]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Metacognición y práctica deliberada](https://es.wikipedia.org/wiki/Special:Search?search=Metacognici%C3%B3n%20y%20pr%C3%A1ctica%20deliberada) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Calibration and illusions of competence» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Recuperación activa
+> Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+>
+> Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
+>
+> **Prueba** · Compara tu dibujo de hoy con uno de mañana y clasifica las omisiones.
+>
+> **Lectura de contraste** · Dunlosky et al., 2013, Practice Testing. **Práctica relacionada** · [[01 · Terminal y primer programa]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Transfer of learning». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

@@ -34,6 +34,35 @@ estado: sin-empezar
 - [[higham-accuracy|Accuracy and Stability of Numerical Algorithms: Second Edition]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 17.10 - Precisión, exactitud y error numérico]]
+
+**Entrada** · [[Álgebra lineal]] · [[Cálculo y análisis]]
+
+**Vocabulario** · [Métodos numéricos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20num%C3%A9ricos%20fundamentales) · [[Def · Cancelación|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Root finding (bisection, Newton)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Cancelación
+> Restar aproximaciones cercanas puede amplificar el error relativo.
+>
+> Al redondear 1,004 y 1,003 a dos decimales se obtiene diferencia cero en lugar de 0,001.
+>
+> **Prueba** · Repite con tres precisiones y grafica el error relativo.
+>
+> **Lectura de contraste** · Goldberg, What Every Computer Scientist Should Know About Floating-Point Arithmetic, Cancellation. **Práctica relacionada** · [[14 · Física y simulación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Conditioning and stability of algorithms». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

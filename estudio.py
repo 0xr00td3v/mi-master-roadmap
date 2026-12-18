@@ -1,5 +1,6 @@
 """Herramientas locales del aula. Python 3.10+."""
 import argparse
+from sistema import campus
 import json
 import re
 import unicodedata
@@ -87,7 +88,7 @@ def dashboard(units, state, today):
            "1. Predice en papel.\n2. Ejecuta el experimento.\n3. Cierra las notas y resuelve la variante."]
     if next_key:
         out.append(f'Guarda tu prueba con `python3 estudio.py listo {next_key} "mi evidencia"` o usa `reintentar` si necesitas volver.')
-    out += ["[[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]",
+    out += ["[[Campus]] · [[Evaluación y calendario]] · [[Glosario]] · [[Bitácora de laboratorio]] · [[Manual de estudio]] · [[Itinerario]] · [[Catálogo]]",
             f"## Repasos pendientes ({len(due)})"]
     out.extend(f"- {d} · [[{units[k]}]]" for d, k in due)
     out.append(f"## Próximos siete días · {sum(v['etapa'] >= 0 for v in state.values())}/{len(units)} retos con última prueba superada")
@@ -137,8 +138,10 @@ def definir(query):
         terms = [normal(t) for t in [name, *aliases]]
         if key and any(key in t for t in terms):
             matches.append((key not in terms, name, intro))
+    campus.wikipedia(query)
     if not matches:
-        raise SystemExit("Sin definición. Prueba con el comando buscar.")
+        print("Sin ficha local. Consulta Wikipedia o usa wiki --leer.")
+        return
     for partial, name, intro in sorted(matches):
         if partial and not min(matches)[0]:
             break
@@ -184,14 +187,23 @@ def main():
         sub = commands.add_parser(cmd)
         sub.add_argument("numero", type=int)
         sub.add_argument("evidencia")
-    commands.add_parser("definir").add_argument("texto")
+    campus.register(commands)
+    commands.add_parser("definir").add_argument("texto", nargs="+")
     commands.add_parser("buscar").add_argument("texto")
     sub = commands.add_parser("fuente")
     for name in ("titulo", "url", "tema"):
         sub.add_argument(name)
     a = parser.parse_args()
     if a.cmd == "definir":
-        return definir(a.texto)
+        return definir(" ".join(a.texto))
+    if a.cmd == "wiki":
+        return campus.wikipedia(" ".join(a.termino), a.idioma, a.leer)
+    if a.cmd == "pdf":
+        return campus.search_pdf(a.directorio, a.texto, normal)
+    if a.cmd == "proyecto":
+        return campus.project(a.destino, ROOT)
+    if a.cmd == "zotero":
+        campus.import_zotero(a.archivo, sources, add_source)
     if a.cmd == "enlaces":
         return check_urls()
     today = date.today()
@@ -204,6 +216,8 @@ def main():
     state = json.loads(STATE.read_text(encoding="utf8")) if STATE.exists() else {}
     if state.keys() - units.keys():
         raise SystemExit("Faltan retos con avances guardados")
+    if a.cmd in ("semana", "estadisticas", "sesion"):
+        return campus.planner(a, AULA, state, units, today, save)
     if a.cmd == "buscar":
         for topic, title, url in sources():
             if normal(a.texto) in normal(f"{topic} {title} {url}"):

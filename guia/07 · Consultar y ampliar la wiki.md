@@ -20,17 +20,17 @@ Definir prioriza términos y alias exactos e ignora acentos y mayúsculas. Busca
 
 ## Tu primera ficha
 
-Crea `aula/conceptos/Def · Caché.md` si el nombre está libre. Conserva el prefijo, el título coincidente y la definición en una línea. Los alias son opcionales.
+Crea `aula/conceptos/Def · Línea de caché.md` si el nombre está libre. Conserva el prefijo, el título coincidente y la definición en una línea. Los alias son opcionales.
 
 ```markdown
 ---
 aliases:
-- cache memory
+- cache line
 ---
 
-# Caché
+# Línea de caché
 
-Memoria que conserva copias de datos para reducir el coste de accesos posteriores.
+Bloque de datos que se transfiere como unidad entre niveles de memoria.
 
 **Ejemplo** · Recorre dos veces un array. ¿Bajo qué condiciones sería más rápida la segunda pasada?
 
@@ -39,8 +39,8 @@ Memoria que conserva copias de datos para reducir el coste de accesos posteriore
 **Para ampliar** · [[csapp3]], capítulo 6.
 ```
 
-En otra nota escribe dos corchetes de apertura, busca Def · Caché y selecciona el nombre. Añade una barra vertical y la palabra que debe verse antes de cerrar los dos corchetes. Sigue el patrón del ejemplo con byte. Enlaza la primera aparición útil, evitando código, rutas de archivo y fórmulas.
+En otra nota escribe dos corchetes de apertura, busca Def · Línea de caché y selecciona el nombre. Añade una barra vertical y la palabra que debe verse antes de cerrar los dos corchetes. Sigue el patrón del ejemplo con byte. Enlaza la primera aparición útil, evitando código, rutas de archivo y fórmulas.
 
-Ejecuta `python3 -B estudio.py hoy` y comprueba con `python3 -B estudio.py definir cache`. Si la palabra ya existe, amplía la ficha con una pregunta nueva y una referencia. El índice se actualiza automáticamente al ejecutar hoy. Los enlaces contextuales se escriben a mano.
+Ejecuta `python3 -B estudio.py hoy` y comprueba con `python3 -B estudio.py definir "cache line"`. Si la palabra ya existe, amplía la ficha con una pregunta nueva y una referencia. El índice se actualiza automáticamente al ejecutar hoy. Los enlaces contextuales se escriben a mano.
 
 [[00 · Guía completa|Índice]] · [[06 · Cuaderno, hojas y Post-it|Anterior]] · [[08 · Libros, PDF y fuentes propias|Siguiente]] · [[Hoy]]

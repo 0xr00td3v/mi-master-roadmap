@@ -21,6 +21,20 @@ Ejecuta desde la raíz de la bóveda. La opción -B evita crear archivos de cach
 
 Los resultados y las altas de fuentes también regeneran los paneles. No guardes trabajo propio en los cuatro archivos generados. La comprobación externa hace peticiones HEAD y puede exponer las direcciones a los servidores de destino. Evita URL privadas. Un 403 o 405 requiere revisión manual. Un 200 no garantiza calidad.
 
+## Comandos del campus
+
+| Tras python3 estudio.py | Resultado |
+|---|---|
+| wiki "línea de caché" | Enlace para pegar en Obsidian. Añade --leer para consultar el extracto en línea |
+| sesion "Platzi Git" 30 2 "Reproduje el flujo" | Registra minutos, autonomía de 0 a 3 y evidencia |
+| estadisticas | Tiempo y dificultades por tema |
+| semana 30,45,60,0,30,60,15 --curso "Platzi Git" | Plan de siete días e iCalendar desde hoy |
+| zotero ../coleccion.json | Importa títulos y enlaces de una exportación CSL JSON |
+| pdf "predicción" campus/papel | Busca texto y número de página con pdftotext |
+| proyecto ../contador-de-bytes | Crea un repositorio de C fuera de la bóveda |
+
+Para el procedimiento detallado abre [[Campus]]. Para actualizar los enlaces de los seminarios usa `python3 -B sistema/talleres.py`. Los bloques delimitados por taller:inicio y taller:fin se reemplazan. Escribe tus notas fuera de ellos. Las actividades dependen de campus/casos.tsv. Antes de agregar un área con unidades, incluye su caso y conserva las seis columnas separadas por barras verticales.
+
 ## Validación y mapas
 
 ```bash

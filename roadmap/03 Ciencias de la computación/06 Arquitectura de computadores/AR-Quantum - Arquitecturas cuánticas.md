@@ -64,6 +64,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[von-neumann-1945|First draft of a report on the EDVAC]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[AR-Security - Arquitecturas de procesador seguras]] · [[AR-SEP - Sostenibilidad del hardware]]
+
+**Entrada** · [[Fundamentos de programación]]
+
+**Vocabulario** · [Arquitecturas cuánticas](https://es.wikipedia.org/wiki/Special:Search?search=Arquitecturas%20cu%C3%A1nticas) · Quantum Architectures · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Principles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Localidad espacial
+> Accesos próximos aprovechan líneas contiguas de caché.
+>
+> Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
+>
+> **Prueba** · Calcula cuántas líneas tocan 32 enteros desde los desplazamientos 0 y 4.
+>
+> **Lectura de contraste** · CSAPP 3, §6.2. **Práctica relacionada** · [[03 · Bytes y representación]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Emerging Applications». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

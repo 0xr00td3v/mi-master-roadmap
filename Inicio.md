@@ -6,6 +6,8 @@ titulo: Master Roadmap
 
 # ¿Qué voy a probar hoy?
 
+**[[Campus|Campus y herramientas]]** · [[Cuaderno.pdf|Plantillas en PDF]] · [[Evaluación y calendario|Organizar mi semana]]
+
 **[[00 · Guía completa|Guía completa por capítulos]]** · [[01 · Primer día|Primera sesión]]
 
 **[[Hoy|Continuar estudiando]]** · [[Manual de estudio|Cómo usar el aula]]

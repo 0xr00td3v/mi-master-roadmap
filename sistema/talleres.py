@@ -1,0 +1,95 @@
+"""Recompone los enlaces de taller sin alterar las notas personales."""
+from pathlib import Path
+import re
+from urllib.parse import quote
+from motor import roadmap
+
+ROOT = Path(__file__).resolve().parents[1]
+BEGIN = "%% taller:inicio %%"
+END = "%% taller:fin %%"
+
+
+def wiki(term):
+    return f"[{term}](https://es.wikipedia.org/wiki/Special:Search?search={quote(term,safe='')})"
+
+
+def ref(n):
+    return "[[" + n["path"].stem + "]]"
+
+
+def update(unit, block):
+    path = unit["path"]
+    text = path.read_text(encoding="utf8")
+    content = BEGIN + "\n" + block + "\n" + END
+    if BEGIN in text:
+        if text.count(BEGIN) != 1 or text.count(END) != 1:
+            raise ValueError(path)
+        a,b = text.split(BEGIN)
+        text = a + content + b.split(END)[1]
+    else:
+        marker = "%% gen:fin %%"
+        if marker not in text:
+            raise ValueError(path)
+        text = text.replace(marker, marker+"\n\n"+content, 1)
+    if path.read_text(encoding="utf8") != text:
+        path.write_text(text, encoding="utf8")
+
+
+def main():
+    nodes,_ = roadmap.scan(ROOT)
+    cases = {}
+    for row in (ROOT/"campus/casos.tsv").read_text(encoding="utf8").splitlines():
+        key,*data = row.split("|")
+        cases[key] = data
+    groups = [n for n in nodes.values() if n["tipo"] == "area" and n["hijos"]]
+    index = ["# Seminarios por área", "[[Campus]] · [[Índice por área]]",
+             "Elige una unidad. Debajo de sus fuentes encontrarás el taller. Cada área comparte un caso para comparar perspectivas. Los capítulos son orientaciones de lectura, pendientes de contraste con la edición que uses."]
+    for area in groups:
+        name, idea, example, question, reading, lab = cases[area["id"]]
+        challenge = next((ROOT/"aula/retos").glob(f"{int(lab):02} *.md"))
+        units = area["hijos"]
+        requires = " · ".join(ref(nodes[k]) for k in area["requiere"]) or "Explica los términos del enunciado con un ejemplo propio."
+        index.append(f"\n## {area['titulo']}\n\n{ref(area)} · {wiki(name)} · [[{challenge.stem}]]\n\n{idea}\n")
+        for i, unit in enumerate(units):
+            index.append("- "+ref(unit))
+            links = " · ".join(ref(n) for n in units[max(0,i-1):i+2] if n != unit) or ref(area)
+            topics = unit["temas"]
+            focus = topics[0]["titulo"] if topics else unit["titulo"]
+            second = topics[-1]["titulo"] if len(topics)>1 else name
+            focus,second = [re.sub(r"[\[\]]","",s) for s in (focus,second)]
+            fm,_ = roadmap.frontmatter(unit["path"].read_text(encoding="utf8"))
+            original = fm.get("titulo_original")
+            title = unit["titulo"]
+            translation = f" · {original}" if original and original != title else ""
+            block = f"""## Taller de la unidad
+
+[[Seminarios por área]] · {links}
+
+**Entrada** · {requires}
+
+**Vocabulario** · {wiki(title)}{translation} · [[Def · {name}|{name}]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «{focus}» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · {name}
+> {idea}
+>
+> {example}
+>
+> **Prueba** · {question}
+>
+> **Lectura de contraste** · {reading}. **Práctica relacionada** · [[{challenge.stem}]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «{second}». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]"""
+            update(unit,block)
+    (ROOT/"campus/Seminarios por área.md").write_text("\n".join(index)+"\n", encoding="utf8")
+
+
+if __name__ == "__main__":
+    main()

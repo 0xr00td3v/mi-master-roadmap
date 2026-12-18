@@ -63,6 +63,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[thompson-1984|Reflections on trusting trust]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[FPL-Translation - Traducción y ejecución de lenguajes]] · [[FPL-Syntax - Análisis sintáctico]]
+
+**Entrada** · [[Paradigmas y lenguajes de programación]]
+
+**Vocabulario** · [Abstracción y representación de programas](https://es.wikipedia.org/wiki/Special:Search?search=Abstracci%C3%B3n%20y%20representaci%C3%B3n%20de%20programas) · Program Abstraction and Representation · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «BNF and regular expressions» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Árbol sintáctico
+> El árbol fija la precedencia antes de evaluar.
+>
+> 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
+>
+> **Prueba** · Escribe ambos árboles en notación prefija y evalúalos recursivamente.
+>
+> **Lectura de contraste** · Crafting Interpreters, caps. 5–7. **Práctica relacionada** · [[05 · Objetos y ELF]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Types of semantics: operational, axiomatic, denotational, behavioral; define and use abstract syntax trees; contrast with concrete syntax.». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

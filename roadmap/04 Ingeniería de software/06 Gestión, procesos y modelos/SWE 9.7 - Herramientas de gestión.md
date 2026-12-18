@@ -21,13 +21,45 @@ titulo_original: Software Engineering Management Tools
 
 ## Temas
 
-- *La fuente no publica temas para esta unidad; consulta los objetivos y las fuentes.*
+*Ampliación didáctica propia. La fuente curricular no enumera subtemas para esta unidad.*
+
+- Tablero de tareas y límites de trabajo simultáneo ^t01
+- Estimación de plazos mediante un grafo de dependencias ^t02
 
 ## Fuentes para investigar
 
 - [[brooks-1987|No Silver Bullet Essence and Accidents of Software Engineering]] · acceso: restringido
 - [[brooks-mmm|The Mythical Man-Month: Essays on Software Engineering]] · acceso: restringido
 %% gen:fin %%
+
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SWE 9.6 - Medición en ingeniería de software]] · [[SWE 10.1 - Fundamentos de procesos]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Herramientas de gestión](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20gesti%C3%B3n) · Software Engineering Management Tools · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Tablero de tareas y límites de trabajo simultáneo» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Camino crítico
+> La cadena de dependencias de mayor duración limita la entrega.
+>
+> Dos tareas paralelas de 3 y 5 días seguidas por una de 2 requieren al menos 7 días.
+>
+> **Prueba** · Dibuja el grafo y calcula qué reducción cambia la fecha final.
+>
+> **Lectura de contraste** · SWEBOK v4, caps. 9–11. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Estimación de plazos mediante un grafo de dependencias». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
 
 ## Mis preguntas
 

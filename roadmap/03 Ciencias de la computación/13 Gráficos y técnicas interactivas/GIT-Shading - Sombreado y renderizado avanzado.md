@@ -66,6 +66,35 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 - [[sugiyama-1981|Methods for Visual Understanding of Hierarchical System Structures]] · acceso: restringido
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[GIT-Modeling - Modelado geométrico]] · [[GIT-Animation - Animación por computador]]
+
+**Entrada** · [[Álgebra lineal]]
+
+**Vocabulario** · [Sombreado y renderizado avanzado](https://es.wikipedia.org/wiki/Special:Search?search=Sombreado%20y%20renderizado%20avanzado) · Shading and Advanced Rendering · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Solutions and approximations to the rendering equation, for example» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Coordenadas homogéneas
+> Una coordenada adicional permite representar traslaciones por matrices.
+>
+> Trasladar (2,1) por (3,4) da (5,5). Un vector de dirección con w=0 conserva su dirección.
+>
+> **Prueba** · Compara trasladar y luego escalar con invertir ese orden.
+>
+> **Lectura de contraste** · LearnOpenGL, Transformations. **Práctica relacionada** · [[13 · Prueba matemática]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Human visual systems including adaptation to light, sensitivity to noise, and flicker fusion». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

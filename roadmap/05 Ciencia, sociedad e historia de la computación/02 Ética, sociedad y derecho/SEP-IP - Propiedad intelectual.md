@@ -52,6 +52,35 @@ titulo_original: Intellectual Property
 - Systems that use others data (e.g., large language models) · *KA Core* ^t12
 %% gen:fin %%
 
+%% taller:inicio %%
+## Taller de la unidad
+
+[[Seminarios por área]] · [[SEP-Context - Contexto social]] · [[SEP-Privacy - Privacidad y libertades civiles]]
+
+**Entrada** · Explica los términos del enunciado con un ejemplo propio.
+
+**Vocabulario** · [Propiedad intelectual](https://es.wikipedia.org/wiki/Special:Search?search=Propiedad%20intelectual) · Intellectual Property · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+
+**Meta** · explica con un ejemplo «Intellectual property rights» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
+
+> [!example]- Caso transversal del área · Minimización de datos
+> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+>
+> Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
+>
+> **Prueba** · Diseña una exportación pública de progreso con ejemplos ficticios.
+>
+> **Lectura de contraste** · ACM Code of Ethics, §1.6. **Práctica relacionada** · [[12 · Primera contribución a Linux]].
+
+### Del estudio a la evidencia
+
+1. **Base** · elige una fuente de esta ficha. Define el primer tema en español, conserva el término original y dibuja el mecanismo o argumento. Cita página y edición.
+2. **Aplicación** · construye un caso para «Systems that use others data (e.g., large language models)». Declara los supuestos y cambia uno solo. Predice qué se conserva y compruébalo con un cálculo, una traza o una fuente independiente.
+3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
+
+**Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+%% taller:fin %%
+
 ## Mis preguntas
 
 - 

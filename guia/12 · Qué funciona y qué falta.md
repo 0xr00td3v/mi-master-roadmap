@@ -4,13 +4,13 @@
 
 ## Disponible ahora
 
-El aula ofrece un panel diario, un itinerario plano, biblioteca ampliable, definiciones con alias y seguimiento local por reto. En la versión documentada hay 15 retos, 57 conceptos iniciales y 272 entradas de catálogo. El atlas conserva 34 rutas, 55 áreas y 290 unidades. Estas cifras cambian al ampliar el repositorio.
+El aula ofrece un panel diario, un itinerario plano, biblioteca ampliable, definiciones con alias y seguimiento local por reto. En la versión documentada hay 15 retos, 100 conceptos y 288 entradas de catálogo. El atlas conserva 34 rutas, 55 áreas y 290 unidades. Estas cifras cambian al ampliar el repositorio.
 
 La navegación contextual cubre los retos iniciales. La biblioteca combina fichas anteriores y enlaces propuestos de acceso variable. El itinerario de C a Linux orienta prácticas, sin sustituir un curso completo de cada materia.
 
 ## Qué depende de ti
 
-Tú haces la prueba, compruebas el resultado y registras la ayuda utilizada. La planificación semanal, el nivel de dominio, las notas físicas, la selección de lecturas, los artículos y las contribuciones son manuales. La revisión automática de enlaces no equivale a una evaluación académica.
+Tú haces la prueba, compruebas el resultado y registras la ayuda utilizada. La propuesta semanal se genera en [[Evaluación y calendario]]. El nivel de dominio, las notas físicas, la selección de lecturas, los artículos y las contribuciones son manuales. La revisión automática de enlaces no equivale a una evaluación académica.
 
 ## Extender el sistema hoy
 
@@ -21,9 +21,9 @@ Para una unidad más extensa añade fundamentos matemáticos, contexto históric
 ## Seis líneas de desarrollo pendientes
 
 1. **Enciclopedia**. Ampliar definiciones, diagramas y enlaces contextuales al resto de las unidades.
-2. **Biblioteca universitaria**. Verificar fuentes y capítulos, organizar cursos completos e integrar Zotero, PDF autorizados y búsqueda documental.
+2. **Biblioteca universitaria**. Verificar fuentes y capítulos, organizar cursos completos y ampliar la importación CSL JSON y la búsqueda con Poppler de [[Biblioteca híbrida]].
 3. **Formación**. Profundizar en matemáticas, física, electrónica, sistemas y aprendizaje automático con evaluaciones específicas.
-4. **Planificación**. Añadir diagnóstico, dependencias por concepto, detección de lagunas, horarios adaptados y estadísticas.
+4. **Planificación**. Refinar el diagnóstico manual, las dependencias por concepto y el reparto de minutos. Las estadísticas y alertas dependen de tus registros.
 5. **Ingeniería**. Desarrollar más laboratorios y recorridos de código real en Linux, LLVM, SQLite y CPython.
 6. **Investigación**. Ampliar protocolos de reproducción, revisión y publicación de artículos, vídeos y proyectos.
 
