@@ -60,6 +60,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué problemas de mantenimiento surgen si cada consulta tiene que conocer el recorrido físico hasta sus datos? [[codd-1970|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo razonar sin reproducir el mundo entero?
+
+Dibuja el mismo préstamo como documento y como pares clave-valor. ¿Qué lectura simplificas y qué actualización duplicas?
+
+**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-nosql --niveles 1`.
+
+**Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-NoSQL.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cuándo facilita las lecturas almacenar un pedido y sus líneas en un solo documento?
@@ -74,7 +86,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-dm-nosql --cant
 **Meta** · explica con un ejemplo «Why NoSQL? (e.g., Impedance mismatch between Application CRUD and RDBMS)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenimiento.
+> {'id': 'modelo', 'nombre': 'Modelo', 'alias': ['abstracción', 'modelado'], 'base': ['objeto'], 'ayuda': ['evidencia'], 'debajo': ['objeto'], 'problema': '¿Cómo razonar sin reproducir el mundo entero?', 'mecanismo': 'Selecciona variables, relaciones y un dominio de validez.', 'prueba': '¿Puede un mapa del metro predecir distancias a pie?', 'contraste': 'Puede conservar conexiones perdiendo escala y posición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Modelo'}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

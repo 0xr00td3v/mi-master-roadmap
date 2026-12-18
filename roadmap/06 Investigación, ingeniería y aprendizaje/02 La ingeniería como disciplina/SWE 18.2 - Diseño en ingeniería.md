@@ -36,6 +36,18 @@ titulo_original: Engineering Design
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo elegir entre soluciones funcionales cuando fiabilidad, coste y tiempo apuntan en direcciones distintas? [[dym-2005|Lectura de contexto]]
+
+**Idea de base** · ¿Qué puede esperar alguien que usa un componente?
+
+Traduce una preferencia ambigua en un criterio observable. Encuentra una solución que cumpla la letra y falle en intención.
+
+**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-2 --niveles 1`.
+
+**Para estudiar un tema concreto** · Explicita objetivo, restricciones y margen de error. Compara dos diseños bajo la misma carga y muestra una condición en que cambie tu preferencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Dos diseños satisfacen el límite de memoria. ¿Qué otra dimensión usarías para elegir y por qué?
@@ -50,7 +62,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-18-2 --cantida
 **Meta** · explica con un ejemplo «Engineering Design in Engineering Education» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Restricción de diseño
-> Una solución aceptable satisface límites simultáneos que pueden entrar en tensión.
+> {'id': 'contrato', 'nombre': 'Contrato', 'alias': ['requisito', 'especificación'], 'base': ['imp'], 'ayuda': ['modelo'], 'debajo': ['imp'], 'problema': '¿Qué puede esperar alguien que usa un componente?', 'mecanismo': 'Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio.', 'prueba': '¿Qué falta en «procesar rápido»?', 'contraste': 'Carga, entorno, métrica, umbral y forma de comprobarlos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Contrato'}
 >
 > Un búfer de 512 bytes no cabe en un presupuesto libre de 384 aunque mejore la velocidad.
 >

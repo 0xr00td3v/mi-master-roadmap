@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · [[Álgebra lineal]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué posición puede inferirse de medidas locales cuando los sensores son imperfectos y el entorno cambia? [[aima4|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo describir un giro independientemente del tamaño del círculo?
+
+Desenrolla dos arcos concéntricos en rectas. Deduce el giro por diferencia de longitudes y describe cómo falsaría la predicción una rueda que patina.
+
+**Si te atascas** · [[Atlas por capas#Ángulo|Ángulo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-rob-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa posición real, lectura e inferencia. Traza dos desplazamientos y repite con un pequeño sesgo constante. Explica cómo y dónde se acumula el error. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "ROB-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Las ruedas recorren 0,2 y 0,3 m en un giro con separación 0,5 m. ¿Qué cambio de orientación predices?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-rob-01 --canti
 **Meta** · explica con un ejemplo «Marco del robot» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coordenadas homogéneas
-> Los desplazamientos dependen del marco en que se expresan.
+> {'id': 'angulo', 'nombre': 'Ángulo', 'alias': ['radianes', 'radián', 'ángulos'], 'base': ['fraccion', 'medida'], 'ayuda': ['pi'], 'debajo': ['fraccion', 'medida'], 'problema': '¿Cómo describir un giro independientemente del tamaño del círculo?', 'mecanismo': 'Divide la longitud del arco por el radio. Al escalar el dibujo se multiplican ambos por el mismo factor. La razón es la medida angular en radianes.', 'prueba': 'Un arco mide 6 cm en un círculo de radio 3 cm. ¿Qué arco produce el mismo giro en radio 5 cm?', 'contraste': 'El giro es de 2 radianes. El nuevo arco mide 10 cm.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81ngulo'}
 >
 > Con L=−R la orientación cambia aunque el centro permanezca quieto.
 >

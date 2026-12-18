@@ -39,6 +39,18 @@ titulo_original: Practical Considerations
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo detectar que una versión perjudica a sus usuarios cuando todos los procesos siguen activos? [[sre-book|Lectura de contexto]]
+
+**Idea de base** · ¿Qué puede esperar alguien que usa un componente?
+
+Simula un relevo de guardia. ¿Qué información debe quedar escrita para reconstruir la última decisión?
+
+**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-6-5 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 6.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué comprobar antes de dar por resuelto un incidente?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-6-5 --cantidad
 **Meta** · explica con un ejemplo «Incident and Problem Prevention» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Reproducibilidad
-> Versionar configuración y dependencias facilita reconstruir una ejecución.
+> {'id': 'contrato', 'nombre': 'Contrato', 'alias': ['requisito', 'especificación'], 'base': ['imp'], 'ayuda': ['modelo'], 'debajo': ['imp'], 'problema': '¿Qué puede esperar alguien que usa un componente?', 'mecanismo': 'Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio.', 'prueba': '¿Qué falta en «procesar rápido»?', 'contraste': 'Carga, entorno, métrica, umbral y forma de comprobarlos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Contrato'}
 >
 > Dos builds del mismo commit con opciones de compilación distintas pueden diferir en tamaño.
 >

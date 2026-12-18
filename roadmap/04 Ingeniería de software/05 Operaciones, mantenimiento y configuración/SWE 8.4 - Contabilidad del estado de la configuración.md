@@ -37,6 +37,18 @@ titulo_original: Software Configuration Status Accounting
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo detectar que una versión perjudica a sus usuarios cuando todos los procesos siguen activos? [[sre-book|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo describir asociaciones sin imponer una dirección de búsqueda?
+
+Conecta incidencia, cambio y entrega. ¿Puedes deducir qué versión contiene la corrección a partir de una fecha sola?
+
+**Si te atascas** · [[Atlas por capas#Relación|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-4 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 8.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cómo responder qué correcciones incluye una entrega?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-8-4 --cantidad
 **Meta** · explica con un ejemplo «Software Configuration Status Information» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Reproducibilidad
-> Versionar configuración y dependencias facilita reconstruir una ejecución.
+> {'id': 'relacion', 'nombre': 'Relación', 'alias': ['relaciones', 'relación binaria'], 'base': ['conjunto'], 'ayuda': ['logica'], 'debajo': ['conjunto'], 'problema': '¿Cómo describir asociaciones sin imponer una dirección de búsqueda?', 'mecanismo': 'Selecciona pares de un producto cartesiano. Un elemento puede relacionarse con varios.', 'prueba': '¿Puede Ana tener dos libros?', 'contraste': 'Sí, dos pares con primera componente común son válidos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Relaci%C3%B3n'}
 >
 > Dos builds del mismo commit con opciones de compilación distintas pueden diferir en tamaño.
 >

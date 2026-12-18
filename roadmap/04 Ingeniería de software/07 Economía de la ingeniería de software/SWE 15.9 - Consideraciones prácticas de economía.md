@@ -33,6 +33,18 @@ titulo_original: Practical Considerations
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo decidir entre construir y reutilizar algo cuando el coste inicial oculta el mantenimiento futuro? [[swebok4|Lectura de contexto]]
+
+**Idea de base** · ¿Qué se sacrifica al elegir?
+
+Dibuja el coste de mantener dos opciones abiertas. ¿Qué información futura justificaría posponer una elección?
+
+**Si te atascas** · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-9 --niveles 1`.
+
+**Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.9.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un proveedor cobra poco al entrar pero mucho por exportar datos. ¿Qué comparación falta?
@@ -47,7 +59,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-15-9 --cantida
 **Meta** · explica con un ejemplo «Business Case» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coste de oportunidad
-> Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
+> {'id': 'coste', 'nombre': 'Coste de oportunidad', 'alias': ['economía'], 'base': ['valor'], 'ayuda': ['medida'], 'debajo': ['valor'], 'problema': '¿Qué se sacrifica al elegir?', 'mecanismo': 'Identifica la mejor alternativa viable descartada y su beneficio perdido.', 'prueba': '¿Una herramienta gratuita tiene coste de oportunidad?', 'contraste': 'Aprenderla ocupa tiempo que podrías dedicar a otra alternativa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Coste%20de%20oportunidad'}
 >
 > Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
 >

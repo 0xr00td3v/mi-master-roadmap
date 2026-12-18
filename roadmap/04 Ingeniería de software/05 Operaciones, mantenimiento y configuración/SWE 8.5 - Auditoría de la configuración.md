@@ -38,6 +38,18 @@ titulo_original: Software Configuration Auditing
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo detectar que una versión perjudica a sus usuarios cuando todos los procesos siguen activos? [[sre-book|Lectura de contexto]]
+
+**Idea de base** · ¿Qué respalda una afirmación?
+
+Compara el manifiesto esperado con un inventario independiente. ¿Qué divergencia no revelaría revisar solo el manifiesto?
+
+**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-5 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 8.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un binario tiene la etiqueta correcta. ¿Qué comprobarías en una auditoría de configuración?
@@ -52,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-8-5 --cantidad
 **Meta** · explica con un ejemplo «Software Functional Configuration Audit» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Reproducibilidad
-> Versionar configuración y dependencias facilita reconstruir una ejecución.
+> {'id': 'evidencia', 'nombre': 'Evidencia', 'alias': ['epistemología'], 'base': ['objeto'], 'ayuda': [], 'debajo': [], 'problema': '¿Qué respalda una afirmación?', 'mecanismo': 'Conserva procedencia, observación y paso inferencial por separado.', 'prueba': '¿Dos artículos que citan el mismo ensayo son dos ensayos?', 'contraste': 'Ambos dependen de una misma medición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Evidencia'}
 >
 > Dos builds del mismo commit con opciones de compilación distintas pueden diferir en tamaño.
 >

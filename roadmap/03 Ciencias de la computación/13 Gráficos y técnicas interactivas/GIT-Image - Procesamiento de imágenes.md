@@ -63,6 +63,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo transformar una escena tridimensional continua en puntos visibles dentro de un tiempo limitado? [[real-time-rendering4|Lectura de contexto]]
+
+**Idea de base** · ¿Qué información sobrevive al medir en instantes separados?
+
+Reduce una cuadrícula alternante a la mitad. Compara seleccionar muestras con promediar antes de reducir.
+
+**Si te atascas** · [[Atlas por capas#Muestreo|Muestreo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-image --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Image.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Aplica una media de tres muestras a 0, 90 y 0. ¿Qué ocurre con el pico?
@@ -77,7 +89,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-git-image --can
 **Meta** · explica con un ejemplo «Morphological operations» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coordenadas homogéneas
-> Una coordenada adicional permite representar traslaciones por matrices.
+> {'id': 'muestreo', 'nombre': 'Muestreo', 'alias': ['sampling'], 'base': ['onda'], 'ayuda': ['funcion'], 'debajo': ['onda'], 'problema': '¿Qué información sobrevive al medir en instantes separados?', 'mecanismo': 'Una señal continua produce una sucesión. Distintas señales pueden coincidir en cada muestra.', 'prueba': '¿Qué ves al medir un seno puro en cada periodo empezando por cero?', 'contraste': 'Solo ceros. Las muestras también serían compatibles con silencio.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Muestreo'}
 >
 > Trasladar (2,1) por (3,4) da (5,5). Un vector de dirección con w=0 conserva su dirección.
 >

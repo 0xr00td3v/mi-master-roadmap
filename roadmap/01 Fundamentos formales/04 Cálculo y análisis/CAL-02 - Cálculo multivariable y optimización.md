@@ -52,6 +52,18 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 3* © OpenStax (
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Una velocidad media usa dos instantes. ¿Qué podría significar la velocidad en un instante y cómo recuperar el desplazamiento? [[openstax-calc1|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo describir variación local en varias direcciones?
+
+Dibuja curvas de nivel de x²−y². En el origen prueba dos direcciones antes de clasificar un punto con gradiente nulo.
+
+**Si te atascas** · [[Atlas por capas#Gradiente|Gradiente]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cal-02 --niveles 1`.
+
+**Para estudiar un tema concreto** · Fija dominio y cuantificadores. Dibuja un caso regular y otro de frontera. Justifica el paso al límite o identifica el supuesto exacto que lo impide. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CAL-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Para f(x,y)=x²+3y², ¿en qué dirección desciende más rápido en (1,1)?
@@ -66,7 +78,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-cal-02 --canti
 **Meta** · explica con un ejemplo «Partial derivatives and gradients» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Derivada
-> La pendiente local predice cambios pequeños.
+> {'id': 'grad', 'nombre': 'Gradiente', 'alias': ['gradient', 'optimización'], 'base': ['derivada', 'vector'], 'ayuda': ['matriz'], 'debajo': ['derivada', 'vector'], 'problema': '¿Cómo describir variación local en varias direcciones?', 'mecanismo': 'En espacio euclídeo reúne las derivadas parciales de una función diferenciable. Su producto escalar con un paso aproxima el cambio.', 'prueba': '¿Restar el gradiente siempre reduce la función?', 'contraste': 'Un paso demasiado grande puede sobrepasar el mínimo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Gradiente'}
 >
 > Para f(x)=x² en 3, la pendiente es 6. Con paso 0,1 predice 0,6 frente al cambio real 0,61.
 >

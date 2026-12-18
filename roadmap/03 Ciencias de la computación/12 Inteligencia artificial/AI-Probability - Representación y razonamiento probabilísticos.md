@@ -56,6 +56,18 @@ titulo_original: Probabilistic Representation and Reasoning
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué comportamiento observable aceptarías como evidencia de una capacidad que no puedes inspeccionar directamente? [[turing-1950|Lectura de contexto]]
+
+**Idea de base** · ¿Qué cambia al saber que ocurrió B?
+
+Deriva Bayes escribiendo la misma intersección de dos formas. ¿Dónde interviene la prevalencia?
+
+**Si te atascas** · [[Atlas por capas#Probabilidad condicional|Probabilidad condicional]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-probability --niveles 1`.
+
+**Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-Probability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Una enfermedad afecta al 1 %. Una prueba detecta todos los casos y da 10 % de positivos falsos entre sanos. ¿Qué fracción de positivos son casos?
@@ -70,7 +82,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ai-probability 
 **Meta** · explica con un ejemplo «Conditional Independence review» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Generalización
-> El desempeño en ejemplos nuevos puede diferir del ajuste observado.
+> {'id': 'cond', 'nombre': 'Probabilidad condicional', 'alias': ['bayes', 'probabilidad condicionada'], 'base': ['prob'], 'ayuda': [], 'debajo': ['prob'], 'problema': '¿Qué cambia al saber que ocurrió B?', 'mecanismo': 'Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.', 'prueba': 'En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?', 'contraste': 'Un tercio. Los resultados restantes son 2, 4 y 6.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional'}
 >
 > Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
 >

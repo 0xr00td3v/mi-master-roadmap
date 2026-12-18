@@ -45,6 +45,18 @@ titulo_original: Language Pragmatics
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué cambia al describir el resultado mediante expresiones en lugar de una sucesión de cambios de estado? [[backus-1978|Lectura de contexto]]
+
+**Idea de base** · ¿Qué puede esperar alguien que usa un componente?
+
+Compara una garantía del estándar con una convención habitual del compilador. ¿Qué evidencia distinguiría ambas?
+
+**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-pragmatics --niveles 1`.
+
+**Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Pragmatics.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Dos lenguajes permiten el mismo algoritmo. ¿Qué medirías antes de elegir uno para un servicio?
@@ -59,7 +71,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-pragmatics 
 **Meta** · explica con un ejemplo «Effect of technology needs and software requirements on programming language development and evolution» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transparencia referencial
-> Una expresión pura puede sustituirse por su valor sin cambiar el resultado observable.
+> {'id': 'contrato', 'nombre': 'Contrato', 'alias': ['requisito', 'especificación'], 'base': ['imp'], 'ayuda': ['modelo'], 'debajo': ['imp'], 'problema': '¿Qué puede esperar alguien que usa un componente?', 'mecanismo': 'Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio.', 'prueba': '¿Qué falta en «procesar rápido»?', 'contraste': 'Carga, entorno, métrica, umbral y forma de comprobarlos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Contrato'}
 >
 > Duplicar una llamada a cuadrado(3) es inocuo si es pura. Leer dos veces un contador mutable puede diferir.
 >

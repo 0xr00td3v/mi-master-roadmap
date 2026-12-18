@@ -42,6 +42,18 @@ titulo_original: Recording Software Designs
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo repartir decisiones para que cambiar una de ellas exija revisar el menor número posible de componentes? [[parnas-1972|Lectura de contexto]]
+
+**Idea de base** · ¿Qué respalda una afirmación?
+
+Reconstruye una decisión a partir de contexto, alternativas y consecuencias. ¿Qué dato falta si solo ves el diagrama final?
+
+**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-4 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 3.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué perderías si un registro de decisión solo guardara la opción ganadora?
@@ -56,7 +68,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-3-4 --cantidad
 **Meta** · explica con un ejemplo «Model-Based Design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Acoplamiento
-> Cambios que se propagan entre componentes revelan dependencias.
+> {'id': 'evidencia', 'nombre': 'Evidencia', 'alias': ['epistemología'], 'base': ['objeto'], 'ayuda': [], 'debajo': [], 'problema': '¿Qué respalda una afirmación?', 'mecanismo': 'Conserva procedencia, observación y paso inferencial por separado.', 'prueba': '¿Dos artículos que citan el mismo ensayo son dos ensayos?', 'contraste': 'Ambos dependen de una misma medición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Evidencia'}
 >
 > Si tres pantallas leen directamente un formato de disco, renombrar un campo puede romper las tres.
 >

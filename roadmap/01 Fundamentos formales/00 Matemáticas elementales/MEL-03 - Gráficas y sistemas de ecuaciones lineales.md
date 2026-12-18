@@ -60,6 +60,18 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si dos comerciantes usan unidades distintas, ¿cómo podrían comprobar que entregan la misma cantidad sin confiar en las cifras escritas? [[openstax-prealgebra2e|Lectura de contexto]]
+
+**Idea de base** · ¿Cuándo una entrada determina una salida?
+
+Construye dos tablas con igual incremento por paso y distinto origen. ¿Qué impide que sus rectas se corten? Cambia solo un incremento.
+
+**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-03 --niveles 1`.
+
+**Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Compara los costes 2x+4 y 3x. ¿Cuándo se cruzan y cuál conviene después?
@@ -74,7 +86,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-03 --canti
 **Meta** · explica con un ejemplo «Use the Rectangular Coordinate System (Elementary Algebra §4.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> Un cambio relativo depende de la base.
+> {'id': 'funcion', 'nombre': 'Función', 'alias': ['funciones', 'function'], 'base': ['relacion'], 'ayuda': [], 'debajo': ['relacion'], 'problema': '¿Cuándo una entrada determina una salida?', 'mecanismo': 'Exige una salida para cada entrada del dominio y que sea única.', 'prueba': '¿Puede haber dos entradas con la misma salida?', 'contraste': 'Sí. La inyectividad es una exigencia adicional.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n'}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

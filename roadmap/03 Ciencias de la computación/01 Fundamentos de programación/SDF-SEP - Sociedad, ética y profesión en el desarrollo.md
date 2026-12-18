@@ -50,6 +50,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué detalles tienes que expresar para que un ejecutor sin tu intuición reproduzca una tarea y decida cuándo acabar? [[htdp|Lectura de contexto]]
+
+**Idea de base** · ¿Qué debería importar al decidir?
+
+Traza el recorrido de un dato de usuario. ¿Qué parte de la funcionalidad se conserva si nunca lo guardas?
+
+**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sdf-sep --niveles 1`.
+
+**Para estudiar un tema concreto** · Nombra valores, operaciones y reglas de evaluación. Simula tres pasos en papel y cambia solo un dato de entrada. Explica la primera divergencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SDF-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Necesitas registrar el texto completo de cada nota para medir minutos estudiados?
@@ -64,7 +76,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-sep --canti
 **Meta** · explica con un ejemplo «Intellectual property rights of programmers for programs they develop.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Estado
-> Una asignación usa el estado previo y produce un valor nuevo.
+> {'id': 'valor', 'nombre': 'Juicio de valor', 'alias': ['ética', 'filosofía moral'], 'base': ['objeto'], 'ayuda': ['evidencia'], 'debajo': ['objeto'], 'problema': '¿Qué debería importar al decidir?', 'mecanismo': 'Explicita afectados, principios en conflicto y consecuencias previsibles.', 'prueba': '¿Una medición de rapidez basta para justificar una política?', 'contraste': 'Falta justificar el peso de rapidez frente a privacidad, equidad u otros fines.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Juicio%20de%20valor'}
 >
 > Con x=2, ejecutar dos veces x=x+3 deja 8. La expresión no es una igualdad algebraica.
 >

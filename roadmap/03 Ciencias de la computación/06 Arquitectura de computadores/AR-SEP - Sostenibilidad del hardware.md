@@ -46,6 +46,18 @@ titulo_original: Sustainability Issues
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué hace posible cambiar de tarea conservando el circuito y cambiando solo la información almacenada? [[von-neumann-1945|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo llevar la cuenta de cambios físicos distintos?
+
+Define la unidad funcional de una comparación de equipos. Separa energía de fabricación, uso y vida útil.
+
+**Si te atascas** · [[Atlas por capas#Energía|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-sep --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Fabricar un equipo cuesta 300 kg de CO₂ equivalente y usarlo ahorra 50 kg anuales. ¿Cuándo compensa?
@@ -60,7 +72,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-sep --cantid
 **Meta** · explica con un ejemplo «Environmental impacts of implementation decisions» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> Accesos próximos aprovechan líneas contiguas de caché.
+> {'id': 'energia', 'nombre': 'Energía', 'alias': ['trabajo mecánico'], 'base': ['medida', 'modelo'], 'ayuda': ['integral'], 'debajo': ['medida'], 'problema': '¿Cómo llevar la cuenta de cambios físicos distintos?', 'mecanismo': 'Elige el sistema y registra almacenamiento y transferencias. Una fuerza constante en la dirección del desplazamiento realiza trabajo igual a fuerza por distancia.', 'prueba': '¿Pierde energía total un péndulo ideal aislado al subir?', 'contraste': 'Disminuye la cinética y aumenta la potencial en el sistema péndulo y Tierra.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa'}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

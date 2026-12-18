@@ -37,6 +37,18 @@ titulo_original: Software Security Fundamentals
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿En qué partes de la cadena de construcción se deposita confianza además del código fuente que leemos? [[thompson-1984|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo limitar el daño accidental?
+
+Dibuja activos, usuarios y acciones necesarias. Distingue una garantía del sistema de una suposición sobre su entorno.
+
+**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-1 --niveles 1`.
+
+**Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué propiedad debe mantener un exportador de notas privadas?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-13-1 --cantida
 **Meta** · explica con un ejemplo «Software Security» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Validación de entradas
-> Antes de usar un dato comprueba si cumple el contrato del dominio.
+> {'id': 'priv', 'nombre': 'Mínimo privilegio', 'alias': ['seguridad', 'permisos'], 'base': ['contrato'], 'ayuda': ['valor'], 'debajo': ['contrato'], 'problema': '¿Cómo limitar el daño accidental?', 'mecanismo': 'Asigna a cada función solo los recursos, acciones y duración que necesita.', 'prueba': '¿Un visor de informes necesita modificar originales?', 'contraste': 'Si solo consulta, el permiso de escritura excede su tarea.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=M%C3%ADnimo%20privilegio'}
 >
 > Una duración de sesión de 1500 minutos contradice un límite diario de 1440.
 >

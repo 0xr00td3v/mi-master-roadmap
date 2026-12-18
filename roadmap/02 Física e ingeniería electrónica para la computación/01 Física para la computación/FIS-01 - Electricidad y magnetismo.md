@@ -60,6 +60,18 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Si una operación parece puramente simbólica, ¿qué límites de tiempo, energía y material impone realizarla en un dispositivo? [[landauer-1961|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo cuantificar el transporte eléctrico?
+
+Distingue el campo de la fuerza sobre una carga de prueba. Predice qué invierte su sentido si cambias el signo de la carga de prueba.
+
+**Si te atascas** · [[Atlas por capas#Carga eléctrica|Carga eléctrica]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja el sistema y su frontera. Enumera unidades, fuerzas o flujos y una idealización. Deduce una predicción dimensionalmente coherente y estima su incertidumbre. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FIS-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cuánto trabajo realiza un campo al mover 2 C por una caída de potencial de 3 V?
@@ -74,7 +86,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-fis-01 --canti
 **Meta** · explica con un ejemplo «Electric charge, field and potential» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conservación de energía
-> Un balance de energía permite detectar errores de integración.
+> {'id': 'carga', 'nombre': 'Carga eléctrica', 'alias': ['electricidad', 'corriente eléctrica'], 'base': ['medida'], 'ayuda': [], 'debajo': ['medida'], 'problema': '¿Cómo cuantificar el transporte eléctrico?', 'mecanismo': 'La corriente media es carga neta que atraviesa una sección por unidad de tiempo.', 'prueba': '¿Cuántos amperios corresponden a 6 C en 3 s?', 'contraste': 'Dos en promedio, sin determinar los valores instantáneos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Carga%20el%C3%A9ctrica'}
 >
 > En un resorte con k=2 N/m y elongación 3 m, la energía elástica es 9 J.
 >

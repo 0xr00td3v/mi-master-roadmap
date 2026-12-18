@@ -60,6 +60,18 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué distingue un buen rendimiento mientras estudias de poder reconstruirlo después de varios días? [[roediger-karpicke-2006|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo razonar sin reproducir el mundo entero?
+
+Enseña un concepto con una analogía. Identifica dos relaciones que conserva y una predicción falsa que podría inducir.
+
+**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-02 --niveles 1`.
+
+**Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cómo comprobar que entiendes un esquema de memoria más allá de repetirlo?
@@ -74,7 +86,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-apr-02 --canti
 **Meta** · explica con un ejemplo «Elaborative interrogation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Recuperación activa
-> Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+> {'id': 'modelo', 'nombre': 'Modelo', 'alias': ['abstracción', 'modelado'], 'base': ['objeto'], 'ayuda': ['evidencia'], 'debajo': ['objeto'], 'problema': '¿Cómo razonar sin reproducir el mundo entero?', 'mecanismo': 'Selecciona variables, relaciones y un dominio de validez.', 'prueba': '¿Puede un mapa del metro predecir distancias a pie?', 'contraste': 'Puede conservar conexiones perdiendo escala y posición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Modelo'}
 >
 > Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
 >

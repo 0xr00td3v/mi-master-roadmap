@@ -2,7 +2,7 @@
 id: ruta-razonar-y-demostrar
 tipo: ruta
 titulo: Razonar y demostrar
-orden: 6
+orden: 4
 procedencia: fuente
 cobertura: profunda
 pasos:
@@ -52,6 +52,8 @@ Escribes sin ayuda una demostración por inducción de una propiedad de un progr
 Versión editable: [[mapa - ruta-razonar-y-demostrar.canvas]]
 
 ## Después
+
+- **Siguiente** · [[Ruta - Primeros programas]]
 
 - **Vuelve a:** [[Ruta - Fundamentos desde cero]]
 %% gen:fin %%

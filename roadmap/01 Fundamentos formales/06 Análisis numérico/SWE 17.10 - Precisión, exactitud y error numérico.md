@@ -40,6 +40,18 @@ titulo_original: Numerical Precision, Accuracy, and Error
 
 **Entrada** · [[Álgebra lineal]] · [[Cálculo y análisis]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Cuando una expresión exacta no cabe en la máquina, ¿cómo distinguir el error del método del de representación? [[goldberg-float|Lectura de contexto]]
+
+**Idea de base** · ¿Qué valores puede sostener una lectura experimental?
+
+Separa error sistemático y variación con cinco lecturas idénticas desplazadas del patrón. ¿Qué mejora promediar y qué permanece?
+
+**Si te atascas** · [[Atlas por capas#Incertidumbre de medida|Incertidumbre de medida]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-10 --niveles 1`.
+
+**Para estudiar un tema concreto** · Construye un caso con solución conocida. Refina el paso y después la precisión por separado. Compara los errores y explica si tu referencia también es aproximada. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.10.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un sensor siempre lee 9,8 cuando la referencia es 10. ¿Qué tipo de error sugiere?
@@ -54,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-10 --cantid
 **Meta** · explica con un ejemplo «Error absoluto, relativo y cifras significativas» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cancelación
-> Restar aproximaciones cercanas puede amplificar el error relativo.
+> {'id': 'incertidumbre', 'nombre': 'Incertidumbre de medida', 'alias': ['incertidumbre', 'resolución instrumental'], 'base': ['medida', 'datos'], 'ayuda': ['varianza'], 'debajo': ['medida', 'datos'], 'problema': '¿Qué valores puede sostener una lectura experimental?', 'mecanismo': 'Declara la resolución del instrumento, la variación entre réplicas y las fuentes de sesgo. Una estimación de incertidumbre requiere un modelo que indique cómo se combinan esas contribuciones.', 'prueba': '¿Diez lecturas idénticas garantizan que una balanza está bien calibrada?', 'contraste': 'Un desplazamiento constante puede afectar a todas. Hace falta una referencia independiente.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Incertidumbre%20de%20medida'}
 >
 > Al redondear 1,004 y 1,003 a dos decimales se obtiene diferencia cero en lugar de 0,001.
 >

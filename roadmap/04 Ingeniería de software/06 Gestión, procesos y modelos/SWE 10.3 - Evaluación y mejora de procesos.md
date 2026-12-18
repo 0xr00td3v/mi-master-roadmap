@@ -39,6 +39,18 @@ titulo_original: Software Process Assessment and Improvement
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Por qué duplicar el equipo puede no reducir el tiempo de entrega a la mitad? [[brooks-mmm|Lectura de contexto]]
+
+**Idea de base** · ¿Qué observación separa dos explicaciones?
+
+Compara dos periodos con distinto tamaño de equipo. ¿Qué parte de una mejora puedes atribuir al proceso?
+
+**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-10-3 --niveles 1`.
+
+**Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 10.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cómo evaluar si una nueva revisión reduce defectos escapados?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-10-3 --cantida
 **Meta** · explica con un ejemplo «Overview of Software Process Assessment and Improvement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Camino crítico
-> La cadena de dependencias de mayor duración limita la entrega.
+> {'id': 'experimento', 'nombre': 'Control experimental', 'alias': ['experimento', 'método científico'], 'base': ['modelo', 'evidencia'], 'ayuda': ['datos', 'hipotesis'], 'debajo': ['hipotesis', 'evidencia'], 'problema': '¿Qué observación separa dos explicaciones?', 'mecanismo': 'Compara condiciones controladas y anticipa fuentes de confusión y error.', 'prueba': '¿Medir de nuevo con otro equipo y otro algoritmo aísla la mejora?', 'contraste': 'No permite atribuirla a uno solo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Control%20experimental'}
 >
 > Dos tareas paralelas de 3 y 5 días seguidas por una de 2 requieren al menos 7 días.
 >

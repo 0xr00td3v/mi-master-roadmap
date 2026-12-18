@@ -50,6 +50,18 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué distingue proponer una idea, construirla, difundirla y convertirla en una práctica común? [[chm-timeline|Lectura de contexto]]
+
+**Idea de base** · ¿Qué alternativa satisface una necesidad con restricciones?
+
+Separa el efecto de integrar componentes del de estandarizar protocolos. Busca dos cronologías que no coincidan.
+
+**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-03 --niveles 1`.
+
+**Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HIS-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué distinguir Internet de la Web al construir una cronología?
@@ -64,7 +76,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-his-03 --canti
 **Meta** · explica con un ejemplo «The microprocessor» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Fuente primaria
-> Un documento contemporáneo permite distinguir objetivos originales de interpretaciones posteriores.
+> {'id': 'diseno', 'nombre': 'Diseño de ingeniería', 'alias': ['ingeniería', 'arquitectura de software'], 'base': ['modelo', 'contrato'], 'ayuda': ['valor'], 'debajo': ['contrato', 'modelo'], 'problema': '¿Qué alternativa satisface una necesidad con restricciones?', 'mecanismo': 'Compara opciones bajo una misma carga y documenta qué sacrificas y qué conservarías al sustituir una parte.', 'prueba': '¿Reducir piezas implica mayor fiabilidad?', 'contraste': 'Falta analizar dependencias, redundancia y modos de fallo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20ingenier%C3%ADa'}
 >
 > El artículo de UNIX de 1974 describe decisiones de su época. No documenta por sí solo el Linux actual.
 >

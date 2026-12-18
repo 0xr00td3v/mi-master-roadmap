@@ -55,6 +55,18 @@ titulo_original: Linear Algebra
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo resolver varios balances que comparten incógnitas y reconocer los que repiten información? [[axler-ladr|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo predecir el efecto sobre cualquier vector a partir de una base?
+
+Dibuja los dos vectores de una base. Reconstruye desde sus imágenes la de (2,−1) y describe qué pasa si ambas imágenes son paralelas.
+
+**Si te atascas** · [[Atlas por capas#Transformación lineal|Transformación lineal]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-linear --niveles 1`.
+
+**Para estudiar un tema concreto** · Elige un espacio pequeño y una base. Separa el objeto de sus coordenadas, trabaja con dos vectores y predice qué se conserva al cambiar la base. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MSF-Linear.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un sistema tiene filas (1,2) y (2,4), con resultados 3 y 7. ¿Tiene solución?
@@ -69,7 +81,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-msf-linear --ca
 **Meta** · explica con un ejemplo «Vectors: definitions, vector operations, geometric interpretation, angles: Matrices: definition, matrix operations, meaning of Ax=b.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transformación lineal
-> Una matriz queda determinada por las imágenes de los vectores de una base.
+> {'id': 'matriz', 'nombre': 'Transformación lineal', 'alias': ['matriz', 'matrices'], 'base': ['vector', 'funcion'], 'ayuda': ['base'], 'debajo': ['vector', 'funcion'], 'problema': '¿Cómo predecir el efecto sobre cualquier vector a partir de una base?', 'mecanismo': 'Conserva sumas y escalas. En bases fijas, cada columna de la matriz representa la imagen de un vector de la base de partida.', 'prueba': '¿Sumar un desplazamiento fijo no nulo es lineal?', 'contraste': 'No. La imagen del cero dejaría de ser cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal'}
 >
 > La matriz diagonal (2,3) lleva (1,1) a (2,3) y multiplica áreas por seis.
 >

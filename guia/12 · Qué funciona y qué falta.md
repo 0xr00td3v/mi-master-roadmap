@@ -4,11 +4,13 @@
 
 ## Disponible ahora
 
-El aula ofrece un panel diario, un itinerario plano, biblioteca ampliable, definiciones con alias y seguimiento local por reto. En la versión documentada hay 15 retos, 100 conceptos y 288 entradas de catálogo. El atlas conserva 34 rutas, 55 áreas y 302 unidades. Estas cifras cambian al ampliar el repositorio.
+El aula ofrece un panel diario, un itinerario plano, biblioteca ampliable, definiciones con alias y seguimiento local por reto. En la versión documentada hay 7 fundamentos en papel, 15 retos, 100 definiciones locales y 288 entradas de catálogo. El atlas conserva 34 rutas, 55 áreas y 302 unidades. Estas cifras cambian al ampliar el repositorio.
 
 En [[Práctica por unidad]] hay una pregunta original y un contraste por unidad. Los talleres combinan esa pregunta con un caso compartido por área. [[Observatorio arXiv]] ofrece rutas para las 55 áreas. Las 12 áreas que solo tenían un esquema tienen ahora una primera unidad de diseño propio. Entre ellas están [[QUB-01 - Amplitud y medición de un cúbit]], [[ROB-01 - Odometría de un robot diferencial]] y [[COG-01 - Recuerdo diferido y calibración de confianza]]. La cobertura de actividades y los resultados técnicos no certifican el dominio ni garantizan la revisión de todas las lecturas.
 
 La navegación contextual cubre los retos iniciales. La biblioteca combina fichas anteriores y enlaces propuestos de acceso variable. El itinerario de C a Linux orienta prácticas, sin sustituir un curso completo de cada materia.
+
+Cada unidad tiene también una pregunta para reconstruir un concepto. Cada área aporta un problema de partida, una lectura y una pauta compartida para estudiar sus temas. Los 1.872 temas son buscables por título o código en el explorador. [[Atlas por capas]] conecta 100 ideas seleccionadas, algunas compartidas con el glosario. [[Estudiar por capas]] explica cómo ejecutar los laboratorios y añadir ideas. La detección de palabras es literal y la valoración de la evidencia es tuya.
 
 ## Qué depende de ti
 

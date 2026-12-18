@@ -39,6 +39,18 @@ estado: sin-empezar
 
 **Entrada** · [[Cálculo y análisis]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo conservar la información útil de una onda usando cantidades discretas y distinguir lo perdido al medirla? [[shannon-1949|Lectura de contexto]]
+
+**Idea de base** · ¿Qué información sobrevive al medir en instantes separados?
+
+Dibuja dos ondas distintas que coinciden en instantes enteros. Separa el error temporal del redondeo de amplitud.
+
+**Si te atascas** · [[Atlas por capas#Muestreo|Muestreo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sen-02 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja una señal y sus muestras con escala. Intenta construir otra señal que produzca las mismas lecturas. Declara qué restricción permitiría distinguirlas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEN-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cuántos niveles tiene un ADC ideal de ocho bits? ¿Qué paso da en un rango de 4 V con 256 intervalos iguales?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-sen-02 --canti
 **Meta** · explica con un ejemplo «Sampling theorem» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Muestreo
-> Frecuencias distintas pueden producir muestras idénticas.
+> {'id': 'muestreo', 'nombre': 'Muestreo', 'alias': ['sampling'], 'base': ['onda'], 'ayuda': ['funcion'], 'debajo': ['onda'], 'problema': '¿Qué información sobrevive al medir en instantes separados?', 'mecanismo': 'Una señal continua produce una sucesión. Distintas señales pueden coincidir en cada muestra.', 'prueba': '¿Qué ves al medir un seno puro en cada periodo empezando por cero?', 'contraste': 'Solo ceros. Las muestras también serían compatibles con silencio.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Muestreo'}
 >
 > Un coseno de 9 Hz muestreado a 10 Hz coincide en las muestras con uno de 1 Hz de fase cero.
 >

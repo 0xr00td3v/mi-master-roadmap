@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué datos distinguen la sensación de saber de la capacidad de recuperar una respuesta sin ayuda? [[dunlosky-2013|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo distinguir familiaridad de recuerdo independiente?
+
+Distingue acertar de anticipar que acertarás. Construye dos series con igual acierto y diferente error de confianza.
+
+**Si te atascas** · [[Atlas por capas#Recuperación activa|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cog-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Define el proceso mental propuesto y la tarea observable. Formula una predicción rival basada en atención o familiaridad y diseña una comparación que las distinga. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "COG-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Predijiste 0,8 y 0,6 para dos preguntas. Acertaste la primera y fallaste la segunda. ¿Qué puntuación de Brier obtienes?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-cog-01 --canti
 **Meta** · explica con un ejemplo «Predicción de recuerdo» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Recuperación activa
-> La familiaridad de una página puede facilitar el reconocimiento sin garantizar el recuerdo.
+> {'id': 'recuerdo', 'nombre': 'Recuperación activa', 'alias': ['aprendizaje', 'memoria humana'], 'base': ['evidencia'], 'ayuda': ['experimento'], 'debajo': ['experimento'], 'problema': '¿Cómo distinguir familiaridad de recuerdo independiente?', 'mecanismo': 'Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento.', 'prueba': '¿Reconocer una solución demuestra que puedes producirla?', 'contraste': 'Se requiere otra prueba sin verla.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa'}
 >
 > Reconocer la fórmula de memoria virtual no demuestra que puedas reconstruirla en una hoja vacía.
 >

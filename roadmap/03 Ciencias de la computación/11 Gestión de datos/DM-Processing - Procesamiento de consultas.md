@@ -77,6 +77,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué problemas de mantenimiento surgen si cada consulta tiene que conocer el recorrido físico hasta sus datos? [[codd-1970|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo elegir entre recorridos que calculan el mismo resultado?
+
+Descompón una consulta en operaciones lógicas y dos maneras de ejecutarlas. ¿Qué tendría que observar para distinguir los planes?
+
+**Si te atascas** · [[Atlas por capas#Plan de consulta|Plan de consulta]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-processing --niveles 1`.
+
+**Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Processing.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué una consulta que devuelve casi todas las filas podría ignorar un índice?
@@ -91,7 +103,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-dm-processing -
 **Meta** · explica con un ejemplo «Page structures» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenimiento.
+> {'id': 'plan', 'nombre': 'Plan de consulta', 'alias': ['optimizador', 'query planner'], 'base': ['relacion'], 'ayuda': ['indice'], 'debajo': ['indice', 'pagina'], 'problema': '¿Cómo elegir entre recorridos que calculan el mismo resultado?', 'mecanismo': 'El planificador estima costes para elegir operaciones, órdenes de combinación y posibles índices.', 'prueba': '¿EXPLAIN QUERY PLAN mide el tiempo real?', 'contraste': 'Describe una estrategia. Medir tiempo requiere ejecutar bajo condiciones controladas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Plan%20de%20consulta'}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

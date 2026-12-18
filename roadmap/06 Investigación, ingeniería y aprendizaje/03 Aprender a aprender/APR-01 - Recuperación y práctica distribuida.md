@@ -58,6 +58,18 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué distingue un buen rendimiento mientras estudias de poder reconstruirlo después de varios días? [[roediger-karpicke-2006|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo distinguir familiaridad de recuerdo independiente?
+
+Prepara dos preguntas equivalentes para días distintos. ¿Qué ventaja aparente aparece al repetir siempre el mismo enunciado?
+
+**Si te atascas** · [[Atlas por capas#Recuperación activa|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Cómo distinguir familiaridad al releer de recuperación sin apoyo?
@@ -72,7 +84,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-apr-01 --canti
 **Meta** · explica con un ejemplo «Retrieval practice (testing effect)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Recuperación activa
-> Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+> {'id': 'recuerdo', 'nombre': 'Recuperación activa', 'alias': ['aprendizaje', 'memoria humana'], 'base': ['evidencia'], 'ayuda': ['experimento'], 'debajo': ['experimento'], 'problema': '¿Cómo distinguir familiaridad de recuerdo independiente?', 'mecanismo': 'Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento.', 'prueba': '¿Reconocer una solución demuestra que puedes producirla?', 'contraste': 'Se requiere otra prueba sin verla.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa'}
 >
 > Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
 >

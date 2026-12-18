@@ -39,6 +39,18 @@ titulo_original: Software Engineering Operations Control
 
 **Entrada** · [[Construcción de software]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo detectar que una versión perjudica a sus usuarios cuando todos los procesos siguen activos? [[sre-book|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo convertir una comparación en un dato reproducible?
+
+Distingue síntoma de causa en una gráfica de latencia. Propón una segunda medida que permita separarlas.
+
+**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-6-4 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 6.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué una alerta sobre fallos por minuto puede engañar cuando crece el tráfico?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-6-4 --cantidad
 **Meta** · explica con un ejemplo «Incident Management» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Reproducibilidad
-> Versionar configuración y dependencias facilita reconstruir una ejecución.
+> {'id': 'medida', 'nombre': 'Medición', 'alias': ['magnitud', 'unidades'], 'base': ['numero', 'objeto'], 'ayuda': ['modelo'], 'debajo': ['numero', 'evidencia'], 'problema': '¿Cómo convertir una comparación en un dato reproducible?', 'mecanismo': 'Define magnitud, unidad, instrumento, procedimiento e incertidumbre.', 'prueba': '¿Un termómetro con más decimales garantiza mayor exactitud?', 'contraste': 'Puede mostrar una lectura fina manteniendo un sesgo sistemático.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n'}
 >
 > Dos builds del mismo commit con opciones de compilación distintas pueden diferir en tamaño.
 >

@@ -58,6 +58,18 @@ titulo_original: Software Development Practices
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué detalles tienes que expresar para que un ejecutor sin tu intuición reproduzca una tarea y decida cuándo acabar? [[htdp|Lectura de contexto]]
+
+**Idea de base** · ¿Qué puede esperar alguien que usa un componente?
+
+Separa comportamiento prometido, ejemplo de entrada y resultado observable antes de elegir herramientas para probarlo.
+
+**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sdf-practices --niveles 1`.
+
+**Para estudiar un tema concreto** · Nombra valores, operaciones y reglas de evaluación. Simula tres pasos en papel y cambia solo un dato de entrada. Explica la primera divergencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SDF-Practices.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Una prueba pasa en tu equipo pero falla en CI. ¿Qué compararías primero?
@@ -72,7 +84,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-practices -
 **Meta** · explica con un ejemplo «Basic testing, including test case design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Estado
-> Una asignación usa el estado previo y produce un valor nuevo.
+> {'id': 'contrato', 'nombre': 'Contrato', 'alias': ['requisito', 'especificación'], 'base': ['imp'], 'ayuda': ['modelo'], 'debajo': ['imp'], 'problema': '¿Qué puede esperar alguien que usa un componente?', 'mecanismo': 'Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio.', 'prueba': '¿Qué falta en «procesar rápido»?', 'contraste': 'Carga, entorno, métrica, umbral y forma de comprobarlos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Contrato'}
 >
 > Con x=2, ejecutar dos veces x=x+3 deja 8. La expresión no es una igualdad algebraica.
 >

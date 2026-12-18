@@ -75,6 +75,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué comportamiento observable aceptarías como evidencia de una capacidad que no puedes inspeccionar directamente? [[turing-1950|Lectura de contexto]]
+
+**Idea de base** · ¿Cuándo falla una garantía condicional?
+
+Deriva una conclusión por modus ponens. Intercambia premisa y consecuencia y encuentra una asignación que lo invalide.
+
+**Si te atascas** · [[Atlas por capas#Implicación|Implicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-lrr --niveles 1`.
+
+**Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-LRR.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 De P implica Q y Q verdadera, ¿puedes deducir P?
@@ -89,7 +101,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ai-lrr --cantid
 **Meta** · explica con un ejemplo «Review of propositional and predicate logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Generalización
-> El desempeño en ejemplos nuevos puede diferir del ajuste observado.
+> {'id': 'imp', 'nombre': 'Implicación', 'alias': ['condicional lógico'], 'base': ['logica'], 'ayuda': [], 'debajo': ['logica'], 'problema': '¿Cuándo falla una garantía condicional?', 'mecanismo': 'P implica Q descarta el caso P verdadera y Q falsa.', 'prueba': '¿Q verdadera obliga a P?', 'contraste': 'No. Un número puede ser par sin ser múltiplo de cuatro.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Implicaci%C3%B3n'}
 >
 > Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
 >

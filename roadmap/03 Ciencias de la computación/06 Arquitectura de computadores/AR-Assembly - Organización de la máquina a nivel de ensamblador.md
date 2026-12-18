@@ -76,6 +76,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué hace posible cambiar de tarea conservando el circuito y cambiando solo la información almacenada? [[von-neumann-1945|Lectura de contexto]]
+
+**Idea de base** · ¿Dónde guardar un operando inmediato del cálculo?
+
+Reconstruye una suma señalando registros de entrada, resultado y siguiente instrucción. Separa datos de control.
+
+**Si te atascas** · [[Atlas por capas#Registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-assembly --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Assembly.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué guardar un registro antes de llamar a otra función?
@@ -90,7 +102,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-assembly --c
 **Meta** · explica con un ejemplo «von Neumann machine architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> Accesos próximos aprovechan líneas contiguas de caché.
+> {'id': 'registro', 'nombre': 'Registro', 'alias': ['registro de procesador'], 'base': ['estado', 'bit'], 'ayuda': [], 'debajo': ['puerta'], 'problema': '¿Dónde guardar un operando inmediato del cálculo?', 'mecanismo': 'Un registro de datos mantiene bits que una instrucción puede consultar o cambiar. El diseño físico puede usar biestables.', 'prueba': '¿Un registro de ocho bits distingue 300 estados a la vez?', 'contraste': 'Puede codificar 256 patrones, insuficientes para identificar 300 valores distintos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Registro'}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

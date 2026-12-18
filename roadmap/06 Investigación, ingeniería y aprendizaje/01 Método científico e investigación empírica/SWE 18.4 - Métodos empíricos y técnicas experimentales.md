@@ -38,6 +38,18 @@ titulo_original: Empirical Methods and Experimental Techniques
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué observación te obligaría a revisar la explicación que más te convence? [[swebok4|Lectura de contexto]]
+
+**Idea de base** · ¿Qué cambiaría si interviniéramos sobre una variable?
+
+Desmonta una afirmación causal en tratamiento, resultado y variables de confusión. Formula una predicción refutable.
+
+**Si te atascas** · [[Atlas por capas#Causalidad|Causalidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-4 --niveles 1`.
+
+**Para estudiar un tema concreto** · Plantea dos hipótesis que expliquen el mismo dato. Diseña una observación en que difieran, fija el criterio antes de mirar y declara una explicación alternativa. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué alternar el orden de dos programas al medirlos en el mismo equipo?
@@ -52,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-18-4 --cantida
 **Meta** · explica con un ejemplo «Designed Experiment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Control experimental
-> Aislar una variable facilita evaluar explicaciones alternativas.
+> {'id': 'causalidad', 'nombre': 'Causalidad', 'alias': ['causa', 'correlación', 'confusión causal'], 'base': ['experimento', 'cond'], 'ayuda': ['hipotesis'], 'debajo': ['experimento', 'cond'], 'problema': '¿Qué cambiaría si interviniéramos sobre una variable?', 'mecanismo': 'Distingue comparar grupos ya formados de asignar una intervención. Una causa común puede producir asociación. La aleatorización bien realizada ayuda a equilibrar causas previas en promedio.', 'prueba': '¿Vender más helados provoca más días de playa porque suelen coincidir?', 'contraste': 'Esa asociación también sería compatible con que el calor aumentara ambas cantidades. La dirección causal sigue abierta.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Causalidad'}
 >
 > Dos recorridos de matrices con tamaños distintos confunden el efecto del orden de visita y el tamaño.
 >

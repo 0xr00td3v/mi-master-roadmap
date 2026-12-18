@@ -25,7 +25,8 @@ def check():
         run("sistema/motor/roadmap.py", "--check")
         run("sistema/motor/validar.py")
         run("sistema/talleres.py")
-        for file in [*root.glob("roadmap/**/*.md"), root/"campus/Seminarios por área.md"]:
+        for file in [*root.glob("roadmap/**/*.md"), root/"campus/Seminarios por área.md",
+                     root/"aula/capas/Atlas por capas.md", root/"campus/Capas.html"]:
             relative = file.relative_to(root)
             if file.read_bytes() != (ROOT/relative).read_bytes():
                 raise SystemExit(f"Regenera los talleres. Hay diferencias en {relative}")

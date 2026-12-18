@@ -2,6 +2,18 @@
 
 [[Hoy]] · [[Manual de estudio]] · [[Catálogo]]
 
+## Primero en papel
+
+[[Antes de programar]] · [[Estudiar por capas]] · [[Atlas por capas]]
+
+- [[F1 · Objeto e identidad]]
+- [[F2 · Evidencia y modelos]]
+- [[F3 · Lógica y condiciones]]
+- [[F4 · Número y representación]]
+- [[F5 · Conjuntos y relaciones]]
+- [[F6 · Funciones y cambio]]
+- [[F7 · Algoritmo y demostración]]
+
 ## C hasta Linux
 - [[01 · Terminal y primer programa]]
 - [[02 · C y contratos]]
@@ -29,11 +41,11 @@
 ## Todas las rutas originales
 - [[Ruta - Empezar aquí]]
 - [[Ruta - Números y lenguaje algebraico]]
-- [[Ruta - Primeros programas]]
 - [[Ruta - Gráficas, polinomios y ecuaciones cuadráticas]]
-- [[Ruta - Programar con método]]
 - [[Ruta - Funciones, exponenciales y trigonometría]]
 - [[Ruta - Razonar y demostrar]]
+- [[Ruta - Primeros programas]]
+- [[Ruta - Programar con método]]
 - [[Ruta - Fundamentos desde cero]]
 - [[Ruta - Matemáticas para la computación]]
 - [[Ruta - Algoritmos y estructuras de datos]]

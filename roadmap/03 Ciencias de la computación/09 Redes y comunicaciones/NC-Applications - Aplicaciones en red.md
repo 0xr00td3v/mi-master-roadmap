@@ -69,6 +69,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo comunicar dos redes cuyas reglas internas y medios de transporte no coinciden? [[cerf-kahn-1974|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo acordar el significado de solicitudes y respuestas?
+
+Dibuja método, ruta, estado y cuerpo. ¿Qué parte de una solicitud se conservaría al cambiar el transporte?
+
+**Si te atascas** · [[Atlas por capas#HTTP|HTTP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-applications --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Applications.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué pregunta responde DNS y cuál responde HTTP al abrir una página?
@@ -83,7 +95,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-nc-applications
 **Meta** · explica con un ejemplo «Naming and address schemes (e.g., DNS, and Uniform Resource Identifiers)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Latencia
-> Serializar bits y propagarlos son costes distintos.
+> {'id': 'http', 'nombre': 'HTTP', 'alias': ['servidor HTTP', 'web', 'CRUD'], 'base': ['estado'], 'ayuda': ['red'], 'debajo': ['tcp', 'socket'], 'problema': '¿Cómo acordar el significado de solicitudes y respuestas?', 'mecanismo': 'Métodos, recursos, cabeceras y estados dan semántica. Aquí seguimos HTTP/1.1 sobre TCP. HTTP/3 utiliza QUIC sobre UDP.', 'prueba': '¿Un código 404 prueba que falló la conexión TCP?', 'contraste': 'Es una respuesta HTTP recibida, incluso si procede de un intermediario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=HTTP'}
 >
 > 1000 bytes a 1 Mbit/s requieren 8 ms de transmisión. Con propagación de 2 ms el último bit llega tras 10 ms sin colas.
 >

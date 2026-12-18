@@ -62,6 +62,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Paradigmas y lenguajes de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo trasladar una descripción humana a otra máquina respetando el significado de sus operaciones? [[cooper-eac3|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo recuperar un dato escrito antes?
+
+Dibuja tiempo de vida de un objeto y visibilidad de su nombre por separado. Busca un intervalo en que difieran.
+
+**Si te atascas** · [[Atlas por capas#Memoria|Memoria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-systems --niveles 1`.
+
+**Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Systems.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué cada llamada recursiva necesita su propio estado local en el modelo de pila?
@@ -76,7 +88,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-systems --c
 **Meta** · explica con un ejemplo «Data structures for translation, execution, translation, and code mobility such as stack, heap, aliasing (sharing using pointers), indexed sequence and string» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Árbol sintáctico
-> El árbol fija la precedencia antes de evaluar.
+> {'id': 'memoria', 'nombre': 'Memoria', 'alias': ['RAM', 'memoria del computador'], 'base': ['byte', 'estado'], 'ayuda': ['cpu'], 'debajo': ['bit'], 'problema': '¿Cómo recuperar un dato escrito antes?', 'mecanismo': 'En un modelo de memoria direccionable usas una dirección para seleccionar una unidad. La tecnología de almacenamiento puede variar.', 'prueba': '¿Es la dirección lo mismo que el contenido?', 'contraste': 'La dirección identifica una ubicación en un espacio. El contenido puede variar.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Memoria'}
 >
 > 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
 >

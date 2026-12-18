@@ -34,8 +34,12 @@ BAD_NAME = re.compile(r'[#|^:\[\]%]')
 GEN_A, GEN_B = "%% gen:inicio %%", "%% gen:fin %%"
 
 
+def public_file(path):
+    return ".obsidian" not in path.parts and not path.is_relative_to(VAULT / "aula/privado")
+
+
 def all_md():
-    return sorted(p for p in VAULT.rglob("*.md") if ".obsidian" not in p.parts)
+    return sorted(p for p in VAULT.rglob("*.md") if public_file(p))
 
 
 def resolve(target, files_by_stem, files_by_name):
@@ -60,7 +64,7 @@ def main():
         r_err, r_warn, rutas = [str(e)], [], {}
     errors += [f"rutas: {e}" for e in r_err]
     warnings += [f"rutas: {w}" for w in r_warn]
-    files = [p for p in VAULT.rglob("*") if p.is_file() and ".obsidian" not in p.parts]
+    files = [p for p in VAULT.rglob("*") if p.is_file() and public_file(p)]
     by_stem, by_name = {}, {}
     for p in files:
         by_name.setdefault(p.name, []).append(p)
@@ -134,6 +138,8 @@ def main():
                         errors.append(f"el tema enlazado cambió de texto en {p.relative_to(VAULT)}: [[{target}{anchor}{alias}]]")
     # canvas
     for c in VAULT.rglob("*.canvas"):
+        if not public_file(c):
+            continue
         try:
             d = json.loads(c.read_text(encoding="utf-8"))
             ids = {x["id"] for x in d.get("nodes", [])}

@@ -63,6 +63,18 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué distingue un buen rendimiento mientras estudias de poder reconstruirlo después de varios días? [[roediger-karpicke-2006|Lectura de contexto]]
+
+**Idea de base** · ¿Qué autoriza el paso de las premisas a una conclusión?
+
+Señala qué inferencia hizo la IA por ti. Reconstrúyela sin chat y contrasta una afirmación con su fuente original.
+
+**Si te atascas** · [[Atlas por capas#Inferencia|Inferencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-05 --niveles 1`.
+
+**Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-05.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué prueba separa una respuesta producida con ayuda de una habilidad adquirida?
@@ -77,7 +89,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-apr-05 --canti
 **Meta** · explica con un ejemplo «Cognitive offloading» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Recuperación activa
-> Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+> {'id': 'inferencia', 'nombre': 'Inferencia', 'alias': ['razonamiento', 'deducción', 'argumentación'], 'base': ['imp', 'evidencia'], 'ayuda': ['contraejemplo'], 'debajo': ['imp', 'evidencia'], 'problema': '¿Qué autoriza el paso de las premisas a una conclusión?', 'mecanismo': 'Separa validez deductiva, apoyo empírico y premisas de valor. En una deducción válida no hay interpretación que haga verdaderas todas las premisas y falsa la conclusión.', 'prueba': 'Si llueve se moja el patio y el patio está mojado, ¿se sigue que llovió?', 'contraste': 'Un riego sin lluvia satisface las dos premisas y hace falsa la conclusión. Eso basta para invalidar la deducción.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Inferencia'}
 >
 > Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
 >

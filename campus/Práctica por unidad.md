@@ -2,6 +2,8 @@
 
 [[Campus]] · [[Seminarios por área]] · [[Evaluación y calendario]] · [[Preguntas.pdf|Preguntas en papel]] · [[Contrastes.pdf|Clave de respuestas]]
 
+En cada unidad encontrarás también una pregunta para desmontar una idea, un problema del área y una referencia de la biblioteca. Usa [[Estudiar por capas]] para reconstruir el mecanismo antes del examen. El comando examen usa su propio banco de preguntas.
+
 ## Tu primera prueba
 
 Con una hoja en blanco, elige una materia y cierra los apuntes. Desde la raíz del repositorio ejecuta una orden.
@@ -34,5 +36,7 @@ Los datos de aula/privado/examen.json conservan último intento, puntuación, ra
 Busca el área en la primera página de [[Preguntas.pdf]]. Imprime el intervalo correspondiente. Resuelve una fila por vez y usa [[Cuaderno.pdf|las hojas de trabajo]] cuando necesites más espacio. La misma página y número de pregunta en [[Contrastes.pdf]] contienen la orientación de corrección. Para guardar una autoevaluación después, usa el código de la unidad en el comando examen.
 
 ## Mantenimiento
+
+Mantén también aula/capas/unidades.tsv con una actividad por unidad y aula/capas/raices.tsv con una motivación, una lectura y un método por área. Estas tablas usan barras verticales. Sigue las instrucciones de [[Estudiar por capas]].
 
 Cada fila de campus/preguntas.tsv contiene el id de unidad, el enunciado y el contraste, separados por tabulaciones. Para ampliar el atlas conserva los identificadores, aporta una fila nueva por unidad y evita tabulaciones dentro del texto. Ejecuta `python3 -B sistema/talleres.py` y después `python3 -B campus/papel/examenes.py` con ReportLab y las fuentes DejaVu instaladas. El contenido del bloque taller se regenera. Las secciones personales quedan fuera. Los ejercicios son originales y no representan preguntas oficiales de certificación.

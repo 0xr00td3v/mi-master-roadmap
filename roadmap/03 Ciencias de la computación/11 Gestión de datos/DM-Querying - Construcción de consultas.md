@@ -54,6 +54,18 @@ titulo_original: Query Construction
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué problemas de mantenimiento surgen si cada consulta tiene que conocer el recorrido físico hasta sus datos? [[codd-1970|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo pedir datos sin fijar un procedimiento de búsqueda?
+
+Traza un filtro sobre filas con valor desconocido. ¿Qué diferencia hay entre una comparación falsa y una indeterminada?
+
+**Si te atascas** · [[Atlas por capas#SQL|SQL]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-querying --niveles 1`.
+
+**Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Querying.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué diferencia hay entre COUNT(*) y COUNT(columna) con tres filas y un nulo?
@@ -68,7 +80,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-dm-querying --c
 **Meta** · explica con un ejemplo «SQL Query Formation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenimiento.
+> {'id': 'sql', 'nombre': 'SQL', 'alias': ['SQLite', 'bases de datos', 'base de datos', 'consulta SQL'], 'base': ['relacion', 'logica'], 'ayuda': ['conjunto'], 'debajo': ['plan', 'relacion'], 'problema': '¿Cómo pedir datos sin fijar un procedimiento de búsqueda?', 'mecanismo': 'Una consulta declara columnas, fuentes y condiciones. En SQLite se traduce a un programa de máquina virtual que ejecuta el plan escogido.', 'prueba': '¿Añadir un índice cambia el conjunto de identificadores en un filtro determinista sobre los mismos datos?', 'contraste': 'Los identificadores deben coincidir. Sin ORDER BY puede cambiar el orden observado.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=SQL'}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

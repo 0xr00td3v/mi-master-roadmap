@@ -41,6 +41,18 @@ estado: sin-empezar
 
 **Entrada** · [[Álgebra lineal]] · [[Cálculo y análisis]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · Cuando una expresión exacta no cabe en la máquina, ¿cómo distinguir el error del método del de representación? [[goldberg-float|Lectura de contexto]]
+
+**Idea de base** · ¿Qué relación debe haber entre los valores vecinos y el valor en el punto?
+
+Dibuja un intervalo con cambio de signo. Justifica bisección por continuidad y usa 1/x para mostrar por qué hace falta ese supuesto.
+
+**Si te atascas** · [[Atlas por capas#Continuidad|Continuidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-num-02 --niveles 1`.
+
+**Para estudiar un tema concreto** · Construye un caso con solución conocida. Refina el paso y después la precisión por separado. Compara los errores y explica si tu referencia también es aproximada. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NUM-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Para acotar √2 por bisección desde [1,2], ¿qué intervalo queda tras dos pasos?
@@ -55,7 +67,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-num-02 --canti
 **Meta** · explica con un ejemplo «Root finding (bisection, Newton)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cancelación
-> Restar aproximaciones cercanas puede amplificar el error relativo.
+> {'id': 'continuidad', 'nombre': 'Continuidad', 'alias': ['función continua', 'continuo'], 'base': ['limite', 'funcion'], 'ayuda': ['cuantificador'], 'debajo': ['limite'], 'problema': '¿Qué relación debe haber entre los valores vecinos y el valor en el punto?', 'mecanismo': 'En un punto del dominio que también es de acumulación, la continuidad exige que el límite coincida con el valor de la función. Hay que comprobar las dos cosas.', 'prueba': 'Si f(x)=x salvo f(0)=1, ¿es continua en cero?', 'contraste': 'El límite vale cero y el valor asignado vale uno. La diferencia impide la continuidad en ese punto.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Continuidad'}
 >
 > Al redondear 1,004 y 1,003 a dos decimales se obtiene diferencia cero en lugar de 0,001.
 >

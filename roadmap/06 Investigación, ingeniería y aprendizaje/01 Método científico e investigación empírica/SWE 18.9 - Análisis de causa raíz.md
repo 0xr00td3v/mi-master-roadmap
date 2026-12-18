@@ -37,6 +37,18 @@ titulo_original: Root Cause Analysis
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué observación te obligaría a revisar la explicación que más te convence? [[swebok4|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo distinguir dos explicaciones del mismo dato?
+
+Propón dos causas de un mismo síntoma. Diseña una observación que separe sus predicciones antes de intervenir.
+
+**Si te atascas** · [[Atlas por capas#Hipótesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-9 --niveles 1`.
+
+**Para estudiar un tema concreto** · Plantea dos hipótesis que expliquen el mismo dato. Diseña una observación en que difieran, fija el criterio antes de mirar y declara una explicación alternativa. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.9.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Un fallo desaparece al reiniciar. ¿Demuestra eso su causa?
@@ -51,7 +63,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-18-9 --cantida
 **Meta** · explica con un ejemplo «Root Cause Analysis Techniques» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Control experimental
-> Aislar una variable facilita evaluar explicaciones alternativas.
+> {'id': 'hipotesis', 'nombre': 'Hipótesis', 'alias': ['hipótesis científica', 'predicción'], 'base': ['modelo', 'evidencia'], 'ayuda': ['logica'], 'debajo': ['modelo', 'evidencia'], 'problema': '¿Cómo distinguir dos explicaciones del mismo dato?', 'mecanismo': 'Deriva una predicción para una situación nueva bajo cada explicación. Explicita las condiciones auxiliares. Elige una observación en la que las predicciones difieran.', 'prueba': 'Un reloj parado y otro exacto coinciden al mediodía. ¿Cómo separarlos?', 'contraste': 'Observa ambos un minuto después frente a una referencia independiente con resolución suficiente.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Hip%C3%B3tesis'}
 >
 > Dos recorridos de matrices con tamaños distintos confunden el efecto del orden de visita y el tamaño.
 >

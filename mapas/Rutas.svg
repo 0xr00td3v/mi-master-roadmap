@@ -4,34 +4,34 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="24" y="30" font-size="12">Todas las rutas y subrutas con sus pasos (referencias a la base científica). Para estudiar, usa el mapa de cada ruta.</text>
 <g fill="none" stroke="#000000" stroke-width="1">
-<path d="M218.0,924.8 H241.0 V218.0 H264.0"/>
-<path d="M218.0,924.8 H241.0 V240.0 H264.0"/>
-<path d="M218.0,924.8 H241.0 V900.0 H264.0"/>
-<path d="M218.0,924.8 H241.0 V1417.0 H264.0"/>
-<path d="M218.0,924.8 H241.0 V1631.5 H264.0"/>
-<path d="M462.8,240.0 H595.0 V75.0 H727.2"/>
-<path d="M462.8,240.0 H595.0 V119.0 H727.2"/>
-<path d="M462.8,240.0 H595.0 V174.0 H727.2"/>
-<path d="M462.8,240.0 H595.0 V240.0 H727.2"/>
-<path d="M462.8,240.0 H595.0 V328.0 H727.2"/>
-<path d="M462.8,240.0 H595.0 V405.0 H727.2"/>
+<path d="M218.0,922.0 H241.0 V212.5 H264.0"/>
+<path d="M218.0,922.0 H241.0 V234.5 H264.0"/>
+<path d="M218.0,922.0 H241.0 V900.0 H264.0"/>
+<path d="M218.0,922.0 H241.0 V1417.0 H264.0"/>
+<path d="M218.0,922.0 H241.0 V1631.5 H264.0"/>
+<path d="M462.8,234.5 H595.0 V75.0 H727.2"/>
+<path d="M462.8,234.5 H595.0 V130.0 H727.2"/>
+<path d="M462.8,234.5 H595.0 V218.0 H727.2"/>
+<path d="M462.8,234.5 H595.0 V295.0 H727.2"/>
+<path d="M462.8,234.5 H595.0 V339.0 H727.2"/>
+<path d="M462.8,234.5 H595.0 V394.0 H727.2"/>
 <path d="M971.6,75.0 H1088.2 V64.0 H1204.8"/>
 <path d="M971.6,75.0 H1088.2 V86.0 H1204.8"/>
-<path d="M892.4,119.0 H1048.6 V108.0 H1204.8"/>
-<path d="M892.4,119.0 H1048.6 V130.0 H1204.8"/>
-<path d="M1086.8,174.0 H1145.8 V152.0 H1204.8"/>
-<path d="M1086.8,174.0 H1145.8 V174.0 H1204.8"/>
-<path d="M1086.8,174.0 H1145.8 V196.0 H1204.8"/>
-<path d="M906.8,240.0 H1055.8 V218.0 H1204.8"/>
-<path d="M906.8,240.0 H1055.8 V240.0 H1204.8"/>
-<path d="M906.8,240.0 H1055.8 V262.0 H1204.8"/>
-<path d="M1050.8,328.0 H1127.8 V284.0 H1204.8"/>
-<path d="M1050.8,328.0 H1127.8 V306.0 H1204.8"/>
-<path d="M1050.8,328.0 H1127.8 V328.0 H1204.8"/>
-<path d="M1050.8,328.0 H1127.8 V350.0 H1204.8"/>
-<path d="M1050.8,328.0 H1127.8 V372.0 H1204.8"/>
-<path d="M899.6,405.0 H1052.2 V394.0 H1204.8"/>
-<path d="M899.6,405.0 H1052.2 V416.0 H1204.8"/>
+<path d="M1086.8,130.0 H1145.8 V108.0 H1204.8"/>
+<path d="M1086.8,130.0 H1145.8 V130.0 H1204.8"/>
+<path d="M1086.8,130.0 H1145.8 V152.0 H1204.8"/>
+<path d="M1050.8,218.0 H1127.8 V174.0 H1204.8"/>
+<path d="M1050.8,218.0 H1127.8 V196.0 H1204.8"/>
+<path d="M1050.8,218.0 H1127.8 V218.0 H1204.8"/>
+<path d="M1050.8,218.0 H1127.8 V240.0 H1204.8"/>
+<path d="M1050.8,218.0 H1127.8 V262.0 H1204.8"/>
+<path d="M899.6,295.0 H1052.2 V284.0 H1204.8"/>
+<path d="M899.6,295.0 H1052.2 V306.0 H1204.8"/>
+<path d="M892.4,339.0 H1048.6 V328.0 H1204.8"/>
+<path d="M892.4,339.0 H1048.6 V350.0 H1204.8"/>
+<path d="M906.8,394.0 H1055.8 V372.0 H1204.8"/>
+<path d="M906.8,394.0 H1055.8 V394.0 H1204.8"/>
+<path d="M906.8,394.0 H1055.8 V416.0 H1204.8"/>
 <path d="M496.4,900.0 H611.8 V471.0 H727.2"/>
 <path d="M496.4,900.0 H611.8 V548.0 H727.2"/>
 <path d="M496.4,900.0 H611.8 V762.5 H727.2"/>
@@ -127,32 +127,32 @@
 <path d="M1144.4,1758.0 H1174.6 V1747.0 H1204.8"/>
 <path d="M1144.4,1758.0 H1174.6 V1769.0 H1204.8"/>
 </g>
-<g data-id="rutas"><rect x="24.0" y="915.8" width="194.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="31.0" y="928.8" font-size="15" font-weight="bold">Rutas de aprendizaje</text></g>
-<g data-id="ruta-empezar"><rect x="264.0" y="209.0" width="114.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="222.0" font-size="14" font-weight="bold">Empezar aquí</text></g>
-<g data-id="ruta-fundamentos"><rect x="264.0" y="231.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="244.0" font-size="14" font-weight="bold">Fundamentos desde cero</text></g>
+<g data-id="rutas"><rect x="24.0" y="913.0" width="194.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="31.0" y="926.0" font-size="15" font-weight="bold">Rutas de aprendizaje</text></g>
+<g data-id="ruta-empezar"><rect x="264.0" y="203.5" width="114.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="216.5" font-size="14" font-weight="bold">Empezar aquí</text></g>
+<g data-id="ruta-fundamentos"><rect x="264.0" y="225.5" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="238.5" font-size="14" font-weight="bold">Fundamentos desde cero</text></g>
 <g data-id="ruta-numeros-y-algebra-1"><rect x="727.2" y="66.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="79.0" font-size="12" font-weight="bold">1. Números y lenguaje algebraico</text></g>
 <g data-id="ruta-numeros-y-algebra-1&gt;own-mel-01"><rect x="1204.8" y="55.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="68.0" font-size="11" font-weight="normal">1.1. MEL-01  Números y operaciones</text></g>
 <g data-id="ruta-numeros-y-algebra-1&gt;own-mel-02"><rect x="1204.8" y="77.0" width="370.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="90.0" font-size="11" font-weight="normal">1.2. MEL-02  Lenguaje algebraico y ecuaciones lineales</text></g>
-<g data-id="ruta-primeros-programas"><rect x="727.2" y="110.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="123.0" font-size="12" font-weight="bold">2. Primeros programas</text></g>
-<g data-id="ruta-primeros-programas&gt;cs-sdf-fundamentals"><rect x="1204.8" y="99.0" width="502.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="112.0" font-size="11" font-weight="normal">2.1. SDF-Fundamentals  Conceptos y prácticas fundamentales de programación</text></g>
-<g data-id="ruta-primeros-programas&gt;cs-sdf-practices"><rect x="1204.8" y="121.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="134.0" font-size="11" font-weight="normal">2.2. SDF-Practices  Prácticas de desarrollo de software</text></g>
-<g data-id="ruta-algebra-2"><rect x="727.2" y="165.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="178.0" font-size="12" font-weight="bold">3. Gráficas, polinomios y ecuaciones cuadráticas</text></g>
-<g data-id="ruta-algebra-2&gt;own-mel-03"><rect x="1204.8" y="143.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="156.0" font-size="11" font-weight="normal">3.1. MEL-03  Gráficas y sistemas de ecuaciones lineales</text></g>
-<g data-id="ruta-algebra-2&gt;own-mel-04"><rect x="1204.8" y="165.0" width="429.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="178.0" font-size="11" font-weight="normal">3.2. MEL-04  Polinomios, factorización y expresiones racionales</text></g>
-<g data-id="ruta-algebra-2&gt;own-mel-05"><rect x="1204.8" y="187.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="200.0" font-size="11" font-weight="normal">3.3. MEL-05  Raíces y ecuaciones cuadráticas</text></g>
-<g data-id="ruta-programar-con-metodo"><rect x="727.2" y="231.0" width="179.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="244.0" font-size="12" font-weight="bold">4. Programar con método</text></g>
-<g data-id="ruta-programar-con-metodo&gt;cs-sdf-algorithms"><rect x="1204.8" y="209.0" width="390.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="222.0" font-size="11" font-weight="normal">4.1. SDF-Algorithms  Algoritmos en la programación básica</text></g>
-<g data-id="ruta-programar-con-metodo&gt;cs-sdf-practices"><rect x="1204.8" y="231.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="244.0" font-size="11" font-weight="normal">4.2. SDF-Practices  Prácticas de desarrollo de software</text></g>
-<g data-id="ruta-programar-con-metodo&gt;cs-fpl-oop"><rect x="1204.8" y="253.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="266.0" font-size="11" font-weight="normal">4.3. FPL-OOP  Programación orientada a objetos</text></g>
-<g data-id="ruta-funciones-y-trigonometria"><rect x="727.2" y="319.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="332.0" font-size="12" font-weight="bold">5. Funciones, exponenciales y trigonometría</text></g>
-<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-06"><rect x="1204.8" y="275.0" width="159.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="288.0" font-size="11" font-weight="normal">5.1. MEL-06  Funciones</text></g>
-<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-07"><rect x="1204.8" y="297.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="310.0" font-size="11" font-weight="normal">5.2. MEL-07  Funciones exponenciales y logarítmicas</text></g>
-<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-08"><rect x="1204.8" y="319.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="332.0" font-size="11" font-weight="normal">5.3. MEL-08  Trigonometría</text></g>
-<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-09"><rect x="1204.8" y="341.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="354.0" font-size="11" font-weight="normal">5.4. MEL-09  Geometría y geometría analítica</text></g>
-<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-10"><rect x="1204.8" y="363.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="376.0" font-size="11" font-weight="normal">5.5. MEL-10  Sucesiones, conteo y probabilidad elemental</text></g>
-<g data-id="ruta-razonar-y-demostrar"><rect x="727.2" y="396.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="409.0" font-size="12" font-weight="bold">6. Razonar y demostrar</text></g>
-<g data-id="ruta-razonar-y-demostrar&gt;swe-17-1"><rect x="1204.8" y="385.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="398.0" font-size="11" font-weight="normal">6.1. SWE 17.1  Lógica básica</text></g>
-<g data-id="ruta-razonar-y-demostrar&gt;swe-17-2"><rect x="1204.8" y="407.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="420.0" font-size="11" font-weight="normal">6.2. SWE 17.2  Técnicas de demostración</text></g>
+<g data-id="ruta-algebra-2"><rect x="727.2" y="121.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="134.0" font-size="12" font-weight="bold">2. Gráficas, polinomios y ecuaciones cuadráticas</text></g>
+<g data-id="ruta-algebra-2&gt;own-mel-03"><rect x="1204.8" y="99.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="112.0" font-size="11" font-weight="normal">2.1. MEL-03  Gráficas y sistemas de ecuaciones lineales</text></g>
+<g data-id="ruta-algebra-2&gt;own-mel-04"><rect x="1204.8" y="121.0" width="429.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="134.0" font-size="11" font-weight="normal">2.2. MEL-04  Polinomios, factorización y expresiones racionales</text></g>
+<g data-id="ruta-algebra-2&gt;own-mel-05"><rect x="1204.8" y="143.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="156.0" font-size="11" font-weight="normal">2.3. MEL-05  Raíces y ecuaciones cuadráticas</text></g>
+<g data-id="ruta-funciones-y-trigonometria"><rect x="727.2" y="209.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="222.0" font-size="12" font-weight="bold">3. Funciones, exponenciales y trigonometría</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-06"><rect x="1204.8" y="165.0" width="159.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="178.0" font-size="11" font-weight="normal">3.1. MEL-06  Funciones</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-07"><rect x="1204.8" y="187.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="200.0" font-size="11" font-weight="normal">3.2. MEL-07  Funciones exponenciales y logarítmicas</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-08"><rect x="1204.8" y="209.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="222.0" font-size="11" font-weight="normal">3.3. MEL-08  Trigonometría</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-09"><rect x="1204.8" y="231.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="244.0" font-size="11" font-weight="normal">3.4. MEL-09  Geometría y geometría analítica</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-10"><rect x="1204.8" y="253.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="266.0" font-size="11" font-weight="normal">3.5. MEL-10  Sucesiones, conteo y probabilidad elemental</text></g>
+<g data-id="ruta-razonar-y-demostrar"><rect x="727.2" y="286.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="299.0" font-size="12" font-weight="bold">4. Razonar y demostrar</text></g>
+<g data-id="ruta-razonar-y-demostrar&gt;swe-17-1"><rect x="1204.8" y="275.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="288.0" font-size="11" font-weight="normal">4.1. SWE 17.1  Lógica básica</text></g>
+<g data-id="ruta-razonar-y-demostrar&gt;swe-17-2"><rect x="1204.8" y="297.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="310.0" font-size="11" font-weight="normal">4.2. SWE 17.2  Técnicas de demostración</text></g>
+<g data-id="ruta-primeros-programas"><rect x="727.2" y="330.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="343.0" font-size="12" font-weight="bold">5. Primeros programas</text></g>
+<g data-id="ruta-primeros-programas&gt;cs-sdf-fundamentals"><rect x="1204.8" y="319.0" width="502.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="332.0" font-size="11" font-weight="normal">5.1. SDF-Fundamentals  Conceptos y prácticas fundamentales de programación</text></g>
+<g data-id="ruta-primeros-programas&gt;cs-sdf-practices"><rect x="1204.8" y="341.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="354.0" font-size="11" font-weight="normal">5.2. SDF-Practices  Prácticas de desarrollo de software</text></g>
+<g data-id="ruta-programar-con-metodo"><rect x="727.2" y="385.0" width="179.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="398.0" font-size="12" font-weight="bold">6. Programar con método</text></g>
+<g data-id="ruta-programar-con-metodo&gt;cs-sdf-algorithms"><rect x="1204.8" y="363.0" width="390.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="376.0" font-size="11" font-weight="normal">6.1. SDF-Algorithms  Algoritmos en la programación básica</text></g>
+<g data-id="ruta-programar-con-metodo&gt;cs-sdf-practices"><rect x="1204.8" y="385.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="398.0" font-size="11" font-weight="normal">6.2. SDF-Practices  Prácticas de desarrollo de software</text></g>
+<g data-id="ruta-programar-con-metodo&gt;cs-fpl-oop"><rect x="1204.8" y="407.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="420.0" font-size="11" font-weight="normal">6.3. FPL-OOP  Programación orientada a objetos</text></g>
 <g data-id="ruta-computacion"><rect x="264.0" y="891.0" width="232.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="904.0" font-size="14" font-weight="bold">Ciencias de la computación</text></g>
 <g data-id="ruta-matematicas-computacion"><rect x="727.2" y="462.0" width="258.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="475.0" font-size="12" font-weight="bold">1. Matemáticas para la computación</text></g>
 <g data-id="ruta-matematicas-computacion&gt;cs-msf-discrete"><rect x="1204.8" y="429.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1211.8" y="442.0" font-size="11" font-weight="normal">1.1. MSF-Discrete  Matemáticas discretas (CS2023)</text></g>

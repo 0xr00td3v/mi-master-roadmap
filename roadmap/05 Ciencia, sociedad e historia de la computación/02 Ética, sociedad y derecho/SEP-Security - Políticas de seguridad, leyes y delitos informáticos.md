@@ -53,6 +53,18 @@ titulo_original: Security Policies, Laws and Computer Crimes
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Quién queda excluido por una decisión aparentemente técnica y qué evidencia permitiría detectarlo? [[wcag22|Lectura de contexto]]
+
+**Idea de base** · ¿Qué respalda una afirmación?
+
+Separa una conducta observada de una interpretación jurídica. ¿Qué jurisdicción, fecha y texto oficial faltan?
+
+**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-security --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Security.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué debe aclarar una política de uso de registros antes de habilitar su recogida?
@@ -67,7 +79,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-sep-security --
 **Meta** · explica con un ejemplo «Computer crimes, legal redress for computer criminals and impact on victims and society» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Minimización de datos
-> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+> {'id': 'evidencia', 'nombre': 'Evidencia', 'alias': ['epistemología'], 'base': ['objeto'], 'ayuda': [], 'debajo': [], 'problema': '¿Qué respalda una afirmación?', 'mecanismo': 'Conserva procedencia, observación y paso inferencial por separado.', 'prueba': '¿Dos artículos que citan el mismo ensayo son dos ensayos?', 'contraste': 'Ambos dependen de una misma medición.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Evidencia'}
 >
 > Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
 >

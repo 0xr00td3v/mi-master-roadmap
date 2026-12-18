@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · [[Probabilidad y estadística]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cuánto puede acortarse una representación si ciertos símbolos son mucho más frecuentes que otros? [[shannon-1948|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo medir la incertidumbre media de una fuente discreta?
+
+Deduce por qué sumar sorpresas de sucesos independientes sugiere usar un logaritmo de su probabilidad conjunta. Compara bases dos y diez.
+
+**Si te atascas** · [[Atlas por capas#Entropía de Shannon|Entropía de Shannon]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-tel-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Construye un alfabeto pequeño y dos distribuciones de mensajes. Distingue símbolo, señal y canal. Compara redundancia, coste y recuperación ante un error. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "TEL-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué entropía tiene una moneda que siempre da cara? ¿Y una moneda justa?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-tel-01 --canti
 **Meta** · explica con un ejemplo «Sorpresa de un símbolo» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Bit
-> Un símbolo menos probable aporta más sorpresa cuando aparece.
+> {'id': 'entropia', 'nombre': 'Entropía de Shannon', 'alias': ['entropía', 'teoría de la información'], 'base': ['prob', 'logaritmo'], 'ayuda': ['bit'], 'debajo': ['prob', 'logaritmo'], 'problema': '¿Cómo medir la incertidumbre media de una fuente discreta?', 'mecanismo': 'Para cada resultado de probabilidad positiva calcula el logaritmo en base dos de su probabilidad inversa. Promedia esos valores ponderando por su probabilidad.', 'prueba': 'Compara un símbolo seguro con una moneda justa.', 'contraste': 'El símbolo seguro aporta cero bits de incertidumbre. Cada cara de la moneda tiene sorpresa de un bit y el promedio vale un bit.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Entrop%C3%ADa%20de%20Shannon'}
 >
 > Si p=1/8, su sorpresa es 3 bits. Eso no determina el promedio de la fuente.
 >

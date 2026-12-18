@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
-from shutil import copytree
+from shutil import copytree, ignore_patterns
 
 import estudio
 
@@ -21,7 +21,7 @@ class Aula(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             for name in ("aula", "biblioteca", "roadmap", "sistema"):
-                copytree(estudio.ROOT / name, root / name)
+                copytree(estudio.ROOT / name, root / name, ignore=ignore_patterns("privado", "avance.json"))
             (root / "aula/avance.json").unlink(missing_ok=True)
             (root / "estudio.py").write_bytes(Path(estudio.__file__).read_bytes())
 
@@ -33,7 +33,10 @@ class Aula(unittest.TestCase):
 
             (root/"aula/privado/panel-local").unlink(missing_ok=True)
             (root/"aula/Hoy.md").write_text("Panel compartido")
-            self.assertIn("Abre [[01", cli("hoy", "--privado"))
+            self.assertIn("Abre [[F1", cli("hoy", "--privado"))
+            for i in range(1, 8):
+                following = f"F{i+1}" if i < 7 else "01"
+                self.assertIn("Abre [[" + following, cli("listo", f"F{i}", "diagrama"))
             self.assertIn("Abre [[02", cli("listo", "1", "salida 6"))
             self.assertEqual((root/"aula/Hoy.md").read_text(), "Panel compartido")
             self.assertIn("Abre [[02", (root/"aula/privado/Mi día.md").read_text())

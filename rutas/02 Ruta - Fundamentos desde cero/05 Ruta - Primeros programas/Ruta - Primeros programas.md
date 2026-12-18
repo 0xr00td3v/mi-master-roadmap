@@ -2,7 +2,7 @@
 id: ruta-primeros-programas
 tipo: ruta
 titulo: Primeros programas
-orden: 2
+orden: 5
 procedencia: fuente
 cobertura: profunda
 pasos:
@@ -55,7 +55,8 @@ Versión editable: [[mapa - ruta-primeros-programas.canvas]]
 
 ## Después
 
-- **Siguiente:** [[Ruta - Gráficas, polinomios y ecuaciones cuadráticas]]
+- **Siguiente** · [[Ruta - Programar con método]]
+
 - **Vuelve a:** [[Ruta - Fundamentos desde cero]]
 %% gen:fin %%
 

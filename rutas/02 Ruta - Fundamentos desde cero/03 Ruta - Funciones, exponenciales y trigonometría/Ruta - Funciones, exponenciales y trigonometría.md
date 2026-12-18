@@ -2,7 +2,7 @@
 id: ruta-funciones-y-trigonometria
 tipo: ruta
 titulo: Funciones, exponenciales y trigonometría
-orden: 5
+orden: 3
 procedencia: fuente
 cobertura: profunda
 pasos:
@@ -65,7 +65,8 @@ Versión editable: [[mapa - ruta-funciones-y-trigonometria.canvas]]
 
 ## Después
 
-- **Siguiente:** [[Ruta - Razonar y demostrar]]
+- **Siguiente** · [[Ruta - Razonar y demostrar]]
+
 - **Vuelve a:** [[Ruta - Fundamentos desde cero]]
 %% gen:fin %%
 

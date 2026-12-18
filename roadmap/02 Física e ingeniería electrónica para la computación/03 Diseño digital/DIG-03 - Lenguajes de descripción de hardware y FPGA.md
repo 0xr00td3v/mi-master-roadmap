@@ -39,6 +39,18 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo convertir condiciones lógicas escritas sobre papel en una red de interruptores que tome decisiones? [[shannon-1938|Lectura de contexto]]
+
+**Idea de base** · ¿Dónde guardar un operando inmediato del cálculo?
+
+Traza dos registros que intercambian datos en un flanco. Distingue el circuito simultáneo de dos asignaciones consecutivas.
+
+**Si te atascas** · [[Atlas por capas#Registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-dig-03 --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe entradas, estado y salidas. Completa la tabla para un circuito pequeño y dibuja una traza temporal. ¿Qué cambia si dos señales llegan en instantes distintos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DIG-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 En Verilog secuencial, ¿qué hace un flanco con a <= b y b <= a si a=1 y b=0?
@@ -53,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-dig-03 --canti
 **Meta** · explica con un ejemplo «Hardware description languages (Verilog, VHDL)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Álgebra de Boole
-> Una función lógica se especifica por su tabla de verdad.
+> {'id': 'registro', 'nombre': 'Registro', 'alias': ['registro de procesador'], 'base': ['estado', 'bit'], 'ayuda': [], 'debajo': ['puerta'], 'problema': '¿Dónde guardar un operando inmediato del cálculo?', 'mecanismo': 'Un registro de datos mantiene bits que una instrucción puede consultar o cambiar. El diseño físico puede usar biestables.', 'prueba': '¿Un registro de ocho bits distingue 300 estados a la vez?', 'contraste': 'Puede codificar 256 patrones, insuficientes para identificar 300 valores distintos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Registro'}
 >
 > XOR da uno en 01 y 10. OR además acepta 11.
 >

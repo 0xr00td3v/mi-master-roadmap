@@ -70,6 +70,18 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué cambia al describir el resultado mediante expresiones en lugar de una sucesión de cambios de estado? [[backus-1978|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo designa un proceso un recurso abierto?
+
+Dibuja los argumentos antes y después de expandir un nombre con espacios en la shell. ¿Qué parte pertenece al intérprete?
+
+**Si te atascas** · [[Atlas por capas#Descriptor de archivo|Descriptor de archivo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-scripting --niveles 1`.
+
+**Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Scripting.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Por qué encerrar entre comillas una variable de shell que contiene un nombre con espacios?
@@ -84,7 +96,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-scripting -
 **Meta** · explica con un ejemplo «Error/exception handling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transparencia referencial
-> Una expresión pura puede sustituirse por su valor sin cambiar el resultado observable.
+> {'id': 'fd', 'nombre': 'Descriptor de archivo', 'alias': ['file descriptor', 'fd'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['sys'], 'problema': '¿Cómo designa un proceso un recurso abierto?', 'mecanismo': 'En Unix un entero no negativo referencia una entrada en la tabla de descriptores del proceso.', 'prueba': '¿El descriptor 4 de dos procesos identifica siempre lo mismo?', 'contraste': 'No. Depende de sus tablas, que también pueden apuntar a una misma descripción abierta.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Descriptor%20de%20archivo'}
 >
 > Duplicar una llamada a cuadrado(3) es inocuo si es pura. Leer dos veces un contador mutable puede diferir.
 >

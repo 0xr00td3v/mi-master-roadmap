@@ -40,6 +40,18 @@ estado: sin-empezar
 
 **Entrada** · [[Cálculo y análisis]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo conservar la información útil de una onda usando cantidades discretas y distinguir lo perdido al medirla? [[shannon-1949|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo describir una perturbación que cambia en espacio y tiempo?
+
+Calcula la media móvil de dos valores para una constante y una alternancia. ¿Por qué el mismo operador las trata distinto?
+
+**Si te atascas** · [[Atlas por capas#Onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sen-03 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja una señal y sus muestras con escala. Intenta construir otra señal que produzca las mismas lecturas. Declara qué restricción permitiría distinguirlas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEN-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué hace el promedio de dos muestras consecutivas con una señal alternante +1,−1?
@@ -54,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-sen-03 --canti
 **Meta** · explica con un ejemplo «Fourier series and transform» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Muestreo
-> Frecuencias distintas pueden producir muestras idénticas.
+> {'id': 'onda', 'nombre': 'Onda', 'alias': ['frecuencia', 'señal', 'ondas'], 'base': ['funcion', 'medida'], 'ayuda': [], 'debajo': ['funcion', 'medida'], 'problema': '¿Cómo describir una perturbación que cambia en espacio y tiempo?', 'mecanismo': 'Para una onda periódica viajera, un periodo desplaza el patrón una longitud de onda.', 'prueba': 'Si avanza a 10 m/s con frecuencia 2 Hz, ¿qué longitud tiene?', 'contraste': '5 m porque tarda medio segundo por ciclo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Onda'}
 >
 > Un coseno de 9 Hz muestreado a 10 Hz coincide en las muestras con uno de 1 Hz de fase cero.
 >

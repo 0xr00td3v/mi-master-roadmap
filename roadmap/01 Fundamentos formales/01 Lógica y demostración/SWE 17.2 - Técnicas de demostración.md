@@ -40,6 +40,18 @@ titulo_original: Proof Techniques
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo decidir si un argumento se sostiene aunque cambien las cosas de las que habla? [[velleman-prove|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo justificar una conclusión para todos los casos?
+
+Demuestra que la suma de dos impares es par desde la definición de impar. Señala por qué revisar los cien primeros pares de ejemplos no sustituye el argumento.
+
+**Si te atascas** · [[Atlas por capas#Demostración|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-2 --niveles 1`.
+
+**Para estudiar un tema concreto** · Escribe la proposición con sus cuantificadores, formula su negación y marca la regla de cada paso. Busca una interpretación que invalide una premisa omitida. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Demuestra que la suma de dos impares es par sin probar casos individuales.
@@ -54,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-2 --cantida
 **Meta** · explica con un ejemplo «Direct Proof» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Implicación
-> Para refutar una implicación basta un antecedente verdadero y un consecuente falso.
+> {'id': 'prueba', 'nombre': 'Demostración', 'alias': ['prueba matemática', 'teorema'], 'base': ['imp', 'axioma'], 'ayuda': ['conjunto', 'contraejemplo'], 'debajo': ['imp', 'axioma'], 'problema': '¿Cómo justificar una conclusión para todos los casos?', 'mecanismo': 'Separa definiciones, axiomas y pasos permitidos. Una deducción preserva verdad bajo sus hipótesis.', 'prueba': '¿Bastan cien ejemplos para todo natural?', 'contraste': 'Faltan los demás casos o un argumento que los cubra.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n'}
 >
 > Si n es múltiplo de 4, es par. El 6 refuta la recíproca.
 >

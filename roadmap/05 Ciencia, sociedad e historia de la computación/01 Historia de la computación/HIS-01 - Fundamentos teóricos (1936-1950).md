@@ -50,6 +50,18 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Qué distingue proponer una idea, construirla, difundirla y convertirla en una práctica común? [[chm-timeline|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo ejecutar una regla sin decisiones implícitas?
+
+Separa la pregunta de si existe un procedimiento de la de cuánto tarda. Reconstruye un paso de una máquina abstracta.
+
+**Si te atascas** · [[Atlas por capas#Algoritmo|Algoritmo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HIS-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 ¿Qué distingue la máquina abstracta de Turing de 1936 de un computador electrónico concreto?
@@ -64,7 +76,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-his-01 --canti
 **Meta** · explica con un ejemplo «Computability and the universal machine» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Fuente primaria
-> Un documento contemporáneo permite distinguir objetivos originales de interpretaciones posteriores.
+> {'id': 'algoritmo', 'nombre': 'Algoritmo', 'alias': ['algoritmos', 'procedimiento'], 'base': ['estado', 'logica'], 'ayuda': ['prueba'], 'debajo': ['estado', 'logica'], 'problema': '¿Cómo ejecutar una regla sin decisiones implícitas?', 'mecanismo': 'Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.', 'prueba': '¿Por qué restar dos hasta llegar exactamente a cero puede fallar?', 'contraste': 'Desde un entero positivo impar nunca se alcanza cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo'}
 >
 > El artículo de UNIX de 1974 describe decisiones de su época. No documenta por sí solo el Linux actual.
 >

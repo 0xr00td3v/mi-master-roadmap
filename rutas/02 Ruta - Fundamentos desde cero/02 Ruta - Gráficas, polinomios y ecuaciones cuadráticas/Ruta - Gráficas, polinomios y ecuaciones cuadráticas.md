@@ -2,7 +2,7 @@
 id: ruta-algebra-2
 tipo: ruta
 titulo: Gráficas, polinomios y ecuaciones cuadráticas
-orden: 3
+orden: 2
 procedencia: fuente
 cobertura: profunda
 pasos:
@@ -23,7 +23,7 @@ estado: sin-empezar
 > **Procedencia del orden:** `fuente` — Orden de capítulos de OpenStax Elementary Algebra 2e
 > **Cobertura:** `profunda`
 
-**Para quién:** Tras los primeros programas; puedes programar en paralelo.
+**Para quién:** Después de trabajar con números y ecuaciones sencillas.
 
 **Al terminar podrás:** Representar rectas y sistemas lineales, manipular polinomios y expresiones racionales y resolver ecuaciones cuadráticas.
 
@@ -57,7 +57,8 @@ Versión editable: [[mapa - ruta-algebra-2.canvas]]
 
 ## Después
 
-- **Siguiente:** [[Ruta - Programar con método]]
+- **Siguiente** · [[Ruta - Funciones, exponenciales y trigonometría]]
+
 - **Vuelve a:** [[Ruta - Fundamentos desde cero]]
 %% gen:fin %%
 

@@ -4,6 +4,7 @@ import re
 from urllib.parse import quote
 from motor import roadmap
 from examen import bank
+import capas
 from arxiv import topics as research_topics, search_link
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,6 +41,8 @@ def update(unit, block):
 def main():
     nodes,_ = roadmap.scan(ROOT)
     questions = bank(nodes)
+    ideas, _ = capas.graph()
+    units_by_id = capas.activities(nodes, ideas)
     cases = {}
     for row in (ROOT/"campus/casos.tsv").read_text(encoding="utf8").splitlines():
         key,*data = row.split("|")
@@ -70,11 +73,25 @@ def main():
             title = unit["titulo"]
             translation = f" · {original}" if original and original != title else ""
             prompt, answer = questions[unit["id"]]
+            probe = units_by_id[unit["id"]]
+            idea = ideas[probe["idea"]]
             block = f"""## Taller de la unidad
 
 [[Seminarios por área]] · {links}
 
 **Entrada** · {requires}
+
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · {probe["raiz"]} [[{probe["lectura"]}|Lectura de contexto]]
+
+**Idea de base** · {idea["problema"]}
+
+{probe["actividad"]}
+
+**Si te atascas** · {capas.ref(idea)} · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad {unit["id"]} --niveles 1`.
+
+**Para estudiar un tema concreto** · {probe["metodo"]} Por ejemplo, abre el primer tema con `python3 estudio.py explicar "{unit["codigo"]}.{topics[0]["id"]}"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
 ### Prueba sin apuntes
 
@@ -108,6 +125,7 @@ Practica en la terminal con `python3 estudio.py examen --tema {unit["id"]} --can
 
 **Investiga después de practicar** · {research_link}"""
             update(unit,block)
+    capas.generate(ideas, units_by_id)
     (ROOT/"campus/Seminarios por área.md").write_text("\n".join(index)+"\n", encoding="utf8")
 
 

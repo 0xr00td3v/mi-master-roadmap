@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · [[Cálculo y análisis]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo hacer que las desviaciones de una meta produzcan una corrección en vez de una oscilación creciente? [[openstax-uphys1|Lectura de contexto]]
+
+**Idea de base** · ¿Cuándo una entrada determina una salida?
+
+Resta la referencia a ambos lados de la actualización. Localiza el factor de error y dibuja la frontera entre convergencia y oscilación persistente.
+
+**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ctl-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Dibuja referencia, salida, sensor y realimentación. Predice la respuesta ante un escalón. Introduce un retardo y explica cómo cambia tu argumento de estabilidad. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CTL-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Con referencia 10, estado 0 y k=1,5, ¿cuáles son los dos siguientes estados?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-ctl-01 --canti
 **Meta** · explica con un ejemplo «Referencia y error» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Estado
-> Corregir todo el error en un paso exige conocer el modelo.
+> {'id': 'funcion', 'nombre': 'Función', 'alias': ['funciones', 'function'], 'base': ['relacion'], 'ayuda': [], 'debajo': ['relacion'], 'problema': '¿Cuándo una entrada determina una salida?', 'mecanismo': 'Exige una salida para cada entrada del dominio y que sea única.', 'prueba': '¿Puede haber dos entradas con la misma salida?', 'contraste': 'Sí. La inyectividad es una exigencia adicional.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n'}
 >
 > Con k=2 el error alterna de signo sin perder magnitud.
 >

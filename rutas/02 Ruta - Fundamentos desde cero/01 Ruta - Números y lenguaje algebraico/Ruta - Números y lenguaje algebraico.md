@@ -52,7 +52,8 @@ Versión editable: [[mapa - ruta-numeros-y-algebra-1.canvas]]
 
 ## Después
 
-- **Siguiente:** [[Ruta - Primeros programas]]
+- **Siguiente** · [[Ruta - Gráficas, polinomios y ecuaciones cuadráticas]]
+
 - **Vuelve a:** [[Ruta - Fundamentos desde cero]]
 %% gen:fin %%
 

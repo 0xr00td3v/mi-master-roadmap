@@ -5,7 +5,7 @@ tipo: informe
 # Recorridos simulados
 
 %% gen:inicio %%
-*Sección generada por `sistema/motor/recorridos.py` el 2026-12-18 00:37. Recorre las rutas reales del vault con cada perfil y comprueba condiciones concretas (ver el encabezado del script). Prueba la coherencia de las rutas con su uso previsto; la lectura humana de las notas está en [[Limitaciones y mejoras]] (punto 16). Granularidad gruesa: un paso de un área la da por cubierta.*
+*Sección generada por `sistema/motor/recorridos.py` el 2026-12-18 19:32. Recorre las rutas reales del vault con cada perfil y comprueba condiciones concretas (ver el encabezado del script). Prueba la coherencia de las rutas con su uso previsto; la lectura humana de las notas está en [[Limitaciones y mejoras]] (punto 16). Granularidad gruesa: un paso de un área la da por cubierta.*
 
 **Resultado:** SIN ERRORES · rutas=34 · máximo de pasos por nivel=9
 
@@ -23,11 +23,11 @@ Recorrido:
 - Empezar aquí (0 pasos)
 - Fundamentos desde cero (6 pasos)
   - Números y lenguaje algebraico (2 pasos)
-  - Primeros programas (2 pasos)
   - Gráficas, polinomios y ecuaciones cuadráticas (3 pasos)
-  - Programar con método (3 pasos)
   - Funciones, exponenciales y trigonometría (5 pasos)
   - Razonar y demostrar (2 pasos)
+  - Primeros programas (2 pasos)
+  - Programar con método (3 pasos)
 - Ciencias de la computación (8 pasos)
   - Matemáticas para la computación (4 pasos)
   - Algoritmos y estructuras de datos (3 pasos)

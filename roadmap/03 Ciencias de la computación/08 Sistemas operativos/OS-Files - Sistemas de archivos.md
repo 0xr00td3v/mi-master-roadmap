@@ -65,6 +65,18 @@ titulo_original: File Systems API and Implementation
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cómo permitir a varios programas usar la misma máquina sin que cada uno deba administrar los dispositivos de los demás? [[ritchie-thompson-1974|Lectura de contexto]]
+
+**Idea de base** · ¿Cómo conservar una secuencia de datos identificable?
+
+Dibuja el nombre, el objeto abierto y los bloques. ¿Qué cambia si se renombra un archivo abierto en Unix?
+
+**Si te atascas** · [[Atlas por capas#Archivo|Archivo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-files --niveles 1`.
+
+**Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Files.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 En Unix se borra el último nombre de un archivo abierto. ¿Qué ocurre con el descriptor existente?
@@ -79,7 +91,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-os-files --cant
 **Meta** · explica con un ejemplo «Concept of a file including data, metadata, operations, and access-mode» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> La tabla de páginas cambia la base física conservando el desplazamiento.
+> {'id': 'archivo', 'nombre': 'Archivo', 'alias': ['sistema de archivos', 'disco'], 'base': ['byte'], 'ayuda': ['fd'], 'debajo': ['sys', 'almacenamiento'], 'problema': '¿Cómo conservar una secuencia de datos identificable?', 'mecanismo': 'Un sistema de archivos asocia nombres con objetos y organiza bloques. Una lectura puede satisfacerse en memoria.', 'prueba': '¿Cada lectura del programa es una lectura del disco?', 'contraste': 'La caché del sistema puede contener ya los bytes pedidos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Archivo'}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

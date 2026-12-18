@@ -21,6 +21,24 @@ Ejecuta desde la raíz de la bóveda. La opción -B evita crear archivos de cach
 
 Los resultados y las altas de fuentes también regeneran los paneles. No guardes trabajo propio en los cuatro archivos generados. La comprobación externa hace peticiones HEAD y puede exponer las direcciones a los servidores de destino. Evita URL privadas. Un 403 o 405 requiere revisión manual. Un 200 no garantiza calidad.
 
+## Capas y puntos de retorno
+
+| Tras python3 estudio.py | Efecto |
+|---|---|
+| listo F1 "folio y conclusión" | Registra la defensa de un fundamento |
+| detectar "Una función tiene límite" | Sugiere términos y enlaces |
+| requisitos derivada --niveles 2 | Muestra bases y ayudas |
+| profundidad OS-Memory --niveles 2 | Desciende por mecanismos de una unidad |
+| explicar límite | Lanza la defensa. Añade --contraste después de intentarlo |
+| bloqueo "Modelo" --punto "folio 4" | Guarda un punto al que volver |
+| gap "Control experimental" --prioridad alta | Guarda una duda para la semana |
+| retomar | Recupera la última parada. Con --cerrar "evidencia" vuelve a la anterior |
+| deudas --todas | Lista dudas abiertas y resueltas |
+| resolver 1 "evidencia" | Cierra la duda de ese número |
+| proyecto-desde-cero derivada --destino ../pendiente | Crea un README de investigación fuera de la bóveda |
+
+Consulta [[Estudiar por capas]] para mantener las tres tablas de aula/capas. Ejecuta `python3 -B sistema/talleres.py` para reconstruir el atlas, el explorador HTML y las actividades. Regenera el glosario con `python3 -B estudio.py hoy --privado`.
+
 ## Comandos del campus
 
 | Tras python3 estudio.py | Resultado |

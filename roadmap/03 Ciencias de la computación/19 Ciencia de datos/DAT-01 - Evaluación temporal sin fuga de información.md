@@ -49,6 +49,18 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 **Entrada** · [[Probabilidad y estadística]]
 
+### Antes de usar la herramienta o la fórmula
+
+**Pregunta del área** · ¿Cuándo cabe trasladar un patrón de registros pasados a observaciones futuras? [[bishop-prml|Lectura de contexto]]
+
+**Idea de base** · ¿A quién representan las mediciones?
+
+Dibuja la frontera temporal exacta de un pronóstico. ¿Qué atributos existen en el archivo final pero aún no en ese instante?
+
+**Si te atascas** · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-dat-01 --niveles 1`.
+
+**Para estudiar un tema concreto** · Identifica la unidad observada y reconstruye cómo llegó a la tabla. Compara una medida agregada con su desglose. Busca una variable que cambie la interpretación. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DAT-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
+
 ### Prueba sin apuntes
 
 Si las observaciones son 4, 7, 7 y 10, ¿qué error absoluto medio logra predecir siempre el dato anterior?
@@ -63,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-dat-01 --canti
 **Meta** · explica con un ejemplo «Instante de predicción» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Generalización
-> Un buen marcador exige respetar el orden temporal.
+> {'id': 'datos', 'nombre': 'Muestra estadística', 'alias': ['estadística', 'datos', 'muestra'], 'base': ['conjunto', 'modelo'], 'ayuda': ['prob'], 'debajo': ['conjunto', 'evidencia'], 'problema': '¿A quién representan las mediciones?', 'mecanismo': 'Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.', 'prueba': '¿Más respuestas voluntarias eliminan el sesgo de selección?', 'contraste': 'Pueden reducir variación sin corregir quién participa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Muestra%20estad%C3%ADstica'}
 >
 > Una media centrada en el día de predicción puede incorporar el valor de mañana.
 >
