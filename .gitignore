@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 aula/avance.json
 aula/privado/
+web/node_modules/
+web/dist/
+web/.build-*/

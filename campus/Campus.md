@@ -1,5 +1,7 @@
 # Campus
 
+**[[13 · Atlas web|Leer, escribir y explorar en la web]]** · Desde la raíz ejecuta `python3 estudio.py web`.
+
 [[Inicio]] · [[Hoy]] · [[00 · Guía completa]] · [[Seminarios por área]] · [[Cuaderno.pdf|Imprimir cuaderno A4]]
 
 ## Haz una sola cosa hoy

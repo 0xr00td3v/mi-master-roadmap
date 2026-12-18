@@ -24,3 +24,11 @@ jobs:
           command -v make
       - name: Verificar el aula, las prácticas y los mapas
         run: python3 -B sistema/comprobar.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci --prefix web --ignore-scripts --no-audit --no-fund
+      - name: Verificar el Atlas web sin publicar
+        run: python3 -B estudio.py web validar

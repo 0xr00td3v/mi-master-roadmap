@@ -1,0 +1,951 @@
+# Una ruta pública revisada por línea, relativa a la raíz. Consulta la guía de la web.
+Inicio.md
+Manual de estudio.md
+aula/Antes de programar.md
+aula/Atlas original.md
+aula/Glosario.md
+aula/Itinerario.md
+aula/bases/F1 · Objeto e identidad.md
+aula/bases/F2 · Evidencia y modelos.md
+aula/bases/F3 · Lógica y condiciones.md
+aula/bases/F4 · Número y representación.md
+aula/bases/F5 · Conjuntos y relaciones.md
+aula/bases/F6 · Funciones y cambio.md
+aula/bases/F7 · Algoritmo y demostración.md
+aula/conceptos/Def · Acarreo.md
+aula/conceptos/Def · Accesibilidad.md
+aula/conceptos/Def · Acoplamiento.md
+aula/conceptos/Def · Acumulador.md
+aula/conceptos/Def · Alias.md
+aula/conceptos/Def · Alineación.md
+aula/conceptos/Def · Archivo objeto.md
+aula/conceptos/Def · Arena.md
+aula/conceptos/Def · Array.md
+aula/conceptos/Def · Autómata finito.md
+aula/conceptos/Def · Bit.md
+aula/conceptos/Def · Bucle.md
+aula/conceptos/Def · Byte.md
+aula/conceptos/Def · Búfer.md
+aula/conceptos/Def · Búsqueda binaria.md
+aula/conceptos/Def · Caché.md
+aula/conceptos/Def · Cadena de C.md
+aula/conceptos/Def · Camino crítico.md
+aula/conceptos/Def · Cancelación.md
+aula/conceptos/Def · Carrera de datos.md
+aula/conceptos/Def · Cobertura.md
+aula/conceptos/Def · Commit.md
+aula/conceptos/Def · Compilador.md
+aula/conceptos/Def · Comportamiento indefinido.md
+aula/conceptos/Def · Conservación de energía.md
+aula/conceptos/Def · Contador de programa.md
+aula/conceptos/Def · Conteo.md
+aula/conceptos/Def · Contrato.md
+aula/conceptos/Def · Control experimental.md
+aula/conceptos/Def · Coordenadas homogéneas.md
+aula/conceptos/Def · Cortocircuito.md
+aula/conceptos/Def · Coste de oportunidad.md
+aula/conceptos/Def · Criterio de aceptación.md
+aula/conceptos/Def · Derivada.md
+aula/conceptos/Def · Desplazamiento.md
+aula/conceptos/Def · Dirección virtual.md
+aula/conceptos/Def · ELF.md
+aula/conceptos/Def · Endianness.md
+aula/conceptos/Def · Energía.md
+aula/conceptos/Def · Enlazador.md
+aula/conceptos/Def · Error cuadrático medio.md
+aula/conceptos/Def · Estado.md
+aula/conceptos/Def · Exclusión mutua.md
+aula/conceptos/Def · Fallo de página.md
+aula/conceptos/Def · Fuente primaria.md
+aula/conceptos/Def · Generalización.md
+aula/conceptos/Def · Gradiente.md
+aula/conceptos/Def · HDL.md
+aula/conceptos/Def · Hexadecimal.md
+aula/conceptos/Def · Hilo.md
+aula/conceptos/Def · Hiperparámetro.md
+aula/conceptos/Def · Implicación.md
+aula/conceptos/Def · Intervalo semiabierto.md
+aula/conceptos/Def · Intérprete de órdenes.md
+aula/conceptos/Def · Invariante.md
+aula/conceptos/Def · Latencia.md
+aula/conceptos/Def · Ley de Amdahl.md
+aula/conceptos/Def · Ley de Ohm.md
+aula/conceptos/Def · Llamada al sistema.md
+aula/conceptos/Def · Localidad espacial.md
+aula/conceptos/Def · Marco físico.md
+aula/conceptos/Def · Minimización de datos.md
+aula/conceptos/Def · Muestreo.md
+aula/conceptos/Def · Mutex.md
+aula/conceptos/Def · Método de Euler.md
+aula/conceptos/Def · Mínimo privilegio.md
+aula/conceptos/Def · Módulo.md
+aula/conceptos/Def · Núcleo.md
+aula/conceptos/Def · Operando.md
+aula/conceptos/Def · Oscilador.md
+aula/conceptos/Def · Paginación.md
+aula/conceptos/Def · Parche.md
+aula/conceptos/Def · Plazo de ejecución.md
+aula/conceptos/Def · Presupuesto de cuadro.md
+aula/conceptos/Def · Probabilidad condicional.md
+aula/conceptos/Def · Proceso.md
+aula/conceptos/Def · Proporciones.md
+aula/conceptos/Def · Puntero.md
+aula/conceptos/Def · Página.md
+aula/conceptos/Def · Recuperación activa.md
+aula/conceptos/Def · Registro.md
+aula/conceptos/Def · Regresión lineal.md
+aula/conceptos/Def · Reproducibilidad.md
+aula/conceptos/Def · Restricción de diseño.md
+aula/conceptos/Def · Revisión por pares.md
+aula/conceptos/Def · Stub.md
+aula/conceptos/Def · Subsistema.md
+aula/conceptos/Def · Sumador completo.md
+aula/conceptos/Def · Símbolo.md
+aula/conceptos/Def · Trampa.md
+aula/conceptos/Def · Transformación lineal.md
+aula/conceptos/Def · Transparencia referencial.md
+aula/conceptos/Def · Trazabilidad.md
+aula/conceptos/Def · Validación de entradas.md
+aula/conceptos/Def · exec.md
+aula/conceptos/Def · fork.md
+aula/conceptos/Def · waitpid.md
+aula/conceptos/Def · Álgebra de Boole.md
+aula/conceptos/Def · Árbol sintáctico.md
+aula/conceptos/Def · Índice.md
+aula/fuentes/Selección.md
+aula/fuentes/Universidades.md
+aula/lecturas/Del archivo al proceso.md
+aula/lecturas/Del puntero a la memoria física.md
+aula/lecturas/El tamaño de un paso.md
+aula/retos/01 · Terminal y primer programa.md
+aula/retos/02 · C y contratos.md
+aula/retos/03 · Bytes y representación.md
+aula/retos/04 · Punteros y reserva.md
+aula/retos/05 · Objetos y ELF.md
+aula/retos/06 · Procesador de juguete.md
+aula/retos/07 · Lógica digital.md
+aula/retos/08 · Procesos y shell.md
+aula/retos/09 · Páginas y traducción.md
+aula/retos/10 · Concurrencia y tareas.md
+aula/retos/11 · Laboratorio xv6.md
+aula/retos/12 · Primera contribución a Linux.md
+aula/retos/13 · Prueba matemática.md
+aula/retos/14 · Física y simulación.md
+aula/retos/15 · Aprendizaje automático.md
+aula/Índice por área.md
+biblioteca/adesope-2017.md
+biblioteca/aima4.md
+biblioteca/anderson-se3.md
+biblioteca/axler-ladr.md
+biblioteca/backus-1978.md
+biblioteca/bangert-drowns-2004.md
+biblioteca/barnett-ceci-2002.md
+biblioteca/bastani-2025.md
+biblioteca/bishop-prml.md
+biblioteca/bisra-2018.md
+biblioteca/blitzstein-prob.md
+biblioteca/bloom-1984.md
+biblioteca/boneh-shoup.md
+biblioteca/brooks-1987.md
+biblioteca/brooks-mmm.md
+biblioteca/buchheim-2002.md
+biblioteca/ce2016.md
+biblioteca/cepeda-2006.md
+biblioteca/cerf-kahn-1974.md
+biblioteca/chi-1989.md
+biblioteca/chi-wylie-2014.md
+biblioteca/chm-timeline.md
+biblioteca/clrs4.md
+biblioteca/codd-1970.md
+biblioteca/concrete-math.md
+biblioteca/cook-1971.md
+biblioteca/cooper-eac3.md
+biblioteca/crafting-interpreters.md
+biblioteca/cs2023.md
+biblioteca/csapp3.md
+biblioteca/csec2017.md
+biblioteca/d2l.md
+biblioteca/darvishi-2024.md
+biblioteca/ddia.md
+biblioteca/dean-ghemawat-2008.md
+biblioteca/diffie-hellman-1976.md
+biblioteca/dijkstra-1968.md
+biblioteca/dspguide.md
+biblioteca/dunlosky-2013.md
+biblioteca/dym-2005.md
+biblioteca/erickson-algorithms.md
+biblioteca/ericsson-1993.md
+biblioteca/ewd-archive.md
+biblioteca/fan-2024.md
+biblioteca/feynman-lectures.md
+biblioteca/fiorella-mayer-2016.md
+biblioteca/fiorella-zhang-2018.md
+biblioteca/fips203.md
+biblioteca/frascati2015.md
+biblioteca/freeman-2014.md
+biblioteca/goldberg-float.md
+biblioteca/goodfellow-dl.md
+biblioteca/hamming-1950.md
+biblioteca/hamming-1986.md
+biblioteca/harris-ddca-riscv.md
+biblioteca/higham-accuracy.md
+biblioteca/hoare-1969.md
+biblioteca/horowitz-hill.md
+biblioteca/htdp.md
+biblioteca/jsoncanvas.md
+biblioteca/kalyuga-2003.md
+biblioteca/kazemitabaar-2023.md
+biblioteca/kazemitabaar-2024.md
+biblioteca/keshav-2007.md
+biblioteca/kestin-2025.md
+biblioteca/kirschner-2006.md
+biblioteca/knuth-1984.md
+biblioteca/kosmyna-2025.md
+biblioteca/kurose-ross8.md
+biblioteca/lamport-1978.md
+biblioteca/lamport-1998.md
+biblioteca/landauer-1961.md
+biblioteca/lee-2025.md
+biblioteca/lehman-mcs.md
+biblioteca/lehmann-2024.md
+biblioteca/luhmann-archiv.md
+biblioteca/macnamara-2014.md
+biblioteca/mccarthy-1960.md
+biblioteca/mccauley-2008.md
+biblioteca/mdn.md
+biblioteca/missing-semester.md
+biblioteca/nand2tetris.md
+biblioteca/norman-doet.md
+biblioteca/openstax-calc1.md
+biblioteca/openstax-calc2.md
+biblioteca/openstax-calc3.md
+biblioteca/openstax-elemalgebra2e.md
+biblioteca/openstax-intalgebra2e.md
+biblioteca/openstax-introstats2e.md
+biblioteca/openstax-prealgebra2e.md
+biblioteca/openstax-precalc2e.md
+biblioteca/openstax-uphys1.md
+biblioteca/openstax-uphys2.md
+biblioteca/openstax-uphys3.md
+biblioteca/ossu-cs.md
+biblioteca/ostep.md
+biblioteca/ousterhout-posd.md
+biblioteca/parnas-1972.md
+biblioteca/patterson-hennessy-riscv.md
+biblioteca/peterson-davie.md
+biblioteca/pierce-tapl.md
+biblioteca/polya-htsi.md
+biblioteca/prather-2024.md
+biblioteca/pro-git.md
+biblioteca/purchase-1997.md
+biblioteca/raft-2014.md
+biblioteca/real-time-rendering4.md
+biblioteca/reingold-tilford-1981.md
+biblioteca/rfc8446.md
+biblioteca/rfc9000.md
+biblioteca/rfc9293.md
+biblioteca/risko-gilbert-2016.md
+biblioteca/ritchie-thompson-1974.md
+biblioteca/roadmap-sh.md
+biblioteca/roediger-karpicke-2006.md
+biblioteca/rohrer-taylor-2007.md
+biblioteca/rsa-1978.md
+biblioteca/saltzer-1984.md
+biblioteca/shannon-1938.md
+biblioteca/shannon-1948.md
+biblioteca/shannon-1949.md
+biblioteca/shen-tamkin-2026.md
+biblioteca/sicp.md
+biblioteca/silberschatz-db7.md
+biblioteca/sinha-kapur-2021.md
+biblioteca/sipser3.md
+biblioteca/skos.md
+biblioteca/software-foundations.md
+biblioteca/sorva-2013.md
+biblioteca/sp800-207.md
+biblioteca/sre-book.md
+biblioteca/sugiyama-1981.md
+biblioteca/swe-at-google.md
+biblioteca/swebok4.md
+biblioteca/sweller-1988.md
+biblioteca/thinkpython3.md
+biblioteca/thompson-1984.md
+biblioteca/turing-1936.md
+biblioteca/turing-1950.md
+biblioteca/tycs.md
+biblioteca/van-steen-ds.md
+biblioteca/vanlehn-2011.md
+biblioteca/vaswani-2017.md
+biblioteca/velleman-prove.md
+biblioteca/von-neumann-1945.md
+biblioteca/wcag22.md
+biblioteca/white-embedded.md
+biblioteca/zimmerman-2002.md
+biblioteca/zimmerman-2007.md
+campus/Acceso a fuentes.md
+campus/Biblioteca híbrida.md
+campus/Campus.md
+campus/Estudiar por capas.md
+campus/Evaluación y calendario.md
+campus/Práctica por unidad.md
+campus/Seminarios por área.md
+campus/cursos/Platzi y cursos universitarios.md
+campus/ingenieria/Laboratorios de sistemas.md
+campus/ingenieria/Proyectos externos y Git.md
+campus/investigacion/Del PDF a la ecuación.md
+campus/investigacion/Observatorio arXiv.md
+campus/investigacion/Réplica y publicación.md
+campus/investigacion/Tutor y NotebookLM.md
+campus/laboratorios/Construir sin atajos.md
+campus/laboratorios/Cómo contrastar un modelo.md
+campus/laboratorios/Del conteo al límite.md
+campus/laboratorios/Del préstamo al disco.md
+campus/papel/Archivo físico y pared.md
+campus/papel/Articulos.pdf
+campus/papel/Capas.pdf
+campus/papel/Contrastes.pdf
+campus/papel/Cuaderno.pdf
+campus/papel/Preguntas.pdf
+guia/00 · Guía completa.md
+guia/01 · Primer día.md
+guia/02 · Dónde está cada cosa.md
+guia/03 · Rutina y semana.md
+guia/04 · Laboratorio de compilación.md
+guia/05 · Progreso y repasos.md
+guia/06 · Cuaderno, hojas y Post-it.md
+guia/07 · Consultar y ampliar la wiki.md
+guia/08 · Libros, PDF y fuentes propias.md
+guia/09 · Aprender con IA sin delegar.md
+guia/10 · De una pregunta a una publicación.md
+guia/11 · Comandos, mantenimiento y Git.md
+guia/12 · Qué funciona y qué falta.md
+mapas/Mapa maestro completo.svg
+mapas/Mapa maestro.md
+mapas/Mapa maestro.svg
+mapas/Prerrequisitos.canvas
+mapas/Prerrequisitos.svg
+mapas/Rutas.svg
+metodo/Actualidad.md
+metodo/Guía de uso.md
+metodo/Metodología de aprendizaje con IA.md
+metodo/Prácticas de científicos e ingenieros.md
+plantillas/Concepto propio.md
+plantillas/Curso y certificado.md
+plantillas/Decisión.md
+plantillas/Diagrama propio.md
+plantillas/Dossier de publicación.md
+plantillas/Entrada de enciclopedia.md
+plantillas/Error.md
+plantillas/Evidencia de aprendizaje.md
+plantillas/Experimento.md
+plantillas/Fuente rápida.md
+plantillas/Nota de lectura.md
+plantillas/Noticia o avance.md
+plantillas/Pregunta de investigación.md
+plantillas/Proyecto.md
+plantillas/Registro de un bloqueo.md
+plantillas/Sesión de estudio.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-01 - Números y operaciones.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-02 - Lenguaje algebraico y ecuaciones lineales.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-03 - Gráficas y sistemas de ecuaciones lineales.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-04 - Polinomios, factorización y expresiones racionales.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-05 - Raíces y ecuaciones cuadráticas.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-06 - Funciones.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-07 - Funciones exponenciales y logarítmicas.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-08 - Trigonometría.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-09 - Geometría y geometría analítica.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-10 - Sucesiones, conteo y probabilidad elemental.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/Matemáticas elementales.md
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/mapa - matematicas-elementales.canvas
+roadmap/01 Fundamentos formales/00 Matemáticas elementales/mapa - matematicas-elementales.svg
+roadmap/01 Fundamentos formales/01 Lógica y demostración/Lógica y demostración.md
+roadmap/01 Fundamentos formales/01 Lógica y demostración/SWE 17.1 - Lógica básica.md
+roadmap/01 Fundamentos formales/01 Lógica y demostración/SWE 17.2 - Técnicas de demostración.md
+roadmap/01 Fundamentos formales/01 Lógica y demostración/mapa - logica-y-demostracion.canvas
+roadmap/01 Fundamentos formales/01 Lógica y demostración/mapa - logica-y-demostracion.svg
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/MSF-Discrete - Matemáticas discretas (CS2023).md
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/Matemáticas discretas.md
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/SWE 17.11 - Estructuras algebraicas.md
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/SWE 17.3 - Conjuntos, relaciones y funciones.md
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/SWE 17.4 - Grafos y árboles.md
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/SWE 17.7 - Teoría de números.md
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/SWE 17.8 - Fundamentos de conteo.md
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/mapa - matematicas-discretas.canvas
+roadmap/01 Fundamentos formales/02 Matemáticas discretas/mapa - matematicas-discretas.svg
+roadmap/01 Fundamentos formales/03 Álgebra lineal/MSF-Linear - Álgebra lineal (CS2023).md
+roadmap/01 Fundamentos formales/03 Álgebra lineal/mapa - algebra-lineal.canvas
+roadmap/01 Fundamentos formales/03 Álgebra lineal/mapa - algebra-lineal.svg
+roadmap/01 Fundamentos formales/03 Álgebra lineal/Álgebra lineal.md
+roadmap/01 Fundamentos formales/04 Cálculo y análisis/CAL-02 - Cálculo multivariable y optimización.md
+roadmap/01 Fundamentos formales/04 Cálculo y análisis/CAL-03 - Ecuaciones diferenciales.md
+roadmap/01 Fundamentos formales/04 Cálculo y análisis/Cálculo y análisis.md
+roadmap/01 Fundamentos formales/04 Cálculo y análisis/SWE 17.12 - Cálculo para ingeniería.md
+roadmap/01 Fundamentos formales/04 Cálculo y análisis/mapa - calculo-y-analisis.canvas
+roadmap/01 Fundamentos formales/04 Cálculo y análisis/mapa - calculo-y-analisis.svg
+roadmap/01 Fundamentos formales/05 Probabilidad y estadística/MSF-Probability - Probabilidad.md
+roadmap/01 Fundamentos formales/05 Probabilidad y estadística/MSF-Statistics - Estadística.md
+roadmap/01 Fundamentos formales/05 Probabilidad y estadística/Probabilidad y estadística.md
+roadmap/01 Fundamentos formales/05 Probabilidad y estadística/SWE 17.9 - Probabilidad discreta.md
+roadmap/01 Fundamentos formales/05 Probabilidad y estadística/SWE 18.5 - Análisis estadístico en ingeniería.md
+roadmap/01 Fundamentos formales/05 Probabilidad y estadística/mapa - probabilidad-y-estadistica.canvas
+roadmap/01 Fundamentos formales/05 Probabilidad y estadística/mapa - probabilidad-y-estadistica.svg
+roadmap/01 Fundamentos formales/06 Análisis numérico/Análisis numérico.md
+roadmap/01 Fundamentos formales/06 Análisis numérico/NUM-02 - Métodos numéricos fundamentales.md
+roadmap/01 Fundamentos formales/06 Análisis numérico/SWE 17.10 - Precisión, exactitud y error numérico.md
+roadmap/01 Fundamentos formales/06 Análisis numérico/mapa - analisis-numerico.canvas
+roadmap/01 Fundamentos formales/06 Análisis numérico/mapa - analisis-numerico.svg
+roadmap/01 Fundamentos formales/Fundamentos formales.md
+roadmap/01 Fundamentos formales/mapa - fundamentos-formales.canvas
+roadmap/01 Fundamentos formales/mapa - fundamentos-formales.svg
+roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-01 - Electricidad y magnetismo.md
+roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-02 - Ondas y propagación de señales.md
+roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-03 - Física de semiconductores.md
+roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-04 - Termodinámica y límites físicos de la computación.md
+roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/Física para la computación.md
+roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/mapa - fisica-para-computacion.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/mapa - fisica-para-computacion.svg
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/CE-CAE1 - Historia y panorama de circuitos y electrónica.md
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/CE-CAE2 - Herramientas, normas y restricciones de ingeniería.md
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/CE-CAE3 - Magnitudes eléctricas y elementos básicos.md
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/Circuitos y electrónica.md
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/ELE-04 - Análisis de circuitos.md
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/ELE-05 - Dispositivos semiconductores y circuitos analógicos.md
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/mapa - circuitos-y-electronica.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/mapa - circuitos-y-electronica.svg
+roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/AR-Logic - Lógica digital y sistemas digitales.md
+roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/DIG-02 - Lógica secuencial y máquinas de estados.md
+roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/DIG-03 - Lenguajes de descripción de hardware y FPGA.md
+roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/Diseño digital.md
+roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/mapa - diseno-digital.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/mapa - diseno-digital.svg
+roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/SEN-01 - Señales y sistemas lineales.md
+roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/SEN-02 - Muestreo y cuantificación.md
+roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/SEN-03 - Análisis en frecuencia y filtrado.md
+roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/Señales y sistemas.md
+roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/mapa - senales-y-sistemas.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/mapa - senales-y-sistemas.svg
+roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/EMB-01 - Microcontroladores y periféricos.md
+roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/EMB-02 - Sistemas operativos de tiempo real.md
+roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/SPD-Embedded - Plataformas embebidas.md
+roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/SPD-Robot - Plataformas robóticas.md
+roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/Sistemas embebidos y tiempo real.md
+roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/mapa - sistemas-embebidos.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/mapa - sistemas-embebidos.svg
+roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/TEL-01 - Información media de una fuente.md
+roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/Telecomunicaciones y teoría de la información.md
+roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/mapa - telecomunicaciones-e-informacion.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/mapa - telecomunicaciones-e-informacion.svg
+roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/CTL-01 - Estabilidad de una corrección proporcional.md
+roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/Control y automatización.md
+roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/mapa - control-y-automatizacion.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/mapa - control-y-automatizacion.svg
+roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/ROB-01 - Odometría de un robot diferencial.md
+roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/Robótica.md
+roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/mapa - robotica.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/mapa - robotica.svg
+roadmap/02 Física e ingeniería electrónica para la computación/Física e ingeniería electrónica para la computación.md
+roadmap/02 Física e ingeniería electrónica para la computación/mapa - fisica-y-electronica.canvas
+roadmap/02 Física e ingeniería electrónica para la computación/mapa - fisica-y-electronica.svg
+roadmap/03 Ciencias de la computación/01 Fundamentos de programación/Fundamentos de programación.md
+roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Algorithms - Algoritmos en la programación básica.md
+roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Fundamentals - Conceptos y prácticas fundamentales de programación.md
+roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Practices - Prácticas de desarrollo de software.md
+roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-SEP - Sociedad, ética y profesión en el desarrollo.md
+roadmap/03 Ciencias de la computación/01 Fundamentos de programación/mapa - fundamentos-de-programacion.canvas
+roadmap/03 Ciencias de la computación/01 Fundamentos de programación/mapa - fundamentos-de-programacion.svg
+roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-Foundational - Estructuras de datos y algoritmos fundamentales.md
+roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-SEP - Sociedad, ética y profesión en algoritmia.md
+roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-Strategies - Estrategias algorítmicas.md
+roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/Algoritmos y estructuras de datos.md
+roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/mapa - algoritmos-y-estructuras-de-datos.canvas
+roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/mapa - algoritmos-y-estructuras-de-datos.svg
+roadmap/03 Ciencias de la computación/03 Teoría de la computación/AL-Complexity - Complejidad.md
+roadmap/03 Ciencias de la computación/03 Teoría de la computación/AL-Models - Modelos computacionales y lenguajes formales.md
+roadmap/03 Ciencias de la computación/03 Teoría de la computación/Teoría de la computación.md
+roadmap/03 Ciencias de la computación/03 Teoría de la computación/mapa - teoria-de-la-computacion.canvas
+roadmap/03 Ciencias de la computación/03 Teoría de la computación/mapa - teoria-de-la-computacion.svg
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Aspect - Programación orientada a aspectos.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Constructs - Construcciones avanzadas de programación.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Design - Principios de diseño de lenguajes.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Functional - Programación funcional.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Logic - Programación lógica.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-OOP - Programación orientada a objetos.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Parallel - Programación paralela y distribuida.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Pragmatics - Pragmática de los lenguajes.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-SEP - Sociedad, ética y profesión en lenguajes.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Scripting - Programación de scripts de shell.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Types - Sistemas de tipos.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/Paradigmas y lenguajes de programación.md
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/mapa - paradigmas-y-lenguajes.canvas
+roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/mapa - paradigmas-y-lenguajes.svg
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/Compiladores e implementación de lenguajes.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Abstraction - Abstracción y representación de programas.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Analysis - Análisis de programas y analizadores.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Code - Generación de código.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Formalism - Semántica formal.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Methodologies - Metodologías de desarrollo formal.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Semantics - Análisis semántico del compilador.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Syntax - Análisis sintáctico.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Systems - Modelo de ejecución y de memoria.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Translation - Traducción y ejecución de lenguajes.md
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/mapa - compiladores-e-implementacion.canvas
+roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/mapa - compiladores-e-implementacion.svg
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Assembly - Organización de la máquina a nivel de ensamblador.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Heterogeneity - Arquitecturas heterogéneas.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-IO - Interfaces y comunicación.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Memory - Jerarquía de memoria.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Organization - Organización funcional.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Quantum - Arquitecturas cuánticas.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Representation - Representación de datos a nivel de máquina.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-SEP - Sostenibilidad del hardware.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Security - Arquitecturas de procesador seguras.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/Arquitectura de computadores.md
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/mapa - arquitectura-de-computadores.canvas
+roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/mapa - arquitectura-de-computadores.svg
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/Fundamentos de sistemas.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Design - Diseño de sistemas.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Evaluation - Evaluación del rendimiento.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Foundations - Conceptos básicos de sistemas.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Overview - Panorama de los sistemas informáticos.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Performance - Rendimiento del sistema.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Reliability - Fiabilidad del sistema.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Resource - Gestión de recursos.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-SEP - Sociedad, ética y profesión en sistemas.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Security - Seguridad del sistema.md
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/mapa - fundamentos-de-sistemas.canvas
+roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/mapa - fundamentos-de-sistemas.svg
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Concurrency - Concurrencia.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Devices - Gestión de dispositivos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Faults - Tolerancia a fallos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Files - Sistemas de archivos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Memory - Gestión de memoria.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Principles - Principios de los sistemas operativos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Process - Modelo de procesos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Protection - Protección y seguridad.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Purpose - Papel y propósito de los sistemas operativos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-SEP - Sociedad, ética y profesión en sistemas operativos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Scheduling - Planificación.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Virtualization - Virtualización.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/Sistemas operativos.md
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/mapa - sistemas-operativos.canvas
+roadmap/03 Ciencias de la computación/08 Sistemas operativos/mapa - sistemas-operativos.svg
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Applications - Aplicaciones en red.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Emerging - Temas emergentes en redes.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Fundamentals - Fundamentos de redes.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Mobility - Movilidad.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Reliability - Soporte de fiabilidad.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Routing - Encaminamiento y reenvío.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Security - Seguridad de redes.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-SingleHop - Comunicación de un salto.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/Redes y comunicaciones.md
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/mapa - redes-y-comunicaciones.canvas
+roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/mapa - redes-y-comunicaciones.svg
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/Computación paralela y distribuida.md
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Algorithms - Algoritmos paralelos y distribuidos.md
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Communication - Comunicación.md
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Coordination - Coordinación.md
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Evaluation - Evaluación.md
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Programs - Programas paralelos y distribuidos.md
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/mapa - computacion-paralela-y-distribuida.canvas
+roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/mapa - computacion-paralela-y-distribuida.svg
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Analytics - Analítica de datos.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Core - Conceptos básicos de sistemas de bases de datos.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Data - Papel de los datos y ciclo de vida.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Distributed - Bases de datos distribuidas y nube.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Internals - Funcionamiento interno del SGBD.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Modeling - Modelado de datos.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-NoSQL - Sistemas NoSQL.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Processing - Procesamiento de consultas.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Querying - Construcción de consultas.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Relational - Bases de datos relacionales.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-SEP - Sociedad, ética y profesión en datos.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Security - Seguridad y privacidad de datos.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Unstructured - Datos semiestructurados y no estructurados.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/Gestión de datos.md
+roadmap/03 Ciencias de la computación/11 Gestión de datos/mapa - gestion-de-datos.canvas
+roadmap/03 Ciencias de la computación/11 Gestión de datos/mapa - gestion-de-datos.svg
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Agents - Agentes y sistemas cognitivos.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Introduction - Cuestiones fundamentales.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-KRR - Representación del conocimiento y razonamiento.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-LRR - Representación y razonamiento lógicos.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-ML - Aprendizaje automático.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-NLP - Procesamiento del lenguaje natural.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Planning - Planificación.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Probability - Representación y razonamiento probabilísticos.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Robotics - Robótica.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-SEP - Aplicaciones e impacto social.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Search - Búsqueda.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Vision - Percepción y visión por computador.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/Inteligencia artificial.md
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/mapa - inteligencia-artificial.canvas
+roadmap/03 Ciencias de la computación/12 Inteligencia artificial/mapa - inteligencia-artificial.svg
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Animation - Animación por computador.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Fundamentals - Conceptos fundamentales.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Image - Procesamiento de imágenes.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Immersion - Inmersión.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Interaction - Interacción.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Modeling - Modelado geométrico.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Physical - Computación tangible y física.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Rendering - Renderizado aplicado.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-SEP - Sociedad, ética y profesión en gráficos.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Shading - Sombreado y renderizado avanzado.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Simulation - Simulación.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Visualization - Visualización.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/Gráficos y técnicas interactivas.md
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/mapa - graficos-y-tecnicas-interactivas.canvas
+roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/mapa - graficos-y-tecnicas-interactivas.svg
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Accessibility - Accesibilidad y diseño inclusivo.md
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Accountability - Responsabilidad en el diseño.md
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Design - Diseño de sistemas interactivos.md
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Evaluation - Evaluación del diseño.md
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-SEP - Sociedad, ética y profesión en HCI.md
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-User - Comprender al usuario.md
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/Interacción persona-computador.md
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/mapa - interaccion-persona-computador.canvas
+roadmap/03 Ciencias de la computación/14 Interacción persona-computador/mapa - interaccion-persona-computador.svg
+roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Coding - Programación segura.md
+roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Crypto - Criptografía.md
+roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Engineering - Análisis, diseño e ingeniería de seguridad.md
+roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Forensics - Informática forense.md
+roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Foundations - Seguridad fundamental.md
+roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Governance - Gobernanza de la seguridad.md
+roadmap/03 Ciencias de la computación/15 Seguridad/SEC-SEP - Sociedad, ética y profesión en seguridad.md
+roadmap/03 Ciencias de la computación/15 Seguridad/Seguridad.md
+roadmap/03 Ciencias de la computación/15 Seguridad/mapa - seguridad.canvas
+roadmap/03 Ciencias de la computación/15 Seguridad/mapa - seguridad.svg
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/Plataformas especializadas.md
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/SPD-Common - Aspectos comunes de las plataformas.md
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/SPD-Game - Plataformas de videojuegos.md
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/SPD-Interactive - Plataformas de computación interactiva.md
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/SPD-Mobile - Plataformas móviles.md
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/SPD-Web - Plataformas web.md
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/mapa - plataformas-especializadas.canvas
+roadmap/03 Ciencias de la computación/16 Plataformas especializadas/mapa - plataformas-especializadas.svg
+roadmap/03 Ciencias de la computación/17 Computación científica/Computación científica.md
+roadmap/03 Ciencias de la computación/17 Computación científica/SCI-01 - Diferencias finitas y error de redondeo.md
+roadmap/03 Ciencias de la computación/17 Computación científica/mapa - computacion-cientifica.canvas
+roadmap/03 Ciencias de la computación/17 Computación científica/mapa - computacion-cientifica.svg
+roadmap/03 Ciencias de la computación/18 Computación cuántica/Computación cuántica.md
+roadmap/03 Ciencias de la computación/18 Computación cuántica/QUB-01 - Amplitud y medición de un cúbit.md
+roadmap/03 Ciencias de la computación/18 Computación cuántica/mapa - computacion-cuantica.canvas
+roadmap/03 Ciencias de la computación/18 Computación cuántica/mapa - computacion-cuantica.svg
+roadmap/03 Ciencias de la computación/19 Ciencia de datos/Ciencia de datos.md
+roadmap/03 Ciencias de la computación/19 Ciencia de datos/DAT-01 - Evaluación temporal sin fuga de información.md
+roadmap/03 Ciencias de la computación/19 Ciencia de datos/mapa - ciencia-de-datos.canvas
+roadmap/03 Ciencias de la computación/19 Ciencia de datos/mapa - ciencia-de-datos.svg
+roadmap/03 Ciencias de la computación/20 Bioinformática y biología computacional/BIOINF-01 - Interpretación de una matriz de datos agregados.md
+roadmap/03 Ciencias de la computación/20 Bioinformática y biología computacional/Bioinformática y biología computacional.md
+roadmap/03 Ciencias de la computación/20 Bioinformática y biología computacional/mapa - bioinformatica.canvas
+roadmap/03 Ciencias de la computación/20 Bioinformática y biología computacional/mapa - bioinformatica.svg
+roadmap/03 Ciencias de la computación/Ciencias de la computación.md
+roadmap/03 Ciencias de la computación/mapa - ciencias-de-la-computacion.canvas
+roadmap/03 Ciencias de la computación/mapa - ciencias-de-la-computacion.svg
+roadmap/04 Ingeniería de software/01 Requisitos/Requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.1 - Fundamentos de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.2 - Obtención de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.3 - Análisis de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.4 - Especificación de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.5 - Validación de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.6 - Gestión de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.7 - Consideraciones prácticas de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/SWE 1.8 - Herramientas de requisitos.md
+roadmap/04 Ingeniería de software/01 Requisitos/mapa - requisitos.canvas
+roadmap/04 Ingeniería de software/01 Requisitos/mapa - requisitos.svg
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/Arquitectura y diseño de software.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 2.1 - Fundamentos de arquitectura de software.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 2.2 - Descripción de arquitecturas.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 2.3 - Proceso de arquitectura.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 2.4 - Evaluación de arquitecturas.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 3.1 - Fundamentos de diseño de software.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 3.2 - Procesos de diseño.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 3.3 - Cualidades del diseño.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 3.4 - Registro de diseños.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 3.5 - Estrategias y métodos de diseño.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 3.6 - Análisis y evaluación de la calidad del diseño.md
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/mapa - arquitectura-y-diseno-de-software.canvas
+roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/mapa - arquitectura-y-diseno-de-software.svg
+roadmap/04 Ingeniería de software/03 Construcción de software/Construcción de software.md
+roadmap/04 Ingeniería de software/03 Construcción de software/SWE 4.1 - Fundamentos de construcción.md
+roadmap/04 Ingeniería de software/03 Construcción de software/SWE 4.2 - Gestión de la construcción.md
+roadmap/04 Ingeniería de software/03 Construcción de software/SWE 4.3 - Consideraciones prácticas de construcción.md
+roadmap/04 Ingeniería de software/03 Construcción de software/SWE 4.4 - Tecnologías de construcción.md
+roadmap/04 Ingeniería de software/03 Construcción de software/SWE 4.5 - Herramientas de construcción.md
+roadmap/04 Ingeniería de software/03 Construcción de software/mapa - construccion-de-software.canvas
+roadmap/04 Ingeniería de software/03 Construcción de software/mapa - construccion-de-software.svg
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/Pruebas y calidad.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.1 - Fundamentos de calidad del software.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.2 - Gestión de la calidad.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.3 - Aseguramiento de la calidad.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.4 - Herramientas de calidad.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.1 - Fundamentos de pruebas.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.2 - Niveles de prueba.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.3 - Técnicas de prueba.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.4 - Medidas de las pruebas.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.5 - Proceso de pruebas.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.6 - Pruebas en procesos y dominios.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.7 - Pruebas y tecnologías emergentes.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.8 - Herramientas de prueba.md
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/mapa - pruebas-y-calidad.canvas
+roadmap/04 Ingeniería de software/04 Pruebas y calidad/mapa - pruebas-y-calidad.svg
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/Operaciones, mantenimiento y configuración.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.1 - Fundamentos de operaciones.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.2 - Planificación de operaciones.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.3 - Entrega en operaciones.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.4 - Control de operaciones.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.5 - Consideraciones prácticas de operaciones.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.6 - Herramientas de operaciones.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.1 - Fundamentos de mantenimiento.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.2 - Cuestiones clave del mantenimiento.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.3 - Procesos de mantenimiento.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.4 - Técnicas de mantenimiento.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.5 - Herramientas de mantenimiento.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.1 - Gestión del proceso de configuración.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.2 - Identificación de la configuración.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.3 - Control de cambios.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.4 - Contabilidad del estado de la configuración.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.5 - Auditoría de la configuración.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.6 - Gestión de versiones y entrega.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.7 - Herramientas de gestión de la configuración.md
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/mapa - operaciones-y-mantenimiento.canvas
+roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/mapa - operaciones-y-mantenimiento.svg
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/Gestión, procesos y modelos.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 10.1 - Fundamentos de procesos.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 10.2 - Ciclos de vida.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 10.3 - Evaluación y mejora de procesos.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 11.1 - Modelado.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 11.2 - Tipos de modelos.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 11.3 - Análisis de modelos.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 11.4 - Métodos de ingeniería de software.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 9.1 - Inicio y definición del alcance.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 9.2 - Planificación del proyecto.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 9.3 - Ejecución del proyecto.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 9.4 - Revisión y evaluación.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 9.5 - Cierre.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 9.6 - Medición en ingeniería de software.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/SWE 9.7 - Herramientas de gestión.md
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/mapa - gestion-procesos-y-modelos.canvas
+roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/mapa - gestion-procesos-y-modelos.svg
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/Economía de la ingeniería de software.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.1 - Fundamentos de economía de la ingeniería.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.10 - Conceptos relacionados.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.2 - Proceso de toma de decisiones.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.3 - Decisiones con ánimo de lucro.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.4 - Decisiones sin ánimo de lucro.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.5 - Decisiones de economía presente.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.6 - Decisiones multiatributo.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.7 - Activos intangibles.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.8 - Estimación.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/SWE 15.9 - Consideraciones prácticas de economía.md
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/mapa - economia-de-la-ingenieria.canvas
+roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/mapa - economia-de-la-ingenieria.svg
+roadmap/04 Ingeniería de software/08 Seguridad del software/SWE 13.1 - Fundamentos de seguridad del software.md
+roadmap/04 Ingeniería de software/08 Seguridad del software/SWE 13.2 - Gestión y organización de la seguridad.md
+roadmap/04 Ingeniería de software/08 Seguridad del software/SWE 13.3 - Ingeniería y procesos de seguridad.md
+roadmap/04 Ingeniería de software/08 Seguridad del software/SWE 13.4 - Ingeniería de seguridad para sistemas de software.md
+roadmap/04 Ingeniería de software/08 Seguridad del software/SWE 13.5 - Herramientas de seguridad del software.md
+roadmap/04 Ingeniería de software/08 Seguridad del software/SWE 13.6 - Seguridad específica de dominio.md
+roadmap/04 Ingeniería de software/08 Seguridad del software/Seguridad del software.md
+roadmap/04 Ingeniería de software/08 Seguridad del software/mapa - seguridad-del-software.canvas
+roadmap/04 Ingeniería de software/08 Seguridad del software/mapa - seguridad-del-software.svg
+roadmap/04 Ingeniería de software/09 Práctica profesional/Práctica profesional.md
+roadmap/04 Ingeniería de software/09 Práctica profesional/SWE 14.1 - Profesionalidad.md
+roadmap/04 Ingeniería de software/09 Práctica profesional/SWE 14.2 - Dinámica de grupos y psicología.md
+roadmap/04 Ingeniería de software/09 Práctica profesional/SWE 14.3 - Habilidades de comunicación.md
+roadmap/04 Ingeniería de software/09 Práctica profesional/mapa - practica-profesional.canvas
+roadmap/04 Ingeniería de software/09 Práctica profesional/mapa - practica-profesional.svg
+roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/ISYS-01 - Presupuestos de latencia y verificación.md
+roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/Ingeniería de sistemas.md
+roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/mapa - ingenieria-de-sistemas.canvas
+roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/mapa - ingenieria-de-sistemas.svg
+roadmap/04 Ingeniería de software/Ingeniería de software.md
+roadmap/04 Ingeniería de software/mapa - ingenieria-de-software.canvas
+roadmap/04 Ingeniería de software/mapa - ingenieria-de-software.svg
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-01 - Fundamentos teóricos (1936-1950).md
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-02 - Lenguajes, sistemas operativos y la industria del software (1950-1975).md
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-03 - Microprocesadores, computación personal e Internet (1970-1995).md
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-04 - Web, móvil, nube y aprendizaje profundo (1990-2026).md
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/Historia de la computación.md
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/SEP-History - Historia de la computación (CS2023).md
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/mapa - historia-de-la-computacion.canvas
+roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/mapa - historia-de-la-computacion.svg
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Communication - Comunicación.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Context - Contexto social.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-DEIA - Diversidad, equidad, inclusión y accesibilidad.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Economies - Economías de la computación.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-IP - Propiedad intelectual.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Privacy - Privacidad y libertades civiles.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Security - Políticas de seguridad, leyes y delitos informáticos.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Sustainability - Sostenibilidad.md
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/mapa - etica-sociedad-y-derecho.canvas
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/mapa - etica-sociedad-y-derecho.svg
+roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/Ética, sociedad y derecho.md
+roadmap/05 Ciencia, sociedad e historia de la computación/Ciencia, sociedad e historia de la computación.md
+roadmap/05 Ciencia, sociedad e historia de la computación/mapa - ciencia-sociedad-y-profesion.canvas
+roadmap/05 Ciencia, sociedad e historia de la computación/mapa - ciencia-sociedad-y-profesion.svg
+roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/INV-01 - Revisión de literatura y lectura crítica.md
+roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/Método científico e investigación empírica.md
+roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.4 - Métodos empíricos y técnicas experimentales.md
+roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.7 - Medición.md
+roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.9 - Análisis de causa raíz.md
+roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/mapa - metodo-cientifico-y-empirico.canvas
+roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/mapa - metodo-cientifico-y-empirico.svg
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/La ingeniería como disciplina.md
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.1 - El proceso de ingeniería.md
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.2 - Diseño en ingeniería.md
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.3 - Abstracción y encapsulación.md
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.6 - Modelado, simulación y prototipado.md
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.8 - Normas.md
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/mapa - ingenieria-como-disciplina.canvas
+roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/mapa - ingenieria-como-disciplina.svg
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-01 - Recuperación y práctica distribuida.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-02 - Comprensión profunda.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-03 - Guía, carga cognitiva y fracaso productivo.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-04 - Metacognición y práctica deliberada.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-05 - Aprender con IA sin delegar el razonamiento.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/Aprender a aprender.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/mapa - aprender-a-aprender.canvas
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/mapa - aprender-a-aprender.svg
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/FIL-01 - Predicciones rivales y evidencia.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/Filosofía e historia de la ciencia.md
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/mapa - filosofia-de-la-ciencia.canvas
+roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/mapa - filosofia-de-la-ciencia.svg
+roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-01 - Leer artículos y documentación técnica.md
+roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-02 - Escribir para pensar y para comunicar.md
+roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-03 - Cuaderno de investigación, errores y diagramas propios.md
+roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/Lectura, escritura y registro del trabajo.md
+roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/mapa - lectura-escritura-y-registro.canvas
+roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/mapa - lectura-escritura-y-registro.svg
+roadmap/06 Investigación, ingeniería y aprendizaje/Investigación, ingeniería y aprendizaje.md
+roadmap/06 Investigación, ingeniería y aprendizaje/mapa - investigacion-y-aprendizaje.canvas
+roadmap/06 Investigación, ingeniería y aprendizaje/mapa - investigacion-y-aprendizaje.svg
+roadmap/07 Ciencias naturales y cognitivas/01 Química/QUI-01 - Energía de un fotón y espectros.md
+roadmap/07 Ciencias naturales y cognitivas/01 Química/Química.md
+roadmap/07 Ciencias naturales y cognitivas/01 Química/mapa - quimica.canvas
+roadmap/07 Ciencias naturales y cognitivas/01 Química/mapa - quimica.svg
+roadmap/07 Ciencias naturales y cognitivas/02 Biología/BIO-01 - Escala y geometría de los organismos.md
+roadmap/07 Ciencias naturales y cognitivas/02 Biología/Biología.md
+roadmap/07 Ciencias naturales y cognitivas/02 Biología/mapa - biologia.canvas
+roadmap/07 Ciencias naturales y cognitivas/02 Biología/mapa - biologia.svg
+roadmap/07 Ciencias naturales y cognitivas/03 Ciencias cognitivas/COG-01 - Recuerdo diferido y calibración de confianza.md
+roadmap/07 Ciencias naturales y cognitivas/03 Ciencias cognitivas/Ciencias cognitivas.md
+roadmap/07 Ciencias naturales y cognitivas/03 Ciencias cognitivas/mapa - ciencias-cognitivas.canvas
+roadmap/07 Ciencias naturales y cognitivas/03 Ciencias cognitivas/mapa - ciencias-cognitivas.svg
+roadmap/07 Ciencias naturales y cognitivas/Ciencias naturales y cognitivas.md
+roadmap/07 Ciencias naturales y cognitivas/mapa - ciencias-naturales-y-cognitivas.canvas
+roadmap/07 Ciencias naturales y cognitivas/mapa - ciencias-naturales-y-cognitivas.svg
+roadmap/Campos de la ciencia (FORD).md
+rutas/01 Ruta - Empezar aquí/Ruta - Empezar aquí.md
+rutas/01 Ruta - Empezar aquí/mapa - ruta-empezar.canvas
+rutas/01 Ruta - Empezar aquí/mapa - ruta-empezar.svg
+rutas/02 Ruta - Fundamentos desde cero/01 Ruta - Números y lenguaje algebraico/Ruta - Números y lenguaje algebraico.md
+rutas/02 Ruta - Fundamentos desde cero/01 Ruta - Números y lenguaje algebraico/mapa - ruta-numeros-y-algebra-1.canvas
+rutas/02 Ruta - Fundamentos desde cero/01 Ruta - Números y lenguaje algebraico/mapa - ruta-numeros-y-algebra-1.svg
+rutas/02 Ruta - Fundamentos desde cero/02 Ruta - Gráficas, polinomios y ecuaciones cuadráticas/Ruta - Gráficas, polinomios y ecuaciones cuadráticas.md
+rutas/02 Ruta - Fundamentos desde cero/02 Ruta - Gráficas, polinomios y ecuaciones cuadráticas/mapa - ruta-algebra-2.canvas
+rutas/02 Ruta - Fundamentos desde cero/02 Ruta - Gráficas, polinomios y ecuaciones cuadráticas/mapa - ruta-algebra-2.svg
+rutas/02 Ruta - Fundamentos desde cero/03 Ruta - Funciones, exponenciales y trigonometría/Ruta - Funciones, exponenciales y trigonometría.md
+rutas/02 Ruta - Fundamentos desde cero/03 Ruta - Funciones, exponenciales y trigonometría/mapa - ruta-funciones-y-trigonometria.canvas
+rutas/02 Ruta - Fundamentos desde cero/03 Ruta - Funciones, exponenciales y trigonometría/mapa - ruta-funciones-y-trigonometria.svg
+rutas/02 Ruta - Fundamentos desde cero/04 Ruta - Razonar y demostrar/Ruta - Razonar y demostrar.md
+rutas/02 Ruta - Fundamentos desde cero/04 Ruta - Razonar y demostrar/mapa - ruta-razonar-y-demostrar.canvas
+rutas/02 Ruta - Fundamentos desde cero/04 Ruta - Razonar y demostrar/mapa - ruta-razonar-y-demostrar.svg
+rutas/02 Ruta - Fundamentos desde cero/05 Ruta - Primeros programas/Ruta - Primeros programas.md
+rutas/02 Ruta - Fundamentos desde cero/05 Ruta - Primeros programas/mapa - ruta-primeros-programas.canvas
+rutas/02 Ruta - Fundamentos desde cero/05 Ruta - Primeros programas/mapa - ruta-primeros-programas.svg
+rutas/02 Ruta - Fundamentos desde cero/06 Ruta - Programar con método/Ruta - Programar con método.md
+rutas/02 Ruta - Fundamentos desde cero/06 Ruta - Programar con método/mapa - ruta-programar-con-metodo.canvas
+rutas/02 Ruta - Fundamentos desde cero/06 Ruta - Programar con método/mapa - ruta-programar-con-metodo.svg
+rutas/02 Ruta - Fundamentos desde cero/Ruta - Fundamentos desde cero.md
+rutas/02 Ruta - Fundamentos desde cero/mapa - ruta-fundamentos.canvas
+rutas/02 Ruta - Fundamentos desde cero/mapa - ruta-fundamentos.svg
+rutas/03 Ruta - Ciencias de la computación/01 Ruta - Matemáticas para la computación/Ruta - Matemáticas para la computación.md
+rutas/03 Ruta - Ciencias de la computación/01 Ruta - Matemáticas para la computación/mapa - ruta-matematicas-computacion.canvas
+rutas/03 Ruta - Ciencias de la computación/01 Ruta - Matemáticas para la computación/mapa - ruta-matematicas-computacion.svg
+rutas/03 Ruta - Ciencias de la computación/02 Ruta - Algoritmos y estructuras de datos/Ruta - Algoritmos y estructuras de datos.md
+rutas/03 Ruta - Ciencias de la computación/02 Ruta - Algoritmos y estructuras de datos/mapa - ruta-algoritmos.canvas
+rutas/03 Ruta - Ciencias de la computación/02 Ruta - Algoritmos y estructuras de datos/mapa - ruta-algoritmos.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/01 Ruta - Del programa a la máquina/Ruta - Del programa a la máquina.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/01 Ruta - Del programa a la máquina/mapa - ruta-del-programa-a-la-maquina.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/01 Ruta - Del programa a la máquina/mapa - ruta-del-programa-a-la-maquina.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/01 Ruta - Procesos y planificación/Ruta - Procesos y planificación.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/01 Ruta - Procesos y planificación/mapa - ruta-procesos.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/01 Ruta - Procesos y planificación/mapa - ruta-procesos.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/01 Ruta - Espacios de direcciones y traducción/Ruta - Espacios de direcciones y traducción.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/01 Ruta - Espacios de direcciones y traducción/mapa - ruta-espacios-de-direcciones.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/01 Ruta - Espacios de direcciones y traducción/mapa - ruta-espacios-de-direcciones.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/02 Ruta - Memoria virtual y paginación/Ruta - Memoria virtual y paginación.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/02 Ruta - Memoria virtual y paginación/mapa - ruta-memoria-virtual.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/02 Ruta - Memoria virtual y paginación/mapa - ruta-memoria-virtual.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/03 Ruta - Asignación de memoria/Ruta - Asignación de memoria.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/03 Ruta - Asignación de memoria/mapa - ruta-asignacion-de-memoria.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/03 Ruta - Asignación de memoria/mapa - ruta-asignacion-de-memoria.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/Ruta - Memoria.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/mapa - ruta-memoria.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/mapa - ruta-memoria.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/03 Ruta - Concurrencia/Ruta - Concurrencia.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/03 Ruta - Concurrencia/mapa - ruta-concurrencia.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/03 Ruta - Concurrencia/mapa - ruta-concurrencia.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/04 Ruta - Persistencia/Ruta - Persistencia.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/04 Ruta - Persistencia/mapa - ruta-persistencia.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/04 Ruta - Persistencia/mapa - ruta-persistencia.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/Ruta - Sistemas operativos en profundidad.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/mapa - ruta-sistemas-operativos.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/mapa - ruta-sistemas-operativos.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/03 Ruta - Redes/Ruta - Redes.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/03 Ruta - Redes/mapa - ruta-redes.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/03 Ruta - Redes/mapa - ruta-redes.svg
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/Ruta - Sistemas computacionales.md
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/mapa - ruta-sistemas-computacionales.canvas
+rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/mapa - ruta-sistemas-computacionales.svg
+rutas/03 Ruta - Ciencias de la computación/04 Ruta - Lenguajes e intérpretes/Ruta - Lenguajes e intérpretes.md
+rutas/03 Ruta - Ciencias de la computación/04 Ruta - Lenguajes e intérpretes/mapa - ruta-lenguajes.canvas
+rutas/03 Ruta - Ciencias de la computación/04 Ruta - Lenguajes e intérpretes/mapa - ruta-lenguajes.svg
+rutas/03 Ruta - Ciencias de la computación/05 Ruta - Teoría de la computación/Ruta - Teoría de la computación.md
+rutas/03 Ruta - Ciencias de la computación/05 Ruta - Teoría de la computación/mapa - ruta-teoria.canvas
+rutas/03 Ruta - Ciencias de la computación/05 Ruta - Teoría de la computación/mapa - ruta-teoria.svg
+rutas/03 Ruta - Ciencias de la computación/06 Ruta - Datos y bases de datos/Ruta - Datos y bases de datos.md
+rutas/03 Ruta - Ciencias de la computación/06 Ruta - Datos y bases de datos/mapa - ruta-datos.canvas
+rutas/03 Ruta - Ciencias de la computación/06 Ruta - Datos y bases de datos/mapa - ruta-datos.svg
+rutas/03 Ruta - Ciencias de la computación/07 Ruta - Ingeniería de software/Ruta - Ingeniería de software.md
+rutas/03 Ruta - Ciencias de la computación/07 Ruta - Ingeniería de software/mapa - ruta-ingenieria-software.canvas
+rutas/03 Ruta - Ciencias de la computación/07 Ruta - Ingeniería de software/mapa - ruta-ingenieria-software.svg
+rutas/03 Ruta - Ciencias de la computación/08 Ruta - Hacia la investigación/Ruta - Hacia la investigación.md
+rutas/03 Ruta - Ciencias de la computación/08 Ruta - Hacia la investigación/mapa - ruta-hacia-la-investigacion.canvas
+rutas/03 Ruta - Ciencias de la computación/08 Ruta - Hacia la investigación/mapa - ruta-hacia-la-investigacion.svg
+rutas/03 Ruta - Ciencias de la computación/Ruta - Ciencias de la computación.md
+rutas/03 Ruta - Ciencias de la computación/mapa - ruta-computacion.canvas
+rutas/03 Ruta - Ciencias de la computación/mapa - ruta-computacion.svg
+rutas/04 Ruta - Física, electrónica e ingeniería de computadores/Ruta - Física, electrónica e ingeniería de computadores.md
+rutas/04 Ruta - Física, electrónica e ingeniería de computadores/mapa - ruta-ingenieria-computadores.canvas
+rutas/04 Ruta - Física, electrónica e ingeniería de computadores/mapa - ruta-ingenieria-computadores.svg
+rutas/05 Ruta - Especializaciones/01 Ruta - Sistemas y bajo nivel/Ruta - Sistemas y bajo nivel.md
+rutas/05 Ruta - Especializaciones/01 Ruta - Sistemas y bajo nivel/mapa - ruta-esp-sistemas.canvas
+rutas/05 Ruta - Especializaciones/01 Ruta - Sistemas y bajo nivel/mapa - ruta-esp-sistemas.svg
+rutas/05 Ruta - Especializaciones/02 Ruta - Seguridad/Ruta - Seguridad.md
+rutas/05 Ruta - Especializaciones/02 Ruta - Seguridad/mapa - ruta-esp-seguridad.canvas
+rutas/05 Ruta - Especializaciones/02 Ruta - Seguridad/mapa - ruta-esp-seguridad.svg
+rutas/05 Ruta - Especializaciones/03 Ruta - Datos y aprendizaje automático/Ruta - Datos y aprendizaje automático.md
+rutas/05 Ruta - Especializaciones/03 Ruta - Datos y aprendizaje automático/mapa - ruta-esp-datos-ia.canvas
+rutas/05 Ruta - Especializaciones/03 Ruta - Datos y aprendizaje automático/mapa - ruta-esp-datos-ia.svg
+rutas/05 Ruta - Especializaciones/04 Ruta - Sistemas distribuidos/Ruta - Sistemas distribuidos.md
+rutas/05 Ruta - Especializaciones/04 Ruta - Sistemas distribuidos/mapa - ruta-esp-distribuidos.canvas
+rutas/05 Ruta - Especializaciones/04 Ruta - Sistemas distribuidos/mapa - ruta-esp-distribuidos.svg
+rutas/05 Ruta - Especializaciones/05 Ruta - Ciencias formales e investigación teórica/Ruta - Ciencias formales e investigación teórica.md
+rutas/05 Ruta - Especializaciones/05 Ruta - Ciencias formales e investigación teórica/mapa - ruta-esp-teoria.canvas
+rutas/05 Ruta - Especializaciones/05 Ruta - Ciencias formales e investigación teórica/mapa - ruta-esp-teoria.svg
+rutas/05 Ruta - Especializaciones/Ruta - Especializaciones.md
+rutas/05 Ruta - Especializaciones/mapa - ruta-especializaciones.canvas
+rutas/05 Ruta - Especializaciones/mapa - ruta-especializaciones.svg
+rutas/Rutas.md
+aula/conceptos/Def · Límite.md
+aula/conceptos/Def · Distancia.md
+aula/conceptos/Def · Número natural.md
+aula/conceptos/Def · Conjunto.md
+aula/conceptos/Def · Objeto.md
+aula/conceptos/Def · Función.md
+aula/conceptos/Def · Relación.md
+aula/conceptos/Def · Cuantificador.md
+aula/conceptos/Def · Proposición.md
+aula/conceptos/Def · Continuidad.md
+aula/conceptos/Def · Fracción.md
+guia/13 · Atlas web.md

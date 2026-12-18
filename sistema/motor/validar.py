@@ -35,7 +35,7 @@ GEN_A, GEN_B = "%% gen:inicio %%", "%% gen:fin %%"
 
 
 def public_file(path):
-    return ".obsidian" not in path.parts and not path.is_relative_to(VAULT / "aula/privado")
+    return not any(path.is_relative_to(VAULT / d) for d in (".obsidian", ".git", "web", "aula/privado"))
 
 
 def all_md():

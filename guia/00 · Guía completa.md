@@ -1,5 +1,7 @@
 # 00 · Guía completa
 
+**[[13 · Atlas web|Leer, escribir y explorar en la web]]** · Desde la raíz ejecuta `python3 estudio.py web`.
+
 **[[Campus|Campus y herramientas]]** · [[Cuaderno.pdf|Plantillas en PDF]] · [[Evaluación y calendario|Organizar mi semana]]
 
 [[Práctica por unidad|Preguntas por materia]] · [[Observatorio arXiv|Investigación con arXiv]] · [[Del PDF a la ecuación|Una fórmula en Python]]

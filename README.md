@@ -1,5 +1,11 @@
 # Mi Master Roadmap
 
+**[Atlas web · guía de lectura, apuntes y publicación](guia/13%20%C2%B7%20Atlas%20web.md)**
+
+Con Python 3.10+ y Node.js 22+ con npm, ejecuta `python3 estudio.py web` desde la raíz y abre [el lector local](http://127.0.0.1:4321/). La primera instalación descarga las dependencias. Prueba la tangente en Derivada, entra en Límite y abre el cuaderno. Para empezar desde cero busca F1.
+
+Usa `python3 estudio.py web construir` para generar un HTML autónomo en `web/dist/index.html` y `python3 estudio.py web validar` para comprobarlo. Revisa `web/publicacion.txt` antes de distribuir la plantilla. Los avances del lector se guardan en ese navegador y puedes exportarlos desde Mis apuntes. GitHub Pages se publica solo mediante el flujo manual tras integrar en main.
+
 **Empieza en papel** con [dos ejemplares de un libro](aula/bases/F1%20%C2%B7%20Objeto%20e%20identidad.md). ¿Qué cambia en tu manera de contarlos si quieres prestarlos o traducirlos? Las [siete sesiones iniciales](aula/Antes%20de%20programar.md) llevan de la identidad y la evidencia a las relaciones, las funciones y la demostración.
 
 [Estudiar por capas](campus/Estudiar%20por%20capas.md) · [Explorador interactivo](campus/Capas.html) · [Siete fichas para imprimir](campus/papel/Capas.pdf) · [Laboratorio de matemáticas](campus/laboratorios/Del%20conteo%20al%20l%C3%ADmite.md)
@@ -49,3 +55,4 @@ Si GitHub Actions está habilitado, el flujo **Validar campus** ejecuta estas co
 - [10 · De una pregunta a una publicación](guia/10%20%C2%B7%20De%20una%20pregunta%20a%20una%20publicaci%C3%B3n.md)
 - [11 · Comandos, mantenimiento y Git](guia/11%20%C2%B7%20Comandos%2C%20mantenimiento%20y%20Git.md)
 - [12 · Qué funciona y qué falta](guia/12%20%C2%B7%20Qu%C3%A9%20funciona%20y%20qu%C3%A9%20falta.md)
+- [13 · Atlas web](guia/13%20%C2%B7%20Atlas%20web.md)
