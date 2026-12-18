@@ -51,6 +51,15 @@ titulo_original: Electrical quantities and basic elements
 
 **Entrada** · [[Física para la computación]]
 
+### Prueba sin apuntes
+
+¿Qué corriente pasa por 2 kΩ con una caída de 5 V?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 5/2000 A equivale a 2,5 mA. Comprueba el prefijo kilo.
+
+Practica en la terminal con `python3 estudio.py examen --tema ce-cae3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Magnitudes eléctricas y elementos básicos](https://es.wikipedia.org/wiki/Special:Search?search=Magnitudes%20el%C3%A9ctricas%20y%20elementos%20b%C3%A1sicos) · Electrical quantities and basic elements · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Diferencia de potencial, corriente y resistencia» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -71,6 +80,8 @@ titulo_original: Electrical quantities and basic elements
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.ins-det](https://arxiv.org/list/physics.ins-det/recent) · [electronic noise measurement](https://arxiv.org/search/?query=electronic+noise+measurement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

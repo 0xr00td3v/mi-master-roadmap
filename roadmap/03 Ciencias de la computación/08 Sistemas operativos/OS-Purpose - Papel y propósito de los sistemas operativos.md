@@ -67,6 +67,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+¿Qué abstrae el sistema operativo al ofrecer un archivo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Presenta datos con nombre y operaciones de acceso sin exigir que cada aplicación gestione bloques físicos y controladores.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-purpose --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Papel y propósito de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Papel%20y%20prop%C3%B3sito%20de%20los%20sistemas%20operativos) · Role and Purpose of Operating Systems · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Operating systems mediate between general purpose hardware and application-specific software.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -87,6 +96,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

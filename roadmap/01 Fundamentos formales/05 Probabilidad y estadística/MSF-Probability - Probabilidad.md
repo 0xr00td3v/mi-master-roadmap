@@ -64,6 +64,15 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Si P(A)=0,6, P(B)=0,5 y P(A y B)=0,3, ¿son independientes?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Sí, la intersección coincide con 0,6×0,5. No son excluyentes.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-msf-probability --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Probabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad) · Probability · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic notions: sample spaces, events, probability, conditional probability, Bayes rule» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -84,6 +93,8 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [uncertainty estimation](https://arxiv.org/search/?query=uncertainty+estimation&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

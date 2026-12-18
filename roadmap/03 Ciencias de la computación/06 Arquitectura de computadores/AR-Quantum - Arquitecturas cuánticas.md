@@ -71,6 +71,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+Un qubit se prepara con amplitudes reales 3/5 y 4/5. ¿Qué probabilidades se observan en esa base?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Los cuadrados son 9/25 y 16/25. Suman uno y cada medición produce un solo resultado.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ar-quantum --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Arquitecturas cuánticas](https://es.wikipedia.org/wiki/Special:Search?search=Arquitecturas%20cu%C3%A1nticas) · Quantum Architectures · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Principles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -91,6 +100,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [cache replacement](https://arxiv.org/search/?query=cache+replacement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

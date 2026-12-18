@@ -61,6 +61,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+¿Cómo comunicar categorías de una figura a quien no distingue sus colores?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Añade patrones, formas o etiquetas y una descripción textual. Comprueba que siga siendo legible en gris.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sociedad, ética y profesión en gráficos](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20gr%C3%A1ficos) · Society, Ethics, and the Profession · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Accessibility in immersive, interactive, and physical computing applications» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -81,6 +90,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -41,6 +41,15 @@ titulo_original: Software Construction Tools
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+¿Por qué make puede omitir una recompilación al cambiar una cabecera?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Si la cabecera no está declarada como dependencia, su cambio no invalida el objetivo. Declárala o genera dependencias automáticamente.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-4-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Herramientas de construcción](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20construcci%C3%B3n) · Software Construction Tools · [[Def · Contrato|Contrato]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Development Environments» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -61,6 +70,8 @@ titulo_original: Software Construction Tools
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [code review](https://arxiv.org/search/?query=code+review&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

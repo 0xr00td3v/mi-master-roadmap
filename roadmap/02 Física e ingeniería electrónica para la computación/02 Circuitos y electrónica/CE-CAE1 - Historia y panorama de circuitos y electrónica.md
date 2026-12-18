@@ -59,6 +59,15 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 
 **Entrada** · [[Física para la computación]]
 
+### Prueba sin apuntes
+
+¿Qué cambió al integrar varios transistores en una pastilla frente a montarlos por separado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Se trasladaron muchas conexiones a la fabricación del chip. Esto acortó interconexiones y permitió mayor densidad.
+
+Practica en la terminal con `python3 estudio.py examen --tema ce-cae1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Historia y panorama de circuitos y electrónica](https://es.wikipedia.org/wiki/Special:Search?search=Historia%20y%20panorama%20de%20circuitos%20y%20electr%C3%B3nica) · History and Overview · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «De los componentes discretos al circuito integrado» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -79,6 +88,8 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.ins-det](https://arxiv.org/list/physics.ins-det/recent) · [electronic noise measurement](https://arxiv.org/search/?query=electronic+noise+measurement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

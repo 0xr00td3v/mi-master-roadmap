@@ -67,6 +67,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué retirar el nombre de una tabla de personas puede ser insuficiente para anonimizarla?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Combinaciones raras de edad, localidad y fecha aún pueden identificar a alguien. Evalúa la necesidad de cada atributo.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-dm-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Seguridad y privacidad de datos](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20y%20privacidad%20de%20datos) · Data Security and Privacy · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Differences between data security and data privacy» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -87,6 +96,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DB](https://arxiv.org/list/cs.DB/recent) · [query optimization](https://arxiv.org/search/?query=query+optimization&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

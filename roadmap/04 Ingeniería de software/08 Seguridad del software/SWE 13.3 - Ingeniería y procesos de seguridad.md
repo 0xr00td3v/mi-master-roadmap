@@ -36,6 +36,15 @@ titulo_original: Software Security Engineering and Processes
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Prueba sin apuntes
+
+¿Cómo llevar «solo el dueño puede editar» desde requisito hasta verificación?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Define identidad y propiedad, aplica la regla en el servicio y prueba edición propia, ajena y sin sesión.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-13-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Ingeniería y procesos de seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Ingenier%C3%ADa%20y%20procesos%20de%20seguridad) · Software Security Engineering and Processes · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security Engineering and Secure Development Life Cycle (SDLC)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -56,6 +65,8 @@ titulo_original: Software Security Engineering and Processes
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [secure software development](https://arxiv.org/search/?query=secure+software+development&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

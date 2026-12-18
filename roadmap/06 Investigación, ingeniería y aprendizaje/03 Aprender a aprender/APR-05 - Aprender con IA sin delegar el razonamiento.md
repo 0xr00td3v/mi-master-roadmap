@@ -63,6 +63,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué prueba separa una respuesta producida con ayuda de una habilidad adquirida?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Después de una demora, resuelve sin asistencia un problema equivalente con parámetros distintos y justifica la decisión clave.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-apr-05 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Aprender con IA sin delegar el razonamiento](https://es.wikipedia.org/wiki/Special:Search?search=Aprender%20con%20IA%20sin%20delegar%20el%20razonamiento) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Cognitive offloading» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -83,6 +92,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [spaced repetition](https://arxiv.org/search/?query=spaced+repetition&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

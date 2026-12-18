@@ -40,6 +40,15 @@ titulo_original: Software Quality Tools
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+Un analizador estático señala cien avisos. ¿Cómo evitar convertir ese número en una falsa medida de riesgo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Clasifica por impacto, valida una muestra y documenta falsos positivos. Sigue tendencias con versión y reglas constantes.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-12-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Herramientas de calidad](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20calidad) · Software Quality Tools · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Análisis estático y clasificación de diagnósticos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Software Quality Tools
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

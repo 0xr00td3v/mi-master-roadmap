@@ -43,6 +43,15 @@ titulo_original: Society, Ethics, and the Profession
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+¿Por qué incluir mensajes de error claros al evaluar un lenguaje para principiantes?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El diagnóstico afecta la capacidad de corregir sin ayuda. Compara tiempos y errores repetidos en tareas equivalentes.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sociedad, ética y profesión en lenguajes](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20lenguajes) · Society, Ethics, and the Profession · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Impact of English-centric programming languages» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -63,6 +72,8 @@ titulo_original: Society, Ethics, and the Profession
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PL](https://arxiv.org/list/cs.PL/recent) · [type systems](https://arxiv.org/search/?query=type+systems&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

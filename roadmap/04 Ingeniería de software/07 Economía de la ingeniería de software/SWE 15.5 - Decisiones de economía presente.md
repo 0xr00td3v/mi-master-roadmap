@@ -32,6 +32,15 @@ titulo_original: Present Economy Decision-Making
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué vale hoy recibir 110 dentro de un año a una tasa anual del 10 %?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 110 dividido por 1,10 equivale a 100 hoy en ese modelo.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Decisiones de economía presente](https://es.wikipedia.org/wiki/Special:Search?search=Decisiones%20de%20econom%C3%ADa%20presente) · Present Economy Decision-Making · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Break-Even Analysis» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -52,6 +61,8 @@ titulo_original: Present Economy Decision-Making
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

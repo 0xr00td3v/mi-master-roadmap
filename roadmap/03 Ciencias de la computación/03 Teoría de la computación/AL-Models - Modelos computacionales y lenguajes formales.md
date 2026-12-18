@@ -80,6 +80,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Lógica y demostración]]
 
+### Prueba sin apuntes
+
+¿Qué memoria necesita un autómata para aceptar cadenas que terminan en 01?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Puede mantener el sufijo útil vacío, 0 o 01. Distingue así tres estados sin guardar la cadena completa.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-al-models --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Modelos computacionales y lenguajes formales](https://es.wikipedia.org/wiki/Special:Search?search=Modelos%20computacionales%20y%20lenguajes%20formales) · Computational Models and Formal Languages · [[Def · Autómata finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Formal automata» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -100,6 +109,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CC](https://arxiv.org/list/cs.CC/recent) · [computational complexity](https://arxiv.org/search/?query=computational+complexity&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

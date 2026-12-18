@@ -40,6 +40,15 @@ titulo_original: Group Dynamics and Psychology
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo reducirías el efecto de que siempre hable primero la persona más veterana?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Recoge propuestas independientes antes del debate y contrasta todas con los mismos criterios.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-14-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Dinámica de grupos y psicología](https://es.wikipedia.org/wiki/Special:Search?search=Din%C3%A1mica%20de%20grupos%20y%20psicolog%C3%ADa) · Group Dynamics and Psychology · [[Def · Revisión por pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Dynamics of Working in Teams/Groups» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Group Dynamics and Psychology
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [developer productivity](https://arxiv.org/search/?query=developer+productivity&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

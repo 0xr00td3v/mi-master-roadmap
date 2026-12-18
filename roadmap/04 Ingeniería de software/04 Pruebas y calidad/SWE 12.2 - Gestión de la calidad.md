@@ -40,6 +40,15 @@ titulo_original: Software Quality Management Process
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Qué debe incluir un objetivo de calidad para fallos de importación?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Una definición de fallo, denominador, periodo, umbral y responsable de seguimiento.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-12-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Gestión de la calidad](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20la%20calidad) · Software Quality Management Process · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Quality Improvement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Software Quality Management Process
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

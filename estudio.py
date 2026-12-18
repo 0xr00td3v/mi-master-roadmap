@@ -1,6 +1,6 @@
 """Herramientas locales del aula. Python 3.10+."""
 import argparse
-from sistema import campus
+from sistema import campus, arxiv
 import json
 import re
 import unicodedata
@@ -181,12 +181,21 @@ def check_urls():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="cmd", required=True)
-    for cmd in ("enlaces", "hoy", "validar", "progreso", "repasar"):
+    for cmd in ("enlaces", "validar", "progreso", "repasar"):
         commands.add_parser(cmd)
+    panel = commands.add_parser("hoy").add_mutually_exclusive_group()
+    panel.add_argument("--privado", action="store_true", help="Usar Mi día.md en aula/privado")
+    panel.add_argument("--compartido", action="store_true", help="Volver a escribir en Hoy.md")
+    arxiv.register(commands)
     for cmd in ("listo", "reintentar"):
         sub = commands.add_parser(cmd)
         sub.add_argument("numero", type=int)
         sub.add_argument("evidencia")
+    quiz = commands.add_parser("examen", help="Recuperación activa por unidad o área")
+    quiz.add_argument("--tema", default="")
+    quiz.add_argument("--cantidad", type=int, default=3)
+    quiz.add_argument("--papel", action="store_true", help="Solo enunciados, sin guardar")
+    quiz.add_argument("--resumen", action="store_true")
     campus.register(commands)
     commands.add_parser("definir").add_argument("texto", nargs="+")
     commands.add_parser("buscar").add_argument("texto")
@@ -194,6 +203,15 @@ def main():
     for name in ("titulo", "url", "tema"):
         sub.add_argument(name)
     a = parser.parse_args()
+    if a.cmd == "arxiv":
+        arxiv.run(a, AULA, add_source)
+        if not getattr(a, "catalogo", False):
+            return
+        save(AULA/"Catálogo.md", MARK + "\n" + catalog() + "\n")
+        return
+    if a.cmd == "examen":
+        from sistema.examen import practice
+        return practice(a, save)
     if a.cmd == "definir":
         return definir(" ".join(a.texto))
     if a.cmd == "wiki":
@@ -237,9 +255,19 @@ def main():
     if a.cmd == "progreso":
         for k, v in state.items():
             print(units[k], v["historial"][-1], "repaso", v["repaso"])
+    mode = AULA/"privado/panel-local"
+    if a.cmd == "hoy" and a.privado:
+        mode.parent.mkdir(exist_ok=True)
+        mode.touch()
+    if a.cmd == "hoy" and a.compartido:
+        mode.unlink(missing_ok=True)
     page = dashboard(units, state, today)
     for name, body in (("Glosario", glosario()), ("Índice por área", wiki()), ("Catálogo", catalog()), ("Hoy", page)):
         path = AULA / (name + ".md")
+        if name == "Hoy" and mode.exists():
+            path = mode.parent/"Mi día.md"
+            if a.cmd != "validar":
+                print("Panel privado · aula/privado/Mi día.md")
         content = MARK + "\n" + body + "\n"
         if a.cmd == "validar":
             if name != "Hoy" and path.read_text(encoding="utf8") != content:

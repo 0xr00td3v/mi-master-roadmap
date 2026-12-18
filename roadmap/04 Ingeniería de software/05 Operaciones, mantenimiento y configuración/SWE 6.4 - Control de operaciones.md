@@ -39,6 +39,15 @@ titulo_original: Software Engineering Operations Control
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Por qué una alerta sobre fallos por minuto puede engañar cuando crece el tráfico?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El número bruto puede crecer aunque la proporción sea estable. Examina también solicitudes totales y efecto sobre usuarios.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-6-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Control de operaciones](https://es.wikipedia.org/wiki/Special:Search?search=Control%20de%20operaciones) · Software Engineering Operations Control · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Incident Management» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ titulo_original: Software Engineering Operations Control
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

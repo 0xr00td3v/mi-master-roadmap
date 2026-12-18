@@ -40,6 +40,15 @@ titulo_original: Software Engineering Operations Delivery
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Qué ventaja ofrece desplegar primero a un grupo pequeño?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Permite comparar indicadores y detener la expansión si hay regresiones. Define antes umbrales y procedimiento de reversión.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-6-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Entrega en operaciones](https://es.wikipedia.org/wiki/Special:Search?search=Entrega%20en%20operaciones) · Software Engineering Operations Delivery · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Operational Testing, Verification, and Acceptance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Software Engineering Operations Delivery
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

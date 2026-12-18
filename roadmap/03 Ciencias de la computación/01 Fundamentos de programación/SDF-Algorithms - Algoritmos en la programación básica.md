@@ -71,6 +71,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué inicializar el máximo de una lista con cero falla en [−5,−2]?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Ningún elemento supera cero. Inicia con el primero y especifica el caso vacío.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-algorithms --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Algoritmos en la programación básica](https://es.wikipedia.org/wiki/Special:Search?search=Algoritmos%20en%20la%20programaci%C3%B3n%20b%C3%A1sica) · Algorithms · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Concept of algorithm and notion of algorithm efficiency» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -91,6 +100,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [programming education](https://arxiv.org/search/?query=programming+education&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

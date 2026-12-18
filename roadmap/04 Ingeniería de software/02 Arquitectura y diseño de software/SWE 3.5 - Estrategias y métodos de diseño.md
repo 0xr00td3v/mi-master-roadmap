@@ -46,6 +46,15 @@ titulo_original: Software Design Strategies and Methods
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Dos proveedores de calendario usan formatos distintos. ¿Qué patrón permitiría una interfaz común?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Un adaptador por proveedor traduce las representaciones externas al contrato interno.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-3-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Estrategias y métodos de diseño](https://es.wikipedia.org/wiki/Special:Search?search=Estrategias%20y%20m%C3%A9todos%20de%20dise%C3%B1o) · Software Design Strategies and Methods · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «General Strategies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -66,6 +75,8 @@ titulo_original: Software Design Strategies and Methods
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software architecture](https://arxiv.org/search/?query=software+architecture&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -51,6 +51,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué ventaja histórica aportó reescribir gran parte de UNIX en C frente a mantenerlo todo en ensamblador?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Facilitó trasladar código entre arquitecturas, aunque continuaron existiendo componentes dependientes del hardware.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-his-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Lenguajes, sistemas operativos y la industria del software (1950-1975)](https://es.wikipedia.org/wiki/Special:Search?search=Lenguajes%2C%20sistemas%20operativos%20y%20la%20industria%20del%20software%20%281950-1975%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «High-level languages and compilers» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -71,6 +80,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GL](https://arxiv.org/list/cs.GL/recent) · [history of computing](https://arxiv.org/search/?query=history+of+computing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

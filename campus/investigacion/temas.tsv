@@ -1,0 +1,56 @@
+area	categoria	busqueda
+matematicas-elementales	math.HO	elementary mathematical reasoning
+logica-y-demostracion	math.LO	proof theory
+matematicas-discretas	math.CO	graph enumeration
+algebra-lineal	math.NA	low rank approximation
+calculo-y-analisis	math.CA	approximation of functions
+probabilidad-y-estadistica	stat.ME	uncertainty estimation
+analisis-numerico	math.NA	floating point error
+fisica-para-computacion	physics.comp-ph	harmonic oscillator simulation
+circuitos-y-electronica	physics.ins-det	electronic noise measurement
+diseno-digital	cs.AR	logic synthesis
+senales-y-sistemas	eess.SP	signal reconstruction
+sistemas-embebidos	cs.SY	real time scheduling
+fundamentos-de-programacion	cs.CY	programming education
+algoritmos-y-estructuras-de-datos	cs.DS	cache efficient algorithms
+teoria-de-la-computacion	cs.CC	computational complexity
+paradigmas-y-lenguajes	cs.PL	type systems
+compiladores-e-implementacion	cs.PL	compiler optimization
+arquitectura-de-computadores	cs.AR	cache replacement
+fundamentos-de-sistemas	cs.PF	performance modeling
+sistemas-operativos	cs.OS	virtual memory
+redes-y-comunicaciones	cs.NI	congestion control
+computacion-paralela-y-distribuida	cs.DC	consensus protocols
+gestion-de-datos	cs.DB	query optimization
+inteligencia-artificial	cs.LG	generalization error
+graficos-y-tecnicas-interactivas	cs.GR	rendering methods
+interaccion-persona-computador	cs.HC	accessible interfaces
+seguridad	cs.CR	access control
+plataformas-especializadas	cs.AR	hardware accelerators
+requisitos	cs.SE	requirements engineering
+arquitectura-y-diseno-de-software	cs.SE	software architecture
+construccion-de-software	cs.SE	code review
+pruebas-y-calidad	cs.SE	property based testing
+operaciones-y-mantenimiento	cs.SE	software maintenance
+gestion-procesos-y-modelos	cs.SE	software process
+economia-de-la-ingenieria	econ.GN	technology adoption
+seguridad-del-software	cs.SE	secure software development
+practica-profesional	cs.SE	developer productivity
+historia-de-la-computacion	cs.GL	history of computing
+etica-sociedad-y-derecho	cs.CY	algorithmic fairness
+metodo-cientifico-y-empirico	stat.ME	experimental design
+ingenieria-como-disciplina	eess.SY	systems engineering
+aprender-a-aprender	cs.HC	spaced repetition
+lectura-escritura-y-registro	cs.DL	scientific literature
+telecomunicaciones-e-informacion	cs.IT	channel capacity
+control-y-automatizacion	eess.SY	feedback stability
+robotica	cs.RO	robot localization
+computacion-cientifica	cs.CE	scientific computing
+computacion-cuantica	quant-ph	quantum circuits
+ciencia-de-datos	stat.ML	model selection
+bioinformatica	q-bio.QM	statistical visualization
+ingenieria-de-sistemas	eess.SY	systems modeling
+filosofia-de-la-ciencia	physics.hist-ph	history of physics
+quimica	physics.chem-ph	molecular spectra
+biologia	q-bio.PE	population dynamics
+ciencias-cognitivas	q-bio.NC	perception models

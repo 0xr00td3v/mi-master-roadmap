@@ -41,6 +41,15 @@ estado: sin-empezar
 
 **Entrada** · [[Álgebra lineal]] · [[Cálculo y análisis]]
 
+### Prueba sin apuntes
+
+Para acotar √2 por bisección desde [1,2], ¿qué intervalo queda tras dos pasos?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 1,5² supera 2 y 1,25² queda debajo. El intervalo es desde 1,25 hasta 1,5.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-num-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Métodos numéricos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20num%C3%A9ricos%20fundamentales) · [[Def · Cancelación|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Root finding (bisection, Newton)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -61,6 +70,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.NA](https://arxiv.org/list/math.NA/recent) · [floating point error](https://arxiv.org/search/?query=floating+point+error&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

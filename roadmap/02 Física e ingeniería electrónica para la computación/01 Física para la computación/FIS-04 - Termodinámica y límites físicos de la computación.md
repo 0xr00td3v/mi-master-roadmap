@@ -52,6 +52,15 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Un procesador disipa 20 W durante cinco minutos. ¿Qué energía debe evacuar a temperatura estable?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 20 J/s por 300 s son 6000 J. En equilibrio térmico no se acumula energía neta.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-fis-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Termodinámica y límites físicos de la computación](https://es.wikipedia.org/wiki/Special:Search?search=Termodin%C3%A1mica%20y%20l%C3%ADmites%20f%C3%ADsicos%20de%20la%20computaci%C3%B3n) · [[Def · Conservación de energía|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Energy, power and heat dissipation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -72,6 +81,8 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.comp-ph](https://arxiv.org/list/physics.comp-ph/recent) · [harmonic oscillator simulation](https://arxiv.org/search/?query=harmonic+oscillator+simulation&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

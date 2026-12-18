@@ -71,6 +71,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Sistemas operativos]]
 
+### Prueba sin apuntes
+
+¿Qué dependencia impide calcular en paralelo todos los elementos de a[i]=a[i−1]+1 de forma directa?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Cada iteración lee el resultado de la previa. Reformular mediante el valor inicial puede eliminar la dependencia.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-pdc-programs --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Programas paralelos y distribuidos](https://es.wikipedia.org/wiki/Special:Search?search=Programas%20paralelos%20y%20distribuidos) · Programs · [[Def · Exclusión mutua|Exclusión mutua]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Parallelism» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -91,6 +100,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DC](https://arxiv.org/list/cs.DC/recent) · [consensus protocols](https://arxiv.org/search/?query=consensus+protocols&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

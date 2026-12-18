@@ -45,6 +45,15 @@ titulo_original: Practical Considerations
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+¿Qué debe hacer un importador si la tercera entrada es inválida?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Depende del contrato. Puede rechazar el lote antes de escribir o importar válidas y detallar omisiones. Una actualización parcial silenciosa es problemática.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-4-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Consideraciones prácticas de construcción](https://es.wikipedia.org/wiki/Special:Search?search=Consideraciones%20pr%C3%A1cticas%20de%20construcci%C3%B3n) · Practical Considerations · [[Def · Contrato|Contrato]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Construction Design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -65,6 +74,8 @@ titulo_original: Practical Considerations
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [code review](https://arxiv.org/search/?query=code+review&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

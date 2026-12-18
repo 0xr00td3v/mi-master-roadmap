@@ -85,6 +85,15 @@ Títulos de capítulos y secciones tomados de: *Prealgebra 2e* © OpenStax (Rice
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Si un disco pasa de 80 a 100 GB, ¿qué fracción del tamaño inicial ganó?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Ganó 20/80 = 1/4, un 25 %. Dividir por 100 usaría el tamaño final.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Números y operaciones](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmeros%20y%20operaciones) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Introduction to Whole Numbers (Prealgebra §1.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -105,6 +114,8 @@ Títulos de capítulos y secciones tomados de: *Prealgebra 2e* © OpenStax (Rice
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

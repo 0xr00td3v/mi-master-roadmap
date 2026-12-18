@@ -55,6 +55,15 @@ titulo_original: Diversity, Equity, Inclusion, and Accessibility
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué barrera introduce un vídeo técnico sin transcripción ni descripción de los diagramas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Parte del contenido depende de oír o ver. Ofrece subtítulos, transcripción y descripción equivalente de la información visual.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sep-deia --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Diversidad, equidad, inclusión y accesibilidad](https://es.wikipedia.org/wiki/Special:Search?search=Diversidad%2C%20equidad%2C%20inclusi%C3%B3n%20y%20accesibilidad) · Diversity, Equity, Inclusion, and Accessibility · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «How identity impacts and is impacted by computing technologies and environments (academic and professional)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -75,6 +84,8 @@ titulo_original: Diversity, Equity, Inclusion, and Accessibility
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [algorithmic fairness](https://arxiv.org/search/?query=algorithmic+fairness&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -62,6 +62,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Si se pierde el acuse de un mensaje entregado, ¿por qué puede llegar un duplicado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El emisor puede retransmitir al vencer el plazo. La identidad del mensaje permite reconocer la repetición.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-nc-reliability --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Soporte de fiabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Soporte%20de%20fiabilidad) · Reliability Support · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Unreliable delivery (e.g., UDP)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -82,6 +91,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.NI](https://arxiv.org/list/cs.NI/recent) · [congestion control](https://arxiv.org/search/?query=congestion+control&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -70,6 +70,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+Un proceso ejecuta fork dos veces y todos continúan. ¿Cuántos procesos llegan al final si todo funciona?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Se duplica la población en cada llamada. Terminan cuatro, contando al original.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-process --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Modelo de procesos](https://es.wikipedia.org/wiki/Special:Search?search=Modelo%20de%20procesos) · Process Model · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Processes and threads relative to virtualization protected memory, process state, memory isolation, etc.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -90,6 +99,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

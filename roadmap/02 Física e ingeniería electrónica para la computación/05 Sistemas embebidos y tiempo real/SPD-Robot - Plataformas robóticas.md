@@ -68,6 +68,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+Un robot de dos ruedas iguales avanza con la derecha más rápida que la izquierda. ¿Hacia dónde gira sin deslizamiento?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Hacia la izquierda. El lado más lento recorre el arco interior.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-spd-robot --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Plataformas robóticas](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20rob%C3%B3ticas) · Robot Platforms · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Types of robotic platforms and devices» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -88,6 +97,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SY](https://arxiv.org/list/cs.SY/recent) · [real time scheduling](https://arxiv.org/search/?query=real+time+scheduling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

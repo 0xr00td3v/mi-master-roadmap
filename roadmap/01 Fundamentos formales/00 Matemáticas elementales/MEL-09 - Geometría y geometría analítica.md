@@ -59,6 +59,15 @@ Títulos de capítulos y secciones tomados de: *Prealgebra 2e* © OpenStax (Rice
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Calcula la distancia y el punto medio entre (1,2) y (4,6).
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Las diferencias son 3 y 4. La distancia es 5 y el punto medio (2,5 ; 4).
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-09 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Geometría y geometría analítica](https://es.wikipedia.org/wiki/Special:Search?search=Geometr%C3%ADa%20y%20geometr%C3%ADa%20anal%C3%ADtica) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Use a Problem Solving Strategy (Prealgebra §9.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -79,6 +88,8 @@ Títulos de capítulos y secciones tomados de: *Prealgebra 2e* © OpenStax (Rice
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

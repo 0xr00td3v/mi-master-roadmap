@@ -38,6 +38,15 @@ titulo_original: Software Testing in the Development Processes and the Applicati
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Por qué una prueba de interfaz de escritorio no cubre completamente una aplicación móvil?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Cambian ciclo de vida, permisos, orientación y conectividad. Añade interrupciones y reanudación en el entorno objetivo.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-5-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Pruebas en procesos y dominios](https://es.wikipedia.org/wiki/Special:Search?search=Pruebas%20en%20procesos%20y%20dominios) · Software Testing in the Development Processes and the Application Domains · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Testing Inside Software Development Processes 6.1.1. Testing in Traditional Processes 6.1.2. Testing in Line with Shift-Left Movement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Software Testing in the Development Processes and the Applicati
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

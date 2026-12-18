@@ -52,6 +52,15 @@ titulo_original: Communication
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo presentarías un error de 2 % a un público no especialista?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Explica el denominador y un caso concreto, por ejemplo dos fallos por cien intentos observados, junto con incertidumbre y condiciones.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sep-communication --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Comunicaci%C3%B3n) · Communication · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Oral, written, and electronic team and group communication» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -72,6 +81,8 @@ titulo_original: Communication
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [algorithmic fairness](https://arxiv.org/search/?query=algorithmic+fairness&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

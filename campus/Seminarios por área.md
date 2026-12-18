@@ -8,6 +8,8 @@ Elige una unidad. Debajo de sus fuentes encontrarás el taller. Cada área compa
 
 Un cambio relativo depende de la base.
 
+[[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
+
 - [[MEL-01 - Números y operaciones]]
 - [[MEL-02 - Lenguaje algebraico y ecuaciones lineales]]
 - [[MEL-03 - Gráficas y sistemas de ecuaciones lineales]]
@@ -25,6 +27,8 @@ Un cambio relativo depende de la base.
 
 Para refutar una implicación basta un antecedente verdadero y un consecuente falso.
 
+[[Observatorio arXiv]] · [math.LO](https://arxiv.org/list/math.LO/recent) · [proof theory](https://arxiv.org/search/?query=proof+theory&searchtype=all)
+
 - [[SWE 17.1 - Lógica básica]]
 - [[SWE 17.2 - Técnicas de demostración]]
 
@@ -33,6 +37,8 @@ Para refutar una implicación basta un antecedente verdadero y un consecuente fa
 [[Matemáticas discretas]] · [Conteo](https://es.wikipedia.org/wiki/Special:Search?search=Conteo) · [[13 · Prueba matemática]]
 
 El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+
+[[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
 
 - [[MSF-Discrete - Matemáticas discretas (CS2023)]]
 - [[SWE 17.3 - Conjuntos, relaciones y funciones]]
@@ -47,6 +53,8 @@ El principio del producto cuenta elecciones sucesivas con un número fijo de opc
 
 Una matriz queda determinada por las imágenes de los vectores de una base.
 
+[[Observatorio arXiv]] · [math.NA](https://arxiv.org/list/math.NA/recent) · [low rank approximation](https://arxiv.org/search/?query=low+rank+approximation&searchtype=all)
+
 - [[MSF-Linear - Álgebra lineal (CS2023)]]
 
 ## Cálculo y análisis
@@ -54,6 +62,8 @@ Una matriz queda determinada por las imágenes de los vectores de una base.
 [[Cálculo y análisis]] · [Derivada](https://es.wikipedia.org/wiki/Special:Search?search=Derivada) · [[14 · Física y simulación]]
 
 La pendiente local predice cambios pequeños.
+
+[[Observatorio arXiv]] · [math.CA](https://arxiv.org/list/math.CA/recent) · [approximation of functions](https://arxiv.org/search/?query=approximation+of+functions&searchtype=all)
 
 - [[SWE 17.12 - Cálculo para ingeniería]]
 - [[CAL-02 - Cálculo multivariable y optimización]]
@@ -64,6 +74,8 @@ La pendiente local predice cambios pequeños.
 [[Probabilidad y estadística]] · [Probabilidad condicional](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional) · [[15 · Aprendizaje automático]]
 
 Condicionar restringe el espacio de resultados.
+
+[[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [uncertainty estimation](https://arxiv.org/search/?query=uncertainty+estimation&searchtype=all)
 
 - [[MSF-Probability - Probabilidad]]
 - [[MSF-Statistics - Estadística]]
@@ -76,6 +88,8 @@ Condicionar restringe el espacio de resultados.
 
 Restar aproximaciones cercanas puede amplificar el error relativo.
 
+[[Observatorio arXiv]] · [math.NA](https://arxiv.org/list/math.NA/recent) · [floating point error](https://arxiv.org/search/?query=floating+point+error&searchtype=all)
+
 - [[SWE 17.10 - Precisión, exactitud y error numérico]]
 - [[NUM-02 - Métodos numéricos fundamentales]]
 
@@ -84,6 +98,8 @@ Restar aproximaciones cercanas puede amplificar el error relativo.
 [[Física para la computación]] · [Conservación de energía](https://es.wikipedia.org/wiki/Special:Search?search=Conservaci%C3%B3n%20de%20energ%C3%ADa) · [[14 · Física y simulación]]
 
 Un balance de energía permite detectar errores de integración.
+
+[[Observatorio arXiv]] · [physics.comp-ph](https://arxiv.org/list/physics.comp-ph/recent) · [harmonic oscillator simulation](https://arxiv.org/search/?query=harmonic+oscillator+simulation&searchtype=all)
 
 - [[FIS-01 - Electricidad y magnetismo]]
 - [[FIS-02 - Ondas y propagación de señales]]
@@ -95,6 +111,8 @@ Un balance de energía permite detectar errores de integración.
 [[Circuitos y electrónica]] · [Ley de Ohm](https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Ohm) · [[07 · Lógica digital]]
 
 En una resistencia ideal la corriente es proporcional a la diferencia de potencial.
+
+[[Observatorio arXiv]] · [physics.ins-det](https://arxiv.org/list/physics.ins-det/recent) · [electronic noise measurement](https://arxiv.org/search/?query=electronic+noise+measurement&searchtype=all)
 
 - [[CE-CAE1 - Historia y panorama de circuitos y electrónica]]
 - [[CE-CAE2 - Herramientas, normas y restricciones de ingeniería]]
@@ -108,6 +126,8 @@ En una resistencia ideal la corriente es proporcional a la diferencia de potenci
 
 Una función lógica se especifica por su tabla de verdad.
 
+[[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [logic synthesis](https://arxiv.org/search/?query=logic+synthesis&searchtype=all)
+
 - [[AR-Logic - Lógica digital y sistemas digitales]]
 - [[DIG-02 - Lógica secuencial y máquinas de estados]]
 - [[DIG-03 - Lenguajes de descripción de hardware y FPGA]]
@@ -118,6 +138,8 @@ Una función lógica se especifica por su tabla de verdad.
 
 Frecuencias distintas pueden producir muestras idénticas.
 
+[[Observatorio arXiv]] · [eess.SP](https://arxiv.org/list/eess.SP/recent) · [signal reconstruction](https://arxiv.org/search/?query=signal+reconstruction&searchtype=all)
+
 - [[SEN-01 - Señales y sistemas lineales]]
 - [[SEN-02 - Muestreo y cuantificación]]
 - [[SEN-03 - Análisis en frecuencia y filtrado]]
@@ -127,6 +149,8 @@ Frecuencias distintas pueden producir muestras idénticas.
 [[Sistemas embebidos y tiempo real]] · [Plazo de ejecución](https://es.wikipedia.org/wiki/Special:Search?search=Plazo%20de%20ejecuci%C3%B3n) · [[06 · Procesador de juguete]]
 
 En tiempo real importa terminar dentro del plazo.
+
+[[Observatorio arXiv]] · [cs.SY](https://arxiv.org/list/cs.SY/recent) · [real time scheduling](https://arxiv.org/search/?query=real+time+scheduling&searchtype=all)
 
 - [[SPD-Embedded - Plataformas embebidas]]
 - [[SPD-Robot - Plataformas robóticas]]
@@ -139,6 +163,8 @@ En tiempo real importa terminar dentro del plazo.
 
 Una asignación usa el estado previo y produce un valor nuevo.
 
+[[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [programming education](https://arxiv.org/search/?query=programming+education&searchtype=all)
+
 - [[SDF-Fundamentals - Conceptos y prácticas fundamentales de programación]]
 - [[SDF-Algorithms - Algoritmos en la programación básica]]
 - [[SDF-Practices - Prácticas de desarrollo de software]]
@@ -150,6 +176,8 @@ Una asignación usa el estado previo y produce un valor nuevo.
 
 Una condición preservada permite justificar el resultado de un algoritmo.
 
+[[Observatorio arXiv]] · [cs.DS](https://arxiv.org/list/cs.DS/recent) · [cache efficient algorithms](https://arxiv.org/search/?query=cache+efficient+algorithms&searchtype=all)
+
 - [[AL-Foundational - Estructuras de datos y algoritmos fundamentales]]
 - [[AL-Strategies - Estrategias algorítmicas]]
 - [[AL-SEP - Sociedad, ética y profesión en algoritmia]]
@@ -160,6 +188,8 @@ Una condición preservada permite justificar el resultado de un algoritmo.
 
 El estado resume la parte relevante del prefijo leído.
 
+[[Observatorio arXiv]] · [cs.CC](https://arxiv.org/list/cs.CC/recent) · [computational complexity](https://arxiv.org/search/?query=computational+complexity&searchtype=all)
+
 - [[AL-Complexity - Complejidad]]
 - [[AL-Models - Modelos computacionales y lenguajes formales]]
 
@@ -168,6 +198,8 @@ El estado resume la parte relevante del prefijo leído.
 [[Paradigmas y lenguajes de programación]] · [Transparencia referencial](https://es.wikipedia.org/wiki/Special:Search?search=Transparencia%20referencial) · [[02 · C y contratos]]
 
 Una expresión pura puede sustituirse por su valor sin cambiar el resultado observable.
+
+[[Observatorio arXiv]] · [cs.PL](https://arxiv.org/list/cs.PL/recent) · [type systems](https://arxiv.org/search/?query=type+systems&searchtype=all)
 
 - [[FPL-OOP - Programación orientada a objetos]]
 - [[FPL-Functional - Programación funcional]]
@@ -187,6 +219,8 @@ Una expresión pura puede sustituirse por su valor sin cambiar el resultado obse
 
 El árbol fija la precedencia antes de evaluar.
 
+[[Observatorio arXiv]] · [cs.PL](https://arxiv.org/list/cs.PL/recent) · [compiler optimization](https://arxiv.org/search/?query=compiler+optimization&searchtype=all)
+
 - [[FPL-Translation - Traducción y ejecución de lenguajes]]
 - [[FPL-Abstraction - Abstracción y representación de programas]]
 - [[FPL-Syntax - Análisis sintáctico]]
@@ -202,6 +236,8 @@ El árbol fija la precedencia antes de evaluar.
 [[Arquitectura de computadores]] · [Localidad espacial](https://es.wikipedia.org/wiki/Special:Search?search=Localidad%20espacial) · [[03 · Bytes y representación]]
 
 Accesos próximos aprovechan líneas contiguas de caché.
+
+[[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [cache replacement](https://arxiv.org/search/?query=cache+replacement&searchtype=all)
 
 - [[AR-Representation - Representación de datos a nivel de máquina]]
 - [[AR-Assembly - Organización de la máquina a nivel de ensamblador]]
@@ -219,6 +255,8 @@ Accesos próximos aprovechan líneas contiguas de caché.
 
 La parte sin mejorar limita la aceleración global.
 
+[[Observatorio arXiv]] · [cs.PF](https://arxiv.org/list/cs.PF/recent) · [performance modeling](https://arxiv.org/search/?query=performance+modeling&searchtype=all)
+
 - [[SF-Overview - Panorama de los sistemas informáticos]]
 - [[SF-Foundations - Conceptos básicos de sistemas]]
 - [[SF-Resource - Gestión de recursos]]
@@ -234,6 +272,8 @@ La parte sin mejorar limita la aceleración global.
 [[Sistemas operativos]] · [Paginación](https://es.wikipedia.org/wiki/Special:Search?search=Paginaci%C3%B3n) · [[09 · Páginas y traducción]]
 
 La tabla de páginas cambia la base física conservando el desplazamiento.
+
+[[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
 
 - [[OS-Purpose - Papel y propósito de los sistemas operativos]]
 - [[OS-Principles - Principios de los sistemas operativos]]
@@ -254,6 +294,8 @@ La tabla de páginas cambia la base física conservando el desplazamiento.
 
 Serializar bits y propagarlos son costes distintos.
 
+[[Observatorio arXiv]] · [cs.NI](https://arxiv.org/list/cs.NI/recent) · [congestion control](https://arxiv.org/search/?query=congestion+control&searchtype=all)
+
 - [[NC-Fundamentals - Fundamentos de redes]]
 - [[NC-Applications - Aplicaciones en red]]
 - [[NC-Reliability - Soporte de fiabilidad]]
@@ -269,6 +311,8 @@ Serializar bits y propagarlos son costes distintos.
 
 Una sección crítica puede impedir intercalaciones que rompen un invariante.
 
+[[Observatorio arXiv]] · [cs.DC](https://arxiv.org/list/cs.DC/recent) · [consensus protocols](https://arxiv.org/search/?query=consensus+protocols&searchtype=all)
+
 - [[PDC-Programs - Programas paralelos y distribuidos]]
 - [[PDC-Communication - Comunicación]]
 - [[PDC-Coordination - Coordinación]]
@@ -280,6 +324,8 @@ Una sección crítica puede impedir intercalaciones que rompen un invariante.
 [[Gestión de datos]] · [Índice](https://es.wikipedia.org/wiki/Special:Search?search=%C3%8Dndice) · [[05 · Objetos y ELF]]
 
 Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenimiento.
+
+[[Observatorio arXiv]] · [cs.DB](https://arxiv.org/list/cs.DB/recent) · [query optimization](https://arxiv.org/search/?query=query+optimization&searchtype=all)
 
 - [[DM-Data - Papel de los datos y ciclo de vida]]
 - [[DM-Core - Conceptos básicos de sistemas de bases de datos]]
@@ -301,6 +347,8 @@ Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenim
 
 El desempeño en ejemplos nuevos puede diferir del ajuste observado.
 
+[[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
+
 - [[AI-Introduction - Cuestiones fundamentales]]
 - [[AI-Search - Búsqueda]]
 - [[AI-KRR - Representación del conocimiento y razonamiento]]
@@ -319,6 +367,8 @@ El desempeño en ejemplos nuevos puede diferir del ajuste observado.
 [[Gráficos y técnicas interactivas]] · [Coordenadas homogéneas](https://es.wikipedia.org/wiki/Special:Search?search=Coordenadas%20homog%C3%A9neas) · [[13 · Prueba matemática]]
 
 Una coordenada adicional permite representar traslaciones por matrices.
+
+[[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 
 - [[GIT-Fundamentals - Conceptos fundamentales]]
 - [[GIT-Visualization - Visualización]]
@@ -339,6 +389,8 @@ Una coordenada adicional permite representar traslaciones por matrices.
 
 Una interfaz debe comunicar estado por vías perceptibles para distintos usuarios.
 
+[[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [accessible interfaces](https://arxiv.org/search/?query=accessible+interfaces&searchtype=all)
+
 - [[HCI-User - Comprender al usuario]]
 - [[HCI-Accountability - Responsabilidad en el diseño]]
 - [[HCI-Accessibility - Accesibilidad y diseño inclusivo]]
@@ -351,6 +403,8 @@ Una interfaz debe comunicar estado por vías perceptibles para distintos usuario
 [[Seguridad]] · [Mínimo privilegio](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%ADnimo%20privilegio) · [[11 · Laboratorio xv6]]
 
 Cada tarea debe recibir solo los permisos necesarios.
+
+[[Observatorio arXiv]] · [cs.CR](https://arxiv.org/list/cs.CR/recent) · [access control](https://arxiv.org/search/?query=access+control&searchtype=all)
 
 - [[SEC-Foundations - Seguridad fundamental]]
 - [[SEC-Coding - Programación segura]]
@@ -366,6 +420,8 @@ Cada tarea debe recibir solo los permisos necesarios.
 
 La frecuencia de presentación limita el tiempo por fotograma.
 
+[[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [hardware accelerators](https://arxiv.org/search/?query=hardware+accelerators&searchtype=all)
+
 - [[SPD-Common - Aspectos comunes de las plataformas]]
 - [[SPD-Web - Plataformas web]]
 - [[SPD-Mobile - Plataformas móviles]]
@@ -377,6 +433,8 @@ La frecuencia de presentación limita el tiempo por fotograma.
 [[Requisitos]] · [Criterio de aceptación](https://es.wikipedia.org/wiki/Special:Search?search=Criterio%20de%20aceptaci%C3%B3n) · [[12 · Primera contribución a Linux]]
 
 Un requisito comprobable identifica actor, condición y resultado observable.
+
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [requirements engineering](https://arxiv.org/search/?query=requirements+engineering&searchtype=all)
 
 - [[SWE 1.1 - Fundamentos de requisitos]]
 - [[SWE 1.2 - Obtención de requisitos]]
@@ -392,6 +450,8 @@ Un requisito comprobable identifica actor, condición y resultado observable.
 [[Arquitectura y diseño de software]] · [Acoplamiento](https://es.wikipedia.org/wiki/Special:Search?search=Acoplamiento) · [[05 · Objetos y ELF]]
 
 Cambios que se propagan entre componentes revelan dependencias.
+
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software architecture](https://arxiv.org/search/?query=software+architecture&searchtype=all)
 
 - [[SWE 2.1 - Fundamentos de arquitectura de software]]
 - [[SWE 2.2 - Descripción de arquitecturas]]
@@ -410,6 +470,8 @@ Cambios que se propagan entre componentes revelan dependencias.
 
 Precondiciones y resultados delimitan la responsabilidad de una función.
 
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [code review](https://arxiv.org/search/?query=code+review&searchtype=all)
+
 - [[SWE 4.1 - Fundamentos de construcción]]
 - [[SWE 4.2 - Gestión de la construcción]]
 - [[SWE 4.3 - Consideraciones prácticas de construcción]]
@@ -421,6 +483,8 @@ Precondiciones y resultados delimitan la responsabilidad de una función.
 [[Pruebas y calidad]] · [Cobertura](https://es.wikipedia.org/wiki/Special:Search?search=Cobertura) · [[02 · C y contratos]]
 
 Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron los resultados.
+
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 
 - [[SWE 5.1 - Fundamentos de pruebas]]
 - [[SWE 5.2 - Niveles de prueba]]
@@ -440,6 +504,8 @@ Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron 
 [[Operaciones, mantenimiento y configuración]] · [Reproducibilidad](https://es.wikipedia.org/wiki/Special:Search?search=Reproducibilidad) · [[05 · Objetos y ELF]]
 
 Versionar configuración y dependencias facilita reconstruir una ejecución.
+
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
 
 - [[SWE 6.1 - Fundamentos de operaciones]]
 - [[SWE 6.2 - Planificación de operaciones]]
@@ -466,6 +532,8 @@ Versionar configuración y dependencias facilita reconstruir una ejecución.
 
 La cadena de dependencias de mayor duración limita la entrega.
 
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
+
 - [[SWE 9.1 - Inicio y definición del alcance]]
 - [[SWE 9.2 - Planificación del proyecto]]
 - [[SWE 9.3 - Ejecución del proyecto]]
@@ -487,6 +555,8 @@ La cadena de dependencias de mayor duración limita la entrega.
 
 Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
 
+[[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
+
 - [[SWE 15.1 - Fundamentos de economía de la ingeniería]]
 - [[SWE 15.2 - Proceso de toma de decisiones]]
 - [[SWE 15.3 - Decisiones con ánimo de lucro]]
@@ -504,6 +574,8 @@ Elegir un proyecto consume recursos que podrían emplearse en otra alternativa.
 
 Antes de usar un dato comprueba si cumple el contrato del dominio.
 
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [secure software development](https://arxiv.org/search/?query=secure+software+development&searchtype=all)
+
 - [[SWE 13.1 - Fundamentos de seguridad del software]]
 - [[SWE 13.2 - Gestión y organización de la seguridad]]
 - [[SWE 13.3 - Ingeniería y procesos de seguridad]]
@@ -517,6 +589,8 @@ Antes de usar un dato comprueba si cumple el contrato del dominio.
 
 Un segundo lector busca supuestos y evidencia ausente.
 
+[[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [developer productivity](https://arxiv.org/search/?query=developer+productivity&searchtype=all)
+
 - [[SWE 14.1 - Profesionalidad]]
 - [[SWE 14.2 - Dinámica de grupos y psicología]]
 - [[SWE 14.3 - Habilidades de comunicación]]
@@ -526,6 +600,8 @@ Un segundo lector busca supuestos y evidencia ausente.
 [[Historia de la computación]] · [Fuente primaria](https://es.wikipedia.org/wiki/Special:Search?search=Fuente%20primaria) · [[11 · Laboratorio xv6]]
 
 Un documento contemporáneo permite distinguir objetivos originales de interpretaciones posteriores.
+
+[[Observatorio arXiv]] · [cs.GL](https://arxiv.org/list/cs.GL/recent) · [history of computing](https://arxiv.org/search/?query=history+of+computing&searchtype=all)
 
 - [[SEP-History - Historia de la computación (CS2023)]]
 - [[HIS-01 - Fundamentos teóricos (1936-1950)]]
@@ -538,6 +614,8 @@ Un documento contemporáneo permite distinguir objetivos originales de interpret
 [[Ética, sociedad y derecho]] · [Minimización de datos](https://es.wikipedia.org/wiki/Special:Search?search=Minimizaci%C3%B3n%20de%20datos) · [[12 · Primera contribución a Linux]]
 
 Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+
+[[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [algorithmic fairness](https://arxiv.org/search/?query=algorithmic+fairness&searchtype=all)
 
 - [[SEP-Context - Contexto social]]
 - [[SEP-IP - Propiedad intelectual]]
@@ -554,6 +632,8 @@ Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
 
 Aislar una variable facilita evaluar explicaciones alternativas.
 
+[[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [experimental design](https://arxiv.org/search/?query=experimental+design&searchtype=all)
+
 - [[SWE 18.4 - Métodos empíricos y técnicas experimentales]]
 - [[SWE 18.7 - Medición]]
 - [[SWE 18.9 - Análisis de causa raíz]]
@@ -564,6 +644,8 @@ Aislar una variable facilita evaluar explicaciones alternativas.
 [[La ingeniería como disciplina]] · [Restricción de diseño](https://es.wikipedia.org/wiki/Special:Search?search=Restricci%C3%B3n%20de%20dise%C3%B1o) · [[04 · Punteros y reserva]]
 
 Una solución aceptable satisface límites simultáneos que pueden entrar en tensión.
+
+[[Observatorio arXiv]] · [eess.SY](https://arxiv.org/list/eess.SY/recent) · [systems engineering](https://arxiv.org/search/?query=systems+engineering&searchtype=all)
 
 - [[SWE 18.1 - El proceso de ingeniería]]
 - [[SWE 18.2 - Diseño en ingeniería]]
@@ -577,6 +659,8 @@ Una solución aceptable satisface límites simultáneos que pueden entrar en ten
 
 Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
 
+[[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [spaced repetition](https://arxiv.org/search/?query=spaced+repetition&searchtype=all)
+
 - [[APR-01 - Recuperación y práctica distribuida]]
 - [[APR-02 - Comprensión profunda]]
 - [[APR-03 - Guía, carga cognitiva y fracaso productivo]]
@@ -588,6 +672,8 @@ Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
 [[Lectura, escritura y registro del trabajo]] · [Trazabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Trazabilidad) · [[12 · Primera contribución a Linux]]
 
 Una afirmación verificable conserva la ruta de vuelta a su evidencia.
+
+[[Observatorio arXiv]] · [cs.DL](https://arxiv.org/list/cs.DL/recent) · [scientific literature](https://arxiv.org/search/?query=scientific+literature&searchtype=all)
 
 - [[LEC-01 - Leer artículos y documentación técnica]]
 - [[LEC-02 - Escribir para pensar y para comunicar]]

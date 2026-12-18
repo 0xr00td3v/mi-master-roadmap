@@ -39,6 +39,15 @@ titulo_original: Software Quality Assurance Process
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Cómo mostrarías que se revisaron todas las entregas críticas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Relaciona cada versión con criterios, resultados, revisiones y excepciones aprobadas. Comprueba una muestra contra los artefactos reales.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-12-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Aseguramiento de la calidad](https://es.wikipedia.org/wiki/Special:Search?search=Aseguramiento%20de%20la%20calidad) · Software Quality Assurance Process · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Prepare for Quality Assurance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ titulo_original: Software Quality Assurance Process
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -60,6 +60,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Una cola recibe 120 tareas por segundo y atiende 100. ¿Cuánto crece en medio minuto?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> A carga constante, sin descartes ni límites, suma 20 por segundo, es decir 600 tareas.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sf-resource --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Gestión de recursos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20recursos) · Resource Management · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Different types of resources (e.g., processor share, memory, disk, net bandwidth)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -80,6 +89,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PF](https://arxiv.org/list/cs.PF/recent) · [performance modeling](https://arxiv.org/search/?query=performance+modeling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

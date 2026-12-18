@@ -38,6 +38,15 @@ titulo_original: Initiation and Scope Definition
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Define una exclusión explícita para un primer buscador local de PDF.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Por ejemplo, admite texto extraíble y excluye OCR. Así se pueden probar expectativas sobre archivos escaneados.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-9-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Inicio y definición del alcance](https://es.wikipedia.org/wiki/Special:Search?search=Inicio%20y%20definici%C3%B3n%20del%20alcance) · Initiation and Scope Definition · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Determination and Negotiation of Requirements» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Initiation and Scope Definition
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -40,6 +40,15 @@ titulo_original: Software Quality Fundamentals
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+Un programa cumple todos los requisitos escritos y aun así resulta difícil de usar. ¿Qué investigarías?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Si los requisitos omitieron tareas reales o atributos de usabilidad. Observa errores y tiempo de trabajo con usuarios representativos.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-12-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Fundamentos de calidad del software](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20calidad%20del%20software) · Software Quality Fundamentals · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Engineering Culture and Ethics» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Software Quality Fundamentals
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

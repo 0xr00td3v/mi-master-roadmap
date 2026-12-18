@@ -67,6 +67,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Describe el viaje de un carácter desde una aplicación hasta un archivo.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La biblioteca puede almacenarlo en un búfer, el núcleo procesa la escritura y el almacenamiento puede completarse después. Escribir no garantiza persistencia inmediata.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sf-overview --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Panorama de los sistemas informáticos](https://es.wikipedia.org/wiki/Special:Search?search=Panorama%20de%20los%20sistemas%20inform%C3%A1ticos) · Overview of Computer Systems · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic building blocks and components of a computer (gates, flip-flops, registers, interconnections; datapath + control + memory)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -87,6 +96,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PF](https://arxiv.org/list/cs.PF/recent) · [performance modeling](https://arxiv.org/search/?query=performance+modeling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

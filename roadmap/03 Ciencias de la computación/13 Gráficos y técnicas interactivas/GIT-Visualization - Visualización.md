@@ -55,6 +55,15 @@ titulo_original: Visualization
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+¿Por qué un eje vertical que empieza en 99 puede exagerar la diferencia entre 100 y 101 en barras?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Las alturas visibles quedan en proporción uno a dos. Muestra el origen o cambia a un gráfico de puntos con escala explícita.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-visualization --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Visualización](https://es.wikipedia.org/wiki/Special:Search?search=Visualizaci%C3%B3n) · Visualization · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Scientific Data Visualization and Information Visualization» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -75,6 +84,8 @@ titulo_original: Visualization
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

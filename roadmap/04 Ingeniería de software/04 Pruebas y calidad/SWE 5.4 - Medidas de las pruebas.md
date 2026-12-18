@@ -40,6 +40,15 @@ titulo_original: Test-Related Measures
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+Una suite recorre 18 de 20 ramas. ¿Qué porcentaje cubre y qué falta saber?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 90 %. No indica si las verificaciones detectan respuestas incorrectas o si las dos ramas restantes son críticas.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-5-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Medidas de las pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Medidas%20de%20las%20pruebas) · Test-Related Measures · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Cobertura de instrucciones y ramas» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Test-Related Measures
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

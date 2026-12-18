@@ -65,6 +65,15 @@ titulo_original: File Systems API and Implementation
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+En Unix se borra el último nombre de un archivo abierto. ¿Qué ocurre con el descriptor existente?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Puede seguir usándose. El espacio se libera cuando desaparecen las últimas referencias pertinentes.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-files --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sistemas de archivos](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20de%20archivos) · File Systems API and Implementation · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Concept of a file including data, metadata, operations, and access-mode» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -85,6 +94,8 @@ titulo_original: File Systems API and Implementation
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

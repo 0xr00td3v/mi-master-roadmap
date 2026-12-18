@@ -18,6 +18,10 @@ python3 -B estudio.py buscar memoria
 
 Definir prioriza términos y alias exactos e ignora acentos y mayúsculas. Buscar consulta títulos de notas y datos del catálogo. Para el contenido completo de las notas usa la búsqueda global de Obsidian.
 
+## Cuándo basta con un enlace externo
+
+Con `python3 estudio.py wiki "coherencia de caché"` obtienes un enlace Markdown a Wikipedia. Pégalo sobre el primer término que necesites explicar. Usa `--leer` para solicitar un extracto si tienes red. Puedes guardar el enlace del artículo concreto cuando confirmes el significado. Reserva las notas locales para tus propios modelos, experimentos y errores. Abre [[Def · Caché]] como ejemplo y [[Entrada de enciclopedia]] para copiar la estructura.
+
 ## Tu primera ficha
 
 Crea `aula/conceptos/Def · Línea de caché.md` si el nombre está libre. Conserva el prefijo, el título coincidente y la definición en una línea. Los alias son opcionales.

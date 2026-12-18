@@ -5,7 +5,7 @@ tipo: informe
 # Informe de validación
 
 %% gen:inicio %%
-*Sección generada por `sistema/motor/validar.py` el 2026-12-18 00:11.*
+*Sección generada por `sistema/motor/validar.py` el 2026-12-18 00:33.*
 
 **Resultado:** SIN ERRORES · 0 avisos
 
@@ -22,7 +22,7 @@ tipo: informe
 | rutas | 34 |
 | fuentes | 149 |
 | fuentes por acceso | {'restringido': 80, 'abierto': 69} |
-| enlaces comprobados | 8751 |
+| enlaces comprobados | 9432 |
 | mapas | 198 |
 | prerrequisitos entre areas | 105 |
 %% gen:fin %%

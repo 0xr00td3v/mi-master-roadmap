@@ -61,6 +61,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+¿Cuántos triángulos hacen falta para representar las seis caras planas de un cubo sin subdivisiones adicionales?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Dos por cuadrado, doce en total. Hay varias diagonales posibles.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-modeling --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Modelado geométrico](https://es.wikipedia.org/wiki/Special:Search?search=Modelado%20geom%C3%A9trico) · Geometric Modeling · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic geometric operations such as intersection calculation and proximity tests on 2D objects» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -81,6 +90,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

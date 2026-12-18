@@ -54,6 +54,15 @@ titulo_original: Social Context
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué grupo podría quedar excluido al exigir conectividad continua para estudiar?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Quienes tienen red inestable o costosa. Compara la experiencia con una copia local y sincronización diferida.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sep-context --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Contexto social](https://es.wikipedia.org/wiki/Special:Search?search=Contexto%20social) · Social Context · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Social implications (e.g., political and cultural ideologies) in a hyper-networked world where the capabilities and impact of social media, artificial intelligence, and computing in general are rapidly» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -74,6 +83,8 @@ titulo_original: Social Context
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [algorithmic fairness](https://arxiv.org/search/?query=algorithmic+fairness&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

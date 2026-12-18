@@ -37,6 +37,15 @@ titulo_original: Domain-Specific Software Security
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Prueba sin apuntes
+
+¿Qué requisito adicional considerar en software que muestra historias clínicas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Limita el acceso por función, registra accesos apropiadamente y protege datos sensibles según las obligaciones aplicables.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-13-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Seguridad específica de dominio](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20espec%C3%ADfica%20de%20dominio) · Domain-Specific Software Security · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security for Container and Cloud» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Domain-Specific Software Security
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [secure software development](https://arxiv.org/search/?query=secure+software+development&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

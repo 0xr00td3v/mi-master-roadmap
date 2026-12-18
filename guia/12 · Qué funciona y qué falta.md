@@ -6,6 +6,8 @@
 
 El aula ofrece un panel diario, un itinerario plano, biblioteca ampliable, definiciones con alias y seguimiento local por reto. En la versión documentada hay 15 retos, 100 conceptos y 288 entradas de catálogo. El atlas conserva 34 rutas, 55 áreas y 290 unidades. Estas cifras cambian al ampliar el repositorio.
 
+En [[Práctica por unidad]] hay una pregunta original y un contraste por unidad. Los talleres combinan esa pregunta con un caso compartido por área. [[Observatorio arXiv]] ofrece rutas para las 55 áreas. De ellas, 43 tienen unidades y 12 siguen como esquemas. La cobertura de actividades y los resultados técnicos no certifican el dominio ni garantizan la revisión de todas las lecturas.
+
 La navegación contextual cubre los retos iniciales. La biblioteca combina fichas anteriores y enlaces propuestos de acceso variable. El itinerario de C a Linux orienta prácticas, sin sustituir un curso completo de cada materia.
 
 ## Qué depende de ti
@@ -18,7 +20,7 @@ Para añadir un reto, copia uno de aula/retos, elige un número libre como 16 y 
 
 Para una unidad más extensa añade fundamentos matemáticos, contexto histórico, funcionamiento interno, lectura esencial y alternativas. Incluye un ejemplo resuelto, ejercicios de dificultad creciente, proyecto, evaluación independiente y una pregunta abierta. Conecta el resultado con otras disciplinas y cita tus fuentes.
 
-## Seis líneas de desarrollo pendientes
+## Límites y ampliaciones de las seis líneas
 
 1. **Enciclopedia**. Ampliar definiciones, diagramas y enlaces contextuales al resto de las unidades.
 2. **Biblioteca universitaria**. Verificar fuentes y capítulos, organizar cursos completos y ampliar la importación CSL JSON y la búsqueda con Poppler de [[Biblioteca híbrida]].

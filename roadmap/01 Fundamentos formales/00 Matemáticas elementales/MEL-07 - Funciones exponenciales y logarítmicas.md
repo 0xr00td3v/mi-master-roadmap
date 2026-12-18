@@ -54,6 +54,15 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Una tabla duplica su tamaño desde 8 hasta 1024. ¿Cuántas ampliaciones hace?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 1024/8=128=2⁷. Son siete duplicaciones y ocho tamaños si cuentas el inicial.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-07 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Funciones exponenciales y logarítmicas](https://es.wikipedia.org/wiki/Special:Search?search=Funciones%20exponenciales%20y%20logar%C3%ADtmicas) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Exponential Functions (Precalculus §4.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -74,6 +83,8 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

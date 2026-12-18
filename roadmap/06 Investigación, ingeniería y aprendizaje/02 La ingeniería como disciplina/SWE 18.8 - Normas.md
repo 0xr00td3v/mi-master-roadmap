@@ -38,6 +38,15 @@ titulo_original: Standards
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué diferencia una afirmación de conformidad de una declaración vaga de buenas prácticas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Identifica norma, versión, requisitos aplicables, evidencia de cada comprobación y excepciones justificadas.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-18-8 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Normas](https://es.wikipedia.org/wiki/Special:Search?search=Normas) · Standards · [[Def · Restricción de diseño|Restricción de diseño]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Diferencias entre norma, especificación y convención» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Standards
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [eess.SY](https://arxiv.org/list/eess.SY/recent) · [systems engineering](https://arxiv.org/search/?query=systems+engineering&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

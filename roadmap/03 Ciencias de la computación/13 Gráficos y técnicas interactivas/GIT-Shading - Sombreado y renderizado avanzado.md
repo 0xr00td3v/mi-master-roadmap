@@ -73,6 +73,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+¿Qué ocurre con la componente difusa de Lambert si la luz es perpendicular a la normal?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El producto escalar es cero, de modo que la contribución difusa directa de esa luz se anula.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-shading --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sombreado y renderizado avanzado](https://es.wikipedia.org/wiki/Special:Search?search=Sombreado%20y%20renderizado%20avanzado) · Shading and Advanced Rendering · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Solutions and approximations to the rendering equation, for example» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -93,6 +102,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

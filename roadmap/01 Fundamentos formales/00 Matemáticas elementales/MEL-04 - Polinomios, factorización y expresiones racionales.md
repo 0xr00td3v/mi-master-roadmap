@@ -70,6 +70,15 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Puedes sustituir (x²−9)/(x−3) por x+3 para todo x?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El factor x−3 se cancela solo si x≠3. La fracción original no está definida en 3.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Polinomios, factorización y expresiones racionales](https://es.wikipedia.org/wiki/Special:Search?search=Polinomios%2C%20factorizaci%C3%B3n%20y%20expresiones%20racionales) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Add and Subtract Polynomials (Elementary Algebra §6.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -90,6 +99,8 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

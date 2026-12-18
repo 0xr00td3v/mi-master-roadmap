@@ -66,6 +66,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+Interpola linealmente entre las posiciones 2 y 10 al recorrer una cuarta parte del intervalo.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 2+0,25×(10−2)=4. La velocidad es constante dentro del tramo.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-animation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Animación por computador](https://es.wikipedia.org/wiki/Special:Search?search=Animaci%C3%B3n%20por%20computador) · Computer Animation · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Principles of Animation: Squash and Stretch, Timing, Anticipation, Staging, Follow Through and Overlapping Action, Straight Ahead Action, and Pose-to-Pose Action, Slow In and Out, Arcs, Exaggeration, and» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -86,6 +95,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

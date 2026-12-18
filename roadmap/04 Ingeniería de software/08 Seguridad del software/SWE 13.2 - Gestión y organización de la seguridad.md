@@ -37,6 +37,15 @@ titulo_original: Security Management and Organization
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Prueba sin apuntes
+
+¿Quién debería aprobar una excepción temporal a un control de seguridad?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El responsable autorizado del riesgo, con alcance, fecha de caducidad y medidas compensatorias documentadas.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-13-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Gestión y organización de la seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20y%20organizaci%C3%B3n%20de%20la%20seguridad) · Security Management and Organization · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Capability Maturity Model» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Security Management and Organization
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [secure software development](https://arxiv.org/search/?query=secure+software+development&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

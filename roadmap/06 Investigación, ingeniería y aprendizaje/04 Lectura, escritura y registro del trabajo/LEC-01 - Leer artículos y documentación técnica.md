@@ -47,6 +47,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Un resumen promete una mejora de 40 %. ¿Qué buscarías en el texto completo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Métrica, línea base, tamaño de muestra, variación, condiciones de ejecución y límites de generalización.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-lec-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Leer artículos y documentación técnica](https://es.wikipedia.org/wiki/Special:Search?search=Leer%20art%C3%ADculos%20y%20documentaci%C3%B3n%20t%C3%A9cnica) · [[Def · Trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Multiple-pass reading» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -67,6 +76,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DL](https://arxiv.org/list/cs.DL/recent) · [scientific literature](https://arxiv.org/search/?query=scientific+literature&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -37,6 +37,15 @@ titulo_original: Software Security Fundamentals
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Prueba sin apuntes
+
+¿Qué propiedad debe mantener un exportador de notas privadas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Solo incluir registros que el usuario esté autorizado a leer y haya elegido exportar. Verifica el alcance con datos ficticios.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-13-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Fundamentos de seguridad del software](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20seguridad%20del%20software) · Software Security Fundamentals · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Security» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Software Security Fundamentals
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [secure software development](https://arxiv.org/search/?query=secure+software+development&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

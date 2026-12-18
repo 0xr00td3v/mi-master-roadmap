@@ -50,6 +50,15 @@ titulo_original: Simulation
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+Para una velocidad constante de 3 m/s, ¿qué desplazamiento corresponde a un paso de 20 ms?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 3×0,020=0,06 m. Confundir milisegundos con segundos multiplica el resultado por mil.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-simulation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Simulación](https://es.wikipedia.org/wiki/Special:Search?search=Simulaci%C3%B3n) · Simulation · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Collision detection and response» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -70,6 +79,8 @@ titulo_original: Simulation
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

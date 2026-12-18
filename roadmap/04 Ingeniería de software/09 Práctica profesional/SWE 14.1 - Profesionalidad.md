@@ -42,6 +42,15 @@ titulo_original: Professionalism
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Descubres una limitación que invalida una medición publicada. ¿Qué harías?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Documenta el problema, notifica a quienes dependen del resultado y publica una corrección trazable con el alcance del cambio.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-14-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Profesionalidad](https://es.wikipedia.org/wiki/Special:Search?search=Profesionalidad) · Professionalism · [[Def · Revisión por pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Accreditation, Certification and Qualification, and Licensing 1.1.1. Accreditation 1.1.2. Certification and Qualification 1.1.3. Licensing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -62,6 +71,8 @@ titulo_original: Professionalism
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [developer productivity](https://arxiv.org/search/?query=developer+productivity&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

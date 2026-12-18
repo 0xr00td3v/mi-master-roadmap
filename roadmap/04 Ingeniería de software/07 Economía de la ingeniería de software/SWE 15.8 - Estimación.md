@@ -35,6 +35,15 @@ titulo_original: Estimation
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué comunicar una estimación de 3 a 6 días en vez de una cifra única?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Muestra incertidumbre. Incluye supuestos y qué descubrimiento obligaría a actualizar el intervalo.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-8 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Estimación](https://es.wikipedia.org/wiki/Special:Search?search=Estimaci%C3%B3n) · Estimation · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Expert Judgment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -55,6 +64,8 @@ titulo_original: Estimation
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

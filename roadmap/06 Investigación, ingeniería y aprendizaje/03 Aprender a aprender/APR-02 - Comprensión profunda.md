@@ -60,6 +60,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo comprobar que entiendes un esquema de memoria más allá de repetirlo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Cambia el tamaño de página y predice qué dirección se modifica. Justifica cada paso con el mecanismo.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-apr-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Comprensión profunda](https://es.wikipedia.org/wiki/Special:Search?search=Comprensi%C3%B3n%20profunda) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Elaborative interrogation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -80,6 +89,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [spaced repetition](https://arxiv.org/search/?query=spaced+repetition&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

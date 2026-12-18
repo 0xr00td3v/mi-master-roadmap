@@ -36,6 +36,15 @@ titulo_original: For-Profit Decision-Making
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Un producto cuesta 600 al mes y deja margen de 12 por usuario. ¿Cuál es el umbral de equilibrio?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 50 usuarios cubren el coste fijo. Se necesitan más para obtener beneficio positivo.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Decisiones con ánimo de lucro](https://es.wikipedia.org/wiki/Special:Search?search=Decisiones%20con%20%C3%A1nimo%20de%20lucro) · For-Profit Decision-Making · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Minimum Acceptable Rate of Return» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -56,6 +65,8 @@ titulo_original: For-Profit Decision-Making
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

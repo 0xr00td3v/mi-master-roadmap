@@ -43,6 +43,15 @@ titulo_original: Coordination
 
 **Entrada** · [[Sistemas operativos]]
 
+### Prueba sin apuntes
+
+¿Por qué una barrera necesita conocer a los participantes de una fase?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Solo se libera cuando llegan todos los esperados. Si uno abandona sin avisar, los demás podrían esperar indefinidamente.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-pdc-coordination --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Coordinación](https://es.wikipedia.org/wiki/Special:Search?search=Coordinaci%C3%B3n) · Coordination · [[Def · Exclusión mutua|Exclusión mutua]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Dependencies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -63,6 +72,8 @@ titulo_original: Coordination
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DC](https://arxiv.org/list/cs.DC/recent) · [consensus protocols](https://arxiv.org/search/?query=consensus+protocols&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

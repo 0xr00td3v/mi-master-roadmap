@@ -55,6 +55,15 @@ titulo_original: Discrete Mathematics
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Puede un grafo simple no dirigido tener grados 3, 2, 2 y 2?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La suma 9 es impar y cada arista aporta dos al total. Es imposible.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-msf-discrete --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Matemáticas discretas (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=Matem%C3%A1ticas%20discretas%20%28CS2023%29) · Discrete Mathematics · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Sets, relations, functions, cardinality» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -75,6 +84,8 @@ titulo_original: Discrete Mathematics
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

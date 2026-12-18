@@ -40,6 +40,15 @@ titulo_original: Numerical Precision, Accuracy, and Error
 
 **Entrada** · [[Álgebra lineal]] · [[Cálculo y análisis]]
 
+### Prueba sin apuntes
+
+Un sensor siempre lee 9,8 cuando la referencia es 10. ¿Qué tipo de error sugiere?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Alta repetibilidad con sesgo de −0,2. La magnitud del error relativo es 2 %.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-10 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Precisión, exactitud y error numérico](https://es.wikipedia.org/wiki/Special:Search?search=Precisi%C3%B3n%2C%20exactitud%20y%20error%20num%C3%A9rico) · Numerical Precision, Accuracy, and Error · [[Def · Cancelación|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Error absoluto, relativo y cifras significativas» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Numerical Precision, Accuracy, and Error
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.NA](https://arxiv.org/list/math.NA/recent) · [floating point error](https://arxiv.org/search/?query=floating+point+error&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

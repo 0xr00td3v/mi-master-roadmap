@@ -65,6 +65,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+¿Por qué separar mecanismo y política en un planificador?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El cambio de contexto es el mecanismo. Elegir qué tarea sigue es la política, que puede variar sin rehacer todo el cambio.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-principles --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Principios de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Principios%20de%20los%20sistemas%20operativos) · Principles of Operating System · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Operating system software design and approaches (e.g., monolithic, layered, modular, micro-kernel, unikernel)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -85,6 +94,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

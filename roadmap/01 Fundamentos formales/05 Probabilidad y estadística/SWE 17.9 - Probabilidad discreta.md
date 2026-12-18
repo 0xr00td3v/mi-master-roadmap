@@ -41,6 +41,15 @@ titulo_original: Discrete Probability
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Con dos dados justos independientes, ¿qué probabilidad tiene sumar siete?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Seis pares ordenados de los 36 equiprobables. La probabilidad es 1/6.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-9 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Probabilidad discreta](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20discreta) · Discrete Probability · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Espacio muestral de dos lanzamientos de dados» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -61,6 +70,8 @@ titulo_original: Discrete Probability
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [uncertainty estimation](https://arxiv.org/search/?query=uncertainty+estimation&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

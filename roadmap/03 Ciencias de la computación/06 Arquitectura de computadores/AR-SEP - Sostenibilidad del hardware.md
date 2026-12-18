@@ -46,6 +46,15 @@ titulo_original: Sustainability Issues
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+Fabricar un equipo cuesta 300 kg de CO₂ equivalente y usarlo ahorra 50 kg anuales. ¿Cuándo compensa?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Seis años en el modelo lineal, suponiendo ahorro constante y sin otros cambios de ciclo de vida.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ar-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sostenibilidad del hardware](https://es.wikipedia.org/wiki/Special:Search?search=Sostenibilidad%20del%20hardware) · Sustainability Issues · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Environmental impacts of implementation decisions» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -66,6 +75,8 @@ titulo_original: Sustainability Issues
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [cache replacement](https://arxiv.org/search/?query=cache+replacement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -39,6 +39,15 @@ titulo_original: Software Engineering Management Tools
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Dos tarjetas del tablero llevan diez días en curso. ¿Qué indicador usarías antes de asignar más?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Edad del trabajo en curso y bloqueos. Revisa dependencias y límites de capacidad.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-9-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Herramientas de gestión](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20gesti%C3%B3n) · Software Engineering Management Tools · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Tablero de tareas y límites de trabajo simultáneo» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ titulo_original: Software Engineering Management Tools
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

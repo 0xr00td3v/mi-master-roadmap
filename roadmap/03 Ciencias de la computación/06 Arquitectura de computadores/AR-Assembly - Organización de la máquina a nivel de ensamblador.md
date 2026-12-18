@@ -76,6 +76,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+¿Por qué guardar un registro antes de llamar a otra función?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Si la convención permite al llamado sobrescribirlo, el llamador debe preservar cualquier valor que necesite después.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ar-assembly --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Organización de la máquina a nivel de ensamblador](https://es.wikipedia.org/wiki/Special:Search?search=Organizaci%C3%B3n%20de%20la%20m%C3%A1quina%20a%20nivel%20de%20ensamblador) · Assembly Level Machine Organization · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «von Neumann machine architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -96,6 +105,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [cache replacement](https://arxiv.org/search/?query=cache+replacement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

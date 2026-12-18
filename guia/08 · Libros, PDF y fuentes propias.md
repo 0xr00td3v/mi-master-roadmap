@@ -8,6 +8,10 @@ Empieza por una pregunta concreta. Para entender las páginas de memoria busca p
 
 Para un curso universitario identifica la edición, los prerrequisitos, una clase y su hoja de ejercicios. Para un repositorio busca la documentación de construcción, la licencia, la versión y una prueba pequeña. En [[Selección]] hay candidatos de MIT, Berkeley, otras universidades y GitHub. Verifica que el recurso y la sección sean los correctos antes de confiar en ellos.
 
+## Artículos de arXiv
+
+En [[Observatorio arXiv]] encontrarás las familias de investigación y una búsqueda por cada área del atlas. Prueba `python3 estudio.py arxiv temas`. Usa [[Articulos.pdf]] para descomponer una ecuación y [[Del PDF a la ecuación]] como ejercicio guiado.
+
 ## Registrar con Python
 
 Estas órdenes añaden entradas reales a [[Mis fuentes]]. Ejecuta únicamente las que te interesen. El orden es título, URL completa y tema.

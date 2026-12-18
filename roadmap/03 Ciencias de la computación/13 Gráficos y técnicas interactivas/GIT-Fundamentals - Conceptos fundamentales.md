@@ -77,6 +77,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+En una imagen de 800 por 600 con cuatro bytes por píxel, ¿cuánta memoria plana necesitas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 800×600×4=1920000 bytes sin compresión ni relleno.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-fundamentals --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Conceptos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20fundamentales) · Fundamental Concepts · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Uses of computer graphics and interactive techniques and their potential risks and abuses.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -97,6 +106,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

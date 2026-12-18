@@ -45,6 +45,15 @@ titulo_original: Economies of Computing
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué un servicio gratuito puede tener costes para quien lo usa?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Puede requerir tiempo, datos, publicidad o dependencia del proveedor. Evalúa también coste de abandonar el servicio.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sep-economies --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Economías de la computación](https://es.wikipedia.org/wiki/Special:Search?search=Econom%C3%ADas%20de%20la%20computaci%C3%B3n) · Economies of Computing · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Economic models: regulated and unregulated, monopolies, network effects, and open market; knowledge and attention economies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -65,6 +74,8 @@ titulo_original: Economies of Computing
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [algorithmic fairness](https://arxiv.org/search/?query=algorithmic+fairness&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

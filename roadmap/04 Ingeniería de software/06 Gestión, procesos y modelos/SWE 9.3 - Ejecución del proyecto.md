@@ -41,6 +41,15 @@ titulo_original: Software Project Execution
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Una tarea bloqueada impide tres entregas. ¿Qué revisarías antes de iniciar otra tarea?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Causa, responsable, dependencia y coste del retraso. Desbloquear puede aportar más valor que ampliar el trabajo en curso.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-9-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Ejecución del proyecto](https://es.wikipedia.org/wiki/Special:Search?search=Ejecuci%C3%B3n%20del%20proyecto) · Software Project Execution · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Implementation of Plans» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -61,6 +70,8 @@ titulo_original: Software Project Execution
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

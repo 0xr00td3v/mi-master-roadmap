@@ -51,6 +51,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Paradigmas y lenguajes de programación]]
 
+### Prueba sin apuntes
+
+Para sumar los primeros k elementos, ¿qué invariante relaciona acumulador e índice?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Antes de procesar i el acumulador equivale a la suma de los índices menores que i. En i=0 la suma es vacía.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-methodologies --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Metodologías de desarrollo formal](https://es.wikipedia.org/wiki/Special:Search?search=Metodolog%C3%ADas%20de%20desarrollo%20formal) · Formal Development Methodologies · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Especificación por precondiciones y postcondiciones» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -71,6 +80,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PL](https://arxiv.org/list/cs.PL/recent) · [compiler optimization](https://arxiv.org/search/?query=compiler+optimization&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

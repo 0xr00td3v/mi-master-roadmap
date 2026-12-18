@@ -69,6 +69,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Dos etapas en serie tardan 2 y 5 ms. ¿Qué tasa alcanza una tubería ideal tras llenarse?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La etapa lenta limita a un resultado cada 5 ms, unos 200 por segundo. La latencia inicial sigue siendo 7 ms.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sf-performance --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Rendimiento del sistema](https://es.wikipedia.org/wiki/Special:Search?search=Rendimiento%20del%20sistema) · System Performance · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Latencies in computer systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -89,6 +98,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PF](https://arxiv.org/list/cs.PF/recent) · [performance modeling](https://arxiv.org/search/?query=performance+modeling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

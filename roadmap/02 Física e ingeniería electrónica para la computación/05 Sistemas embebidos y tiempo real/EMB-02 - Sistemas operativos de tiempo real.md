@@ -37,6 +37,15 @@ estado: sin-empezar
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+Una tarea tarda hasta 3 ms y otra la bloquea 4 ms. ¿Puedes garantizar un plazo de 6 ms si ambas cotas coinciden?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> No. Solo bloqueo y ejecución pueden sumar 7 ms, incluso antes de otros costes.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-emb-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sistemas operativos de tiempo real](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20operativos%20de%20tiempo%20real) · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Real-time scheduling (rate monotonic, EDF)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SY](https://arxiv.org/list/cs.SY/recent) · [real time scheduling](https://arxiv.org/search/?query=real+time+scheduling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

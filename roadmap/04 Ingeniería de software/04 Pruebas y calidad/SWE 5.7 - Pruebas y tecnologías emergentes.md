@@ -38,6 +38,15 @@ titulo_original: Testing of and Testing Through Emerging Technologies
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Cómo evaluarías un modelo con resultados variables sin comparar un único texto exacto?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Define propiedades de salida, conjunto de casos, repeticiones, tolerancia y revisión de errores relevantes.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-5-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Pruebas y tecnologías emergentes](https://es.wikipedia.org/wiki/Special:Search?search=Pruebas%20y%20tecnolog%C3%ADas%20emergentes) · Testing of and Testing Through Emerging Technologies · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Testing of Emerging Technologies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Testing of and Testing Through Emerging Technologies
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

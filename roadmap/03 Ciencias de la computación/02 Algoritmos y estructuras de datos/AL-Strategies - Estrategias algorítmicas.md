@@ -61,6 +61,15 @@ titulo_original: Algorithmic Strategies
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+Con monedas 1, 3 y 4, ¿es óptimo tomar siempre la mayor para formar 6?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El método voraz da 4+1+1. Dos monedas de 3 mejoran la solución.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-al-strategies --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Estrategias algorítmicas](https://es.wikipedia.org/wiki/Special:Search?search=Estrategias%20algor%C3%ADtmicas) · Algorithmic Strategies · [[Def · Invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Paradigms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -81,6 +90,8 @@ titulo_original: Algorithmic Strategies
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DS](https://arxiv.org/list/cs.DS/recent) · [cache efficient algorithms](https://arxiv.org/search/?query=cache+efficient+algorithms&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

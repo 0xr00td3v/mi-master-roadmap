@@ -75,6 +75,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué pregunta revela mejor el uso real de una herramienta que preguntar si gusta?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Pide reconstruir la última vez que intentó una tarea y observar dónde se interrumpió, con consentimiento.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-hci-user --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Comprender al usuario](https://es.wikipedia.org/wiki/Special:Search?search=Comprender%20al%20usuario) · Understanding the User: Individual goals and interactions with others · [[Def · Accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «User-centered design and evaluation methods.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -95,6 +104,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [accessible interfaces](https://arxiv.org/search/?query=accessible+interfaces&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

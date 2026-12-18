@@ -33,6 +33,15 @@ titulo_original: Requirements Management Activities
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Cambia el máximo de minutos diarios de una aplicación. ¿Qué debe enlazar tu análisis de impacto?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La regla, sus formularios, validaciones, datos anteriores, documentación y pruebas de frontera.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-1-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Gestión de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20requisitos) · Requirements Management Activities · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Requirements Scrubbing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -53,6 +62,8 @@ titulo_original: Requirements Management Activities
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [requirements engineering](https://arxiv.org/search/?query=requirements+engineering&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

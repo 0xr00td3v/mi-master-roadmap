@@ -63,6 +63,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+Dos solicitudes empatan. ¿Qué sesgo puede introducir ordenar siempre por antigüedad del registro?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Quien llegó antes recibe ventaja persistente. Compara esperas por cohorte y declara el criterio de desempate.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-al-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sociedad, ética y profesión en algoritmia](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20algoritmia) · Society, Ethics, and the Profession · [[Def · Invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Social, ethical, and secure algorithms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -83,6 +92,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DS](https://arxiv.org/list/cs.DS/recent) · [cache efficient algorithms](https://arxiv.org/search/?query=cache+efficient+algorithms&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

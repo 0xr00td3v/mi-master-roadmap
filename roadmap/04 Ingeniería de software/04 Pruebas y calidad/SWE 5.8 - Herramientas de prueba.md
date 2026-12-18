@@ -38,6 +38,15 @@ titulo_original: Software Testing Tools
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Cómo distinguir un fallo intermitente de una dependencia de orden en pruebas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Ejecuta el caso aislado, repite con orden aleatorio y registra semillas. Revisa el estado compartido.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-5-8 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Herramientas de prueba](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20prueba) · Software Testing Tools · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Testing Tool Support and Selection» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Software Testing Tools
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -1,6 +1,6 @@
 # Réplica y publicación
 
-[[Campus]] · [[10 · De una pregunta a una publicación]] · [[Tutor y NotebookLM]]
+[[Observatorio arXiv]] · [[Campus]] · [[10 · De una pregunta a una publicación]] · [[Tutor y NotebookLM]]
 
 ## De un artículo a una prueba independiente
 

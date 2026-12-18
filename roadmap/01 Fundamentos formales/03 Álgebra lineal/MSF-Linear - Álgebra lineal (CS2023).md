@@ -55,6 +55,15 @@ titulo_original: Linear Algebra
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Un sistema tiene filas (1,2) y (2,4), con resultados 3 y 7. ¿Tiene solución?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La segunda fila duplica la primera, pero 7 no duplica 3. Las ecuaciones son incompatibles.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-msf-linear --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Álgebra lineal (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81lgebra%20lineal%20%28CS2023%29) · Linear Algebra · [[Def · Transformación lineal|Transformación lineal]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Vectors: definitions, vector operations, geometric interpretation, angles: Matrices: definition, matrix operations, meaning of Ax=b.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -75,6 +84,8 @@ titulo_original: Linear Algebra
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.NA](https://arxiv.org/list/math.NA/recent) · [low rank approximation](https://arxiv.org/search/?query=low+rank+approximation&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

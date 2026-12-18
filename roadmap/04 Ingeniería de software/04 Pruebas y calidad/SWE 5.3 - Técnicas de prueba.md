@@ -42,6 +42,15 @@ titulo_original: Test Techniques
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+El rango permitido es de 1 a 60. ¿Qué extremos probarías junto a un valor interior?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 0, 1, 60 y 61 cubren ambos límites y sus vecinos exteriores. Un valor como 30 representa el interior.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-5-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Técnicas de prueba](https://es.wikipedia.org/wiki/Special:Search?search=T%C3%A9cnicas%20de%20prueba) · Test Techniques · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Experience-Based Techniques 3.3.1. Error Guessing 3.3.2. Exploratory Testing 3.3.3. Further Experience-Based Techniques» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -62,6 +71,8 @@ titulo_original: Test Techniques
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

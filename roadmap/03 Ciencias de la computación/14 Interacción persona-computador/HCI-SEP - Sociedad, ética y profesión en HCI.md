@@ -74,6 +74,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué ofrecer rechazar y aceptar con visibilidad comparable?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Reduce presión inducida por el diseño y permite una elección informada. Comprueba que ambas acciones sean comprensibles.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-hci-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sociedad, ética y profesión en HCI](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20HCI) · Society, Ethics, and the Profession · [[Def · Accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Universal and user-centered design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -94,6 +103,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.HC](https://arxiv.org/list/cs.HC/recent) · [accessible interfaces](https://arxiv.org/search/?query=accessible+interfaces&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

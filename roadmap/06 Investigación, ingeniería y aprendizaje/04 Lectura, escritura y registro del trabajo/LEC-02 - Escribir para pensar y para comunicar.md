@@ -49,6 +49,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Reformula «el nuevo método es mucho mejor» como afirmación verificable.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Por ejemplo, en 20 ejecuciones del mismo caso la mediana bajó de 10 a 8 ms. Enlaza los datos y declara el entorno.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-lec-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Escribir para pensar y para comunicar](https://es.wikipedia.org/wiki/Special:Search?search=Escribir%20para%20pensar%20y%20para%20comunicar) · [[Def · Trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Explaining in one's own words» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -69,6 +78,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DL](https://arxiv.org/list/cs.DL/recent) · [scientific literature](https://arxiv.org/search/?query=scientific+literature&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

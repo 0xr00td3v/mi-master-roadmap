@@ -37,6 +37,15 @@ titulo_original: Identifying and Characterizing Intangible Assets
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo estudiar el valor de una mejor documentación interna?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Mide tiempo de incorporación, consultas repetidas y errores antes y después. Reconoce beneficios que no se monetizan fácilmente.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Activos intangibles](https://es.wikipedia.org/wiki/Special:Search?search=Activos%20intangibles) · Identifying and Characterizing Intangible Assets · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Identify Processes and Define Business Goals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Identifying and Characterizing Intangible Assets
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

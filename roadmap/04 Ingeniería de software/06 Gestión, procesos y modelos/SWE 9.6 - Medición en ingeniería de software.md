@@ -39,6 +39,15 @@ titulo_original: Software Engineering Measurement
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cuál es el tiempo de ciclo si una tarea comienza el día 2 a las 9 y termina el día 5 a las 9 sin excluir fines de semana?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 72 horas de calendario. El esfuerzo efectivo de trabajo puede ser distinto.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-9-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Medición en ingeniería de software](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n%20en%20ingenier%C3%ADa%20de%20software) · Software Engineering Measurement · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Establish and Sustain Measurement Commitment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ titulo_original: Software Engineering Measurement
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

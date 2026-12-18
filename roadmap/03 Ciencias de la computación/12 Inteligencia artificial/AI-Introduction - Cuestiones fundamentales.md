@@ -59,6 +59,15 @@ titulo_original: Fundamental Issues
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Prueba sin apuntes
+
+¿Por qué una única cifra de acierto no basta para valorar un agente?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Hay que fijar tarea, entorno, coste de errores y recursos. Compara con una línea base bajo las mismas condiciones.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ai-introduction --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Cuestiones fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Cuestiones%20fundamentales) · Fundamental Issues · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview of AI problems, Examples of successful recent AI applications» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -79,6 +88,8 @@ titulo_original: Fundamental Issues
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

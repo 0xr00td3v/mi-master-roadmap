@@ -69,6 +69,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Una transferencia descuenta saldo y falla antes de abonarlo. ¿Qué garantiza la atomicidad?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Que el conjunto se confirma entero o se revierte. El descuento aislado no debe persistir.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-dm-core --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Conceptos básicos de sistemas de bases de datos](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20b%C3%A1sicos%20de%20sistemas%20de%20bases%20de%20datos) · Core Database System Concepts · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Purpose and advantages of database systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -89,6 +98,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DB](https://arxiv.org/list/cs.DB/recent) · [query optimization](https://arxiv.org/search/?query=query+optimization&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

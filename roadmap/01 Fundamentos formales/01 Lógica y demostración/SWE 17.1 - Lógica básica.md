@@ -38,6 +38,15 @@ titulo_original: Basic Logic
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cuándo es falsa la proposición «si compila, pasa las pruebas»?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Solo si compila y falla alguna prueba. Una compilación fallida no refuta esa implicación lógica.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Lógica básica](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20b%C3%A1sica) · Basic Logic · [[Def · Implicación|Implicación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Propositional Logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Basic Logic
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.LO](https://arxiv.org/list/math.LO/recent) · [proof theory](https://arxiv.org/search/?query=proof+theory&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

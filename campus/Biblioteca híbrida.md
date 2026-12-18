@@ -2,6 +2,8 @@
 
 [[Campus]] · [[Catálogo]] · [[Mis fuentes]] · [[08 · Libros, PDF y fuentes propias]] · [[Acceso a fuentes]]
 
+Para investigar con artículos y fórmulas, abre [[Observatorio arXiv]]. Elige una lectura, guarda la versión y comprueba un cálculo con [[Del PDF a la ecuación]].
+
 ## Resolver una duda sin crear una ficha
 
 ```bash

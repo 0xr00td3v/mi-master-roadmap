@@ -53,6 +53,15 @@ titulo_original: Mobility
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué cambiar de punto de acceso no siempre cambia la dirección IP?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El nuevo enlace puede seguir dentro de la misma subred. El cambio físico y el cambio de red IP son distintos.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-nc-mobility --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Movilidad](https://es.wikipedia.org/wiki/Special:Search?search=Movilidad) · Mobility · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Principles of cellular communication (e.g., 4G, 5G)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -73,6 +82,8 @@ titulo_original: Mobility
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.NI](https://arxiv.org/list/cs.NI/recent) · [congestion control](https://arxiv.org/search/?query=congestion+control&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

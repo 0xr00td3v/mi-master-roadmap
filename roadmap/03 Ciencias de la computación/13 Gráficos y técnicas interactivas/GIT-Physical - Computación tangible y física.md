@@ -63,6 +63,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+Un botón físico genera varios cambios al pulsarlo una vez. ¿Cómo distinguir pulsación y rebote?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Registra tiempos y exige estabilidad durante un intervalo justificado por las mediciones. Prueba también pulsaciones consecutivas reales.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-physical --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Computación tangible y física](https://es.wikipedia.org/wiki/Special:Search?search=Computaci%C3%B3n%20tangible%20y%20f%C3%ADsica) · Tangible/Physical Computing · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Interaction with the physical world» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -83,6 +92,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

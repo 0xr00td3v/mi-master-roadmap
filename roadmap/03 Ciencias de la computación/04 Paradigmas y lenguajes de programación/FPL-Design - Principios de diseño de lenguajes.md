@@ -59,6 +59,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+¿Qué coste tiene permitir conversiones implícitas entre texto y números?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Reduce escritura pero puede volver ambiguo el significado de una suma. Define y prueba el caso de un número y una cadena.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-design --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Principios de diseño de lenguajes](https://es.wikipedia.org/wiki/Special:Search?search=Principios%20de%20dise%C3%B1o%20de%20lenguajes) · Design Principles of Programming Languages · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Language design principles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -79,6 +88,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PL](https://arxiv.org/list/cs.PL/recent) · [type systems](https://arxiv.org/search/?query=type+systems&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

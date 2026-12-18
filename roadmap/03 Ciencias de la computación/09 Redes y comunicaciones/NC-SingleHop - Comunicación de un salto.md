@@ -57,6 +57,15 @@ titulo_original: Single Hop Communication
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué sucede si dos estaciones transmiten a la vez por un medio compartido sin coordinación?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Las señales pueden interferir y obligar a retransmitir. Un reparto temporal evita esa coincidencia.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-nc-singlehop --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Comunicación de un salto](https://es.wikipedia.org/wiki/Special:Search?search=Comunicaci%C3%B3n%20de%20un%20salto) · Single Hop Communication · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Introduction to modulation, bandwidth, and communication media» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -77,6 +86,8 @@ titulo_original: Single Hop Communication
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.NI](https://arxiv.org/list/cs.NI/recent) · [congestion control](https://arxiv.org/search/?query=congestion+control&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

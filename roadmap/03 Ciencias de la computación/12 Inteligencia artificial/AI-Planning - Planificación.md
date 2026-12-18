@@ -58,6 +58,15 @@ titulo_original: Planning
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Prueba sin apuntes
+
+Una puerta requiere llave y la llave está en otra sala. ¿Qué condición debe resolver primero el plan?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Debe alcanzar la llave, recogerla y llegar a la puerta antes de desbloquear. Verifica los efectos de cada acción.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ai-planning --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Planificación](https://es.wikipedia.org/wiki/Special:Search?search=Planificaci%C3%B3n) · Planning · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Review of propositional and first-order logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -78,6 +87,8 @@ titulo_original: Planning
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

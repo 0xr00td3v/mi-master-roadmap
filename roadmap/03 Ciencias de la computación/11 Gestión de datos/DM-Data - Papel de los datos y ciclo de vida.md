@@ -56,6 +56,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Si corriges un dato de origen, ¿qué informes debes revisar?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Sigue las dependencias desde la fuente hacia transformaciones, agregados y salidas materializadas. Registra la versión corregida.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-dm-data --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Papel de los datos y ciclo de vida](https://es.wikipedia.org/wiki/Special:Search?search=Papel%20de%20los%20datos%20y%20ciclo%20de%20vida) · The Role of Data and the Data Life Cycle · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The Data Life Cycle: Creation-Processing-Review/Reporting-Retention/Retrieval-Destruction (See also: SEP-Context, SEP-Ethical-Analysis, SEP-Professional-Ethics» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -76,6 +85,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DB](https://arxiv.org/list/cs.DB/recent) · [query optimization](https://arxiv.org/search/?query=query+optimization&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

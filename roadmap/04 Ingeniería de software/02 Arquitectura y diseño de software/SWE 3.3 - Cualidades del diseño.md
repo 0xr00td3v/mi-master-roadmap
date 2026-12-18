@@ -44,6 +44,15 @@ titulo_original: Software Design Qualities
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué favorece que un cambio de formato solo afecte a un módulo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Alta cohesión en el lector y dependencias mediante una interfaz pequeña. Comprueba el alcance con una variante real.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-3-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Cualidades del diseño](https://es.wikipedia.org/wiki/Special:Search?search=Cualidades%20del%20dise%C3%B1o) · Software Design Qualities · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Concurrency» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -64,6 +73,8 @@ titulo_original: Software Design Qualities
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software architecture](https://arxiv.org/search/?query=software+architecture&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

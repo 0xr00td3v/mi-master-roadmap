@@ -38,6 +38,15 @@ titulo_original: Key Issues in Software Maintenance
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Por qué puede ser costoso cambiar una constante que aparece en muchos módulos?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Puede representar contratos distintos y datos históricos. Identifica el significado de cada uso antes de centralizarla.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-7-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Cuestiones clave del mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Cuestiones%20clave%20del%20mantenimiento) · Key Issues in Software Maintenance · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Technical Issues 2.1.1. Limited Understanding 2.1.2. Testing 2.1.3. Impact Analysis 2.1.4. Maintainability» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Key Issues in Software Maintenance
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

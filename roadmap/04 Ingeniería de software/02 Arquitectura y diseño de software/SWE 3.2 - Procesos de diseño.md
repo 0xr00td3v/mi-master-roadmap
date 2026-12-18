@@ -38,6 +38,15 @@ titulo_original: Software Design Processes
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo reducirías el riesgo al rediseñar la lectura de notas existentes?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Fija ejemplos de compatibilidad, construye un lector alternativo y compara ambas salidas antes de sustituir el anterior.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-3-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Procesos de diseño](https://es.wikipedia.org/wiki/Special:Search?search=Procesos%20de%20dise%C3%B1o) · Software Design Processes · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «High-Level Design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Software Design Processes
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software architecture](https://arxiv.org/search/?query=software+architecture&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

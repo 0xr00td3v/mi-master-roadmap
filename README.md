@@ -2,13 +2,28 @@
 
 [Campus](campus/Campus.md) · [Cuaderno imprimible A4](campus/papel/Cuaderno.pdf) · [Calendario y evaluación](campus/Evaluaci%C3%B3n%20y%20calendario.md) · [Proyectos externos](campus/ingenieria/Proyectos%20externos%20y%20Git.md) · [Platzi](campus/cursos/Platzi%20y%20cursos%20universitarios.md)
 
+[Observatorio arXiv](campus/investigacion/Observatorio%20arXiv.md) · [De un PDF a una ecuación en Python](campus/investigacion/Del%20PDF%20a%20la%20ecuaci%C3%B3n.md) · [Hojas para artículos](campus/papel/Articulos.pdf)
+
+[Práctica por unidad](campus/Pr%C3%A1ctica%20por%20unidad.md) · [290 preguntas en PDF](campus/papel/Preguntas.pdf) · [Respuestas en PDF](campus/papel/Contrastes.pdf)
+
 Abre esta carpeta como bóveda de Obsidian para seguir los enlaces internos. El PDF se puede imprimir directamente. Usa Python 3.10+ para el aula. Poppler permite buscar en PDF y ReportLab solo se necesita si regeneras las plantillas. El ejemplo de proyecto independiente requiere Git, make, un shell POSIX y cc.
 
-Abre esta carpeta en Obsidian y empieza por [Inicio](Inicio.md). Consulta el [manual de estudio](Manual%20de%20estudio.md) para organizar la semana, registrar pruebas y ampliar la biblioteca.
+Empieza por [Inicio](Inicio.md). Consulta el [manual de estudio](Manual%20de%20estudio.md) para organizar la semana, registrar pruebas y ampliar la biblioteca.
 
-Con Python 3.10+ ejecuta `python3 estudio.py hoy`. El [primer laboratorio](aula/retos/01%20·%20Terminal%20y%20primer%20programa.md) requiere un compilador de C.
+Para mantener tu panel diario fuera de Git, ejecuta `python3 estudio.py hoy --privado` y abre `aula/privado/Mi día.md`. El ajuste se conserva. Sin ese ajuste el panel es `aula/Hoy.md`. El [primer laboratorio](aula/retos/01%20·%20Terminal%20y%20primer%20programa.md) requiere un compilador de C.
 
 [Guía completa por capítulos](guia/00%20·%20Guía%20completa.md) · [Primera sesión](guia/01%20·%20Primer%20día.md)
+
+## Prueba una sesión
+
+```bash
+python3 estudio.py definir caché
+python3 estudio.py examen --tema OS-Memory --cantidad 1
+python3 estudio.py semana 45,60,0,60,45,90,15 --curso "Platzi Git"
+python3 estudio.py arxiv buscar "virtual memory" --categoria cs.OS
+```
+
+Usa `python3 -B sistema/comprobar.py` para verificar en una copia temporal las pruebas, índices, mapas, talleres y enlaces internos. Instala Git, make, cc y Poppler para cubrir las pruebas de proyectos y PDF.
 
 ## Capítulos de la guía
 

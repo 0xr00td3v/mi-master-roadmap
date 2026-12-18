@@ -58,6 +58,15 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 1* © OpenStax (
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+La potencia es P(t)=2t vatios durante tres segundos. ¿Cuánta energía se consume?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La integral de 0 a 3 es 9 julios. Multiplicar por la potencia final daría el doble.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-12 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Cálculo para ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=C%C3%A1lculo%20para%20ingenier%C3%ADa) · Engineering Calculus · [[Def · Derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Tasa de cambio de una señal y unidades de la derivada» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -78,6 +87,8 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 1* © OpenStax (
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CA](https://arxiv.org/list/math.CA/recent) · [approximation of functions](https://arxiv.org/search/?query=approximation+of+functions&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

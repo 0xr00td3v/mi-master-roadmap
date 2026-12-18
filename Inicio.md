@@ -8,6 +8,8 @@ titulo: Master Roadmap
 
 **[[Campus|Campus y herramientas]]** · [[Cuaderno.pdf|Plantillas en PDF]] · [[Evaluación y calendario|Organizar mi semana]]
 
+[[Práctica por unidad|Preguntas por materia]] · [[Observatorio arXiv|Investigación con arXiv]] · [[Del PDF a la ecuación|Una fórmula en Python]]
+
 **[[00 · Guía completa|Guía completa por capítulos]]** · [[01 · Primer día|Primera sesión]]
 
 **[[Hoy|Continuar estudiando]]** · [[Manual de estudio|Cómo usar el aula]]

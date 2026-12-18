@@ -81,6 +81,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cuántos caracteres útiles admite un búfer de ocho bytes para una cadena C de caracteres de un byte?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Como máximo siete, reservando uno para el terminador. Comprueba la longitud antes de escribir.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sec-coding --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Programación segura](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20segura) · Secure Coding · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Common vulnerabilities and weaknesses» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -101,6 +110,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CR](https://arxiv.org/list/cs.CR/recent) · [access control](https://arxiv.org/search/?query=access+control&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

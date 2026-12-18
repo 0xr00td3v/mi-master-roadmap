@@ -77,6 +77,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué una consulta que devuelve casi todas las filas podría ignorar un índice?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Recorrer la tabla de forma secuencial puede costar menos que buscar casi todas las filas mediante accesos adicionales.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-dm-processing --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Procesamiento de consultas](https://es.wikipedia.org/wiki/Special:Search?search=Procesamiento%20de%20consultas) · Query Processing · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Page structures» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -97,6 +106,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DB](https://arxiv.org/list/cs.DB/recent) · [query optimization](https://arxiv.org/search/?query=query+optimization&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

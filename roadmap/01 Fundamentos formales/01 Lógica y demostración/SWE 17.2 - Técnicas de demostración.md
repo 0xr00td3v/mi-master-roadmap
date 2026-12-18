@@ -40,6 +40,15 @@ titulo_original: Proof Techniques
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Demuestra que la suma de dos impares es par sin probar casos individuales.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Escribe 2a+1 y 2b+1. Su suma es 2(a+b+1), múltiplo entero de dos.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Técnicas de demostración](https://es.wikipedia.org/wiki/Special:Search?search=T%C3%A9cnicas%20de%20demostraci%C3%B3n) · Proof Techniques · [[Def · Implicación|Implicación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Direct Proof» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Proof Techniques
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.LO](https://arxiv.org/list/math.LO/recent) · [proof theory](https://arxiv.org/search/?query=proof+theory&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

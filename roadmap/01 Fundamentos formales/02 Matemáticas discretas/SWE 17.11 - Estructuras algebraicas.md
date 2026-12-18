@@ -37,6 +37,15 @@ titulo_original: Algebraic Structures
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Forman los naturales positivos un grupo bajo suma?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Falta el neutro 0 y tampoco hay inversos aditivos. La asociatividad por sí sola no basta.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-11 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Estructuras algebraicas](https://es.wikipedia.org/wiki/Special:Search?search=Estructuras%20algebraicas) · Algebraic Structures · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Group» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Algebraic Structures
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

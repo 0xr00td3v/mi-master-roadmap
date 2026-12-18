@@ -40,6 +40,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Diseña una máquina que marque si ha recibido una cantidad impar de unos.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Dos estados, par inicial e impar. Un uno conmuta y un cero mantiene el estado.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-dig-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Lógica secuencial y máquinas de estados](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20secuencial%20y%20m%C3%A1quinas%20de%20estados) · [[Def · Álgebra de Boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Latches and flip-flops» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [logic synthesis](https://arxiv.org/search/?query=logic+synthesis&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

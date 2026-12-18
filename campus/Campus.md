@@ -10,6 +10,8 @@ Prueba [[01 · Terminal y primer programa]] en papel, verifica tu predicción y 
 |---|---|---|
 | Preparar mi espacio | [[Archivo físico y pared]] | Hoja con código de archivo |
 | Organizar los próximos siete días | [[Evaluación y calendario]] | Semana en Markdown e iCalendar |
+| Probar lo que recuerdo | [[Práctica por unidad]] | Intento y fecha de repaso |
+| Leer artículos científicos | [[Observatorio arXiv]] · [[Del PDF a la ecuación]] | [[Articulos.pdf|Fórmula y réplica en papel]] |
 | Profundizar en un tema | [[Seminarios por área]] | Variante resuelta sin notas |
 | Buscar una palabra | [[Glosario]] o [[Biblioteca híbrida]] | Definición en contexto |
 | Llevar un curso y acreditar lo aprendido | [[Platzi y cursos universitarios]] | [[Curso y certificado]] |
@@ -45,4 +47,6 @@ Si una búsqueda no devuelve páginas, prueba con una palabra que esté impresa 
 
 ## Qué editar
 
-Los contenidos personales van a trabajo/. Los datos locales de agenda se guardan en aula/privado y el historial de retos en aula/avance.json. Git los ignora por defecto en este proyecto. Haz copia de seguridad privada. Comprueba siempre git status antes de compartir notas o referencias. No hay conexión automática a tus cuentas de Platzi, NotebookLM o GitHub.
+Para mantener el panel diario fuera de Git activa `python3 estudio.py hoy --privado` y abre aula/privado/Mi día.md. Los enlaces a Hoy siguen apuntando al panel compartido. Consulta [[11 · Comandos, mantenimiento y Git]].
+
+Los contenidos personales van a trabajo/. Esta carpeta sí puede entrar en Git. Los datos locales de agenda se guardan en aula/privado y el historial de retos en aula/avance.json. Git los ignora por defecto en este proyecto. Haz copia de seguridad privada. Comprueba siempre git status antes de compartir notas o referencias. No hay conexión automática a tus cuentas de Platzi, NotebookLM o GitHub.

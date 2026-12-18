@@ -68,6 +68,15 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Mide la latencia típica en 1, 2, 2, 3 y 92 ms. ¿Por qué informar dos medidas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La mediana es 2 ms y la media 20 ms. La demora extrema pesa mucho en la segunda.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-msf-statistics --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Estadística](https://es.wikipedia.org/wiki/Special:Search?search=Estad%C3%ADstica) · Statistics · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic definitions and concepts: populations, samples, measures of central tendency, variance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -88,6 +97,8 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [uncertainty estimation](https://arxiv.org/search/?query=uncertainty+estimation&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

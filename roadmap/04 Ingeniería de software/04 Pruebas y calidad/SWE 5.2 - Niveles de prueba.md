@@ -37,6 +37,15 @@ titulo_original: Test Levels
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Dónde probarías que el archivo escrito por el exportador se vuelve a leer sin pérdidas?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> En integración entre escritor y lector, además de las pruebas unitarias de cada componente.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-5-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Niveles de prueba](https://es.wikipedia.org/wiki/Special:Search?search=Niveles%20de%20prueba) · Test Levels · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The Target of the Test 2.1.1. Unit Testing 2.1.2. Integration Testing 2.1.3. System Testing 2.1.4. Acceptance Testing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Test Levels
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

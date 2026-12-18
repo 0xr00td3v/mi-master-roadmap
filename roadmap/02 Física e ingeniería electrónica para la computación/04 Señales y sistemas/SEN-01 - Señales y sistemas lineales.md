@@ -39,6 +39,15 @@ estado: sin-empezar
 
 **Entrada** · [[Cálculo y análisis]]
 
+### Prueba sin apuntes
+
+¿Es lineal el sistema y=2x+1?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Con entrada cero da uno. Incumple la condición de homogeneidad.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-sen-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Señales y sistemas lineales](https://es.wikipedia.org/wiki/Special:Search?search=Se%C3%B1ales%20y%20sistemas%20lineales) · [[Def · Muestreo|Muestreo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Continuous and discrete-time signals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [eess.SP](https://arxiv.org/list/eess.SP/recent) · [signal reconstruction](https://arxiv.org/search/?query=signal+reconstruction&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

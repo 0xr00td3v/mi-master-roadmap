@@ -52,6 +52,15 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 3* © OpenStax (
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Para f(x,y)=x²+3y², ¿en qué dirección desciende más rápido en (1,1)?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> En la dirección de (−2,−6), el opuesto del gradiente. Divide por √40 para longitud unitaria.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-cal-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Cálculo multivariable y optimización](https://es.wikipedia.org/wiki/Special:Search?search=C%C3%A1lculo%20multivariable%20y%20optimizaci%C3%B3n) · [[Def · Derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Partial derivatives and gradients» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -72,6 +81,8 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 3* © OpenStax (
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CA](https://arxiv.org/list/math.CA/recent) · [approximation of functions](https://arxiv.org/search/?query=approximation+of+functions&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

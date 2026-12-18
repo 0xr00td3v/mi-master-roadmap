@@ -64,6 +64,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Álgebra lineal]]
 
+### Prueba sin apuntes
+
+Dos fragmentos opacos cubren el mismo píxel. ¿Cómo decide el búfer de profundidad cuál queda?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Compara la profundidad almacenada con la entrante según la convención y conserva la más cercana.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-git-rendering --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Renderizado aplicado](https://es.wikipedia.org/wiki/Special:Search?search=Renderizado%20aplicado) · Applied Rendering and Techniques · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Object and scene modeling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -84,6 +93,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GR](https://arxiv.org/list/cs.GR/recent) · [rendering methods](https://arxiv.org/search/?query=rendering+methods&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

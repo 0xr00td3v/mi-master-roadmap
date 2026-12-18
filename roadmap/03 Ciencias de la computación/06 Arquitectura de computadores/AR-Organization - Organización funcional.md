@@ -62,6 +62,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+Una instrucción necesita el resultado de la anterior. ¿Qué problema surge en una tubería?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Una dependencia de lectura tras escritura puede exigir reenvío del resultado o esperar ciclos hasta que esté listo.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ar-organization --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Organización funcional](https://es.wikipedia.org/wiki/Special:Search?search=Organizaci%C3%B3n%20funcional) · Functional Organization · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Implementation of simple datapaths, including instruction pipelining, hazard detection, and resolution (e.g., stalls, forwarding)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -82,6 +91,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [cache replacement](https://arxiv.org/search/?query=cache+replacement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

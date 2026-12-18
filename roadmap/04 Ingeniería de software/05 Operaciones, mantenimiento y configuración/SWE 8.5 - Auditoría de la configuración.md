@@ -38,6 +38,15 @@ titulo_original: Software Configuration Auditing
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+Un binario tiene la etiqueta correcta. ¿Qué comprobarías en una auditoría de configuración?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Contrasta su origen, dependencias, configuración de compilación y evidencia de construcción con la línea base aprobada.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-8-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Auditoría de la configuración](https://es.wikipedia.org/wiki/Special:Search?search=Auditor%C3%ADa%20de%20la%20configuraci%C3%B3n) · Software Configuration Auditing · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Functional Configuration Audit» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Software Configuration Auditing
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

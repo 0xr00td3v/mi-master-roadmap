@@ -73,6 +73,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+Un archivo solo permite lectura a un rol. ¿Qué dos pruebas mínimas requiere el contrato?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Comprueba lectura correcta y rechazo de escritura con ese rol, verificando que el contenido permanece igual.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-os-protection --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Protección y seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Protecci%C3%B3n%20y%20seguridad) · Protection and Safety · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview of operating system security mechanisms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -93,6 +102,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.OS](https://arxiv.org/list/cs.OS/recent) · [virtual memory](https://arxiv.org/search/?query=virtual+memory&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

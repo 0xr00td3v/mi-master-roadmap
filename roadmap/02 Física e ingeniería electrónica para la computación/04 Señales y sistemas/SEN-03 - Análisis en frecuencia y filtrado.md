@@ -40,6 +40,15 @@ estado: sin-empezar
 
 **Entrada** · [[Cálculo y análisis]]
 
+### Prueba sin apuntes
+
+¿Qué hace el promedio de dos muestras consecutivas con una señal alternante +1,−1?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Cancela la alternancia tras la primera pareja y conserva constantes. Es un filtro de paso bajo elemental.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-sen-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Análisis en frecuencia y filtrado](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20en%20frecuencia%20y%20filtrado) · [[Def · Muestreo|Muestreo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Fourier series and transform» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [eess.SP](https://arxiv.org/list/eess.SP/recent) · [signal reconstruction](https://arxiv.org/search/?query=signal+reconstruction&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

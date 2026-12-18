@@ -62,6 +62,15 @@ titulo_original: Computing History
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué conviene comparar una máquina histórica con las restricciones de su época?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El coste, la memoria y las necesidades disponibles condicionaban el diseño. Evita atribuirle objetivos posteriores sin evidencia.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sep-history --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Historia de la computación (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=Historia%20de%20la%20computaci%C3%B3n%20%28CS2023%29) · Computing History · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The history of computing: hardware, software, and human/organizational.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -82,6 +91,8 @@ titulo_original: Computing History
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GL](https://arxiv.org/list/cs.GL/recent) · [history of computing](https://arxiv.org/search/?query=history+of+computing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

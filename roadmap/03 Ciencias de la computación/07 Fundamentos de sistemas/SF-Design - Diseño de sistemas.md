@@ -52,6 +52,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Un cliente repite una solicitud tras un corte. ¿Cómo evitar registrar dos veces la misma compra?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Usa un identificador estable por operación y registra atómicamente su resultado para reutilizarlo ante reintentos.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sf-design --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Diseño de sistemas](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20sistemas) · System Design · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Common criteria of system design (e.g., liveness, safety, robustness, scalability, and security)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -72,6 +81,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PF](https://arxiv.org/list/cs.PF/recent) · [performance modeling](https://arxiv.org/search/?query=performance+modeling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

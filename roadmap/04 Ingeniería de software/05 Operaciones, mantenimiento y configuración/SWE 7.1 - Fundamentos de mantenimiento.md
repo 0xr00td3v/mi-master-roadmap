@@ -41,6 +41,15 @@ titulo_original: Software Maintenance Fundamentals
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+Actualizar el lector porque cambió el formato externo, ¿qué tipo de mantenimiento representa?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Adaptativo. Se conserva la utilidad ante un cambio del entorno.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-7-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Fundamentos de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20mantenimiento) · Software Maintenance Fundamentals · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Definitions and Terminology» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -61,6 +70,8 @@ titulo_original: Software Maintenance Fundamentals
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

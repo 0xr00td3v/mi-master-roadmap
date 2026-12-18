@@ -37,6 +37,15 @@ titulo_original: Closure
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué conservar al cerrar un proyecto de investigación de software?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Versión final, resultados y datos permitidos, instrucciones de reproducción, decisiones, limitaciones y responsable de mantenimiento.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-9-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Cierre](https://es.wikipedia.org/wiki/Special:Search?search=Cierre) · Closure · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Determining Closure» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Closure
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -71,6 +71,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Prueba sin apuntes
+
+¿Por qué una bolsa de palabras puede confundir «Ana llama a Luis» y «Luis llama a Ana»?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Las frecuencias son iguales pero el orden cambia los roles. Una representación secuencial conserva esa información.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ai-nlp --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Procesamiento del lenguaje natural](https://es.wikipedia.org/wiki/Special:Search?search=Procesamiento%20del%20lenguaje%20natural) · Natural Language Processing · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Deterministic and stochastic grammars» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -91,6 +100,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

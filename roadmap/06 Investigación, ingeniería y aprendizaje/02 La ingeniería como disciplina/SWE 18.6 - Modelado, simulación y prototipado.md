@@ -37,6 +37,15 @@ titulo_original: Modeling, Simulation, and Prototyping
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo comprobar si un simulador de caída libre sirve para un experimento corto?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Compara con una solución analítica o mediciones independientes, reduce el paso temporal y declara el rango donde ignorar rozamiento es razonable.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-18-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Modelado, simulación y prototipado](https://es.wikipedia.org/wiki/Special:Search?search=Modelado%2C%20simulaci%C3%B3n%20y%20prototipado) · Modeling, Simulation, and Prototyping · [[Def · Restricción de diseño|Restricción de diseño]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Modeling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Modeling, Simulation, and Prototyping
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [eess.SY](https://arxiv.org/list/eess.SY/recent) · [systems engineering](https://arxiv.org/search/?query=systems+engineering&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

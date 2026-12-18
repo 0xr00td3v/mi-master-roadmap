@@ -68,6 +68,15 @@ titulo_original: Complexity
 
 **Entrada** · [[Lógica y demostración]]
 
+### Prueba sin apuntes
+
+Si duplicas n, ¿cómo cambia el término dominante n² frente a n?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El cuadrático se multiplica por cuatro y el lineal por dos. No predice por sí solo el tiempo a tamaño pequeño.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-al-complexity --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Complejidad](https://es.wikipedia.org/wiki/Special:Search?search=Complejidad) · Complexity · [[Def · Autómata finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Complexity Analysis Framework» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -88,6 +97,8 @@ titulo_original: Complexity
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CC](https://arxiv.org/list/cs.CC/recent) · [computational complexity](https://arxiv.org/search/?query=computational+complexity&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

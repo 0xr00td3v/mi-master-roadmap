@@ -39,6 +39,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo distinguir un artículo que demuestra un resultado de otro que solo lo cita?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Sigue la referencia y localiza método, datos o demostración en la fuente original. Anota limitaciones de acceso.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-inv-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Revisión de literatura y lectura crítica](https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20de%20literatura%20y%20lectura%20cr%C3%ADtica) · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Finding and following references» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [experimental design](https://arxiv.org/search/?query=experimental+design&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -60,6 +60,15 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Un área cuadrada mide 49. ¿Qué soluciones algebraicas y físicas hay para su lado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> x²=49 admite ±7. Una longitud selecciona 7.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-05 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Raíces y ecuaciones cuadráticas](https://es.wikipedia.org/wiki/Special:Search?search=Ra%C3%ADces%20y%20ecuaciones%20cuadr%C3%A1ticas) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Simplify and Use Square Roots (Elementary Algebra §9.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -80,6 +89,8 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

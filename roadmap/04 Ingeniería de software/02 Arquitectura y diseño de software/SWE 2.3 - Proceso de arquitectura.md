@@ -40,6 +40,15 @@ titulo_original: Software Architecture Process
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Antes de dividir un servicio, ¿qué incertidumbre resolverías con un prototipo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Mide si el componente requiere escala independiente y cuánto cuestan las llamadas adicionales a igual carga.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-2-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Proceso de arquitectura](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20arquitectura) · Software Architecture Process · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Architecture in Context 3.1.1. Relation of Architecture to Design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Software Architecture Process
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software architecture](https://arxiv.org/search/?query=software+architecture&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

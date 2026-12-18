@@ -31,8 +31,14 @@ class Aula(unittest.TestCase):
                 self.assertEqual(result.returncode == 0, ok, result.stderr)
                 return result.stdout
 
-            self.assertIn("Abre [[01", cli("hoy"))
+            (root/"aula/privado/panel-local").unlink(missing_ok=True)
+            (root/"aula/Hoy.md").write_text("Panel compartido")
+            self.assertIn("Abre [[01", cli("hoy", "--privado"))
             self.assertIn("Abre [[02", cli("listo", "1", "salida 6"))
+            self.assertEqual((root/"aula/Hoy.md").read_text(), "Panel compartido")
+            self.assertIn("Abre [[02", (root/"aula/privado/Mi día.md").read_text())
+            cli("hoy", "--compartido")
+            self.assertIn("Abre [[02", (root/"aula/Hoy.md").read_text())
             cli("reintentar", "2", "revisar índices")
             cli("listo", "9999", "inválido", ok=False)
             args = ("fuente", "Ábaco", "https://example.org/abaco", "Historia")

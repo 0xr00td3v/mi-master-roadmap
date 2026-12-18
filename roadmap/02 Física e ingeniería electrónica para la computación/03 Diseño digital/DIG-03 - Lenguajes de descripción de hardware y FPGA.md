@@ -39,6 +39,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+En Verilog secuencial, ¿qué hace un flanco con a <= b y b <= a si a=1 y b=0?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Las asignaciones no bloqueantes toman valores previos. Tras actualizar quedan a=0 y b=1.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-dig-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Lenguajes de descripción de hardware y FPGA](https://es.wikipedia.org/wiki/Special:Search?search=Lenguajes%20de%20descripci%C3%B3n%20de%20hardware%20y%20FPGA) · [[Def · Álgebra de Boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Hardware description languages (Verilog, VHDL)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [logic synthesis](https://arxiv.org/search/?query=logic+synthesis&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -66,6 +66,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Algoritmos y estructuras de datos]]
 
+### Prueba sin apuntes
+
+¿Por qué un agente con sensores parciales mantiene un estado interno?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Dos situaciones distintas pueden producir la misma observación. El historial ayuda a distinguirlas.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ai-agents --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Agentes y sistemas cognitivos](https://es.wikipedia.org/wiki/Special:Search?search=Agentes%20y%20sistemas%20cognitivos) · Agents and Cognitive Systems · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Agent architectures (e.g., reactive, layered, cognitive)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -86,6 +95,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.LG](https://arxiv.org/list/cs.LG/recent) · [generalization error](https://arxiv.org/search/?query=generalization+error&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

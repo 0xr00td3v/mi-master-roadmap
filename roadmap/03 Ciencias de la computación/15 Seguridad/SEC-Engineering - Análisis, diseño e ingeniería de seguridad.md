@@ -69,6 +69,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué límite de confianza separarías entre una aplicación y un archivo importado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El contenido externo requiere validación de formato y límites antes de incorporarlo al estado interno.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sec-engineering --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Análisis, diseño e ingeniería de seguridad](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%2C%20dise%C3%B1o%20e%20ingenier%C3%ADa%20de%20seguridad) · Security Analysis, Design, and Engineering · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security engineering goals: building systems that remain dependable despite errors, accidents, or malicious adversaries (See also: SE-Construction, SE-Validation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -89,6 +98,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CR](https://arxiv.org/list/cs.CR/recent) · [access control](https://arxiv.org/search/?query=access+control&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

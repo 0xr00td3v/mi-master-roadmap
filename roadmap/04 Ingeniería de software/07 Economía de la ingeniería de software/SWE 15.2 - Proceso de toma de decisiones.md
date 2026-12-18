@@ -37,6 +37,15 @@ titulo_original: The Engineering Decision-Making Process
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Dos opciones satisfacen los requisitos. ¿Qué definir antes de puntuar cada una?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Criterios, pesos, restricciones obligatorias, escalas y cómo resolver incertidumbres.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Proceso de toma de decisiones](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20toma%20de%20decisiones) · The Engineering Decision-Making Process · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Process Overview» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: The Engineering Decision-Making Process
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

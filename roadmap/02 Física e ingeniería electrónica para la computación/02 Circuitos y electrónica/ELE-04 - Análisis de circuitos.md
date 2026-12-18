@@ -38,6 +38,15 @@ estado: sin-empezar
 
 **Entrada** · [[Física para la computación]]
 
+### Prueba sin apuntes
+
+Dos resistencias iguales en serie dividen 10 V. ¿Qué pasa si pones otra igual en paralelo con la inferior?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La rama inferior pasa a R/2. Sin otra carga la salida cae de 5 V a 10/3 V.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-ele-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Análisis de circuitos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20circuitos) · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Kirchhoff's laws» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.ins-det](https://arxiv.org/list/physics.ins-det/recent) · [electronic noise measurement](https://arxiv.org/search/?query=electronic+noise+measurement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -37,6 +37,15 @@ titulo_original: Review and Evaluation
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Una entrega está al 90 % según su autor. ¿Qué evidencia pedirías?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Criterios de aceptación superados, demostración reproducible y riesgos o tareas concretas que faltan.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-9-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Revisión y evaluación](https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20y%20evaluaci%C3%B3n) · Review and Evaluation · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Determining Satisfaction of Requirements» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Review and Evaluation
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

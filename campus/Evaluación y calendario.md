@@ -30,7 +30,7 @@ python3 estudio.py semana 45,60,0,75,30,120,20 --curso "Platzi Git"
 
 La última línea usa minutos desde **hoy** durante siete días consecutivos. Cero es descanso. Sin argumentos se reservan 60,60,60,60,60,90,0 minutos. Abre aula/privado/Semana.md o importa Semana.ics en un calendario personal de prueba. Cada día activo es un evento de día completo con el presupuesto en el título. Elige tú la hora. Sustituye la importación previa antes de importar otra semana para evitar duplicados.
 
-El orden es repaso vencido, tema con última nota inferior a 2, reto nuevo si quedan al menos 30 minutos y práctica del curso con el resto. Si tu prioridad es el curso puedes reasignar un bloque de reto. El plan es una simulación, no marca resultados. Las sesiones registran horas y dificultades en aula/privado/sesiones.json. Para programar un intervalo de repaso de un reto usa también listo o reintentar. Regenerar semana reemplaza el plan y sus casillas. Conserva resultados en el diario.
+Primero entran los repasos pendientes por fecha, hasta 15 minutos por reto y 10 por [[Práctica por unidad|pregunta]]. Después se atiende un tema con última nota inferior a 2 durante un máximo de 25 minutos. Con --curso se reservan hasta 20 minutos del saldo para el curso. Si aún quedan 30 minutos libres se propone un reto de hasta 45 minutos. El resto va al curso o a proyecto libre. Si los repasos agotan el día, el curso tendrá que esperar. El plan es una simulación, no marca resultados. Las sesiones registran horas y dificultades en aula/privado/sesiones.json. Para programar un intervalo de repaso de un reto usa también listo o reintentar. Regenerar semana reemplaza el plan y sus casillas. Conserva resultados en el diario.
 
 ## Semestre de doce semanas
 

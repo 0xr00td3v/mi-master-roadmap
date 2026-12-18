@@ -55,6 +55,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué revisar consumos y tiempos por grupo de usuarios además del promedio global?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Un agregado puede ocultar degradación concentrada en conexiones lentas o dispositivos modestos.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sf-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sociedad, ética y profesión en sistemas](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20sistemas) · Society, Ethics, and the Profession · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Intellectual property rights of computer systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -75,6 +84,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PF](https://arxiv.org/list/cs.PF/recent) · [performance modeling](https://arxiv.org/search/?query=performance+modeling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

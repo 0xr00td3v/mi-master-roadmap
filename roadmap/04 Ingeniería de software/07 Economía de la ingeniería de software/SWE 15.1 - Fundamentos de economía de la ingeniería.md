@@ -38,6 +38,15 @@ titulo_original: Software Engineering Economics Fundamentals
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Un proyecto consume dos horas que habrían producido una entrega de valor 40. ¿Qué representa ese valor sacrificado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El coste de oportunidad de la mejor alternativa abandonada, si realmente era viable.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-15-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Fundamentos de economía de la ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20econom%C3%ADa%20de%20la%20ingenier%C3%ADa) · Software Engineering Economics Fundamentals · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Proposals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Software Engineering Economics Fundamentals
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [econ.GN](https://arxiv.org/list/econ.GN/recent) · [technology adoption](https://arxiv.org/search/?query=technology+adoption&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

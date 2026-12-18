@@ -60,6 +60,15 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Compara los costes 2x+4 y 3x. ¿Cuándo se cruzan y cuál conviene después?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Coinciden en (4,12). Para x mayor que 4, la pendiente 2 crece menos.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Gráficas y sistemas de ecuaciones lineales](https://es.wikipedia.org/wiki/Special:Search?search=Gr%C3%A1ficas%20y%20sistemas%20de%20ecuaciones%20lineales) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Use the Rectangular Coordinate System (Elementary Algebra §4.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -80,6 +89,8 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

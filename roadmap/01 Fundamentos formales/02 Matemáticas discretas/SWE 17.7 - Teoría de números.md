@@ -39,6 +39,15 @@ titulo_original: Number Theory
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Dos tareas periódicas se activan juntas y se repiten cada 12 y 18 segundos. ¿Cuándo volverán a coincidir?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> A los 36 segundos, mínimo común múltiplo. Los múltiplos positivos anteriores no son comunes.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Teoría de números](https://es.wikipedia.org/wiki/Special:Search?search=Teor%C3%ADa%20de%20n%C3%BAmeros) · Number Theory · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Types of Numbers» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ titulo_original: Number Theory
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

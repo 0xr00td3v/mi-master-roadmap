@@ -49,6 +49,15 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 2* © OpenStax (
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Verifica si y=5e^(−2t) satisface y′=−2y con y(0)=5.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Al derivar aparece el factor −2 y al evaluar en cero la exponencial vale uno.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-cal-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Ecuaciones diferenciales](https://es.wikipedia.org/wiki/Special:Search?search=Ecuaciones%20diferenciales) · [[Def · Derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «First-order ODEs» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -69,6 +78,8 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 2* © OpenStax (
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CA](https://arxiv.org/list/math.CA/recent) · [approximation of functions](https://arxiv.org/search/?query=approximation+of+functions&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

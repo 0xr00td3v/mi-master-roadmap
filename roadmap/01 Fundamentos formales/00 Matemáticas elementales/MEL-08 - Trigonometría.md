@@ -70,6 +70,15 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué componentes tiene un vector de módulo 10 con ángulo de 30° desde el eje x?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> x=10 cos 30°=5√3 e y=10 sen 30°=5. La suma de cuadrados devuelve 100.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-08 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Trigonometría](https://es.wikipedia.org/wiki/Special:Search?search=Trigonometr%C3%ADa) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Angles (Precalculus §5.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -90,6 +99,8 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

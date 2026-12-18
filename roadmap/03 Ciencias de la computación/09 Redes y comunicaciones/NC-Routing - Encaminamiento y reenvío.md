@@ -51,6 +51,15 @@ titulo_original: Routing and Forwarding
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Hay caminos A–B–D de coste 2+3 y A–C–D de coste 1+5. ¿Qué siguiente salto minimiza coste?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> B, porque el total es 5 frente a 6. Elegir solo el primer tramo más barato falla.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-nc-routing --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Encaminamiento y reenvío](https://es.wikipedia.org/wiki/Special:Search?search=Encaminamiento%20y%20reenv%C3%ADo) · Routing and Forwarding · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Routing paradigms and hierarchy (e.g., intra/inter domain, centralized and decentralized, source routing, virtual circuits, QoS)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -71,6 +80,8 @@ titulo_original: Routing and Forwarding
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.NI](https://arxiv.org/list/cs.NI/recent) · [congestion control](https://arxiv.org/search/?query=congestion+control&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

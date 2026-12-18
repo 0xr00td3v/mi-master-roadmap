@@ -37,6 +37,15 @@ titulo_original: Graph and Tree
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Un árbol con ocho vértices recibe una arista nueva entre vértices no adyacentes. ¿Cuántos ciclos simples aparecen?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Uno. Ya existía un único camino entre los extremos y la nueva arista lo cierra.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Grafos y árboles](https://es.wikipedia.org/wiki/Special:Search?search=Grafos%20y%20%C3%A1rboles) · Graph and Tree · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Graph» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Graph and Tree
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

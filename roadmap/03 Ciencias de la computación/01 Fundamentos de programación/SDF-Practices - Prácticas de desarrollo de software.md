@@ -58,6 +58,15 @@ titulo_original: Software Development Practices
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Una prueba pasa en tu equipo pero falla en CI. ¿Qué compararías primero?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Reproduce el comando con el mismo commit y compara versiones, directorio y datos. Cambia una condición por vez.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-practices --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Prácticas de desarrollo de software](https://es.wikipedia.org/wiki/Special:Search?search=Pr%C3%A1cticas%20de%20desarrollo%20de%20software) · Software Development Practices · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic testing, including test case design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -78,6 +87,8 @@ titulo_original: Software Development Practices
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.CY](https://arxiv.org/list/cs.CY/recent) · [programming education](https://arxiv.org/search/?query=programming+education&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -41,6 +41,15 @@ titulo_original: Measurement
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Un instrumento muestra tres decimales. ¿Garantiza esa exactitud?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Los dígitos indican resolución de lectura. La exactitud requiere referencia, calibración y caracterización del error.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-18-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Medición](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n) · Measurement · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Levels (Scales) of Measurement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -61,6 +70,8 @@ titulo_original: Measurement
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [experimental design](https://arxiv.org/search/?query=experimental+design&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

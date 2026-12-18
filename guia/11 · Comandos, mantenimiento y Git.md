@@ -25,6 +25,13 @@ Los resultados y las altas de fuentes también regeneran los paneles. No guardes
 
 | Tras python3 estudio.py | Resultado |
 |---|---|
+| hoy --privado | Escribe en aula/privado/Mi día.md hasta que vuelvas a usar hoy --compartido |
+| examen --tema OS-Memory --cantidad 1 | Practica una pregunta de [[Práctica por unidad]] |
+| examen --papel | Muestra enunciados sin escribir resultados |
+| examen --resumen | Intentos, autonomía y próximas fechas |
+| arxiv temas | Áreas y búsquedas sugeridas en [[Observatorio arXiv]] |
+| arxiv buscar "virtual memory" --categoria cs.OS | Enlaces de búsqueda. Con --consultar pide registros a arXiv |
+| arxiv ficha 1706.03762v1 --guardar | Abre una ficha privada nueva sin reemplazar una previa |
 | wiki "línea de caché" | Enlace para pegar en Obsidian. Añade --leer para consultar el extracto en línea |
 | sesion "Platzi Git" 30 2 "Reproduje el flujo" | Registra minutos, autonomía de 0 a 3 y evidencia |
 | estadisticas | Tiempo y dificultades por tema |
@@ -35,11 +42,15 @@ Los resultados y las altas de fuentes también regeneran los paneles. No guardes
 
 Para el procedimiento detallado abre [[Campus]]. Para actualizar los enlaces de los seminarios usa `python3 -B sistema/talleres.py`. Los bloques delimitados por taller:inicio y taller:fin se reemplazan. Escribe tus notas fuera de ellos. Las actividades dependen de campus/casos.tsv. Antes de agregar un área con unidades, incluye su caso y conserva las seis columnas separadas por barras verticales.
 
+Cada área necesita también una línea en campus/investigacion/temas.tsv. Las preguntas y respuestas se editan en campus/preguntas.tsv. Sigue [[Práctica por unidad]] para actualizar los dos PDF después de modificar el banco.
+
 ## Validación y mapas
+
+Usa `python3 -B sistema/comprobar.py` para ejecutar el conjunto en una copia temporal sin escribir informes en tu bóveda. Incluye una regeneración de talleres y comprueba si hubo diferencias. Para ejecutar los pasos por separado utiliza estos comandos.
 
 ```bash
 python3 -B estudio.py validar
-python3 -B -m unittest -v test_estudio
+python3 -B -m unittest -v
 python3 -B sistema/motor/roadmap.py --check
 python3 -B sistema/motor/validar.py
 ```
@@ -49,6 +60,8 @@ Las pruebas incluyen compilación con cc. La comprobación de mapas no escribe. 
 Si cambias la estructura de roadmap o rutas, guarda tus cambios y duplica primero los mapas personalizados. Ejecuta `python3 -B sistema/motor/roadmap.py` para regenerar mapas y repite las comprobaciones. Para detalles consulta [[Guía de uso]].
 
 ## Sincronizar entre equipos
+
+El comando `python3 estudio.py hoy --privado` conserva una preferencia local para hoy, listo, progreso, reintentar y repasar. Abre aula/privado/Mi día.md desde el explorador y márcala como favorita. Los enlaces a Hoy conservan el último panel compartido. Si vuelves a `hoy --compartido` el progreso vuelve a reflejarse en Hoy.md. Esta opción no revierte cambios previos, no oculta las fuentes añadidas al catálogo y no modifica .obsidian/workspace.json.
 
 Cierra Obsidian antes de sincronizar. Confirma con `git status -sb` qué rama usas. Si trabajas en main con el árbol limpio, actualiza mediante `git pull --ff-only origin main`. Si hay cambios, examina `git diff` y los archivos nuevos. Guarda lo importante en un commit o copia privada antes de continuar.
 

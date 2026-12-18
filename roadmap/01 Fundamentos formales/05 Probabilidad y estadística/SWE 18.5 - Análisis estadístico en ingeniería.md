@@ -39,6 +39,15 @@ titulo_original: Statistical Analysis
 
 **Entrada** · [[Matemáticas elementales]]
 
+### Prueba sin apuntes
+
+Dos versiones se prueban en los mismos diez equipos. ¿Qué observación usarías por equipo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La diferencia pareada de tiempos reduce variación entre máquinas. Alterna el orden para controlar calentamiento.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-18-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Análisis estadístico en ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20estad%C3%ADstico%20en%20ingenier%C3%ADa) · Statistical Analysis · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Unit of Analysis (Sampling Units), Population, and Sample» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -59,6 +68,8 @@ titulo_original: Statistical Analysis
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [uncertainty estimation](https://arxiv.org/search/?query=uncertainty+estimation&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

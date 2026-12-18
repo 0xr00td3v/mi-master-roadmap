@@ -36,6 +36,15 @@ titulo_original: Requirements Specification
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+Reescribe «la búsqueda es rápida» como requisito medible.
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Por ejemplo, en un equipo definido con mil notas, al menos 95 de 100 consultas del conjunto de referencia terminan en 200 ms o menos.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-1-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Especificación de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Especificaci%C3%B3n%20de%20requisitos) · Requirements Specification · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Unstructured Natural Language Requirements Specification» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -56,6 +65,8 @@ titulo_original: Requirements Specification
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [requirements engineering](https://arxiv.org/search/?query=requirements+engineering&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

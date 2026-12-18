@@ -38,6 +38,15 @@ titulo_original: Set, Relation, Function
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+En los enteros, ¿tener el mismo resto al dividir por tres es relación de equivalencia?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Sí. La igualdad de restos es reflexiva, simétrica y transitiva. Las clases corresponden a 0, 1 y 2.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-17-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Conjuntos, relaciones y funciones](https://es.wikipedia.org/wiki/Special:Search?search=Conjuntos%2C%20relaciones%20y%20funciones) · Set, Relation, Function · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Set Operations» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Set, Relation, Function
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.CO](https://arxiv.org/list/math.CO/recent) · [graph enumeration](https://arxiv.org/search/?query=graph+enumeration&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -40,6 +40,15 @@ titulo_original: Analysis of Models
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cómo detectarías un estado de pedido del que no se puede salir?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Examina nodos alcanzables sin ruta hacia un estado terminal previsto. Distingue terminales legítimos de bloqueos.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-11-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Análisis de modelos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20modelos) · Analysis of Models · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Analyzing for Completeness» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Analysis of Models
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

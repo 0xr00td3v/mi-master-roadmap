@@ -62,6 +62,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué se pierde al omitir la validación del certificado de un servidor?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Se pierde la garantía de identidad del extremo. El cifrado por sí solo no autentica al destinatario esperado.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-nc-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Seguridad de redes](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20de%20redes) · Network Security · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «General intro about security (Threats, vulnerabilities, and countermeasures)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -82,6 +91,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.NI](https://arxiv.org/list/cs.NI/recent) · [congestion control](https://arxiv.org/search/?query=congestion+control&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

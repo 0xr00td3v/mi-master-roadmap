@@ -76,6 +76,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Fundamentos de programación]]
 
+### Prueba sin apuntes
+
+La CPU tarda 10 ms. La GPU calcula en 2 ms pero transferir cuesta 9 ms. ¿Conviene una sola operación?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El tiempo total sin solapamiento es 11 ms. Reutilizar datos en varios cálculos podría cambiar el balance.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-ar-heterogeneity --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Arquitecturas heterogéneas](https://es.wikipedia.org/wiki/Special:Search?search=Arquitecturas%20heterog%C3%A9neas) · Heterogeneous Architectures · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «SIMD and MIMD architectures (e.g., General-Purpose GPUs, TPUs, and NPUs)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -96,6 +105,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.AR](https://arxiv.org/list/cs.AR/recent) · [cache replacement](https://arxiv.org/search/?query=cache+replacement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

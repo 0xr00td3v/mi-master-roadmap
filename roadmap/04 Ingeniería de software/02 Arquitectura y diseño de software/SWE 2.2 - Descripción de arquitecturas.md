@@ -40,6 +40,15 @@ titulo_original: Software Architecture Description
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Qué dos diagramas usarías para mostrar módulos y el orden de una importación?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Uno de componentes describe dependencias estáticas. Uno de secuencia muestra llamadas, respuestas y errores en el tiempo.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-2-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Descripción de arquitecturas](https://es.wikipedia.org/wiki/Special:Search?search=Descripci%C3%B3n%20de%20arquitecturas) · Software Architecture Description · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Architecture Views and Viewpoints» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Software Architecture Description
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software architecture](https://arxiv.org/search/?query=software+architecture&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

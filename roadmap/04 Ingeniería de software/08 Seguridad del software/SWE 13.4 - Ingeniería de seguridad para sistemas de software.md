@@ -40,6 +40,15 @@ titulo_original: Security Engineering for Software Systems
 
 **Entrada** · [[Construcción de software]] · [[Seguridad]]
 
+### Prueba sin apuntes
+
+¿Por qué el servidor debe aplicar permisos aunque la interfaz oculte ciertas acciones?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La interfaz es una representación del estado. La decisión de acceso debe residir en el límite que controla los datos.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-13-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Ingeniería de seguridad para sistemas de software](https://es.wikipedia.org/wiki/Special:Search?search=Ingenier%C3%ADa%20de%20seguridad%20para%20sistemas%20de%20software) · Security Engineering for Software Systems · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security Requirements» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -60,6 +69,8 @@ titulo_original: Security Engineering for Software Systems
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [secure software development](https://arxiv.org/search/?query=secure+software+development&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -70,6 +70,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Paradigmas y lenguajes de programación]]
 
+### Prueba sin apuntes
+
+¿Por qué puede omitirse un paréntesis en un AST y conservarse el significado?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> La estructura del árbol ya fija la agrupación. Para reconstruir el formato original sí puede hacer falta el texto.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-abstraction --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Abstracción y representación de programas](https://es.wikipedia.org/wiki/Special:Search?search=Abstracci%C3%B3n%20y%20representaci%C3%B3n%20de%20programas) · Program Abstraction and Representation · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «BNF and regular expressions» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -90,6 +99,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.PL](https://arxiv.org/list/cs.PL/recent) · [compiler optimization](https://arxiv.org/search/?query=compiler+optimization&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

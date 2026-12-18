@@ -53,6 +53,15 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cuántas cadenas binarias de longitud 3 tienen exactamente dos unos? ¿Qué probabilidad suman si son equiprobables?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 110, 101 y 011. Son tres de ocho resultados, de modo que suman 3/8.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-mel-10 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sucesiones, conteo y probabilidad elemental](https://es.wikipedia.org/wiki/Special:Search?search=Sucesiones%2C%20conteo%20y%20probabilidad%20elemental) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Sequences and Their Notations (Precalculus §11.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -73,6 +82,8 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [math.HO](https://arxiv.org/list/math.HO/recent) · [elementary mathematical reasoning](https://arxiv.org/search/?query=elementary+mathematical+reasoning&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

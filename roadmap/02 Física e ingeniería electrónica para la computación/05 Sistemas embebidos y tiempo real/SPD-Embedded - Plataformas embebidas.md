@@ -83,6 +83,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · [[Arquitectura de computadores]]
 
+### Prueba sin apuntes
+
+Cabían 500 muestras de 16 bits en 1 KiB de RAM. ¿Cuánto queda antes de contar otras estructuras?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> 1024−1000=24 bytes. Pila y metadatos pueden hacer inviable el diseño.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-spd-embedded --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Plataformas embebidas](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20embebidas) · Embedded Platforms · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Introduction to the unique characteristics of embedded systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -103,6 +112,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SY](https://arxiv.org/list/cs.SY/recent) · [real time scheduling](https://arxiv.org/search/?query=real+time+scheduling&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

@@ -48,6 +48,15 @@ titulo_original: Relevant tools, standards, and/or engineering constraints
 
 **Entrada** · [[Física para la computación]]
 
+### Prueba sin apuntes
+
+Una resistencia de 100 Ω con tolerancia del 5 % mide 104 Ω. ¿Está dentro del intervalo nominal?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> El intervalo es 95 a 105 Ω. La lectura es compatible si la incertidumbre instrumental no cambia la conclusión.
+
+Practica en la terminal con `python3 estudio.py examen --tema ce-cae2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Herramientas, normas y restricciones de ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%2C%20normas%20y%20restricciones%20de%20ingenier%C3%ADa) · Relevant tools, standards, and/or engineering constraints · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Lectura de una hoja de datos y valores máximos absolutos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -68,6 +77,8 @@ titulo_original: Relevant tools, standards, and/or engineering constraints
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [physics.ins-det](https://arxiv.org/list/physics.ins-det/recent) · [electronic noise measurement](https://arxiv.org/search/?query=electronic+noise+measurement&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

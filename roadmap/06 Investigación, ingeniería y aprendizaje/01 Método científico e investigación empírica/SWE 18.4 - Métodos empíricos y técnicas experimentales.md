@@ -38,6 +38,15 @@ titulo_original: Empirical Methods and Experimental Techniques
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué alternar el orden de dos programas al medirlos en el mismo equipo?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Reduce la confusión por calentamiento, caché y deriva temporal. Registra el orden para poder reproducirlo.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-18-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Métodos empíricos y técnicas experimentales](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20emp%C3%ADricos%20y%20t%C3%A9cnicas%20experimentales) · Empirical Methods and Experimental Techniques · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Designed Experiment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -58,6 +67,8 @@ titulo_original: Empirical Methods and Experimental Techniques
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [stat.ME](https://arxiv.org/list/stat.ME/recent) · [experimental design](https://arxiv.org/search/?query=experimental+design&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

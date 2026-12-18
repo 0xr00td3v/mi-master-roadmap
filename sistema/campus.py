@@ -18,7 +18,7 @@ def register(commands):
     wiki.add_argument("--leer", action="store_true")
     plan = cmd("semana", help="Distribuye minutos en siete días desde hoy")
     plan.add_argument("minutos", nargs="?", default="60,60,60,60,60,90,0")
-    plan.add_argument("--curso", default="Proyecto libre")
+    plan.add_argument("--curso", default="")
     cmd("estadisticas")
     ses = cmd("sesion")
     ses.add_argument("tema")
@@ -121,10 +121,13 @@ def stats(log, today):
     return out
 
 
-def schedule(budgets, today, state, units, topics, course):
+def schedule(budgets, today, state, units, topics, course, exams=None):
     """Plan móvil. Vencimientos, dificultades y práctica nueva comparten el presupuesto."""
     new = [v for k,v in units.items() if k not in state]
-    due = sorted((v["repaso"], k) for k,v in state.items())
+    due = [(v["repaso"], 15, "Repaso sin mirar · " + units[k]) for k,v in state.items()]
+    due.extend((v["vence"], 10, "Prueba · python3 estudio.py examen --tema " + k + " --cantidad 1")
+               for k,v in (exams or {}).items())
+    due.sort()
     weak = sorted((rows[-1]["nota"], topic) for topic,rows in topics.items()
                   if rows[-1]["nota"] < 2)
     for i, budget in enumerate(budgets):
@@ -132,21 +135,23 @@ def schedule(budgets, today, state, units, topics, course):
         blocks = []
         remaining = budget
         while due and due[0][0] <= day and remaining:
-            _, k = due.pop(0)
-            minutes = min(15, remaining)
-            blocks.append((minutes, "Repaso sin mirar · " + units[k]))
+            _, length, label = due.pop(0)
+            minutes = min(length, remaining)
+            blocks.append((minutes, label))
             remaining -= minutes
         if remaining and weak:
             _, topic = weak.pop(0)
             minutes = min(25, remaining)
             blocks.append((minutes, "Rehacer caso básico · " + topic))
             remaining -= minutes
-        if remaining >= 30 and new:
-            minutes = min(45, remaining)
+        # Si se indicó curso, reserva un bloque antes de asignar material nuevo.
+        available = remaining - min(20, remaining) if course else remaining
+        if available >= 30 and new:
+            minutes = min(45, available)
             blocks.append((minutes, "Intentar · " + new.pop(0)))
             remaining -= minutes
         if remaining:
-            blocks.append((remaining, "Práctica y evidencia · " + course))
+            blocks.append((remaining, "Práctica y evidencia · " + (course or "Proyecto libre")))
         yield day, blocks
 
 
@@ -199,7 +204,9 @@ def planner(args, aula, state, units, today, save):
         budgets = list(map(int, args.minutos.split(",")))
         if max(budgets) > 1440:
             raise SystemExit("Un día tiene 1440 minutos")
-        plan = schedule(budgets, today, state, units, topics, " ".join(args.curso.split()))
+        exam_path = folder/"examen.json"
+        exams = json.loads(exam_path.read_text(encoding="utf8")) if exam_path.exists() else {}
+        plan = schedule(budgets, today, state, units, topics, " ".join(args.curso.split()), exams)
         write_plan(folder, plan, save)
 
 

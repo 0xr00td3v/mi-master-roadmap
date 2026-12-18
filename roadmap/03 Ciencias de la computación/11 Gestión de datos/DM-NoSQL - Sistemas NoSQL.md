@@ -60,6 +60,15 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cuándo facilita las lecturas almacenar un pedido y sus líneas en un solo documento?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Cuando se consultan juntos y su tamaño es acotado. Una línea compartida y mutable introduce costes de consistencia.
+
+Practica en la terminal con `python3 estudio.py examen --tema cs-dm-nosql --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Sistemas NoSQL](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20NoSQL) · NoSQL Systems · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Why NoSQL? (e.g., Impedance mismatch between Application CRUD and RDBMS)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -80,6 +89,8 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.DB](https://arxiv.org/list/cs.DB/recent) · [query optimization](https://arxiv.org/search/?query=query+optimization&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

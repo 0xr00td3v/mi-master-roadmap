@@ -50,6 +50,15 @@ estado: sin-empezar
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Por qué distinguir Internet de la Web al construir una cronología?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Internet conecta redes mediante protocolos. La Web es un sistema posterior de documentos y servicios que usa esa infraestructura.
+
+Practica en la terminal con `python3 estudio.py examen --tema own-his-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Microprocesadores, computación personal e Internet (1970-1995)](https://es.wikipedia.org/wiki/Special:Search?search=Microprocesadores%2C%20computaci%C3%B3n%20personal%20e%20Internet%20%281970-1995%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The microprocessor» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -70,6 +79,8 @@ estado: sin-empezar
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.GL](https://arxiv.org/list/cs.GL/recent) · [history of computing](https://arxiv.org/search/?query=history+of+computing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

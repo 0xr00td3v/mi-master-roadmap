@@ -37,6 +37,15 @@ titulo_original: Test Process
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Cuándo escribirías la prueba que reproduce una regresión?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Antes de arreglarla para demostrar que falla por la razón correcta. Consérvala tras comprobar la corrección.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-5-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Proceso de pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20pruebas) · Test Process · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Staffing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Test Process
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [property based testing](https://arxiv.org/search/?query=property+based+testing&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

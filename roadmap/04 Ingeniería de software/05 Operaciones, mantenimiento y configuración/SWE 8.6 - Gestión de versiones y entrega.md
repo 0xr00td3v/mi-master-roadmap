@@ -37,6 +37,15 @@ titulo_original: Software Release Management and Delivery
 
 **Entrada** · [[Construcción de software]]
 
+### Prueba sin apuntes
+
+¿Por qué publicar notas de compatibilidad al cambiar un formato de datos?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Quien actualiza necesita saber qué se puede abrir, cómo migrar y si es posible regresar a la versión previa.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-8-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Gestión de versiones y entrega](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20versiones%20y%20entrega) · Software Release Management and Delivery · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Building» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -57,6 +66,8 @@ titulo_original: Software Release Management and Delivery
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software maintenance](https://arxiv.org/search/?query=software+maintenance&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas

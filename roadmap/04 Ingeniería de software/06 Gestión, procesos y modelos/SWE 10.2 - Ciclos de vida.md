@@ -46,6 +46,15 @@ titulo_original: Life Cycles
 
 **Entrada** · Explica los términos del enunciado con un ejemplo propio.
 
+### Prueba sin apuntes
+
+¿Cuándo escogerías entregas incrementales para un producto?
+
+> [!tip]- Contrasta tu respuesta después de intentarlo
+> Cuando obtener respuesta temprana sobre partes utilizables reduce incertidumbre. Cada incremento necesita criterios de integración.
+
+Practica en la terminal con `python3 estudio.py examen --tema swe-10-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
+
 **Vocabulario** · [Ciclos de vida](https://es.wikipedia.org/wiki/Special:Search?search=Ciclos%20de%20vida) · Life Cycles · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Life Cycle Definition, Process Categories, and Terminology» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
@@ -66,6 +75,8 @@ titulo_original: Life Cycles
 3. **Profundización** · compara el resultado con el caso del área. Identifica una diferencia que impida trasladar su conclusión automáticamente. Busca un antecedente fechado y explica qué limitación intentaba resolver.
 
 **Entrega** · [[Bitácora de laboratorio]] con pregunta, modelo, resultado y límite. Para superar la prueba, repite la explicación sin notas, resuelve una variante y deja un procedimiento que otra persona pueda seguir. [[Evaluación y calendario]]
+
+**Investiga después de practicar** · [[Observatorio arXiv]] · [cs.SE](https://arxiv.org/list/cs.SE/recent) · [software process](https://arxiv.org/search/?query=software+process&searchtype=all)
 %% taller:fin %%
 
 ## Mis preguntas
