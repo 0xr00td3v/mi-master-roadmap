@@ -11,15 +11,19 @@ const missing = new Set()
 const incoming = {}
 for (const [k, p] of Object.entries(data.pages)) {
   const refs = new Set()
+  const sources = new Map()
   try {
     render(p.text, k, {
       inspect: true,
+      onExternal: (url, label) => sources.set(url, label),
       onRef: (key) => refs.add(key.split('/')[0]),
       onMissing: (name) => missing.add(name),
     })
   } catch (e) {
     throw new Error(p.path + ' · ' + e.message)
   }
+  p.links = [...refs].filter((ref) => ref !== k && Object.hasOwn(data.pages, ref))
+  if (sources.size) p.sources = [...sources]
   for (const ref of refs) if (ref !== k && Object.hasOwn(data.pages, ref)) (incoming[ref] ??= []).push(k)
   for (const step of p.steps || []) {
     const [key, block] = step.split('/')
@@ -36,11 +40,6 @@ let css = read(katex + 'katex.min.css').replace(
   /src:url\((fonts\/[^)]+\.woff2)\)[^}]+/g,
   (_, file) => 'src:url(' + font(katex + file) + ') format("woff2")',
 )
-for (const name of ['inter', 'source-serif-4']) {
-  const path = pkg + '@fontsource-variable/' + name + '/files/' + name + '-latin-wght-normal.woff2'
-  css +=
-    '@font-face{font-family:' + name + ';font-weight:100 900;src:url(' + font(path) + ') format("woff2")}'
-}
 const result = await build({
   entryPoints: ['app.mjs'],
   bundle: true,
@@ -51,7 +50,7 @@ const result = await build({
   legalComments: 'inline',
   metafile: true,
 })
-const files = new Set(['@fontsource-variable/inter', '@fontsource-variable/source-serif-4'])
+const files = new Set()
 for (const input of Object.keys(result.metafile.inputs)) {
   const name = input.match(/^node_modules\/((?:@[^/]+\/)?[^/]+)/)?.[1]
   if (name) files.add(name)
@@ -74,5 +73,7 @@ const html = read('index.html')
   .replace('/*APLICACION*/', () => safe(result.outputFiles[0].text))
 writeFileSync(join(folder, 'index.html'), html)
 console.log(
-  'Markdown procesado con Quartz · ' + Object.values(incoming).flat().length + ' enlaces entre artículos',
+  'Markdown procesado con Quartz · ' +
+    Object.values(incoming).flat().length +
+    ' enlaces entre artículos',
 )

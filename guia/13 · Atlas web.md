@@ -12,7 +12,23 @@ python3 estudio.py web
 
 Entra en `http://127.0.0.1:4321/`. Para construir por primera vez necesitas Python 3.10 o posterior, Node.js 22 o posterior, npm y conexión al registro de paquetes. El comando instala las versiones de web/package-lock.json si faltan las dependencias. Para usar otro puerto añade `--puerto 4322`. Detén el servidor con Ctrl+C.
 
-La portada abre [[Def · Derivada]] para que veas una idea completa. Si empiezas desde cero, pulsa **Empieza aquí** en el margen izquierdo o busca F1. La primera sesión de [[F1 · Objeto e identidad]] solo requiere papel. En móvil abre el menú superior, entra en Mi estudio y elige la próxima práctica.
+La portada permite buscar, retomar y elegir un modo. Pulsa el globo de Atlas para volver. Si empiezas desde cero, busca F1. La primera sesión de [[F1 · Objeto e identidad]] solo requiere papel. Si quieres probar una gráfica, busca [[Def · Derivada]].
+
+## Elige cómo avanzar
+
+- **Explorar** abre la enciclopedia. En un artículo, usa **Guía del Atlas** para orientarte. En **Fuentes externas** encontrarás los enlaces del Markdown cuando existan, notas relacionadas con bibliografía y búsquedas por título. Los buscadores requieren conexión. Las sugerencias se generan automáticamente y pueden ser imprecisas. Prueba el término en inglés en arXiv y MIT OCW.
+- **Conexiones** muestra hasta ocho vecinos en el margen derecho o debajo en móvil. Pulsa un nodo para leerlo. Los vínculos incluyen referencias entrantes, salientes y relaciones del temario. Si una página está aislada, **Del mismo tipo** muestra alternativas. El mapa conceptual mantiene el orden de los fundamentos.
+- **Estudiar por rutas** permite escoger un itinerario, una serie conceptual o prácticas. Abre la ruta y pulsa **Modo estudio**. Predice en papel, despliega la explicación, consulta la lectura completa y vuelve con el botón Atrás. Prueba una variante y escribe tu justificación. El cuaderno agrupa los temas por artículo. Pon el título del tema al inicio de cada entrada.
+- **Completar y continuar** acredita el paso por autoevaluación. **Siguiente** permite saltarlo. **Volver a practicar** lo deja pendiente. La portada retoma la última sesión activa. También puedes iniciar un recorrido desde los fundamentos de un concepto.
+- **Mi estudio** reúne favoritos, listas, dificultad, estados y lecturas recientes. En cada artículo pulsa el marcador junto al título o abre **Listas**. Crea una lista o marca varias existentes. Desmarca el artículo para retirarlo. Puedes borrar una lista vacía desde Mi estudio. La dificultad es tu valoración y no modifica el avance.
+
+### Cómo se calcula el porcentaje
+
+Cada ruta se descompone en temas o lecturas finales. Las rutas anidadas comparten el progreso y cada paso repetido cuenta una vez. Marca casillas junto a los temas de una unidad o usa el modo estudio. El estado Dominado de una unidad acredita todos sus temas. Desmarcar un tema conserva los demás. Sin explorar borra las marcas parciales de esa unidad. En una ruta o área el estado personal de la página es independiente del porcentaje de los pasos internos. El porcentaje se redondea hacia abajo. Si ya avanzaste menos del 1 %, se indica como `<1%`. Una visita por sí sola no acredita nada.
+
+### Cómo ampliar las lecturas
+
+En una nota pública de Markdown añade un enlace con la forma `[Título de la lectura](https://ocw.mit.edu/)`. Enlaza otras notas con la sintaxis habitual de Obsidian. Al reconstruir, el compilador extrae los enlaces del artículo y actualiza las conexiones. Para una nota nueva revisa la lista de publicación antes de incluirla. La guía automática usa los datos locales del temario. El lector no llama a servicios de IA.
 
 ## Una sesión de lectura y escritura
 
@@ -63,7 +79,7 @@ El lector interpreta este subconjunto de mapas indentados y los diagramas Mermai
 
 | Información | Ubicación | Copia de seguridad |
 |---|---|---|
-| Notas, estados, tema, marcadores e historial web | Almacenamiento local del navegador | Mis apuntes → Exportar datos |
+| Notas, sesión, marcas, listas, dificultad, tema, favoritos e historial web | Almacenamiento local del navegador | Mis apuntes → Exportar datos |
 | Una nota web | Cuaderno del artículo | Descargar Markdown |
 | Defensas, sesiones, exámenes, pausas y semana de la terminal | aula/avance.json y aula/privado/ | Copia privada de ambos |
 | Material publicable | Archivos aprobados en web/publicacion.txt | Git |

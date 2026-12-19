@@ -47,3 +47,13 @@ test('Un diagrama conserva su fuente cuando no hay un formato reconocido', () =>
   const html = render('```mindmap\nmindmap\n  Límite\n    Función\n```')
   assert.ok(html.includes('class="diagram"') && html.includes('Límite'))
 })
+
+test('Las fuentes son enlaces externos de la lectura, sin código ni referencias internas', () => {
+  const sources = []
+  render(
+    '[Curso](https://ocw.mit.edu/) · [[Cálculo]] · `[Código](https://example.org/)`',
+    'calculo',
+    { inspect: true, onExternal: (href, name) => sources.push([href, name]) },
+  )
+  assert.deepEqual(sources, [['https://ocw.mit.edu/', 'Curso']])
+})

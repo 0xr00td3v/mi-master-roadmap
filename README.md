@@ -2,7 +2,7 @@
 
 **[Atlas web · guía de lectura, apuntes y publicación](guia/13%20%C2%B7%20Atlas%20web.md)**
 
-Con Python 3.10+ y Node.js 22+ con npm, ejecuta `python3 estudio.py web` desde la raíz y abre [el lector local](http://127.0.0.1:4321/). La primera instalación descarga las dependencias. Prueba la tangente en Derivada, entra en Límite y abre el cuaderno. Para empezar desde cero busca F1.
+Con Python 3.10+ y Node.js 22+ con npm, ejecuta `python3 estudio.py web` desde la raíz y abre [el lector local](http://127.0.0.1:4321/). La primera instalación descarga las dependencias. Desde la portada puedes buscar, retomar o estudiar por rutas. Mi estudio reúne favoritos, listas y dificultad. Prueba la tangente en Derivada, entra en Límite y abre el cuaderno. Para empezar desde cero busca F1.
 
 Usa `python3 estudio.py web construir` para generar un HTML autónomo en `web/dist/index.html` y `python3 estudio.py web validar` para comprobarlo. Revisa `web/publicacion.txt` antes de distribuir la plantilla. Los avances del lector se guardan en ese navegador y puedes exportarlos desde Mis apuntes. GitHub Pages se publica solo mediante el flujo manual tras integrar en main.
 

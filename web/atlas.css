@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
   --bg: #fff;
-  --ink: #14171b;
+  --ink: #202122;
   --muted: #59626e;
   --rule: #d8dde3;
   --edge: #94a0ae;
@@ -9,9 +9,9 @@
   --select: #edf4ff;
   --grid: #e8ebf0;
   --axis: #555e68;
-  --blue: #1456be;
-  --serif: source-serif-4, Georgia, serif;
-  --sans: inter, system-ui, sans-serif;
+  --blue: #36c;
+  --serif: 'Linux Libertine', 'Times New Roman', Times, serif;
+  --sans: Arial, Helvetica, sans-serif;
   --bar: 79px;
   --gap: clamp(28px, 3.2vw, 56px);
   --outer: clamp(32px, 3.7vw, 74px);
@@ -46,7 +46,6 @@ body {
   background: var(--bg);
   color: var(--ink);
   font: 15px/1.64 var(--sans);
-  letter-spacing: -0.012em;
 }
 a {
   color: var(--blue);
@@ -117,7 +116,6 @@ svg.ic {
   justify-content: center;
   gap: 8px;
   font: 500 14px/1.4 var(--sans);
-  letter-spacing: -0.01em;
 }
 .btn,
 .icon {
@@ -196,7 +194,6 @@ main {
 .brand span {
   display: block;
   font: 620 31px/1 var(--serif);
-  letter-spacing: -1.6px;
 }
 .brand small {
   display: block;
@@ -301,18 +298,15 @@ h2,
 }
 h1 {
   font-size: clamp(37px, 3.45vw, 54px);
-  letter-spacing: -0.04em;
   flex: 1;
 }
 h2 {
   font-size: clamp(25px, 2.1vw, 32px);
-  letter-spacing: -0.032em;
   margin: 30px 0 13px;
 }
 h3 {
   font-size: 18px;
   font-weight: 620;
-  letter-spacing: -0.025em;
 }
 .crumb {
   display: flex;
@@ -428,7 +422,6 @@ h3 {
 .prose {
   font-size: clamp(16px, 1.15vw, 18px);
   line-height: 1.73;
-  letter-spacing: -0.01em;
   overflow-wrap: anywhere;
 }
 .prose p,
@@ -1488,4 +1481,194 @@ h3 {
     padding: 8px 12px;
     font-size: 13px;
   }
+}
+
+/* Portada y lectura personal */
+.portada,
+.curso {
+  width: min(100%, 720px);
+  margin: 0 auto;
+  font-size: 16px;
+}
+.portada {
+  text-align: center;
+  padding-top: min(8vh, 80px);
+}
+.portada > svg {
+  width: 82px;
+  height: 82px;
+}
+.portada h1 {
+  font: 58px/1.1 var(--serif);
+}
+.portada p {
+  font: 21px/1.6 var(--serif);
+}
+.consulta {
+  display: flex;
+  margin: 30px auto 12px;
+  max-width: 600px;
+}
+.consulta input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--edge);
+  padding: 12px;
+  border-radius: 0;
+}
+.consulta button {
+  background: #36c;
+  color: white;
+  width: 56px;
+}
+.retomar {
+  min-height: 58px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.modos,
+.barra,
+.tree-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.modos {
+  justify-content: center;
+  gap: 16px 30px;
+  padding: 20px 0;
+  border-top: 1px solid var(--rule);
+}
+.modos .shortcut {
+  font-size: 16px;
+}
+.barra {
+  gap: 8px 16px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.barra > a.btn,
+#aprobar {
+  color: white;
+  background: #36c;
+  border: 1px solid #2a4b8d;
+  border-radius: 2px;
+}
+.barra select {
+  border-radius: 2px;
+  font-size: 14px;
+}
+.meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 13px var(--sans);
+  color: var(--muted);
+}
+progress {
+  accent-color: var(--blue);
+  height: 10px;
+  width: 64px;
+}
+.listas[open] {
+  flex-basis: 100%;
+}
+#mislistas label {
+  display: block;
+  margin: 6px 0;
+}
+#nueva input[required] {
+  background: var(--bg);
+  color: inherit;
+  border: 1px solid var(--edge);
+  padding: 8px;
+  margin: 4px;
+}
+.listas summary,
+.fuentes summary {
+  color: var(--blue);
+  cursor: pointer;
+}
+.fuentes {
+  font-size: 14px;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+.fuentes p,
+.curso details p {
+  margin: 12px 0;
+}
+.local {
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--rule);
+}
+.local svg:not(.ic) {
+  width: 100%;
+  display: block;
+  max-width: 360px;
+  margin: auto;
+}
+.local line {
+  stroke: var(--edge);
+  stroke-width: 1.2;
+}
+.local text {
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 4px;
+  font-size: 13px;
+}
+.local circle,
+.local text {
+  fill: var(--ink);
+}
+.local a :is(circle, text) {
+  fill: var(--blue);
+}
+.local a:is(:hover, :focus) text {
+  text-decoration: underline;
+  font-weight: bold;
+}
+.local a:is(:hover, :focus) circle {
+  r: 8px;
+}
+.block-id + input {
+  margin-inline: 9px;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .portada {
+    padding-top: 2vh;
+  }
+  .modos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 6px;
+  }
+  .modos .shortcut {
+    font-size: 14px;
+  }
+  .consulta input {
+    font-size: 14px;
+  }
+}
+.lecturas {
+  display: flex;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--rule);
+  margin: 12px 0 20px;
+  padding-bottom: 10px;
+}
+.lecturas .fuentes {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.lecturas .fuentes[open] {
+  flex-basis: 100%;
 }

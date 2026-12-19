@@ -52,7 +52,11 @@ export function reader(data) {
     return key + (heading ? '/' + slug(heading) : '')
   }
 
-  function render(source, from, { inspect = false, onRef = () => {}, onMissing = () => {} } = {}) {
+  function render(
+    source,
+    from,
+    { inspect = false, onExternal = () => {}, onRef = () => {}, onMissing = () => {} } = {},
+  ) {
     const ids = new Set()
     const tree = parse(source, { frontmatter: false, tags: false })
     function internal(key, label) {
@@ -111,9 +115,15 @@ export function reader(data) {
         case 'math':
         case 'inlineMath':
           if (inspect)
-            katex.renderToString(n.value, { strict: 'ignore', trust: false, maxExpand: 500, maxSize: 12 })
+            katex.renderToString(n.value, {
+              strict: 'ignore',
+              trust: false,
+              maxExpand: 500,
+              maxSize: 12,
+            })
           return math(n.value, n.type === 'math')
         case 'link': {
+          if (/^https?:[/][/]/i.test(n.url)) onExternal(n.url, plain(n))
           if (/^https?:\/\//i.test(n.url))
             return '<a href="' + esc(n.url) + '" rel="noreferrer" target="_blank">' + inner() + '</a>'
           if (n.url.endsWith('Capas.html')) return internal('conceptos', inner())

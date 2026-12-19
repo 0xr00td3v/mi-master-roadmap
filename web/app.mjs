@@ -1,3 +1,4 @@
+import { landing, course, bind, evaluate, setState } from './estudiar.mjs'
 import { esc, norm, url } from './lectura.mjs'
 import {
   $,
@@ -47,8 +48,11 @@ let key,
   lastArticle,
   selectedText,
   searchFn
-const home = 'idea-derivada'
-const current = () => (known(key) ? key : profile.recent[0] || first)
+const home = 'portada'
+const current = () =>
+  known(key)
+    ? key
+    : document.querySelector('.curso [data-edit]')?.dataset.edit || profile.recent[0] || first
 const route = () => {
   try {
     return location.hash.slice(2).split('/').map(decodeURIComponent)
@@ -120,8 +124,9 @@ function remember() {
 }
 function highlight() {
   document.querySelectorAll('[data-icon]').forEach((n) => (n.innerHTML = icon(n.dataset.icon, 19)))
-  const tab =
-    ['rutas', 'plan'].includes(key) || pages[key]?.kind === 'ruta'
+  const tab = ['portada', 'estudio', 'curso'].includes(key)
+    ? -1
+    : ['rutas', 'plan'].includes(key) || pages[key]?.kind === 'ruta'
       ? 1
       : key === 'biblioteca' || pages[key]?.kind === 'biblioteca'
         ? 2
@@ -158,6 +163,8 @@ function paint() {
     if (!history.state?.article) history.replaceState({ ...history.state, article: key }, '')
   }
   const screens = {
+    portada: landing,
+    curso: () => course(anchor, mode),
     conceptos: indexView,
     estudio: study,
     apuntes: notebookIndex,
@@ -183,6 +190,18 @@ function paint() {
       : wide('Página no encontrada', link('conceptos', 'Volver al índice'))
   document.title = (main.querySelector('h1')?.textContent || 'Artículo') + ' · Atlas'
   highlight()
+  if ($('consulta'))
+    $('consulta').oninput = (e) => {
+      openSearch()
+      $('q').value = e.target.value
+      e.target.value = ''
+      results()
+    }
+  bind(key, () => {
+    remember()
+    paint()
+  })
+  if ($('aprobar')) evaluate(anchor, mode)
   if (isArticle) {
     const prose = $('prose')
     for (const node of prose.querySelectorAll('[data-plot]')) dispose.push(plot(node))
@@ -229,7 +248,7 @@ function results() {
       ...new Set([
         ...profile.recent.slice(0, 5),
         first,
-        home,
+        'idea-derivada',
         'idea-sql',
         names['Cómo contrastar un modelo'],
       ]),
@@ -312,9 +331,9 @@ const actions = {
     if (profile.saved[key]) delete profile.saved[key]
     else profile.saved[key] = true
     btn.classList.toggle('saved', !!profile.saved[key])
-    btn.title = profile.saved[key] ? 'Quitar marcador' : 'Guardar artículo'
+    btn.title = profile.saved[key] ? 'Quitar de favoritos' : 'Añadir a favoritos'
     btn.setAttribute('aria-label', btn.title)
-    if (save()) toast(profile.saved[key] ? 'Guardado en Mi estudio' : 'Marcador eliminado')
+    if (save()) toast(profile.saved[key] ? 'Guardado en Mi estudio' : 'Eliminado de favoritos')
   },
   copy: async () => {
     try {
@@ -388,8 +407,7 @@ document.addEventListener('change', (e) => {
   if (!['progress', 'pad-progress'].includes(e.target.id)) return
   const k = e.target.id === 'progress' ? key : $('pad').dataset.key
   const state = e.target.value
-  if (state) profile.states[k] = state
-  else delete profile.states[k]
+  setState(k, state)
   if (save()) toast('Progreso actualizado')
   document.querySelectorAll('#progress,#pad-progress').forEach((input) => {
     if (k !== (input.id === 'progress' ? key : $('pad').dataset.key)) return

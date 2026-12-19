@@ -212,7 +212,17 @@ export function toast(message) {
   timer = setTimeout(() => ($('toast').hidden = true), 3300)
 }
 export const profileKey = 'atlas-roadmap:' + location.pathname + ':v1'
-const empty = () => ({ notes: {}, states: {}, saved: {}, recent: [], dark: false })
+const empty = () => ({
+  lists: [],
+  levels: {},
+  checked: {},
+  session: '',
+  notes: {},
+  states: {},
+  saved: {},
+  recent: [],
+  dark: false,
+})
 export function clean(raw) {
   const p = empty()
   if (!raw || !raw.notes || !raw.states || !raw.saved || !Array.isArray(raw.recent))
@@ -220,9 +230,26 @@ export function clean(raw) {
   for (const k of keys) {
     if (typeof raw.notes[k] === 'string' && raw.notes[k]) p.notes[k] = raw.notes[k]
     if (['estudio', 'repaso', 'dominado', 'duda'].includes(raw.states[k])) p.states[k] = raw.states[k]
+    if (['Fácil', 'Media', 'Difícil'].includes(raw.levels?.[k])) p.levels[k] = raw.levels[k]
+    for (const id of Object.keys(pages[k].topics || {})) {
+      const item = k + '/' + id
+      if (raw.checked?.[item] === true) p.checked[item] = true
+    }
     if (raw.saved[k] === true) p.saved[k] = true
   }
   p.recent = raw.recent.filter((k) => typeof k === 'string' && known(k)).slice(0, 30)
+  if (Array.isArray(raw.lists))
+    for (const list of raw.lists) {
+      if (typeof list?.name !== 'string' || !Array.isArray(list.items)) continue
+      const name = list.name.trim().slice(0, 60)
+      if (name && !p.lists.some((l) => l.name === name))
+        p.lists.push({
+          name,
+          items: [...new Set(list.items.filter((k) => typeof k === 'string' && known(k)))],
+        })
+    }
+  if (typeof raw.session === 'string' && /^curso\/[a-z0-9_-]+\/\d+$/i.test(raw.session))
+    p.session = raw.session
   p.dark = raw.dark === true
   return p
 }

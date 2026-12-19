@@ -1,3 +1,4 @@
+import { registerPath, meter, passed, start, localGraph, options, collections } from './estudiar.mjs'
 import { esc, url, norm } from './lectura.mjs'
 import {
   icon,
@@ -73,11 +74,12 @@ export function trailFor(key) {
   add(key)
   return ids.map(ideaKey)
 }
+for (const key of Object.keys(ideas)) {
+  registerPath('bases-' + key, 'Fundamentos de ' + ideas[key].nombre, trailFor(key))
+}
 function steps(ids, here = '') {
-  const passed = (k) => profile.states[k.split('/')[0]] === 'dominado'
-  const progress = ids.filter(passed).length
   return `<ol class="steps">${ids.map((k) => `<li class="${k === here ? 'current' : ''} ${passed(k) ? 'completed' : ''}">${link(k, title(k))}</li>`).join('')}</ol>
-    <div class="muted tiny">${progress} de ${ids.length} dominados</div>`
+    <div class="muted tiny">${meter(ids)}</div>`
 }
 function compactMap(key) {
   return `<section class="mapbox"><h3>Mapa conceptual <a class="icon" href="${url('grafo/' + key)}" aria-label="Ampliar mapa" title="Ampliar mapa">${icon('Maximize2', 16)}</a></h3>
@@ -119,7 +121,7 @@ function related(k, p) {
       ),
     )
   if (profile.recent.length > 1) sections.push(section('Lecturas recientes', lastPages()))
-  return sections.join('')
+  return localGraph(k) + sections.join('')
 }
 function breadcrumb(p) {
   if (p.kind === 'idea') {
@@ -190,10 +192,10 @@ export function article(k) {
     ${back ? `<div id="return">${back}</div>` : ''}
     <div class="crumb">${breadcrumb(p).join(icon('ChevronRight', 13))}</div>
     <div class="headline"><h1>${esc(p.title)}</h1><div>
-    ${action('bookmark', 'Bookmark', saved ? 'Quitar marcador' : 'Guardar artículo', saved ? 'icon saved' : 'icon')}
+    ${action('bookmark', 'Bookmark', saved ? 'Quitar de favoritos' : 'Añadir a favoritos', saved ? 'icon saved' : 'icon')}
     ${action('copy', 'Link2', 'Copiar enlace')}
     </div></div>
-    <div class="smallnav">${action('toc', 'List', 'Contenido', 'btn', true)}
+    ${options(k)}<div class="smallnav">${action('toc', 'List', 'Contenido', 'btn', true)}
       ${p.idea ? btnLink('grafo/' + p.idea, 'Mapa conceptual', 'Network') : btnLink('estudio', 'Mi estudio', 'GraduationCap')}</div>
     <div id="prose" class="prose">
       ${content}
@@ -238,14 +240,15 @@ export function indexView() {
 function routeTree(k) {
   const p = pages[k]
   const subs = p.steps.filter((i) => pages[i]?.kind === 'ruta')
-  return `<div class="tree-row">${dot(k)}${link(k)} <small>${p.steps.length ? p.steps.length + ' pasos' : ''}</small></div>${subs.length ? `<div class="branch">${subs.map(routeTree).join('')}</div>` : ''}`
+  return `<div class="tree-row">${dot(k)}${link(k)} ${meter([k])}</div>${subs.length ? `<div class="branch">${subs.map(routeTree).join('')}</div>` : ''}`
 }
 export function routesView() {
   return wide(
     'Rutas de estudio',
     `<p class="intro">${btnLink(guide, 'Antes de programar · Siete sesiones en papel', 'ArrowRight')}${btnLink('rutas/desde-donde-partes', 'Cómo elegir una ruta', 'BookOpen')}</p>
+    <div class="barra">Fundamentos en papel ${start('papel')} ${meter(where('practica').filter((k) => pages[k].code.startsWith('F')))}</div><div class="barra">Retos de laboratorio ${start('taller')} ${meter(where('practica').filter((k) => !pages[k].code.startsWith('F')))}</div>
     <h2>Recorridos por conceptos</h2>
-    <div class="areas">${tracks.map(([t, ids]) => `<details><summary>${esc(t)}</summary>${steps(ids.map(ideaKey))}</details>`).join('')}</div>
+    <div class="areas">${tracks.map(([t, ids], i) => `<details><summary>${esc(t)} ${meter(ids.map(ideaKey))}</summary>${start('serie-' + i)}${steps(ids.map(ideaKey))}</details>`).join('')}</div>
     <h2>Itinerario completo</h2>${data.routes.map(routeTree).join('')}`,
   )
 }
@@ -254,7 +257,7 @@ export function planView(key) {
   return wide(
     'Fundamentos de ' + ideas[key].nombre,
     `<p>Recorre las bases de esta idea en orden. Abre cada paso y marca tu nivel después de intentar la prueba. Las bases compartidas aparecen una sola vez.</p>${btnLink('grafo/' + key, 'Ver dependencias', 'Network')}
-    <div class="plan">${steps(ids, '')}</div><p>${btnLink(ids.find((k) => profile.states[k] !== 'dominado') || ideaKey(key), 'Continuar', 'ArrowRight')}</p>`,
+    ${start('bases-' + key)}<div class="plan">${steps(ids, '')}</div><p>${btnLink(ids.find((k) => profile.states[k] !== 'dominado') || ideaKey(key), 'Continuar', 'ArrowRight')}</p>`,
     'Rutas',
     'rutas',
   )
@@ -293,7 +296,7 @@ export function study() {
     `<p>Tu actividad se guarda en este navegador. ${link('apuntes', 'Abrir el cuaderno y exportar una copia')}.</p>
     ${next ? `<h2>Próxima práctica</h2>${btnLink(next, pages[next].stem, 'ArrowRight')}` : ''}
     <h2>Lecturas recientes</h2>${recent.length ? rowList(recent.slice(0, 8)) : 'Abre tu primer artículo.'}
-    <h2>Marcadores</h2>${Object.keys(profile.saved).length ? rowList(Object.keys(profile.saved)) : 'Usa el marcador junto al título de un artículo para guardarlo aquí.'}
+    ${collections()}<h2>Favoritos</h2>${Object.keys(profile.saved).length ? rowList(Object.keys(profile.saved)) : 'Usa el botón de favoritos junto al título de un artículo para guardarlo aquí.'}
     ${Object.keys(states)
       .map((group) => `<h2>${states[group]} · ${selected(group).length}</h2>${rowList(selected(group))}`)
       .join('')}`,
