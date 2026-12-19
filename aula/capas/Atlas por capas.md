@@ -349,7 +349,7 @@ Explica Búsqueda binaria con un ejemplo propio y un caso límite.
 
 ## Byte
 
-**¿Qué unidad mínima direcciona un sistema?**
+**¿Cuánto espacio reservo si tengo nueve respuestas de sí o no?**
 
 En C un byte mide un char. En la mayoría de máquinas actuales equivale a ocho bits. Verifica CHAR_BIT.
 
@@ -359,7 +359,7 @@ Base para este ejemplo · [[bit|Bit]]
 
 Explora por debajo · [[bit|Bit]]
 
-¿Cuántos patrones caben en un octeto?
+Calcula cuánto ocupan 17 marcas agrupadas de ocho en ocho y justifica el espacio que sobra.
 
 > [!tip]- Contraste después del intento
 > 256. Interpretarlos como números o texto requiere una convención.
@@ -523,6 +523,16 @@ Explora por debajo · [[carga|Carga eléctrica]] · [[energia|Energía]]
 Ficha · [[cobertura|Cobertura]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cobertura)
 
 Explica Cobertura con un ejemplo propio y un caso límite.
+
+## Codificación de texto
+
+**¿Cómo puedo enviar letras si solo puedo hacer dos marcas?**
+
+Ficha · [[codificacion-de-texto|Codificación de texto]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Codificaci%C3%B3n%20de%20texto)
+
+Base para este ejemplo · [[bit|Bit]]
+
+Escribe SOS usando la tabla acordada y explica qué hacer cuando una pareja queda incompleta.
 
 ## Commit
 
@@ -725,6 +735,16 @@ Hacia arriba · [[causalidad|Causalidad]] · [[recuerdo|Recuperación activa]]
 
 > [!tip]- Contraste después del intento
 > No permite atribuirla a uno solo.
+
+## Conversión entre bases
+
+**¿Cómo compruebo que dos pantallas muestran la misma cantidad de entradas?**
+
+Ficha · [[conversion-entre-bases|Conversión entre bases]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conversi%C3%B3n%20entre%20bases)
+
+Base para este ejemplo · [[sistema-binario|Sistema binario]]
+
+Lee 10110 en grupos de dos, explica cada paso y reconstruye la escritura original.
 
 ## Coordenadas homogéneas
 
@@ -980,6 +1000,14 @@ Hacia arriba · [[fraccion|Fracción]]
 
 > [!tip]- Contraste después del intento
 > La igualdad es cierta. Aún cabe un grupo. La descomposición pedida es 5×4+3.
+
+## Dos estados distinguibles
+
+**¿Cómo aviso desde la ventana si queda pan?**
+
+Ficha · [[dos-estados-distinguibles|Dos estados distinguibles]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Dos%20estados%20distinguibles)
+
+Diseña dos señales, da su significado y prueba cuándo se confunden.
 
 ## Ecuación
 
@@ -2359,6 +2387,16 @@ Hacia arriba · [[c|C]]
 
 > [!tip]- Contraste después del intento
 > También existen punteros en microcontroladores sin traducción virtual.
+
+## Punto de código
+
+**¿Cómo descubro por qué dos letras que se ven iguales se guardan de forma distinta?**
+
+Ficha · [[punto-de-codigo|Punto de código]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Punto%20de%20c%C3%B3digo)
+
+Base para este ejemplo · [[codificacion-de-texto|Codificación de texto]]
+
+Compara ê escrita de una pieza y e seguida del acento separado. Muestra los números de ambas.
 
 ## Raíz cuadrada
 
