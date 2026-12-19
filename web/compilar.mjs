@@ -73,7 +73,7 @@ const html = read('index.html')
   .replace('/*APLICACION*/', () => safe(result.outputFiles[0].text))
 writeFileSync(join(folder, 'index.html'), html)
 console.log(
-  'Markdown procesado con Quartz · ' +
+  'Markdown analizado con remark-obsidian · ' +
     Object.values(incoming).flat().length +
     ' enlaces entre artículos',
 )

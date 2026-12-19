@@ -5,6 +5,7 @@ import os
 import re
 import sqlite3
 import uuid
+from contextlib import closing
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -155,7 +156,7 @@ def event(key, evidence, passed, day=None, uid=None):
 
 def store(cards, batch=()):
     """Transacción idempotente. La migración nunca altera el JSON de origen."""
-    with sqlite3.connect(home()/"progreso.db") as db:
+    with closing(sqlite3.connect(home()/"progreso.db")) as conn, conn as db:
         db.execute("CREATE TABLE IF NOT EXISTS eventos (id TEXT PRIMARY KEY, dato TEXT NOT NULL)")
         db.execute("CREATE TABLE IF NOT EXISTS migraciones (nombre TEXT PRIMARY KEY)")
         old = ROOT/"aula/avance.json"
@@ -185,21 +186,29 @@ def store(cards, batch=()):
 
 
 def states(events):
+    """Un éxito solo avanza la etapa si llega en la fecha prevista o después.
+
+    Los éxitos anteriores al repaso previsto cuentan como práctica: quedan en el
+    historial, pero no adelantan el calendario ni la consolidación.
+    """
     result = {}
     for e in sorted(events, key=lambda e:e["fecha"]):
-        r = result.setdefault(e["concepto"], dict(historial=[], etapa=-1, repasos=[]))
+        r = result.setdefault(e["concepto"], dict(historial=[], etapa=-1, repasos=[], practicas=0))
         day, ok = date.fromisoformat(e["fecha"]), e["resultado"]
         r["historial"].append([str(day),ok,e["evidencia"]])
         if not ok:
             r.update(etapa=-1, repasos=[], estado="En curso")
-        elif r.get("ultimo") != day.isoformat() or r["etapa"] < 0:
-            r["etapa"] = min(4,r["etapa"]+1)
+            r["repaso"] = str(day+timedelta(days=STEPS[0]))
+        elif r["etapa"] < 0 or str(day) >= r["repaso"]:
+            r["etapa"] = min(len(STEPS)-1, r["etapa"]+1)
             if r["etapa"]:
                 r["repasos"].append(day)
             r["estado"] = ("Consolidado" if len(r["repasos"])>=2 and
                            (day-r["repasos"][0]).days >= 14 else "Demostrado")
+            r["repaso"] = str(day+timedelta(days=STEPS[r["etapa"]]))
+        else:
+            r["practicas"] += 1
         r["ultimo"] = str(day)
-        r["repaso"] = str(day+timedelta(days=STEPS[max(0,r["etapa"])]))
     return result
 
 
@@ -290,8 +299,14 @@ def execute(args, data):
         return print(json.dumps(events,ensure_ascii=False,indent=2))
     progress=states(events)
     if args.cmd=="progreso":
+        if not progress:
+            k = next_step(data, progress)
+            print("Sin evidencias todavía. Siguiente paso:",
+                  data["fichas"][k]["titulo"] if k else "ruta al día",
+                  f'· python3 estudio.py listo {k} "tu evidencia"' if k else "")
         for k,r in progress.items():
-            print(k,r["estado"],r["repaso"],r["historial"][-1][2])
+            extra = f' · {r["practicas"]} práctica(s) antes de fecha' if r.get("practicas") else ""
+            print(k,r["estado"],"repaso",r["repaso"],"·",r["historial"][-1][2]+extra)
         return
     if args.cmd in ("semana","estadisticas","sesion"):
         from estudio import tasks, save, AULA, campus
