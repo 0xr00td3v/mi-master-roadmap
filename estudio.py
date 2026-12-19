@@ -228,12 +228,17 @@ def main():
     web = commands.add_parser("web", help="Campus local y publicación estática")
     web.add_argument("accion", choices=["servir", "construir", "indexar", "validar"], nargs="?", default="servir")
     web.add_argument("--puerto", type=int, default=4321)
+    from sistema import recursos, atlas
+    recursos.register(commands)
+    proposal = commands.add_parser("proponer")
+    for field in ("titulo","unidad","fuente"):
+        proposal.add_argument(field)
     arxiv.register(commands)
     pausas.register(commands)
     capas.register(commands)
     for cmd in ("listo", "reintentar"):
         sub = commands.add_parser(cmd)
-        sub.add_argument("numero", type=task_id)
+        sub.add_argument("numero")
         sub.add_argument("evidencia")
     quiz = commands.add_parser("examen", help="Recuperación activa por unidad o área")
     quiz.add_argument("--tema", default="")
@@ -247,6 +252,15 @@ def main():
     for name in ("titulo", "url", "tema"):
         sub.add_argument(name)
     a = parser.parse_args()
+    if (AULA == ROOT/"aula" and (ROOT/"rutas/principal.yml").exists()
+            and a.cmd in ("proponer","hoy","listo","reintentar","repasar","progreso","programa","obsidian",
+                          "importar-eventos","exportar-eventos","wikipedia","wikidata","openalex",
+                          "indexar","consultar","semana","estadisticas","sesion")):
+        from sistema import sitio
+        try:
+            return atlas.execute(a,sitio.make_index())
+        except (OSError,ValueError,KeyError,TypeError,IndexError) as exc:
+            parser.error(f"Revisa la entrada o la conexión · {exc}")
     if a.cmd == "web":
         from sistema import sitio
         return sitio.run(a)
@@ -263,6 +277,13 @@ def main():
     if a.cmd == "examen":
         from sistema.examen import practice
         return practice(a, save)
+    if a.cmd=="definir" and (ROOT/"conceptos").exists():
+        term=normal(" ".join(a.texto))
+        for path in sorted((ROOT/"conceptos").glob("*.md")):
+            c,body=atlas.concept(path)
+            if term in [normal(v) for v in (c["id"],c["titulo"],*c["alias"])]:
+                print(c["titulo"],"—",c["mecanismo"] or body.split("\n")[0], "·", c["revision"])
+                break
     if a.cmd == "definir":
         return definir(" ".join(a.texto))
     if a.cmd == "wiki":
@@ -293,7 +314,7 @@ def main():
     if a.cmd == "fuente":
         add_source(a.titulo, a.url, a.tema)
     if a.cmd in ("listo", "reintentar"):
-        key = str(a.numero)
+        key = task_id(str(a.numero))
         if key not in units or not a.evidencia.strip():
             parser.error("Indica un reto existente y una evidencia")
         record(state, key, a.evidencia, today, a.cmd == "listo")

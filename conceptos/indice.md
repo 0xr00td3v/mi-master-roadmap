@@ -1,0 +1,28 @@
+---
+id: "indice"
+titulo: "Índice"
+alias: ["índices", "índice de base de datos", "index"]
+unidad: "cs-dm-internals"
+requiere: ["orden"]
+relaciones: {}
+nucleo: false
+principal: "cs-dm-internals"
+prueba: "¿Un índice siempre reduce el coste?"
+contraste: "Leer casi todas las filas puede hacer preferible recorrer la tabla."
+problema: "¿Cómo localizar filas sin recorrerlas todas?"
+mecanismo: "Una estructura auxiliar traduce claves en accesos a filas o datos. Seguimos un índice ordenado en SQLite. Mantenerlo cuesta espacio y escrituras."
+origen: "archivo"
+revision: "heredado"
+pagina: "idea-indice"
+---
+# Índice
+
+Una estructura auxiliar acelera ciertas consultas a cambio de espacio y mantenimiento.
+
+**Ejemplo** · Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
+
+**Prueba** · Contrasta EXPLAIN QUERY PLAN con y sin índice en una tabla sintética.
+
+**Para ampliar** · SQLite Query Planner §1.3 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%8Dndice)
+
+[[05 · Objetos y ELF]] · [[Seminarios por área]] · [[Glosario]]

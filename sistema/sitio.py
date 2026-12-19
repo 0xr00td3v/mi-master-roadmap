@@ -10,7 +10,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from sistema import capas
+from sistema import capas, atlas
 from sistema.motor import roadmap
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,7 +18,7 @@ WEB = ROOT / "web"
 MANIFEST = WEB / "publicacion.txt"
 OUT = WEB / "dist"
 PRIVATE = {"Hoy.md", "Catálogo.md", "Mis fuentes.md", "Bitácora de laboratorio.md", "Mi día.md"}
-AREAS = {"aula", "campus", "guia", "biblioteca", "mapas", "rutas", "roadmap", "plantillas", "metodo"}
+AREAS = {"conceptos", "aula", "campus", "guia", "biblioteca", "mapas", "rutas", "roadmap", "plantillas", "metodo"}
 ASSETS = {".svg", ".pdf", ".canvas"}
 
 
@@ -76,6 +76,8 @@ def make_index():
     units = capas.activities(nodes, ideas)
     pages, assets, names = {}, {}, {}
     for p in paths:
+        if p.parts[0] == "conceptos":
+            continue
         if p.suffix in ASSETS:
             if p.name in assets:
                 raise SystemExit(f"Adjunto ambiguo · {p.name}")
@@ -128,7 +130,7 @@ def make_index():
         names[stem] = pages[key].get("redirect", key)
     for key in [k for k, page in pages.items() if "redirect" in page]:
         del pages[key]
-    return dict(pages=pages, assets=assets, names=names, ideas=ideas,
+    return dict(**atlas.integrate(paths, pages, names, ideas), pages=pages, assets=assets, names=names, ideas=ideas,
                 roots=[n["id"] for n in root["hijos"]], routes=[r["id"] for r in tops])
 
 
@@ -163,7 +165,7 @@ def build(check=False):
 
 
 def stamp():
-    files = [MANIFEST, *(ROOT/p for p in public_paths()), *WEB.glob("*.mjs"), *WEB.glob("*.css"),
+    files = [MANIFEST, ROOT/"rutas/principal.yml", ROOT/"rutas/especializaciones/series.json", *(ROOT/p for p in public_paths()), *WEB.glob("*.mjs"), *WEB.glob("*.css"),
              WEB/"index.html", *capas.DATA.glob("*.tsv")]
     return tuple(p.stat().st_mtime_ns for p in files)
 
@@ -173,17 +175,50 @@ def serve(port):
         raise SystemExit("Elige un puerto entre 1 y 65535.")
     previous = stamp()
 
+    import secrets
+    token = secrets.token_hex(32)
+    cards = make_index()["fichas"]
+
     class Atlas(BaseHTTPRequestHandler):
+        def do_POST(self):
+            if (self.path not in ("/api/eventos","/api/wiki") or self.headers.get("Host") not in
+                    (f"127.0.0.1:{port}", f"localhost:{port}") or self.headers.get("X-Atlas") != token):
+                return self.send_error(403)
+            try:
+                size = int(self.headers.get("Content-Length", "0"))
+                if not 0 < size <= 8_000_000:
+                    return self.send_error(413)
+                request = json.loads(self.rfile.read(size))
+                if self.path == "/api/wiki":
+                    from sistema.recursos import wiki
+                    key, lang = request
+                    events = wiki(cards[key],lang)
+                else:
+                    events = atlas.store(cards, request)
+                body = json.dumps(events).encode()
+            except (ValueError, KeyError, TypeError, OSError):
+                return self.send_error(400)
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
         def do_GET(self):
-            nonlocal previous
+            nonlocal previous, cards
             if urlsplit(self.path).path not in ("/", "/index.html"):
                 return self.send_error(404)
             try:
                 current = stamp()
                 if current != previous:
                     build()
+                    cards = make_index()["fichas"]
                     previous = current
                 content = (OUT/"index.html").read_bytes()
+                if self.headers.get("Host") in (f"127.0.0.1:{port}", f"localhost:{port}"):
+                    content = content.replace(b"<head>", f'<head><meta name="atlas-local" content="{token}">'.encode(),1)
+                    content = content.replace(b"default-src 'none';", b"default-src 'none'; connect-src 'self';",1)
             except (OSError, subprocess.CalledProcessError, SystemExit) as exc:
                 print(exc, flush=True)
                 return self.send_error(503, "Revisa la terminal y recarga la pagina.")

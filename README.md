@@ -1,10 +1,18 @@
-# Mi Master Roadmap
+# Atlas · Mi Master Roadmap
 
-**[Atlas web · guía de lectura, apuntes y publicación](guia/13%20%C2%B7%20Atlas%20web.md)**
+Inicia el lector desde la raíz con Python 3.10+, Node.js 22+ y npm.
 
-Con Python 3.10+ y Node.js 22+ con npm, ejecuta `python3 estudio.py web` desde la raíz y abre [el lector local](http://127.0.0.1:4321/). La primera instalación descarga las dependencias. Desde la portada puedes buscar, retomar o estudiar por rutas. Mi estudio reúne favoritos, listas y dificultad. Prueba la tangente en Derivada, entra en Límite y abre el cuaderno. Para empezar desde cero busca F1.
+```bash
+python3 estudio.py web
+```
 
-Usa `python3 estudio.py web construir` para generar un HTML autónomo en `web/dist/index.html` y `python3 estudio.py web validar` para comprobarlo. Revisa `web/publicacion.txt` antes de distribuir la plantilla. Los avances del lector se guardan en ese navegador y puedes exportarlos desde Mis apuntes. GitHub Pages se publica solo mediante el flujo manual tras integrar en main.
+Abre [Hoy](http://127.0.0.1:4321/). Empieza por **Objeto** y registra la primera prueba en papel. En **Explorar** están las disciplinas, el grafo, las rutas libres y la biblioteca. **Mi espacio** reúne tu registro académico, listas y cuaderno.
+
+**[Guía de Atlas 2 · primera sesión, datos privados y mantenimiento](guia/Atlas%202.md)**
+
+El primer arranque instala las dependencias. Para usar el programa desde la terminal ejecuta `python3 estudio.py hoy`. La web local y la terminal comparten el registro de evidencias en `~/.local/share/atlas/`. La copia autónoma generada por `python3 estudio.py web construir` guarda sus datos en el navegador. La publicación en Pages sigue siendo manual.
+
+## Material de consulta
 
 **Empieza en papel** con [dos ejemplares de un libro](aula/bases/F1%20%C2%B7%20Objeto%20e%20identidad.md). ¿Qué cambia en tu manera de contarlos si quieres prestarlos o traducirlos? Las [siete sesiones iniciales](aula/Antes%20de%20programar.md) llevan de la identidad y la evidencia a las relaciones, las funciones y la demostración.
 
@@ -19,10 +27,6 @@ Abre `campus/Capas.html` en tu navegador desde la copia local. Busca «derivada�
 [Práctica por unidad](campus/Pr%C3%A1ctica%20por%20unidad.md) · [302 preguntas en PDF](campus/papel/Preguntas.pdf) · [Respuestas en PDF](campus/papel/Contrastes.pdf)
 
 Abre esta carpeta como bóveda de Obsidian para seguir los enlaces internos. El PDF se puede imprimir directamente. Usa Python 3.10+ para el aula. Poppler permite buscar en PDF y ReportLab solo se necesita si regeneras las plantillas. El ejemplo de proyecto independiente requiere Git, make, un shell POSIX y cc.
-
-Empieza por [Inicio](Inicio.md). Consulta el [manual de estudio](Manual%20de%20estudio.md) para organizar la semana, registrar pruebas y ampliar la biblioteca.
-
-Para mantener tu panel diario fuera de Git, ejecuta `python3 estudio.py hoy --privado` y abre `aula/privado/Mi día.md`. El ajuste se conserva. Sin ese ajuste el panel es `aula/Hoy.md`. El [primer laboratorio](aula/retos/01%20·%20Terminal%20y%20primer%20programa.md) requiere un compilador de C.
 
 [Guía completa por capítulos](guia/00%20·%20Guía%20completa.md) · [Primera sesión](guia/01%20·%20Primer%20día.md)
 

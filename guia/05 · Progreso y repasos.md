@@ -35,6 +35,6 @@ El primer repaso vencido tiene prioridad sobre un reto nuevo. El panel cuenta re
 
 ## Dónde se guarda
 
-El historial se crea en aula/avance.json con fecha, resultado y evidencia. Haz una copia privada antes de cambiar de equipo. El estado de [[Rutas.base]] y [[Progreso.base]] se gestiona aparte. Si prefieres papel, anota número de reto, intento, resultado y próxima fecha. Esos registros manuales no se importan automáticamente.
+El historial se guarda en la base privada progreso.db. El registro anterior aula/avance.json se importa una sola vez. Lee [[Atlas 2]] para exportar o sincronizar. Haz una copia privada antes de cambiar de equipo. El estado de [[Rutas.base]] y [[Progreso.base]] se gestiona aparte. Si prefieres papel, anota número de reto, intento, resultado y próxima fecha. Esos registros manuales no se importan automáticamente.
 
 [[00 · Guía completa|Índice]] · [[04 · Laboratorio de compilación|Anterior]] · [[06 · Cuaderno, hojas y Post-it|Siguiente]] · [[Hoy]]

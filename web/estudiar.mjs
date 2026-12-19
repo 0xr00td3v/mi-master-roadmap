@@ -1,3 +1,4 @@
+import { today } from './programa.mjs'
 import {
   data,
   pages,
@@ -73,7 +74,7 @@ export function meter(ids) {
     n = all.filter(done).length
   if (!all.length) return ''
   const percent = n === all.length ? 100 : Math.floor((n * 100) / all.length)
-  return `<span class="meter"><progress aria-label="Progreso" max="${all.length}" value="${n}"></progress> ${n && !percent ? "&lt;1" : percent}% · ${n}/${all.length}</span>`
+  return `<span class="meter"><progress aria-label="Progreso" max="${all.length}" value="${n}"></progress> ${n && !percent ? '&lt;1' : percent}% · ${n}/${all.length}</span>`
 }
 function mark(id, value) {
   const [k, topic] = id.split('/')
@@ -105,7 +106,7 @@ function resume() {
   const [, k, i] = profile.session.split('/')
   if (!k || !(known(k) || paths.has(k))) return ''
   const id = items(k)[i]
-  return id ? link(profile.session, 'Continuar estudio · ' + title(id)) : ''
+  return id ? link(profile.session, 'Lectura libre · ' + title(id)) : ''
 }
 export function landing() {
   const last = profile.recent[0]
@@ -114,9 +115,10 @@ export function landing() {
     <h1>Atlas</h1><p>Computación, matemáticas y ciencias</p>
     <div class="consulta"><input type="search" id="consulta" aria-label="Buscar en Atlas" placeholder="Buscar un tema, una pregunta o una lectura…" autocomplete="off"><button data-action="buscar" aria-label="Buscar">${icon('Search', 23)}</button></div>
     <div class="retomar">${resume() || (last ? link(last, 'Retomar · ' + title(last)) : 'Explora a tu ritmo o sigue una ruta de estudio.')}</div>
-    <div class="modos">${shortcut('conceptos', 'BookOpen', 'Explorar')}${shortcut('rutas', 'Route', 'Estudiar por rutas')}${shortcut('laboratorios', 'FlaskConical', 'Laboratorios')}${shortcut('estudio', 'Bookmark', 'Mi estudio')}</div>
+    ${today()}
+    <div class="modos">${shortcut('conceptos', 'BookOpen', 'Explorar')}${shortcut('rutas', 'Route', 'Estudiar por rutas')}${shortcut('laboratorios', 'FlaskConical', 'Laboratorios')}${shortcut('estudio', 'Bookmark', 'Mi espacio')}</div>
     <div class="modos">${link('biblioteca', 'Biblioteca')}${link('apuntes', 'Cuaderno')}${link('mapas', 'Mapas')}${link('archivo/Capas.pdf', 'Guía en PDF')}</div>
-    ${last && resume() ? link(last, 'Última lectura · ' + title(last)) : ''}
+
   </section>`
 }
 
@@ -154,7 +156,7 @@ export function options(k) {
   return `<div class="barra">${start(k)}
     <select id="nivel" aria-label="Dificultad personal"><option value="">Dificultad</option>${levels.map((l) => `<option ${profile.levels[k] === l ? 'selected' : ''}>${l}</option>`).join('')}</select>
     <details class="listas"><summary>Listas</summary><form id="nueva"><div id="mislistas">${listOptions(k)}</div><input required maxlength="60" placeholder="Nombre de lista" aria-label="Nombre de lista"><button class="btn">Crear y añadir</button></form></details>
-    ${link('estudio', 'Mi estudio')} ${meter([k])}</div>
+    ${link('estudio', 'Mi espacio')} ${p.ficha ? '' : meter([k])}</div>
     <div class="lecturas"><details class="fuentes"><summary>Guía del Atlas</summary>${focus}</details>${references(k)}</div>`
 }
 export function collections() {
@@ -250,7 +252,7 @@ export function course(k, index) {
     <p>¿Puedes justificar el resultado y reproducirlo sin apuntes?</p>
     <div class="barra"><button class="btn" id="aprobar">${remaining < 0 ? 'Completar y terminar' : 'Completar y continuar'} ${icon('ArrowRight')}</button>
     <button class="btn" id="repetir">Volver a practicar</button></div>
-    <div class="barra">${i ? link(path(i - 1), '← Anterior') : ''} ${i + 1 < ids.length ? link(path(i + 1), 'Siguiente →') : ''} ${link('estudio', 'Mi estudio')}</div>
+    <div class="barra">${i ? link(path(i - 1), '← Anterior') : ''} ${i + 1 < ids.length ? link(path(i + 1), 'Siguiente →') : ''} ${link('estudio', 'Mi espacio')}</div>
     </article>`
 }
 export function evaluate(k, index) {
@@ -278,9 +280,14 @@ export function evaluate(k, index) {
 function neighbors(k) {
   const p = pages[k],
     v = ideas[p.idea]
+  const card = data.fichas[p.ficha]
+  const semantic = card
+    ? [...card.requiere, ...Object.values(card.relaciones).flat()].map((id) => data.fichas[id].pagina)
+    : []
   const related = v ? [p.idea, ...v.debajo, ...v.base, ...v.ayuda].map(ideaKey) : []
   return [
     ...new Set([
+      ...semantic,
       ...related,
       p.parent,
       ...(p.steps || []).map((s) => s.split('/')[0]),

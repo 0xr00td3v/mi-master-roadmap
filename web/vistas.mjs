@@ -1,3 +1,4 @@
+import { journal, evidenceBox } from './programa.mjs'
 import { registerPath, meter, passed, start, localGraph, options, collections } from './estudiar.mjs'
 import { esc, url, norm } from './lectura.mjs'
 import {
@@ -28,7 +29,7 @@ import {
 import { model, diagram } from './figuras.mjs'
 
 export const tools = () => `<section class="tools"><h3>Herramientas</h3>
-  ${shortcut('estudio', 'GraduationCap', 'Mi estudio')}
+  ${shortcut('estudio', 'GraduationCap', 'Mi espacio')}
   ${shortcut('laboratorios', 'FlaskConical', 'Laboratorios')}
   ${shortcut('mapas', 'Map', 'Mapas mentales')}
   ${shortcut('apuntes', 'BookMarked', 'Mis apuntes')}
@@ -40,7 +41,7 @@ const lastPages = () =>
     .map((k) => link(k, title(k)))
     .join('')
 export const side = () =>
-  `<div class="side"><h3>Explorar</h3>${shortcut('conceptos', 'LibraryBig', 'Enciclopedia')}${shortcut('rutas', 'Route', 'Rutas de estudio')}${shortcut('biblioteca', 'BookOpen', 'Biblioteca')}${shortcut('grafo/derivada', 'Waypoints', 'Grafo de ideas')}${tools()}</div>`
+  `<div class="side"><h3>Atlas</h3>${shortcut('portada', 'Home', 'Hoy')}${shortcut('programa', 'Route', 'Programa')}<h3>Explorar</h3>${shortcut('conceptos', 'LibraryBig', 'Enciclopedia')}${shortcut('rutas', 'Route', 'Rutas de estudio')}${shortcut('biblioteca', 'BookOpen', 'Biblioteca')}${shortcut('grafo/derivada', 'Waypoints', 'Grafo de ideas')}${tools()}</div>`
 const joinKeys = (ids) => ids.map((id) => link(id, title(id))).join(' <span class="sep">·</span> ')
 const section = (title, body) => `<section class="sidebox"><h3>${esc(title)}</h3>${body}</section>`
 const conceptLink = (k) => link(ideaKey(k), ideas[k].nombre)
@@ -195,8 +196,8 @@ export function article(k) {
     ${action('bookmark', 'Bookmark', saved ? 'Quitar de favoritos' : 'Añadir a favoritos', saved ? 'icon saved' : 'icon')}
     ${action('copy', 'Link2', 'Copiar enlace')}
     </div></div>
-    ${options(k)}<div class="smallnav">${action('toc', 'List', 'Contenido', 'btn', true)}
-      ${p.idea ? btnLink('grafo/' + p.idea, 'Mapa conceptual', 'Network') : btnLink('estudio', 'Mi estudio', 'GraduationCap')}</div>
+    ${evidenceBox(k)}${options(k)}<div class="smallnav">${action('toc', 'List', 'Contenido', 'btn', true)}
+      ${p.idea ? btnLink('grafo/' + p.idea, 'Mapa conceptual', 'Network') : btnLink('estudio', 'Mi espacio', 'GraduationCap')}</div>
     <div id="prose" class="prose">
       ${content}
       ${incoming.length ? `<details class="references"><summary>Enlaces entrantes (${incoming.length})</summary>${joinKeys(incoming)}</details>` : ''}
@@ -218,6 +219,7 @@ export function indexView() {
   return wide(
     'Enciclopedia',
     `<div class="intro">${btnLink(first, 'Primera sesión en papel', 'ArrowRight')} ${btnLink(names['Campus'], 'Guía del campus', 'ArrowUpRight')}</div>
+    <div class="barra">${link('programa', 'Programa principal', 'btn')} ${link('rutas', 'Rutas')} ${link('biblioteca', 'Biblioteca')} ${link('laboratorios', 'Laboratorios')} ${link('grafo/derivada', 'Grafo')} ${link(names['Observatorio arXiv'], 'Investigación')}</div>
     <h2>Áreas de estudio</h2><div class="areas">
     ${data.roots
       .map(
@@ -292,9 +294,9 @@ export function study() {
   const done = selected('dominado')
   const next = where('practica').find((k) => !done.includes(k))
   return wide(
-    'Mi estudio',
-    `<p>Tu actividad se guarda en este navegador. ${link('apuntes', 'Abrir el cuaderno y exportar una copia')}.</p>
-    ${next ? `<h2>Próxima práctica</h2>${btnLink(next, pages[next].stem, 'ArrowRight')}` : ''}
+    'Mi espacio',
+    `<p>Apuntes, listas y marcas de lectura se guardan en este navegador. ${link('apuntes', 'Abrir el cuaderno y exportar una copia')}.</p>
+    ${journal()}${next ? `<h2>Práctica libre</h2>${btnLink(next, pages[next].stem, 'ArrowRight')}` : ''}
     <h2>Lecturas recientes</h2>${recent.length ? rowList(recent.slice(0, 8)) : 'Abre tu primer artículo.'}
     ${collections()}<h2>Favoritos</h2>${Object.keys(profile.saved).length ? rowList(Object.keys(profile.saved)) : 'Usa el botón de favoritos junto al título de un artículo para guardarlo aquí.'}
     ${Object.keys(states)

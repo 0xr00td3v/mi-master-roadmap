@@ -5,3 +5,6 @@ aula/privado/
 web/node_modules/
 web/dist/
 web/.build-*/
+
+.obsidian/workspace*.json
+generado/

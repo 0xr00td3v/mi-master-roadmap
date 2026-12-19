@@ -231,6 +231,11 @@ Pista de búsqueda · [Wikipedia]({row['wiki']})
 
 def run(args, glossary):
     ideas, lookup = graph()
+    if (ROOT/"rutas/principal.yml").exists():
+        from sistema.sitio import make_index
+        ideas = make_index()["ideas"]
+        lookup = {norm(term):k for k,row in ideas.items() for term in row["alias"]}
+        lookup.update({norm(row["nombre"]):k for k,row in ideas.items()})
     text = " ".join(args.texto).strip()
     if not text:
         raise SystemExit("Indica un concepto.")

@@ -1,3 +1,4 @@
+import { sync, offline, listen, program } from './programa.mjs'
 import { landing, course, bind, evaluate, setState } from './estudiar.mjs'
 import { esc, norm, url } from './lectura.mjs'
 import {
@@ -124,19 +125,8 @@ function remember() {
 }
 function highlight() {
   document.querySelectorAll('[data-icon]').forEach((n) => (n.innerHTML = icon(n.dataset.icon, 19)))
-  const tab = ['portada', 'estudio', 'curso'].includes(key)
-    ? -1
-    : ['rutas', 'plan'].includes(key) || pages[key]?.kind === 'ruta'
-      ? 1
-      : key === 'biblioteca' || pages[key]?.kind === 'biblioteca'
-        ? 2
-        : key === 'grafo'
-          ? 3
-          : 0
+  const tab = key === 'portada' ? 0 : ['estudio', 'apuntes'].includes(key) ? 2 : 1
   ;[...$('primary').children].forEach((n, i) => n.classList.toggle('selected', i === tab))
-  $('primary').lastElementChild.href = url(
-    'grafo/' + (pages[key]?.idea || (anchor && Object.hasOwn(ideas, anchor) && anchor) || 'derivada'),
-  )
 }
 function paint() {
   hidePeek()
@@ -164,6 +154,7 @@ function paint() {
   }
   const screens = {
     portada: landing,
+    programa: program,
     curso: () => course(anchor, mode),
     conceptos: indexView,
     estudio: study,
@@ -379,6 +370,18 @@ const actions = {
   },
 }
 document.addEventListener('click', (e) => {
+  const pending = e.target.closest('[data-pendiente]')
+  if (pending) {
+    let list = profile.lists.find((l) => l.name === 'Pendientes')
+    if (!list) {
+      list = { name: 'Pendientes', items: [] }
+      profile.lists.push(list)
+    }
+    if (!list.items.includes(pending.dataset.pendiente)) list.items.push(pending.dataset.pendiente)
+    if (save()) toast('Guardado en Mi espacio · Pendientes')
+    hidePeek()
+    return
+  }
   const btn = e.target.closest('[data-action]')
   if (btn) {
     e.preventDefault()
@@ -455,7 +458,7 @@ document.addEventListener('mouseover', (e) => {
     () =>
       previewAt(
         a.getBoundingClientRect(),
-        `<strong>${esc(idea.nombre)}</strong><p>${esc(idea.mecanismo)}</p>${link(k, 'Leer artículo')} · ${link('grafo/' + idea.id, 'Grafo')} · <a href="${esc(idea.wiki)}" target="_blank" rel="noreferrer">Wikipedia ↗</a>`,
+        `<strong>${esc(idea.nombre)}</strong><p>${esc(idea.mecanismo)}</p>${link(k, 'Leer artículo')} · <button class="text-link" data-pendiente="${k}">Pendiente</button> · ${link('grafo/' + idea.id, 'Grafo')} · <a href="${esc(idea.wiki)}" target="_blank" rel="noreferrer">Wikipedia ↗</a>`,
       ),
     300,
   )
@@ -482,4 +485,9 @@ window.addEventListener('scroll', hidePeek)
 window.addEventListener('hashchange', paint)
 if (!location.hash.startsWith('#/')) history.replaceState({}, '', url(home))
 theme()
-paint()
+listen(modal, paint)
+sync().catch(offline).finally(paint)
+window.addEventListener('focus', () => {
+  if (key === 'portada' && !popup.open && !search.open && $('pad').hidden)
+    sync().then(paint).catch(offline)
+})

@@ -1672,3 +1672,81 @@ progress {
 .lecturas .fuentes[open] {
   flex-basis: 100%;
 }
+
+/* Programa académico */
+.portada {
+  padding-top: 1vh;
+}
+.portada > svg {
+  width: 54px;
+  height: 54px;
+}
+.portada h1 {
+  font-size: 46px;
+}
+.portada .consulta {
+  margin-top: 16px;
+}
+.retomar {
+  min-height: 34px;
+}
+.diario,
+.registro {
+  border-top: 1px solid var(--rule);
+  padding: 12px 0;
+  text-align: left;
+}
+.diario h2 {
+  margin: 8px 0;
+}
+.diario p {
+  font: 16px/1.6 var(--sans);
+  margin: 6px 0;
+}
+.linea {
+  display: flex;
+  gap: 6px 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.registro,
+.diario .linea {
+  font-size: 14px;
+}
+.registro summary {
+  color: var(--blue);
+  margin-top: 8px;
+}
+.registro p {
+  margin: 8px 0;
+}
+.registro.draft {
+  border-left: 3px solid #b17c10;
+  padding-left: 12px;
+}
+.programa {
+  width: min(100%, 800px);
+  margin: auto;
+}
+.programa h1 {
+  margin: 18px 0;
+}
+.programa li {
+  margin: 8px 0;
+}
+.programa summary {
+  font-size: 17px;
+}
+#evidence textarea {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+}
+#evidence p {
+  margin: 12px 0;
+}
+#evidence output {
+  display: block;
+  white-space: normal;
+}

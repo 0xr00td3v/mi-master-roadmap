@@ -177,19 +177,7 @@ export const abc = (a, b) => title(a).localeCompare(title(b), 'es')
 export const keys = Object.keys(pages)
 export const where = (kind) => keys.filter((k) => pages[k].kind === kind)
 export const first = where('practica').find((k) => pages[k].code === 'F1')
-export const tracks = [
-  ['Cálculo diferencial', 'funcion limite continuidad derivada grad'],
-  [
-    'Pensamiento matemático',
-    'objeto definicion logica imp cuantificador contraejemplo axioma prueba induccion',
-  ],
-  ['De contar a medir', 'conjunto numero suma producto division fraccion real distancia medida'],
-  ['Del movimiento a la señal', 'medida energia angulo seno onda muestreo'],
-  ['Del circuito al programa', 'carga circuito transistor puerta bit byte memoria cpu algoritmo c'],
-  ['Del dato al disco', 'relacion sql plan indice btree pagina archivo almacenamiento'],
-  ['Aprendizaje automático', 'datos prob vector matriz derivada grad ml'],
-  ['Método científico', 'evidencia modelo hipotesis experimento incertidumbre causalidad inferencia'],
-].map(([name, ids]) => [name, ids.split(' ')])
+export const tracks = data.series
 export const subjects = [
   'conceptos',
   'rutas',

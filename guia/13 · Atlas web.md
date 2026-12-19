@@ -1,5 +1,7 @@
 # Atlas web
 
+> Para el programa principal y sus evidencias sigue [[Atlas 2]]. Las marcas de lectura explicadas aquí pertenecen a los recorridos libres.
+
 [[00 · Guía completa]] · [[Antes de programar]] · [[Estudiar por capas]] · [[Campus]]
 
 ## Abrir y elegir una primera pregunta
@@ -20,7 +22,7 @@ La portada permite buscar, retomar y elegir un modo. Pulsa el globo de Atlas par
 - **Conexiones** muestra hasta ocho vecinos en el margen derecho o debajo en móvil. Pulsa un nodo para leerlo. Los vínculos incluyen referencias entrantes, salientes y relaciones del temario. Si una página está aislada, **Del mismo tipo** muestra alternativas. El mapa conceptual mantiene el orden de los fundamentos.
 - **Estudiar por rutas** permite escoger un itinerario, una serie conceptual o prácticas. Abre la ruta y pulsa **Modo estudio**. Predice en papel, despliega la explicación, consulta la lectura completa y vuelve con el botón Atrás. Prueba una variante y escribe tu justificación. El cuaderno agrupa los temas por artículo. Pon el título del tema al inicio de cada entrada.
 - **Completar y continuar** acredita el paso por autoevaluación. **Siguiente** permite saltarlo. **Volver a practicar** lo deja pendiente. La portada retoma la última sesión activa. También puedes iniciar un recorrido desde los fundamentos de un concepto.
-- **Mi estudio** reúne favoritos, listas, dificultad, estados y lecturas recientes. En cada artículo pulsa el marcador junto al título o abre **Listas**. Crea una lista o marca varias existentes. Desmarca el artículo para retirarlo. Puedes borrar una lista vacía desde Mi estudio. La dificultad es tu valoración y no modifica el avance.
+- **Mi espacio** reúne favoritos, listas, dificultad, estados y lecturas recientes. En cada artículo pulsa el marcador junto al título o abre **Listas**. Crea una lista o marca varias existentes. Desmarca el artículo para retirarlo. Puedes borrar una lista vacía desde Mi espacio. La dificultad es tu valoración y no modifica el avance.
 
 ### Cómo se calcula el porcentaje
 
@@ -81,7 +83,7 @@ El lector interpreta este subconjunto de mapas indentados y los diagramas Mermai
 |---|---|---|
 | Notas, sesión, marcas, listas, dificultad, tema, favoritos e historial web | Almacenamiento local del navegador | Mis apuntes → Exportar datos |
 | Una nota web | Cuaderno del artículo | Descargar Markdown |
-| Defensas, sesiones, exámenes, pausas y semana de la terminal | aula/avance.json y aula/privado/ | Copia privada de ambos |
+| Defensas, sesiones, exámenes, pausas y semana de la terminal | ~/.local/share/atlas/progreso.db y aula/privado/ | Copia privada de ambos |
 | Material publicable | Archivos aprobados en web/publicacion.txt | Git |
 
 El navegador y la terminal llevan registros independientes. Para cambiar de ordenador, navegador, puerto o dirección, exporta el JSON antes de salir. En el destino usa Mis apuntes → Importar copia. Importar reemplaza los datos tras la confirmación. En navegación privada o al abrir un archivo local algunos navegadores restringen o borran el almacenamiento. La aplicación avisa si falla la escritura.
