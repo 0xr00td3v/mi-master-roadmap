@@ -272,14 +272,15 @@ export function save() {
     return false
   }
 }
+// Marcas de lectura libre. No miden dominio: eso solo lo dan las evidencias del programa.
 export const states = {
-  estudio: 'Estudiando',
-  repaso: 'Por repasar',
+  estudio: 'Leyendo',
+  repaso: 'Releer',
   duda: 'Con dudas',
-  dominado: 'Dominado',
+  dominado: 'Leído',
 }
 export const dot = (k) =>
-  `<span class="status ${profile.states[k] || ''}" title="${states[profile.states[k]] || 'Sin explorar'}"></span>`
+  `<span class="status ${profile.states[k] || ''}" title="${states[profile.states[k]] || 'Sin leer'}"></span>`
 export function download(name, content, type = 'text/markdown') {
   const a = document.createElement('a')
   a.href = URL.createObjectURL(new Blob([content], { type }))

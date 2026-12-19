@@ -42,9 +42,15 @@ function summarize(rows) {
     if (!e.resultado) {
       r.stage = -1
       r.reviews = []
-    } else if (r.last !== d || r.stage < 0) {
+    } else if (r.stage < 0 || d >= r.due) {
+      // Igual que sistema/atlas.py: un éxito antes del repaso previsto es práctica.
       r.stage = Math.min(4, r.stage + 1)
       if (r.stage) r.reviews.push(d)
+    } else {
+      r.practice = (r.practice || 0) + 1
+      r.last = d
+      records.set(id, r)
+      continue
     }
     r.label =
       r.stage < 0
@@ -138,6 +144,16 @@ export function program() {
       .map((c) => keyLink(c.id))
       .join(' · ')}</details>
     ${link('rutas', 'Explorar especializaciones y recorridos libres →')}</article>`
+}
+export function statusLine(k) {
+  const id = pages[k]?.ficha,
+    c = fichas[id]
+  if (!c || !c.area) return ''
+  const r = state.get(id)
+  const parts = [link(c.unidad || c.area)]
+  if (c.requiere.length) parts.push('requiere ' + c.requiere.map(keyLink).join(', '))
+  parts.push(status(id) + (r ? ' · repaso ' + r.due : ''))
+  return `<p class="estado-linea">${c.revision === 'borrador' ? '<span class="borrador">Borrador sin verificar</span> · ' : ''}${parts.join(' · ')} <a class="btn" href="#estudiar">Estudiar ↓</a></p>`
 }
 export function evidenceBox(k) {
   const id = pages[k]?.ficha,

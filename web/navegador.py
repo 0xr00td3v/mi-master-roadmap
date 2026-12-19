@@ -142,7 +142,7 @@ def test_width(browser, width, base, captures):
     expect(page.locator("[data-list]")).to_be_checked()
     page.locator(".lecturas summary").last.click()
     expect(page.locator(".fuentes a[href*='arxiv.org/search']")).to_be_visible()
-    page.click('.local a[href="#/idea-limite"]')
+    page.click('.minimap a[href="#/idea-limite"]')
     expect(page.locator("h1")).to_have_text("Límite")
     visit("own-mel-01")
     page.locator(".block-id + input").first.check()
