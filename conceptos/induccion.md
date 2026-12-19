@@ -20,9 +20,29 @@ mecanismo: "Fija un caso inicial. Demuestra para cualquier n en el rango que, su
 prueba: ¿Qué falta si solo pruebas que n par implica n+2 par empezando en cero?
 contraste: Solo se recorren los pares. El salto de dos no cubre los impares desde esa base.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Inducción matemática
 
-Fija un caso inicial. Demuestra para cualquier n en el rango que, suponiendo el caso n, se obtiene el siguiente. El principio de inducción permite concluir para todos desde el inicial.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Fija un caso inicial. Demuestra para cualquier n en el rango que, suponiendo el caso n, se obtiene el siguiente. El principio de inducción permite concluir para todos desde el inicial.

@@ -32,7 +32,7 @@ test('Fórmulas en línea, en bloque y en tablas', () => {
 
 test('El contraste se abre tras el intento y el código permanece literal', () => {
   const html = render('> [!tip]- Contraste\n> Respuesta\n\n`[[Cálculo]]`')
-  assert.ok(html.includes('<details><summary>Contraste</summary>'))
+  assert.ok(html.includes('<details class="callout callout-tip"><summary>Contraste</summary>'))
   assert.ok(html.includes('<code>[[Cálculo]]</code>'))
 })
 
@@ -56,4 +56,9 @@ test('Las fuentes son enlaces externos de la lectura, sin código ni referencias
     { inspect: true, onExternal: (href, name) => sources.push([href, name]) },
   )
   assert.deepEqual(sources, [['https://ocw.mit.edu/', 'Curso']])
+})
+
+test('Cada callout lleva su tipo para darle estilo', () => {
+  const html = render('> [!abstract] Resumen\n> Texto [1]')
+  assert.ok(html.includes('class="callout callout-abstract"'))
 })

@@ -19,9 +19,29 @@ mecanismo: "En un modelo sencillo obtiene una instrucción, la interpreta y modi
 prueba: ¿Una suma del lenguaje equivale siempre a una instrucción?
 contraste: "El compilador puede plegarla, eliminarla o traducirla en varias operaciones."
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Procesador
 
-En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.

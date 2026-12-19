@@ -7,17 +7,37 @@ temario:
 requiere: []
 prueba: Explica Minimización de datos con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Minimización de datos
 
-Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
+## Fuentes
 
-**Prueba** · Diseña una exportación pública de progreso con ejemplos ficticios.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · ACM Code of Ethics, §1.6 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Minimizaci%C3%B3n%20de%20datos)
+## Mis notas
 
-[[12 · Primera contribución a Linux]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Recoger solo datos necesarios reduce exposición y exige justificar cada campo.
+>
+> **Ejemplo** · Para calcular horas totales basta sumar duraciones. El texto del diario no es necesario.
+>
+> **Prueba** · Diseña una exportación pública de progreso con ejemplos ficticios.
+>
+> **Para ampliar** · ACM Code of Ethics, §1.6 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Minimizaci%C3%B3n%20de%20datos)
+>
+> [[12 · Primera contribución a Linux]] · [[Seminarios por área]] · [[Glosario]]

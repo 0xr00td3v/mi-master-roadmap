@@ -16,9 +16,29 @@ mecanismo: En el plano suma pares por componentes y escala ambas con el mismo n�
 prueba: ¿Cambiar la base cambia el desplazamiento físico?
 contraste: "Cambia los números que lo representan, manteniendo el vector."
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Vector
 
-En el plano suma pares por componentes y escala ambas con el mismo número. Una base permite asignar coordenadas.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> En el plano suma pares por componentes y escala ambas con el mismo número. Una base permite asignar coordenadas.

@@ -10,7 +10,7 @@ import re
 
 ORDER = ("id", "titulo", "aliases", "area", "temario", "requiere", "recomienda", "mecanismos",
          "se_aplica_en", "contrasta_con", "parte_de", "lecturas", "problema", "mecanismo",
-         "prueba", "contraste", "nucleo", "nivel", "estado_redaccion", "autor_esqueleto")
+         "prueba", "contraste", "nucleo", "nivel", "leido", "estado_redaccion", "autor_esqueleto")
 LISTS = {"aliases", "temario", "requiere", "recomienda", "mecanismos", "se_aplica_en",
          "contrasta_con", "parte_de", "lecturas"}
 RELATIONS = ("recomienda", "mecanismos", "se_aplica_en", "contrasta_con", "parte_de")
@@ -158,6 +158,25 @@ def validate(fields, body, key):
     title = fields.get("titulo") or ""
     if not body.startswith("# " + title + "\n") or not body.partition("\n")[2].strip():
         errors.append("el cuerpo debe empezar por '# titulo' y tener texto")
-    if re.search(r"^## (Mi recorrido|Mis preguntas|Mi trabajo|Mis notas de lectura|Mis registros)\b", body, re.M):
-        errors.append("sección personal en una ficha pública")
+    if "leido" in fields and not isinstance(fields["leido"], bool):
+        errors.append("leido debe ser true o false")
     return errors
+
+
+def summary(body):
+    """Texto del resumen (callout [!abstract]) sin citas ni marcas; vacío si está pendiente."""
+    lines, inside = [], False
+    for line in body.splitlines():
+        if line.startswith("> [!abstract]"):
+            inside = True
+            continue
+        if inside:
+            if not line.startswith(">"):
+                break
+            if not line[1:].strip().startswith("*Resumen redactado con IA"):
+                lines.append(line[1:].strip())
+    text = " ".join(l for l in lines if l)
+    if not text or text.startswith("Pendiente"):
+        return ""
+    text = re.sub(r"\s*\[\d+(?:[,–-]\s*\d+)*\]", "", text)
+    return re.sub(r"\[\[(?:[^\]|]+\|)?([^\]]+)\]\]", r"\1", text)

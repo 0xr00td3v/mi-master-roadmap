@@ -16,29 +16,49 @@ mecanismo: Establece la propiedad inicial y comprueba su conservación. Añade u
 prueba: ¿Mantener x positivo demuestra que el bucle terminará?
 contraste: No. Repetir x=1 lo conserva indefinidamente.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Invariante
 
-Propiedad que se cumple en puntos determinados de todas las iteraciones y permite razonar sobre el resultado.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Al buscar el primer elemento mayor o igual a x, todo índice anterior al límite izquierdo contiene un valor menor que x. ¿Cómo lo preserva cada rama?
+## Fuentes
 
-**Conecta** · [[intervalo-semiabierto|Intervalo semiabierto]] · [[busqueda-binaria|Búsqueda binaria]]
+1. [MIT · búsqueda](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/) · ocw.mit.edu
 
-**Practica** · [[13 · Prueba matemática]] · [[Glosario]]
+## Mis notas
 
-**Para ampliar** · [MIT · búsqueda](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
+## Lo que encontré
 
-## Comprueba el contexto
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
 
-**Antes** · Orden y desigualdades. Dibuja el lugar que ocupa Invariante en el esquema del reto.
+## Diagramas
 
-> intervalo inicial → descarte → intervalo menor
+## En papel
 
-**Caso límite del reto** · Una secuencia desordenada puede hacer que la búsqueda descarte la respuesta correcta.
-
-**Pista histórica** · La obra de Hoare de 1969 sobre razonamiento axiomático es un antecedente para justificar bucles.
-
-[[Seminarios por área]]
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Propiedad que se cumple en puntos determinados de todas las iteraciones y permite razonar sobre el resultado.
+>
+> **Ejemplo** · Al buscar el primer elemento mayor o igual a x, todo índice anterior al límite izquierdo contiene un valor menor que x. ¿Cómo lo preserva cada rama?
+>
+> **Conecta** · [[intervalo-semiabierto|Intervalo semiabierto]] · [[busqueda-binaria|Búsqueda binaria]]
+>
+> **Practica** · [[13 · Prueba matemática]] · [[Glosario]]
+>
+> **Para ampliar** · [MIT · búsqueda](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
+>
+> ## Comprueba el contexto
+>
+> **Antes** · Orden y desigualdades. Dibuja el lugar que ocupa Invariante en el esquema del reto.
+>
+> > intervalo inicial → descarte → intervalo menor
+>
+> **Caso límite del reto** · Una secuencia desordenada puede hacer que la búsqueda descarte la respuesta correcta.
+>
+> **Pista histórica** · La obra de Hoare de 1969 sobre razonamiento axiomático es un antecedente para justificar bucles.
+>
+> [[Seminarios por área]]

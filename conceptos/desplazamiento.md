@@ -7,33 +7,51 @@ area: arquitectura-de-computadores
 temario:
   - cs-ar-assembly
 requiere: []
-lecturas:
-  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
 prueba: Explica Desplazamiento con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Desplazamiento
 
-Distancia en unidades de dirección desde el comienzo de una región.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Con bloques de 16 [[byte|bytes]], 35 = 2 × 16 + 3. ¿Por qué se conserva el 3 al traducir?
+## Fuentes
 
-**Conecta** · [[direccion-virtual|Dirección virtual]] · [[def-pagina|Página]] · [[marco-fisico|Marco físico]] · [[fallo-de-pagina|Fallo de página]]
+1. [pages.cs.wisc.edu](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) · pages.cs.wisc.edu
 
-**Practica** · [[09 · Páginas y traducción]] · [[Glosario]]
+## Mis notas
 
-**Para ampliar** · [OSTEP 18 · traducción](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf)
+## Lo que encontré
 
-## Comprueba el contexto
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
 
-**Antes** · División entera y resto. Dibuja el lugar que ocupa Desplazamiento en el esquema del reto.
+## Diagramas
 
-> dirección → página y desplazamiento → marco
+## En papel
 
-**Caso límite del reto** · Dos páginas virtuales consecutivas pueden residir en marcos físicos separados.
-
-**Pista histórica** · El sistema Atlas de Manchester incorporó en 1962 una memoria de un solo nivel con paginación.
-
-[[Seminarios por área]]
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Distancia en unidades de dirección desde el comienzo de una región.
+>
+> **Ejemplo** · Con bloques de 16 [[byte|bytes]], 35 = 2 × 16 + 3. ¿Por qué se conserva el 3 al traducir?
+>
+> **Conecta** · [[direccion-virtual|Dirección virtual]] · [[def-pagina|Página]] · [[marco-fisico|Marco físico]] · [[fallo-de-pagina|Fallo de página]]
+>
+> **Practica** · [[09 · Páginas y traducción]] · [[Glosario]]
+>
+> **Para ampliar** · [OSTEP 18 · traducción](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf)
+>
+> ## Comprueba el contexto
+>
+> **Antes** · División entera y resto. Dibuja el lugar que ocupa Desplazamiento en el esquema del reto.
+>
+> > dirección → página y desplazamiento → marco
+>
+> **Caso límite del reto** · Dos páginas virtuales consecutivas pueden residir en marcos físicos separados.
+>
+> **Pista histórica** · El sistema Atlas de Manchester incorporó en 1962 una memoria de un solo nivel con paginación.
+>
+> [[Seminarios por área]]

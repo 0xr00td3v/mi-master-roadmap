@@ -8,33 +8,51 @@ area: inteligencia-artificial
 temario:
   - cs-ai-ml
 requiere: []
-lecturas:
-  - "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
 prueba: Explica Hiperparámetro con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Hiperparámetro
 
-Configuración que guía el ajuste del modelo y que se selecciona fuera del entrenamiento de sus parámetros.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · La tasa de aprendizaje controla el tamaño del paso. ¿Por qué escogerla mirando el conjunto final sesga tu evaluación?
+## Fuentes
 
-**Conecta** · [[grad|Gradiente]] · [[error-cuadratico-medio|Error cuadrático medio]] · [[regresion-lineal|Regresión lineal]]
+1. [d2l.ai](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html) · d2l.ai
 
-**Practica** · [[15 · Aprendizaje automático]] · [[Glosario]]
+## Mis notas
 
-**Para ampliar** · [D2L · regresión desde cero](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html)
+## Lo que encontré
 
-## Comprueba el contexto
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
 
-**Antes** · Derivada y media aritmética. Dibuja el lugar que ocupa Hiperparámetro en el esquema del reto.
+## Diagramas
 
-> datos → predicción → pérdida → actualización
+## En papel
 
-**Caso límite del reto** · Un error bajo en entrenamiento no basta para predecir el de entradas nuevas.
-
-**Pista histórica** · Legendre publicó el método de mínimos cuadrados en 1805. Distingue el criterio de ajuste de los algoritmos para minimizarlo.
-
-[[Seminarios por área]]
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Configuración que guía el ajuste del modelo y que se selecciona fuera del entrenamiento de sus parámetros.
+>
+> **Ejemplo** · La tasa de aprendizaje controla el tamaño del paso. ¿Por qué escogerla mirando el conjunto final sesga tu evaluación?
+>
+> **Conecta** · [[grad|Gradiente]] · [[error-cuadratico-medio|Error cuadrático medio]] · [[regresion-lineal|Regresión lineal]]
+>
+> **Practica** · [[15 · Aprendizaje automático]] · [[Glosario]]
+>
+> **Para ampliar** · [D2L · regresión desde cero](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html)
+>
+> ## Comprueba el contexto
+>
+> **Antes** · Derivada y media aritmética. Dibuja el lugar que ocupa Hiperparámetro en el esquema del reto.
+>
+> > datos → predicción → pérdida → actualización
+>
+> **Caso límite del reto** · Un error bajo en entrenamiento no basta para predecir el de entradas nuevas.
+>
+> **Pista histórica** · Legendre publicó el método de mínimos cuadrados en 1805. Distingue el criterio de ajuste de los algoritmos para minimizarlo.
+>
+> [[Seminarios por área]]

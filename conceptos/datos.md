@@ -21,9 +21,29 @@ mecanismo: "Identifica población, regla de selección, unidad observada y valor
 prueba: ¿Más respuestas voluntarias eliminan el sesgo de selección?
 contraste: Pueden reducir variación sin corregir quién participa.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Muestra estadística
 
-Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.

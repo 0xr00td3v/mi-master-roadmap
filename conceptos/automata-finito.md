@@ -8,17 +8,37 @@ requiere:
   - estado
 prueba: Explica Autómata finito con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Autómata finito
 
-El estado resume la parte relevante del prefijo leído.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Dos estados bastan para la paridad de unos. 101 termina en par.
+## Fuentes
 
-**Prueba** · Define la transición para cada bit y demuestra el invariante por inducción.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · Sipser, Introduction to the Theory of Computation §1.1 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Aut%C3%B3mata%20finito)
+## Mis notas
 
-[[06 · Procesador de juguete]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> El estado resume la parte relevante del prefijo leído.
+>
+> **Ejemplo** · Dos estados bastan para la paridad de unos. 101 termina en par.
+>
+> **Prueba** · Define la transición para cada bit y demuestra el invariante por inducción.
+>
+> **Para ampliar** · Sipser, Introduction to the Theory of Computation §1.1 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Aut%C3%B3mata%20finito)
+>
+> [[06 · Procesador de juguete]] · [[Seminarios por área]] · [[Glosario]]

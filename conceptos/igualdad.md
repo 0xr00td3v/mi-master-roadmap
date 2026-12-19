@@ -19,9 +19,29 @@ mecanismo: "Bajo una misma interpretación, expresiones iguales designan el mism
 prueba: ¿Son iguales 01 y 1?
 contraste: Como enteros decimales representan el mismo valor. Como cadenas de caracteres tienen distinta longitud.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Igualdad
 
-Bajo una misma interpretación, expresiones iguales designan el mismo valor. Decide si hablas del valor, de la grafía o de una propiedad compartida. Parecerse bajo una propiedad puede ser insuficiente.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Bajo una misma interpretación, expresiones iguales designan el mismo valor. Decide si hablas del valor, de la grafía o de una propiedad compartida. Parecerse bajo una propiedad puede ser insuficiente.

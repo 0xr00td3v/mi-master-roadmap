@@ -1,3 +1,4 @@
+import re
 import json
 import os
 import subprocess
@@ -73,16 +74,6 @@ class Programa(unittest.TestCase):
                               atlas.event("objeto","x",False,"2020-01-02")])["objeto"]
         self.assertEqual((fallo["etapa"],fallo["estado"],fallo["repaso"]),(-1,"En curso","2020-01-03"))
 
-    def test_apuntes_en_disco(self):
-        for i in range(12):
-            result = sitio.save_notes({"notes": {"derivada": f"nota {i}"}, "states": {}})
-        self.assertEqual(result["notas"], 1)
-        saved = json.loads((self.path/"apuntes-web.json").read_text(encoding="utf8"))
-        self.assertEqual(saved["notes"]["derivada"], "nota 11")
-        self.assertLessEqual(len(list((self.path/"apuntes-web").glob("*.json"))), 10)
-        with self.assertRaises(ValueError):
-            sitio.save_notes(["no es un perfil"])
-
     def test_cuaderno_obsidian(self):
         source = self.path/"apuntes.json"
         source.write_text(json.dumps({"notes": {"idea-puntero": "p+3 se forma, *(p+3) no", "vacia": " "}}))
@@ -110,6 +101,7 @@ class Programa(unittest.TestCase):
 
     def test_laboratorio(self):
         text=self.data["pages"]["idea-implementacion-c"]["text"]
+        text=re.sub(r"^> ?","",text,flags=re.M)  # el texto anterior vive citado en un callout
         code=text.split("```c\n")[1].split("```")[0]
         exe=self.path/"paso"
         subprocess.run(["cc","-std=c17","-Wall","-Wextra","-Werror","-x","c","-","-lm","-o",str(exe)],

@@ -18,17 +18,37 @@ mecanismo: "Asigna a cada función solo los recursos, acciones y duración que n
 prueba: ¿Un visor de informes necesita modificar originales?
 contraste: "Si solo consulta, el permiso de escritura excede su tarea."
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Mínimo privilegio
 
-Cada tarea debe recibir solo los permisos necesarios.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Un visor de informes necesita leer los informes pero no modificarlos.
+## Fuentes
 
-**Prueba** · Dibuja una matriz de operaciones permitidas y denegadas con roles ficticios.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · Saltzer y Schroeder, The Protection of Information in Computer Systems, principios · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%ADnimo%20privilegio)
+## Mis notas
 
-[[11 · Laboratorio xv6]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Cada tarea debe recibir solo los permisos necesarios.
+>
+> **Ejemplo** · Un visor de informes necesita leer los informes pero no modificarlos.
+>
+> **Prueba** · Dibuja una matriz de operaciones permitidas y denegadas con roles ficticios.
+>
+> **Para ampliar** · Saltzer y Schroeder, The Protection of Information in Computer Systems, principios · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%ADnimo%20privilegio)
+>
+> [[11 · Laboratorio xv6]] · [[Seminarios por área]] · [[Glosario]]

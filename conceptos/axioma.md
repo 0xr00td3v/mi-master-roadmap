@@ -19,9 +19,29 @@ mecanismo: Un sistema toma ciertos enunciados como punto de partida. Un modelo i
 prueba: "Si supones que toda pareja de puntos distintos determina una recta única, ¿qué pasa si encuentras dos rectas distintas que contienen ambos?"
 contraste: Esa interpretación incumple el supuesto. Por sí sola la observación tampoco demuestra la inconsistencia del sistema formal.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Axioma
 
-Un sistema toma ciertos enunciados como punto de partida. Un modelo interpreta sus términos y satisface los axiomas. Investiga qué conclusiones sobreviven si cambias uno.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Un sistema toma ciertos enunciados como punto de partida. Un modelo interpreta sus términos y satisface los axiomas. Investiga qué conclusiones sobreviven si cambias uno.

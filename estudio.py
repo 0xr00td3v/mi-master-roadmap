@@ -139,9 +139,8 @@ def conceptos():
         errors = ficha.validate(fields, body, path.stem)
         if errors:
             raise SystemExit(f"Revisa {path} · " + "; ".join(errors))
-        lines = body.splitlines()[1:]
-        intro = next((s for s in lines if s.strip() and not s.startswith(("#", "%%", ">", "|"))), "")
-        plain = re.sub(r"\[\[([^\]|]+\|)?([^\]]+)\]\]", r"\2", intro)
+        text = ficha.summary(body) or fields.get("mecanismo") or fields.get("problema") or ""
+        plain = re.split(r"(?<=[.!?])\s", text.strip(), maxsplit=1)[0]
         plain = re.sub(r"\*\*([^*]+)\*\*", r"\1", plain)
         entries[fields["titulo"]] = (fields.get("aliases", []), plain, path.stem)
     return entries

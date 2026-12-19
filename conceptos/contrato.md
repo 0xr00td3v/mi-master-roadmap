@@ -18,17 +18,37 @@ mecanismo: Fija precondiciones y obligaciones observables. Las pruebas deben dis
 prueba: ¿Qué falta en «procesar rápido»?
 contraste: "Carga, entorno, métrica, umbral y forma de comprobarlos."
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Contrato
 
-Precondiciones y resultados delimitan la responsabilidad de una función.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Una longitud acotada nunca supera n. Con n=0 no necesita leer ningún carácter.
+## Fuentes
 
-**Prueba** · Formula una postcondición comprobable y un caso de frontera.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · SWEBOK v4, cap. 4 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contrato)
+## Mis notas
 
-[[02 · C y contratos]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Precondiciones y resultados delimitan la responsabilidad de una función.
+>
+> **Ejemplo** · Una longitud acotada nunca supera n. Con n=0 no necesita leer ningún carácter.
+>
+> **Prueba** · Formula una postcondición comprobable y un caso de frontera.
+>
+> **Para ampliar** · SWEBOK v4, cap. 4 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contrato)
+>
+> [[02 · C y contratos]] · [[Seminarios por área]] · [[Glosario]]

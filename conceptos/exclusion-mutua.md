@@ -6,17 +6,37 @@ requiere:
   - paralelo
 prueba: Explica Exclusión mutua con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Exclusión mutua
 
-Una sección crítica puede impedir intercalaciones que rompen un invariante.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Dos tareas leen el saldo 5 y ambas escriben 6. La secuencia protegida de dos incrementos termina en 7.
+## Fuentes
 
-**Prueba** · Representa con carriles las dos ejecuciones del modelo abstracto.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · OSTEP, cap. 28 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Exclusi%C3%B3n%20mutua)
+## Mis notas
 
-[[10 · Concurrencia y tareas]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Una sección crítica puede impedir intercalaciones que rompen un invariante.
+>
+> **Ejemplo** · Dos tareas leen el saldo 5 y ambas escriben 6. La secuencia protegida de dos incrementos termina en 7.
+>
+> **Prueba** · Representa con carriles las dos ejecuciones del modelo abstracto.
+>
+> **Para ampliar** · OSTEP, cap. 28 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Exclusi%C3%B3n%20mutua)
+>
+> [[10 · Concurrencia y tareas]] · [[Seminarios por área]] · [[Glosario]]
