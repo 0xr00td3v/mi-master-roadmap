@@ -2,7 +2,7 @@
 id: amenaza-a-la-validez
 titulo: Amenaza a la validez
 requiere:
-  - control-experimental
+  - experimento
 modulo: "31"
 desarrollo: pendiente
 leido: false

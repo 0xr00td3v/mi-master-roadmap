@@ -3,7 +3,6 @@ id: division
 titulo: División
 aliases:
   - cociente
-  - resto
   - división euclídea
 area: matematicas-elementales
 requiere:

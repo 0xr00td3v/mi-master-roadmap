@@ -48,52 +48,123 @@ def test_width(browser, width, base, captures):
 
     def visit(route=""):
         page.goto(base + "#/" + route)
-        page.wait_for_timeout(300)
+        page.wait_for_timeout(250)
 
-    # Portada: un solo roadmap, de cero hacia arriba.
+    # Portada: tres puertas, sin vocabulario técnico.
     visit()
-    expect(page.locator("main h1")).to_have_text("Roadmap")
-    expect(page.locator("table.rama").first).to_contain_text("Objeto")
-    assert page.locator("table.rama").count() >= 10
-    assert page.locator("textarea, [contenteditable=true], input[type=checkbox]").count() == 0, "la web es de solo lectura"
-    check("roadmap")
+    expect(page.locator(".puerta")).to_have_count(3)
+    expect(page.locator(".puerta").first).to_contain_text("Empezar desde cero")
+    portada = page.locator("main").inner_text().lower()
+    for palabra in ("prerrequisito", "epistemolog", "correspondencia uno a uno", "abstracción", "firma"):
+        assert palabra not in portada, palabra
+    assert page.locator("textarea, [contenteditable=true]").count() == 0, "la web no edita fichas"
+    check("portada")
 
-    # El árbol abre un concepto en sus bases.
+    # Actividad 1 con teclado: emparejar, fallar, recibir ayuda y acertar en el segundo intento.
+    page.locator(".puerta").first.click()
+    expect(page.locator("main h1")).to_have_text("¿Alcanza una taza para cada persona?")
+    for t in ("1", "2", "3"):
+        page.focus(f".taza[data-t='{t}']")
+        page.keyboard.press("Enter")
+        page.focus(".persona:not([disabled])")
+        page.keyboard.press("Enter")
+    expect(page.locator(".parejas")).to_contain_text("Sin pareja: Leo")
+    page.locator(".opcion", has_text="Nada").click()
+    expect(page.locator("#respuesta")).to_contain_text("Todavía no")
+    expect(page.locator(".opcion", has_text="Nada")).to_be_disabled()
+    page.locator(".opcion", has_text="Una persona").focus()
+    page.keyboard.press("Enter")
+    expect(page.locator("#respuesta")).to_contain_text("correspondencia uno a uno")
+    expect(page.locator(".solucion")).not_to_have_attribute("open", "")
+    check("actividad")
+
+    # Recarga y atrás conservan el lugar y lo resuelto.
+    page.reload()
+    page.wait_for_timeout(250)
+    expect(page.locator("main h1")).to_have_text("¿Alcanza una taza para cada persona?")
+    visit("-/empezar/11")
+    expect(page.locator("main pre")).to_contain_text("print(personas - tazas)")
+    page.go_back()
+    page.wait_for_timeout(250)
+    expect(page.locator("main h1")).to_have_text("¿Alcanza una taza para cada persona?")
+    visit("")
+    expect(page.locator(".puerta").first).to_contain_text("Seguir desde cero")
+
+    # Ya sé algo: dos casos distintos para saltar; un fallo lleva al concepto concreto.
+    visit("-/diagnostico")
+    page.click("button.empezar-diag[data-id=representacion]")
+    page.locator("#d-representacion .opcion", has_text="255").click()
+    expect(page.locator("#d-representacion .diag-res")).to_contain_text("prueba otro caso")
+    page.locator("#d-representacion .diag-res button").click()
+    page.locator("#d-representacion .opcion", has_text="512").click()
+    expect(page.locator("#d-representacion")).to_contain_text("Puedes saltar")
+    page.click("button.empezar-diag[data-id=razonamiento]")
+    page.locator("#d-razonamiento .opcion", has_text="Sí, es la misma").click()
+    expect(page.locator("#d-razonamiento a[data-c=imp]")).to_be_visible()
+    check("diagnostico")
+
+    # Aprender algo concreto: una pregunta cotidiana y un término técnico llevan al mismo sitio.
+    visit("-/aprender")
+    page.fill("#meta-q", "cómo se guarda una foto")
+    page.press("#meta-q", "Enter")
+    expect(page.locator("#meta-res")).to_contain_text("¿Cómo guarda una foto mi celular?")
+    page.fill("#meta-q", "píxel")
+    page.press("#meta-q", "Enter")
+    expect(page.locator("#meta-res a[data-c=pixel]").first).to_be_visible()
+    page.locator("#meta-res a[data-c=pixel]").first.click()
+    expect(page.locator("main h1")).to_contain_text("Píxel")
+    expect(page.locator("main h1 .etiqueta")).to_have_text("Lección")
+
+    # Transformer: elegir el modo de cálculo, bajar a una base y volver.
+    visit("-/meta/transformer")
+    expect(page.locator(".puerta")).to_have_count(4)
+    page.locator(".puerta", has_text="Hacer el cálculo").click()
+    expect(page.locator("ol.pasos li")).to_have_count(6)
+    page.locator("ol.pasos a[data-c=softmax]").click()
+    expect(page.locator(".regreso")).to_contain_text("Quiero entender un Transformer")
+    page.locator(".regreso a.volver").click()
+    expect(page.locator("main h1")).to_have_text("Quiero entender un Transformer")
+    visit("-/antes/atencion")
+    expect(page.locator(".bases-tabla")).to_contain_text("Producto escalar")
+    expect(page.locator(".bases-tabla")).to_contain_text("Softmax")
+    page.locator(".boton.primario").first.click()
+    expect(page.locator(".regreso")).to_contain_text("Transformer")  # la pregunta original se conserva
+    page.locator("#soltar").click()
+    expect(page.locator(".regreso")).to_have_count(0)
+    check("transformer")
+
+    # Una lección tiene sus tres profundidades y sus fuentes; una pendiente no finge serlo.
+    visit("atencion")
+    for h in ("entender", "hacer", "profundizar", "fuentes"):
+        expect(page.locator(f"main h2#{h}")).to_have_count(1)
+    expect(page.locator("main")).to_contain_text("arXiv:1706.03762v7")
+    visit("resolucion-de-imagen")
+    expect(page.locator("main h1 .etiqueta")).to_have_text("Pendiente")
+    expect(page.locator("main .callout-todo")).to_contain_text("todavía no tiene explicación propia")
+
+    # Rutas originales y catálogo.
+    for route, title in (("logica", "Proposición"), ("algebra", "Ecuación"), ("numero", "Número natural")):
+        visit(route)
+        expect(page.locator("main h1")).to_contain_text(title)
+    visit("-/areas")
+    expect(page.locator("section.area")).to_have_count(9)
+    expect(page.locator(".rama-area")).to_have_count(60)
+    visit("-/m/3B")
+    expect(page.locator(".ficha")).to_contain_text("al menos una de")
+    visit("-/roadmap")
+    expect(page.locator("section.nivel")).to_have_count(4)
+    visit("-/grafo")
+    expect(page.locator("canvas.grafo-global")).to_be_visible()
+    visit("grafo")
+    expect(page.locator("main h1")).to_contain_text("Grafo")
+    expect(page.locator(".ficha")).to_contain_text("módulo")
+
+    # En móvil el árbol se abre con su botón.
     if movil:
         expect(page.locator("#arbol")).to_be_hidden()
         page.click("#ver-arbol")
-    page.locator("#arbol .nodo:has(a[data-c=identidad]) button.abre").first.click()
-    expect(page.locator("#arbol a[data-c=propiedad]")).to_have_count(2)
-    page.locator("#arbol a[data-c=identidad]").first.click()
-    expect(page.locator("main h1")).to_have_text("Identidad")
-    check("arbol")
-
-    # Ficha con resumen citado, fuentes, bases y grafo local.
-    visit("puntero")
-    expect(page.locator("main h1")).to_have_text("Puntero")
-    expect(page.locator("main .callout-abstract")).to_contain_text("[2]")
-    expect(page.locator("main h2#fuentes + ol")).to_contain_text("Wikipedia")
-    expect(page.locator(".ficha")).to_contain_text("Dirección de memoria")
-    expect(page.locator("#margen")).to_contain_text("Lista enlazada")
-    assert page.locator("#margen canvas.lienzo").bounding_box()["height"] > 100
-    expect(page.locator("main")).not_to_contain_text("Mis notas")
-    expect(page.locator("main")).to_contain_text("Investigar")
-    check("ficha")
-
-    # Búsqueda con teclado.
-    page.fill("#q", "deriv")
-    page.press("#q", "Enter")
-    expect(page.locator("main h1")).to_have_text("Derivada")
-
-    # Grafo global: no choca con el concepto «Grafo».
-    visit("-/grafo")
-    expect(page.locator("main h1")).to_have_text("Grafo")
-    expect(page.locator("canvas.grafo-global")).to_be_visible()
-    visit("grafo")
-    expect(page.locator(".ficha")).to_contain_text("Matemáticas discretas")
-    visit("-/indice")
-    expect(page.locator(".indice a")).to_have_count(len(page.evaluate("Object.keys(JSON.parse(document.getElementById('datos').textContent).conceptos)")))
-    check("grafo")
+        expect(page.locator("#arbol")).to_be_visible()
+    check("catalogo")
     page.close()
     print(f"✓ {width} px", flush=True)
 

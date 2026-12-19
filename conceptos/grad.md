@@ -20,6 +20,10 @@ mecanismo: En espacio euclídeo reúne las derivadas parciales de una función d
 prueba: ¿Restar el gradiente siempre reduce la función?
 contraste: Un paso demasiado grande puede sobrepasar el mínimo.
 nucleo: false
+modulo: "21"
+bases_propuestas:
+  - derivada-parcial
+  - vector
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

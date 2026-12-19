@@ -19,6 +19,10 @@ mecanismo: "El planificador estima costes para elegir operaciones, órdenes de c
 prueba: ¿EXPLAIN QUERY PLAN mide el tiempo real?
 contraste: Describe una estrategia. Medir tiempo requiere ejecutar bajo condiciones controladas.
 nucleo: false
+modulo: "29"
+bases_propuestas:
+  - indice
+  - sql
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

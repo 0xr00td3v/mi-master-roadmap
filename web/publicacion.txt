@@ -1113,7 +1113,6 @@ conceptos/contrato.md
 conceptos/control-de-articulacion.md
 conceptos/control-de-congestion.md
 conceptos/control-de-versiones-de-contenidos.md
-conceptos/control-experimental.md
 conceptos/control-multiversion.md
 conceptos/control-optimista.md
 conceptos/control-pid.md
@@ -1139,7 +1138,6 @@ conceptos/corte-minimo.md
 conceptos/cortocircuito.md
 conceptos/coseno.md
 conceptos/coste-de-inferencia.md
-conceptos/coste-de-oportunidad.md
 conceptos/coste-espacial.md
 conceptos/coste-temporal.md
 conceptos/coste.md
@@ -1196,7 +1194,6 @@ conceptos/descomposicion-en-valores-singulares.md
 conceptos/descomposicion-funcional.md
 conceptos/descomposicion-logica.md
 conceptos/descomposicion.md
-conceptos/descriptor-de-archivo.md
 conceptos/desigualdad-en-la-asignacion.md
 conceptos/desigualdad.md
 conceptos/desplazamiento.md
@@ -1287,7 +1284,6 @@ conceptos/entrelazamiento.md
 conceptos/entrenamiento-autorregresivo.md
 conceptos/entrevista-contextual.md
 conceptos/entropia-condicional.md
-conceptos/entropia-de-shannon.md
 conceptos/entropia.md
 conceptos/envolvente-convexa.md
 conceptos/equilibrio-estatico.md
@@ -1391,7 +1387,6 @@ conceptos/fraccion.md
 conceptos/frecuencia-de-terminos.md
 conceptos/frecuencia-relativa.md
 conceptos/frecuencia.md
-conceptos/fuente-primaria.md
 conceptos/fuerza.md
 conceptos/fuga-de-datos.md
 conceptos/fuga-de-memoria.md
@@ -1415,7 +1410,6 @@ conceptos/gestor-de-buferes.md
 conceptos/git.md
 conceptos/grad.md
 conceptos/gradiente-conjugado.md
-conceptos/gradiente.md
 conceptos/grado-de-libertad.md
 conceptos/grafo.md
 conceptos/gramatica-de-expresiones.md
@@ -1503,7 +1497,6 @@ conceptos/jerarquias-de-complejidad.md
 conceptos/juicio-de-calidad-metodologica.md
 conceptos/juicio-de-tipos.md
 conceptos/latencia-de-cache.md
-conceptos/latencia.md
 conceptos/lectura-de-documentacion-en-ingles.md
 conceptos/lectura-de-tablas.md
 conceptos/lema-de-bombeo.md
@@ -1577,7 +1570,6 @@ conceptos/microcontrolador.md
 conceptos/migracion-de-esquema.md
 conceptos/minimax.md
 conceptos/minimizacion-de-datos.md
-conceptos/minimo-privilegio.md
 conceptos/minimos-cuadrados.md
 conceptos/ml.md
 conceptos/modelado-de-amenazas.md
@@ -1683,7 +1675,6 @@ conceptos/pila.md
 conceptos/pixel.md
 conceptos/plagio.md
 conceptos/plan-de-analisis.md
-conceptos/plan-de-consulta.md
 conceptos/plan-de-continuidad.md
 conceptos/plan-de-respuesta.md
 conceptos/plan.md
@@ -1815,7 +1806,6 @@ conceptos/recorrido-en-anchura.md
 conceptos/recorrido-en-profundidad.md
 conceptos/recta-numerica.md
 conceptos/recuerdo.md
-conceptos/recuperacion-activa.md
 conceptos/recuperacion-ante-desastre.md
 conceptos/recuperacion-aries.md
 conceptos/recuperacion-de-flujo.md

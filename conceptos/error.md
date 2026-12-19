@@ -2,7 +2,6 @@
 id: error
 titulo: Error numérico
 aliases:
-  - redondeo
   - aproximación
   - error absoluto
 area: computacion-cientifica

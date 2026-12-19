@@ -3,7 +3,7 @@ id: objetivo-de-nivel-de-servicio
 titulo: Objetivo de nivel de servicio
 requiere:
   - modelo-de-fallos
-  - latencia
+  - tiempo
 modulo: "32"
 desarrollo: pendiente
 leido: false

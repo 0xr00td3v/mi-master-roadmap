@@ -3,7 +3,7 @@ id: prueba-de-carga
 titulo: Prueba de carga
 requiere:
   - prueba-de-extremo-a-extremo
-  - latencia
+  - tiempo
 modulo: 2F
 desarrollo: pendiente
 leido: false

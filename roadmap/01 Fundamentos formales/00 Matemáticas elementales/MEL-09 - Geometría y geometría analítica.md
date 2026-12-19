@@ -85,7 +85,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-09 --canti
 **Meta** · explica con un ejemplo «Use a Problem Solving Strategy (Prealgebra §9.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> {'id': 'distancia', 'nombre': 'Distancia', 'alias': ['métrica', 'valor absoluto'], 'base': ['real'], 'ayuda': ['fraccion'], 'debajo': ['numero'], 'problema': '¿Qué significa estar cerca?', 'mecanismo': 'En la recta real usa el valor absoluto de la diferencia. La distancia no es negativa y respeta la desigualdad triangular.', 'prueba': '¿Cuánto separa −2 de 3?', 'contraste': 'Cinco unidades en ambas direcciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Distancia', 'pendiente': False}
+> {'id': 'distancia', 'nombre': 'Distancia', 'alias': ['métrica'], 'base': ['real'], 'ayuda': ['fraccion'], 'debajo': ['numero'], 'problema': '¿Qué significa estar cerca?', 'mecanismo': 'En la recta real usa el valor absoluto de la diferencia. La distancia no es negativa y respeta la desigualdad triangular.', 'prueba': '¿Cuánto separa −2 de 3?', 'contraste': 'Cinco unidades en ambas direcciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Distancia', 'pendiente': False}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

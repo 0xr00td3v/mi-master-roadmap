@@ -2,7 +2,7 @@
 id: tuberia
 titulo: Tubería
 requiere:
-  - descriptor-de-archivo
+  - fd
   - proceso
 modulo: 1C
 desarrollo: pendiente

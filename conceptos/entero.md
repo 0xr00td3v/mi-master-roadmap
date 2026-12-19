@@ -3,7 +3,6 @@ id: entero
 titulo: Número entero
 aliases:
   - enteros
-  - resta
   - números negativos
 area: matematicas-elementales
 temario:

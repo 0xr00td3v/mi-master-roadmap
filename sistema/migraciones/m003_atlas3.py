@@ -100,7 +100,24 @@ def main():
     cards = {p.stem: p for p in folder.glob("*.md")}
     old = lector.read_roadmap()
     text = roadmap(data, old, cards)
-    created = updated = 0
+    created = updated = removed = 0
+    # Fusiones: el id de Atlas 3 cede ante la ficha anterior con el mismo título.
+    for old in catalogo.merged_ids():
+        path = folder/f"{old}.md"
+        if path.exists() and ficha.parse(path.read_text(encoding="utf8"), old)[0].get("desarrollo") == "pendiente":
+            path.unlink()
+            cards.pop(old, None)
+            removed += 1
+    # Un alias antiguo que coincide con el título de un concepto propio de Atlas 3 ya no es sinónimo.
+    own_titles = {lector.atlas_norm(c["titulo"]): k for k, c in concepts.items()}
+    for key, path in cards.items():
+        fields, body = ficha.parse(path.read_text(encoding="utf8"), key)
+        if fields.get("desarrollo") == "pendiente" or not fields.get("aliases"):
+            continue
+        keep = [a for a in fields["aliases"] if own_titles.get(lector.atlas_norm(a), key) == key]
+        if keep != fields["aliases"]:
+            fields["aliases"] = keep
+            path.write_text(ficha.dump(fields, body), encoding="utf8")
     for key, c in concepts.items():
         module = data["modulos"][c["modulo"]]
         if key not in cards:
@@ -110,6 +127,12 @@ def main():
         fields, body = ficha.parse(cards[key].read_text(encoding="utf8"), key)
         before = dict(fields)
         fields["modulo"] = c["modulo"]
+        if fields.get("desarrollo") == "pendiente":
+            fields["requiere"] = list(c["bases_directas"])  # datos importados: siguen al inventario
+            if fields != before:
+                cards[key].write_text(ficha.dump(fields, body), encoding="utf8")
+                updated += 1
+            continue
         proposed = [b for b in c["bases_directas"]]
         if proposed and not fields.get("requiere"):
             fields["requiere"] = proposed  # una ficha sin bases era una raíz sin revisar: se adoptan las de Atlas 3
@@ -121,7 +144,7 @@ def main():
             cards[key].write_text(ficha.dump(fields, body), encoding="utf8")
             updated += 1
     (ROOT/"Roadmap.md").write_text(text, encoding="utf8")
-    print(f"Atlas 3 · {created} fichas pendientes nuevas · {updated} fichas con módulo · Roadmap.md con "
+    print(f"Atlas 3 · {created} fichas pendientes nuevas · {removed} fusionadas · {updated} fichas actualizadas · Roadmap.md con "
           f"{len(data['modulos'])} módulos")
 
 

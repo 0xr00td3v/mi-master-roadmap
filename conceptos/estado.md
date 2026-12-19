@@ -1,8 +1,7 @@
 ---
 id: estado
 titulo: Estado
-aliases:
-  - máquina de estados
+aliases: []
 area: diseno-digital
 temario:
   - own-dig-02

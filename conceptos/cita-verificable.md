@@ -2,7 +2,7 @@
 id: cita-verificable
 titulo: Cita verificable
 requiere:
-  - fuente-primaria
+  - historica
 modulo: 1K
 desarrollo: pendiente
 leido: false

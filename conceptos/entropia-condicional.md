@@ -2,7 +2,7 @@
 id: entropia-condicional
 titulo: Entropía condicional
 requiere:
-  - entropia-de-shannon
+  - entropia
   - cond
 modulo: 2T
 desarrollo: pendiente

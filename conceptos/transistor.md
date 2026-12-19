@@ -3,7 +3,6 @@ id: transistor
 titulo: Transistor
 aliases:
   - MOSFET
-  - semiconductor
 area: circuitos-y-electronica
 requiere:
   - circuito

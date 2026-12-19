@@ -96,7 +96,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-08 --canti
 **Meta** · explica con un ejemplo «Angles (Precalculus §5.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> {'id': 'seno', 'nombre': 'Seno', 'alias': ['trigonometría', 'coseno', 'función seno'], 'base': ['angulo', 'funcion'], 'ayuda': ['pi'], 'debajo': ['angulo', 'funcion'], 'problema': '¿Cómo predecir la componente vertical de un giro?', 'mecanismo': 'Mide desde el eje horizontal positivo en sentido antihorario. En el círculo unidad, seno es la coordenada vertical y coseno la horizontal. Para otro radio se escalan ambas.', 'prueba': '¿Qué cambia al pasar de un cuarto de vuelta a tres cuartos?', 'contraste': 'La coordenada horizontal sigue siendo cero y la vertical pasa de 1 a −1.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Seno', 'pendiente': False}
+> {'id': 'seno', 'nombre': 'Seno', 'alias': ['trigonometría', 'función seno'], 'base': ['angulo', 'funcion'], 'ayuda': ['pi'], 'debajo': ['angulo', 'funcion'], 'problema': '¿Cómo predecir la componente vertical de un giro?', 'mecanismo': 'Mide desde el eje horizontal positivo en sentido antihorario. En el círculo unidad, seno es la coordenada vertical y coseno la horizontal. Para otro radio se escalan ambas.', 'prueba': '¿Qué cambia al pasar de un cuarto de vuelta a tres cuartos?', 'contraste': 'La coordenada horizontal sigue siendo cero y la vertical pasa de 1 a −1.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Seno', 'pendiente': False}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

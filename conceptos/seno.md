@@ -3,7 +3,6 @@ id: seno
 titulo: Seno
 aliases:
   - trigonometría
-  - coseno
   - función seno
 area: matematicas-elementales
 temario:

@@ -4,7 +4,6 @@ titulo: Multiplicación
 aliases:
   - producto
   - productos
-  - producto cartesiano
 area: matematicas-discretas
 temario:
   - swe-17-8

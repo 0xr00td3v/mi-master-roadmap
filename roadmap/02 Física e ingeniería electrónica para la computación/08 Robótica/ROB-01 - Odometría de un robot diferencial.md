@@ -75,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-rob-01 --canti
 **Meta** · explica con un ejemplo «Marco del robot» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coordenadas homogéneas
-> {'id': 'angulo', 'nombre': 'Ángulo', 'alias': ['radianes', 'radián', 'ángulos'], 'base': ['fraccion', 'medida'], 'ayuda': ['pi'], 'debajo': ['fraccion', 'medida'], 'problema': '¿Cómo describir un giro independientemente del tamaño del círculo?', 'mecanismo': 'Divide la longitud del arco por el radio. Al escalar el dibujo se multiplican ambos por el mismo factor. La razón es la medida angular en radianes.', 'prueba': 'Un arco mide 6 cm en un círculo de radio 3 cm. ¿Qué arco produce el mismo giro en radio 5 cm?', 'contraste': 'El giro es de 2 radianes. El nuevo arco mide 10 cm.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81ngulo', 'pendiente': False}
+> {'id': 'angulo', 'nombre': 'Ángulo', 'alias': ['radianes', 'ángulos'], 'base': ['fraccion', 'medida'], 'ayuda': ['pi'], 'debajo': ['fraccion', 'medida'], 'problema': '¿Cómo describir un giro independientemente del tamaño del círculo?', 'mecanismo': 'Divide la longitud del arco por el radio. Al escalar el dibujo se multiplican ambos por el mismo factor. La razón es la medida angular en radianes.', 'prueba': 'Un arco mide 6 cm en un círculo de radio 3 cm. ¿Qué arco produce el mismo giro en radio 5 cm?', 'contraste': 'El giro es de 2 radianes. El nuevo arco mide 10 cm.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81ngulo', 'pendiente': False}
 >
 > Con L=−R la orientación cambia aunque el centro permanezca quieto.
 >

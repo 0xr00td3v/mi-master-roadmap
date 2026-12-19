@@ -3,7 +3,7 @@ id: metodo-de-punto-interior
 titulo: Método de punto interior
 requiere:
   - programacion-lineal
-  - gradiente
+  - grad
 modulo: 3M
 desarrollo: pendiente
 leido: false

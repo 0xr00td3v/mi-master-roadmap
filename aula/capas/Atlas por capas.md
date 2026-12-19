@@ -6,11 +6,13 @@ Elige una pregunta. Baja un paso, comprueba una predicción y vuelve con Atrás.
 
 ## Acarreo
 
+**¿De dónde sale el grupo de ocho?**
+
 Ficha · [[acarreo|Acarreo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acarreo)
 
 Base para este ejemplo · [[sistema-binario|Sistema binario]]
 
-Explica Acarreo con un ejemplo propio y un caso límite.
+En 3 bits, ¿cuánto dan 110 + 011 y cuál es el acarreo de salida?
 
 ## Accesibilidad
 
@@ -231,6 +233,16 @@ Explora por debajo · [[memoria|Memoria]]
 
 > [!tip]- Contraste después del intento
 > Ocho. Los índices comienzan en cero.
+
+## Atención
+
+**¿Cómo mezcla un modelo la información de varias palabras para interpretar una?**
+
+Ficha · [[atencion|Atención]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Atenci%C3%B3n)
+
+Base para este ejemplo · [[representacion-distribuida|Representación distribuida]] · [[producto-escalar|Producto escalar]] · [[exponencial|Exponencial]] · [[softmax|Softmax]] · [[promedio-ponderado|Promedio ponderado]]
+
+Con q = (0, 1) y claves (1, 0), (0, 1), (1, 1), ¿qué posición recibe menos peso y por qué?
 
 ## Autómata finito
 
@@ -780,6 +792,16 @@ Hacia arriba · [[induccion|Inducción matemática]] · [[invariante|Invariante]
 > [!tip]- Contraste después del intento
 > Faltan los demás casos o un argumento que los cubra.
 
+## Demostración por casos
+
+**¿Cómo sé que mi regla siempre funciona sin probar todos los casos?**
+
+Ficha · [[demostracion-por-casos|Demostración por casos]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n%20por%20casos)
+
+Base para este ejemplo · [[prueba|Demostración]] · [[contraejemplo|Contraejemplo]]
+
+Demuestra que el último dígito de n² nunca es 7.
+
 ## Derivada
 
 **¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?**
@@ -1176,6 +1198,16 @@ Hacia arriba · [[limite|Límite]] · [[logaritmo|Logaritmo]] · [[matriz|Transf
 
 > [!tip]- Contraste después del intento
 > Sí. La inyectividad es una exigencia adicional.
+
+## Función con parámetros
+
+**¿Cómo reutilizo la misma regla con datos distintos?**
+
+Ficha · [[funcion-con-parametros|Función con parámetros]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n%20con%20par%C3%A1metros)
+
+Base para este ejemplo · [[funcion-de-programa|Función de programa]]
+
+¿Qué vale x tras x = f(5, 9) si f muestra el resultado con print en lugar de devolverlo?
 
 ## Generalización
 
@@ -2051,6 +2083,16 @@ Explora por debajo · [[fraccion|Fracción]]
 > [!tip]- Contraste después del intento
 > El lado iguala al radio, así que da 3. Cada cuerda es más corta que su arco. La estimación queda por debajo de π.
 
+## Píxel
+
+**¿Cómo guarda una foto mi celular?**
+
+Ficha · [[pixel|Píxel]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=P%C3%ADxel)
+
+Base para este ejemplo · [[representacion|Representación]]
+
+¿Cuántos bytes ocupa una imagen de 100 × 100 en RGB de 24 bits?
+
 ## Plan de consulta
 
 **¿Cómo elegir entre recorridos que calculan el mismo resultado?**
@@ -2173,6 +2215,26 @@ Ficha · [[proceso|Proceso]] · [Wikipedia](https://es.wikipedia.org/wiki/Specia
 Base para este ejemplo · [[so|Sistema operativo]]
 
 Explica Proceso con un ejemplo propio y un caso límite.
+
+## Producto escalar
+
+**¿Cómo medir con un número cuánto se parecen dos listas de números?**
+
+Ficha · [[producto-escalar|Producto escalar]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Producto%20escalar)
+
+Base para este ejemplo · [[vector|Vector]] · [[producto|Multiplicación]]
+
+¿Cuánto vale (1, 1) · (1, −1) y qué significa?
+
+## Promedio ponderado
+
+**¿Cómo combinar valores cuando no todos cuentan lo mismo?**
+
+Ficha · [[promedio-ponderado|Promedio ponderado]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Promedio%20ponderado)
+
+Base para este ejemplo · [[producto|Multiplicación]] · [[fraccion|Fracción]]
+
+Valores 10 y 20 con pesos 0,9 y 0,1: ¿cuánto da y por qué queda cerca de 10?
 
 ## Propiedad
 
@@ -2483,6 +2545,16 @@ Hacia arriba · [[http|HTTP]]
 
 > [!tip]- Contraste después del intento
 > También existen sockets de datagramas y de dominio local.
+
+## Softmax
+
+**¿Cómo convertir puntuaciones cualesquiera en pesos positivos que sumen uno?**
+
+Ficha · [[softmax|Softmax]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Softmax)
+
+Base para este ejemplo · [[exponencial|Exponencial]] · [[fraccion|Fracción]]
+
+¿Qué devuelve softmax de (5, 5) y por qué?
 
 ## SQL
 

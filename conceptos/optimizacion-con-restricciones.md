@@ -2,7 +2,7 @@
 id: optimizacion-con-restricciones
 titulo: Optimización con restricciones
 requiere:
-  - gradiente
+  - grad
   - extremo-local
 modulo: "21"
 desarrollo: pendiente

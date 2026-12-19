@@ -3,7 +3,6 @@ id: angulo
 titulo: Ángulo
 aliases:
   - radianes
-  - radián
   - ángulos
 area: matematicas-elementales
 requiere:

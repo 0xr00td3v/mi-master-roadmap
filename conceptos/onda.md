@@ -2,7 +2,6 @@
 id: onda
 titulo: Onda
 aliases:
-  - frecuencia
   - señal
   - ondas
 area: fisica-para-computacion

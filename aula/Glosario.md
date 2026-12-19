@@ -3,28 +3,29 @@
 [[Inicio]] · [[Itinerario]] · [[Manual de estudio]]
 Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y practicar.
 ## A
-- **[[acarreo|Acarreo]]** (carry) — 
+- **[[acarreo|Acarreo]]** (carry) — Al sumar en binario, cuando una posición llega a dos se escribe 0 y se lleva 1 a la posición siguiente: ese 1 es el acarreo; el proyecto 2 de Nand2Tetris construye con puertas el circuito que lo calcula.
 - **[[accesibilidad|Accesibilidad]]** — 
 - **[[acoplamiento|Acoplamiento]]** — 
 - **[[acumulador|Acumulador]]** (accumulator) — 
 - **[[algebra-de-boole|Álgebra de Boole]]** — 
 - **[[algoritmo|Algoritmo]]** (algoritmos, procedimiento) — Especifica entrada, pasos y salida.
-- **[[alias|Alias]]** (aliasing) — 
+- **[[alias|Alias]]** — 
 - **[[alineacion|Alineación]]** (alignment) — 
 - **[[almacenamiento|Almacenamiento]]** (SSD, memoria flash) — En un SSD de memoria flash, celdas con distintos umbrales codifican datos y el controlador traduce direcciones lógicas.
-- **[[angulo|Ángulo]]** (radianes, radián, ángulos) — Divide la longitud del arco por el radio.
+- **[[angulo|Ángulo]]** (radianes, ángulos) — Divide la longitud del arco por el radio.
 - **[[ml|Aprendizaje automático]]** (machine learning, inteligencia artificial, IA) — Separa ajuste y evaluación.
 - **[[arbol|Árbol]]** (árboles, estructura de datos) — En un árbol no dirigido conexo y sin ciclos existe un camino simple único entre dos vértices.
 - **[[btree|Árbol B]]** (B-tree, B tree, BTree, árbol B+) — Cada nodo ordena claves y separa varios subárboles.
 - **[[arbol-sintactico|Árbol sintáctico]]** — 
-- **[[archivo|Archivo]]** (sistema de archivos, disco) — Un sistema de archivos asocia nombres con objetos y organiza bloques.
+- **[[archivo|Archivo]]** (disco) — Un sistema de archivos asocia nombres con objetos y organiza bloques.
 - **[[archivo-objeto|Archivo objeto]]** (object file, archivos objeto) — 
 - **[[arena|Arena]]** (asignador de arena) — 
 - **[[array|Array]]** (arreglo, vector de C) — Un array es un bloque contiguo de memoria con elementos del mismo tipo.
+- **[[atencion|Atención]]** — Una función de atención relaciona una consulta con un conjunto de pares clave-valor: el resultado es una suma ponderada de los valores, y el peso de cada valor depende de cuánto encaja la consulta con su clave.
 - **[[automata-finito|Autómata finito]]** — 
 - **[[axioma|Axioma]]** (postulado, axiomas) — Un sistema toma ciertos enunciados como punto de partida.
 ## B
-- **[[base|Base vectorial]]** (cambio de base, base de un espacio vectorial) — Los vectores de una base generan el espacio y son linealmente independientes.
+- **[[base|Base vectorial]]** (base de un espacio vectorial) — Los vectores de una base generan el espacio y son linealmente independientes.
 - **[[bit|Bit]]** (binario, bits, información) — Un dígito binario distingue dos valores.
 - **[[bucle|Bucle]]** (loop) — Un bucle es una secuencia de instrucciones que se ejecuta repetidamente.
 - **[[bufer|Búfer]]** (buffer) — 
@@ -40,7 +41,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[carrera-de-datos|Carrera de datos]]** (data race, carrera) — 
 - **[[causalidad|Causalidad]]** (causa, correlación, confusión causal) — Distingue comparar grupos ya formados de asignar una intervención.
 - **[[cero|Cero]]** (conjunto vacío, elemento neutro aditivo) — La colección vacía aporta cero elementos al reunirla con otra.
-- **[[circuito|Circuito eléctrico]]** (voltaje) — En una resistencia ideal la caída de tensión es proporcional a la corriente.
+- **[[circuito|Circuito eléctrico]]** — En una resistencia ideal la caída de tensión es proporcional a la corriente.
 - **[[cobertura|Cobertura]]** — 
 - **[[commit|Commit]]** (revisión Git) — 
 - **[[compilador|Compilador]]** (compiladores, compilación) — Un compilador traduce código fuente de un lenguaje de alto nivel a uno de más bajo nivel, como ensamblador o código máquina.
@@ -53,7 +54,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[conteo|Conteo]]** — 
 - **[[continuidad|Continuidad]]** (función continua, continuo) — En un punto del dominio que también es de acumulación, la continuidad exige que el límite coincida con el valor de la función.
 - **[[contraejemplo|Contraejemplo]]** (refutación) — Un contraejemplo es un caso concreto que muestra que una afirmación universal («para todo…») es falsa.
-- **[[contrato|Contrato]]** (requisito, especificación) — Fija precondiciones y obligaciones observables.
+- **[[contrato|Contrato]]** — Fija precondiciones y obligaciones observables.
 - **[[experimento|Control experimental]]** (experimento, método científico) — Compara condiciones controladas y anticipa fuentes de confusión y error.
 - **[[coordenadas-homogeneas|Coordenadas homogéneas]]** — 
 - **[[cortocircuito|Cortocircuito]]** (short circuit) — 
@@ -63,6 +64,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 ## D
 - **[[definicion|Definición]]** (definiciones, definir) — Una definición fija con claridad y precisión el significado de un término o concepto.
 - **[[prueba|Demostración]]** (prueba matemática, teorema) — Una demostración es un argumento deductivo que establece que una afirmación matemática es siempre verdadera; listar casos que la confirman no basta.
+- **[[demostracion-por-casos|Demostración por casos]]** — Una demostración por casos divide todas las situaciones posibles en grupos, prueba la afirmación en cada grupo por separado y concluye que vale siempre.
 - **[[derivada|Derivada]]** (derivadas, cálculo, diferenciación) — Toma el límite del cociente de incrementos con paso distinto de cero.
 - **[[fd|Descriptor de archivo]]** (file descriptor, fd) — En Unix un entero no negativo referencia una entrada en la tabla de descriptores del proceso.
 - **[[desplazamiento|Desplazamiento]]** (offset) — 
@@ -70,8 +72,8 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[direccion|Dirección de memoria]]** (dirección, address) — Cada celda de memoria se identifica con un número único: su dirección.
 - **[[direccion-virtual|Dirección virtual]]** (virtual address) — 
 - **[[diseno|Diseño de ingeniería]]** (ingeniería, arquitectura de software) — Compara opciones bajo una misma carga y documenta qué sacrificas y qué conservarías al sustituir una parte.
-- **[[distancia|Distancia]]** (métrica, valor absoluto) — En la recta real usa el valor absoluto de la diferencia.
-- **[[division|División]]** (cociente, resto, división euclídea) — En 20 ÷ 5 = 4, el 20 es el dividendo, el 5 el divisor y el 4 el cociente.
+- **[[distancia|Distancia]]** (métrica) — En la recta real usa el valor absoluto de la diferencia.
+- **[[division|División]]** (cociente, división euclídea) — En 20 ÷ 5 = 4, el 20 es el dividendo, el 5 el divisor y el 4 el cociente.
 ## E
 - **[[algebra|Ecuación]]** (álgebra, ecuaciones) — Una ecuación es una igualdad entre dos expresiones, sus miembros, que contiene valores conocidos e incógnitas.
 - **[[elf|ELF]]** (Executable and Linkable Format) — 
@@ -80,9 +82,9 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[enlazador|Enlazador]]** (linker) — El enlazador une el código objeto producido por la compilación con las bibliotecas necesarias para formar un ejecutable o una biblioteca.
 - **[[entropia|Entropía de Shannon]]** (entropía, teoría de la información) — Para cada resultado de probabilidad positiva calcula el logaritmo en base dos de su probabilidad inversa.
 - **[[error-cuadratico-medio|Error cuadrático medio]]** (MSE, error cuadrático) — 
-- **[[error|Error numérico]]** (redondeo, aproximación, error absoluto) — Compara el valor calculado con una referencia.
+- **[[error|Error numérico]]** (aproximación, error absoluto) — Compara el valor calculado con una referencia.
 - **[[escala|Escala]]** (semejanza geométrica, escalado) — Para un cubo de lado L compara 6L² con L³.
-- **[[estado|Estado]]** (máquina de estados) — Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.
+- **[[estado|Estado]]** — Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.
 - **[[evidencia|Evidencia]]** (epistemología) — Conserva procedencia, observación y paso inferencial por separado.
 - **[[exclusion-mutua|Exclusión mutua]]** — 
 - **[[exec|exec]]** (execvp) — 
@@ -92,6 +94,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[fraccion|Fracción]]** (racional, fracciones) — En una fracción, el denominador dice en cuántas partes iguales se divide la unidad y el numerador cuántas se toman.
 - **[[historica|Fuente primaria]]** (historia, fuentes primarias) — Identifica fecha, autoría, destinatario y contexto.
 - **[[funcion|Función]]** (funciones, function) — Una función f: A → B asigna a cada elemento del dominio A un único elemento del codominio B.
+- **[[funcion-con-parametros|Función con parámetros]]** — En Python, `def` introduce la definición de una función: un nombre, la lista de parámetros entre paréntesis y un cuerpo sangrado.
 ## G
 - **[[generalizacion|Generalización]]** — 
 - **[[grad|Gradiente]]** (gradient, optimización) — En espacio euclídeo reúne las derivadas parciales de una función diferenciable.
@@ -101,14 +104,14 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[hexadecimal|Hexadecimal]]** (hex, hexadecimales) — 
 - **[[hilo|Hilo]]** (hilos, thread) — 
 - **[[hiperparametro|Hiperparámetro]]** (hiperparámetros, hyperparameter) — 
-- **[[hipotesis|Hipótesis]]** (hipótesis científica, predicción) — Deriva una predicción para una situación nueva bajo cada explicación.
+- **[[hipotesis|Hipótesis]]** (hipótesis científica) — Deriva una predicción para una situación nueva bajo cada explicación.
 - **[[http|HTTP]]** (servidor HTTP, web, CRUD) — Métodos, recursos, cabeceras y estados dan semántica.
 ## I
 - **[[identidad|Identidad]]** — Un criterio de identidad determina cuándo dos referencias designan el mismo objeto.
 - **[[igualdad|Igualdad]]** (equivalencia, igual) — Bajo una misma interpretación, expresiones iguales designan el mismo valor.
 - **[[implementacion-c|Implementación en C]]** — En double, dos números diferentes pueden redondearse al mismo valor.
 - **[[imp|Implicación]]** (condicional lógico) — La implicación se escribe A → B: A es el antecedente y B el consecuente.
-- **[[incertidumbre|Incertidumbre de medida]]** (incertidumbre, resolución instrumental) — Declara la resolución del instrumento, la variación entre réplicas y las fuentes de sesgo.
+- **[[incertidumbre|Incertidumbre de medida]]** (incertidumbre) — Declara la resolución del instrumento, la variación entre réplicas y las fuentes de sesgo.
 - **[[indice|Índice]]** (índices, índice de base de datos, index) — Una estructura auxiliar traduce claves en accesos a filas o datos.
 - **[[induccion|Inducción matemática]]** (inducción, principio de inducción) — Fija un caso inicial.
 - **[[inferencia|Inferencia]]** (razonamiento, deducción, argumentación) — Separa validez deductiva, apoyo empírico y premisas de valor.
@@ -129,27 +132,27 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[logaritmo|Logaritmo]]** (logaritmos, log) — El logaritmo es la operación inversa de la potencia: log_b(y) es el exponente al que hay que elevar b para obtener y.
 ## M
 - **[[marco-fisico|Marco físico]]** (marco, page frame) — 
-- **[[medida|Medición]]** (magnitud, unidades) — Define magnitud, unidad, instrumento, procedimiento e incertidumbre.
+- **[[medida|Medición]]** (unidades) — Define magnitud, unidad, instrumento, procedimiento e incertidumbre.
 - **[[memoria|Memoria]]** (RAM, memoria del computador) — En un modelo de memoria direccionable usas una dirección para seleccionar una unidad.
 - **[[virtual|Memoria virtual]]** (virtualización de memoria, MMU) — En paginación, traduce página virtual a marco físico, conserva el desplazamiento y comprueba permisos.
 - **[[metodo-de-euler|Método de Euler]]** (Euler, Euler explícito) — 
 - **[[minimizacion-de-datos|Minimización de datos]]** — 
 - **[[priv|Mínimo privilegio]]** (seguridad, permisos) — Asigna a cada función solo los recursos, acciones y duración que necesita.
-- **[[modelo|Modelo]]** (abstracción, modelado) — Selecciona variables, relaciones y un dominio de validez.
+- **[[modelo|Modelo]]** (modelado) — Selecciona variables, relaciones y un dominio de validez.
 - **[[modulo|Módulo]]** (modulo) — 
 - **[[movimiento|Movimiento]]** — Describe la posición en un marco de referencia como función del tiempo.
 - **[[datos|Muestra estadística]]** (estadística, datos, muestra) — Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.
 - **[[muestreo|Muestreo]]** (sampling) — Una señal continua produce una sucesión.
-- **[[producto|Multiplicación]]** (producto, productos, producto cartesiano) — Multiplicar por un número entero es sumar repetidamente: 4 × 3 son tres cuatros sumados.
+- **[[producto|Multiplicación]]** (producto, productos) — Multiplicar por un número entero es sumar repetidamente: 4 × 3 son tres cuatros sumados.
 - **[[mutex|Mutex]]** — 
 ## N
 - **[[nucleo|Núcleo]]** (kernel) — 
-- **[[entero|Número entero]]** (enteros, resta, números negativos) — Los enteros reúnen los naturales, sus opuestos negativos y el cero; el conjunto se escribe ℤ.
+- **[[entero|Número entero]]** (enteros, números negativos) — Los enteros reúnen los naturales, sus opuestos negativos y el cero; el conjunto se escribe ℤ.
 - **[[numero|Número natural]]** (números, número, aritmética) — Los números naturales sirven para contar los elementos de un conjunto: 1, 2, 3, 4… Forman un conjunto ordenado e infinito en el que cada número tiene un sucesor.
 - **[[real|Número real]]** (reales, recta real, completitud) — Los reales (ℝ) reúnen los racionales, cocientes de enteros, y los irracionales, que no lo son y tienen decimales sin periodo.
 ## O
 - **[[objeto|Objeto]]** (ontología, objeto de estudio) — Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad.
-- **[[onda|Onda]]** (frecuencia, señal, ondas) — Para una onda periódica viajera, un periodo desplaza el patrón una longitud de onda.
+- **[[onda|Onda]]** (señal, ondas) — Para una onda periódica viajera, un periodo desplaza el patrón una longitud de onda.
 - **[[operacion|Operación]]** — Una operación binaria interna sobre A es una función de A × A en A.
 - **[[operando|Operando]]** (operand) — 
 - **[[orden|Orden]]** (comparación, orden total) — Un orden total permite comparar cada pareja con una regla consistente.
@@ -160,14 +163,17 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[paginacion|Paginación]]** — 
 - **[[parche|Parche]]** (patch) — 
 - **[[pi|Pi]]** (π, número pi) — Una semejanza multiplica la longitud de la circunferencia y el diámetro por el mismo factor.
+- **[[pixel|Píxel]]** — El píxel es la unidad más pequeña de una imagen digital; suele dibujarse como un punto o un cuadrado, aunque no tiene forma fija.
 - **[[plan|Plan de consulta]]** (optimizador, query planner) — El planificador estima costes para elegir operaciones, órdenes de combinación y posibles índices.
 - **[[plazo-de-ejecucion|Plazo de ejecución]]** — 
-- **[[potencia|Potencia]]** (exponente, exponencial, potenciación) — En una potencia, la base es el número que se multiplica y el exponente cuántas veces se usa como factor: 2³ = 2 × 2 × 2.
+- **[[potencia|Potencia]]** (exponente, potenciación) — En una potencia, la base es el número que se multiplica y el exponente cuántas veces se usa como factor: 2³ = 2 × 2 × 2.
 - **[[presupuesto-de-cuadro|Presupuesto de cuadro]]** — 
 - **[[prob|Probabilidad]]** (probabilidades, azar) — En un espacio finito distribuye masa no negativa de suma uno y suma los pesos de los resultados del evento.
 - **[[cond|Probabilidad condicional]]** (bayes, probabilidad condicionada) — Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.
 - **[[cpu|Procesador]]** (CPU, arquitectura de computadores, ensamblador) — En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.
 - **[[proceso|Proceso]]** (procesos, process) — 
+- **[[producto-escalar|Producto escalar]]** — El producto escalar de dos vectores de $\mathbb{R}^n$ suma los productos de sus componentes correspondientes, y el resultado es un número, no un vector.
+- **[[promedio-ponderado|Promedio ponderado]]** — Un promedio ponderado multiplica cada valor por un peso que indica su importancia, suma esos productos y divide entre la suma de los pesos.
 - **[[propiedad|Propiedad]]** — Una propiedad asigna a cada objeto un valor o una condición.
 - **[[proporciones|Proporciones]]** — Una razón es el cociente de dos cantidades, y una proporción es la igualdad de dos razones, a : b = c : d.
 - **[[logica|Proposición]]** (lógica, proposiciones) — Una proposición es un enunciado declarativo que puede ser verdadero o falso.
@@ -177,7 +183,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[raiz|Raíz cuadrada]]** (raíz, raíces, radical) — La raíz cuadrada de un número es un valor que, multiplicado por sí mismo, da ese número; equivale a elevar a 1/2.
 - **[[recuerdo|Recuperación activa]]** (aprendizaje, memoria humana) — Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento.
 - **[[recursion|Recursión]]** (recursividad, recursion) — Una definición recursiva tiene casos base y una regla que reduce el problema; la inducción demuestra que termina y es correcta.
-- **[[red|Red de computadores]]** (redes, internet, paquete) — Los protocolos definen representación y entrega en cada tramo.
+- **[[red|Red de computadores]]** (redes, internet) — Los protocolos definen representación y entrega en cada tramo.
 - **[[registro|Registro]]** (registro de procesador) — Un registro de datos mantiene bits que una instrucción puede consultar o cambiar.
 - **[[regresion-lineal|Regresión lineal]]** (linear regression) — 
 - **[[relacion|Relación]]** (relaciones, relación binaria) — Selecciona pares de un producto cartesiano.
@@ -185,11 +191,12 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[restriccion-de-diseno|Restricción de diseño]]** — 
 - **[[revision-por-pares|Revisión por pares]]** — 
 ## S
-- **[[seno|Seno]]** (trigonometría, coseno, función seno) — Mide desde el eje horizontal positivo en sentido antihorario.
+- **[[seno|Seno]]** (trigonometría, función seno) — Mide desde el eje horizontal positivo en sentido antihorario.
 - **[[simbolo|Símbolo]]** (símbolos, symbol) — 
 - **[[simulacion|Simulación]]** — Para una velocidad v avanza desde x hasta x+v·Δt.
 - **[[so|Sistema operativo]]** (linux, sistemas operativos) — El núcleo arbitra operaciones protegidas y aplica políticas de planificación y acceso a recursos.
 - **[[socket|Socket]]** (sockets) — Un socket representa un extremo de comunicación.
+- **[[softmax|Softmax]]** — La función softmax toma un vector de números reales y devuelve otro vector de componentes positivas que suman uno, dividiendo la exponencial de cada componente entre la suma de todas las exponenciales.
 - **[[sql|SQL]]** (SQLite, bases de datos, base de datos, consulta SQL) — Una consulta declara columnas, fuentes y condiciones.
 - **[[stub|Stub]]** (envoltorio) — 
 - **[[subsistema|Subsistema]]** (subsystem) — 
@@ -201,7 +208,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[tipo|Tipo de dato]]** (tipo, data type) — Un tipo de dato define qué valores puede tomar un dato y qué operaciones admite.
 - **[[trampa|Trampa]]** (trap) — 
 - **[[matriz|Transformación lineal]]** (matriz, matrices) — Conserva sumas y escalas.
-- **[[transistor|Transistor]]** (MOSFET, semiconductor) — En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.
+- **[[transistor|Transistor]]** (MOSFET) — En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.
 - **[[transparencia-referencial|Transparencia referencial]]** — 
 - **[[trazabilidad|Trazabilidad]]** — 
 ## V

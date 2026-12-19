@@ -1,0 +1,90 @@
+# Registro de integración de Atlas 3
+
+Registro persistente del encargo [01_CLAUDE.md](01_CLAUDE.md). Si se corta el trabajo, se retoma desde «Siguiente acción», sin volver a planificar.
+
+## Estado · 2026-12-19
+
+| Bloque | Estado | Comprobación |
+| --- | --- | --- |
+| 1 · Importar el inventario sin perder ids ni progreso | hecho | `atlas3/verificar.py` correcto · `test_atlas3` (doble importación, 93 rutas originales, grafo sin ciclos) |
+| 2 · Web: tres puertas, 12 actividades, diagnóstico, áreas, niveles, módulos, rutas, «¿qué necesito antes?» con regreso | hecho | `web/navegador.py` a 1360 y 390 px · `web validar` |
+| 3 · Lecciones completas con fuentes verificadas | 8 hechas | `test_atlas3.test_lecciones_completas_y_citadas`, código de las lecciones ejecutado |
+| 4 · Pruebas, registro y subida | hecho | ver «Pruebas» |
+
+Último identificador revisado: `pixel`.
+
+## Qué hay, con honestidad
+
+| Tipo | Cantidad | Qué significa |
+| --- | --- | --- |
+| Actividades listas | 12 | Entrada desde cero, con pista, ayuda por error, segundo intento, caso nuevo y solución separada |
+| Lecciones | 8 | Entender, hacer, profundizar, errores, ejercicios con solución, evaluación y fuentes consultadas |
+| Fichas de referencia | 187 | Las fichas anteriores: problema, prueba, a veces resumen citado; 13 son borradores |
+| Pendientes | 1 037 | Título, módulo, bases propuestas y fuentes del módulo. **No** son lecciones y la web lo dice |
+| Módulos / áreas / ramas / rutas | 89 / 9 / 60 / 27 | Navegables; sus preguntas, retos y fuentes vienen del paquete |
+| Ítems de diagnóstico | 9 | Dos casos distintos cada uno; un fallo remite a un concepto concreto |
+| Metas («quiero aprender…») | 6 | Transformer (4 modos), foto, CPU, web, buscador, primer programa |
+
+Lecciones: `funcion-con-parametros`, `acarreo`, `demostracion-por-casos` (las tres continuaciones de las doce actividades) y `promedio-ponderado`, `producto-escalar`, `softmax`, `atencion`, `pixel` (metas Transformer y foto). Todas están marcadas `estado_redaccion: borrador`, `autor_esqueleto: ia`: las escribió la IA y nadie las ha revisado todavía.
+
+## Decisiones (reversibles)
+
+- `atlas3/ATLAS.json` no se edita. Los cambios propios van en `atlas3/ampliaciones.json`; si se borra, vuelve el inventario original.
+- **Conceptos nuevos**: `promedio-ponderado` (12), `softmax` (2D) y `demostracion-por-casos` (11). A `atencion` se le añaden las bases `softmax` y `promedio-ponderado`. El paquete pedía estas piezas para la ruta del Transformer y la continuación «¿Cómo sé que mi regla siempre funciona?».
+- **Fusiones** (mismo título, dos ids): se conserva el id anterior por sus enlaces y su progreso. `latencia→tiempo`, `gradiente→grad`, `fuente-primaria→historica`, `entropia-de-shannon→entropia`, `plan-de-consulta→plan`, `coste-de-oportunidad→coste`, `control-experimental→experimento`, `minimo-privilegio→priv`, `descriptor-de-archivo→fd`, `recuperacion-activa→recuerdo`.
+- **Alias retirados**: 22 alias de fichas antiguas coincidían con conceptos que ahora tienen ficha propia. Por ejemplo, «coseno» estaba en Seno y «exponencial» en Potencia.
+- **Bases**: 26 fichas sin bases adoptaron las de Atlas 3. Las que ya tenían bases conservan `requiere`. Si Atlas 3 propone otras, se anotan en `bases_propuestas` (86 fichas, pendientes de revisar).
+- `Roadmap.md` tiene 4 niveles y 89 módulos, en el orden de la secuencia. Las ramas anteriores coinciden con los títulos de módulo, así que `activas` y `Práctica:` no cambiaron.
+- La web guarda en el navegador las respuestas a las actividades y al diagnóstico. Eso nunca marca ● demostrado, que solo viene de `estudio.py listo`.
+
+## Lectura en frío (revisión del autor, no prueba con personas)
+
+- Portada: no aparecen «prerrequisito», «epistemología», «correspondencia uno a uno», «abstracción» ni «firma». Lo comprueba `navegador.py`.
+- Lecciones: el resumen con citas usaba términos técnicos antes de explicarlos y se movió detrás del cuerpo. Términos corregidos de lugar: `def`, parámetro y `None` en Función con parámetros; módulo $2^n$ y `int` en Acarreo; distribución de probabilidad y arg max en Softmax; consulta, clave, valor y $\sqrt{d_k}$ en Atención; RGB y profundidad de color en Píxel.
+- Función con parámetros: «firma» se reserva para el módulo 1J, como pide el encargo.
+- Acarreo: el modelo de tres tarjetas se distingue de un tipo real de C. El ejemplo `7 + 1` imprime `8`; `(7 + 1) & 7` da `0`. Lo comprueba un test que compila y ejecuta el código.
+- Pendiente: la prueba con estudiantes reales. Nada de lo anterior la sustituye.
+
+## Fuentes consultadas en este bloque
+
+Las 8 lecciones citan solo lo consultado:
+
+- Python Tutorial §4.8.
+- cppreference, «Arithmetic operators / Overflows».
+- GNU C Intro, «Unsigned Overflow».
+- GNU Autoconf, «Integer Overflow Basics».
+- Nand2Tetris, proyecto 2.
+- Hammack, *Book of Proof*, 3.ª ed., índice de §4.4, §4.5 y cap. 9.
+- MIT 6.042J (2015), §1.7.
+- Wikipedia: «Media ponderada», «Producto escalar» y «Píxel» (es); «Softmax function» (en).
+- MathWorld, «Softmax Function».
+- arXiv:1706.03762v7, §3.2 y §3.2.1, ec. (1).
+
+No se reprodujo ningún entrenamiento ni resultado experimental.
+
+## Pruebas
+
+- `python3 atlas3/verificar.py atlas3/ATLAS.json` · correcto.
+- `python3 -B sistema/comprobar.py` · 57 pruebas OK, `errores=0`.
+- `python3 estudio.py web validar` · 7/7.
+- `python3 web/navegador.py`, a 1360 y 390 px. Comprueba:
+  - teclado en la actividad 1, el error con segundo intento, la recarga y el botón Atrás;
+  - diagnóstico con dos casos;
+  - búsquedas «cómo se guarda una foto» y «píxel»;
+  - Transformer → Softmax → Volver, y las bases de Atención;
+  - rutas originales #/logica, #/algebra y #/numero;
+  - 9 áreas y 60 ramas, módulo 3B con «al menos una de», 4 niveles y el grafo;
+  - árbol en móvil.
+
+## Pendiente
+
+1. Revisar a mano las 8 lecciones. Si están bien, pasarlas de `borrador` a `revisado`.
+2. Escribir lecciones para el resto del ciclo básico, en orden de bases y empezando por lo que usan las actividades: `sistema-binario`, `bit`, `dos-estados-distinguibles`, `algoritmo`, `bucle`, `condicion` y `estado`.
+3. Las 28 unidades CS2023 marcadas «Parcial». Para cada una hay que fijar la competencia que falta, una fuente, el módulo receptor, una actividad y un criterio de aceptación. No se ha empezado.
+4. Revisar las 86 `bases_propuestas` con la pregunta: «¿qué paso concreto no podría hacer el estudiante sin esta base?».
+5. Choque de títulos: la ficha `matriz` se titula «Transformación lineal» y Atlas 3 tiene `matriz` y `transformacion-lineal` por separado. Hay que decidir si se retitula o se divide.
+6. Niveles 2–4: hoy solo tienen la estructura (módulos, conceptos, fuentes, CS2023, arXiv). Ninguna lección.
+
+## Siguiente acción
+
+Escribir la lección `sistema-binario`. Es la base que más usan las actividades 7–9 y el acarreo. Luego seguir con la lista del punto 2 y, al terminar cada una, actualizar este registro.

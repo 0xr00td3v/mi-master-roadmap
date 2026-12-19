@@ -3,7 +3,6 @@ id: potencia
 titulo: Potencia
 aliases:
   - exponente
-  - exponencial
   - potenciación
 area: matematicas-elementales
 temario:

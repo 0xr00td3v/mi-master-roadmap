@@ -2,7 +2,7 @@
 id: tasa-de-aprendizaje
 titulo: Tasa de aprendizaje
 requiere:
-  - gradiente
+  - grad
 modulo: "35"
 desarrollo: pendiente
 leido: false

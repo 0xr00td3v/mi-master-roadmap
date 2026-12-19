@@ -2,7 +2,6 @@
 id: archivo
 titulo: Archivo
 aliases:
-  - sistema de archivos
   - disco
 area: sistemas-operativos
 temario:

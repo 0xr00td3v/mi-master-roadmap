@@ -35,6 +35,14 @@ def load():
         modules[c["modulo"]]["conceptos"].append(
             dict(id=c["id"], titulo=c["titulo"], original=False, bases_directas=c["bases_directas"], ampliacion=True))
         known.add(c["id"])
+    merged = extra.get("fusiones", {})
+    for m in modules.values():
+        for c in m["conceptos"]:
+            if c["id"] in merged:
+                c["fusionado_de"] = c["id"]
+                c["id"] = merged[c["id"]]
+            c["bases_directas"] = list(dict.fromkeys(merged.get(b, b) for b in c["bases_directas"]))
+    known = {merged.get(k, k) for k in known}
     for key, more in extra.get("bases_añadidas", {}).items():
         concept = next(c for m in modules.values() for c in m["conceptos"] if c["id"] == key)
         concept["bases_directas"] = list(dict.fromkeys(concept["bases_directas"] + more))
@@ -44,6 +52,11 @@ def load():
             raise ValueError(f"Base inexistente en el catálogo · {key} · {sorted(missing)}")
     data["ampliaciones"] = extra
     return data
+
+
+def merged_ids():
+    """Id de Atlas 3 → id conservado, para los conceptos fusionados con una ficha anterior."""
+    return dict(load()["ampliaciones"].get("fusiones", {}))
 
 
 def concepts_bases(modules):

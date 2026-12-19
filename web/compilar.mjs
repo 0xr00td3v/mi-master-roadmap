@@ -12,7 +12,9 @@ const C = data.conceptos
 
 // Nombres que resuelven a una ficha: id, título, alias y los antiguos «Def · Título».
 const names = {}
-for (const [k, c] of Object.entries(C)) {
+// Primero las fichas escritas: si una pendiente comparte título, el nombre lleva a la escrita.
+const byDev = Object.entries(C).sort(([, a], [, b]) => (a.dev === 'pendiente') - (b.dev === 'pendiente'))
+for (const [k, c] of byDev) {
   for (const n of [k, 'conceptos/' + k, c.t, 'Def · ' + c.t, ...c.a]) names[n] ??= k
 }
 const pages = Object.fromEntries(Object.entries(C).map(([k, c]) => [k, { path: c.path }]))
@@ -36,6 +38,9 @@ for (const [k, c] of Object.entries(C)) {
 }
 // Quién depende de cada concepto («lo usan»).
 for (const [k, c] of Object.entries(C)) for (const r of c.req) (C[r].usan ??= []).push(k)
+// Texto de las actividades de entrada y del catálogo con formato Markdown mínimo.
+const K = data.catalogo
+for (const t of K.entrada) for (const f of ['situacion', 'razon', 'nuevo', 'solucion', 'despues', 'pista']) t[f + 'Html'] = render(t[f] || '', '')
 for (const level of data.roadmap.niveles) level.html = level.texto ? render(level.texto, '') : ''
 data.roadmap.introHtml = render(data.roadmap.intro, '')
 data.indice = Object.entries(C)

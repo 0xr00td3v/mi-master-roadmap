@@ -2,7 +2,7 @@
 id: ancho-de-banda
 titulo: Ancho de banda
 requiere:
-  - latencia
+  - tiempo
   - byte
   - division
 modulo: "34"

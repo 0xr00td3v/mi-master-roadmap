@@ -3,7 +3,7 @@ id: detector-de-fallos
 titulo: Detector de fallos
 requiere:
   - modelo-de-fallos
-  - latencia
+  - tiempo
 modulo: "32"
 desarrollo: pendiente
 leido: false

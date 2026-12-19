@@ -3,7 +3,6 @@ id: distancia
 titulo: Distancia
 aliases:
   - métrica
-  - valor absoluto
 area: matematicas-elementales
 temario:
   - own-mel-09

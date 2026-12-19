@@ -66,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-sen-03 --canti
 **Meta** · explica con un ejemplo «Fourier series and transform» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Muestreo
-> {'id': 'onda', 'nombre': 'Onda', 'alias': ['frecuencia', 'señal', 'ondas'], 'base': ['funcion', 'medida'], 'ayuda': [], 'debajo': ['funcion', 'medida'], 'problema': '¿Cómo describir una perturbación que cambia en espacio y tiempo?', 'mecanismo': 'Para una onda periódica viajera, un periodo desplaza el patrón una longitud de onda.', 'prueba': 'Si avanza a 10 m/s con frecuencia 2 Hz, ¿qué longitud tiene?', 'contraste': '5 m porque tarda medio segundo por ciclo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Onda', 'pendiente': False}
+> {'id': 'onda', 'nombre': 'Onda', 'alias': ['señal', 'ondas'], 'base': ['funcion', 'medida'], 'ayuda': [], 'debajo': ['funcion', 'medida'], 'problema': '¿Cómo describir una perturbación que cambia en espacio y tiempo?', 'mecanismo': 'Para una onda periódica viajera, un periodo desplaza el patrón una longitud de onda.', 'prueba': 'Si avanza a 10 m/s con frecuencia 2 Hz, ¿qué longitud tiene?', 'contraste': '5 m porque tarda medio segundo por ciclo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Onda', 'pendiente': False}
 >
 > Un coseno de 9 Hz muestreado a 10 Hz coincide en las muestras con uno de 1 Hz de fase cero.
 >

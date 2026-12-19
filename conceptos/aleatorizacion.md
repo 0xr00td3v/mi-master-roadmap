@@ -2,7 +2,7 @@
 id: aleatorizacion
 titulo: Aleatorización
 requiere:
-  - control-experimental
+  - experimento
   - muestreo-aleatorio
 modulo: "31"
 desarrollo: pendiente

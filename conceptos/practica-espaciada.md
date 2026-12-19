@@ -2,7 +2,7 @@
 id: practica-espaciada
 titulo: Práctica espaciada
 requiere:
-  - recuperacion-activa
+  - recuerdo
 modulo: "10"
 desarrollo: pendiente
 leido: false

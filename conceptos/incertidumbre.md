@@ -3,7 +3,6 @@ id: incertidumbre
 titulo: Incertidumbre de medida
 aliases:
   - incertidumbre
-  - resolución instrumental
 area: metodo-cientifico-y-empirico
 requiere:
   - medida

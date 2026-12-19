@@ -1,8 +1,7 @@
 ---
 id: circuito
 titulo: Circuito eléctrico
-aliases:
-  - voltaje
+aliases: []
 area: circuitos-y-electronica
 temario:
   - ce-cae3

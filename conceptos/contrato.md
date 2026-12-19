@@ -1,9 +1,7 @@
 ---
 id: contrato
 titulo: Contrato
-aliases:
-  - requisito
-  - especificación
+aliases: []
 area: fundamentos-de-programacion
 temario:
   - cs-sdf-practices

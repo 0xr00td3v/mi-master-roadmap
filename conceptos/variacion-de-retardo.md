@@ -2,7 +2,7 @@
 id: variacion-de-retardo
 titulo: Variación de retardo
 requiere:
-  - latencia
+  - tiempo
   - estimador
 modulo: T5
 desarrollo: pendiente

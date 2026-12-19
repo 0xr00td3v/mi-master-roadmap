@@ -2,7 +2,7 @@
 id: estimacion-de-cardinalidad
 titulo: Estimación de cardinalidad
 requiere:
-  - plan-de-consulta
+  - plan
   - cardinalidad
 modulo: "33"
 desarrollo: pendiente

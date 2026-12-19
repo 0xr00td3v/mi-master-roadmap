@@ -2,7 +2,7 @@
 id: derivada-direccional
 titulo: Derivada direccional
 requiere:
-  - gradiente
+  - grad
   - producto-escalar
 modulo: "21"
 desarrollo: pendiente

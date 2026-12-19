@@ -4,7 +4,6 @@ titulo: Red de computadores
 aliases:
   - redes
   - internet
-  - paquete
 area: redes-y-comunicaciones
 temario:
   - cs-nc-fundamentals

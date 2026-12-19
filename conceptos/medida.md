@@ -2,7 +2,6 @@
 id: medida
 titulo: Medición
 aliases:
-  - magnitud
   - unidades
 area: fisica-para-computacion
 requiere:

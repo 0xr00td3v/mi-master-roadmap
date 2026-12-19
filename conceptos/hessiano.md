@@ -2,7 +2,7 @@
 id: hessiano
 titulo: Hessiano
 requiere:
-  - gradiente
+  - grad
   - jacobiano
 modulo: "21"
 desarrollo: pendiente

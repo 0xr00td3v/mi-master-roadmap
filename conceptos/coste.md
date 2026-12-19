@@ -15,6 +15,9 @@ mecanismo: Identifica la mejor alternativa viable descartada y su beneficio perd
 prueba: ¿Una herramienta gratuita tiene coste de oportunidad?
 contraste: Aprenderla ocupa tiempo que podrías dedicar a otra alternativa.
 nucleo: false
+modulo: 2J
+bases_propuestas:
+  - comparacion-de-cantidades
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

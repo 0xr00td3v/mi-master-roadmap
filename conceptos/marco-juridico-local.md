@@ -2,7 +2,7 @@
 id: marco-juridico-local
 titulo: Marco jurídico local
 requiere:
-  - fuente-primaria
+  - historica
 modulo: 2J
 desarrollo: pendiente
 leido: false

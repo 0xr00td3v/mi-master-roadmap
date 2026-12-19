@@ -2,7 +2,6 @@
 id: modelo
 titulo: Modelo
 aliases:
-  - abstracción
   - modelado
 area: filosofia-de-la-ciencia
 requiere:

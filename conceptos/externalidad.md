@@ -2,7 +2,7 @@
 id: externalidad
 titulo: Externalidad
 requiere:
-  - coste-de-oportunidad
+  - coste
 modulo: 2J
 desarrollo: pendiente
 leido: false
