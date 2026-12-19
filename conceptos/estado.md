@@ -17,17 +17,37 @@ mecanismo: Representa la información necesaria para que estado y entrada determ
 prueba: ¿Cuántos estados bastan para indicar si el número de pulsos fue par?
 contraste: Dos. Alterna en cada pulso.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Estado
 
-Una asignación usa el estado previo y produce un valor nuevo.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Con x=2, ejecutar dos veces x=x+3 deja 8. La expresión no es una igualdad algebraica.
+## Fuentes
 
-**Prueba** · Reconstruye una traza con cero, una y cuatro iteraciones.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · Think Python 3, cap. 2 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Estado)
+## Mis notas
 
-[[01 · Terminal y primer programa]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Una asignación usa el estado previo y produce un valor nuevo.
+>
+> **Ejemplo** · Con x=2, ejecutar dos veces x=x+3 deja 8. La expresión no es una igualdad algebraica.
+>
+> **Prueba** · Reconstruye una traza con cero, una y cuatro iteraciones.
+>
+> **Para ampliar** · Think Python 3, cap. 2 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Estado)
+>
+> [[01 · Terminal y primer programa]] · [[Seminarios por área]] · [[Glosario]]

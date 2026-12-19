@@ -18,9 +18,29 @@ mecanismo: En un espacio finito distribuye masa no negativa de suma uno y suma l
 prueba: ¿Cuándo vale contar favorables entre posibles?
 contraste: Cuando todos los resultados elementales son equiprobables.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Probabilidad
 
-En un espacio finito distribuye masa no negativa de suma uno y suma los pesos de los resultados del evento.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> En un espacio finito distribuye masa no negativa de suma uno y suma los pesos de los resultados del evento.

@@ -1,493 +1,420 @@
-import { sync, offline, listen, program } from './programa.mjs'
-import { landing, course, bind, evaluate, setState } from './estudiar.mjs'
+// Atlas · lector de solo lectura. Presenta el roadmap y las fichas; se escribe en Obsidian.
+import { grafo, colorDe } from './grafo.mjs'
 import { esc, norm, url } from './lectura.mjs'
-import {
-  $,
-  icon,
-  action,
-  link,
-  pages,
-  kind,
-  known,
-  ideas,
-  data,
-  first,
-  names,
-  profile,
-  save,
-  toast,
-  download,
-  wikiUrl,
-  searchIndex,
-  title,
-  shortcut,
-} from './base.mjs'
-import {
-  article,
-  graph,
-  indexView,
-  routesView,
-  study,
-  experiments,
-  mapIndex,
-  planView,
-  library,
-  wide,
-  side,
-} from './vistas.mjs'
-import { zoomable, plot, sketch, traceEdges } from './figuras.mjs'
-import { edit, closePad, notebookIndex, restore, togglePreview, exportNote } from './cuaderno.mjs'
 
-const main = $('main'),
-  search = $('searchbox'),
-  popup = $('popup')
-let key,
-  anchor,
-  mode,
-  dispose = [],
-  objectURL,
-  lastArticle,
-  selectedText,
-  searchFn
-const home = 'portada'
-const current = () =>
-  known(key)
-    ? key
-    : document.querySelector('.curso [data-edit]')?.dataset.edit || profile.recent[0] || first
-const route = () => {
-  try {
-    return location.hash.slice(2).split('/').map(decodeURIComponent)
-  } catch {
-    return []
-  }
+const D = JSON.parse(document.getElementById('datos').textContent)
+const C = D.conceptos
+const P = D.progreso || {}
+const $ = (s) => document.querySelector(s)
+const arbol = $('#arbol'), articulo = $('#articulo'), margen = $('#margen'), cuerpo = $('.cuerpo')
+
+// Ramas del roadmap: índice estable para colores y orden.
+const ramas = D.roadmap.niveles.flatMap((n) => n.ramas.map((r) => r.rama))
+const colorRama = (r) => (ramas.includes(r) ? colorDe(ramas.indexOf(r)) : '#888')
+const enlace = (k, texto = C[k]?.t ?? k) => `<a href="${url(k)}" data-c="${esc(k)}">${esc(texto)}</a>`
+
+function estado(k) {
+  const c = C[k], p = P[k]
+  if (p?.estado === 'demostrado' || p?.estado === 'dominado') return ['demostrado', '●', 'Demostrado']
+  if (c.leido) return ['leido', '✓', 'Leído']
+  if (c.red === 'borrador') return ['borrador', '◇', 'Borrador sin verificar']
+  return ['', '○', 'Sin leer']
 }
-history.scrollRestoration = 'manual'
-function go(k) {
-  location.hash = url(k)
+const marca = (k) => {
+  const [cls, sym, t] = estado(k)
+  return `<span class="marca-estado ${cls}" title="${t}">${sym}</span>`
 }
-function theme() {
-  document.documentElement.classList.toggle('dark', profile.dark)
-  $('theme').innerHTML = icon(profile.dark ? 'Sun' : 'Moon', 21)
-  $('theme').setAttribute('aria-label', profile.dark ? 'Tema claro' : 'Tema oscuro')
+
+/* ---------- Árbol del roadmap: nivel → rama → concepto → sus bases, sin fin ---------- */
+const abiertos = new Set(JSON.parse(sessionStorage.getItem('atlas-abiertos') || '[]'))
+const guardar = () => {
+  try { sessionStorage.setItem('atlas-abiertos', JSON.stringify([...abiertos])) } catch {}
 }
-function modal(name, body) {
-  popup.innerHTML = `<div class="pad-top"><h2>${esc(name)}</h2>${action('close', 'X', 'Cerrar')}</div>${body}`
-  popup.showModal()
+function nodo(k, ruta, vistos) {
+  const c = C[k]
+  if (!c) return ''
+  const clave = ruta + '>' + k
+  const repetido = vistos.has(k)
+  const hijos = repetido ? [] : c.req.filter((r) => C[r])
+  const abierto = abiertos.has(clave)
+  const sub = abierto && hijos.length
+    ? `<ul>${hijos.map((h) => nodo(h, clave, new Set([...vistos, k]))).join('')}</ul>`
+    : ''
+  return `<li class="${repetido ? 'base-repetida' : ''}"><div class="nodo">
+    <button class="abre" data-clave="${esc(clave)}" ${hijos.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="Bases de ${esc(c.t)}">${abierto ? '▾' : '▸'}</button>
+    ${marca(k)}${enlace(k)}</div>${sub}</li>`
 }
-function fileView(name) {
-  if (!Object.hasOwn(data.assets, name)) return wide('Archivo no encontrado', link('mapas', 'Ver mapas'))
-  const type = name.endsWith('.pdf')
-    ? 'application/pdf'
-    : name.endsWith('.svg')
-      ? 'image/svg+xml'
-      : 'application/json'
-  objectURL = URL.createObjectURL(
-    new Blob([Uint8Array.from(atob(data.assets[name]), (c) => c.charCodeAt(0))], { type }),
-  )
-  const twin = name.replace(/\.svg$/, '.canvas')
-  return `<section class="full"><div class="graphhead"><h1>${esc(name)}</h1><a class="btn" href="${objectURL}" download="${esc(name)}">${icon('Download')}Descargar</a>${name.endsWith('.svg') && data.assets[twin] ? link('archivo/' + twin, 'Canvas editable') : ''}</div>
-    ${name.endsWith('.pdf') ? `<iframe class="doc" title="${esc(name)}" src="${objectURL}"></iframe>` : name.endsWith('.svg') ? `<p>Pulsa el esquema para alternar entre el ancho de la pantalla y el tamaño original.</p><div class="map-image"><img id="mapImage" alt="${esc(name)}" src="${objectURL}"></div>` : `<p>Descarga el archivo para editarlo en Obsidian. ${link('archivo/' + name.replace(/\.canvas$/, '.svg'), 'Ver el esquema')}</p>`}</section>`
+function pintarArbol() {
+  const actual = ruta().id
+  arbol.innerHTML =
+    D.roadmap.niveles
+      .map((n) => {
+        const vacio = !n.ramas.length
+        return `<h2>${esc(n.nivel)}</h2>` + (vacio
+          ? '<p class="contador">por construir</p>'
+          : `<ul>${n.ramas
+              .map((r) => {
+                const leidos = r.metas.filter((k) => C[k]?.leido).length
+                return `<li class="rama"><span>${esc(r.rama)} <small class="contador">${leidos}/${r.metas.length}</small></span><ul>${r.metas
+                  .map((k) => nodo(k, r.rama, new Set()))
+                  .join('')}</ul></li>`
+              })
+              .join('')}</ul>`)
+      })
+      .join('') +
+    '<p class="contador" style="margin-top:18px">▸ abre las bases de cada concepto.<br>✓ leído · ● demostrado · ◇ borrador · ○ sin leer</p>'
+  for (const a of arbol.querySelectorAll('a[data-c]')) if (a.dataset.c === actual) a.classList.add('actual')
 }
-function toc() {
-  const headings = [...document.querySelectorAll('#prose h2[id],#prose h3[id]')]
-  const list = [{ id: '', textContent: 'Introducción' }, ...headings]
-  $('toc').innerHTML = list
-    .map((n) => link(key + (n.id ? '/' + n.id : ''), n.textContent, n.tagName === 'H3' ? 'sub' : ''))
-    .join('')
-  function select() {
-    const current = headings.filter((n) => n.getBoundingClientRect().top <= 115).length
-    ;[...$('toc').children].forEach((n, i) => n.classList.toggle('active', current === i))
-  }
-  window.addEventListener('scroll', select)
-  select()
-  dispose.push(() => window.removeEventListener('scroll', select))
-}
-function filter() {
-  const q = norm($('filter').value)
-  let count = 0
-  document.querySelectorAll('[data-search]').forEach((row) => {
-    row.hidden = !row.dataset.search.includes(q)
-    if (!row.hidden) count++
-  })
-  $('nohits').hidden = count > 0
-}
-function remember() {
-  const range = document.querySelector('.chart + .control input')
-  history.replaceState(
-    {
-      ...history.state,
-      scroll: scrollY,
-      point: range?.value,
-      expanded: [...main.querySelectorAll('#prose details')].map((d) => d.open),
-    },
-    '',
-  )
-}
-function highlight() {
-  document.querySelectorAll('[data-icon]').forEach((n) => (n.innerHTML = icon(n.dataset.icon, 19)))
-  const tab = key === 'portada' ? 0 : ['estudio', 'apuntes'].includes(key) ? 2 : 1
-  ;[...$('primary').children].forEach((n, i) => n.classList.toggle('selected', i === tab))
-}
-function paint() {
-  hidePeek()
-  dispose.forEach((fn) => fn())
-  dispose = []
-  if (objectURL) {
-    URL.revokeObjectURL(objectURL)
-    objectURL = null
-  }
-  search.close()
-  popup.close()
-  const wasWriting = !$('pad').hidden
-  const pinned = wasWriting && $('pad').dataset.pinned === 'yes' && innerWidth > 760
-  if (!pinned) closePad()
-  const [k, a, m] = route()
-  key = k || home
-  anchor = a
-  mode = m
-  const root = Object.hasOwn(ideas, anchor) ? anchor : 'derivada'
-  const isArticle = known(key) && (key !== 'rutas' || anchor)
-  if (isArticle) {
-    profile.recent = [key, ...profile.recent.filter((i) => i !== key)].slice(0, 30)
-    save()
-    if (!history.state?.article) history.replaceState({ ...history.state, article: key }, '')
-  }
-  const screens = {
-    portada: landing,
-    programa: program,
-    curso: () => course(anchor, mode),
-    conceptos: indexView,
-    estudio: study,
-    apuntes: notebookIndex,
-    rutas: routesView,
-    plan: () => planView(root),
-    grafo: () => graph(root, mode),
-    archivo: () => fileView(anchor),
-    mapas: mapIndex,
-    biblioteca: library,
-    laboratorios: experiments,
-    licencias: () =>
-      wide(
-        'Créditos y licencias',
-        '<p>La bibliografía y las atribuciones se conservan en los artículos de origen. Este lector usa el analizador de Markdown de Quartz Community.</p><pre>' +
-          esc(data.licenses) +
-          '</pre>',
-      ),
-  }
-  main.innerHTML = isArticle
-    ? article(key)
-    : Object.hasOwn(screens, key)
-      ? screens[key]()
-      : wide('Página no encontrada', link('conceptos', 'Volver al índice'))
-  document.title = (main.querySelector('h1')?.textContent || 'Artículo') + ' · Atlas'
-  highlight()
-  if ($('consulta'))
-    $('consulta').oninput = (e) => {
-      openSearch()
-      $('q').value = e.target.value
-      e.target.value = ''
-      results()
-    }
-  bind(key, () => {
-    remember()
-    paint()
-  })
-  if ($('aprobar')) evaluate(anchor, mode)
-  if (isArticle) {
-    const prose = $('prose')
-    for (const node of prose.querySelectorAll('[data-plot]')) dispose.push(plot(node))
-    for (const node of prose.querySelectorAll('.diagram')) {
-      const graph = sketch(node.textContent)
-      if (graph) node.innerHTML = graph
-    }
-    const point = history.state?.point
-    if (point) {
-      const range = prose.querySelector('input[type=range]')
-      if (range) {
-        range.value = point
-        range.oninput()
+arbol.addEventListener('click', (ev) => {
+  const b = ev.target.closest('button.abre')
+  if (!b) return
+  const k = b.dataset.clave
+  abiertos.has(k) ? abiertos.delete(k) : abiertos.add(k)
+  guardar()
+  const y = arbol.scrollTop
+  pintarArbol()
+  arbol.scrollTop = y
+})
+// Abre en el árbol el camino hasta el concepto actual (primera aparición).
+function revelar(k) {
+  for (const n of D.roadmap.niveles)
+    for (const r of n.ramas) {
+      const camino = buscarCamino(r.metas, k, r.rama)
+      if (camino) {
+        camino.forEach((c) => abiertos.add(c))
+        return
       }
     }
-    if (history.state?.expanded)
-      prose.querySelectorAll('details').forEach((d, i) => (d.open = !!history.state.expanded[i]))
-    main.querySelectorAll('.minimap svg').forEach(traceEdges)
-    toc()
-    if (wasWriting && !pinned && lastArticle === key) edit(key)
-    lastArticle = key
-  }
-  if (pinned && !isArticle) closePad()
-  if ($('stage')) {
-    zoomable($('stage'), true)
-    $('graphidea').onchange = $('graphmode').onchange = () =>
-      go('grafo/' + $('graphidea').value + '/' + $('graphmode').value)
-  }
-  if ($('filter')) $('filter').oninput = filter
-  if ($('mapImage')) $('mapImage').onclick = (e) => e.target.classList.toggle('full-size')
-  const el = anchor && isArticle && [...$('prose').querySelectorAll('[id]')].find((n) => n.id === anchor)
-  if (history.state?.scroll != null) scrollTo(0, history.state.scroll)
-  else if (el) {
-    el.scrollIntoView()
-    el.closest('li')?.classList.add('focus-line')
-  } else scrollTo(0, 0)
-  if (!wasWriting) main.focus({ preventScroll: true })
 }
-function results() {
-  const q = $('q').value.trim()
-  const out = $('results')
-  if (!q) {
-    const entries = [
-      ...new Set([
-        ...profile.recent.slice(0, 5),
-        first,
-        'idea-derivada',
-        'idea-sql',
-        names['Cómo contrastar un modelo'],
-      ]),
-    ]
-    out.innerHTML =
-      '<small>Lecturas y sugerencias</small>' +
-      entries.map((k) => shortcut(k, 'BookOpen', title(k))).join('')
-    return
+function buscarCamino(metas, objetivo, prefijo, prof = 0, vistos = new Set()) {
+  if (prof > 6) return null
+  for (const m of metas) {
+    if (!C[m] || vistos.has(m)) continue
+    const clave = prefijo + '>' + m
+    if (m === objetivo) return []
+    const sub = buscarCamino(C[m].req, objetivo, clave, prof + 1, new Set([...vistos, m]))
+    if (sub) return [clave, ...sub]
   }
-  searchFn ??= searchIndex()
-  const hits = searchFn(q)
-  out.innerHTML = `<small>${hits.length} resultados</small>${hits
-    .slice(0, 40)
-    .map(
-      ({ k, title, type }) =>
-        `<a href="${esc(url(k))}"><span>${esc(title)}</span><small>${esc(type)}</small></a>`,
-    )
-    .join(
-      '',
-    )}<a class="external" href="${esc(wikiUrl(q))}" target="_blank" rel="noreferrer">Buscar «${esc(q)}» en Wikipedia ${icon('ArrowUpRight', 15)}</a>`
-  out.scrollTop = 0
+  return null
 }
-function openSearch() {
-  popup.close()
-  $('q').value = ''
-  results()
-  search.showModal()
-  $('q').focus()
+
+/* ---------- Vistas ---------- */
+function ruta() {
+  const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''))
+  if (h.startsWith('-/')) return { id: h, ancla: '' }
+  const [id, ...resto] = h.split('/')
+  return { id, ancla: resto.join('/') }
 }
-$('q').oninput = results
-search.onkeydown = (e) => {
-  const links = [...$('results').querySelectorAll('a')]
-  const i = links.indexOf(document.activeElement)
-  if (e.key === 'Enter' && i < 0) {
-    e.preventDefault()
-    links[0]?.click()
-  }
-  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-    e.preventDefault()
-    const to = i + (e.key === 'ArrowDown' ? 1 : -1)
-    ;(links[to] || $('q')).focus()
-  }
+const buscar = (term) =>
+  `<a href="https://es.wikipedia.org/w/index.php?search=${encodeURIComponent(term)}" target="_blank" rel="noreferrer">Wikipedia</a> · ` +
+  `<a href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(term)}" target="_blank" rel="noreferrer">Wikipedia (en)</a> · ` +
+  `<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(term)}" target="_blank" rel="noreferrer">YouTube</a> · ` +
+  `<a href="https://es.khanacademy.org/search?page_search_query=${encodeURIComponent(term)}" target="_blank" rel="noreferrer">Khan Academy</a> · ` +
+  `<a href="https://openstax.org/search?q=${encodeURIComponent(term)}" target="_blank" rel="noreferrer">OpenStax</a> · ` +
+  `<a href="https://scholar.google.com/scholar?q=${encodeURIComponent(term)}" target="_blank" rel="noreferrer">Scholar</a>`
+const obsidian = (c) =>
+  D.vault ? `obsidian://open?path=${encodeURIComponent(D.vault.replace(/\/$/, '') + '/' + c.path)}` : null
+const lista = (ks) => (ks?.length ? `<ul>${ks.filter((k) => C[k]).map((k) => `<li>${marca(k)} ${enlace(k)}</li>`).join('')}</ul>` : '<p class="contador">—</p>')
+
+function portada() {
+  cuerpo.classList.add('sin-margen')
+  const total = Object.keys(C).length
+  const leidos = Object.values(C).filter((c) => c.leido).length
+  const activas = new Set(D.roadmap.activas || [])
+  articulo.innerHTML = `
+    <h1>Roadmap</h1>
+    <div class="ficha"><dt>conceptos</dt><dd>${total}</dd><dt>leídos</dt><dd>${leidos}</dd>
+      <dt>ramas activas</dt><dd>${[...activas].map(esc).join(', ') || '—'}</dd>
+      <dt>cuaderno</dt><dd>Obsidian · la web solo presenta</dd></div>
+    ${D.roadmap.introHtml || ''}
+    ${D.roadmap.niveles
+      .map(
+        (n) => `<section class="nivel"><h2>${esc(n.nivel)}</h2>${n.html || ''}${n.ramas
+          .map(
+            (r) => `<table class="rama"><caption>${activas.has(r.rama) ? '▶ ' : ''}${esc(r.rama)}<small>${esc(r.salida || '')}</small></caption>
+            ${r.metas
+              .filter((k) => C[k])
+              .map((k, i) => `<tr><td class="mono">${String(i + 1).padStart(2, '0')}</td><td>${marca(k)}</td><td>${enlace(k)}</td><td>${esc(C[k].resumen ? C[k].resumen.split(/(?<=\.)\s/)[0] : C[k].prob || '')}</td><td class="mono">${C[k].req.length ? C[k].req.length + ' bases' : 'raíz'}</td></tr>`)
+              .join('')}</table>`,
+          )
+          .join('')}</section>`,
+      )
+      .join('')}`
 }
-for (const dialog of [search, popup])
-  dialog.onclick = (e) => {
-    if (
-      e.target === dialog &&
-      (e.clientX < dialog.getBoundingClientRect().left ||
-        e.clientX > dialog.getBoundingClientRect().right ||
-        e.clientY < dialog.getBoundingClientRect().top ||
-        e.clientY > dialog.getBoundingClientRect().bottom)
-    )
-      dialog.close()
+
+function concepto(k, ancla) {
+  const c = C[k]
+  cuerpo.classList.remove('sin-margen')
+  const p = P[k]
+  const [, , est] = estado(k)
+  const autor = { ia: 'esqueleto IA', propio: 'propio', importado: 'importado' }[c.aut] || c.aut || '—'
+  const red = { borrador: '<span class="aviso">borrador · verificar con las fuentes</span>', 'sin-revisar': 'sin revisar', revisado: '<span class="ok">revisado</span>' }[c.red] || esc(c.red || '')
+  const obs = obsidian(c)
+  articulo.innerHTML = `
+    <div class="migas"><a href="#/">roadmap</a> / ${esc(c.ruta || c.rama || c.area || '')} / ${esc(k)}</div>
+    <h1>${esc(c.t)}</h1>
+    <dl class="ficha">
+      <dt>rama</dt><dd>${esc(c.ruta || '— fuera del roadmap')}</dd>
+      <dt>área</dt><dd>${esc(c.area || '—')}</dd>
+      <dt>estado</dt><dd>${est}${p?.repaso ? ` · repaso ${esc(p.repaso)}${p.vencido ? ' <span class="aviso">(vencido)</span>' : ''}` : ''}</dd>
+      <dt>redacción</dt><dd>${red} · ${esc(autor)}</dd>
+      <dt>requiere</dt><dd>${c.req.length ? c.req.map((r) => enlace(r)).join(', ') : 'nada: es una raíz'}</dd>
+      <dt>archivo</dt><dd><code>${esc(c.path)}</code></dd>
+    </dl>
+    ${c.prob ? `<p><strong>Problema.</strong> ${esc(c.prob)}</p>` : ''}
+    ${c.html}
+    ${c.prueba ? `<h2>Prueba de dominio</h2><p>${esc(c.prueba)}</p>` : ''}
+    <h2 id="investigar">Investigar</h2>
+    <p>${buscar(c.t)}</p>
+    <p>${obs ? `<a class="boton" href="${esc(obs)}">Abrir en Obsidian</a>` : ''}<span class="contador">Para marcar como leído: <code>leido: true</code> en la ficha, o <code>python3 estudio.py listo ${esc(k)}</code>.</span></p>`
+  margen.innerHTML = `
+    <h3>Grafo local</h3>
+    <canvas class="lienzo" aria-label="Grafo de relaciones de ${esc(c.t)}"></canvas>
+    <div class="controles"><button data-prof="1" aria-pressed="true">1 salto</button><button data-prof="2" aria-pressed="false">2 saltos</button><a href="#/-/grafo" style="margin-left:auto">global ↗</a></div>
+    <p class="leyenda">── requiere · ┄ otras relaciones · clic abre</p>
+    <h3>Bases (requiere)</h3>${lista(c.req)}
+    <h3>Lo usan</h3>${lista(c.usan)}
+    ${c.rec?.length ? `<h3>Recomendado antes</h3>${lista(c.rec)}` : ''}
+    ${[...(c.mec || []), ...(c.apl || []), ...(c.con || []), ...(c.par || [])].length ? `<h3>Relacionados</h3>${lista([...new Set([...(c.mec || []), ...(c.apl || []), ...(c.con || []), ...(c.par || [])])])}` : ''}
+    ${c.links.length ? `<h3>Enlazados en el texto</h3>${lista(c.links)}` : ''}`
+  limpiar(articulo)
+  let prof = 1
+  const lienzo = margen.querySelector('canvas')
+  const dibuja = () => {
+    actual?.destruir()
+    actual = grafo(lienzo, { ...vecindario(k, prof), centro: k, alAbrir: ir })
   }
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && !search.open && !popup.open) {
-    if (!$('peek').hidden) hidePeek()
-    else closePad()
-  }
-  if (
-    (e.key === '/' &&
-      !e.ctrlKey &&
-      !e.metaKey &&
-      !e.altKey &&
-      !e.target.matches('input,textarea,select')) ||
-    ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')
-  ) {
-    e.preventDefault()
-    openSearch()
-  }
-})
-const actions = {
-  theme: () => {
-    profile.dark = !profile.dark
-    theme()
-    save()
-  },
-  bookmark: () => {
-    const btn = main.querySelector('[data-action=bookmark]')
-    if (profile.saved[key]) delete profile.saved[key]
-    else profile.saved[key] = true
-    btn.classList.toggle('saved', !!profile.saved[key])
-    btn.title = profile.saved[key] ? 'Quitar de favoritos' : 'Añadir a favoritos'
-    btn.setAttribute('aria-label', btn.title)
-    if (save()) toast(profile.saved[key] ? 'Guardado en Mi estudio' : 'Eliminado de favoritos')
-  },
-  copy: async () => {
-    try {
-      await navigator.clipboard.writeText(location.href)
-      toast('Enlace copiado')
-    } catch {
-      modal('Enlace del artículo', '<input readonly value="' + esc(location.href) + '">')
-      popup.querySelector('input').select()
-    }
-  },
-  buscar: openSearch,
-  print: () => print(),
-  close: () => {
-    popup.close()
-    search.close()
-  },
-  menu: () => modal('Atlas', side()),
-  toc: () => modal('Contenido', $('toc').innerHTML),
-  notebook: () => {
-    if ($('pad').hidden) edit(current())
-    else closePad()
-  },
-  pin: (btn) => {
-    const pinned = $('pad').dataset.pinned === 'yes'
-    $('pad').dataset.pinned = pinned ? 'no' : 'yes'
-    btn.setAttribute('aria-pressed', String(!pinned))
-    toast(pinned ? 'Cuaderno liberado' : 'La nota seguirá abierta al cambiar de artículo')
-  },
-  practice: () => edit(current(), 'practice'),
-  closepad: closePad,
-  preview: togglePreview,
-  md: exportNote,
-  backup: () =>
-    download('atlas-copia-privada.json', JSON.stringify(profile, null, 2), 'application/json'),
-  restore,
-  quote: () => {
-    hidePeek()
-    edit($('pad').dataset.pinned === 'yes' ? $('pad').dataset.key : current(), selectedText)
-  },
-  volver: (btn) => {
-    if (history.state?.previous === btn.getAttribute('href')) history.back()
-    else location.hash = btn.hash
-  },
-}
-document.addEventListener('click', (e) => {
-  const pending = e.target.closest('[data-pendiente]')
-  if (pending) {
-    let list = profile.lists.find((l) => l.name === 'Pendientes')
-    if (!list) {
-      list = { name: 'Pendientes', items: [] }
-      profile.lists.push(list)
-    }
-    if (!list.items.includes(pending.dataset.pendiente)) list.items.push(pending.dataset.pendiente)
-    if (save()) toast('Guardado en Mi espacio · Pendientes')
-    hidePeek()
-    return
-  }
-  const btn = e.target.closest('[data-action]')
-  if (btn) {
-    e.preventDefault()
-    if (btn.closest('dialog') && btn.dataset.action !== 'close') btn.closest('dialog').close()
-    actions[btn.dataset.action]?.(btn)
-    return
-  }
-  const trigger = e.target.closest('[data-edit]')
-  if (trigger) {
-    edit(trigger.dataset.edit)
-    return
-  }
-  const a = e.target.closest('a')
-  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
-  search.close()
-  popup.close()
-  const href = a.getAttribute('href')
-  if (!href?.startsWith('#/')) return
-  e.preventDefault()
-  remember()
-  if (href !== location.hash) history.pushState({ previous: location.hash }, '', href)
-  else history.replaceState({}, '')
-  paint()
-})
-document.addEventListener('change', (e) => {
-  if (!['progress', 'pad-progress'].includes(e.target.id)) return
-  const k = e.target.id === 'progress' ? key : $('pad').dataset.key
-  const state = e.target.value
-  setState(k, state)
-  if (save()) toast('Progreso actualizado')
-  document.querySelectorAll('#progress,#pad-progress').forEach((input) => {
-    if (k !== (input.id === 'progress' ? key : $('pad').dataset.key)) return
-    input.value = state
-    input.previousElementSibling.className = 'status ' + state
+  margen.querySelector('.controles').addEventListener('click', (ev) => {
+    const b = ev.target.closest('button[data-prof]')
+    if (!b) return
+    prof = +b.dataset.prof
+    for (const x of margen.querySelectorAll('button[data-prof]')) x.setAttribute('aria-pressed', x === b)
+    dibuja()
   })
-  const scroll = scrollY
-  if (known(key) && k === key && $('article')) {
-    remember()
-    paint()
-    scrollTo(0, scroll)
+  dibuja()
+  if (ancla) document.getElementById(ancla)?.scrollIntoView()
+}
+
+// Las secciones del cuaderno vacías no se muestran: la web presenta lo que ya escribiste.
+function limpiar(raiz) {
+  const viejo = [...raiz.querySelectorAll('details.callout')].find((d) => /Texto anterior/.test(d.querySelector('summary')?.textContent))
+  viejo?.remove()
+  for (const h of [...raiz.querySelectorAll('h2')]) {
+    const resto = []
+    for (let n = h.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) resto.push(n)
+    const texto = resto
+      .map((n) => (n.matches('.table-wrap, table') ? [...n.querySelectorAll('td')].map((x) => x.textContent).join('') : n.textContent))
+      .join('')
+      .trim()
+    if (!texto || /^Añade aquí cada fuente/.test(texto)) {
+      if (/^Añade aquí/.test(texto)) continue
+      h.remove()
+      resto.forEach((n) => n.remove())
+    }
   }
+  const pend = raiz.querySelector('.callout-abstract')
+  if (pend && /Pendiente\./.test(pend.textContent)) {
+    pend.classList.add('pendiente')
+    pend.innerHTML = '<strong>Resumen de las fuentes</strong><p>Todavía no hay resumen. Investiga con las fuentes y los buscadores de abajo, y escríbelo en Obsidian.</p>'
+  }
+  if (viejo) raiz.querySelector('h2#investigar')?.before(viejo)
+}
+
+function relaciones(k) {
+  const c = C[k], out = []
+  for (const r of c.req) out.push([k, r, 'req'])
+  for (const campo of ['rec', 'mec', 'apl', 'con', 'par']) for (const r of c[campo] || []) out.push([k, r, 'rel'])
+  return out.filter(([, t]) => C[t])
+}
+function vecindario(k, prof) {
+  const ids = new Set([k])
+  let borde = [k]
+  for (let i = 0; i < prof; i++) {
+    const sig = []
+    for (const x of borde) {
+      const vecinos = [...relaciones(x).map((e) => e[1]), ...(C[x].usan || [])]
+      for (const v of vecinos) if (!ids.has(v)) ids.add(v), sig.push(v)
+    }
+    borde = sig
+  }
+  return armar(ids)
+}
+function armar(ids, todas = false) {
+  const grado = {}
+  const enlaces = []
+  const vistos = new Set()
+  for (const k of ids)
+    for (const [s, t, tipo] of relaciones(k)) {
+      if (!ids.has(t)) continue
+      const clave = [s, t].sort().join('|')
+      if (vistos.has(clave)) continue
+      vistos.add(clave)
+      enlaces.push({ source: s, target: t, tipo })
+      grado[s] = (grado[s] || 0) + 1
+      grado[t] = (grado[t] || 0) + 1
+    }
+  const nodos = [...ids].map((k) => ({
+    id: k,
+    label: C[k].t,
+    r: 3 + Math.sqrt(grado[k] || 0) * (todas ? 1.3 : 1.8),
+    color: colorRama(C[k].ruta),
+    marca: C[k].leido ? getComputedStyle(document.documentElement).getPropertyValue('--ok').trim() : null,
+    grande: todas && (C[k].usan?.length || 0) >= 6,
+  }))
+  return { nodos, enlaces }
+}
+
+function global() {
+  cuerpo.classList.add('sin-margen')
+  articulo.innerHTML = `
+    <h1>Grafo</h1>
+    <div class="controles ancho">
+      <button data-z="1.25">+</button><button data-z="0.8">−</button>
+      <span class="leyenda" style="margin-left:8px">arrastra nodos · rueda para zoom · arrastra el fondo para moverte · clic abre</span>
+    </div>
+    <canvas class="grafo-global ancho" aria-label="Grafo de todos los conceptos"></canvas>
+    <p class="leyenda ancho">${ramas.map((r, i) => `<span style="color:${colorDe(i)}">●</span> ${esc(r)}`).join(' &nbsp; ')} &nbsp; <span style="color:#888">●</span> fuera del roadmap</p>`
+  const g = grafo(articulo.querySelector('canvas'), { ...armar(new Set(Object.keys(C)), true), alAbrir: ir, fuerza: 0.8 })
+  actual = g
+  articulo.querySelector('.controles').addEventListener('click', (ev) => {
+    const b = ev.target.closest('button[data-z]')
+    if (b) g.zoom(+b.dataset.z)
+  })
+}
+
+function indice() {
+  cuerpo.classList.add('sin-margen')
+  const grupos = {}
+  for (const [k] of D.indice) {
+    const l = norm(C[k].t)[0]?.toUpperCase() || '#'
+    ;(grupos[l] ??= []).push(k)
+  }
+  articulo.innerHTML = `<h1>Índice A–Z</h1><div class="indice ancho">${Object.entries(grupos)
+    .sort()
+    .map(([l, ks]) => `<h3>${esc(l)}</h3>${ks.sort((a, b) => C[a].t.localeCompare(C[b].t)).map((k) => enlace(k)).join('')}`)
+    .join('')}</div>
+    <details style="margin-top:30px"><summary class="contador">Licencias de terceros</summary><pre>${esc(D.licencias || '')}</pre></details>`
+}
+
+/* ---------- Router ---------- */
+let actual = null
+const ir = (k) => (location.hash = url(k))
+function mostrar() {
+  actual?.destruir()
+  actual = null
+  margen.innerHTML = ''
+  const { id, ancla } = ruta()
+  for (const a of document.querySelectorAll('[data-nav]'))
+    a.classList.toggle('activo', a.dataset.nav === ({ '-/grafo': 'grafo', '-/indice': 'indice' }[id] || 'roadmap'))
+  if (C[id]) {
+    revelar(id)
+    concepto(id, ancla)
+    document.title = C[id].t + ' · Atlas'
+  } else if (id === '-/grafo') {
+    global()
+    document.title = 'Grafo · Atlas'
+  } else if (id === '-/indice') {
+    indice()
+    document.title = 'Índice · Atlas'
+  } else {
+    portada()
+    document.title = 'Atlas · roadmap'
+  }
+  pintarArbol()
+  arbol.querySelector('a.actual')?.scrollIntoView({ block: 'nearest' })
+  if (!ancla) window.scrollTo(0, 0)
+}
+addEventListener('hashchange', mostrar)
+$('#ver-arbol').addEventListener('click', () => {
+  const abierto = document.body.classList.toggle('arbol-abierto')
+  $('#ver-arbol').setAttribute('aria-expanded', abierto)
+})
+addEventListener('hashchange', () => document.body.classList.remove('arbol-abierto'))
+
+/* ---------- Búsqueda ---------- */
+const q = $('#q'), res = $('#resultados')
+let sel = 0
+function resultados() {
+  const t = norm(q.value.trim())
+  if (!t) return (res.hidden = true)
+  const hits = D.indice
+    .filter(([, n]) => n.includes(t))
+    .sort(([a], [b]) => (norm(C[b].t).startsWith(t) - norm(C[a].t).startsWith(t)) || C[a].t.localeCompare(C[b].t))
+    .slice(0, 12)
+  sel = 0
+  res.innerHTML = hits.length
+    ? hits.map(([k], i) => `<a href="${url(k)}" data-c="${esc(k)}" aria-selected="${i === 0}">${esc(C[k].t)}<small>${esc(C[k].ruta || C[k].area || '')}</small></a>`).join('')
+    : '<a aria-disabled="true">Sin resultados</a>'
+  res.hidden = false
+}
+q.addEventListener('input', resultados)
+q.addEventListener('keydown', (ev) => {
+  const items = [...res.querySelectorAll('a[data-c]')]
+  if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+    ev.preventDefault()
+    sel = (sel + (ev.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length
+    items.forEach((a, i) => a.setAttribute('aria-selected', i === sel))
+  } else if (ev.key === 'Escape') {
+    res.hidden = true
+    q.blur()
+  }
+})
+$('#buscar').addEventListener('submit', (ev) => {
+  ev.preventDefault()
+  const a = res.querySelectorAll('a[data-c]')[sel]
+  if (a) ir(a.dataset.c)
+  res.hidden = true
+  q.value = ''
+})
+res.addEventListener('click', () => {
+  res.hidden = true
+  q.value = ''
+})
+addEventListener('keydown', (ev) => {
+  if (ev.key === '/' && document.activeElement !== q) {
+    ev.preventDefault()
+    q.focus()
+  }
+})
+document.addEventListener('click', (ev) => {
+  if (!ev.target.closest('#resultados, #buscar')) res.hidden = true
 })
 
-let peekTimer
-function hidePeek() {
-  clearTimeout(peekTimer)
-  $('peek').hidden = true
-}
-function previewAt(rect, body) {
-  const pop = $('peek')
-  pop.innerHTML = body
-  pop.hidden = false
-  pop.style.left = Math.max(10, Math.min(innerWidth - pop.offsetWidth - 12, rect.left)) + 'px'
-  pop.style.top =
-    Math.max(
-      10,
-      rect.bottom + pop.offsetHeight < innerHeight - 10
-        ? rect.bottom + 5
-        : rect.top - pop.offsetHeight - 5,
-    ) + 'px'
-}
-document.addEventListener('mouseover', (e) => {
-  if (e.target.closest('#peek')) {
-    clearTimeout(peekTimer)
-    return
-  }
-  const a = e.target.closest('#prose a[href^="#/idea-"]')
-  if (!a || !matchMedia('(hover:hover)').matches) return
-  const k = a.hash.slice(2).split('/')[0]
-  if (!known(k) || k === key) return
-  const idea = ideas[pages[k].idea]
-  clearTimeout(peekTimer)
-  peekTimer = setTimeout(
-    () =>
-      previewAt(
-        a.getBoundingClientRect(),
-        `<strong>${esc(idea.nombre)}</strong><p>${esc(idea.mecanismo)}</p>${link(k, 'Leer artículo')} · <button class="text-link" data-pendiente="${k}">Pendiente</button> · ${link('grafo/' + idea.id, 'Grafo')} · <a href="${esc(idea.wiki)}" target="_blank" rel="noreferrer">Wikipedia ↗</a>`,
-      ),
-    300,
-  )
+/* ---------- Popovers al pasar sobre un enlace (como Quartz) ---------- */
+const pop = $('#popover')
+let temporizador
+document.addEventListener('mouseover', (ev) => {
+  const a = ev.target.closest('a[href^="#/"]')
+  if (!a || a.closest('#resultados') || matchMedia('(hover: none)').matches) return
+  const k = a.dataset.c || decodeURIComponent(a.getAttribute('href').slice(2)).split('/')[0]
+  const c = C[k]
+  if (!c || k === ruta().id) return
+  clearTimeout(temporizador)
+  temporizador = setTimeout(() => {
+    pop.innerHTML = `<h4>${esc(c.t)}</h4><p class="contador">${esc(c.ruta || c.area || '')} · ${estado(k)[2]}</p>
+      <p>${esc(c.resumen || c.prob || 'Sin resumen todavía: lee las fuentes de la ficha.')}</p>
+      ${c.req.length ? `<p class="contador">requiere: ${c.req.filter((r) => C[r]).map((r) => esc(C[r].t)).join(', ')}</p>` : ''}`
+    const r = a.getBoundingClientRect()
+    pop.hidden = false
+    const x = Math.min(innerWidth - 380, Math.max(8, r.left))
+    const y = r.bottom + 8 + pop.offsetHeight > innerHeight ? r.top - pop.offsetHeight - 8 : r.bottom + 8
+    pop.style.left = x + 'px'
+    pop.style.top = y + 'px'
+  }, 280)
 })
-document.addEventListener('mouseout', (e) => {
-  if (e.target.closest('#peek,#prose a')) {
-    clearTimeout(peekTimer)
-    peekTimer = setTimeout(hidePeek, 220)
+document.addEventListener('mouseout', (ev) => {
+  if (ev.target.closest('a[href^="#/"]')) {
+    clearTimeout(temporizador)
+    pop.hidden = true
   }
 })
-document.addEventListener('mouseup', (e) => {
-  if (e.target.closest('#peek')) return
-  const selection = getSelection()
-  if (!selection?.rangeCount || selection.isCollapsed || !$('prose')?.contains(selection.anchorNode))
-    return hidePeek()
-  selectedText = selection.toString().trim()
-  if (selectedText)
-    previewAt(
-      selection.getRangeAt(0).getBoundingClientRect(),
-      action('quote', 'Quote', 'Citar en el cuaderno', 'btn', true),
-    )
+addEventListener('hashchange', () => (pop.hidden = true))
+
+/* ---------- Tema ---------- */
+$('#tema').addEventListener('click', () => {
+  const oscuro = document.documentElement.classList.toggle('oscuro')
+  try { localStorage.setItem('atlas-tema', oscuro ? 'oscuro' : 'claro') } catch {}
+  mostrar()
 })
-window.addEventListener('scroll', hidePeek)
-window.addEventListener('hashchange', paint)
-if (!location.hash.startsWith('#/')) history.replaceState({}, '', url(home))
-theme()
-listen(modal, paint)
-sync().catch(offline).finally(paint)
-window.addEventListener('focus', () => {
-  if (key === 'portada' && !popup.open && !search.open && $('pad').hidden)
-    sync().then(paint).catch(offline)
-})
+
+mostrar()

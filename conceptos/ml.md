@@ -25,9 +25,29 @@ mecanismo: Separa ajuste y evaluación. En modelos diferenciables puedes reducir
 prueba: ¿Qué demuestra acierto perfecto en entrenamiento?
 contraste: Que se acertó ese conjunto. Falta comprobar casos independientes representativos.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Aprendizaje automático
 
-Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
+
+## Fuentes
+
+Añade aquí cada fuente que uses, numerada.
+
+## Mis notas
+
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.

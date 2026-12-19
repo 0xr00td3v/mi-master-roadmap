@@ -8,17 +8,37 @@ requiere:
   - numero
 prueba: Explica Conteo con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Conteo
 
-El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
+## Fuentes
 
-**Prueba** · Enumera las cadenas de cuatro bits sin dos unos consecutivos y deduce una recurrencia.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · MIT Mathematics for Computer Science, Counting Rules · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conteo)
+## Mis notas
 
-[[13 · Prueba matemática]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> El principio del producto cuenta elecciones sucesivas con un número fijo de opciones por nivel.
+>
+> **Ejemplo** · Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
+>
+> **Prueba** · Enumera las cadenas de cuatro bits sin dos unos consecutivos y deduce una recurrencia.
+>
+> **Para ampliar** · MIT Mathematics for Computer Science, Counting Rules · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conteo)
+>
+> [[13 · Prueba matemática]] · [[Seminarios por área]] · [[Glosario]]

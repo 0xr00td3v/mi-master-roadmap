@@ -7,17 +7,37 @@ temario:
 requiere: []
 prueba: Explica Ley de Amdahl con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Ley de Amdahl
 
-La parte sin mejorar limita la aceleración global.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Si se duplica la velocidad del 80 % del trabajo, el tiempo normalizado queda en 0,6 y la aceleración es 1,67.
+## Fuentes
 
-**Prueba** · Calcula el límite cuando esa parte se hace instantánea.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · CSAPP 3, §1.9.1 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Amdahl)
+## Mis notas
 
-[[06 · Procesador de juguete]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> La parte sin mejorar limita la aceleración global.
+>
+> **Ejemplo** · Si se duplica la velocidad del 80 % del trabajo, el tiempo normalizado queda en 0,6 y la aceleración es 1,67.
+>
+> **Prueba** · Calcula el límite cuando esa parte se hace instantánea.
+>
+> **Para ampliar** · CSAPP 3, §1.9.1 · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Amdahl)
+>
+> [[06 · Procesador de juguete]] · [[Seminarios por área]] · [[Glosario]]

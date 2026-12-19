@@ -141,9 +141,11 @@ def summary(data):
           f'{sum(len(p.get("topics", {})) for p in pages)} temas · {len(data["assets"])} adjuntos', flush=True)
 
 
-def build(check=False):
-    data = make_index()
-    summary(data)
+def build(check=False, local=False):
+    """Compila el lector: un único HTML de solo lectura en web/dist/index.html."""
+    from sistema import lector
+    make_index()  # valida temario, fichas y enlaces antes de publicar
+    data = lector.make_data(local=local)
     if not shutil.which("node") or not shutil.which("npm"):
         raise SystemExit("Instala Node.js 22+ con npm para construir la web. El HTML ya generado se abre sin Node.")
     with tempfile.TemporaryDirectory(dir=WEB, prefix=".build-") as tmp:
@@ -158,89 +160,39 @@ def build(check=False):
         if check:
             subprocess.run(["node", "--test", "pruebas.mjs"], cwd=WEB, check=True)
         else:
+            target = OUT/("local.html" if local else "index.html")
             OUT.mkdir(exist_ok=True)
-            (folder/"index.html").replace(OUT/"index.html")
+            (folder/"index.html").replace(target)
             (OUT/".nojekyll").touch()
-            print("Web lista · web/dist/index.html", flush=True)
-
-
-def save_notes(profile):
-    """Copia en disco de los apuntes del navegador. Conserva las diez últimas versiones."""
-    if not isinstance(profile, dict) or not isinstance(profile.get("notes", {}), dict):
-        raise ValueError("Formato de apuntes incorrecto")
-    from datetime import datetime
-    folder = atlas.home()/"apuntes-web"
-    folder.mkdir(exist_ok=True)
-    raw = json.dumps(profile, ensure_ascii=False, indent=1)
-    target = atlas.home()/"apuntes-web.json"
-    tmp = target.with_suffix(".tmp")
-    tmp.write_text(raw, encoding="utf8")
-    tmp.replace(target)
-    copy = folder/(datetime.now().strftime("%Y%m%d-%H%M%S")+".json")
-    copy.write_text(raw, encoding="utf8")
-    for old in sorted(folder.glob("*.json"))[:-10]:
-        old.unlink()
-    return {"guardado": str(target), "notas": len(profile.get("notes", {}))}
+            print(f"Web lista · {target.relative_to(ROOT)}", flush=True)
 
 
 def stamp():
-    files = [MANIFEST, ROOT/"rutas/principal.yml", ROOT/"rutas/especializaciones/series.json", *(ROOT/p for p in public_paths()), *WEB.glob("*.mjs"), *WEB.glob("*.css"),
-             WEB/"index.html", *capas.DATA.glob("*.tsv"), *(ROOT/"conceptos").glob("*.md")]
-    return tuple(p.stat().st_mtime_ns for p in files)
+    files = [ROOT/"Roadmap.md", *(ROOT/"conceptos").glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"),
+             WEB/"index.html", atlas.home()/"progreso.db"]
+    return tuple(p.stat().st_mtime_ns if p.exists() else 0 for p in files)
 
 
 def serve(port):
+    """Solo lectura: presenta el roadmap y las fichas. Escribes en Obsidian; la página se rehace sola."""
     if not 0 < port <= 65535:
         raise SystemExit("Elige un puerto entre 1 y 65535.")
     previous = stamp()
 
-    import secrets
-    token = secrets.token_hex(32)
-    cards = make_index()["fichas"]
-
     class Atlas(BaseHTTPRequestHandler):
-        def do_POST(self):
-            if (self.path not in ("/api/eventos","/api/wiki","/api/apuntes") or self.headers.get("Host") not in
-                    (f"127.0.0.1:{port}", f"localhost:{port}") or self.headers.get("X-Atlas") != token):
-                return self.send_error(403)
-            try:
-                size = int(self.headers.get("Content-Length", "0"))
-                if not 0 < size <= 8_000_000:
-                    return self.send_error(413)
-                request = json.loads(self.rfile.read(size))
-                if self.path == "/api/apuntes":
-                    events = save_notes(request)
-                elif self.path == "/api/wiki":
-                    from sistema.recursos import wiki
-                    key, lang = request
-                    events = wiki(cards[key],lang)
-                else:
-                    events = atlas.store(cards, request)
-                body = json.dumps(events).encode()
-            except (ValueError, KeyError, TypeError, OSError):
-                return self.send_error(400)
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json")
-            self.send_header("Cache-Control", "no-store")
-            self.send_header("Content-Length", str(len(body)))
-            self.end_headers()
-            self.wfile.write(body)
-
         def do_GET(self):
-            nonlocal previous, cards
+            nonlocal previous
             if urlsplit(self.path).path not in ("/", "/index.html"):
                 return self.send_error(404)
+            if self.headers.get("Host") not in (f"127.0.0.1:{port}", f"localhost:{port}"):
+                return self.send_error(403)
             try:
                 current = stamp()
-                if current != previous:
-                    build()
-                    cards = make_index()["fichas"]
-                    previous = current
-                content = (OUT/"index.html").read_bytes()
-                if self.headers.get("Host") in (f"127.0.0.1:{port}", f"localhost:{port}"):
-                    content = content.replace(b"<head>", f'<head><meta name="atlas-local" content="{token}">'.encode(),1)
-                    content = content.replace(b"default-src 'none';", b"default-src 'none'; connect-src 'self';",1)
-            except (OSError, subprocess.CalledProcessError, SystemExit) as exc:
+                if current != previous or not (OUT/"local.html").exists():
+                    build(local=True)
+                    previous = stamp()
+                content = (OUT/"local.html").read_bytes()
+            except (OSError, ValueError, subprocess.CalledProcessError, SystemExit) as exc:
                 print(exc, flush=True)
                 return self.send_error(503, "Revisa la terminal y recarga la pagina.")
             self.send_response(200)
@@ -250,8 +202,11 @@ def serve(port):
             self.end_headers()
             self.wfile.write(content)
 
+        def log_message(self, *args):
+            pass
+
     with HTTPServer(("127.0.0.1", port), Atlas) as server:
-        print(f"Atlas local · http://127.0.0.1:{port}/ · Ctrl+C para salir", flush=True)
+        print(f"Atlas local · http://127.0.0.1:{port}/ · escribe en Obsidian y recarga · Ctrl+C para salir", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:
@@ -268,6 +223,6 @@ def run(args):
             except BrokenPipeError:
                 break
         return
-    build(check=args.accion == "validar")
     if args.accion == "servir":
-        serve(args.puerto)
+        return serve(args.puerto)
+    build(check=args.accion == "validar")

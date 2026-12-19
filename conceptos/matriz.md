@@ -20,17 +20,37 @@ mecanismo: "Conserva sumas y escalas. En bases fijas, cada columna de la matriz 
 prueba: ¿Sumar un desplazamiento fijo no nulo es lineal?
 contraste: No. La imagen del cero dejaría de ser cero.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Transformación lineal
 
-Una matriz queda determinada por las imágenes de los vectores de una base.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · La matriz diagonal (2,3) lleva (1,1) a (2,3) y multiplica áreas por seis.
+## Fuentes
 
-**Prueba** · Dibuja las imágenes del cuadrado unidad al anular el segundo factor.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · MIT 18.06, clase 30, transformaciones lineales · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal)
+## Mis notas
 
-[[15 · Aprendizaje automático]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Una matriz queda determinada por las imágenes de los vectores de una base.
+>
+> **Ejemplo** · La matriz diagonal (2,3) lleva (1,1) a (2,3) y multiplica áreas por seis.
+>
+> **Prueba** · Dibuja las imágenes del cuadrado unidad al anular el segundo factor.
+>
+> **Para ampliar** · MIT 18.06, clase 30, transformaciones lineales · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal)
+>
+> [[15 · Aprendizaje automático]] · [[Seminarios por área]] · [[Glosario]]

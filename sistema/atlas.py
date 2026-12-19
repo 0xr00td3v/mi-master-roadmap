@@ -68,6 +68,31 @@ def order(cards, goals):
     return result
 
 
+def read_roadmap(path=None):
+    """Roadmap.md: ## Nivel → ### Rama → líneas '- [[id]]'. Cada rama es una etapa."""
+    path = path or ROOT/"Roadmap.md"
+    stages, nivel = [], None
+    for n, line in enumerate(path.read_text(encoding="utf8").splitlines(), 1):
+        if line.startswith("## "):
+            nivel = line[3:].strip()
+        elif line.startswith("### "):
+            if nivel is None:
+                raise ValueError(f"Roadmap.md:{n}: rama sin nivel")
+            stages.append(dict(nivel=nivel, etapa=line[4:].strip(), metas=[], retos=[], salida=""))
+        elif stages and line.startswith("Salida:"):
+            stages[-1]["salida"] = line.removeprefix("Salida:").strip()
+        elif stages and line.startswith("Práctica:"):
+            stages[-1]["retos"] = [x.strip() for x in line.removeprefix("Práctica:").split(",") if x.strip()]
+        elif stages and line.startswith("- [["):
+            m = re.fullmatch(r"- \[\[([a-z0-9-]+)(?:\|[^\]]*)?\]\]\s*", line)
+            if not m:
+                raise ValueError(f"Roadmap.md:{n}: usa '- [[id]]'")
+            stages[-1]["metas"].append(m.group(1))
+    if not stages:
+        raise ValueError("Roadmap.md no tiene ramas")
+    return stages
+
+
 def program(cards, stages):
     order(cards, cards)
     scheduled = set()
@@ -113,7 +138,7 @@ def integrate(paths, pages, names, ideas):
         for group, targets in c["relaciones"].items():
             if any(t not in cards or t == key for t in targets):
                 raise ValueError("Relación inválida · "+key)
-    stages = program(cards, read(ROOT/"rutas/principal.yml"))
+    stages = program(cards, read_roadmap())
     for page, p in pages.items():
         if p["kind"] == "practica":
             key = "reto-"+(p["code"].lstrip("0"))
@@ -121,17 +146,6 @@ def integrate(paths, pages, names, ideas):
             cards[key] = dict(id=key, titulo=p["title"], pagina=page, principal=page,
                               prueba="Resuelve la variante y registra tu defensa sin apuntes.",
                               revision="heredado", requiere=[], relaciones={})
-    for index, stage in enumerate(stages):
-        if "proyecto" in stage:
-            key = f"proyecto-e{index}"
-            page = stage["proyecto"]["pagina"]
-            if pages[page]["kind"] != "laboratorio":
-                raise ValueError("Laboratorio desconocido · "+page)
-            pages[page]["ficha"] = key
-            cards[key] = dict(id=key, titulo=pages[page]["title"], pagina=page, principal=page,
-                              prueba=stage["proyecto"]["prueba"], revision="heredado",
-                              requiere=[], relaciones={})
-            stage["pasos"].append(key)
     sequence = [k for s in stages for k in s["pasos"]]
     if len(set(sequence)) != len(sequence):
         raise ValueError("Hay una actividad repetida")
@@ -215,23 +229,59 @@ def next_step(data, progress):
                  if progress.get(k,{}).get("etapa",-1)<0), None)
 
 
+def active_branches(path=None):
+    """Ramas elegidas en la propiedad `activas` de Roadmap.md (vacía: las tres primeras pendientes)."""
+    from sistema import ficha
+    fields, _ = ficha.parse((path or ROOT/"Roadmap.md").read_text(encoding="utf8"), "Roadmap.md")
+    return fields.get("activas") or []
+
+
+def next_steps(data, progress, ramas=3):
+    """Un paso pendiente por rama activa, en el orden del roadmap."""
+    steps = []
+    active = active_branches()
+    for stage in data["etapas"]:
+        if active and stage["etapa"] not in active:
+            continue
+        k = next((k for k in stage["pasos"] if progress.get(k, {}).get("etapa", -1) < 0), None)
+        if k:
+            steps.append((stage["etapa"], k))
+        if len(steps) == ramas:
+            break
+    return steps
+
+
 def panel(data, events):
     progress = states(events)
-    k = next_step(data,progress)
-    if not k:
+    today = str(date.today())
+    due = sorted((r["repaso"], k) for k, r in progress.items() if r["repaso"] <= today)[:3]
+    steps = next_steps(data, progress)
+    if not due and not steps:
         return "# Hoy\n\nRuta al día. Consulta tu calendario de repaso."
-    c = data["fichas"][k]
-    page = data["pages"][c["pagina"]]
-    ref = data["pages"].get(c["principal"],{}).get("path",c["principal"])
-    code = k.removeprefix("reto-")
-    target = page["path"].removesuffix(".md")
-    check = ("\n\n> [!warning] Borrador sin verificar. Contrasta la ficha con su lectura. Si es correcta, "
-             "cambia `estado_redaccion: revisado` en la ficha; si no, corrígela antes de estudiarla."
-             if c.get("revision") == "borrador" else "")
-    return (f"# Hoy\n\nAbre [[{target}|{c['titulo']}]] · {k}{check}\n\n{c.get('problema','')}\n\n"
-            f"Lectura · {ref}\n\n{c['prueba']}\n\n"
-            f'`python3 estudio.py listo {code} "tu evidencia"`')
 
+    def link(k):
+        c = data["fichas"][k]
+        target = data["pages"][c["pagina"]]["path"].removesuffix(".md")
+        return f"[[{target}|{c['titulo']}]]"
+
+    out = ["# Hoy", ""]
+    if due:
+        out += ["## Repasos", ""]
+        out += [f"- {link(k)} · responde su prueba sin mirar · `python3 estudio.py listo {k.removeprefix('reto-')} \"…\"`"
+                for _, k in due]
+        out.append("")
+    if steps:
+        out += ["## Siguiente en el roadmap", ""]
+        for rama, k in steps:
+            c = data["fichas"][k]
+            out.append(f"### {rama} · {link(k)}")
+            if c.get("revision") == "borrador":
+                out.append("> [!warning] Borrador sin verificar: contrástalo con sus fuentes antes de estudiarlo.")
+            if c.get("problema"):
+                out.append(c["problema"])
+            out += [f"Prueba · {c['prueba']}",
+                    f"`python3 estudio.py listo {k.removeprefix('reto-')} \"tu evidencia\"`", ""]
+    return "\n".join(out).rstrip()+"\n"
 
 
 NOTE_TYPES = {

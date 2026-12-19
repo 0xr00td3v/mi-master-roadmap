@@ -37,3 +37,14 @@ Rama `feature/HU-atlas-consolidacion-01`, sobre `main` @ `b874008`. Cada fase es
 | Programa en tres líneas paralelas (09) | Cambia el modelo de `principal.yml` y la vista Programa | Tras unas semanas de uso con las etapas corregidas |
 | T-04 Texto literal de CS2023 en Pages | Solo afecta si se publica en Pages | Antes de activar el flujo de publicación |
 | Eventos con id `proyecto-e5` | La antigua etapa E5 pasó a ser E4; un registro previo con `proyecto-e5` ya no corresponde | Ninguno, salvo que tengas eventos de ese proyecto |
+
+## Segunda fase · lector de investigación (rama `feature/HU-atlas-lector-02`)
+
+| Cambio | Dónde |
+|---|---|
+| Un solo roadmap, `Roadmap.md`: Nivel 1 · Ciclo básico con 12 ramas; niveles 2–4 por construir. `hoy` da un paso por rama activa | `Roadmap.md`, `sistema/atlas.py` (`read_roadmap`, `panel`) |
+| Ficha de investigación: Resumen de las fuentes, Fuentes numeradas, Mis notas, Lo que encontré, Diagramas, En papel; el texto anterior sin fuentes queda plegado y marcado | `sistema/migraciones/m002_ficha_de_investigacion.py` |
+| 27 resúmenes de IA con cita por frase (Wikipedia en español, CC BY-SA) para las ramas Pensar con precisión, Números y álgebra y Programación en C | `conceptos/` |
+| Web de solo lectura: árbol del roadmap con bases anidadas, ficha tipo enciclopedia, grafo de fuerzas local y global, búsqueda y vistas previas. Sin editor ni escritura al servidor; 1,4 MB en lugar de 8,2 MB | `web/app.mjs`, `web/grafo.mjs`, `web/atlas.css`, `sistema/lector.py`, `sistema/sitio.py` |
+
+Pendiente: resúmenes citados del resto del Ciclo básico (Objeto, Identidad, Propiedad, Evidencia, Modelo, Cadena de C, Comportamiento indefinido y las ramas de geometría, discretas, cálculo, probabilidad, física, máquina, algoritmos, SO y redes).

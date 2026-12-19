@@ -18,17 +18,37 @@ mecanismo: "Intenta producir la respuesta antes de mirar, contrasta el error y c
 prueba: ¿Reconocer una solución demuestra que puedes producirla?
 contraste: Se requiere otra prueba sin verla.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Recuperación activa
 
-Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
+## Fuentes
 
-**Prueba** · Compara tu dibujo de hoy con uno de mañana y clasifica las omisiones.
+Añade aquí cada fuente que uses, numerada.
 
-**Para ampliar** · Dunlosky et al., 2013, Practice Testing · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa)
+## Mis notas
 
-[[01 · Terminal y primer programa]] · [[Seminarios por área]] · [[Glosario]]
+## Lo que encontré
+
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
+
+## Diagramas
+
+## En papel
+
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+>
+> **Ejemplo** · Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
+>
+> **Prueba** · Compara tu dibujo de hoy con uno de mañana y clasifica las omisiones.
+>
+> **Para ampliar** · Dunlosky et al., 2013, Practice Testing · [Buscar en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa)
+>
+> [[01 · Terminal y primer programa]] · [[Seminarios por área]] · [[Glosario]]

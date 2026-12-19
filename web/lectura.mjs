@@ -177,9 +177,11 @@ export function reader(data) {
         case 'callout': {
           const title = visit(n.children[0])
           const content = n.children.slice(1).map(visit).join('')
+          const kind = ' class="callout callout-' + esc(n.calloutType || 'note') + '"'
           if (n.collapsed !== null)
             return (
               '<details' +
+              kind +
               (n.collapsed ? '' : ' open') +
               '><summary>' +
               title +
@@ -187,7 +189,7 @@ export function reader(data) {
               content +
               '</details>'
             )
-          return '<blockquote><strong>' + title + '</strong>' + content + '</blockquote>'
+          return '<blockquote' + kind + '><strong>' + title + '</strong>' + content + '</blockquote>'
         }
         case 'table': {
           const rows = n.children.map(

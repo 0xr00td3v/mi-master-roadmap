@@ -6,10 +6,9 @@
     "test": "node --test pruebas.mjs"
   },
   "dependencies": {
-    "@dagrejs/dagre": "3.1.5",
     "@quartz-community/remark-obsidian": "2.3.0",
+    "d3-force": "3.0.1",
     "esbuild": "0.28.2",
-    "katex": "0.19.1",
-    "lucide": "1.94.0"
+    "katex": "0.19.1"
   }
 }

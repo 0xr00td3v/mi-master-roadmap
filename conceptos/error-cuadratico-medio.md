@@ -8,33 +8,51 @@ area: inteligencia-artificial
 temario:
   - cs-ai-ml
 requiere: []
-lecturas:
-  - "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
 prueba: Explica Error cuadrático medio con un ejemplo propio y un caso límite.
 nucleo: false
+leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado
 ---
 # Error cuadrático medio
 
-Promedio de los cuadrados de las diferencias entre predicciones y observaciones.
+> [!abstract] Resumen de las fuentes
+> Pendiente. Lee las fuentes y escribe aquí lo esencial con tus palabras, o pide un resumen en el que cada frase cite su fuente.
 
-**Ejemplo** · Con residuos de 1 y −3 el promedio de cuadrados es 5. ¿Por qué no se cancelan los errores?
+## Fuentes
 
-**Conecta** · [[grad|Gradiente]] · [[regresion-lineal|Regresión lineal]] · [[hiperparametro|Hiperparámetro]]
+1. [d2l.ai](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html) · d2l.ai
 
-**Practica** · [[15 · Aprendizaje automático]] · [[Glosario]]
+## Mis notas
 
-**Para ampliar** · [D2L · regresión desde cero](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html)
+## Lo que encontré
 
-## Comprueba el contexto
+| Fecha | Tipo | Recurso | Qué aporta |
+| --- | --- | --- | --- |
 
-**Antes** · Derivada y media aritmética. Dibuja el lugar que ocupa Error cuadrático medio en el esquema del reto.
+## Diagramas
 
-> datos → predicción → pérdida → actualización
+## En papel
 
-**Caso límite del reto** · Un error bajo en entrenamiento no basta para predecir el de entradas nuevas.
-
-**Pista histórica** · Legendre publicó el método de mínimos cuadrados en 1805. Distingue el criterio de ajuste de los algoritmos para minimizarlo.
-
-[[Seminarios por área]]
+> [!note]- Texto anterior (escrito con IA, sin verificar)
+> Promedio de los cuadrados de las diferencias entre predicciones y observaciones.
+>
+> **Ejemplo** · Con residuos de 1 y −3 el promedio de cuadrados es 5. ¿Por qué no se cancelan los errores?
+>
+> **Conecta** · [[grad|Gradiente]] · [[regresion-lineal|Regresión lineal]] · [[hiperparametro|Hiperparámetro]]
+>
+> **Practica** · [[15 · Aprendizaje automático]] · [[Glosario]]
+>
+> **Para ampliar** · [D2L · regresión desde cero](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html)
+>
+> ## Comprueba el contexto
+>
+> **Antes** · Derivada y media aritmética. Dibuja el lugar que ocupa Error cuadrático medio en el esquema del reto.
+>
+> > datos → predicción → pérdida → actualización
+>
+> **Caso límite del reto** · Un error bajo en entrenamiento no basta para predecir el de entradas nuevas.
+>
+> **Pista histórica** · Legendre publicó el método de mínimos cuadrados en 1805. Distingue el criterio de ajuste de los algoritmos para minimizarlo.
+>
+> [[Seminarios por área]]
