@@ -90,6 +90,10 @@ No se reprodujo ningún entrenamiento ni resultado experimental.
 5. Choque de títulos: la ficha `matriz` se titula «Transformación lineal» y Atlas 3 tiene `matriz` y `transformacion-lineal` por separado. Hay que decidir si se retitula o se divide.
 6. Niveles 2–4: hoy solo tienen la estructura (módulos, conceptos, fuentes, CS2023, arXiv). Ninguna lección.
 
+## Trabajo en paralelo
+
+Claude y Codex escriben lecciones siguiendo [ESCRIBIR_LECCIONES.md](ESCRIBIR_LECCIONES.md). Claude se encarga de los módulos 12, 1G y 18, y Codex de 11, 14 y 1A, cada uno en su propia rama.
+
 ## Siguiente acción
 
 Escribir la lección `estado` y después las primeras fichas de los módulos activos (Pensar con precisión: `objeto`, `identidad`, `propiedad`). Al terminar cada una, actualizar este registro.
