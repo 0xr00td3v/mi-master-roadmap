@@ -234,6 +234,16 @@ Explora por debajo · [[memoria|Memoria]]
 > [!tip]- Contraste después del intento
 > Ocho. Los índices comienzan en cero.
 
+## Asignación
+
+**¿Qué significa guardar un valor con un nombre?**
+
+Ficha · [[asignacion|Asignación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Asignaci%C3%B3n)
+
+Base para este ejemplo · [[expresion|Expresión]]
+
+Tras n = 5, n = n - 2 y n = n * n, ¿cuánto vale n?
+
 ## Atención
 
 **¿Cómo mezcla un modelo la información de varias palabras para interpretar una?**
@@ -315,11 +325,13 @@ Hacia arriba · [[byte|Byte]] · [[estado|Estado]] · [[memoria|Memoria]] · [[r
 
 ## Bucle
 
+**¿Cómo repito pasos sin seguir para siempre?**
+
 Ficha · [[bucle|Bucle]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bucle)
 
 Base para este ejemplo · [[algoritmo|Algoritmo]]
 
-Explica Bucle con un ejemplo propio y un caso límite.
+Escribe un bucle, di qué cantidad disminuye en cada vuelta y por qué termina.
 
 ## Búfer
 
@@ -438,6 +450,16 @@ Hacia arriba · [[circuito|Circuito eléctrico]] · [[transistor|Transistor]]
 Ficha · [[carrera-de-datos|Carrera de datos]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Carrera%20de%20datos)
 
 Explica Carrera de datos con un ejemplo propio y un caso límite.
+
+## Caso de prueba
+
+**¿Cómo sé que mi regla sigue bien después de cambiarla?**
+
+Ficha · [[caso-de-prueba|Caso de prueba]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Caso%20de%20prueba)
+
+Base para este ejemplo · [[especificacion-por-ejemplos|Especificación por ejemplos]]
+
+Escribe tres casos de prueba para valor_absoluto, incluida la frontera.
 
 ## Causalidad
 
@@ -570,6 +592,16 @@ Explora por debajo · [[so|Sistema operativo]] · [[estado|Estado]]
 
 > [!tip]- Contraste después del intento
 > Dos lecturas del mismo valor seguidas de escrituras pueden perder una actualización en un modelo de pasos separados.
+
+## Condicional
+
+**¿Cómo hace un programa una cosa u otra según el caso?**
+
+Ficha · [[condicional|Condicional]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Condicional)
+
+Base para este ejemplo · [[expresion|Expresión]]
+
+Escribe una decisión con if, elif y else y prueba su frontera.
 
 ## Conjunto
 
@@ -2276,6 +2308,16 @@ Hacia arriba · [[algoritmo|Algoritmo]] · [[axioma|Axioma]] · [[cuantificador|
 > [!tip]- Contraste después del intento
 > Es una orden. «La puerta está abierta» admite una evaluación en un contexto.
 
+## Proyecto: un contador
+
+**¿Puedo describir el mismo contador en papel, en una tabla y en un programa?**
+
+Ficha · [[proyecto-contador|Proyecto: un contador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proyecto%3A%20un%20contador)
+
+Base para este ejemplo · [[asignacion|Asignación]] · [[bucle|Bucle]] · [[caso-de-prueba|Caso de prueba]] · [[sistema-binario|Sistema binario]]
+
+Con cuatro casillas, ¿qué muestra la pantalla tras 20 personas y por qué?
+
 ## Puerta lógica
 
 **¿Cómo realizar una operación booleana en un circuito?**
@@ -2504,6 +2546,16 @@ Base para este ejemplo · [[movimiento|Movimiento]] · [[modelo|Modelo]] · [[al
 > [!tip]- Contraste después del intento
 > Se obtienen 3 m frente a los 4 m exactos. Comparar pasos permite estimar el sesgo.
 
+## Sistema binario
+
+**¿Cómo se escriben cantidades con solo dos símbolos?**
+
+Ficha · [[sistema-binario|Sistema binario]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Sistema%20binario)
+
+Base para este ejemplo · [[bit|Bit]] · [[valor-posicional|Valor posicional]]
+
+Convierte 37 a binario y comprueba sumando posiciones.
+
 ## Sistema operativo
 
 **¿Cómo compartir recursos entre programas?**
@@ -2730,6 +2782,16 @@ Ficha · [[validacion-de-entradas|Validación de entradas]] · [Wikipedia](https
 Base para este ejemplo · [[contrato|Contrato]] · [[entrada-de-usuario|Entrada de usuario]]
 
 Explica Validación de entradas con un ejemplo propio y un caso límite.
+
+## Valor posicional
+
+**¿Por qué la misma cifra vale distinto según dónde esté?**
+
+Ficha · [[valor-posicional|Valor posicional]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Valor%20posicional)
+
+Base para este ejemplo · [[agrupacion-decimal|Agrupación decimal]] · [[numero|Número natural]]
+
+¿Cuánto vale el 6 en 60 512 y por qué?
 
 ## Varianza
 

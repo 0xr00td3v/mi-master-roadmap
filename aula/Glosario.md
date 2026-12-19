@@ -21,13 +21,14 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[archivo-objeto|Archivo objeto]]** (object file, archivos objeto) — 
 - **[[arena|Arena]]** (asignador de arena) — 
 - **[[array|Array]]** (arreglo, vector de C) — Un array es un bloque contiguo de memoria con elementos del mismo tipo.
+- **[[asignacion|Asignación]]** — En Python, el signo igual (`=`) asigna un valor a una variable.
 - **[[atencion|Atención]]** — Una función de atención relaciona una consulta con un conjunto de pares clave-valor: el resultado es una suma ponderada de los valores, y el peso de cada valor depende de cuánto encaja la consulta con su clave.
 - **[[automata-finito|Autómata finito]]** — 
 - **[[axioma|Axioma]]** (postulado, axiomas) — Un sistema toma ciertos enunciados como punto de partida.
 ## B
 - **[[base|Base vectorial]]** (base de un espacio vectorial) — Los vectores de una base generan el espacio y son linealmente independientes.
 - **[[bit|Bit]]** (binario, bits, información) — Un dígito binario distingue dos valores.
-- **[[bucle|Bucle]]** (loop) — Un bucle es una secuencia de instrucciones que se ejecuta repetidamente.
+- **[[bucle|Bucle]]** (loop) — Un bucle `while` se ejecuta mientras su condición siga siendo verdadera; en Python el cuerpo se agrupa por sangría.
 - **[[bufer|Búfer]]** (buffer) — 
 - **[[busqueda-binaria|Búsqueda binaria]]** (binary search) — 
 - **[[byte|Byte]]** (bytes, octeto) — En C un byte mide un char.
@@ -39,6 +40,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[cancelacion|Cancelación]]** — 
 - **[[carga|Carga eléctrica]]** (electricidad, corriente eléctrica) — La corriente media es carga neta que atraviesa una sección por unidad de tiempo.
 - **[[carrera-de-datos|Carrera de datos]]** (data race, carrera) — 
+- **[[caso-de-prueba|Caso de prueba]]** — La instrucción `assert expresión` lanza `AssertionError` si la expresión es falsa; con una segunda expresión, esta se usa como mensaje del error.
 - **[[causalidad|Causalidad]]** (causa, correlación, confusión causal) — Distingue comparar grupos ya formados de asignar una intervención.
 - **[[cero|Cero]]** (conjunto vacío, elemento neutro aditivo) — La colección vacía aporta cero elementos al reunirla con otra.
 - **[[circuito|Circuito eléctrico]]** — En una resistencia ideal la caída de tensión es proporcional a la corriente.
@@ -48,6 +50,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[complejidad|Complejidad asintótica]]** (notación O, big O, complejidad) — Se cuenta cuántas operaciones crecen con el tamaño de la entrada y se ignoran constantes y términos menores.
 - **[[comportamiento-indefinido|Comportamiento indefinido]]** (undefined behavior) — 
 - **[[paralelo|Concurrencia]]** (paralelismo) — Traza intercalados y recursos compartidos.
+- **[[condicional|Condicional]]** — En Python, la instrucción `if` ejecuta un bloque según una condición.
 - **[[conjunto|Conjunto]]** (conjuntos) — La pertenencia determina la igualdad de conjuntos.
 - **[[conservacion-de-energia|Conservación de energía]]** — 
 - **[[contador-de-programa|Contador de programa]]** (PC, program counter) — 
@@ -177,6 +180,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[propiedad|Propiedad]]** — Una propiedad asigna a cada objeto un valor o una condición.
 - **[[proporciones|Proporciones]]** — Una razón es el cociente de dos cantidades, y una proporción es la igualdad de dos razones, a : b = c : d.
 - **[[logica|Proposición]]** (lógica, proposiciones) — Una proposición es un enunciado declarativo que puede ser verdadero o falso.
+- **[[proyecto-contador|Proyecto: un contador]]** — Este proyecto reúne lo visto en las lecciones de asignación, bucle, caso de prueba, sistema binario y acarreo.
 - **[[puerta|Puerta lógica]]** (compuerta, lógica digital) — Asigna intervalos de tensión a estados y diseña redes de transistores que implementen la tabla.
 - **[[puntero|Puntero]]** (punteros, pointer) — Un puntero es un valor que guarda una dirección de memoria y así se refiere a otro valor.
 ## R
@@ -194,6 +198,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[seno|Seno]]** (trigonometría, función seno) — Mide desde el eje horizontal positivo en sentido antihorario.
 - **[[simbolo|Símbolo]]** (símbolos, symbol) — 
 - **[[simulacion|Simulación]]** — Para una velocidad v avanza desde x hasta x+v·Δt.
+- **[[sistema-binario|Sistema binario]]** — El sistema binario es un sistema de numeración en base 2, con las cifras 0 y 1.
 - **[[so|Sistema operativo]]** (linux, sistemas operativos) — El núcleo arbitra operaciones protegidas y aplica políticas de planificación y acceso a recursos.
 - **[[socket|Socket]]** (sockets) — Un socket representa un extremo de comunicación.
 - **[[softmax|Softmax]]** — La función softmax toma un vector de números reales y devuelve otro vector de componentes positivas que suman uno, dividiendo la exponencial de cada componente entre la suma de todas las exponenciales.
@@ -213,6 +218,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[trazabilidad|Trazabilidad]]** — 
 ## V
 - **[[validacion-de-entradas|Validación de entradas]]** — 
+- **[[valor-posicional|Valor posicional]]** — En la notación posicional, lo que vale cada cifra depende de su posición, y cada posición representa una potencia de la base.
 - **[[varianza|Varianza]]** (desviación típica, dispersión) — Para una población finita equiponderada calcula la media de los cuadrados de las distancias a la media.
 - **[[vector|Vector]]** (vectores, álgebra lineal) — En el plano suma pares por componentes y escala ambas con el mismo número.
 ## W

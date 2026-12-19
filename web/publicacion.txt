@@ -1763,6 +1763,7 @@ conceptos/protocolo-de-replica.md
 conceptos/prototipo.md
 conceptos/proyeccion-ortogonal.md
 conceptos/proyeccion.md
+conceptos/proyecto-contador.md
 conceptos/prueba-contrabalanceada.md
 conceptos/prueba-de-carga.md
 conceptos/prueba-de-extremo-a-extremo.md

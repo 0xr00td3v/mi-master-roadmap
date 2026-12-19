@@ -99,20 +99,33 @@ class Inventario(unittest.TestCase):
 
     def test_lecciones_completas_y_citadas(self):
         lessons = [k for k, (f, _) in self.cards.items() if f.get("desarrollo") == "leccion"]
-        self.assertGreaterEqual(len(lessons), 8)
+        self.assertGreaterEqual(len(lessons), 15)
         for k in lessons:
             body = self.cards[k][1]
             for s in SECTIONS:
                 self.assertIn("\n" + s, body, f"{k} sin {s}")
             sources = body.split("\n## Fuentes")[1].split("\n## Mis notas")[0]
             listed = {int(n) for n in re.findall(r"^(\d+)\. \[", sources, re.M)}
-            cited = {int(n) for n in re.findall(r"\[(\d+)\]", body.split("\n## Fuentes")[0])}
+            prose = re.sub(r"`[^`\n]*`", "", re.sub(r"```.*?```", "", body.split("\n## Fuentes")[0], flags=re.S))
+            cited = {int(n) for n in re.findall(r"\[(\d+)\]", prose)}
             self.assertTrue(cited, k)
             self.assertTrue(cited <= listed, f"{k}: cita {cited - listed} sin fuente")
             self.assertIn("[!success]-", body, f"{k} sin solución separada")
             self.assertIn("Error frecuente", body, k)
             # Lectura en frío: el resumen técnico va después de la explicación, no antes.
             self.assertGreater(body.index("[!abstract]"), body.index("## Entender"), k)
+
+    def test_bloques_de_python_compilan(self):
+        import ast
+        for k, (f, body) in self.cards.items():
+            if f.get("desarrollo") != "leccion":
+                continue
+            for meta, code in re.findall(r"```python (ejercicio|ejecutable)\n(.*?)```", body, re.S):
+                for part in code.split("# --- pruebas"):
+                    ast.parse(part, filename=k)  # un error de sintaxis aquí sería del material, no del estudiante
+                if meta == "ejercicio":
+                    self.assertIn("# --- pruebas", code, k)
+                    self.assertIn("assert", code.split("# --- pruebas")[1], k)
 
     def test_siete_mas_uno_en_c(self):
         if not shutil.which("cc"):

@@ -144,6 +144,17 @@ def main():
             cards[key].write_text(ficha.dump(fields, body), encoding="utf8")
             updated += 1
     (ROOT/"Roadmap.md").write_text(text, encoding="utf8")
+    # Toda ficha de conceptos/ debe estar aprobada en el manifiesto de publicación, y solo las que existen.
+    manifest = ROOT/"web/publicacion.txt"
+    lines = manifest.read_text(encoding="utf8").splitlines()
+    keep = [l for l in lines if not l.startswith("conceptos/") or (ROOT/l).exists()]
+    have = set(keep)
+    new = sorted(f"conceptos/{p.name}" for p in folder.glob("*.md") if f"conceptos/{p.name}" not in have)
+    if new or len(keep) != len(lines):
+        block = sorted([l for l in keep if l.startswith("conceptos/")] + new)
+        first = next(i for i, l in enumerate(keep) if l.startswith("conceptos/"))
+        rest = [l for l in keep if not l.startswith("conceptos/")]
+        manifest.write_text("\n".join(rest[:first] + block + rest[first:]) + "\n", encoding="utf8")
     print(f"Atlas 3 · {created} fichas pendientes nuevas · {removed} fusionadas · {updated} fichas actualizadas · Roadmap.md con "
           f"{len(data['modulos'])} módulos")
 

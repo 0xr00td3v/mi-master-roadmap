@@ -111,6 +111,17 @@ export function reader(data) {
         case 'code':
           if (n.lang === 'mermaid' || n.lang === 'mindmap')
             return '<div class="diagram"><pre>' + esc(n.value) + '</pre></div>'
+          if (n.lang === 'python' && /\b(ejercicio|ejecutable)\b/.test(n.meta || '')) {
+            const [codigo, pruebas = ''] = n.value.split(/^# --- pruebas\s*$/m)
+            const tipo = /ejercicio/.test(n.meta) ? 'ejercicio' : 'ejecutable'
+            return (
+              '<div class="py ' + tipo + '" data-pruebas="' + esc(pruebas.trim()) + '">' +
+              '<textarea spellcheck="false" aria-label="Código Python" rows="' + Math.min(18, codigo.trim().split('\n').length + 2) + '">' +
+              esc(codigo.trim()) + '</textarea><div class="py-barra"><button type="button" class="boton primario py-run">' +
+              (tipo === 'ejercicio' ? 'Comprobar' : 'Ejecutar') + '</button><button type="button" class="boton py-reset">Restablecer</button>' +
+              '<span class="py-estado contador"></span></div><pre class="py-salida" aria-live="polite" hidden></pre></div>'
+            )
+          }
           return '<pre><code>' + esc(n.value) + '</code></pre>'
         case 'math':
         case 'inlineMath':

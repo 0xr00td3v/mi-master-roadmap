@@ -144,6 +144,7 @@ Salida: Especifica una funci√≥n que valide un nombre de usuario y prueba el vac√
 - [[caso-de-prueba]]
 - [[oraculo-de-prueba]]
 - [[descomposicion-funcional]]
+- [[proyecto-contador]]
 
 ### Internet para principiantes
 

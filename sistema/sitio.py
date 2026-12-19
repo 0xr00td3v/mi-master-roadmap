@@ -6,7 +6,7 @@ import re
 import shutil
 import subprocess
 import tempfile
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer as HTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -182,27 +182,49 @@ def serve(port):
     """Solo lectura: presenta el roadmap y las fichas. Escribes en Obsidian; la página se rehace sola."""
     if not 0 < port <= 65535:
         raise SystemExit("Elige un puerto entre 1 y 65535.")
-    previous = stamp()
+    previous = None  # la primera visita siempre reconstruye: local.html puede ser de otra versión
+    import threading
+    lock = threading.Lock()  # el servidor atiende en paralelo (Python carga varios archivos a la vez)
 
     class Atlas(BaseHTTPRequestHandler):
         def do_GET(self):
             nonlocal previous
-            if urlsplit(self.path).path not in ("/", "/index.html"):
-                return self.send_error(404)
+            path = urlsplit(self.path).path
             if self.headers.get("Host") not in (f"127.0.0.1:{port}", f"localhost:{port}"):
                 return self.send_error(403)
+            if path.startswith("/pyodide/"):
+                return self.python(path.removeprefix("/pyodide/"))
+            if path not in ("/", "/index.html"):
+                return self.send_error(404)
             try:
-                current = stamp()
-                if current != previous or not (OUT/"local.html").exists():
-                    build(local=True)
-                    previous = stamp()
-                content = (OUT/"local.html").read_bytes()
+                with lock:
+                    current = stamp()
+                    if current != previous or not (OUT/"local.html").exists():
+                        build(local=True)
+                        previous = stamp()
+                    content = (OUT/"local.html").read_bytes()
             except (OSError, ValueError, subprocess.CalledProcessError, SystemExit) as exc:
                 print(exc, flush=True)
                 return self.send_error(503, "Revisa la terminal y recarga la pagina.")
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(content)))
+            self.end_headers()
+            self.wfile.write(content)
+
+        def python(self, name):
+            """Python en el navegador sin conexión: los archivos de Pyodide instalados con npm."""
+            types = {".js": "text/javascript", ".mjs": "text/javascript", ".wasm": "application/wasm",
+                     ".zip": "application/zip", ".json": "application/json"}
+            folder = WEB/"node_modules/pyodide"
+            target = folder/name
+            if "/" in name or target.suffix not in types or not target.is_file():
+                return self.send_error(404)
+            content = target.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", types[target.suffix])
+            self.send_header("Cache-Control", "max-age=86400")
             self.send_header("Content-Length", str(len(content)))
             self.end_headers()
             self.wfile.write(content)

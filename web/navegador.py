@@ -1,7 +1,7 @@
 """Prueba opcional del HTML generado con Playwright y Chromium."""
 import argparse
 from contextlib import contextmanager
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import threading
 from shutil import which
@@ -14,6 +14,16 @@ def endpoint():
     # Misma subruta que un sitio de proyecto en GitHub Pages.
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
+            if self.path.startswith("/pyodide/"):  # como estudio.py web: Python sin conexión
+                f = Path(__file__).parent/"node_modules/pyodide"/self.path.removeprefix("/pyodide/")
+                if not f.is_file():
+                    return self.send_error(404)
+                self.send_response(200)
+                self.send_header("Content-Type", {".wasm": "application/wasm", ".zip": "application/zip",
+                                                  ".json": "application/json"}.get(f.suffix, "text/javascript"))
+                self.end_headers()
+                self.wfile.write(f.read_bytes())
+                return
             if self.path != "/mi-master-roadmap/":
                 self.send_error(404)
                 return
@@ -24,7 +34,7 @@ def endpoint():
 
         def log_message(self, *args):
             pass
-    with HTTPServer(("127.0.0.1", 0), Handler) as server:
+    with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as server:
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
@@ -32,6 +42,17 @@ def endpoint():
         finally:
             server.shutdown()
             thread.join()
+
+
+def esperar(caja, texto, segundos=120):
+    """Sin evaluar JavaScript: la política de seguridad de la página no permite eval."""
+    import time
+    fin = time.time() + segundos
+    while time.time() < fin:
+        if texto in caja.locator(".py-estado").inner_text():
+            return
+        time.sleep(0.3)
+    raise AssertionError(f"no llegó «{texto}»: {caja.locator('.py-estado').inner_text()}")
 
 
 def test_width(browser, width, base, captures):
@@ -141,6 +162,22 @@ def test_width(browser, width, base, captures):
     visit("resolucion-de-imagen")
     expect(page.locator("main h1 .etiqueta")).to_have_text("Pendiente")
     expect(page.locator("main .callout-todo")).to_contain_text("todavía no tiene explicación propia")
+
+    # Python en el navegador: las pruebas dicen qué falla, y una solución correcta las pasa todas.
+    if not movil:
+        visit("funcion-con-parametros")
+        caja = page.locator(".py.ejercicio").first
+        caja.locator(".py-run").click()
+        esperar(caja, "pruebas")
+        expect(caja.locator(".py-estado")).to_have_text("1 de 4 pruebas pasan")
+        expect(caja.locator(".py-salida")).to_contain_text("sobran 3")
+        caja.locator("textarea").fill("def sobran(grupo, disponibles):\n    return max(disponibles - grupo, 0)")
+        caja.locator(".py-run").click()
+        esperar(caja, "4 de 4")
+        caja.locator("textarea").fill("while True:\n    pass")
+        caja.locator(".py-run").click()
+        esperar(caja, "Detenido", 20)
+        check("python")
 
     # Rutas originales y catálogo.
     for route, title in (("logica", "Proposición"), ("algebra", "Ecuación"), ("numero", "Número natural")):

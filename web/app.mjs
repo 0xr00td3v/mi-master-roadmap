@@ -3,6 +3,7 @@
 // tus respuestas a las actividades y al diagnóstico (nunca cuentan como dominio).
 import { grafo, colorDe } from './grafo.mjs'
 import { esc, norm, url } from './lectura.mjs'
+import { ejecutar, listo } from './python.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
 const C = D.conceptos
@@ -175,6 +176,7 @@ function portada() {
       <a class="puerta" href="#/-/aprender"><strong>Quiero aprender algo concreto</strong>
         <span>«¿Cómo guarda una foto mi celular?» o «quiero entender un Transformer».</span></a>
     </div>
+    <p><a class="boton primario" href="#/-/hoy">Qué estudio hoy</a></p>
     <h2>Todo el atlas</h2>
     <p><a href="#/-/roadmap">Roadmap por niveles</a> · <a href="#/-/areas">9 áreas y 60 ramas</a> · <a href="#/-/rutas">${K.rutas.length} rutas</a> · <a href="#/-/grafo">Grafo</a> · <a href="#/-/indice">Índice A–Z</a></p>
     <dl class="ficha">
@@ -184,6 +186,51 @@ function portada() {
       <dt>pendientes</dt><dd>${cuenta((c) => c.dev === 'pendiente')} con lugar y bases, sin lección todavía</dd>
       <dt>cuaderno</dt><dd>Obsidian · aquí solo se lee</dd>
     </dl>`
+}
+
+/* ---------- Hoy: un paso por rama activa y los repasos que tocan ---------- */
+const comando = (txt) => `<span class="cmd"><code>${esc(txt)}</code> <button type="button" class="boton copiar" data-txt="${esc(txt)}">Copiar</button></span>`
+document.addEventListener('click', async (ev) => {
+  const b = ev.target.closest('.copiar')
+  if (!b) return
+  try {
+    await navigator.clipboard.writeText(b.dataset.txt)
+    b.textContent = 'Copiado'
+  } catch {
+    const r = document.createRange()
+    r.selectNodeContents(b.previousElementSibling)
+    getSelection().removeAllRanges()
+    getSelection().addRange(r)
+    b.textContent = 'Selecciónalo y copia'
+  }
+  setTimeout(() => (b.textContent = 'Copiar'), 1800)
+})
+function hoy() {
+  cuerpo.classList.add('sin-margen')
+  const ramas = D.roadmap.niveles.flatMap((n) => n.ramas)
+  const activas = (D.roadmap.activas || []).length ? ramas.filter((r) => D.roadmap.activas.includes(r.rama)) : ramas.slice(0, 3)
+  const vencidos = Object.entries(P).filter(([, v]) => v.vencido).map(([k]) => k).filter((k) => C[k]).slice(0, 3)
+  const sigAct = K.entrada.find((t) => memoria.act[t.paso] !== 'resuelta')
+  const local = !!D.vault
+  articulo.innerHTML = `<h1>Hoy</h1>
+    <p>Una sesión: primero los repasos que tocan, sin apuntes; después un paso en cada rama activa. Escribe en papel o en Obsidian, y registra la prueba solo cuando la resuelvas sin mirar.</p>
+    ${sigAct ? `<section class="hoy-bloque"><h2>Desde cero</h2><p>Te quedan actividades de entrada. Siguiente: <a href="#/-/empezar/${sigAct.paso}">${esc(sigAct.pregunta)}</a></p></section>` : ''}
+    <section class="hoy-bloque"><h2>Repasos</h2>${local
+      ? vencidos.length
+        ? `<ul>${vencidos.map((k) => `<li>${enlace(k)}: responde sin mirar «${esc(C[k].prueba)}». Si aciertas: ${comando(`python3 estudio.py listo ${k} "repaso sin apuntes"`)}</li>`).join('')}</ul>`
+        : '<p>No toca ningún repaso hoy.</p>'
+      : '<p class="contador">Tus repasos se ven aquí cuando abres Atlas con <code>python3 estudio.py web</code>, que lee tu progreso. Este archivo suelto no lo conoce.</p>'}</section>
+    <section class="hoy-bloque"><h2>Un paso por rama activa</h2>
+      ${activas.map((r) => {
+        const sig = r.metas.find((k) => !hecho(k) && C[k] && C[k].dev !== 'pendiente')
+        const pend = r.metas.filter((k) => !hecho(k) && C[k]?.dev === 'pendiente').length
+        return `<div class="hoy-rama"><h3><a href="#/-/m/${esc(r.modulo)}">${esc(r.rama)}</a></h3>${sig
+          ? `<p>${marca(sig)} ${enlace(sig)} ${etiqueta(sig)}</p>${C[sig].prob ? `<p>${esc(C[sig].prob)}</p>` : ''}<p class="contador">Prueba: ${esc(C[sig].prueba || '')}</p>
+             <p>Cuando la resuelvas sin mirar: ${comando(`python3 estudio.py listo ${sig} "dónde está tu evidencia"`)}</p>`
+          : '<p>Ya trabajaste todas las fichas escritas de esta rama.</p>'}
+          ${pend ? `<p class="contador">${pend} conceptos de esta rama son pendientes: tareas de investigación para escribir en Obsidian.</p>` : ''}</div>`
+      }).join('')}
+      <p class="contador">Las ramas activas se eligen en la propiedad <code>activas</code> de Roadmap.md. Mantén dos o tres.</p></section>`
 }
 
 /* ---------- Empezar desde cero: las doce actividades ---------- */
@@ -306,7 +353,10 @@ function despues() {
   articulo.innerHTML = `<h1>Después de las doce</h1>
     <p>Ya comparaste, contaste, escribiste pasos, decidiste, repetiste, recordaste, codificaste en binario y probaste un programa. Elige la siguiente pregunta: cada una retoma algo que acabas de hacer.</p>
     <div class="puertas ancho">${opciones.map(([q, d, k]) => `<a class="puerta" href="${url(k)}"><strong>${esc(q)}</strong><span>${esc(d)}</span><small>${etiqueta(k)} ${esc(C[k]?.t || '')}</small></a>`).join('')}</div>
-    <p>El destino del ciclo básico es un proyecto: un contador que expresas en papel, en una tabla y en un programa. Mira el <a href="#/-/roadmap">roadmap</a> o la ruta «Inicio por la práctica» en <a href="#/-/rutas">rutas</a>.</p>`
+    <h2>Lecciones para el camino</h2>
+    <p>${['valor-posicional', 'sistema-binario', 'asignacion', 'condicional', 'bucle', 'caso-de-prueba'].map((k) => `${marca(k)} ${enlace(k)}`).join(' · ')}</p>
+    <h2>La meta del ciclo básico</h2>
+    <p>${enlace('proyecto-contador', 'Proyecto: un contador')}, el mismo comportamiento en papel, en una tabla y en un programa con pruebas. Cuando lo defiendas, habrás cerrado el ciclo básico. Para lo demás: <a href="#/-/hoy">Hoy</a>, el <a href="#/-/roadmap">roadmap</a> o las <a href="#/-/rutas">rutas</a>.</p>`
 }
 
 /* ---------- Ya sé algo: diagnóstico ---------- */
@@ -618,6 +668,49 @@ function limpiar(raiz) {
   if (viejo) raiz.querySelector('h2#investigar')?.before(viejo)
 }
 
+/* ---------- Python ejecutable y ejercicios con pruebas ---------- */
+document.addEventListener('click', async (ev) => {
+  const b = ev.target.closest('.py-run, .py-reset')
+  if (!b) return
+  const caja = b.closest('.py')
+  const area = caja.querySelector('textarea')
+  const sal = caja.querySelector('.py-salida')
+  const est = caja.querySelector('.py-estado')
+  if (b.classList.contains('py-reset')) {
+    area.value = area.defaultValue
+    sal.hidden = true
+    est.textContent = ''
+    return
+  }
+  b.disabled = true
+  est.textContent = listo() ? 'Ejecutando…' : 'Cargando Python (la primera vez tarda unos segundos)…'
+  const r = await ejecutar(area.value, caja.dataset.pruebas || '')
+  b.disabled = false
+  sal.hidden = false
+  caja.classList.remove('py-ok', 'py-mal')
+  const salida = (r.salida || '').trimEnd()
+  if (r.estado === 'ok') {
+    if (r.total) caja.classList.add('py-ok')
+    est.textContent = r.total ? `✓ ${r.pasan} de ${r.total} pruebas pasan` : 'Hecho'
+    sal.textContent = salida || (r.total ? 'Todas las pruebas pasan.' : '(sin salida: usa print para mostrar algo)')
+  } else if (r.estado === 'falla') {
+    caja.classList.add('py-mal')
+    est.textContent = `${r.pasan} de ${r.total} pruebas pasan`
+    sal.textContent = (salida ? salida + '\n\n' : '') + 'Falla: ' + r.error + '\nPrueba: ' + r.prueba
+  } else if (r.estado === 'error') {
+    caja.classList.add('py-mal')
+    est.textContent = 'Error al ejecutar'
+    sal.textContent = (salida ? salida + '\n\n' : '') + r.error
+  } else if (r.estado === 'tiempo') {
+    caja.classList.add('py-mal')
+    est.textContent = 'Detenido'
+    sal.textContent = 'Tardó demasiado y lo detuve. ¿Hay un bucle que nunca termina?'
+  } else {
+    est.textContent = 'Sin Python'
+    sal.textContent = 'No pude cargar Python. Abre Atlas con «python3 estudio.py web» (funciona sin conexión) o conéctate a internet.'
+  }
+})
+
 /* ---------- Grafos ---------- */
 const colorNivel = (k) => {
   const nivel = M[moduloDe[k]]?.nivel
@@ -708,13 +801,14 @@ function mostrar() {
   actual = null
   margen.innerHTML = ''
   const r = ruta()
-  const nav = { empezar: 'inicio', despues: 'inicio', diagnostico: 'inicio', aprender: 'inicio', meta: 'inicio', roadmap: 'roadmap', m: 'roadmap', antes: 'roadmap', areas: 'areas', rutas: 'areas', grafo: 'grafo', indice: 'indice' }
+  const nav = { hoy: 'hoy', empezar: 'inicio', despues: 'inicio', diagnostico: 'inicio', aprender: 'inicio', meta: 'inicio', roadmap: 'roadmap', m: 'roadmap', antes: 'roadmap', areas: 'areas', rutas: 'areas', grafo: 'grafo', indice: 'indice' }
   const activo = r.vista ? nav[r.vista] : r.id ? 'roadmap' : 'inicio'
   for (const a of document.querySelectorAll('[data-nav]')) a.classList.toggle('activo', a.dataset.nav === activo)
   const vistas = {
     empezar: () => (r.arg ? actividad(r.arg) : actividades()),
     despues,
     diagnostico,
+    hoy,
     aprender: () => aprender(r.arg),
     meta: () => meta(r.arg, r.extra),
     antes: () => antes(r.arg),

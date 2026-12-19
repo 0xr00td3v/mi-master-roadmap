@@ -33,6 +33,19 @@
       ],
       "motivo": "Continuación «¿Cómo sé que mi regla siempre funciona?» (01_CLAUDE §2): separar faltan / alcanzan y cubrir todos los enteros no negativos.",
       "fecha": "2026-12-19"
+    },
+    {
+      "id": "proyecto-contador",
+      "titulo": "Proyecto: un contador",
+      "modulo": "1J",
+      "bases_directas": [
+        "asignacion",
+        "bucle",
+        "caso-de-prueba",
+        "sistema-binario"
+      ],
+      "motivo": "Proyecto de salida del ciclo básico (01_CLAUDE §4): el mismo contador en papel, en tabla y en programa.",
+      "fecha": "2026-12-19"
     }
   ],
   "bases_añadidas": {
