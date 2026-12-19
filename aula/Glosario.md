@@ -31,7 +31,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[bucle|Bucle]]** (loop) — Un bucle `while` se ejecuta mientras su condición siga siendo verdadera; en Python el cuerpo se agrupa por sangría.
 - **[[bufer|Búfer]]** (buffer) — 
 - **[[busqueda-binaria|Búsqueda binaria]]** (binary search) — 
-- **[[byte|Byte]]** (bytes, octeto) — En C un byte mide un char.
+- **[[byte|Byte]]** (bytes, octeto) — La guía de texto de Python usa bytes de ocho bits.
 ## C
 - **[[c|C]]** (lenguaje C, programación en C, programación) — Dennis Ritchie creó C en los Bell Labs entre 1969 y 1973, a partir del lenguaje B.
 - **[[cache|Caché]]** (cache memory) — Retén copias por bloques y comprueba si el solicitado está presente.
@@ -45,6 +45,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[cero|Cero]]** (conjunto vacío, elemento neutro aditivo) — La colección vacía aporta cero elementos al reunirla con otra.
 - **[[circuito|Circuito eléctrico]]** — En una resistencia ideal la caída de tensión es proporcional a la corriente.
 - **[[cobertura|Cobertura]]** — 
+- **[[codificacion-de-texto|Codificación de texto]]** — Un código de longitud fija reserva un grupo distinto para cada mensaje.
 - **[[commit|Commit]]** (revisión Git) — 
 - **[[compilador|Compilador]]** (compiladores, compilación) — Un compilador traduce código fuente de un lenguaje de alto nivel a uno de más bajo nivel, como ensamblador o código máquina.
 - **[[complejidad|Complejidad asintótica]]** (notación O, big O, complejidad) — Se cuenta cuántas operaciones crecen con el tamaño de la entrada y se ignoran constantes y términos menores.
@@ -59,6 +60,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[contraejemplo|Contraejemplo]]** (refutación) — Un contraejemplo es un caso concreto que muestra que una afirmación universal («para todo…») es falsa.
 - **[[contrato|Contrato]]** — Fija precondiciones y obligaciones observables.
 - **[[experimento|Control experimental]]** (experimento, método científico) — Compara condiciones controladas y anticipa fuentes de confusión y error.
+- **[[conversion-entre-bases|Conversión entre bases]]** — En una escritura binaria cada lugar vale el doble del que tiene a su derecha y el de la derecha del todo vale uno.
 - **[[coordenadas-homogeneas|Coordenadas homogéneas]]** — 
 - **[[cortocircuito|Cortocircuito]]** (short circuit) — 
 - **[[coste|Coste de oportunidad]]** (economía) — Identifica la mejor alternativa viable descartada y su beneficio perdido.
@@ -77,6 +79,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[diseno|Diseño de ingeniería]]** (ingeniería, arquitectura de software) — Compara opciones bajo una misma carga y documenta qué sacrificas y qué conservarías al sustituir una parte.
 - **[[distancia|Distancia]]** (métrica) — En la recta real usa el valor absoluto de la diferencia.
 - **[[division|División]]** (cociente, división euclídea) — En 20 ÷ 5 = 4, el 20 es el dividendo, el 5 el divisor y el 4 el cociente.
+- **[[dos-estados-distinguibles|Dos estados distinguibles]]** — Cuando todos los mensajes se escriben con el mismo número de marcas, cada uno necesita una combinación propia para poder reconocerlo.
 ## E
 - **[[algebra|Ecuación]]** (álgebra, ecuaciones) — Una ecuación es una igualdad entre dos expresiones, sus miembros, que contiene valores conocidos e incógnitas.
 - **[[elf|ELF]]** (Executable and Linkable Format) — 
@@ -183,6 +186,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[proyecto-contador|Proyecto: un contador]]** — Este proyecto reúne lo visto en las lecciones de asignación, bucle, caso de prueba, sistema binario y acarreo.
 - **[[puerta|Puerta lógica]]** (compuerta, lógica digital) — Asigna intervalos de tensión a estados y diseña redes de transistores que implementen la tabla.
 - **[[puntero|Puntero]]** (punteros, pointer) — Un puntero es un valor que guarda una dirección de memoria y así se refiere a otro valor.
+- **[[punto-de-codigo|Punto de código]]** — Unicode distingue el signo de su dibujo y le asigna una posición numérica cuando lo codifica.
 ## R
 - **[[raiz|Raíz cuadrada]]** (raíz, raíces, radical) — La raíz cuadrada de un número es un valor que, multiplicado por sí mismo, da ese número; equivale a elevar a 1/2.
 - **[[recuerdo|Recuperación activa]]** (aprendizaje, memoria humana) — Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento.

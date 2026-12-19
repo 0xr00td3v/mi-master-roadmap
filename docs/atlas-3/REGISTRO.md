@@ -14,21 +14,28 @@ Registro persistente del encargo [01_CLAUDE.md](01_CLAUDE.md). Si se corta el tr
 | 6 · Vista Hoy e inicio simplificado | hecho | `navegador.py`; `Inicio.md` con una sola entrada; Obsidian oculta el temario anterior |
 | 7 · Lecciones del camino principal y proyecto de salida | 9 nuevas | `test_atlas3`: secciones, citas, bloques de Python que compilan |
 
-Último identificador revisado: `algoritmo`.
+Último identificador trabajado: `byte` (1G, borrador).
 
 ## Qué hay, con honestidad
 
 | Tipo | Cantidad | Qué significa |
 | --- | --- | --- |
 | Actividades listas | 12 | Entrada desde cero, con pista, ayuda por error, segundo intento, caso nuevo y solución separada |
-| Lecciones | 17 | Entender, hacer, profundizar, errores, ejercicios con solución (varios ejecutables en la web), evaluación y fuentes consultadas |
-| Fichas de referencia | 184 | Las fichas anteriores: problema, prueba, a veces resumen citado; 13 son borradores |
-| Pendientes | 1 032 | Título, módulo, bases propuestas y fuentes del módulo. **No** son lecciones y la web lo dice |
+| Lecciones | 22 | Entender, hacer, profundizar, errores, ejercicios con solución (varios ejecutables en la web), evaluación y fuentes consultadas |
+| Fichas de referencia | 183 | Las fichas anteriores: problema, prueba, a veces resumen citado; 13 son borradores |
+| Pendientes | 1 028 | Título, módulo, bases propuestas y fuentes del módulo. **No** son lecciones y la web lo dice |
 | Módulos / áreas / ramas / rutas | 89 / 9 / 60 / 27 | Navegables; sus preguntas, retos y fuentes vienen del paquete |
 | Ítems de diagnóstico | 9 | Dos casos distintos cada uno; un fallo remite a un concepto concreto |
 | Metas («quiero aprender…») | 6 | Transformer (4 modos), foto, CPU, web, buscador, primer programa |
 
 Lecciones: `funcion-con-parametros`, `acarreo`, `demostracion-por-casos` (las tres continuaciones de las doce actividades) y `promedio-ponderado`, `producto-escalar`, `softmax`, `atencion`, `pixel` (metas Transformer y foto). Segunda sesión: `valor-posicional`, `sistema-binario`, `asignacion`, `condicional`, `bucle`, `caso-de-prueba` el `proyecto-contador` (salida del ciclo básico, nuevo en `ampliaciones.json`), `bit` y `algoritmo`. Todas están marcadas `estado_redaccion: borrador`, `autor_esqueleto: ia`: las escribió la IA y nadie las ha revisado todavía.
+
+## 2026-12-19 · Bloque 01 · Representación de la información
+
+- En orden de Roadmap, `dos-estados-distinguibles`, `conversion-entre-bases`, `codificacion-de-texto`, `punto-de-codigo` y `byte`. Cuatro pendientes y una ficha pasan a lección. Conservados los apartados personales y el texto anterior. Las cinco quedan en borrador.
+- Leí Steve Ward, *Information* §§3.2, 3.2.1 y 3.2.1.1, la guía Unicode de Python (Definitions, Encodings, Comparing Strings), las funciones ord y chr, Unicode 16 §2.4 y N1570 §§3.6, 5.2.4.2.1 y 6.5.3.4. Los enlaces están en cada lección. Las tablas del patio y el museo son ejemplos propios.
+- Calculé los ejemplos en Python, ejecuté el ejemplo de ord y chr y las cinco soluciones contra sus 36 comprobaciones. Talleres e índices regenerados, 58 pruebas OK, errores=0, avisos=0 y web 7/7.
+- En 12, `numero` requiere `conjunto` (14), que aún es ficha. En 18, `complemento-a-dos` requiere `entero` (12) y `puerta` requiere `logica` (11). Se respetan los módulos reservados.
 
 ## Decisiones (reversibles)
 
@@ -83,7 +90,7 @@ No se reprodujo ningún entrenamiento ni resultado experimental.
 
 ## Pendiente
 
-1. Revisar a mano las 17 lecciones. Si están bien, pasarlas de `borrador` a `revisado`.
+1. Revisar a mano las 22 lecciones. Si están bien, pasarlas de `borrador` a `revisado`.
 2. Escribir lecciones para el resto del ciclo básico, en orden de bases. Las ideas de las actividades (correspondencia uno a uno, pseudocódigo, expresión, depuración…) ya se enseñan en la propia actividad; lo siguiente es `estado`, `variable` en C y los módulos activos (Números y álgebra, Pensar con precisión, Programación en C).
 3. Las 28 unidades CS2023 marcadas «Parcial». Para cada una hay que fijar la competencia que falta, una fuente, el módulo receptor, una actividad y un criterio de aceptación. No se ha empezado.
 4. Revisar las 86 `bases_propuestas` con la pregunta: «¿qué paso concreto no podría hacer el estudiante sin esta base?».
@@ -95,5 +102,7 @@ No se reprodujo ningún entrenamiento ni resultado experimental.
 Claude y Codex escriben lecciones siguiendo [ESCRIBIR_LECCIONES.md](ESCRIBIR_LECCIONES.md). Claude se encarga de los módulos 12, 1G y 18, y Codex de 11, 14 y 1A, cada uno en su propia rama.
 
 ## Siguiente acción
+
+Para 1G, continuar en `utf-8`, que ya tiene las lecciones de `punto-de-codigo` y `byte`. En paralelo, conservar el plan anterior para los demás módulos.
 
 Escribir la lección `estado` y después las primeras fichas de los módulos activos (Pensar con precisión: `objeto`, `identidad`, `propiedad`). Al terminar cada una, actualizar este registro.
