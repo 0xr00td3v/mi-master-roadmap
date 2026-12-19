@@ -91,7 +91,18 @@ La segunda línea falla con `TypeError: unsupported operand type(s) for +: 'None
 
 ### Ejercicio guiado
 
-Escribe `sobran(grupo, disponibles)`, que devuelva cuántas sillas quedan libres. Pruébala con (30, 27), (25, 28) y (10, 10).
+Escribe `sobran(grupo, disponibles)`, que devuelva cuántas sillas quedan libres. Pruébala con (30, 27), (25, 28) y (10, 10). En la web, escribe dentro del recuadro y pulsa «Comprobar»: unas pruebas automáticas te dicen qué caso falla.
+
+```python ejercicio
+def sobran(grupo, disponibles):
+    # Escribe aquí tu regla
+    return 0
+# --- pruebas
+assert sobran(30, 27) == 0, "30 estudiantes y 27 sillas: no sobra ninguna"
+assert sobran(25, 28) == 3, "25 estudiantes y 28 sillas: sobran 3"
+assert sobran(10, 10) == 0, "frontera: ni faltan ni sobran"
+assert sobran(0, 5) == 5, "aula vacía: sobran todas"
+```
 
 > [!tip]- Pista
 > Es la misma comparación, pero al revés. ¿Cuándo sobran sillas?
@@ -108,6 +119,22 @@ Escribe `sobran(grupo, disponibles)`, que devuelva cuántas sillas quedan libres
 ### Ahora tú
 
 Escribe `reparto(grupo, disponibles)` que **use** `faltan` y `sobran` y devuelva un texto: `"faltan 3"`, `"sobran 3"` o `"justo"`. No repitas las restas: llama a las otras dos funciones.
+
+```python ejercicio
+def faltan(grupo, disponibles):
+    return max(grupo - disponibles, 0)
+
+def sobran(grupo, disponibles):
+    return max(disponibles - grupo, 0)
+
+def reparto(grupo, disponibles):
+    # Usa faltan y sobran
+    return "justo"
+# --- pruebas
+assert reparto(30, 27) == "faltan 3", "30 y 27 debe dar 'faltan 3'"
+assert reparto(25, 28) == "sobran 3", "25 y 28 debe dar 'sobran 3'"
+assert reparto(10, 10) == "justo", "10 y 10 debe dar 'justo'"
+```
 
 > [!success]- Una solución
 > ```python

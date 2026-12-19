@@ -259,3 +259,20 @@ thead td { font: 700 12px var(--mono); color: var(--faint); }
 #meta-q { font: 16px var(--sans); width: min(520px, 100%); padding: 7px 10px; border: 1px solid var(--rule); background: var(--bg); color: var(--fg); }
 #articulo:focus { outline: none; }
 [tabindex="-1"]:focus { outline: none; }
+
+/* Python ejecutable */
+.py { border: 1px solid var(--rule); margin: 12px 0; background: var(--soft); }
+.py textarea { display: block; width: 100%; font: 13.5px/1.5 var(--mono); padding: 10px 12px; border: 0; border-bottom: 1px solid var(--rule); background: var(--bg); color: var(--fg); resize: vertical; tab-size: 4; }
+.py-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 6px 10px; }
+.py-salida { margin: 0; border: 0 !important; border-top: 1px solid var(--rule) !important; white-space: pre-wrap; }
+.py.py-ok { border-color: var(--ok); }
+.py.py-ok .py-estado { color: var(--ok); }
+.py.py-mal .py-estado { color: var(--warn); }
+.ejercicio::before { content: "Ejercicio con pruebas automáticas"; display: block; font: 700 11px var(--mono); text-transform: uppercase; color: var(--faint); padding: 6px 12px 0; }
+
+.hoy-bloque { border-top: 1px solid var(--rule); margin-top: 8px; }
+.hoy-rama { padding: 2px 0 8px; }
+.hoy-rama h3 { margin-bottom: 2px; }
+.cmd { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.cmd code { font-size: 12.5px; }
+.boton.copiar { font-size: 11px; padding: 1px 8px; margin: 0; }

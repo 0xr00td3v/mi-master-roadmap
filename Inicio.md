@@ -4,29 +4,21 @@ tipo: indice
 titulo: Master Roadmap
 ---
 
-# ¿Qué voy a probar hoy?
+# Inicio
 
-**[[13 · Atlas web|Leer, escribir y explorar en la web]]** · Desde la raíz ejecuta `python3 estudio.py web`.
+**Para estudiar, abre la web.** En la terminal, desde esta carpeta: `python3 estudio.py web`. Elige una de tres puertas:
 
-**[[Campus|Campus y herramientas]]** · [[Cuaderno.pdf|Plantillas en PDF]] · [[Evaluación y calendario|Organizar mi semana]]
+- **Empezar desde cero.** Doce actividades con tazas, marcas y un primer programa. No hace falta saber nada.
+- **Ya sé algo.** Problemas cortos para saltar lo que dominas.
+- **Quiero aprender algo concreto.** Escribe tu pregunta, por ejemplo «¿cómo guarda una foto mi celular?».
 
-[[Práctica por unidad|Preguntas por materia]] · [[Observatorio arXiv|Investigación con arXiv]] · [[Del PDF a la ecuación|Una fórmula en Python]]
+Después, cada día, abre **Hoy** en la web: repasos que tocan y un paso por rama activa.
 
-**[[00 · Guía completa|Guía completa por capítulos]]** · [[01 · Primer día|Primera sesión]]
+**Este cuaderno (Obsidian) es donde escribes.**
 
-**[[Hoy|Continuar estudiando]]** · [[Manual de estudio|Cómo usar el aula]]
+- [[Roadmap]] es el único recorrido: cuatro niveles, módulos y conceptos. Cambia las ramas activas en su propiedad `activas`.
+- Cada concepto tiene su ficha en `conceptos/`. Escribe en sus secciones *Mis notas*, *Lo que encontré*, *Diagramas* y *En papel*. Cuando la hayas trabajado, pon `leido: true`.
+- Si una ficha dice «Pendiente de lección», investígala con sus fuentes de orientación y escribe lo que encuentres.
+- Para registrar que dominas algo: `python3 estudio.py listo <id> "dónde está tu evidencia"`.
 
-**Primera vez** → [[F1 · Objeto e identidad]]. Pon dos ejemplares de un mismo libro sobre la mesa. ¿Cuántos libros tienes si vas a prestarlos? ¿Y si vas a traducirlos? Dibuja la diferencia y pon a prueba tu criterio.
-
-[[Antes de programar|Siete sesiones en papel]] · [[Estudiar por capas|Cómo desmontar una idea]] · [[Capas.pdf|Hojas de trabajo]]
-
-Para explorar cualquier materia abre [[Atlas por capas]] o el [explorador interactivo](campus/Capas.html). Si una idea te frena, guarda el punto de retorno con [[Registro de un bloqueo]].
-
-**[[Glosario|Consultar una palabra]]** · Prueba con [[compilador|compilador]], [[puntero|puntero]] o [[grad|gradiente]].
-
-## Elegir otro camino
-- [[Itinerario]] · todos los retos y las 34 rutas en una sola página.
-- [[Catálogo]] · libros, PDF, cursos y código. [[Mis fuentes|Añade tus descubrimientos]].
-- [[Bitácora de laboratorio]] · registra lo que predijiste y lo que ocurrió.
-- [[Índice por área]] · salta a cualquier unidad por nombre.
-- [[Atlas original]] · consulta mapas y referencias cuando quieras profundizar.
+Ayudas: [[Glosario]] · [[Manual de estudio]] · [registro del proyecto](docs/atlas-3/REGISTRO.md)
