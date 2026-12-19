@@ -34,14 +34,16 @@ def concept(path):
     if errors:
         raise ValueError(f"Ficha incompleta o privada · {key} · " + "; ".join(errors))
     temario = fields.get("temario", [])
-    card = dict(id=key, titulo=fields["titulo"], alias=fields.get("aliases", []), area=fields["area"],
-                unidad=temario[0] if temario else fields["area"], temario=temario,
+    area = fields.get("area") or ""
+    card = dict(id=key, titulo=fields["titulo"], alias=fields.get("aliases", []), area=area,
+                modulo=fields.get("modulo") or "", desarrollo=fields.get("desarrollo", "ficha"),
+                unidad=temario[0] if temario else area, temario=temario,
                 requiere=fields.get("requiere", []),
                 relaciones={k: fields[k] for k in ("contrasta_con", "parte_de", "se_aplica_en") if fields.get(k)},
                 recomienda=fields.get("recomienda", []), mecanismos=fields.get("mecanismos", []),
                 lecturas=fields.get("lecturas", []), nucleo=bool(fields.get("nucleo")),
-                principal=temario[0] if temario else fields["area"],
-                prueba=fields["prueba"], contraste=fields.get("contraste") or "",
+                principal=temario[0] if temario else area,
+                prueba=fields.get("prueba") or "", contraste=fields.get("contraste") or "",
                 problema=fields.get("problema") or "", mecanismo=fields.get("mecanismo") or "",
                 origen=fields["autor_esqueleto"],
                 revision={"sin-revisar": "heredado"}.get(fields["estado_redaccion"], fields["estado_redaccion"]),
@@ -97,9 +99,15 @@ def program(cards, stages):
     order(cards, cards)
     scheduled = set()
     for stage in stages:
-        stage["pasos"], stage["pendientes"], stage["verificar"] = [], [], []
+        stage["pasos"], stage["pendientes"], stage["verificar"], stage["investigar"] = [], [], [], []
         for k in order(cards, stage["metas"]):
             if k in scheduled:
+                continue
+            if cards[k].get("desarrollo") == "pendiente":
+                # Sin lección todavía: es una tarea de investigación, no un paso de estudio.
+                # No bloquea a quien la necesita (el estudio de la base se propone aparte).
+                scheduled.add(k)
+                stage["investigar"].append(k)
                 continue
             if not scheduled.issuperset(cards[k]["requiere"]):
                 stage["pendientes"].append(k)
@@ -121,7 +129,7 @@ def integrate(paths, pages, names, ideas):
             continue
         c, body = concept(ROOT/path)
         k, page = c["id"], c["pagina"]
-        if pages.get(c["area"], {}).get("kind") not in ("area", "unidad"):
+        if c["area"] and pages.get(c["area"], {}).get("kind") not in ("area", "unidad"):
             raise ValueError(f"Área inexistente · {k} · {c['area']}")
         for unit in c["temario"]:
             if pages.get(unit, {}).get("kind") != "unidad":

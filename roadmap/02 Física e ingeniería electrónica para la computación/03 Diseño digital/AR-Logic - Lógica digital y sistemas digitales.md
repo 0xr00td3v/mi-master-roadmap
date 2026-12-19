@@ -89,7 +89,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-logic --cant
 **Meta** · explica con un ejemplo «Combinational vs sequential logic/field programmable gate arrays (FPGAs)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Álgebra de Boole
-> {'id': 'puerta', 'nombre': 'Puerta lógica', 'alias': ['compuerta', 'lógica digital'], 'base': ['logica'], 'ayuda': ['bit'], 'debajo': ['transistor', 'logica'], 'problema': '¿Cómo realizar una operación booleana en un circuito?', 'mecanismo': 'Asigna intervalos de tensión a estados y diseña redes de transistores que implementen la tabla.', 'prueba': '¿Qué entrada distingue OR de XOR con dos bits?', 'contraste': 'Cuando ambos son uno, OR da uno y XOR cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Puerta%20l%C3%B3gica'}
+> {'id': 'puerta', 'nombre': 'Puerta lógica', 'alias': ['compuerta', 'lógica digital'], 'base': ['logica'], 'ayuda': ['bit'], 'debajo': ['transistor', 'logica'], 'problema': '¿Cómo realizar una operación booleana en un circuito?', 'mecanismo': 'Asigna intervalos de tensión a estados y diseña redes de transistores que implementen la tabla.', 'prueba': '¿Qué entrada distingue OR de XOR con dos bits?', 'contraste': 'Cuando ambos son uno, OR da uno y XOR cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Puerta%20l%C3%B3gica', 'pendiente': False}
 >
 > XOR da uno en 01 y 10. OR además acepta 11.
 >

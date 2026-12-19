@@ -17,6 +17,9 @@ mecanismo: En un modelo de memoria direccionable usas una dirección para selecc
 prueba: ¿Es la dirección lo mismo que el contenido?
 contraste: La dirección identifica una ubicación en un espacio. El contenido puede variar.
 nucleo: false
+modulo: "18"
+bases_propuestas:
+  - registro
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

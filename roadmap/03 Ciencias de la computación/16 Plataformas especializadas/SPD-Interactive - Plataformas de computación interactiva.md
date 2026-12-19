@@ -93,7 +93,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-spd-interactive
 **Meta** · explica con un ejemplo «Data Analysis Platforms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Presupuesto de cuadro
-> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
+> {'id': 'estado', 'nombre': 'Estado', 'alias': [], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado', 'pendiente': False}
 >
 > A 60 Hz hay unos 16,67 ms por cuadro. Trabajo secuencial de 19 ms excede el presupuesto.
 >

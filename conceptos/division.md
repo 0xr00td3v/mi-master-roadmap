@@ -3,7 +3,6 @@ id: division
 titulo: División
 aliases:
   - cociente
-  - resto
   - división euclídea
 area: matematicas-elementales
 requiere:
@@ -18,6 +17,9 @@ mecanismo: "Para n natural y d positivo, busca el mayor múltiplo de d que no ex
 prueba: ¿Es 23=5×3+8 una división euclídea válida?
 contraste: La igualdad es cierta. Aún cabe un grupo. La descomposición pedida es 5×4+3.
 nucleo: false
+modulo: "12"
+bases_propuestas:
+  - producto
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

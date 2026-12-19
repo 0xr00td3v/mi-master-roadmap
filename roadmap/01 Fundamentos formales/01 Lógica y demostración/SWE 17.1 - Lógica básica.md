@@ -64,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-1 --cantida
 **Meta** · explica con un ejemplo «Propositional Logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Implicación
-> {'id': 'imp', 'nombre': 'Implicación', 'alias': ['condicional lógico'], 'base': ['logica'], 'ayuda': [], 'debajo': ['logica'], 'problema': '¿Cuándo falla una garantía condicional?', 'mecanismo': 'P implica Q descarta el caso P verdadera y Q falsa.', 'prueba': '¿Q verdadera obliga a P?', 'contraste': 'No. Un número puede ser par sin ser múltiplo de cuatro.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Implicaci%C3%B3n'}
+> {'id': 'imp', 'nombre': 'Implicación', 'alias': ['condicional lógico'], 'base': ['logica'], 'ayuda': [], 'debajo': ['logica'], 'problema': '¿Cuándo falla una garantía condicional?', 'mecanismo': 'P implica Q descarta el caso P verdadera y Q falsa.', 'prueba': '¿Q verdadera obliga a P?', 'contraste': 'No. Un número puede ser par sin ser múltiplo de cuatro.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Implicaci%C3%B3n', 'pendiente': False}
 >
 > Si n es múltiplo de 4, es par. El 6 refuta la recíproca.
 >

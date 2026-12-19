@@ -66,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-12-2 --cantida
 **Meta** · explica con un ejemplo «Software Quality Improvement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cobertura
-> {'id': 'coste', 'nombre': 'Coste de oportunidad', 'alias': ['economía'], 'base': ['valor'], 'ayuda': ['medida'], 'debajo': ['valor'], 'problema': '¿Qué se sacrifica al elegir?', 'mecanismo': 'Identifica la mejor alternativa viable descartada y su beneficio perdido.', 'prueba': '¿Una herramienta gratuita tiene coste de oportunidad?', 'contraste': 'Aprenderla ocupa tiempo que podrías dedicar a otra alternativa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Coste%20de%20oportunidad'}
+> {'id': 'coste', 'nombre': 'Coste de oportunidad', 'alias': ['economía'], 'base': ['valor'], 'ayuda': ['medida'], 'debajo': ['valor'], 'problema': '¿Qué se sacrifica al elegir?', 'mecanismo': 'Identifica la mejor alternativa viable descartada y su beneficio perdido.', 'prueba': '¿Una herramienta gratuita tiene coste de oportunidad?', 'contraste': 'Aprenderla ocupa tiempo que podrías dedicar a otra alternativa.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Coste%20de%20oportunidad', 'pendiente': False}
 >
 > Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
 >

@@ -80,7 +80,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-07 --canti
 **Meta** · explica con un ejemplo «Exponential Functions (Precalculus §4.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> {'id': 'logaritmo', 'nombre': 'Logaritmo', 'alias': ['logaritmos', 'log'], 'base': ['potencia', 'funcion'], 'ayuda': ['real'], 'debajo': ['potencia', 'funcion'], 'problema': 'Si conozco el factor total, ¿cuántos pasos de crecimiento hubo?', 'mecanismo': 'Para base positiva distinta de 1, el logaritmo de x positivo es el exponente que da x. Multiplicar dos valores suma los exponentes de la misma base.', 'prueba': '¿Por qué logaritmo en base dos de 8×4 vale 5?', 'contraste': 'Ocho requiere tres duplicaciones desde uno y cuatro requiere dos. Juntas dan cinco duplicaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Logaritmo'}
+> {'id': 'logaritmo', 'nombre': 'Logaritmo', 'alias': ['logaritmos', 'log'], 'base': ['potencia', 'funcion'], 'ayuda': ['real'], 'debajo': ['potencia', 'funcion'], 'problema': 'Si conozco el factor total, ¿cuántos pasos de crecimiento hubo?', 'mecanismo': 'Para base positiva distinta de 1, el logaritmo de x positivo es el exponente que da x. Multiplicar dos valores suma los exponentes de la misma base.', 'prueba': '¿Por qué logaritmo en base dos de 8×4 vale 5?', 'contraste': 'Ocho requiere tres duplicaciones desde uno y cuatro requiere dos. Juntas dan cinco duplicaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Logaritmo', 'pendiente': False}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

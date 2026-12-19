@@ -26,6 +26,9 @@ mecanismo: Toma el límite del cociente de incrementos con paso distinto de cero
 prueba: ¿Qué falla para el valor absoluto en cero?
 contraste: "Los cocientes laterales tienden a −1 y 1, sin derivada bilateral."
 nucleo: true
+modulo: "15"
+bases_propuestas:
+  - limite
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

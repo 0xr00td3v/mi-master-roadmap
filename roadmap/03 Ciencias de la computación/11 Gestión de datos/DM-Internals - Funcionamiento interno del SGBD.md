@@ -89,7 +89,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-dm-internals --
 **Meta** · explica con un ejemplo «DB Buffer Management» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> {'id': 'btree', 'nombre': 'Árbol B', 'alias': ['B-tree', 'B tree', 'BTree', 'árbol B+'], 'base': ['arbol', 'orden'], 'ayuda': ['pagina'], 'debajo': ['pagina', 'arbol'], 'problema': '¿Cómo reducir el número de páginas en un camino de búsqueda?', 'mecanismo': 'Cada nodo ordena claves y separa varios subárboles. Los árboles B mantienen las hojas a igual profundidad. Hay variantes en la ubicación de los registros.', 'prueba': '¿Un nodo interno con tres claves separadoras puede tener cuatro hijos?', 'contraste': 'Sí, separa cuatro intervalos. La política para claves iguales depende del diseño.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol%20B'}
+> {'id': 'btree', 'nombre': 'Árbol B', 'alias': ['B-tree', 'B tree', 'BTree', 'árbol B+'], 'base': ['arbol', 'orden'], 'ayuda': ['pagina'], 'debajo': ['pagina', 'arbol'], 'problema': '¿Cómo reducir el número de páginas en un camino de búsqueda?', 'mecanismo': 'Cada nodo ordena claves y separa varios subárboles. Los árboles B mantienen las hojas a igual profundidad. Hay variantes en la ubicación de los registros.', 'prueba': '¿Un nodo interno con tres claves separadoras puede tener cuatro hijos?', 'contraste': 'Sí, separa cuatro intervalos. La política para claves iguales depende del diseño.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol%20B', 'pendiente': False}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

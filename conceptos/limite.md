@@ -22,6 +22,10 @@ mecanismo: Para toda tolerancia positiva de salida debe existir un radio positiv
 prueba: "Para f(x)=2x cerca de 3, ¿qué radio basta para error menor que ε?"
 contraste: "ε/2, porque la distancia a 6 es dos veces la distancia a 3."
 nucleo: true
+modulo: "15"
+bases_propuestas:
+  - funcion
+  - real
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

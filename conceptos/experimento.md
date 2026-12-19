@@ -19,6 +19,9 @@ mecanismo: Compara condiciones controladas y anticipa fuentes de confusión y er
 prueba: ¿Medir de nuevo con otro equipo y otro algoritmo aísla la mejora?
 contraste: No permite atribuirla a uno solo.
 nucleo: false
+modulo: "31"
+bases_propuestas:
+  - variable-de-confusion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

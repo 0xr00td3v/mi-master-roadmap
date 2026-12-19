@@ -10,6 +10,9 @@ problema: ¿Cómo guardar una secuencia que crece sin mover los elementos ya gua
 mecanismo: Cada nodo guarda un valor y la dirección del siguiente; insertar cambia punteros en lugar de copiar.
 prueba: ¿Por qué acceder al elemento i cuesta más en una lista enlazada que en un array?
 contraste: Hay que recorrer i nodos desde el inicio; el array calcula la dirección directamente.
+modulo: 1B
+bases_propuestas:
+  - tipo
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

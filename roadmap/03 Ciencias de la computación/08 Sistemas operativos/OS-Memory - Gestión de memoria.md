@@ -112,7 +112,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-os-memory --can
 **Meta** · explica con un ejemplo «Review of physical memory, address translation and memory management hardware» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> {'id': 'virtual', 'nombre': 'Memoria virtual', 'alias': ['virtualización de memoria', 'MMU'], 'base': ['memoria'], 'ayuda': ['funcion'], 'debajo': ['memoria', 'cpu'], 'problema': '¿Cómo dar espacios de direcciones diferentes a los procesos?', 'mecanismo': 'En paginación, traduce página virtual a marco físico, conserva el desplazamiento y comprueba permisos.', 'prueba': 'Con páginas de 16 bytes, ¿qué representa 35?', 'contraste': 'Página 2 y desplazamiento 3. Aún falta la traducción para saber la dirección física.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Memoria%20virtual'}
+> {'id': 'virtual', 'nombre': 'Memoria virtual', 'alias': ['virtualización de memoria', 'MMU'], 'base': ['memoria'], 'ayuda': ['funcion'], 'debajo': ['memoria', 'cpu'], 'problema': '¿Cómo dar espacios de direcciones diferentes a los procesos?', 'mecanismo': 'En paginación, traduce página virtual a marco físico, conserva el desplazamiento y comprueba permisos.', 'prueba': 'Con páginas de 16 bytes, ¿qué representa 35?', 'contraste': 'Página 2 y desplazamiento 3. Aún falta la traducción para saber la dirección física.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Memoria%20virtual', 'pendiente': False}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

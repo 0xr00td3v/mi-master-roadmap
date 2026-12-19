@@ -79,7 +79,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-fis-03 --canti
 **Meta** · explica con un ejemplo «Band structure and doping» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conservación de energía
-> {'id': 'transistor', 'nombre': 'Transistor', 'alias': ['MOSFET', 'semiconductor'], 'base': ['circuito'], 'ayuda': ['modelo'], 'debajo': ['carga'], 'problema': '¿Cómo controlar una corriente con otra señal?', 'mecanismo': 'En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.', 'prueba': '¿Por qué un interruptor ideal oculta consumo real?', 'contraste': 'Ignora fugas, capacitancias y transiciones finitas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transistor'}
+> {'id': 'transistor', 'nombre': 'Transistor', 'alias': ['MOSFET'], 'base': ['circuito'], 'ayuda': ['modelo'], 'debajo': ['carga'], 'problema': '¿Cómo controlar una corriente con otra señal?', 'mecanismo': 'En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.', 'prueba': '¿Por qué un interruptor ideal oculta consumo real?', 'contraste': 'Ignora fugas, capacitancias y transiciones finitas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transistor', 'pendiente': False}
 >
 > En un resorte con k=2 N/m y elongación 3 m, la energía elástica es 9 J.
 >

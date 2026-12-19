@@ -19,6 +19,10 @@ mecanismo: Una semejanza multiplica la longitud de la circunferencia y el diáme
 prueba: ¿Qué estima el perímetro del hexágono regular inscrito dividido por el diámetro?
 contraste: "El lado iguala al radio, así que da 3. Cada cuerda es más corta que su arco. La estimación queda por debajo de π."
 nucleo: false
+modulo: "13"
+bases_propuestas:
+  - circunferencia
+  - division
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

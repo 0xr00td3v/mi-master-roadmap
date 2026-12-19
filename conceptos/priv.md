@@ -18,6 +18,9 @@ mecanismo: "Asigna a cada función solo los recursos, acciones y duración que n
 prueba: ¿Un visor de informes necesita modificar originales?
 contraste: "Si solo consulta, el permiso de escritura excede su tarea."
 nucleo: false
+modulo: 2C
+bases_propuestas:
+  - autorizacion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -95,7 +95,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-nc-applications
 **Meta** · explica con un ejemplo «Naming and address schemes (e.g., DNS, and Uniform Resource Identifiers)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Latencia
-> {'id': 'http', 'nombre': 'HTTP', 'alias': ['servidor HTTP', 'web', 'CRUD'], 'base': ['estado'], 'ayuda': ['red'], 'debajo': ['tcp', 'socket'], 'problema': '¿Cómo acordar el significado de solicitudes y respuestas?', 'mecanismo': 'Métodos, recursos, cabeceras y estados dan semántica. Aquí seguimos HTTP/1.1 sobre TCP. HTTP/3 utiliza QUIC sobre UDP.', 'prueba': '¿Un código 404 prueba que falló la conexión TCP?', 'contraste': 'Es una respuesta HTTP recibida, incluso si procede de un intermediario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=HTTP'}
+> {'id': 'http', 'nombre': 'HTTP', 'alias': ['servidor HTTP', 'web', 'CRUD'], 'base': ['estado'], 'ayuda': ['red'], 'debajo': ['tcp', 'socket'], 'problema': '¿Cómo acordar el significado de solicitudes y respuestas?', 'mecanismo': 'Métodos, recursos, cabeceras y estados dan semántica. Aquí seguimos HTTP/1.1 sobre TCP. HTTP/3 utiliza QUIC sobre UDP.', 'prueba': '¿Un código 404 prueba que falló la conexión TCP?', 'contraste': 'Es una respuesta HTTP recibida, incluso si procede de un intermediario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=HTTP', 'pendiente': False}
 >
 > 1000 bytes a 1 Mbit/s requieren 8 ms de transmisión. Con propagación de 2 ms el último bit llega tras 10 ms sin colas.
 >

@@ -6,6 +6,9 @@ requiere:
   - paralelo
 prueba: Explica Exclusión mutua con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1C
+bases_propuestas:
+  - condicion-de-carrera
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

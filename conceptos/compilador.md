@@ -19,6 +19,9 @@ mecanismo: "Un compilador analiza la estructura, comprueba reglas y genera otra 
 prueba: ¿Qué debe agruparse antes en 2+3×4?
 contraste: El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.
 nucleo: false
+modulo: 1A
+bases_propuestas:
+  - codigo-fuente
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

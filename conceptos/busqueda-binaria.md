@@ -6,9 +6,12 @@ aliases:
 area: algoritmos-y-estructuras-de-datos
 temario:
   - cs-al-foundational
-requiere: []
+requiere:
+  - secuencia-indexada
+  - bucle
 prueba: Explica Búsqueda binaria con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1B
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -96,7 +96,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-os-devices --ca
 **Meta** · explica con un ejemplo «Buffering strategies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> {'id': 'sys', 'nombre': 'Llamada al sistema', 'alias': ['syscall', 'syscalls'], 'base': ['so'], 'ayuda': ['puntero'], 'debajo': ['so'], 'problema': '¿Cómo solicita un programa un servicio protegido?', 'mecanismo': 'En Linux una interfaz definida permite pasar de código de usuario al núcleo para pedir una operación y recibir un resultado.', 'prueba': '¿Toda función de biblioteca entra en el núcleo?', 'contraste': 'Una suma local o un cálculo de longitud pueden completarse en modo usuario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Llamada%20al%20sistema'}
+> {'id': 'sys', 'nombre': 'Llamada al sistema', 'alias': ['syscall', 'syscalls'], 'base': ['so'], 'ayuda': ['puntero'], 'debajo': ['so'], 'problema': '¿Cómo solicita un programa un servicio protegido?', 'mecanismo': 'En Linux una interfaz definida permite pasar de código de usuario al núcleo para pedir una operación y recibir un resultado.', 'prueba': '¿Toda función de biblioteca entra en el núcleo?', 'contraste': 'Una suma local o un cálculo de longitud pueden completarse en modo usuario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Llamada%20al%20sistema', 'pendiente': False}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

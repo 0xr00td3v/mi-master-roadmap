@@ -1,8 +1,7 @@
 ---
 id: estado
 titulo: Estado
-aliases:
-  - máquina de estados
+aliases: []
 area: diseno-digital
 temario:
   - own-dig-02
@@ -17,6 +16,8 @@ mecanismo: Representa la información necesaria para que estado y entrada determ
 prueba: ¿Cuántos estados bastan para indicar si el número de pulsos fue par?
 contraste: Dos. Alterna en cada pulso.
 nucleo: false
+modulo: "10"
+bases_propuestas: []
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

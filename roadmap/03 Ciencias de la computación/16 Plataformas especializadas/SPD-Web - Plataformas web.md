@@ -98,7 +98,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-spd-web --canti
 **Meta** · explica con un ejemplo «Web programming languages (e.g., HTML5, JavaScript, PHP, CSS)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Presupuesto de cuadro
-> {'id': 'http', 'nombre': 'HTTP', 'alias': ['servidor HTTP', 'web', 'CRUD'], 'base': ['estado'], 'ayuda': ['red'], 'debajo': ['tcp', 'socket'], 'problema': '¿Cómo acordar el significado de solicitudes y respuestas?', 'mecanismo': 'Métodos, recursos, cabeceras y estados dan semántica. Aquí seguimos HTTP/1.1 sobre TCP. HTTP/3 utiliza QUIC sobre UDP.', 'prueba': '¿Un código 404 prueba que falló la conexión TCP?', 'contraste': 'Es una respuesta HTTP recibida, incluso si procede de un intermediario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=HTTP'}
+> {'id': 'http', 'nombre': 'HTTP', 'alias': ['servidor HTTP', 'web', 'CRUD'], 'base': ['estado'], 'ayuda': ['red'], 'debajo': ['tcp', 'socket'], 'problema': '¿Cómo acordar el significado de solicitudes y respuestas?', 'mecanismo': 'Métodos, recursos, cabeceras y estados dan semántica. Aquí seguimos HTTP/1.1 sobre TCP. HTTP/3 utiliza QUIC sobre UDP.', 'prueba': '¿Un código 404 prueba que falló la conexión TCP?', 'contraste': 'Es una respuesta HTTP recibida, incluso si procede de un intermediario.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=HTTP', 'pendiente': False}
 >
 > A 60 Hz hay unos 16,67 ms por cuadro. Trabajo secuencial de 19 ms excede el presupuesto.
 >

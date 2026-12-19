@@ -82,7 +82,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ai-probability 
 **Meta** · explica con un ejemplo «Conditional Independence review» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Generalización
-> {'id': 'cond', 'nombre': 'Probabilidad condicional', 'alias': ['bayes', 'probabilidad condicionada'], 'base': ['prob'], 'ayuda': [], 'debajo': ['prob'], 'problema': '¿Qué cambia al saber que ocurrió B?', 'mecanismo': 'Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.', 'prueba': 'En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?', 'contraste': 'Un tercio. Los resultados restantes son 2, 4 y 6.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional'}
+> {'id': 'cond', 'nombre': 'Probabilidad condicional', 'alias': ['bayes', 'probabilidad condicionada'], 'base': ['prob'], 'ayuda': [], 'debajo': ['prob'], 'problema': '¿Qué cambia al saber que ocurrió B?', 'mecanismo': 'Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.', 'prueba': 'En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?', 'contraste': 'Un tercio. Los resultados restantes son 2, 4 y 6.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional', 'pendiente': False}
 >
 > Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
 >

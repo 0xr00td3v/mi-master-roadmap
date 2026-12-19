@@ -4,9 +4,11 @@ titulo: Minimización de datos
 area: etica-sociedad-y-derecho
 temario:
   - cs-sep-privacy
-requiere: []
+requiere:
+  - privacidad-por-defecto
 prueba: Explica Minimización de datos con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 2C
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

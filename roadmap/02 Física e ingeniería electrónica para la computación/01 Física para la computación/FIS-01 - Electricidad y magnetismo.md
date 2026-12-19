@@ -86,7 +86,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-fis-01 --canti
 **Meta** · explica con un ejemplo «Electric charge, field and potential» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conservación de energía
-> {'id': 'carga', 'nombre': 'Carga eléctrica', 'alias': ['electricidad', 'corriente eléctrica'], 'base': ['medida'], 'ayuda': [], 'debajo': ['medida'], 'problema': '¿Cómo cuantificar el transporte eléctrico?', 'mecanismo': 'La corriente media es carga neta que atraviesa una sección por unidad de tiempo.', 'prueba': '¿Cuántos amperios corresponden a 6 C en 3 s?', 'contraste': 'Dos en promedio, sin determinar los valores instantáneos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Carga%20el%C3%A9ctrica'}
+> {'id': 'carga', 'nombre': 'Carga eléctrica', 'alias': ['electricidad', 'corriente eléctrica'], 'base': ['medida'], 'ayuda': [], 'debajo': ['medida'], 'problema': '¿Cómo cuantificar el transporte eléctrico?', 'mecanismo': 'La corriente media es carga neta que atraviesa una sección por unidad de tiempo.', 'prueba': '¿Cuántos amperios corresponden a 6 C en 3 s?', 'contraste': 'Dos en promedio, sin determinar los valores instantáneos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Carga%20el%C3%A9ctrica', 'pendiente': False}
 >
 > En un resorte con k=2 N/m y elongación 3 m, la energía elástica es 9 J.
 >

@@ -20,6 +20,10 @@ mecanismo: Para cada resultado de probabilidad positiva calcula el logaritmo en 
 prueba: Compara un símbolo seguro con una moneda justa.
 contraste: El símbolo seguro aporta cero bits de incertidumbre. Cada cara de la moneda tiene sorpresa de un bit y el promedio vale un bit.
 nucleo: false
+modulo: 2T
+bases_propuestas:
+  - autoinformacion
+  - esperanza
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

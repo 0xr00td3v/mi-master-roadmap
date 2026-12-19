@@ -75,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-cal-03 --canti
 **Meta** · explica con un ejemplo «First-order ODEs» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Derivada
-> {'id': 'derivada', 'nombre': 'Derivada', 'alias': ['derivadas', 'cálculo', 'diferenciación'], 'base': ['limite', 'fraccion'], 'ayuda': ['algebra', 'continuidad'], 'debajo': ['limite'], 'problema': '¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?', 'mecanismo': 'Toma el límite del cociente de incrementos con paso distinto de cero.', 'prueba': '¿Qué falla para el valor absoluto en cero?', 'contraste': 'Los cocientes laterales tienden a −1 y 1, sin derivada bilateral.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Derivada'}
+> {'id': 'derivada', 'nombre': 'Derivada', 'alias': ['derivadas', 'cálculo', 'diferenciación'], 'base': ['limite', 'fraccion'], 'ayuda': ['algebra', 'continuidad'], 'debajo': ['limite'], 'problema': '¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?', 'mecanismo': 'Toma el límite del cociente de incrementos con paso distinto de cero.', 'prueba': '¿Qué falla para el valor absoluto en cero?', 'contraste': 'Los cocientes laterales tienden a −1 y 1, sin derivada bilateral.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Derivada', 'pendiente': False}
 >
 > Para f(x)=x² en 3, la pendiente es 6. Con paso 0,1 predice 0,6 frente al cambio real 0,61.
 >

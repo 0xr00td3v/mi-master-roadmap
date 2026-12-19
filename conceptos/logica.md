@@ -12,6 +12,9 @@ mecanismo: Fija una interpretación y las condiciones de verdad. En lógica clá
 prueba: ¿Es «abre la puerta» una proposición?
 contraste: Es una orden. «La puerta está abierta» admite una evaluación en un contexto.
 nucleo: false
+modulo: "11"
+bases_propuestas:
+  - definicion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

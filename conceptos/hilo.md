@@ -9,6 +9,9 @@ requiere:
   - paralelo
 prueba: Explica Hilo con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1C
+bases_propuestas:
+  - proceso
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

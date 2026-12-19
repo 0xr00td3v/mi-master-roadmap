@@ -89,7 +89,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-git-image --can
 **Meta** · explica con un ejemplo «Morphological operations» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coordenadas homogéneas
-> {'id': 'muestreo', 'nombre': 'Muestreo', 'alias': ['sampling'], 'base': ['onda'], 'ayuda': ['funcion'], 'debajo': ['onda'], 'problema': '¿Qué información sobrevive al medir en instantes separados?', 'mecanismo': 'Una señal continua produce una sucesión. Distintas señales pueden coincidir en cada muestra.', 'prueba': '¿Qué ves al medir un seno puro en cada periodo empezando por cero?', 'contraste': 'Solo ceros. Las muestras también serían compatibles con silencio.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Muestreo'}
+> {'id': 'muestreo', 'nombre': 'Muestreo', 'alias': ['sampling'], 'base': ['onda'], 'ayuda': ['funcion'], 'debajo': ['onda'], 'problema': '¿Qué información sobrevive al medir en instantes separados?', 'mecanismo': 'Una señal continua produce una sucesión. Distintas señales pueden coincidir en cada muestra.', 'prueba': '¿Qué ves al medir un seno puro en cada periodo empezando por cero?', 'contraste': 'Solo ceros. Las muestras también serían compatibles con silencio.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Muestreo', 'pendiente': False}
 >
 > Trasladar (2,1) por (3,4) da (5,5). Un vector de dirección con w=0 conserva su dirección.
 >

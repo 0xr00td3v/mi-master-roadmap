@@ -14,6 +14,8 @@ mecanismo: "Identifica fecha, autoría, destinatario y contexto. Una fuente es p
 prueba: ¿Una patente demuestra adopción comercial?
 contraste: Documenta una reivindicación registrada. La adopción requiere otra evidencia.
 nucleo: false
+modulo: 1K
+bases_propuestas: []
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

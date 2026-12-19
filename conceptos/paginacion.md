@@ -8,6 +8,7 @@ requiere:
   - virtual
 prueba: Explica Paginación con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1C
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

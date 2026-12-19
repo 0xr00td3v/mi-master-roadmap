@@ -13,6 +13,7 @@ mecanismo: "Para conjuntos disjuntos suma sus cantidades. Con solapamiento, desc
 prueba: Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?
 contraste: Cinco. La suma directa cuenta seis participaciones.
 nucleo: false
+modulo: "12"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

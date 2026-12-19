@@ -7,9 +7,12 @@ aliases:
 area: arquitectura-de-computadores
 temario:
   - cs-ar-assembly
-requiere: []
+requiere:
+  - registro
+  - instruccion-de-maquina
 prueba: Explica Contador de programa con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "18"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

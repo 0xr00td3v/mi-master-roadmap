@@ -17,6 +17,10 @@ mecanismo: "Usa números de secuencia, confirmaciones y retransmisiones, entre o
 prueba: ¿Cada envío coincide con una lectura?
 contraste: El receptor puede leer fragmentos o varios envíos juntos.
 nucleo: false
+modulo: 1D
+bases_propuestas:
+  - paquete
+  - puerto
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

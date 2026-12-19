@@ -81,7 +81,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-msf-linear --ca
 **Meta** · explica con un ejemplo «Vectors: definitions, vector operations, geometric interpretation, angles: Matrices: definition, matrix operations, meaning of Ax=b.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transformación lineal
-> {'id': 'matriz', 'nombre': 'Transformación lineal', 'alias': ['matriz', 'matrices'], 'base': ['vector', 'funcion'], 'ayuda': ['base'], 'debajo': ['vector', 'funcion'], 'problema': '¿Cómo predecir el efecto sobre cualquier vector a partir de una base?', 'mecanismo': 'Conserva sumas y escalas. En bases fijas, cada columna de la matriz representa la imagen de un vector de la base de partida.', 'prueba': '¿Sumar un desplazamiento fijo no nulo es lineal?', 'contraste': 'No. La imagen del cero dejaría de ser cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal'}
+> {'id': 'matriz', 'nombre': 'Transformación lineal', 'alias': ['matriz', 'matrices'], 'base': ['vector', 'funcion'], 'ayuda': ['base'], 'debajo': ['vector', 'funcion'], 'problema': '¿Cómo predecir el efecto sobre cualquier vector a partir de una base?', 'mecanismo': 'Conserva sumas y escalas. En bases fijas, cada columna de la matriz representa la imagen de un vector de la base de partida.', 'prueba': '¿Sumar un desplazamiento fijo no nulo es lineal?', 'contraste': 'No. La imagen del cero dejaría de ser cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal', 'pendiente': False}
 >
 > La matriz diagonal (2,3) lleva (1,1) a (2,3) y multiplica áreas por seis.
 >

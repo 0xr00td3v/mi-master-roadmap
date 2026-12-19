@@ -92,7 +92,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-representati
 **Meta** · explica con un ejemplo «Overview and history of computer architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> {'id': 'bit', 'nombre': 'Bit', 'alias': ['binario', 'bits', 'información'], 'base': ['numero'], 'ayuda': ['logica'], 'debajo': ['puerta'], 'problema': '¿Cómo codificar una elección entre dos alternativas?', 'mecanismo': 'Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.', 'prueba': '¿Cuántas palabras distintas producen tres posiciones binarias libres?', 'contraste': 'Ocho. Cada posición duplica las combinaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Bit'}
+> {'id': 'bit', 'nombre': 'Bit', 'alias': ['binario', 'bits', 'información'], 'base': ['numero'], 'ayuda': ['logica'], 'debajo': ['puerta'], 'problema': '¿Cómo codificar una elección entre dos alternativas?', 'mecanismo': 'Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.', 'prueba': '¿Cuántas palabras distintas producen tres posiciones binarias libres?', 'contraste': 'Ocho. Cada posición duplica las combinaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Bit', 'pendiente': False}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

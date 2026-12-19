@@ -2,7 +2,6 @@
 id: medida
 titulo: Medición
 aliases:
-  - magnitud
   - unidades
 area: fisica-para-computacion
 requiere:
@@ -18,6 +17,9 @@ mecanismo: "Define magnitud, unidad, instrumento, procedimiento e incertidumbre.
 prueba: ¿Un termómetro con más decimales garantiza mayor exactitud?
 contraste: Puede mostrar una lectura fina manteniendo un sesgo sistemático.
 nucleo: false
+modulo: 1E
+bases_propuestas:
+  - unidad
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

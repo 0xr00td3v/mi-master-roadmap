@@ -11,6 +11,9 @@ mecanismo: "Un criterio de identidad determina cuándo dos referencias designan 
 prueba: "Dos fotos idénticas en dos discos, ¿cuántos archivos borras?"
 contraste: Igual contenido no implica igual ubicación ni la misma entrada del directorio.
 nucleo: true
+modulo: "11"
+bases_propuestas:
+  - objeto
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

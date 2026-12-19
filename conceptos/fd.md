@@ -16,6 +16,9 @@ mecanismo: En Unix un entero no negativo referencia una entrada en la tabla de d
 prueba: ¿El descriptor 4 de dos procesos identifica siempre lo mismo?
 contraste: "No. Depende de sus tablas, que también pueden apuntar a una misma descripción abierta."
 nucleo: false
+modulo: 1C
+bases_propuestas:
+  - archivo
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

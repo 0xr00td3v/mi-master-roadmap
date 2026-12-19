@@ -60,7 +60,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-1-3 --cantidad
 **Meta** · explica con un ejemplo «Basic Requirements Analysis» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Criterio de aceptación
-> {'id': 'logica', 'nombre': 'Proposición', 'alias': ['lógica', 'proposiciones'], 'base': ['objeto'], 'ayuda': [], 'debajo': [], 'problema': '¿Qué podría ser verdadero o falso?', 'mecanismo': 'Fija una interpretación y las condiciones de verdad. En lógica clásica hay dos valores.', 'prueba': '¿Es «abre la puerta» una proposición?', 'contraste': 'Es una orden. «La puerta está abierta» admite una evaluación en un contexto.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Proposici%C3%B3n'}
+> {'id': 'logica', 'nombre': 'Proposición', 'alias': ['lógica', 'proposiciones'], 'base': ['objeto'], 'ayuda': [], 'debajo': [], 'problema': '¿Qué podría ser verdadero o falso?', 'mecanismo': 'Fija una interpretación y las condiciones de verdad. En lógica clásica hay dos valores.', 'prueba': '¿Es «abre la puerta» una proposición?', 'contraste': 'Es una orden. «La puerta está abierta» admite una evaluación en un contexto.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Proposici%C3%B3n', 'pendiente': False}
 >
 > «Rápido» es ambiguo. «95 de 100 búsquedas locales terminan en 200 ms o menos» se puede medir.
 >

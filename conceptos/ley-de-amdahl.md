@@ -4,9 +4,12 @@ titulo: Ley de Amdahl
 area: computacion-paralela-y-distribuida
 temario:
   - cs-pdc-evaluation
-requiere: []
+requiere:
+  - aceleracion-paralela
+  - proporciones
 prueba: Explica Ley de Amdahl con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "34"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

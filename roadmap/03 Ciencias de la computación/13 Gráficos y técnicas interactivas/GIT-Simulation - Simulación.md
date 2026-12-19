@@ -76,7 +76,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-git-simulation 
 **Meta** · explica con un ejemplo «Collision detection and response» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coordenadas homogéneas
-> {'id': 'derivada', 'nombre': 'Derivada', 'alias': ['derivadas', 'cálculo', 'diferenciación'], 'base': ['limite', 'fraccion'], 'ayuda': ['algebra', 'continuidad'], 'debajo': ['limite'], 'problema': '¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?', 'mecanismo': 'Toma el límite del cociente de incrementos con paso distinto de cero.', 'prueba': '¿Qué falla para el valor absoluto en cero?', 'contraste': 'Los cocientes laterales tienden a −1 y 1, sin derivada bilateral.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Derivada'}
+> {'id': 'derivada', 'nombre': 'Derivada', 'alias': ['derivadas', 'cálculo', 'diferenciación'], 'base': ['limite', 'fraccion'], 'ayuda': ['algebra', 'continuidad'], 'debajo': ['limite'], 'problema': '¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?', 'mecanismo': 'Toma el límite del cociente de incrementos con paso distinto de cero.', 'prueba': '¿Qué falla para el valor absoluto en cero?', 'contraste': 'Los cocientes laterales tienden a −1 y 1, sin derivada bilateral.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Derivada', 'pendiente': False}
 >
 > Trasladar (2,1) por (3,4) da (5,5). Un vector de dirección con w=0 conserva su dirección.
 >

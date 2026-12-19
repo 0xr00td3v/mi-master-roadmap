@@ -109,7 +109,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-spd-embedded --
 **Meta** · explica con un ejemplo «Introduction to the unique characteristics of embedded systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Plazo de ejecución
-> {'id': 'memoria', 'nombre': 'Memoria', 'alias': ['RAM', 'memoria del computador'], 'base': ['byte', 'estado'], 'ayuda': ['cpu'], 'debajo': ['bit'], 'problema': '¿Cómo recuperar un dato escrito antes?', 'mecanismo': 'En un modelo de memoria direccionable usas una dirección para seleccionar una unidad. La tecnología de almacenamiento puede variar.', 'prueba': '¿Es la dirección lo mismo que el contenido?', 'contraste': 'La dirección identifica una ubicación en un espacio. El contenido puede variar.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Memoria'}
+> {'id': 'memoria', 'nombre': 'Memoria', 'alias': ['RAM', 'memoria del computador'], 'base': ['byte', 'estado'], 'ayuda': ['cpu'], 'debajo': ['bit'], 'problema': '¿Cómo recuperar un dato escrito antes?', 'mecanismo': 'En un modelo de memoria direccionable usas una dirección para seleccionar una unidad. La tecnología de almacenamiento puede variar.', 'prueba': '¿Es la dirección lo mismo que el contenido?', 'contraste': 'La dirección identifica una ubicación en un espacio. El contenido puede variar.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Memoria', 'pendiente': False}
 >
 > Un ciclo de 10 ms con 3 ms de lectura y 6 de cálculo deja 1 ms para salida.
 >

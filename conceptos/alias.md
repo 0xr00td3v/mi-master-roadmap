@@ -1,8 +1,7 @@
 ---
 id: alias
 titulo: Alias
-aliases:
-  - aliasing
+aliases: []
 area: fundamentos-de-programacion
 temario:
   - cs-sdf-fundamentals

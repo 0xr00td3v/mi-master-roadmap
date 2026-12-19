@@ -3,7 +3,6 @@ id: potencia
 titulo: Potencia
 aliases:
   - exponente
-  - exponencial
   - potenciación
 area: matematicas-elementales
 temario:
@@ -19,6 +18,7 @@ mecanismo: Con exponente natural multiplica una copia de la base por paso. Conca
 prueba: "Si cada paso duplica una cantidad inicial de tres, ¿qué queda después de cero pasos?"
 contraste: "Tres. El factor acumulado es 2 elevado a cero, que vale uno."
 nucleo: false
+modulo: "12"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

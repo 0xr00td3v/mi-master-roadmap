@@ -18,6 +18,9 @@ mecanismo: Elige el sistema y registra almacenamiento y transferencias. Una fuer
 prueba: ¿Pierde energía total un péndulo ideal aislado al subir?
 contraste: Disminuye la cinética y aumenta la potencial en el sistema péndulo y Tierra.
 nucleo: false
+modulo: "17"
+bases_propuestas:
+  - trabajo
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

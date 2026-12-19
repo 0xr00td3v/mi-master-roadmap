@@ -17,6 +17,9 @@ mecanismo: Conserva vértices y aristas. Define si cada conexión tiene direcci�
 prueba: ¿Dos carreteras que se cruzan en un dibujo siempre permiten cambiar de una a otra?
 contraste: Para cambiar necesitas una conexión representada en el modelo. Puede haber un puente sin salida al otro tramo.
 nucleo: false
+modulo: "14"
+bases_propuestas:
+  - conjunto
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

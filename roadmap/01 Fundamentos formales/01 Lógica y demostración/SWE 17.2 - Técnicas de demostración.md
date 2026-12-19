@@ -66,7 +66,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-2 --cantida
 **Meta** · explica con un ejemplo «Direct Proof» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Implicación
-> {'id': 'prueba', 'nombre': 'Demostración', 'alias': ['prueba matemática', 'teorema'], 'base': ['imp', 'axioma'], 'ayuda': ['conjunto', 'contraejemplo'], 'debajo': ['imp', 'axioma'], 'problema': '¿Cómo justificar una conclusión para todos los casos?', 'mecanismo': 'Separa definiciones, axiomas y pasos permitidos. Una deducción preserva verdad bajo sus hipótesis.', 'prueba': '¿Bastan cien ejemplos para todo natural?', 'contraste': 'Faltan los demás casos o un argumento que los cubra.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n'}
+> {'id': 'prueba', 'nombre': 'Demostración', 'alias': ['prueba matemática', 'teorema'], 'base': ['imp', 'axioma'], 'ayuda': ['conjunto', 'contraejemplo'], 'debajo': ['imp', 'axioma'], 'problema': '¿Cómo justificar una conclusión para todos los casos?', 'mecanismo': 'Separa definiciones, axiomas y pasos permitidos. Una deducción preserva verdad bajo sus hipótesis.', 'prueba': '¿Bastan cien ejemplos para todo natural?', 'contraste': 'Faltan los demás casos o un argumento que los cubra.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n', 'pendiente': False}
 >
 > Si n es múltiplo de 4, es par. El 6 refuta la recíproca.
 >

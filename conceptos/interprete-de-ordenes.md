@@ -9,6 +9,7 @@ temario:
 requiere: []
 prueba: Explica Intérprete de órdenes con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1H
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

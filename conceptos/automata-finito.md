@@ -8,6 +8,10 @@ requiere:
   - estado
 prueba: Explica Autómata finito con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "25"
+bases_propuestas:
+  - lenguaje-formal
+  - maquina-de-estados
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

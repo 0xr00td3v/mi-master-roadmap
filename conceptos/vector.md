@@ -16,6 +16,9 @@ mecanismo: En el plano suma pares por componentes y escala ambas con el mismo n�
 prueba: ¿Cambiar la base cambia el desplazamiento físico?
 contraste: "Cambia los números que lo representan, manteniendo el vector."
 nucleo: false
+modulo: "13"
+bases_propuestas:
+  - coordenadas
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -18,6 +18,9 @@ mecanismo: En un árbol no dirigido conexo y sin ciclos existe un camino simple 
 prueba: ¿Qué crea una arista nueva entre vértices distintos que no eran vecinos?
 contraste: Un ciclo al sumarla al camino anterior.
 nucleo: false
+modulo: "14"
+bases_propuestas:
+  - ciclo
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

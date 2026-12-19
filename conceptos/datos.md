@@ -21,6 +21,9 @@ mecanismo: "Identifica población, regla de selección, unidad observada y valor
 prueba: ¿Más respuestas voluntarias eliminan el sesgo de selección?
 contraste: Pueden reducir variación sin corregir quién participa.
 nucleo: false
+modulo: "16"
+bases_propuestas:
+  - poblacion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

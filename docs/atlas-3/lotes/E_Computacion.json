@@ -1,0 +1,3280 @@
+{
+ "alcance": "Lote parcial. Las referencias externas se resuelven con ATLAS.json. Conservar todo identificador existente.",
+ "orden": [
+  "26",
+  "27",
+  "2G",
+  "28",
+  "29",
+  "2D",
+  "2E",
+  "2I",
+  "2K",
+  "2Q"
+ ],
+ "modulos": {
+  "26": {
+   "id": "26",
+   "nivel": 2,
+   "titulo": "Arquitectura de computadores",
+   "bases": [
+    "1A"
+   ],
+   "fuentes": [
+    "rv3",
+    "arch2",
+    "nand",
+    "spe"
+   ],
+   "conceptos": [
+    {
+     "id": "conjunto-de-instrucciones",
+     "titulo": "Conjunto de instrucciones",
+     "original": false,
+     "bases_directas": [
+      "cpu"
+     ]
+    },
+    {
+     "id": "ensamblador-risc-v",
+     "titulo": "Ensamblador RISC-V",
+     "original": false,
+     "bases_directas": [
+      "conjunto-de-instrucciones"
+     ]
+    },
+    {
+     "id": "convencion-de-llamada",
+     "titulo": "Convención de llamada",
+     "original": false,
+     "bases_directas": [
+      "ensamblador-risc-v",
+      "funcion-de-programa"
+     ]
+    },
+    {
+     "id": "banco-de-registros",
+     "titulo": "Banco de registros",
+     "original": false,
+     "bases_directas": [
+      "registro"
+     ]
+    },
+    {
+     "id": "ruta-de-datos",
+     "titulo": "Ruta de datos",
+     "original": false,
+     "bases_directas": [
+      "unidad-aritmetico-logica",
+      "banco-de-registros"
+     ]
+    },
+    {
+     "id": "unidad-de-control",
+     "titulo": "Unidad de control",
+     "original": false,
+     "bases_directas": [
+      "ruta-de-datos",
+      "instruccion-de-maquina"
+     ]
+    },
+    {
+     "id": "segmentacion",
+     "titulo": "Segmentación",
+     "original": false,
+     "bases_directas": [
+      "unidad-de-control"
+     ]
+    },
+    {
+     "id": "riesgo-de-datos",
+     "titulo": "Riesgo de datos",
+     "original": false,
+     "bases_directas": [
+      "segmentacion"
+     ]
+    },
+    {
+     "id": "localidad",
+     "titulo": "Localidad",
+     "original": false,
+     "bases_directas": [
+      "direccion",
+      "bucle"
+     ]
+    },
+    {
+     "id": "memoria-principal",
+     "titulo": "Memoria principal",
+     "original": false,
+     "bases_directas": [
+      "memoria"
+     ]
+    },
+    {
+     "id": "cache",
+     "titulo": "Caché",
+     "original": false,
+     "bases_directas": [
+      "localidad",
+      "memoria-principal"
+     ]
+    },
+    {
+     "id": "interrupcion",
+     "titulo": "Interrupción",
+     "original": false,
+     "bases_directas": [
+      "cpu"
+     ]
+    },
+    {
+     "id": "entrada-y-salida-mapeada",
+     "titulo": "Entrada y salida mapeada",
+     "original": false,
+     "bases_directas": [
+      "direccion",
+      "entrada-y-salida"
+     ]
+    },
+    {
+     "id": "contador-de-ciclos",
+     "titulo": "Contador de ciclos",
+     "original": false,
+     "bases_directas": [
+      "reloj-digital"
+     ]
+    },
+    {
+     "id": "prediccion-de-saltos",
+     "titulo": "Predicción de saltos",
+     "original": false,
+     "bases_directas": [
+      "segmentacion",
+      "contador-de-programa"
+     ]
+    },
+    {
+     "id": "dma",
+     "titulo": "DMA",
+     "original": false,
+     "bases_directas": [
+      "entrada-y-salida-mapeada",
+      "memoria-principal"
+     ]
+    },
+    {
+     "id": "latencia-de-cache",
+     "titulo": "Latencia de caché",
+     "original": false,
+     "bases_directas": [
+      "cache",
+      "contador-de-ciclos"
+     ]
+    },
+    {
+     "id": "energia-por-operacion",
+     "titulo": "Energía por operación",
+     "original": false,
+     "bases_directas": [
+      "energia",
+      "contador-de-ciclos"
+     ]
+    }
+   ],
+   "evidencia": "Traza una llamada y mide el efecto del orden de acceso en una matriz.",
+   "cs2023": [
+    "AR-Assembly",
+    "AR-Memory",
+    "AR-IO",
+    "AR-Organization",
+    "AR-Performance-Energy",
+    "AR-Security",
+    "SF-Performance"
+   ],
+   "referencias_arxiv": [
+    "1704.04760v1"
+   ],
+   "principal": "rv3",
+   "puentes": [
+    "numero",
+    "valor-posicional",
+    "suma",
+    "resta",
+    "producto",
+    "division",
+    "entero",
+    "potencia",
+    "recta-numerica",
+    "coordenadas",
+    "punto-y-recta",
+    "triangulo",
+    "teorema-de-pitagoras",
+    "distancia",
+    "magnitud",
+    "unidad",
+    "medida",
+    "movimiento",
+    "velocidad",
+    "aceleracion",
+    "masa",
+    "fuerza",
+    "trabajo",
+    "energia"
+   ]
+  },
+  "27": {
+   "id": "27",
+   "nivel": 2,
+   "titulo": "Sistemas y concurrencia",
+   "bases": [
+    "26",
+    "1C",
+    "1B"
+   ],
+   "fuentes": [
+    "xv6",
+    "os",
+    "os2",
+    "conc",
+    "h93",
+    "kern",
+    "kern2"
+   ],
+   "conceptos": [
+    {
+     "id": "cambio-de-contexto",
+     "titulo": "Cambio de contexto",
+     "original": false,
+     "bases_directas": [
+      "contexto-de-proceso",
+      "planificacion"
+     ]
+    },
+    {
+     "id": "tlb",
+     "titulo": "TLB",
+     "original": false,
+     "bases_directas": [
+      "paginacion",
+      "cache"
+     ]
+    },
+    {
+     "id": "fallo-de-pagina",
+     "titulo": "Fallo de página",
+     "original": false,
+     "bases_directas": [
+      "paginacion"
+     ]
+    },
+    {
+     "id": "reemplazo-de-paginas",
+     "titulo": "Reemplazo de páginas",
+     "original": false,
+     "bases_directas": [
+      "fallo-de-pagina"
+     ]
+    },
+    {
+     "id": "semaforo",
+     "titulo": "Semáforo",
+     "original": false,
+     "bases_directas": [
+      "exclusion-mutua"
+     ]
+    },
+    {
+     "id": "variable-de-condicion",
+     "titulo": "Variable de condición",
+     "original": false,
+     "bases_directas": [
+      "mutex"
+     ]
+    },
+    {
+     "id": "espera-circular",
+     "titulo": "Espera circular",
+     "original": false,
+     "bases_directas": [
+      "exclusion-mutua"
+     ]
+    },
+    {
+     "id": "interbloqueo",
+     "titulo": "Interbloqueo",
+     "original": false,
+     "bases_directas": [
+      "espera-circular"
+     ]
+    },
+    {
+     "id": "sistema-de-archivos",
+     "titulo": "Sistema de archivos",
+     "original": false,
+     "bases_directas": [
+      "archivo"
+     ]
+    },
+    {
+     "id": "registro-de-cambios-en-disco",
+     "titulo": "Registro de cambios en disco",
+     "original": false,
+     "bases_directas": [
+      "sistema-de-archivos"
+     ]
+    },
+    {
+     "id": "recuperacion-tras-fallo",
+     "titulo": "Recuperación tras fallo",
+     "original": false,
+     "bases_directas": [
+      "registro-de-cambios-en-disco"
+     ]
+    },
+    {
+     "id": "monitor-de-sincronizacion",
+     "titulo": "Monitor de sincronización",
+     "original": false,
+     "bases_directas": [
+      "variable-de-condicion"
+     ]
+    },
+    {
+     "id": "controlador-de-dispositivo",
+     "titulo": "Controlador de dispositivo",
+     "original": false,
+     "bases_directas": [
+      "interrupcion",
+      "sys"
+     ]
+    },
+    {
+     "id": "maquina-virtual",
+     "titulo": "Máquina virtual",
+     "original": false,
+     "bases_directas": [
+      "so",
+      "conjunto-de-instrucciones"
+     ]
+    },
+    {
+     "id": "hipervisor",
+     "titulo": "Hipervisor",
+     "original": false,
+     "bases_directas": [
+      "maquina-virtual"
+     ]
+    },
+    {
+     "id": "tolerancia-a-fallos",
+     "titulo": "Tolerancia a fallos",
+     "original": false,
+     "bases_directas": [
+      "recuperacion-tras-fallo"
+     ]
+    }
+   ],
+   "evidencia": "Implementa una cola acotada concurrente y justifica sus invariantes.",
+   "cs2023": [
+    "OS-Concurrency",
+    "OS-Devices",
+    "OS-Files",
+    "OS-Advanced-Files",
+    "OS-Virtualization",
+    "OS-Faults",
+    "PDC-Coordination"
+   ],
+   "referencias_arxiv": [],
+   "principal": "xv6",
+   "puentes": [
+    "punto-y-recta",
+    "triangulo",
+    "teorema-de-pitagoras",
+    "distancia",
+    "magnitud",
+    "unidad",
+    "medida",
+    "movimiento",
+    "velocidad",
+    "aceleracion",
+    "masa",
+    "fuerza",
+    "trabajo",
+    "energia"
+   ]
+  },
+  "2G": {
+   "id": "2G",
+   "nivel": 2,
+   "titulo": "Paradigmas de programación",
+   "bases": [
+    "1J",
+    "14"
+   ],
+   "fuentes": [
+    "fp",
+    "sicp",
+    "plp",
+    "prolog",
+    "cst",
+    "rust"
+   ],
+   "conceptos": [
+    {
+     "id": "encapsulacion",
+     "titulo": "Encapsulación",
+     "original": false,
+     "bases_directas": [
+      "tipo",
+      "funcion-de-programa"
+     ]
+    },
+    {
+     "id": "clase",
+     "titulo": "Clase",
+     "original": false,
+     "bases_directas": [
+      "tipo"
+     ]
+    },
+    {
+     "id": "polimorfismo",
+     "titulo": "Polimorfismo",
+     "original": false,
+     "bases_directas": [
+      "clase",
+      "funcion-con-parametros"
+     ]
+    },
+    {
+     "id": "composicion-de-objetos",
+     "titulo": "Composición de objetos",
+     "original": false,
+     "bases_directas": [
+      "clase"
+     ]
+    },
+    {
+     "id": "funcion-pura",
+     "titulo": "Función pura",
+     "original": false,
+     "bases_directas": [
+      "valor-de-retorno"
+     ]
+    },
+    {
+     "id": "inmutabilidad",
+     "titulo": "Inmutabilidad",
+     "original": false,
+     "bases_directas": [
+      "asignacion"
+     ]
+    },
+    {
+     "id": "funcion-de-orden-superior",
+     "titulo": "Función de orden superior",
+     "original": false,
+     "bases_directas": [
+      "funcion-con-parametros",
+      "valor-de-retorno"
+     ]
+    },
+    {
+     "id": "tipo-algebraico",
+     "titulo": "Tipo algebraico",
+     "original": false,
+     "bases_directas": [
+      "tipo",
+      "disyuncion"
+     ]
+    },
+    {
+     "id": "unificacion-logica",
+     "titulo": "Unificación lógica",
+     "original": false,
+     "bases_directas": [
+      "predicado",
+      "variable"
+     ]
+    },
+    {
+     "id": "consulta-declarativa",
+     "titulo": "Consulta declarativa",
+     "original": false,
+     "bases_directas": [
+      "predicado"
+     ]
+    },
+    {
+     "id": "propiedad-de-recursos",
+     "titulo": "Propiedad de recursos",
+     "original": false,
+     "bases_directas": [
+      "tipo",
+      "asignacion"
+     ]
+    }
+   ],
+   "evidencia": "Resuelve el mismo problema de árboles con dos paradigmas y explica cómo cambia el estado y la facilidad de prueba.",
+   "cs2023": [
+    "FPL-OOP",
+    "FPL-Functional",
+    "FPL-Constructs"
+   ],
+   "referencias_arxiv": [],
+   "principal": "fp",
+   "puentes": []
+  },
+  "28": {
+   "id": "28",
+   "nivel": 2,
+   "titulo": "Lenguajes y compiladores",
+   "bases": [
+    "25",
+    "1A",
+    "2G"
+   ],
+   "fuentes": [
+    "interp",
+    "pl",
+    "comp",
+    "llvm",
+    "flow"
+   ],
+   "conceptos": [
+    {
+     "id": "paradigma-funcional",
+     "titulo": "Paradigma funcional",
+     "original": false,
+     "bases_directas": [
+      "funcion-pura"
+     ]
+    },
+    {
+     "id": "objeto-de-programacion",
+     "titulo": "Objeto de programación",
+     "original": false,
+     "bases_directas": [
+      "clase"
+     ]
+    },
+    {
+     "id": "cierre-lexico",
+     "titulo": "Cierre léxico",
+     "original": false,
+     "bases_directas": [
+      "ambito",
+      "funcion-de-programa"
+     ]
+    },
+    {
+     "id": "analisis-lexico",
+     "titulo": "Análisis léxico",
+     "original": false,
+     "bases_directas": [
+      "cadena-formal"
+     ]
+    },
+    {
+     "id": "gramatica-de-expresiones",
+     "titulo": "Gramática de expresiones",
+     "original": false,
+     "bases_directas": [
+      "gramatica-libre-de-contexto"
+     ]
+    },
+    {
+     "id": "analisis-sintactico",
+     "titulo": "Análisis sintáctico",
+     "original": false,
+     "bases_directas": [
+      "analisis-lexico",
+      "gramatica-de-expresiones"
+     ]
+    },
+    {
+     "id": "arbol-de-sintaxis-abstracta",
+     "titulo": "Árbol de sintaxis abstracta",
+     "original": false,
+     "bases_directas": [
+      "analisis-sintactico"
+     ]
+    },
+    {
+     "id": "semantica-operacional",
+     "titulo": "Semántica operacional",
+     "original": false,
+     "bases_directas": [
+      "arbol-de-sintaxis-abstracta",
+      "maquina-de-estados"
+     ]
+    },
+    {
+     "id": "sistema-de-tipos",
+     "titulo": "Sistema de tipos",
+     "original": false,
+     "bases_directas": [
+      "tipo",
+      "arbol-de-sintaxis-abstracta"
+     ]
+    },
+    {
+     "id": "enlace-de-nombres",
+     "titulo": "Enlace de nombres",
+     "original": false,
+     "bases_directas": [
+      "arbol-de-sintaxis-abstracta",
+      "ambito"
+     ]
+    },
+    {
+     "id": "entorno-de-evaluacion",
+     "titulo": "Entorno de evaluación",
+     "original": false,
+     "bases_directas": [
+      "enlace-de-nombres"
+     ]
+    },
+    {
+     "id": "interprete",
+     "titulo": "Intérprete",
+     "original": false,
+     "bases_directas": [
+      "entorno-de-evaluacion",
+      "semantica-operacional"
+     ]
+    },
+    {
+     "id": "codigo-intermedio",
+     "titulo": "Código intermedio",
+     "original": false,
+     "bases_directas": [
+      "arbol-de-sintaxis-abstracta"
+     ]
+    },
+    {
+     "id": "recoleccion-de-basura",
+     "titulo": "Recolección de basura",
+     "original": false,
+     "bases_directas": [
+      "entorno-de-evaluacion",
+      "reserva-dinamica"
+     ]
+    },
+    {
+     "id": "precedencia",
+     "titulo": "Precedencia",
+     "original": false,
+     "bases_directas": [
+      "gramatica-de-expresiones"
+     ]
+    },
+    {
+     "id": "maquina-de-pila",
+     "titulo": "Máquina de pila",
+     "original": false,
+     "bases_directas": [
+      "pila",
+      "instruccion-de-maquina"
+     ]
+    },
+    {
+     "id": "bytecode",
+     "titulo": "Bytecode",
+     "original": false,
+     "bases_directas": [
+      "codigo-intermedio",
+      "maquina-de-pila"
+     ]
+    },
+    {
+     "id": "analisis-de-flujo-de-datos",
+     "titulo": "Análisis de flujo de datos",
+     "original": false,
+     "bases_directas": [
+      "codigo-intermedio",
+      "grafo"
+     ]
+    }
+   ],
+   "evidencia": "Entrega un intérprete con cierres y pruebas de alcance léxico.",
+   "cs2023": [
+    "FPL-Types",
+    "FPL-Translation",
+    "FPL-Abstraction",
+    "FPL-Syntax",
+    "FPL-Semantics",
+    "FPL-Analysis",
+    "FPL-Code",
+    "FPL-Run-Time",
+    "FPL-Pragmatics",
+    "FPL-Design"
+   ],
+   "referencias_arxiv": [
+    "1708.08021v2"
+   ],
+   "principal": "interp",
+   "puentes": []
+  },
+  "29": {
+   "id": "29",
+   "nivel": 2,
+   "titulo": "Bases de datos",
+   "bases": [
+    "1B"
+   ],
+   "fuentes": [
+    "h96",
+    "pp",
+    "db1",
+    "sql2",
+    "dbc",
+    "tok",
+    "tg"
+   ],
+   "conceptos": [
+    {
+     "id": "entidad",
+     "titulo": "Entidad",
+     "original": false,
+     "bases_directas": [
+      "propiedad"
+     ]
+    },
+    {
+     "id": "modelo-relacional",
+     "titulo": "Modelo relacional",
+     "original": false,
+     "bases_directas": [
+      "relacion",
+      "entidad"
+     ]
+    },
+    {
+     "id": "clave-primaria",
+     "titulo": "Clave primaria",
+     "original": false,
+     "bases_directas": [
+      "modelo-relacional"
+     ]
+    },
+    {
+     "id": "clave-foranea",
+     "titulo": "Clave foránea",
+     "original": false,
+     "bases_directas": [
+      "clave-primaria"
+     ]
+    },
+    {
+     "id": "algebra-relacional",
+     "titulo": "Álgebra relacional",
+     "original": false,
+     "bases_directas": [
+      "modelo-relacional",
+      "operaciones-de-conjuntos"
+     ]
+    },
+    {
+     "id": "sql",
+     "titulo": "SQL",
+     "original": false,
+     "bases_directas": [
+      "modelo-relacional"
+     ]
+    },
+    {
+     "id": "combinacion-de-tablas",
+     "titulo": "Combinación de tablas",
+     "original": false,
+     "bases_directas": [
+      "sql",
+      "clave-foranea"
+     ]
+    },
+    {
+     "id": "dependencia-funcional",
+     "titulo": "Dependencia funcional",
+     "original": false,
+     "bases_directas": [
+      "modelo-relacional"
+     ]
+    },
+    {
+     "id": "normalizacion",
+     "titulo": "Normalización",
+     "original": false,
+     "bases_directas": [
+      "dependencia-funcional"
+     ]
+    },
+    {
+     "id": "indice",
+     "titulo": "Índice",
+     "original": false,
+     "bases_directas": [
+      "modelo-relacional",
+      "arbol"
+     ]
+    },
+    {
+     "id": "plan-de-consulta",
+     "titulo": "Plan de consulta",
+     "original": false,
+     "bases_directas": [
+      "indice",
+      "sql"
+     ]
+    },
+    {
+     "id": "transaccion",
+     "titulo": "Transacción",
+     "original": false,
+     "bases_directas": [
+      "sql"
+     ]
+    },
+    {
+     "id": "aislamiento",
+     "titulo": "Aislamiento",
+     "original": false,
+     "bases_directas": [
+      "transaccion"
+     ]
+    },
+    {
+     "id": "durabilidad",
+     "titulo": "Durabilidad",
+     "original": false,
+     "bases_directas": [
+      "transaccion"
+     ]
+    },
+    {
+     "id": "cardinalidad-de-relacion",
+     "titulo": "Cardinalidad de relación",
+     "original": false,
+     "bases_directas": [
+      "entidad",
+      "cardinalidad"
+     ]
+    },
+    {
+     "id": "null-en-sql",
+     "titulo": "NULL en SQL",
+     "original": false,
+     "bases_directas": [
+      "sql"
+     ]
+    },
+    {
+     "id": "agrupacion-sql",
+     "titulo": "Agrupación SQL",
+     "original": false,
+     "bases_directas": [
+      "sql"
+     ]
+    },
+    {
+     "id": "union-relacional",
+     "titulo": "Unión relacional",
+     "original": false,
+     "bases_directas": [
+      "algebra-relacional"
+     ]
+    },
+    {
+     "id": "vista",
+     "titulo": "Vista",
+     "original": false,
+     "bases_directas": [
+      "sql"
+     ]
+    },
+    {
+     "id": "forma-normal-de-boyce-codd",
+     "titulo": "Forma normal de Boyce-Codd",
+     "original": false,
+     "bases_directas": [
+      "normalizacion"
+     ]
+    }
+   ],
+   "evidencia": "Normaliza una biblioteca y compara planes con y sin índice.",
+   "cs2023": [
+    "DM-Core",
+    "DM-Modeling",
+    "DM-Relational",
+    "DM-Querying"
+   ],
+   "referencias_arxiv": [
+    "1712.01208v3"
+   ],
+   "principal": "h96",
+   "puentes": []
+  },
+  "2D": {
+   "id": "2D",
+   "nivel": 2,
+   "titulo": "Inteligencia artificial y aprendizaje",
+   "bases": [
+    "21",
+    "22",
+    "24"
+   ],
+   "fuentes": [
+    "ia",
+    "aimab",
+    "ml",
+    "ss",
+    "ml3",
+    "stats5"
+   ],
+   "conceptos": [
+    {
+     "id": "espacio-de-estados",
+     "titulo": "Espacio de estados",
+     "original": false,
+     "bases_directas": [
+      "grafo"
+     ]
+    },
+    {
+     "id": "heuristica",
+     "titulo": "Heurística",
+     "original": false,
+     "bases_directas": [
+      "algoritmo",
+      "espacio-de-estados"
+     ]
+    },
+    {
+     "id": "a-estrella",
+     "titulo": "A estrella",
+     "original": false,
+     "bases_directas": [
+      "heuristica",
+      "algoritmo-de-dijkstra"
+     ]
+    },
+    {
+     "id": "satisfaccion-de-restricciones",
+     "titulo": "Satisfacción de restricciones",
+     "original": false,
+     "bases_directas": [
+      "relacion"
+     ]
+    },
+    {
+     "id": "proceso-de-decision-de-markov",
+     "titulo": "Proceso de decisión de Markov",
+     "original": false,
+     "bases_directas": [
+      "espacio-de-estados",
+      "cond"
+     ]
+    },
+    {
+     "id": "aprendizaje-supervisado",
+     "titulo": "Aprendizaje supervisado",
+     "original": false,
+     "bases_directas": [
+      "datos",
+      "funcion"
+     ]
+    },
+    {
+     "id": "clasificacion",
+     "titulo": "Clasificación",
+     "original": false,
+     "bases_directas": [
+      "aprendizaje-supervisado"
+     ]
+    },
+    {
+     "id": "particion-de-datos",
+     "titulo": "Partición de datos",
+     "original": false,
+     "bases_directas": [
+      "aprendizaje-supervisado"
+     ]
+    },
+    {
+     "id": "sobreajuste",
+     "titulo": "Sobreajuste",
+     "original": false,
+     "bases_directas": [
+      "particion-de-datos"
+     ]
+    },
+    {
+     "id": "validacion-cruzada",
+     "titulo": "Validación cruzada",
+     "original": false,
+     "bases_directas": [
+      "sobreajuste"
+     ]
+    },
+    {
+     "id": "regularizacion",
+     "titulo": "Regularización",
+     "original": false,
+     "bases_directas": [
+      "sobreajuste"
+     ]
+    },
+    {
+     "id": "agrupamiento",
+     "titulo": "Agrupamiento",
+     "original": false,
+     "bases_directas": [
+      "distancia",
+      "datos"
+     ]
+    },
+    {
+     "id": "agente-racional",
+     "titulo": "Agente racional",
+     "original": false,
+     "bases_directas": [
+      "estado",
+      "algoritmo"
+     ]
+    },
+    {
+     "id": "minimax",
+     "titulo": "Minimax",
+     "original": false,
+     "bases_directas": [
+      "arbol",
+      "agente-racional"
+     ]
+    },
+    {
+     "id": "representacion-del-conocimiento",
+     "titulo": "Representación del conocimiento",
+     "original": false,
+     "bases_directas": [
+      "predicado",
+      "relacion"
+     ]
+    },
+    {
+     "id": "red-bayesiana",
+     "titulo": "Red bayesiana",
+     "original": false,
+     "bases_directas": [
+      "teorema-de-bayes",
+      "grafo"
+     ]
+    },
+    {
+     "id": "arbol-de-decision",
+     "titulo": "Árbol de decisión",
+     "original": false,
+     "bases_directas": [
+      "clasificacion",
+      "arbol"
+     ]
+    },
+    {
+     "id": "regresion-logistica",
+     "titulo": "Regresión logística",
+     "original": false,
+     "bases_directas": [
+      "clasificacion",
+      "exponencial"
+     ]
+    },
+    {
+     "id": "matriz-de-confusion",
+     "titulo": "Matriz de confusión",
+     "original": false,
+     "bases_directas": [
+      "clasificacion",
+      "matriz"
+     ]
+    },
+    {
+     "id": "calibracion",
+     "titulo": "Calibración",
+     "original": false,
+     "bases_directas": [
+      "matriz-de-confusion",
+      "prob"
+     ]
+    },
+    {
+     "id": "fuga-de-datos",
+     "titulo": "Fuga de datos",
+     "original": false,
+     "bases_directas": [
+      "particion-de-datos"
+     ]
+    }
+   ],
+   "evidencia": "Compara un clasificador con una referencia simple sin contaminar el conjunto de prueba.",
+   "cs2023": [
+    "AI-Introduction",
+    "AI-Search",
+    "AI-ML",
+    "AI-Probability"
+   ],
+   "referencias_arxiv": [
+    "1810.03993v2",
+    "1907.10597v3",
+    "1807.00956v1",
+    "1712.01208v3",
+    "1603.02754v3"
+   ],
+   "principal": "ia",
+   "puentes": []
+  },
+  "2E": {
+   "id": "2E",
+   "nivel": 2,
+   "titulo": "Gráficos por computador",
+   "bases": [
+    "21",
+    "19"
+   ],
+   "fuentes": [
+    "gfx",
+    "render",
+    "img",
+    "vision"
+   ],
+   "conceptos": [
+    {
+     "id": "transformacion-afin",
+     "titulo": "Transformación afín",
+     "original": false,
+     "bases_directas": [
+      "transformacion-lineal"
+     ]
+    },
+    {
+     "id": "proyeccion",
+     "titulo": "Proyección",
+     "original": false,
+     "bases_directas": [
+      "transformacion-afin"
+     ]
+    },
+    {
+     "id": "camara",
+     "titulo": "Cámara",
+     "original": false,
+     "bases_directas": [
+      "proyeccion"
+     ]
+    },
+    {
+     "id": "rayo",
+     "titulo": "Rayo",
+     "original": false,
+     "bases_directas": [
+      "vector",
+      "punto-y-recta"
+     ]
+    },
+    {
+     "id": "interseccion",
+     "titulo": "Intersección",
+     "original": false,
+     "bases_directas": [
+      "rayo",
+      "algebra"
+     ]
+    },
+    {
+     "id": "normal-de-superficie",
+     "titulo": "Normal de superficie",
+     "original": false,
+     "bases_directas": [
+      "ortogonalidad"
+     ]
+    },
+    {
+     "id": "espacio-de-color",
+     "titulo": "Espacio de color",
+     "original": false,
+     "bases_directas": [
+      "pixel"
+     ]
+    },
+    {
+     "id": "material",
+     "titulo": "Material",
+     "original": false,
+     "bases_directas": [
+      "espacio-de-color"
+     ]
+    },
+    {
+     "id": "iluminacion",
+     "titulo": "Iluminación",
+     "original": false,
+     "bases_directas": [
+      "material",
+      "normal-de-superficie"
+     ]
+    },
+    {
+     "id": "malla-geometrica",
+     "titulo": "Malla geométrica",
+     "original": false,
+     "bases_directas": [
+      "triangulo",
+      "coordenadas"
+     ]
+    },
+    {
+     "id": "rasterizacion",
+     "titulo": "Rasterización",
+     "original": false,
+     "bases_directas": [
+      "proyeccion",
+      "malla-geometrica",
+      "pixel"
+     ]
+    },
+    {
+     "id": "antialiasing",
+     "titulo": "Antialiasing",
+     "original": false,
+     "bases_directas": [
+      "rasterizacion"
+     ]
+    },
+    {
+     "id": "coordenadas-homogeneas",
+     "titulo": "Coordenadas homogéneas",
+     "original": false,
+     "bases_directas": [
+      "matriz"
+     ]
+    },
+    {
+     "id": "interpolacion-baricentrica",
+     "titulo": "Interpolación baricéntrica",
+     "original": false,
+     "bases_directas": [
+      "triangulo",
+      "proporciones"
+     ]
+    },
+    {
+     "id": "textura",
+     "titulo": "Textura",
+     "original": false,
+     "bases_directas": [
+      "espacio-de-color",
+      "malla-geometrica"
+     ]
+    }
+   ],
+   "evidencia": "Renderiza una escena y explica un artefacto de muestreo.",
+   "cs2023": [
+    "GIT-Fundamentals",
+    "GIT-Rendering",
+    "GIT-Modeling"
+   ],
+   "referencias_arxiv": [
+    "1512.03385v1",
+    "2003.08934v2"
+   ],
+   "principal": "gfx",
+   "puentes": [
+    "pixel"
+   ]
+  },
+  "2I": {
+   "id": "2I",
+   "nivel": 2,
+   "titulo": "Ciencia de datos reproducible",
+   "bases": [
+    "19",
+    "16"
+   ],
+   "fuentes": [
+    "data",
+    "stats4",
+    "viz",
+    "j",
+    "science"
+   ],
+   "conceptos": [
+    {
+     "id": "diccionario-de-datos",
+     "titulo": "Diccionario de datos",
+     "original": false,
+     "bases_directas": [
+      "lectura-de-tablas",
+      "dato-e-informacion"
+     ]
+    },
+    {
+     "id": "dato-ausente",
+     "titulo": "Dato ausente",
+     "original": false,
+     "bases_directas": [
+      "diccionario-de-datos"
+     ]
+    },
+    {
+     "id": "dato-atipico",
+     "titulo": "Dato atípico",
+     "original": false,
+     "bases_directas": [
+      "datos",
+      "mediana"
+     ]
+    },
+    {
+     "id": "union-de-conjuntos-de-datos",
+     "titulo": "Unión de conjuntos de datos",
+     "original": false,
+     "bases_directas": [
+      "diccionario-de-datos",
+      "conjunto"
+     ]
+    },
+    {
+     "id": "limpieza-de-datos",
+     "titulo": "Limpieza de datos",
+     "original": false,
+     "bases_directas": [
+      "dato-ausente",
+      "dato-atipico"
+     ]
+    },
+    {
+     "id": "procedencia",
+     "titulo": "Procedencia",
+     "original": false,
+     "bases_directas": [
+      "diccionario-de-datos"
+     ]
+    },
+    {
+     "id": "exploracion-de-datos",
+     "titulo": "Exploración de datos",
+     "original": false,
+     "bases_directas": [
+      "limpieza-de-datos"
+     ]
+    },
+    {
+     "id": "escala-visual",
+     "titulo": "Escala visual",
+     "original": false,
+     "bases_directas": [
+      "exploracion-de-datos"
+     ]
+    },
+    {
+     "id": "incertidumbre-grafica",
+     "titulo": "Incertidumbre gráfica",
+     "original": false,
+     "bases_directas": [
+      "escala-visual",
+      "varianza"
+     ]
+    },
+    {
+     "id": "cuaderno-reproducible",
+     "titulo": "Cuaderno reproducible",
+     "original": false,
+     "bases_directas": [
+      "procedencia",
+      "python"
+     ]
+    }
+   ],
+   "evidencia": "Guarda en tu carpeta un cuaderno que parta de un CSV sin modificar y rehaga una gráfica tras reiniciar el núcleo.",
+   "cs2023": [
+    "DM-Data",
+    "DM-Analytics",
+    "GIT-Visualization",
+    "SPD-Interactive"
+   ],
+   "referencias_arxiv": [
+    "1803.09010v8"
+   ],
+   "principal": "data",
+   "puentes": []
+  },
+  "2K": {
+   "id": "2K",
+   "nivel": 2,
+   "titulo": "Programación paralela y distribuida inicial",
+   "bases": [
+    "27",
+    "1D"
+   ],
+   "fuentes": [
+    "hpc",
+    "openmp",
+    "dist2",
+    "conc"
+   ],
+   "conceptos": [
+    {
+     "id": "paralelismo-de-datos",
+     "titulo": "Paralelismo de datos",
+     "original": false,
+     "bases_directas": [
+      "hilo",
+      "secuencia-indexada"
+     ]
+    },
+    {
+     "id": "paralelismo-de-tareas",
+     "titulo": "Paralelismo de tareas",
+     "original": false,
+     "bases_directas": [
+      "hilo"
+     ]
+    },
+    {
+     "id": "paso-de-mensajes",
+     "titulo": "Paso de mensajes",
+     "original": false,
+     "bases_directas": [
+      "proceso",
+      "red"
+     ]
+    },
+    {
+     "id": "seccion-critica",
+     "titulo": "Sección crítica",
+     "original": false,
+     "bases_directas": [
+      "exclusion-mutua"
+     ]
+    },
+    {
+     "id": "barrera",
+     "titulo": "Barrera",
+     "original": false,
+     "bases_directas": [
+      "hilo"
+     ]
+    },
+    {
+     "id": "reduccion-asociativa",
+     "titulo": "Reducción asociativa",
+     "original": false,
+     "bases_directas": [
+      "paralelismo-de-datos",
+      "suma"
+     ]
+    },
+    {
+     "id": "orden-parcial-de-eventos",
+     "titulo": "Orden parcial de eventos",
+     "original": false,
+     "bases_directas": [
+      "orden-parcial",
+      "paso-de-mensajes"
+     ]
+    },
+    {
+     "id": "fallo-parcial",
+     "titulo": "Fallo parcial",
+     "original": false,
+     "bases_directas": [
+      "paso-de-mensajes"
+     ]
+    },
+    {
+     "id": "aceleracion-paralela",
+     "titulo": "Aceleración paralela",
+     "original": false,
+     "bases_directas": [
+      "paralelismo-de-tareas",
+      "division"
+     ]
+    }
+   ],
+   "evidencia": "Compara una suma serial y una paralela y explica por qué los decimales y el orden de reducción pueden cambiar el resultado.",
+   "cs2023": [
+    "FPL-Parallel",
+    "PDC-Programs",
+    "PDC-Communication"
+   ],
+   "referencias_arxiv": [],
+   "principal": "hpc",
+   "puentes": [
+    "punto-y-recta",
+    "triangulo",
+    "teorema-de-pitagoras",
+    "distancia",
+    "magnitud",
+    "unidad",
+    "medida",
+    "movimiento",
+    "velocidad",
+    "aceleracion",
+    "masa",
+    "fuerza",
+    "trabajo",
+    "energia"
+   ]
+  },
+  "2Q": {
+   "id": "2Q",
+   "nivel": 2,
+   "titulo": "Ingeniería de datos",
+   "bases": [
+    "29",
+    "2I"
+   ],
+   "fuentes": [
+    "dwh",
+    "nosql",
+    "beam",
+    "bdat",
+    "db1"
+   ],
+   "conceptos": [
+    {
+     "id": "grano-de-un-hecho",
+     "titulo": "Grano de un hecho",
+     "original": false,
+     "bases_directas": [
+      "modelo-relacional"
+     ]
+    },
+    {
+     "id": "tabla-de-dimensiones",
+     "titulo": "Tabla de dimensiones",
+     "original": false,
+     "bases_directas": [
+      "grano-de-un-hecho",
+      "clave-primaria"
+     ]
+    },
+    {
+     "id": "modelo-documental",
+     "titulo": "Modelo documental",
+     "original": false,
+     "bases_directas": [
+      "diccionario-de-datos",
+      "diccionario"
+     ]
+    },
+    {
+     "id": "etl",
+     "titulo": "ETL",
+     "original": false,
+     "bases_directas": [
+      "limpieza-de-datos",
+      "sql"
+     ]
+    },
+    {
+     "id": "flujo-de-eventos",
+     "titulo": "Flujo de eventos",
+     "original": false,
+     "bases_directas": [
+      "diccionario-de-datos"
+     ]
+    },
+    {
+     "id": "ventana-temporal",
+     "titulo": "Ventana temporal",
+     "original": false,
+     "bases_directas": [
+      "flujo-de-eventos"
+     ]
+    },
+    {
+     "id": "procesamiento-por-lotes",
+     "titulo": "Procesamiento por lotes",
+     "original": false,
+     "bases_directas": [
+      "etl"
+     ]
+    },
+    {
+     "id": "linaje",
+     "titulo": "Linaje",
+     "original": false,
+     "bases_directas": [
+      "procedencia",
+      "etl"
+     ]
+    },
+    {
+     "id": "garantia-de-entrega",
+     "titulo": "Garantía de entrega",
+     "original": false,
+     "bases_directas": [
+      "flujo-de-eventos"
+     ]
+    },
+    {
+     "id": "contrato-de-datos",
+     "titulo": "Contrato de datos",
+     "original": false,
+     "bases_directas": [
+      "diccionario-de-datos",
+      "modelo-relacional"
+     ]
+    }
+   ],
+   "evidencia": "Procesa eventos retrasados y duplicados en lote y por ventanas. Reconcílialos con una referencia SQL y explica diferencias.",
+   "cs2023": [
+    "DM-NoSQL",
+    "DM-Unstructured"
+   ],
+   "referencias_arxiv": [],
+   "principal": "dwh",
+   "puentes": []
+  }
+ },
+ "fuentes": {
+  "ss": {
+   "id": "ss",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "Brown · Viendo la teoría",
+   "url": "https://seeing-theory.brown.edu/es.html",
+   "orientacion": "Capítulos 1–6. Predice una distribución y contrástala variando la muestra.",
+   "buscar": "Inferencia Bayesiana",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "16",
+    "22",
+    "2D"
+   ]
+  },
+  "data": {
+   "id": "data",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Data Carpentry · Spreadsheets",
+   "url": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/",
+   "orientacion": "Organiza observaciones, tipos, valores ausentes y exportación. Conserva los datos sin procesar.",
+   "buscar": "Formatting",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1E",
+    "2I"
+   ]
+  },
+  "stats4": {
+   "id": "stats4",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Wickham et al. · R for Data Science, 2.ª ed.",
+   "url": "https://r4ds.hadley.nz/",
+   "orientacion": "Usa el ciclo importar, ordenar, transformar y representar. Repite una limpieza por código.",
+   "buscar": "Data transformation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "1 Data visualization",
+     "url": "https://r4ds.hadley.nz/data-visualize.html"
+    },
+    {
+     "seccion": "3 Data transformation",
+     "url": "https://r4ds.hadley.nz/data-transform.html"
+    },
+    {
+     "seccion": "5 Data tidying",
+     "url": "https://r4ds.hadley.nz/data-tidy.html"
+    }
+   ],
+   "modulos": [
+    "2I"
+   ]
+  },
+  "viz": {
+   "id": "viz",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Wilke · Fundamentals of Data Visualization",
+   "url": "https://clauswilke.com/dataviz/",
+   "orientacion": "Elige escalas, color, incertidumbre y relaciones según la pregunta y la audiencia.",
+   "buscar": "uncertainty",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "4 Color scales",
+     "url": "https://clauswilke.com/dataviz/color-basics.html"
+    },
+    {
+     "seccion": "16 Visualizing uncertainty",
+     "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+    }
+   ],
+   "modulos": [
+    "2I"
+   ]
+  },
+  "science": {
+   "id": "science",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "MIT · Computational Thinking",
+   "url": "https://computationalthinking.mit.edu/Fall24/",
+   "orientacion": "Combina imágenes, datos y modelos dinámicos en cuadernos con resultados reproducibles.",
+   "buscar": "Images",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2I"
+   ]
+  },
+  "nand": {
+   "id": "nand",
+   "area": "Electrónica y diseño digital",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Nand2Tetris · Laboratorios 1–12",
+   "url": "https://www.nand2tetris.org/course",
+   "orientacion": "Usa 1–6 para hardware, 7–8 para máquina virtual y 9–12 para lenguaje, compilador y servicios del sistema.",
+   "buscar": "Computer Architecture",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "18",
+    "26"
+   ]
+  },
+  "cst": {
+   "id": "cst",
+   "area": "Primeros programas y herramientas",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "Harvard · CS50P",
+   "url": "https://cs50.harvard.edu/python/",
+   "orientacion": "Practica excepciones, archivos, clases y pruebas unitarias con tareas autocorregibles donde estén disponibles.",
+   "buscar": "Unit Tests",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [],
+   "modulos": [
+    "19",
+    "1J",
+    "2G"
+   ]
+  },
+  "j": {
+   "id": "j",
+   "area": "Primeros programas y herramientas",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Project Jupyter · Try Jupyter",
+   "url": "https://jupyter.org/try",
+   "orientacion": "Ejecuta un cuaderno pequeño en el navegador y reinicia el núcleo para verificar el orden de las celdas.",
+   "buscar": "JupyterLab",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [],
+   "modulos": [
+    "2I"
+   ]
+  },
+  "sicp": {
+   "id": "sicp",
+   "area": "Primeros programas y herramientas",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "SICP · Edición comparada",
+   "url": "https://sicp.sourceacademy.org/",
+   "orientacion": "Capítulos 1–4. Relaciona abstracción, estado y evaluación con intérpretes pequeños.",
+   "buscar": "Abstraction",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2G"
+   ]
+  },
+  "rust": {
+   "id": "rust",
+   "area": "C, arquitectura y memoria",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Rust Book · Ownership",
+   "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html",
+   "orientacion": "Contrasta propiedad, referencias y préstamos con gestión manual. Usa ejemplos de la sección 4.",
+   "buscar": "Ownership",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2G"
+   ]
+  },
+  "rv3": {
+   "id": "rv3",
+   "area": "C, arquitectura y memoria",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "RISC-V · RV32I v2.1",
+   "url": "https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html",
+   "orientacion": "Consulta estado visible, formatos de instrucción, saltos y operaciones de carga y almacenamiento.",
+   "buscar": "registers",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "26"
+   ]
+  },
+  "arch2": {
+   "id": "arch2",
+   "area": "C, arquitectura y memoria",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "CMU 15-213 · Computer Systems",
+   "url": "https://www.cs.cmu.edu/~213/schedule.html",
+   "orientacion": "Selecciona programación de máquina, jerarquía de memoria, caché y enlazado. Relaciona una traza de C con ensamblador.",
+   "buscar": "Machine Programming",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1A",
+    "26"
+   ]
+  },
+  "spe": {
+   "id": "spe",
+   "area": "C, arquitectura y memoria",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "SPEC CPU 2017 · Overview",
+   "url": "https://www.spec.org/cpu2017/Docs/overview.html",
+   "orientacion": "Estudia las métricas speed y rate y las reglas de comparación. Diseña tu propio ensayo sin atribuirle resultados SPEC.",
+   "buscar": "SPECspeed",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "26",
+    "34",
+    "3G"
+   ]
+  },
+  "fp": {
+   "id": "fp",
+   "area": "Algoritmos, lenguajes y teoría",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Cornell · OCaml Programming",
+   "url": "https://cs3110.github.io/textbook/cover.html",
+   "orientacion": "Tipos algebraicos, recursión, funciones de orden superior y módulos. Modela un árbol de sintaxis.",
+   "buscar": "Higher-Order",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "3. Data and Types",
+     "url": "https://cs3110.github.io/textbook/chapters/data/intro.html"
+    },
+    {
+     "seccion": "4. Higher-Order Programming",
+     "url": "https://cs3110.github.io/textbook/chapters/hop/intro.html"
+    },
+    {
+     "seccion": "5.2. Modules",
+     "url": "https://cs3110.github.io/textbook/chapters/modules/modules.html"
+    }
+   ],
+   "modulos": [
+    "2G",
+    "T1"
+   ]
+  },
+  "plp": {
+   "id": "plp",
+   "area": "Algoritmos, lenguajes y teoría",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "SWI-Prolog · Primeros pasos",
+   "url": "https://www.swi-prolog.org/pldoc/man?section=quickstart",
+   "orientacion": "Relaciona hechos, reglas, consultas y variables lógicas con una pequeña base de conocimiento.",
+   "buscar": "query",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2G"
+   ]
+  },
+  "pl": {
+   "id": "pl",
+   "area": "Algoritmos, lenguajes y teoría",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Krishnamurthi · PLAI",
+   "url": "https://plai.org/",
+   "orientacion": "Construye semánticas alternativas de alcance y tipos a través del intérprete del libro.",
+   "buscar": "Programming Languages",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://www.plai.org/",
+   "atajos": [],
+   "modulos": [
+    "28"
+   ]
+  },
+  "interp": {
+   "id": "interp",
+   "area": "Algoritmos, lenguajes y teoría",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Nystrom · Crafting Interpreters",
+   "url": "https://craftinginterpreters.com/contents.html",
+   "orientacion": "Partes II y III. Contrasta recorrer un árbol y ejecutar bytecode. Prueba cierres y recolección de memoria.",
+   "buscar": "Closures",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "28"
+   ]
+  },
+  "comp": {
+   "id": "comp",
+   "area": "Algoritmos, lenguajes y teoría",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "Cornell CS4120 · Compilers",
+   "url": "https://www.cs.cornell.edu/courses/cs4120/2023sp/",
+   "orientacion": "Desde sintaxis y análisis semántico hasta representación intermedia y optimización. Inspecciona un programa breve.",
+   "buscar": "compilers",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "28"
+   ]
+  },
+  "llvm": {
+   "id": "llvm",
+   "area": "Algoritmos, lenguajes y teoría",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "LLVM · My First Language Frontend",
+   "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html",
+   "orientacion": "Capítulos de analizador, AST y generación de IR. Fija una versión compatible de las herramientas.",
+   "buscar": "Code Generation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "28"
+   ]
+  },
+  "os": {
+   "id": "os",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Wisconsin · OSTEP",
+   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+   "orientacion": "Elige Processes, Paging, Concurrency y Persistence. Cruza cada capítulo con simulaciones y preguntas.",
+   "buscar": "Paging",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "Processes",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf"
+    },
+    {
+     "seccion": "Address Spaces",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf"
+    },
+    {
+     "seccion": "Concurrency and Threads",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf"
+    },
+    {
+     "seccion": "Process API",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+    },
+    {
+     "seccion": "Locks",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+    },
+    {
+     "seccion": "Files and Directories",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+    }
+   ],
+   "modulos": [
+    "1C",
+    "27"
+   ]
+  },
+  "os2": {
+   "id": "os2",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "OSTEP · Homework",
+   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/Homework/homework.html",
+   "orientacion": "Ejecuta los simuladores de planificación, paginación y concurrencia. Contrasta con trazas calculadas a mano.",
+   "buscar": "scheduling",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1C",
+    "27"
+   ]
+  },
+  "xv6": {
+   "id": "xv6",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "MIT 6.1810 · Calendario 2024",
+   "url": "https://pdos.csail.mit.edu/6.1810/2024/schedule.html",
+   "orientacion": "Relaciona lecturas de xv6 con laboratorios de llamadas, tablas de páginas y sistema de archivos.",
+   "buscar": "page tables",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [
+    {
+     "seccion": "Lab util: Unix utilities",
+     "url": "https://pdos.csail.mit.edu/6.1810/2024/labs/util.html"
+    },
+    {
+     "seccion": "Lab syscall: System calls",
+     "url": "https://pdos.csail.mit.edu/6.1810/2024/labs/syscall.html"
+    },
+    {
+     "seccion": "Lab pgtbl: Page tables",
+     "url": "https://pdos.csail.mit.edu/6.1810/2024/labs/pgtbl.html"
+    },
+    {
+     "seccion": "Lab lock: Parallelism/locking",
+     "url": "https://pdos.csail.mit.edu/6.1810/2024/labs/lock.html"
+    }
+   ],
+   "modulos": [
+    "27"
+   ]
+  },
+  "h93": {
+   "id": "h93",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Linux · pthreads(7)",
+   "url": "https://man7.org/linux/man-pages/man7/pthreads.7.html",
+   "orientacion": "Clasifica atributos compartidos y propios de cada hilo. Da un ejemplo de sincronización necesaria.",
+   "buscar": "threads",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1C",
+    "27"
+   ]
+  },
+  "conc": {
+   "id": "conc",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Downey · The Little Book of Semaphores",
+   "url": "https://greenteapress.com/wp/semaphores/",
+   "orientacion": "Resuelve barreras, exclusión y productor-consumidor mediante trazas de intercalado.",
+   "buscar": "synchronization",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "27",
+    "2K"
+   ]
+  },
+  "dist2": {
+   "id": "dist2",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Cambridge · Distributed Systems",
+   "url": "https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf",
+   "orientacion": "Relojes, modelos de fallos, replicación y consistencia. Escribe dos historias de eventos y ordénalas.",
+   "buscar": "logical clocks",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2K",
+    "32"
+   ]
+  },
+  "hpc": {
+   "id": "hpc",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "LLNL · Introduction to Parallel Computing",
+   "url": "https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial",
+   "orientacion": "Estima paralelismo, particionado, balance y aceleración posible. Mide varias escalas.",
+   "buscar": "Amdahl",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2K",
+    "34"
+   ]
+  },
+  "openmp": {
+   "id": "openmp",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "LLNL · OpenMP",
+   "url": "https://hpc-tutorials.llnl.gov/openmp/",
+   "orientacion": "Practica región paralela, reparto de bucles y reducción. Contrasta contra la referencia serial.",
+   "buscar": "OpenMP",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2K",
+    "34"
+   ]
+  },
+  "h96": {
+   "id": "h96",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "PostgreSQL · Tutorial SQL",
+   "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+   "orientacion": "Capítulo 2. Practica creación, consultas, joins, agregación y actualización sobre datos ficticios.",
+   "buscar": "Joins",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "2.3. Creating a New Table",
+     "url": "https://www.postgresql.org/docs/current/tutorial-table.html"
+    },
+    {
+     "seccion": "2.6. Joins Between Tables",
+     "url": "https://www.postgresql.org/docs/current/tutorial-join.html"
+    },
+    {
+     "seccion": "2.7. Aggregate Functions",
+     "url": "https://www.postgresql.org/docs/current/tutorial-agg.html"
+    },
+    {
+     "seccion": "2.8. Updates",
+     "url": "https://www.postgresql.org/docs/current/tutorial-update.html"
+    }
+   ],
+   "modulos": [
+    "29",
+    "2L"
+   ]
+  },
+  "pp": {
+   "id": "pp",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "PostgreSQL · Definición de datos",
+   "url": "https://www.postgresql.org/docs/current/ddl.html",
+   "orientacion": "Capítulo 5. Claves, restricciones, esquemas y particiones. Comprueba la integridad ante datos erróneos.",
+   "buscar": "Constraints",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "29"
+   ]
+  },
+  "sql2": {
+   "id": "sql2",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "PostgreSQL · Control de concurrencia",
+   "url": "https://www.postgresql.org/docs/current/mvcc.html",
+   "orientacion": "Capítulo de aislamiento, bloqueos y consistencia. Compara anomalías con dos transacciones locales.",
+   "buscar": "Transaction Isolation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "13.1. Introduction",
+     "url": "https://www.postgresql.org/docs/current/mvcc-intro.html"
+    },
+    {
+     "seccion": "13.2. Transaction Isolation",
+     "url": "https://www.postgresql.org/docs/current/transaction-iso.html"
+    },
+    {
+     "seccion": "13.3. Explicit Locking",
+     "url": "https://www.postgresql.org/docs/current/explicit-locking.html"
+    }
+   ],
+   "modulos": [
+    "29",
+    "33"
+   ]
+  },
+  "db1": {
+   "id": "db1",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "CMU 15-445 · Database Systems, 2024",
+   "url": "https://15445.courses.cs.cmu.edu/fall2024/schedule.html",
+   "orientacion": "Usa el calendario de almacenamiento, índices, operadores y recuperación para preparar un motor pequeño.",
+   "buscar": "Indexes",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [],
+   "modulos": [
+    "29",
+    "2Q",
+    "33"
+   ]
+  },
+  "dbc": {
+   "id": "dbc",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "SQLite · Architecture",
+   "url": "https://www.sqlite.org/arch.html",
+   "orientacion": "Sigue el camino de una consulta desde el parser hasta la máquina virtual, árbol y paginador.",
+   "buscar": "Pager",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "29",
+    "33"
+   ]
+  },
+  "nosql": {
+   "id": "nosql",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "MongoDB · Data Modeling",
+   "url": "https://www.mongodb.com/docs/manual/data-modeling/",
+   "orientacion": "Compara incrustar y referenciar documentos a partir del patrón de lectura y escritura.",
+   "buscar": "embedding",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2Q"
+   ]
+  },
+  "dwh": {
+   "id": "dwh",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Kimball Group · Modelado dimensional",
+   "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/",
+   "orientacion": "Declara el grano de cada hecho antes de definir dimensiones y medidas. Comprueba dobles conteos.",
+   "buscar": "Grain",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2Q"
+   ]
+  },
+  "beam": {
+   "id": "beam",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Apache Beam · Basics",
+   "url": "https://beam.apache.org/documentation/basics/",
+   "orientacion": "Modela una tubería con colecciones, transformaciones y ventanas. Distingue tiempo de evento y procesamiento.",
+   "buscar": "window",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2Q",
+    "3O"
+   ]
+  },
+  "bdat": {
+   "id": "bdat",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Apache Spark · Quick Start",
+   "url": "https://spark.apache.org/docs/latest/quick-start.html",
+   "orientacion": "Prueba transformación y agregación antes de distribuir datos. Compara con un cálculo local.",
+   "buscar": "DataFrame",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2Q",
+    "3O"
+   ]
+  },
+  "ia": {
+   "id": "ia",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Berkeley · CS188 Textbook",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/",
+   "orientacion": "Búsqueda, restricciones, juegos, decisiones, inferencia y aprendizaje. Explica por qué elegir un método por problema.",
+   "buscar": "Minimax",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "1.4 Informed Search",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html"
+    },
+    {
+     "seccion": "2.1 Constraint Satisfaction Problems",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/csps.html"
+    },
+    {
+     "seccion": "3.2 Minimax",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/minimax.html"
+    },
+    {
+     "seccion": "4.3 Value Iteration",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html"
+    },
+    {
+     "seccion": "5.1 Reinforcement Learning",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html"
+    },
+    {
+     "seccion": "6.3 Bayesian Network Representation",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/representation.html"
+    }
+   ],
+   "modulos": [
+    "2D",
+    "T2",
+    "3N"
+   ]
+  },
+  "ml": {
+   "id": "ml",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "James et al. · ISL",
+   "url": "https://www.statlearning.com/",
+   "orientacion": "Empieza por regresión, clasificación y remuestreo. Escoge el itinerario de laboratorios en R o Python.",
+   "buscar": "classification",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [],
+   "modulos": [
+    "2D"
+   ]
+  },
+  "ml3": {
+   "id": "ml3",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Curso",
+   "idioma": "ES",
+   "nombre": "Google · Curso intensivo de aprendizaje automático",
+   "url": "https://developers.google.com/machine-learning/crash-course?hl=es",
+   "orientacion": "Complementa regresión, clasificación y preparación de datos mediante ejercicios guiados.",
+   "buscar": "regresión",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "atajos": [],
+   "modulos": [
+    "2D"
+   ]
+  },
+  "stats5": {
+   "id": "stats5",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "scikit-learn · Common Pitfalls",
+   "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+   "orientacion": "Practica partición, canalizaciones y semillas. Compara el resultado antes y después de corregir una fuga de datos.",
+   "buscar": "Data leakage",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2D",
+    "35",
+    "3J"
+   ]
+  },
+  "vision": {
+   "id": "vision",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "MIT · Foundations of Computer Vision",
+   "url": "https://visionbook.mit.edu/",
+   "orientacion": "Imágenes, filtros, geometría y cámaras. Deriva el modelo antes de entrenar una red.",
+   "buscar": "camera",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2E",
+    "37"
+   ]
+  },
+  "img": {
+   "id": "img",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "scikit-image · Ejemplos",
+   "url": "https://scikit-image.org/docs/stable/auto_examples/index.html",
+   "orientacion": "Compara filtros, bordes y segmentación en la misma imagen sintética.",
+   "buscar": "segmentation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2E",
+    "37"
+   ]
+  },
+  "gfx": {
+   "id": "gfx",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Shirley et al. · Ray Tracing in One Weekend",
+   "url": "https://raytracing.github.io/",
+   "orientacion": "Desde vectores, rayos y esferas hasta materiales y cámara. Comprueba cada etapa con una escena mínima.",
+   "buscar": "Ray Tracing in One Weekend",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2E"
+   ]
+  },
+  "render": {
+   "id": "render",
+   "area": "Inteligencia artificial, aprendizaje y gráficos",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Pharr, Jakob y Humphreys · PBRT 4",
+   "url": "https://pbr-book.org/4ed/contents",
+   "orientacion": "Geometría, radiometría, muestreo e integración de transporte de luz. Mide la varianza.",
+   "buscar": "Light Transport",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2E",
+    "T3",
+    "37"
+   ]
+  },
+  "flow": {
+   "id": "flow",
+   "area": "Talleres de profundización",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Cornell · Dataflow analysis",
+   "url": "https://www.cs.cornell.edu/courses/cs4120/2023sp/notes/dataflow/",
+   "orientacion": "Traza el grafo de flujo y calcula variables vivas hasta estabilizar conjuntos.",
+   "buscar": "Control flow graphs",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "28"
+   ]
+  },
+  "prolog": {
+   "id": "prolog",
+   "area": "Talleres de profundización",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "The Power of Prolog",
+   "url": "https://www.metalevel.at/prolog",
+   "orientacion": "Sigue la relación entre predicados y consultas. Practica unificación con una relación familiar ficticia.",
+   "buscar": "Prolog",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2G",
+    "T2"
+   ]
+  },
+  "aimab": {
+   "id": "aimab",
+   "area": "Talleres de profundización",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Poole y Mackworth · Artificial Intelligence, 3.ª ed.",
+   "url": "https://artint.info/3e/html/ArtInt3e.html",
+   "orientacion": "Estudia representación, razonamiento y planificación determinista e incierta. Contrasta agentes con información parcial.",
+   "buscar": "Deterministic Planning",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2D",
+    "T2"
+   ]
+  },
+  "kern": {
+   "id": "kern",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Linux · Control Group v2",
+   "url": "https://docs.kernel.org/admin-guide/cgroup-v2.html",
+   "orientacion": "Compara límites y reparto de recursos de procesos con diferentes cargas. Analiza datos de ejemplo.",
+   "buscar": "CPU",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "27",
+    "T4"
+   ]
+  },
+  "kern2": {
+   "id": "kern2",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Linux · Filesystems",
+   "url": "https://docs.kernel.org/filesystems/index.html",
+   "orientacion": "Localiza VFS y dos sistemas concretos. Relaciona abstracción, persistencia y recuperación.",
+   "buscar": "VFS",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "27"
+   ]
+  },
+  "tok": {
+   "id": "tok",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "PostgreSQL · Privileges",
+   "url": "https://www.postgresql.org/docs/current/ddl-priv.html",
+   "orientacion": "Estudia GRANT y REVOKE y comprueba con tablas de juguete la separación entre propietario y lector.",
+   "buscar": "grant",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "29",
+    "T4"
+   ]
+  },
+  "tg": {
+   "id": "tg",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "PostgreSQL · Row Security Policies",
+   "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+   "orientacion": "Comprueba la visibilidad esperada de datos sintéticos para cada perfil mediante pruebas de autorización.",
+   "buscar": "policy",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "29",
+    "T4"
+   ]
+  }
+ },
+ "cs2023": [
+  {
+   "unidad": "AI-Introduction",
+   "area": "AI",
+   "tema": "Fundamental Issues",
+   "pagina": 5,
+   "modulo": "2D",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=5",
+   "fuente_apoyo": "ia"
+  },
+  {
+   "unidad": "AI-Search",
+   "area": "AI",
+   "tema": "Search",
+   "pagina": 6,
+   "modulo": "2D",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=6",
+   "fuente_apoyo": "ia"
+  },
+  {
+   "unidad": "AI-ML",
+   "area": "AI",
+   "tema": "Machine Learning",
+   "pagina": 9,
+   "modulo": "2D",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=9",
+   "fuente_apoyo": "ia"
+  },
+  {
+   "unidad": "AI-Probability",
+   "area": "AI",
+   "tema": "Probabilistic Representation and Reasoning",
+   "pagina": 15,
+   "modulo": "2D",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=15",
+   "fuente_apoyo": "ia"
+  },
+  {
+   "unidad": "AR-Assembly",
+   "area": "AR",
+   "tema": "Assembly Level Machine Organization",
+   "pagina": 41,
+   "modulo": "26",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=41",
+   "fuente_apoyo": "rv3"
+  },
+  {
+   "unidad": "AR-Memory",
+   "area": "AR",
+   "tema": "Memory Hierarchy",
+   "pagina": 42,
+   "modulo": "26",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=42",
+   "fuente_apoyo": "rv3"
+  },
+  {
+   "unidad": "AR-IO",
+   "area": "AR",
+   "tema": "Interfacing and Communication",
+   "pagina": 43,
+   "modulo": "26",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=43",
+   "fuente_apoyo": "rv3"
+  },
+  {
+   "unidad": "AR-Organization",
+   "area": "AR",
+   "tema": "Functional Organization",
+   "pagina": 44,
+   "modulo": "26",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=44",
+   "fuente_apoyo": "rv3"
+  },
+  {
+   "unidad": "AR-Performance-Energy",
+   "area": "AR",
+   "tema": "Performance and Energy Efficiency",
+   "pagina": 44,
+   "modulo": "26",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=44",
+   "fuente_apoyo": "rv3"
+  },
+  {
+   "unidad": "AR-Security",
+   "area": "AR",
+   "tema": "Secure Processor Architectures",
+   "pagina": 45,
+   "modulo": "26",
+   "estado": "Parcial",
+   "pendiente": "Documentar garantías de aislamiento y controles de privilegio de una arquitectura.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=45",
+   "fuente_apoyo": "rv3"
+  },
+  {
+   "unidad": "DM-Data",
+   "area": "DM",
+   "tema": "The Role of Data and the Data Life Cycle",
+   "pagina": 53,
+   "modulo": "2I",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=53",
+   "fuente_apoyo": "data"
+  },
+  {
+   "unidad": "DM-Core",
+   "area": "DM",
+   "tema": "Core Database System Concepts",
+   "pagina": 53,
+   "modulo": "29",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=53",
+   "fuente_apoyo": "h96"
+  },
+  {
+   "unidad": "DM-Modeling",
+   "area": "DM",
+   "tema": "Data Modeling",
+   "pagina": 54,
+   "modulo": "29",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=54",
+   "fuente_apoyo": "h96"
+  },
+  {
+   "unidad": "DM-Relational",
+   "area": "DM",
+   "tema": "Relational Databases",
+   "pagina": 55,
+   "modulo": "29",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=55",
+   "fuente_apoyo": "h96"
+  },
+  {
+   "unidad": "DM-Querying",
+   "area": "DM",
+   "tema": "Query Construction",
+   "pagina": 56,
+   "modulo": "29",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=56",
+   "fuente_apoyo": "h96"
+  },
+  {
+   "unidad": "DM-NoSQL",
+   "area": "DM",
+   "tema": "NoSQL Systems",
+   "pagina": 58,
+   "modulo": "2Q",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=58",
+   "fuente_apoyo": "dwh"
+  },
+  {
+   "unidad": "DM-Analytics",
+   "area": "DM",
+   "tema": "Data Analytics",
+   "pagina": 60,
+   "modulo": "2I",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=60",
+   "fuente_apoyo": "data"
+  },
+  {
+   "unidad": "DM-Unstructured",
+   "area": "DM",
+   "tema": "Semi-structured and Unstructured Databases",
+   "pagina": 60,
+   "modulo": "2Q",
+   "estado": "Parcial",
+   "pendiente": "Contrastar documentos, texto libre y datos semiestructurados en una misma búsqueda.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=60",
+   "fuente_apoyo": "dwh"
+  },
+  {
+   "unidad": "FPL-OOP",
+   "area": "FPL",
+   "tema": "Object-Oriented Programming",
+   "pagina": 68,
+   "modulo": "2G",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=68",
+   "fuente_apoyo": "fp"
+  },
+  {
+   "unidad": "FPL-Functional",
+   "area": "FPL",
+   "tema": "Functional Programming",
+   "pagina": 69,
+   "modulo": "2G",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=69",
+   "fuente_apoyo": "fp"
+  },
+  {
+   "unidad": "FPL-Parallel",
+   "area": "FPL",
+   "tema": "Parallel and Distributed Computing",
+   "pagina": 73,
+   "modulo": "2K",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=73",
+   "fuente_apoyo": "hpc"
+  },
+  {
+   "unidad": "FPL-Types",
+   "area": "FPL",
+   "tema": "Type Systems",
+   "pagina": 74,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=74",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Translation",
+   "area": "FPL",
+   "tema": "Language Translation and Execution",
+   "pagina": 77,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=77",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Abstraction",
+   "area": "FPL",
+   "tema": "Program Abstraction and Representation",
+   "pagina": 78,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=78",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Syntax",
+   "area": "FPL",
+   "tema": "Syntax Analysis",
+   "pagina": 79,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=79",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Semantics",
+   "area": "FPL",
+   "tema": "Compiler Semantic Analysis",
+   "pagina": 79,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=79",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Analysis",
+   "area": "FPL",
+   "tema": "Program Analysis and Analyzers",
+   "pagina": 80,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=80",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Code",
+   "area": "FPL",
+   "tema": "Code Generation",
+   "pagina": 80,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=80",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Run-Time",
+   "area": "FPL",
+   "tema": "Run-time Behavior and Systems",
+   "pagina": 81,
+   "modulo": "28",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=81",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Constructs",
+   "area": "FPL",
+   "tema": "Advanced Programming Constructs",
+   "pagina": 82,
+   "modulo": "2G",
+   "estado": "Parcial",
+   "pendiente": "Contrastar evaluación perezosa, iteradores y continuaciones.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=82",
+   "fuente_apoyo": "fp"
+  },
+  {
+   "unidad": "FPL-Pragmatics",
+   "area": "FPL",
+   "tema": "Language Pragmatics",
+   "pagina": 82,
+   "modulo": "28",
+   "estado": "Parcial",
+   "pendiente": "Medir consecuencias del modelo de ejecución al elegir lenguaje.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=82",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "FPL-Design",
+   "area": "FPL",
+   "tema": "Design Principles of Programming Languages",
+   "pagina": 84,
+   "modulo": "28",
+   "estado": "Parcial",
+   "pendiente": "Justificar la coherencia y ergonomía de un minilenguaje.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=84",
+   "fuente_apoyo": "interp"
+  },
+  {
+   "unidad": "GIT-Fundamentals",
+   "area": "GIT",
+   "tema": "Fundamental Concepts",
+   "pagina": 93,
+   "modulo": "2E",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=93",
+   "fuente_apoyo": "gfx"
+  },
+  {
+   "unidad": "GIT-Visualization",
+   "area": "GIT",
+   "tema": "Visualization",
+   "pagina": 94,
+   "modulo": "2I",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=94",
+   "fuente_apoyo": "data"
+  },
+  {
+   "unidad": "GIT-Rendering",
+   "area": "GIT",
+   "tema": "Applied Rendering and Techniques",
+   "pagina": 95,
+   "modulo": "2E",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=95",
+   "fuente_apoyo": "gfx"
+  },
+  {
+   "unidad": "GIT-Modeling",
+   "area": "GIT",
+   "tema": "Geometric Modeling",
+   "pagina": 96,
+   "modulo": "2E",
+   "estado": "Parcial",
+   "pendiente": "Añadir curvas, superficies y edición de mallas.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=96",
+   "fuente_apoyo": "gfx"
+  },
+  {
+   "unidad": "OS-Concurrency",
+   "area": "OS",
+   "tema": "Concurrency",
+   "pagina": 146,
+   "modulo": "27",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=146",
+   "fuente_apoyo": "xv6"
+  },
+  {
+   "unidad": "OS-Devices",
+   "area": "OS",
+   "tema": "Device management",
+   "pagina": 149,
+   "modulo": "27",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=149",
+   "fuente_apoyo": "xv6"
+  },
+  {
+   "unidad": "OS-Files",
+   "area": "OS",
+   "tema": "File Systems API and Implementation",
+   "pagina": 150,
+   "modulo": "27",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=150",
+   "fuente_apoyo": "xv6"
+  },
+  {
+   "unidad": "OS-Advanced-Files",
+   "area": "OS",
+   "tema": "Advanced File systems",
+   "pagina": 150,
+   "modulo": "27",
+   "estado": "Parcial",
+   "pendiente": "Incorporar réplicas, instantáneas y semántica de sistemas de archivos distribuidos.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=150",
+   "fuente_apoyo": "xv6"
+  },
+  {
+   "unidad": "OS-Virtualization",
+   "area": "OS",
+   "tema": "Virtualization",
+   "pagina": 151,
+   "modulo": "27",
+   "estado": "Parcial",
+   "pendiente": "Distinguir hipervisor, contenedor y aislamiento de recursos en un diagrama de ejecución.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=151",
+   "fuente_apoyo": "xv6"
+  },
+  {
+   "unidad": "OS-Faults",
+   "area": "OS",
+   "tema": "Fault tolerance",
+   "pagina": 152,
+   "modulo": "27",
+   "estado": "Parcial",
+   "pendiente": "Delimitar el modelo de fallos y mecanismos de recuperación del núcleo.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=152",
+   "fuente_apoyo": "xv6"
+  },
+  {
+   "unidad": "PDC-Programs",
+   "area": "PDC",
+   "tema": "Programs",
+   "pagina": 157,
+   "modulo": "2K",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=157",
+   "fuente_apoyo": "hpc"
+  },
+  {
+   "unidad": "PDC-Communication",
+   "area": "PDC",
+   "tema": "Communication",
+   "pagina": 158,
+   "modulo": "2K",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=158",
+   "fuente_apoyo": "hpc"
+  },
+  {
+   "unidad": "PDC-Coordination",
+   "area": "PDC",
+   "tema": "Coordination",
+   "pagina": 160,
+   "modulo": "27",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=160",
+   "fuente_apoyo": "xv6"
+  },
+  {
+   "unidad": "SF-Performance",
+   "area": "SF",
+   "tema": "System Performance",
+   "pagina": 232,
+   "modulo": "26",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=232",
+   "fuente_apoyo": "rv3"
+  },
+  {
+   "unidad": "SPD-Interactive",
+   "area": "SPD",
+   "tema": "Interactive Computing Platforms",
+   "pagina": 246,
+   "modulo": "2I",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=246",
+   "fuente_apoyo": "data"
+  }
+ ],
+ "version": "3.0",
+ "puentes": [
+  "dato-e-informacion",
+  "estado",
+  "representacion",
+  "descomposicion",
+  "correspondencia-uno-a-uno",
+  "magnitud-y-orden",
+  "comparacion-de-cantidades",
+  "agrupacion-decimal",
+  "lectura-de-tablas",
+  "objeto",
+  "propiedad",
+  "definicion",
+  "logica",
+  "negacion",
+  "conjuncion",
+  "disyuncion",
+  "predicado",
+  "algoritmo",
+  "python",
+  "expresion",
+  "asignacion",
+  "tipo",
+  "bucle",
+  "funcion-de-programa",
+  "funcion-con-parametros",
+  "valor-de-retorno",
+  "diccionario",
+  "numero",
+  "valor-posicional",
+  "suma",
+  "resta",
+  "producto",
+  "division",
+  "entero",
+  "fraccion",
+  "proporciones",
+  "potencia",
+  "variable",
+  "algebra",
+  "recta-numerica",
+  "coordenadas",
+  "funcion",
+  "exponencial",
+  "punto-y-recta",
+  "triangulo",
+  "teorema-de-pitagoras",
+  "distancia",
+  "vector",
+  "producto-escalar",
+  "magnitud",
+  "unidad",
+  "medida",
+  "dos-estados-distinguibles",
+  "bit",
+  "sistema-binario",
+  "pixel",
+  "conjunto",
+  "operaciones-de-conjuntos",
+  "producto-cartesiano",
+  "relacion",
+  "orden-parcial",
+  "grafo",
+  "camino",
+  "ciclo",
+  "arbol",
+  "cardinalidad",
+  "maquina-de-estados",
+  "poblacion",
+  "datos",
+  "mediana",
+  "espacio-muestral",
+  "evento",
+  "prob",
+  "cond",
+  "teorema-de-bayes",
+  "variable-aleatoria",
+  "distribucion-discreta",
+  "esperanza",
+  "varianza",
+  "algebra-de-boole",
+  "puerta",
+  "multiplexor",
+  "acarreo",
+  "sumador-completo",
+  "unidad-aritmetico-logica",
+  "reloj-digital",
+  "biestable",
+  "registro",
+  "memoria",
+  "instruccion-de-maquina",
+  "contador-de-programa",
+  "cpu",
+  "c",
+  "ambito",
+  "direccion",
+  "puntero",
+  "reserva-dinamica",
+  "entrada-y-salida",
+  "secuencia-indexada",
+  "pila",
+  "so",
+  "sys",
+  "proceso",
+  "archivo",
+  "hilo",
+  "planificacion",
+  "virtual",
+  "paginacion",
+  "condicion-de-carrera",
+  "exclusion-mutua",
+  "mutex",
+  "contexto-de-proceso",
+  "red",
+  "movimiento",
+  "velocidad",
+  "aceleracion",
+  "masa",
+  "fuerza",
+  "trabajo",
+  "energia",
+  "matriz",
+  "espacio-vectorial",
+  "transformacion-lineal",
+  "ortogonalidad",
+  "algoritmo-voraz",
+  "caminos-minimos",
+  "algoritmo-de-dijkstra",
+  "alfabeto-formal",
+  "cadena-formal",
+  "lenguaje-formal",
+  "gramatica-libre-de-contexto"
+ ]
+}

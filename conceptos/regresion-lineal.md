@@ -6,9 +6,12 @@ aliases:
 area: inteligencia-artificial
 temario:
   - cs-ai-ml
-requiere: []
+requiere:
+  - covarianza
+  - media
 prueba: Explica Regresión lineal con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "22"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

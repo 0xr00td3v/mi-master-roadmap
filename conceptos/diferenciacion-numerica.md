@@ -12,6 +12,9 @@ mecanismo: Compara valores a ambos lados. La diferencia central divide f(x+h) �
 prueba: ¿Qué pasa con el error al dividir h por dos?
 contraste: El término h² se reduce a un cuarto. Con precisión finita acaba dominando el redondeo.
 nucleo: true
+modulo: "15"
+bases_propuestas:
+  - derivada
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

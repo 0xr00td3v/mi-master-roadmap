@@ -65,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-7 --cantida
 **Meta** · explica con un ejemplo «Types of Numbers» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conteo
-> {'id': 'division', 'nombre': 'División', 'alias': ['cociente', 'resto', 'división euclídea'], 'base': ['producto', 'cero'], 'ayuda': ['orden'], 'debajo': ['producto'], 'problema': '¿Cuántos grupos completos caben y qué queda fuera?', 'mecanismo': 'Para n natural y d positivo, busca el mayor múltiplo de d que no exceda n. Escribe n=dq+r. El resto cumple 0 ≤ r < d. Con d=0 ese intervalo es vacío.', 'prueba': '¿Es 23=5×3+8 una división euclídea válida?', 'contraste': 'La igualdad es cierta. Aún cabe un grupo. La descomposición pedida es 5×4+3.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Divisi%C3%B3n'}
+> {'id': 'division', 'nombre': 'División', 'alias': ['cociente', 'división euclídea'], 'base': ['producto', 'cero'], 'ayuda': ['orden'], 'debajo': ['producto'], 'problema': '¿Cuántos grupos completos caben y qué queda fuera?', 'mecanismo': 'Para n natural y d positivo, busca el mayor múltiplo de d que no exceda n. Escribe n=dq+r. El resto cumple 0 ≤ r < d. Con d=0 ese intervalo es vacío.', 'prueba': '¿Es 23=5×3+8 una división euclídea válida?', 'contraste': 'La igualdad es cierta. Aún cabe un grupo. La descomposición pedida es 5×4+3.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Divisi%C3%B3n', 'pendiente': False}
 >
 > Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
 >

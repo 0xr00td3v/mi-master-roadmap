@@ -4,9 +4,11 @@ titulo: Acoplamiento
 area: fundamentos-de-programacion
 temario:
   - cs-sdf-practices
-requiere: []
+requiere:
+  - modularidad
 prueba: Explica Acoplamiento con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 2A
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

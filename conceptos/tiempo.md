@@ -16,6 +16,9 @@ mecanismo: Define inicio y fin de la misma operación. Distingue duración indiv
 prueba: ¿Duplicar trabajadores reduce a la mitad cada espera?
 contraste: Puede aumentar la capacidad sin cambiar el tiempo de servicio individual.
 nucleo: false
+modulo: 1I
+bases_propuestas:
+  - enlace-de-red
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

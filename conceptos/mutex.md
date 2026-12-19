@@ -6,6 +6,9 @@ requiere:
   - paralelo
 prueba: Explica Mutex con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1C
+bases_propuestas:
+  - exclusion-mutua
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

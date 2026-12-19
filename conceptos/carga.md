@@ -16,6 +16,7 @@ mecanismo: La corriente media es carga neta que atraviesa una sección por unida
 prueba: ¿Cuántos amperios corresponden a 6 C en 3 s?
 contraste: "Dos en promedio, sin determinar los valores instantáneos."
 nucleo: false
+modulo: "17"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

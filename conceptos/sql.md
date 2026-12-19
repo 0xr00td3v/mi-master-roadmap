@@ -22,6 +22,9 @@ mecanismo: "Una consulta declara columnas, fuentes y condiciones. En SQLite se t
 prueba: ¿Añadir un índice cambia el conjunto de identificadores en un filtro determinista sobre los mismos datos?
 contraste: Los identificadores deben coincidir. Sin ORDER BY puede cambiar el orden observado.
 nucleo: false
+modulo: "29"
+bases_propuestas:
+  - modelo-relacional
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -6,19 +6,27 @@ Elige una pregunta. Baja un paso, comprueba una predicción y vuelve con Atrás.
 
 ## Acarreo
 
+**¿De dónde sale el grupo de ocho?**
+
 Ficha · [[acarreo|Acarreo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acarreo)
 
-Explica Acarreo con un ejemplo propio y un caso límite.
+Base para este ejemplo · [[sistema-binario|Sistema binario]]
+
+En 3 bits, ¿cuánto dan 110 + 011 y cuál es el acarreo de salida?
 
 ## Accesibilidad
 
 Ficha · [[accesibilidad|Accesibilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Accesibilidad)
+
+Base para este ejemplo · [[investigacion-con-usuarios|Investigación con usuarios]]
 
 Explica Accesibilidad con un ejemplo propio y un caso límite.
 
 ## Acoplamiento
 
 Ficha · [[acoplamiento|Acoplamiento]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acoplamiento)
+
+Base para este ejemplo · [[modularidad|Modularidad]]
 
 Explica Acoplamiento con un ejemplo propio y un caso límite.
 
@@ -226,6 +234,16 @@ Explora por debajo · [[memoria|Memoria]]
 > [!tip]- Contraste después del intento
 > Ocho. Los índices comienzan en cero.
 
+## Atención
+
+**¿Cómo mezcla un modelo la información de varias palabras para interpretar una?**
+
+Ficha · [[atencion|Atención]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Atenci%C3%B3n)
+
+Base para este ejemplo · [[representacion-distribuida|Representación distribuida]] · [[producto-escalar|Producto escalar]] · [[exponencial|Exponencial]] · [[softmax|Softmax]] · [[promedio-ponderado|Promedio ponderado]]
+
+Con q = (0, 1) y claves (1, 0), (0, 1), (1, 1), ¿qué posición recibe menos peso y por qué?
+
 ## Autómata finito
 
 Ficha · [[automata-finito|Autómata finito]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Aut%C3%B3mata%20finito)
@@ -299,6 +317,8 @@ Hacia arriba · [[byte|Byte]] · [[estado|Estado]] · [[memoria|Memoria]] · [[r
 
 Ficha · [[bucle|Bucle]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bucle)
 
+Base para este ejemplo · [[algoritmo|Algoritmo]]
+
 Explica Bucle con un ejemplo propio y un caso límite.
 
 ## Búfer
@@ -310,6 +330,8 @@ Explica Búfer con un ejemplo propio y un caso límite.
 ## Búsqueda binaria
 
 Ficha · [[busqueda-binaria|Búsqueda binaria]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=B%C3%BAsqueda%20binaria)
+
+Base para este ejemplo · [[secuencia-indexada|Secuencia indexada]] · [[bucle|Bucle]]
 
 Explica Búsqueda binaria con un ejemplo propio y un caso límite.
 
@@ -374,6 +396,8 @@ Hacia arriba · [[pagina|Página de SQLite]]
 
 Ficha · [[cadena-de-c|Cadena de C]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cadena%20de%20C)
 
+Base para este ejemplo · [[array|Array]] · [[terminador-nulo|Terminador nulo]]
+
 Explica Cadena de C con un ejemplo propio y un caso límite.
 
 ## Camino crítico
@@ -385,6 +409,8 @@ Explica Camino crítico con un ejemplo propio y un caso límite.
 ## Cancelación
 
 Ficha · [[cancelacion|Cancelación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cancelaci%C3%B3n)
+
+Base para este ejemplo · [[punto-flotante|Punto flotante]] · [[redondeo|Redondeo]]
 
 Explica Cancelación con un ejemplo propio y un caso límite.
 
@@ -522,6 +548,8 @@ Un algoritmo hace 3n² + 100n pasos. ¿Cuál es su orden y por qué domina?
 
 Ficha · [[comportamiento-indefinido|Comportamiento indefinido]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Comportamiento%20indefinido)
 
+Base para este ejemplo · [[c|C]] · [[tipo|Tipo de dato]]
+
 Explica Comportamiento indefinido con un ejemplo propio y un caso límite.
 
 ## Concurrencia
@@ -568,11 +596,15 @@ Hacia arriba · [[cero|Cero]] · [[datos|Muestra estadística]] · [[numero|Núm
 
 Ficha · [[conservacion-de-energia|Conservación de energía]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conservaci%C3%B3n%20de%20energ%C3%ADa)
 
+Base para este ejemplo · [[energia|Energía]]
+
 Explica Conservación de energía con un ejemplo propio y un caso límite.
 
 ## Contador de programa
 
 Ficha · [[contador-de-programa|Contador de programa]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contador%20de%20programa)
+
+Base para este ejemplo · [[registro|Registro]] · [[instruccion-de-maquina|Instrucción de máquina]]
 
 Explica Contador de programa con un ejemplo propio y un caso límite.
 
@@ -666,6 +698,8 @@ Hacia arriba · [[causalidad|Causalidad]] · [[recuerdo|Recuperación activa]]
 
 Ficha · [[coordenadas-homogeneas|Coordenadas homogéneas]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Coordenadas%20homog%C3%A9neas)
 
+Base para este ejemplo · [[matriz|Transformación lineal]]
+
 Explica Coordenadas homogéneas con un ejemplo propio y un caso límite.
 
 ## Cortocircuito
@@ -757,6 +791,16 @@ Hacia arriba · [[induccion|Inducción matemática]] · [[invariante|Invariante]
 
 > [!tip]- Contraste después del intento
 > Faltan los demás casos o un argumento que los cubra.
+
+## Demostración por casos
+
+**¿Cómo sé que mi regla siempre funciona sin probar todos los casos?**
+
+Ficha · [[demostracion-por-casos|Demostración por casos]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n%20por%20casos)
+
+Base para este ejemplo · [[prueba|Demostración]] · [[contraejemplo|Contraejemplo]]
+
+Demuestra que el último dígito de n² nunca es 7.
 
 ## Derivada
 
@@ -961,6 +1005,8 @@ Hacia arriba · [[circuito|Circuito eléctrico]]
 
 Ficha · [[enlazador|Enlazador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Enlazador)
 
+Base para este ejemplo · [[compilador|Compilador]]
+
 Explica Enlazador con un ejemplo propio y un caso límite.
 
 ## Entropía de Shannon
@@ -1076,17 +1122,23 @@ Explica Exclusión mutua con un ejemplo propio y un caso límite.
 
 Ficha · [[exec|exec]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=exec)
 
+Base para este ejemplo · [[proceso|Proceso]] · [[sys|Llamada al sistema]]
+
 Explica exec con un ejemplo propio y un caso límite.
 
 ## Fallo de página
 
 Ficha · [[fallo-de-pagina|Fallo de página]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fallo%20de%20p%C3%A1gina)
 
+Base para este ejemplo · [[paginacion|Paginación]]
+
 Explica Fallo de página con un ejemplo propio y un caso límite.
 
 ## fork
 
 Ficha · [[fork|fork]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=fork)
+
+Base para este ejemplo · [[proceso|Proceso]] · [[sys|Llamada al sistema]]
 
 Explica fork con un ejemplo propio y un caso límite.
 
@@ -1147,6 +1199,16 @@ Hacia arriba · [[limite|Límite]] · [[logaritmo|Logaritmo]] · [[matriz|Transf
 > [!tip]- Contraste después del intento
 > Sí. La inyectividad es una exigencia adicional.
 
+## Función con parámetros
+
+**¿Cómo reutilizo la misma regla con datos distintos?**
+
+Ficha · [[funcion-con-parametros|Función con parámetros]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n%20con%20par%C3%A1metros)
+
+Base para este ejemplo · [[funcion-de-programa|Función de programa]]
+
+¿Qué vale x tras x = f(5, 9) si f muestra el resultado con print en lugar de devolverlo?
+
 ## Generalización
 
 Ficha · [[generalizacion|Generalización]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Generalizaci%C3%B3n)
@@ -1204,6 +1266,8 @@ Explica HDL con un ejemplo propio y un caso límite.
 ## Hexadecimal
 
 Ficha · [[hexadecimal|Hexadecimal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hexadecimal)
+
+Base para este ejemplo · [[conversion-entre-bases|Conversión entre bases]]
 
 Explica Hexadecimal con un ejemplo propio y un caso límite.
 
@@ -1499,6 +1563,8 @@ Explora por debajo · [[medida|Medición]]
 
 Ficha · [[ley-de-amdahl|Ley de Amdahl]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Amdahl)
 
+Base para este ejemplo · [[aceleracion-paralela|Aceleración paralela]] · [[proporciones|Proporciones]]
+
 Explica Ley de Amdahl con un ejemplo propio y un caso límite.
 
 ## Ley de Ohm
@@ -1668,11 +1734,15 @@ Con páginas de 16 bytes, ¿qué representa 35?
 
 Ficha · [[metodo-de-euler|Método de Euler]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todo%20de%20Euler)
 
+Base para este ejemplo · [[interpolacion|Interpolación]] · [[ecuacion-diferencial-ordinaria|Ecuación diferencial ordinaria]]
+
 Explica Método de Euler con un ejemplo propio y un caso límite.
 
 ## Minimización de datos
 
 Ficha · [[minimizacion-de-datos|Minimización de datos]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Minimizaci%C3%B3n%20de%20datos)
+
+Base para este ejemplo · [[privacidad-por-defecto|Privacidad por defecto]]
 
 Explica Minimización de datos con un ejemplo propio y un caso límite.
 
@@ -2013,6 +2083,16 @@ Explora por debajo · [[fraccion|Fracción]]
 > [!tip]- Contraste después del intento
 > El lado iguala al radio, así que da 3. Cada cuerda es más corta que su arco. La estimación queda por debajo de π.
 
+## Píxel
+
+**¿Cómo guarda una foto mi celular?**
+
+Ficha · [[pixel|Píxel]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=P%C3%ADxel)
+
+Base para este ejemplo · [[representacion|Representación]]
+
+¿Cuántos bytes ocupa una imagen de 100 × 100 en RGB de 24 bits?
+
 ## Plan de consulta
 
 **¿Cómo elegir entre recorridos que calculan el mismo resultado?**
@@ -2132,7 +2212,29 @@ Hacia arriba · [[compilador|Compilador]] · [[so|Sistema operativo]] · [[virtu
 
 Ficha · [[proceso|Proceso]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proceso)
 
+Base para este ejemplo · [[so|Sistema operativo]]
+
 Explica Proceso con un ejemplo propio y un caso límite.
+
+## Producto escalar
+
+**¿Cómo medir con un número cuánto se parecen dos listas de números?**
+
+Ficha · [[producto-escalar|Producto escalar]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Producto%20escalar)
+
+Base para este ejemplo · [[vector|Vector]] · [[producto|Multiplicación]]
+
+¿Cuánto vale (1, 1) · (1, −1) y qué significa?
+
+## Promedio ponderado
+
+**¿Cómo combinar valores cuando no todos cuentan lo mismo?**
+
+Ficha · [[promedio-ponderado|Promedio ponderado]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Promedio%20ponderado)
+
+Base para este ejemplo · [[producto|Multiplicación]] · [[fraccion|Fracción]]
+
+Valores 10 y 20 con pesos 0,9 y 0,1: ¿cuánto da y por qué queda cerca de 10?
 
 ## Propiedad
 
@@ -2313,6 +2415,8 @@ Hacia arriba · [[cpu|Procesador]]
 
 Ficha · [[regresion-lineal|Regresión lineal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Regresi%C3%B3n%20lineal)
 
+Base para este ejemplo · [[covarianza|Covarianza]] · [[media|Media]]
+
 Explica Regresión lineal con un ejemplo propio y un caso límite.
 
 ## Relación
@@ -2340,17 +2444,23 @@ Hacia arriba · [[funcion|Función]] · [[grafo|Grafo]] · [[orden|Orden]] · [[
 
 Ficha · [[reproducibilidad|Reproducibilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Reproducibilidad)
 
+Base para este ejemplo · [[revision-de-codigo|Revisión de código]] · [[registro-de-observaciones|Registro de observaciones]]
+
 Explica Reproducibilidad con un ejemplo propio y un caso límite.
 
 ## Restricción de diseño
 
 Ficha · [[restriccion-de-diseno|Restricción de diseño]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Restricci%C3%B3n%20de%20dise%C3%B1o)
 
+Base para este ejemplo · [[necesidad|Necesidad]]
+
 Explica Restricción de diseño con un ejemplo propio y un caso límite.
 
 ## Revisión por pares
 
 Ficha · [[revision-por-pares|Revisión por pares]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20por%20pares)
+
+Base para este ejemplo · [[etica-de-publicacion|Ética de publicación]] · [[revision-independiente|Revisión independiente]]
 
 Explica Revisión por pares con un ejemplo propio y un caso límite.
 
@@ -2436,6 +2546,16 @@ Hacia arriba · [[http|HTTP]]
 > [!tip]- Contraste después del intento
 > También existen sockets de datagramas y de dominio local.
 
+## Softmax
+
+**¿Cómo convertir puntuaciones cualesquiera en pesos positivos que sumen uno?**
+
+Ficha · [[softmax|Softmax]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Softmax)
+
+Base para este ejemplo · [[exponencial|Exponencial]] · [[fraccion|Fracción]]
+
+¿Qué devuelve softmax de (5, 5) y por qué?
+
 ## SQL
 
 **¿Cómo pedir datos sin fijar un procedimiento de búsqueda?**
@@ -2489,6 +2609,8 @@ Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?
 ## Sumador completo
 
 Ficha · [[sumador-completo|Sumador completo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Sumador%20completo)
+
+Base para este ejemplo · [[puerta|Puerta lógica]] · [[acarreo|Acarreo]]
 
 Explica Sumador completo con un ejemplo propio y un caso límite.
 
@@ -2604,6 +2726,8 @@ Explica Trazabilidad con un ejemplo propio y un caso límite.
 ## Validación de entradas
 
 Ficha · [[validacion-de-entradas|Validación de entradas]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Validaci%C3%B3n%20de%20entradas)
+
+Base para este ejemplo · [[contrato|Contrato]] · [[entrada-de-usuario|Entrada de usuario]]
 
 Explica Validación de entradas con un ejemplo propio y un caso límite.
 

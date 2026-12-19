@@ -11,6 +11,9 @@ problema: ¿Cómo nombrar el lugar donde está un dato?
 mecanismo: Cada byte direccionable tiene un número; leer o escribir usa ese número para seleccionar la posición.
 prueba: "Si un int de 4 bytes empieza en la dirección 1000, ¿en qué dirección empieza el siguiente int de un array?"
 contraste: "En 1004: la aritmética de direcciones avanza en bytes, y el tamaño del tipo decide el salto."
+modulo: 1A
+bases_propuestas:
+  - memoria
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

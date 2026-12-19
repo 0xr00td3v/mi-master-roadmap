@@ -6,9 +6,11 @@ aliases:
 area: compiladores-e-implementacion
 temario:
   - cs-fpl-translation
-requiere: []
+requiere:
+  - compilador
 prueba: Explica Enlazador con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1A
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

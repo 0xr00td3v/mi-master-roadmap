@@ -2,7 +2,6 @@
 id: base
 titulo: Base vectorial
 aliases:
-  - cambio de base
   - base de un espacio vectorial
 area: matematicas-discretas
 temario:

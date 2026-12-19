@@ -19,6 +19,9 @@ mecanismo: Un dígito binario distingue dos valores. Puede realizarse mediante e
 prueba: ¿Cuántas palabras distintas producen tres posiciones binarias libres?
 contraste: Ocho. Cada posición duplica las combinaciones.
 nucleo: false
+modulo: 1G
+bases_propuestas:
+  - dos-estados-distinguibles
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -18,6 +18,9 @@ mecanismo: Selecciona pares de un producto cartesiano. Un elemento puede relacio
 prueba: ¿Puede Ana tener dos libros?
 contraste: "Sí, dos pares con primera componente común son válidos."
 nucleo: true
+modulo: "14"
+bases_propuestas:
+  - producto-cartesiano
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

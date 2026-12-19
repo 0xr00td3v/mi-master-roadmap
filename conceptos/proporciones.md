@@ -6,6 +6,7 @@ requiere:
   - fraccion
 prueba: Explica Proporciones con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "12"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

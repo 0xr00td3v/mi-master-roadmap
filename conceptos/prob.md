@@ -18,6 +18,10 @@ mecanismo: En un espacio finito distribuye masa no negativa de suma uno y suma l
 prueba: ¿Cuándo vale contar favorables entre posibles?
 contraste: Cuando todos los resultados elementales son equiprobables.
 nucleo: false
+modulo: "16"
+bases_propuestas:
+  - evento
+  - fraccion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

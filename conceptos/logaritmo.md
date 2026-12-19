@@ -20,6 +20,10 @@ mecanismo: "Para base positiva distinta de 1, el logaritmo de x positivo es el e
 prueba: ¿Por qué logaritmo en base dos de 8×4 vale 5?
 contraste: Ocho requiere tres duplicaciones desde uno y cuatro requiere dos. Juntas dan cinco duplicaciones.
 nucleo: false
+modulo: "12"
+bases_propuestas:
+  - exponencial
+  - funcion-inversa
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

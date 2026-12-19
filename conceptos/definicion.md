@@ -18,6 +18,9 @@ mecanismo: "Indica el universo y una condición de pertenencia. Construye un eje
 prueba: "¿«2, 4, 6» define los pares positivos?"
 contraste: Puede describir todos los pares positivos o solamente esos tres. Falta una regla o declarar que la lista es exhaustiva.
 nucleo: false
+modulo: "11"
+bases_propuestas:
+  - propiedad
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

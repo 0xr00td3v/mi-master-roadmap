@@ -21,6 +21,7 @@ mecanismo: El lenguaje define una máquina abstracta. Una implementación puede 
 prueba: ¿Dos compilaciones correctas tienen que producir instrucciones idénticas?
 contraste: "No. Arquitectura, compilador y optimización pueden cambiar la secuencia."
 nucleo: false
+modulo: 1A
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

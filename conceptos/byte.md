@@ -16,6 +16,7 @@ mecanismo: En C un byte mide un char. En la mayoría de máquinas actuales equiv
 prueba: ¿Cuántos patrones caben en un octeto?
 contraste: 256. Interpretarlos como números o texto requiere una convención.
 nucleo: false
+modulo: 1G
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

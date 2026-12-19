@@ -18,6 +18,7 @@ mecanismo: "La colección vacía aporta cero elementos al reunirla con otra. En 
 prueba: ¿Por qué quitar el cero de 105 altera el valor?
 contraste: En 105 el 1 representa una centena. Al escribir 15 pasa a representar una decena.
 nucleo: false
+modulo: "12"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

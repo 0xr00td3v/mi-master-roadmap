@@ -96,7 +96,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-scripting -
 **Meta** · explica con un ejemplo «Error/exception handling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transparencia referencial
-> {'id': 'fd', 'nombre': 'Descriptor de archivo', 'alias': ['file descriptor', 'fd'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['sys'], 'problema': '¿Cómo designa un proceso un recurso abierto?', 'mecanismo': 'En Unix un entero no negativo referencia una entrada en la tabla de descriptores del proceso.', 'prueba': '¿El descriptor 4 de dos procesos identifica siempre lo mismo?', 'contraste': 'No. Depende de sus tablas, que también pueden apuntar a una misma descripción abierta.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Descriptor%20de%20archivo'}
+> {'id': 'fd', 'nombre': 'Descriptor de archivo', 'alias': ['file descriptor', 'fd'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['sys'], 'problema': '¿Cómo designa un proceso un recurso abierto?', 'mecanismo': 'En Unix un entero no negativo referencia una entrada en la tabla de descriptores del proceso.', 'prueba': '¿El descriptor 4 de dos procesos identifica siempre lo mismo?', 'contraste': 'No. Depende de sus tablas, que también pueden apuntar a una misma descripción abierta.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Descriptor%20de%20archivo', 'pendiente': False}
 >
 > Duplicar una llamada a cuadrado(3) es inocuo si es pura. Leer dos veces un contador mutable puede diferir.
 >

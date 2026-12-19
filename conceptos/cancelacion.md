@@ -4,9 +4,12 @@ titulo: Cancelación
 area: analisis-numerico
 temario:
   - own-num-02
-requiere: []
+requiere:
+  - punto-flotante
+  - redondeo
 prueba: Explica Cancelación con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "23"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

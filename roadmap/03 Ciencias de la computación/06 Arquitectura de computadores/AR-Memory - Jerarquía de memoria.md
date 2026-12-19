@@ -99,7 +99,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-memory --can
 **Meta** · explica con un ejemplo «Memory hierarchy: the importance of temporal and spatial locality» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> {'id': 'cache', 'nombre': 'Caché', 'alias': ['cache memory'], 'base': ['memoria'], 'ayuda': ['prob'], 'debajo': ['memoria'], 'problema': '¿Cómo reducir esperas por accesos repetidos?', 'mecanismo': 'Retén copias por bloques y comprueba si el solicitado está presente. Identifica en qué nivel haces la medida.', 'prueba': '¿Repetir una lectura garantiza un acierto?', 'contraste': 'El bloque puede haber sido expulsado o invalidado.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Cach%C3%A9'}
+> {'id': 'cache', 'nombre': 'Caché', 'alias': ['cache memory'], 'base': ['memoria'], 'ayuda': ['prob'], 'debajo': ['memoria'], 'problema': '¿Cómo reducir esperas por accesos repetidos?', 'mecanismo': 'Retén copias por bloques y comprueba si el solicitado está presente. Identifica en qué nivel haces la medida.', 'prueba': '¿Repetir una lectura garantiza un acierto?', 'contraste': 'El bloque puede haber sido expulsado o invalidado.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Cach%C3%A9', 'pendiente': False}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

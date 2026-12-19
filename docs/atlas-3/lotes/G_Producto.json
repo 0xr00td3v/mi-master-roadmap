@@ -1,0 +1,2758 @@
+{
+ "alcance": "Lote parcial. Las referencias externas se resuelven con ATLAS.json. Conservar todo identificador existente.",
+ "orden": [
+  "2A",
+  "2B",
+  "2J",
+  "2C",
+  "2L",
+  "2M",
+  "2N",
+  "2O",
+  "2P",
+  "2F"
+ ],
+ "modulos": {
+  "2A": {
+   "id": "2A",
+   "nivel": 2,
+   "titulo": "Ingeniería de software",
+   "bases": [
+    "1J",
+    "1B"
+   ],
+   "fuentes": [
+    "soft",
+    "soft2",
+    "test",
+    "test2",
+    "g",
+    "ci",
+    "git"
+   ],
+   "conceptos": [
+    {
+     "id": "requisito",
+     "titulo": "Requisito",
+     "original": false,
+     "bases_directas": [
+      "ejemplo"
+     ]
+    },
+    {
+     "id": "especificacion",
+     "titulo": "Especificación",
+     "original": false,
+     "bases_directas": [
+      "requisito"
+     ]
+    },
+    {
+     "id": "contrato",
+     "titulo": "Contrato",
+     "original": false,
+     "bases_directas": [
+      "especificacion",
+      "precondicion",
+      "postcondicion"
+     ]
+    },
+    {
+     "id": "abstraccion-de-datos",
+     "titulo": "Abstracción de datos",
+     "original": false,
+     "bases_directas": [
+      "abstraccion",
+      "tipo"
+     ]
+    },
+    {
+     "id": "modularidad",
+     "titulo": "Modularidad",
+     "original": false,
+     "bases_directas": [
+      "descomposicion-funcional"
+     ]
+    },
+    {
+     "id": "patron-de-diseno",
+     "titulo": "Patrón de diseño",
+     "original": false,
+     "bases_directas": [
+      "modularidad"
+     ]
+    },
+    {
+     "id": "prueba-de-integracion",
+     "titulo": "Prueba de integración",
+     "original": false,
+     "bases_directas": [
+      "modularidad",
+      "caso-de-prueba"
+     ]
+    },
+    {
+     "id": "practica-de-revision-entre-pares",
+     "titulo": "Práctica de revisión entre pares",
+     "original": false,
+     "bases_directas": [
+      "evidencia"
+     ]
+    },
+    {
+     "id": "revision-de-codigo",
+     "titulo": "Revisión de código",
+     "original": false,
+     "bases_directas": [
+      "practica-de-revision-entre-pares",
+      "git"
+     ]
+    },
+    {
+     "id": "integracion-continua",
+     "titulo": "Integración continua",
+     "original": false,
+     "bases_directas": [
+      "revision-de-codigo",
+      "prueba-de-integracion"
+     ]
+    },
+    {
+     "id": "prueba-de-regresion",
+     "titulo": "Prueba de regresión",
+     "original": false,
+     "bases_directas": [
+      "caso-de-prueba"
+     ]
+    },
+    {
+     "id": "refactorizacion",
+     "titulo": "Refactorización",
+     "original": false,
+     "bases_directas": [
+      "prueba-de-regresion"
+     ]
+    },
+    {
+     "id": "mantenimiento",
+     "titulo": "Mantenimiento",
+     "original": false,
+     "bases_directas": [
+      "requisito"
+     ]
+    },
+    {
+     "id": "cohesion",
+     "titulo": "Cohesión",
+     "original": false,
+     "bases_directas": [
+      "modularidad"
+     ]
+    },
+    {
+     "id": "acoplamiento",
+     "titulo": "Acoplamiento",
+     "original": false,
+     "bases_directas": [
+      "modularidad"
+     ]
+    },
+    {
+     "id": "propiedad-verificable",
+     "titulo": "Propiedad verificable",
+     "original": false,
+     "bases_directas": [
+      "especificacion",
+      "logica"
+     ]
+    },
+    {
+     "id": "entrega-continua",
+     "titulo": "Entrega continua",
+     "original": false,
+     "bases_directas": [
+      "integracion-continua"
+     ]
+    },
+    {
+     "id": "deuda-tecnica",
+     "titulo": "Deuda técnica",
+     "original": false,
+     "bases_directas": [
+      "mantenimiento",
+      "refactorizacion"
+     ]
+    }
+   ],
+   "evidencia": "Entrega una biblioteca versionada con contrato, pruebas y revisión.",
+   "cs2023": [
+    "SE-Tools",
+    "SE-Construction",
+    "SE-Validation",
+    "SE-Refactoring"
+   ],
+   "referencias_arxiv": [],
+   "principal": "soft",
+   "puentes": []
+  },
+  "2B": {
+   "id": "2B",
+   "nivel": 2,
+   "titulo": "Web e interacción persona-computador",
+   "bases": [
+    "19",
+    "1I"
+   ],
+   "fuentes": [
+    "web",
+    "w",
+    "ax",
+    "ux",
+    "ux3",
+    "wcag"
+   ],
+   "conceptos": [
+    {
+     "id": "investigacion-con-usuarios",
+     "titulo": "Investigación con usuarios",
+     "original": false,
+     "bases_directas": [
+      "prediccion"
+     ]
+    },
+    {
+     "id": "mapa-de-tareas",
+     "titulo": "Mapa de tareas",
+     "original": false,
+     "bases_directas": [
+      "investigacion-con-usuarios"
+     ]
+    },
+    {
+     "id": "prototipo",
+     "titulo": "Prototipo",
+     "original": false,
+     "bases_directas": [
+      "mapa-de-tareas"
+     ]
+    },
+    {
+     "id": "html-semantico",
+     "titulo": "HTML semántico",
+     "original": false,
+     "bases_directas": [
+      "texto-plano",
+      "cliente-web"
+     ]
+    },
+    {
+     "id": "css",
+     "titulo": "CSS",
+     "original": false,
+     "bases_directas": [
+      "html-semantico"
+     ]
+    },
+    {
+     "id": "javascript",
+     "titulo": "JavaScript",
+     "original": false,
+     "bases_directas": [
+      "expresion",
+      "cliente-web"
+     ]
+    },
+    {
+     "id": "dom",
+     "titulo": "DOM",
+     "original": false,
+     "bases_directas": [
+      "html-semantico"
+     ]
+    },
+    {
+     "id": "evento-del-navegador",
+     "titulo": "Evento del navegador",
+     "original": false,
+     "bases_directas": [
+      "dom",
+      "javascript"
+     ]
+    },
+    {
+     "id": "api-web",
+     "titulo": "API web",
+     "original": false,
+     "bases_directas": [
+      "cliente-web",
+      "servidor-web"
+     ]
+    },
+    {
+     "id": "accesibilidad",
+     "titulo": "Accesibilidad",
+     "original": false,
+     "bases_directas": [
+      "investigacion-con-usuarios"
+     ]
+    },
+    {
+     "id": "sesion-de-prueba-con-usuario",
+     "titulo": "Sesión de prueba con usuario",
+     "original": false,
+     "bases_directas": [
+      "prototipo"
+     ]
+    },
+    {
+     "id": "evaluacion-de-usabilidad",
+     "titulo": "Evaluación de usabilidad",
+     "original": false,
+     "bases_directas": [
+      "sesion-de-prueba-con-usuario"
+     ]
+    },
+    {
+     "id": "diseno-adaptable",
+     "titulo": "Diseño adaptable",
+     "original": false,
+     "bases_directas": [
+      "css"
+     ]
+    },
+    {
+     "id": "foco-del-teclado",
+     "titulo": "Foco del teclado",
+     "original": false,
+     "bases_directas": [
+      "accesibilidad",
+      "html-semantico"
+     ]
+    },
+    {
+     "id": "nombre-accesible",
+     "titulo": "Nombre accesible",
+     "original": false,
+     "bases_directas": [
+      "accesibilidad",
+      "html-semantico"
+     ]
+    },
+    {
+     "id": "hallazgo-de-usabilidad",
+     "titulo": "Hallazgo de usabilidad",
+     "original": false,
+     "bases_directas": [
+      "evaluacion-de-usabilidad"
+     ]
+    }
+   ],
+   "evidencia": "Construye un explorador de prerrequisitos navegable con teclado y documenta una prueba de uso.",
+   "cs2023": [
+    "FPL-Event-Driven",
+    "HCI-User",
+    "HCI-Accessibility",
+    "HCI-Design"
+   ],
+   "referencias_arxiv": [
+    "1708.08021v2"
+   ],
+   "principal": "web",
+   "puentes": []
+  },
+  "2J": {
+   "id": "2J",
+   "nivel": 2,
+   "titulo": "Sociedad, ética, derecho y economía",
+   "bases": [
+    "1K",
+    "1E"
+   ],
+   "fuentes": [
+    "nspe",
+    "eths",
+    "eth2",
+    "priv2",
+    "w",
+    "econom"
+   ],
+   "conceptos": [
+    {
+     "id": "dilema-profesional",
+     "titulo": "Dilema profesional",
+     "original": false,
+     "bases_directas": [
+      "audiencia-tecnica"
+     ]
+    },
+    {
+     "id": "conflicto-de-interes",
+     "titulo": "Conflicto de interés",
+     "original": false,
+     "bases_directas": [
+      "dilema-profesional"
+     ]
+    },
+    {
+     "id": "sesgo-de-automatizacion",
+     "titulo": "Sesgo de automatización",
+     "original": false,
+     "bases_directas": [
+      "evidencia",
+      "dato-e-informacion"
+     ]
+    },
+    {
+     "id": "privacidad-por-defecto",
+     "titulo": "Privacidad por defecto",
+     "original": false,
+     "bases_directas": [
+      "derecho-de-autor",
+      "dato-e-informacion"
+     ]
+    },
+    {
+     "id": "accesibilidad-social",
+     "titulo": "Accesibilidad social",
+     "original": false,
+     "bases_directas": [
+      "audiencia-tecnica"
+     ]
+    },
+    {
+     "id": "coste-de-oportunidad",
+     "titulo": "Coste de oportunidad",
+     "original": false,
+     "bases_directas": [
+      "comparacion-de-cantidades"
+     ]
+    },
+    {
+     "id": "externalidad",
+     "titulo": "Externalidad",
+     "original": false,
+     "bases_directas": [
+      "coste-de-oportunidad"
+     ]
+    },
+    {
+     "id": "brecha-digital",
+     "titulo": "Brecha digital",
+     "original": false,
+     "bases_directas": [
+      "accesibilidad-social"
+     ]
+    },
+    {
+     "id": "marco-juridico-local",
+     "titulo": "Marco jurídico local",
+     "original": false,
+     "bases_directas": [
+      "fuente-primaria"
+     ]
+    }
+   ],
+   "evidencia": "Evalúa un recomendador educativo desde la posición de estudiante, docente y administrador. Documenta un desacuerdo y qué dato faltaría para resolverlo.",
+   "cs2023": [
+    "AI-SEP",
+    "FPL-SEP",
+    "HCI-SEP",
+    "OS-SEP",
+    "SEC-SEP",
+    "SEP-Context",
+    "SEP-Ethical-Analysis",
+    "SEP-Professional-Ethics",
+    "SEP-Economies",
+    "SEP-DEIA"
+   ],
+   "referencias_arxiv": [
+    "1803.09010v8",
+    "1810.03993v2",
+    "2108.07258v3",
+    "2203.02155v1"
+   ],
+   "principal": "nspe",
+   "puentes": [
+    "dato-e-informacion",
+    "numero",
+    "suma",
+    "producto",
+    "division",
+    "fraccion",
+    "proporciones"
+   ]
+  },
+  "2C": {
+   "id": "2C",
+   "nivel": 2,
+   "titulo": "Seguridad, privacidad y profesión",
+   "bases": [
+    "1D",
+    "2A",
+    "2J"
+   ],
+   "fuentes": [
+    "threat",
+    "sec",
+    "ssdf",
+    "safe",
+    "priv2",
+    "tls",
+    "priv",
+    "tls2",
+    "dmz"
+   ],
+   "conceptos": [
+    {
+     "id": "activo",
+     "titulo": "Activo",
+     "original": false,
+     "bases_directas": [
+      "dato-e-informacion"
+     ]
+    },
+    {
+     "id": "limite-de-confianza",
+     "titulo": "Límite de confianza",
+     "original": false,
+     "bases_directas": [
+      "activo",
+      "red"
+     ]
+    },
+    {
+     "id": "modelado-de-amenazas",
+     "titulo": "Modelado de amenazas",
+     "original": false,
+     "bases_directas": [
+      "limite-de-confianza"
+     ]
+    },
+    {
+     "id": "autenticacion",
+     "titulo": "Autenticación",
+     "original": false,
+     "bases_directas": [
+      "activo"
+     ]
+    },
+    {
+     "id": "autorizacion",
+     "titulo": "Autorización",
+     "original": false,
+     "bases_directas": [
+      "autenticacion"
+     ]
+    },
+    {
+     "id": "minimo-privilegio",
+     "titulo": "Mínimo privilegio",
+     "original": false,
+     "bases_directas": [
+      "autorizacion"
+     ]
+    },
+    {
+     "id": "gestion-de-secretos",
+     "titulo": "Gestión de secretos",
+     "original": false,
+     "bases_directas": [
+      "activo"
+     ]
+    },
+    {
+     "id": "minimizacion-de-datos",
+     "titulo": "Minimización de datos",
+     "original": false,
+     "bases_directas": [
+      "privacidad-por-defecto"
+     ]
+    },
+    {
+     "id": "consentimiento",
+     "titulo": "Consentimiento",
+     "original": false,
+     "bases_directas": [
+      "privacidad-por-defecto"
+     ]
+    },
+    {
+     "id": "impacto-social",
+     "titulo": "Impacto social",
+     "original": false,
+     "bases_directas": [
+      "brecha-digital"
+     ]
+    },
+    {
+     "id": "responsabilidad-profesional",
+     "titulo": "Responsabilidad profesional",
+     "original": false,
+     "bases_directas": [
+      "dilema-profesional"
+     ]
+    },
+    {
+     "id": "defensa-en-profundidad",
+     "titulo": "Defensa en profundidad",
+     "original": false,
+     "bases_directas": [
+      "modelado-de-amenazas"
+     ]
+    },
+    {
+     "id": "validacion-de-entradas",
+     "titulo": "Validación de entradas",
+     "original": false,
+     "bases_directas": [
+      "contrato",
+      "entrada-de-usuario"
+     ]
+    },
+    {
+     "id": "certificado-de-servidor",
+     "titulo": "Certificado de servidor",
+     "original": false,
+     "bases_directas": [
+      "autenticacion",
+      "modelo-cliente-servidor"
+     ]
+    },
+    {
+     "id": "contexto-tls",
+     "titulo": "Contexto TLS",
+     "original": false,
+     "bases_directas": [
+      "certificado-de-servidor",
+      "tcp"
+     ]
+    },
+    {
+     "id": "rol-y-permiso",
+     "titulo": "Rol y permiso",
+     "original": false,
+     "bases_directas": [
+      "autorizacion"
+     ]
+    },
+    {
+     "id": "registro-de-auditoria",
+     "titulo": "Registro de auditoría",
+     "original": false,
+     "bases_directas": [
+      "activo",
+      "registro-de-observaciones"
+     ]
+    },
+    {
+     "id": "politica-de-actualizacion",
+     "titulo": "Política de actualización",
+     "original": false,
+     "bases_directas": [
+      "mantenimiento",
+      "modelado-de-amenazas"
+     ]
+    }
+   ],
+   "evidencia": "Documenta permisos, retención y pruebas de acceso de tu plataforma.",
+   "cs2023": [
+    "NC-Security",
+    "SEC-Foundations",
+    "SEC-Coding",
+    "SEP-Privacy",
+    "SF-Security"
+   ],
+   "referencias_arxiv": [],
+   "principal": "threat",
+   "puentes": []
+  },
+  "2L": {
+   "id": "2L",
+   "nivel": 2,
+   "titulo": "Construcción de aplicaciones completas",
+   "bases": [
+    "2B",
+    "29",
+    "2A",
+    "1D"
+   ],
+   "fuentes": [
+    "css",
+    "h96",
+    "http",
+    "ci",
+    "ax"
+   ],
+   "conceptos": [
+    {
+     "id": "estado-de-interfaz",
+     "titulo": "Estado de interfaz",
+     "original": false,
+     "bases_directas": [
+      "evento-del-navegador"
+     ]
+    },
+    {
+     "id": "componentes-de-interfaz",
+     "titulo": "Componentes de interfaz",
+     "original": false,
+     "bases_directas": [
+      "estado-de-interfaz",
+      "modularidad"
+     ]
+    },
+    {
+     "id": "api-rest",
+     "titulo": "API REST",
+     "original": false,
+     "bases_directas": [
+      "http",
+      "api-web"
+     ]
+    },
+    {
+     "id": "validacion-de-formulario",
+     "titulo": "Validación de formulario",
+     "original": false,
+     "bases_directas": [
+      "html-semantico",
+      "contrato"
+     ]
+    },
+    {
+     "id": "esquema-de-respuesta",
+     "titulo": "Esquema de respuesta",
+     "original": false,
+     "bases_directas": [
+      "api-rest"
+     ]
+    },
+    {
+     "id": "paginacion-de-resultados",
+     "titulo": "Paginación de resultados",
+     "original": false,
+     "bases_directas": [
+      "esquema-de-respuesta",
+      "sql"
+     ]
+    },
+    {
+     "id": "migracion-de-esquema",
+     "titulo": "Migración de esquema",
+     "original": false,
+     "bases_directas": [
+      "modelo-relacional",
+      "prueba-de-regresion"
+     ]
+    },
+    {
+     "id": "prueba-de-extremo-a-extremo",
+     "titulo": "Prueba de extremo a extremo",
+     "original": false,
+     "bases_directas": [
+      "prueba-de-integracion",
+      "estado-de-interfaz",
+      "api-rest"
+     ]
+    }
+   ],
+   "evidencia": "Implementa dos operaciones con persistencia y prueba un fallo de validación, una navegación por teclado y una migración reversible.",
+   "cs2023": [
+    "SPD-Web"
+   ],
+   "referencias_arxiv": [],
+   "principal": "css",
+   "puentes": []
+  },
+  "2M": {
+   "id": "2M",
+   "nivel": 2,
+   "titulo": "Plataformas móviles e interactivas",
+   "bases": [
+    "2B",
+    "2G"
+   ],
+   "fuentes": [
+    "ar",
+    "webg",
+    "webxr",
+    "wcag",
+    "mr"
+   ],
+   "conceptos": [
+    {
+     "id": "ciclo-de-vida-movil",
+     "titulo": "Ciclo de vida móvil",
+     "original": false,
+     "bases_directas": [
+      "evento-del-navegador"
+     ]
+    },
+    {
+     "id": "estado-restaurable",
+     "titulo": "Estado restaurable",
+     "original": false,
+     "bases_directas": [
+      "ciclo-de-vida-movil",
+      "estado"
+     ]
+    },
+    {
+     "id": "permiso-del-dispositivo",
+     "titulo": "Permiso del dispositivo",
+     "original": false,
+     "bases_directas": [
+      "ciclo-de-vida-movil"
+     ]
+    },
+    {
+     "id": "sensor-de-orientacion",
+     "titulo": "Sensor de orientación",
+     "original": false,
+     "bases_directas": [
+      "permiso-del-dispositivo"
+     ]
+    },
+    {
+     "id": "bucle-de-juego",
+     "titulo": "Bucle de juego",
+     "original": false,
+     "bases_directas": [
+      "evento-del-navegador",
+      "bucle"
+     ]
+    },
+    {
+     "id": "escena-interactiva",
+     "titulo": "Escena interactiva",
+     "original": false,
+     "bases_directas": [
+      "bucle-de-juego"
+     ]
+    },
+    {
+     "id": "deteccion-de-colision",
+     "titulo": "Detección de colisión",
+     "original": false,
+     "bases_directas": [
+      "escena-interactiva"
+     ]
+    },
+    {
+     "id": "realidad-extendida",
+     "titulo": "Realidad extendida",
+     "original": false,
+     "bases_directas": [
+      "escena-interactiva"
+     ]
+    },
+    {
+     "id": "accesibilidad-multimodal",
+     "titulo": "Accesibilidad multimodal",
+     "original": false,
+     "bases_directas": [
+      "accesibilidad"
+     ]
+    }
+   ],
+   "evidencia": "Entrega una interfaz que preserve estado al rotar y un prototipo interactivo con alternativa a gestos o visor.",
+   "cs2023": [
+    "GIT-Animation",
+    "GIT-Interaction",
+    "SPD-Common",
+    "SPD-Mobile",
+    "SPD-Game"
+   ],
+   "referencias_arxiv": [
+    "1806.00567v2"
+   ],
+   "principal": "ar",
+   "puentes": []
+  },
+  "2N": {
+   "id": "2N",
+   "nivel": 2,
+   "titulo": "Arquitectura de software, equipo y sostenibilidad",
+   "bases": [
+    "2H",
+    "2A"
+   ],
+   "fuentes": [
+    "soft2",
+    "ns6",
+    "arch",
+    "arc2",
+    "cost",
+    "earth",
+    "ea1",
+    "lca"
+   ],
+   "conceptos": [
+    {
+     "id": "registro-de-decision",
+     "titulo": "Registro de decisión",
+     "original": false,
+     "bases_directas": [
+      "decision-multicriterio"
+     ]
+    },
+    {
+     "id": "arquitectura-por-capas",
+     "titulo": "Arquitectura por capas",
+     "original": false,
+     "bases_directas": [
+      "modularidad",
+      "interfaz-de-sistema"
+     ]
+    },
+    {
+     "id": "arquitectura-orientada-a-eventos",
+     "titulo": "Arquitectura orientada a eventos",
+     "original": false,
+     "bases_directas": [
+      "interfaz-de-sistema",
+      "estado"
+     ]
+    },
+    {
+     "id": "servicio-independiente",
+     "titulo": "Servicio independiente",
+     "original": false,
+     "bases_directas": [
+      "interfaz-de-sistema",
+      "modularidad"
+     ]
+    },
+    {
+     "id": "dependencia-de-terceros",
+     "titulo": "Dependencia de terceros",
+     "original": false,
+     "bases_directas": [
+      "acoplamiento"
+     ]
+    },
+    {
+     "id": "estimacion-de-esfuerzo",
+     "titulo": "Estimación de esfuerzo",
+     "original": false,
+     "bases_directas": [
+      "requisito-funcional",
+      "estimacion-mental"
+     ]
+    },
+    {
+     "id": "asignacion-de-responsabilidades",
+     "titulo": "Asignación de responsabilidades",
+     "original": false,
+     "bases_directas": [
+      "parte-interesada"
+     ]
+    },
+    {
+     "id": "presupuesto-energetico",
+     "titulo": "Presupuesto energético",
+     "original": false,
+     "bases_directas": [
+      "restriccion-de-diseno",
+      "medida"
+     ]
+    },
+    {
+     "id": "emisiones-por-unidad-funcional",
+     "titulo": "Emisiones por unidad funcional",
+     "original": false,
+     "bases_directas": [
+      "presupuesto-energetico"
+     ]
+    }
+   ],
+   "evidencia": "Revisa en pareja dos arquitecturas. Entrega acta, presupuesto, unidad funcional y el requisito que haría cambiar la decisión. Si trabajas solo marca la evaluación de equipo pendiente.",
+   "cs2023": [
+    "SE-Teamwork",
+    "SE-Design",
+    "SEP-Sustainability"
+   ],
+   "referencias_arxiv": [
+    "1907.10597v3"
+   ],
+   "principal": "soft2",
+   "puentes": []
+  },
+  "2O": {
+   "id": "2O",
+   "nivel": 2,
+   "titulo": "Operación, nube y fiabilidad",
+   "bases": [
+    "2C",
+    "2L"
+   ],
+   "fuentes": [
+    "sre2",
+    "sre3",
+    "cloud",
+    "ci",
+    "cost"
+   ],
+   "conceptos": [
+    {
+     "id": "contenedor",
+     "titulo": "Contenedor",
+     "original": false,
+     "bases_directas": [
+      "proceso"
+     ]
+    },
+    {
+     "id": "imagen-de-contenedor",
+     "titulo": "Imagen de contenedor",
+     "original": false,
+     "bases_directas": [
+      "contenedor"
+     ]
+    },
+    {
+     "id": "orquestador",
+     "titulo": "Orquestador",
+     "original": false,
+     "bases_directas": [
+      "imagen-de-contenedor"
+     ]
+    },
+    {
+     "id": "servicio-de-red",
+     "titulo": "Servicio de red",
+     "original": false,
+     "bases_directas": [
+      "contenedor",
+      "puerto"
+     ]
+    },
+    {
+     "id": "observabilidad",
+     "titulo": "Observabilidad",
+     "original": false,
+     "bases_directas": [
+      "servicio-de-red",
+      "registro-de-auditoria"
+     ]
+    },
+    {
+     "id": "indicador-de-servicio",
+     "titulo": "Indicador de servicio",
+     "original": false,
+     "bases_directas": [
+      "observabilidad"
+     ]
+    },
+    {
+     "id": "presupuesto-de-error",
+     "titulo": "Presupuesto de error",
+     "original": false,
+     "bases_directas": [
+      "indicador-de-servicio",
+      "porcentaje"
+     ]
+    },
+    {
+     "id": "alerta",
+     "titulo": "Alerta",
+     "original": false,
+     "bases_directas": [
+      "indicador-de-servicio"
+     ]
+    },
+    {
+     "id": "analisis-posterior-a-incidente",
+     "titulo": "Análisis posterior a incidente",
+     "original": false,
+     "bases_directas": [
+      "alerta",
+      "evidencia"
+     ]
+    },
+    {
+     "id": "restauracion-de-respaldo",
+     "titulo": "Restauración de respaldo",
+     "original": false,
+     "bases_directas": [
+      "respaldo",
+      "migracion-de-esquema"
+     ]
+    }
+   ],
+   "evidencia": "Despliega en local o simula con trazas. Define un SLO, estima el presupuesto, prueba la restauración y escribe el informe.",
+   "cs2023": [
+    "SE-Reliability",
+    "SF-Reliability"
+   ],
+   "referencias_arxiv": [],
+   "principal": "sre2",
+   "puentes": []
+  },
+  "2P": {
+   "id": "2P",
+   "nivel": 2,
+   "titulo": "Gobierno, resiliencia y evidencia digital",
+   "bases": [
+    "2C"
+   ],
+   "fuentes": [
+    "dmz",
+    "ssdf",
+    "evd",
+    "priv2",
+    "safe"
+   ],
+   "conceptos": [
+    {
+     "id": "inventario-de-activos",
+     "titulo": "Inventario de activos",
+     "original": false,
+     "bases_directas": [
+      "activo"
+     ]
+    },
+    {
+     "id": "politica-de-acceso",
+     "titulo": "Política de acceso",
+     "original": false,
+     "bases_directas": [
+      "autorizacion"
+     ]
+    },
+    {
+     "id": "retencion-de-registros",
+     "titulo": "Retención de registros",
+     "original": false,
+     "bases_directas": [
+      "registro-de-auditoria",
+      "minimizacion-de-datos"
+     ]
+    },
+    {
+     "id": "cadena-de-custodia",
+     "titulo": "Cadena de custodia",
+     "original": false,
+     "bases_directas": [
+      "retencion-de-registros"
+     ]
+    },
+    {
+     "id": "integridad-de-registros",
+     "titulo": "Integridad de registros",
+     "original": false,
+     "bases_directas": [
+      "registro-de-auditoria"
+     ]
+    },
+    {
+     "id": "plan-de-respuesta",
+     "titulo": "Plan de respuesta",
+     "original": false,
+     "bases_directas": [
+      "inventario-de-activos",
+      "modelado-de-amenazas"
+     ]
+    },
+    {
+     "id": "continuidad-del-servicio",
+     "titulo": "Continuidad del servicio",
+     "original": false,
+     "bases_directas": [
+      "plan-de-respuesta"
+     ]
+    },
+    {
+     "id": "evaluacion-de-proveedores",
+     "titulo": "Evaluación de proveedores",
+     "original": false,
+     "bases_directas": [
+      "inventario-de-activos",
+      "responsabilidad-profesional"
+     ]
+    }
+   ],
+   "evidencia": "Analiza un incidente ficticio con registros sintéticos. Justifica la conservación y eliminación de datos, responsables y plazos de recuperación.",
+   "cs2023": [
+    "SEC-Engineering",
+    "SEC-Forensics",
+    "SEC-Governance",
+    "SEP-Security"
+   ],
+   "referencias_arxiv": [],
+   "principal": "dmz",
+   "puentes": []
+  },
+  "2F": {
+   "id": "2F",
+   "nivel": 2,
+   "titulo": "Proyecto integrador de pregrado",
+   "bases": [
+    "2L",
+    "2C",
+    "2N"
+   ],
+   "fuentes": [
+    "ns5",
+    "soft2",
+    "wcag",
+    "ccf",
+    "ie",
+    "ic"
+   ],
+   "conceptos": [
+    {
+     "id": "modelo-del-curriculo",
+     "titulo": "Modelo del currículo",
+     "original": false,
+     "bases_directas": [
+      "grafo",
+      "necesidad"
+     ]
+    },
+    {
+     "id": "persistencia-del-progreso",
+     "titulo": "Persistencia del progreso",
+     "original": false,
+     "bases_directas": [
+      "modelo-del-curriculo",
+      "sql"
+     ]
+    },
+    {
+     "id": "control-de-versiones-de-contenidos",
+     "titulo": "Control de versiones de contenidos",
+     "original": false,
+     "bases_directas": [
+      "modelo-del-curriculo",
+      "git"
+     ]
+    },
+    {
+     "id": "deteccion-de-ciclos",
+     "titulo": "Detección de ciclos",
+     "original": false,
+     "bases_directas": [
+      "ciclo",
+      "recorrido-en-profundidad"
+     ]
+    },
+    {
+     "id": "pruebas-de-aceptacion",
+     "titulo": "Pruebas de aceptación",
+     "original": false,
+     "bases_directas": [
+      "verificacion",
+      "prueba-de-extremo-a-extremo"
+     ]
+    },
+    {
+     "id": "matriz-de-trazabilidad",
+     "titulo": "Matriz de trazabilidad",
+     "original": false,
+     "bases_directas": [
+      "verificacion"
+     ]
+    },
+    {
+     "id": "defensa-tecnica",
+     "titulo": "Defensa técnica",
+     "original": false,
+     "bases_directas": [
+      "matriz-de-trazabilidad"
+     ]
+    },
+    {
+     "id": "estrategia-de-reversion",
+     "titulo": "Estrategia de reversión",
+     "original": false,
+     "bases_directas": [
+      "migracion-de-esquema",
+      "respaldo"
+     ]
+    },
+    {
+     "id": "prueba-de-carga",
+     "titulo": "Prueba de carga",
+     "original": false,
+     "bases_directas": [
+      "prueba-de-extremo-a-extremo",
+      "latencia"
+     ]
+    },
+    {
+     "id": "evaluacion-de-impacto",
+     "titulo": "Evaluación de impacto",
+     "original": false,
+     "bases_directas": [
+      "impacto-social",
+      "validacion"
+     ]
+    },
+    {
+     "id": "informe-de-incidencias",
+     "titulo": "Informe de incidencias",
+     "original": false,
+     "bases_directas": [
+      "pruebas-de-aceptacion"
+     ]
+    }
+   ],
+   "evidencia": "Entrega tu web en local. Prueba migración de progreso, teclado, duplicados, carga, privacidad y restauración. Otra persona debe instalarla y defender contigo dos decisiones.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "ns5",
+   "puentes": []
+  }
+ },
+ "fuentes": {
+  "ccf": {
+   "id": "ccf",
+   "area": "Diseño del currículo",
+   "tipo": "Marco o programa",
+   "idioma": "EN",
+   "nombre": "CS2023 · Competency Framework Examples",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.2-Competency-Framework-Examples.pdf",
+   "orientacion": "Extrae el patrón tarea, actividad y restricción. Pide una revisión de código, no solo recordar sintaxis.",
+   "buscar": "Perform code review",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2F",
+    "3B"
+   ]
+  },
+  "ic": {
+   "id": "ic",
+   "area": "Diseño del currículo",
+   "tipo": "Marco o programa",
+   "idioma": "EN",
+   "nombre": "ABET · Computing 2026–27",
+   "url": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-computing-programs-2026-2027/",
+   "orientacion": "Criterios 3 y 5 y epígrafe Computer Science. Contrasta las ciencias experimentales y el proyecto integrador.",
+   "buscar": "Computer Science and Similarly Named",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2F"
+   ]
+  },
+  "ie": {
+   "id": "ie",
+   "area": "Diseño del currículo",
+   "tipo": "Marco o programa",
+   "idioma": "EN",
+   "nombre": "ABET · Engineering 2026–27",
+   "url": "https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2026-2027/",
+   "orientacion": "Criterios 3 y 5, más requisitos eléctricos y de computadores. Evalúa siete resultados con evidencia externa.",
+   "buscar": "Complex Engineering Problems",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2H",
+    "2F"
+   ]
+  },
+  "econom": {
+   "id": "econom",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "CORE Econ · La economía",
+   "url": "https://www.core-econ.org/the-economy/v1/book/es/text/0-3-contents.html",
+   "orientacion": "Consulta decisiones bajo restricciones, incentivos, externalidades y bienes públicos.",
+   "buscar": "externalidades",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "destino_consultado": "https://books.core-econ.org/the-economy-v1/book/es/text/0-3-contents.html",
+   "atajos": [],
+   "modulos": [
+    "2J"
+   ]
+  },
+  "git": {
+   "id": "git",
+   "area": "Primeros programas y herramientas",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "Chacon y Straub · Pro Git",
+   "url": "https://git-scm.com/book/es/v2",
+   "orientacion": "Capítulos 1–3. Crea historial local, ramas y una fusión con conflicto controlado.",
+   "buscar": "ramificaciones",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "atajos": [],
+   "modulos": [
+    "1H",
+    "19",
+    "2A"
+   ]
+  },
+  "g": {
+   "id": "g",
+   "area": "Primeros programas y herramientas",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "MIT · Debugging and Profiling",
+   "url": "https://missing.csail.mit.edu/2020/debugging-profiling/",
+   "orientacion": "Compara tiempo y memoria antes y después de una modificación. Conserva el caso que fallaba.",
+   "buscar": "profiling",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1H",
+    "2A"
+   ]
+  },
+  "http": {
+   "id": "http",
+   "area": "Sistemas, redes y servicios",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "IETF · RFC 9110",
+   "url": "https://www.rfc-editor.org/rfc/rfc9110",
+   "orientacion": "§§9 y 15. Modela métodos, idempotencia y códigos de respuesta sin depender de un framework.",
+   "buscar": "Idempotent Methods",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://www.rfc-editor.org/info/rfc9110/",
+   "atajos": [],
+   "modulos": [
+    "1I",
+    "1D",
+    "2L"
+   ]
+  },
+  "h96": {
+   "id": "h96",
+   "area": "Datos, recuperación y análisis",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "PostgreSQL · Tutorial SQL",
+   "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+   "orientacion": "Capítulo 2. Practica creación, consultas, joins, agregación y actualización sobre datos ficticios.",
+   "buscar": "Joins",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "2.3. Creating a New Table",
+     "url": "https://www.postgresql.org/docs/current/tutorial-table.html"
+    },
+    {
+     "seccion": "2.6. Joins Between Tables",
+     "url": "https://www.postgresql.org/docs/current/tutorial-join.html"
+    },
+    {
+     "seccion": "2.7. Aggregate Functions",
+     "url": "https://www.postgresql.org/docs/current/tutorial-agg.html"
+    },
+    {
+     "seccion": "2.8. Updates",
+     "url": "https://www.postgresql.org/docs/current/tutorial-update.html"
+    }
+   ],
+   "modulos": [
+    "29",
+    "2L"
+   ]
+  },
+  "soft": {
+   "id": "soft",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "MIT 6.031 · Software Construction",
+   "url": "https://web.mit.edu/6.031/www/sp22/",
+   "orientacion": "Usa el temario de especificaciones, pruebas, inmutabilidad y abstracción. Pide contraejemplos para contratos débiles.",
+   "buscar": "specifications",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2A"
+   ]
+  },
+  "soft2": {
+   "id": "soft2",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Software Engineering at Google",
+   "url": "https://abseil.io/resources/swe-book/html/toc.html",
+   "orientacion": "Capítulos de equipos, revisión, pruebas y gestión de dependencias. Distingue práctica local de principio transferible.",
+   "buscar": "Code Review",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "Code Review",
+     "url": "https://abseil.io/resources/swe-book/html/ch09.html"
+    },
+    {
+     "seccion": "Testing Overview",
+     "url": "https://abseil.io/resources/swe-book/html/ch11.html"
+    },
+    {
+     "seccion": "Unit Testing",
+     "url": "https://abseil.io/resources/swe-book/html/ch12.html"
+    },
+    {
+     "seccion": "Version Control and Branch Management",
+     "url": "https://abseil.io/resources/swe-book/html/ch16.html"
+    }
+   ],
+   "modulos": [
+    "2A",
+    "2N",
+    "T1",
+    "2F",
+    "3L"
+   ]
+  },
+  "arch": {
+   "id": "arch",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "The Architecture of Open Source Applications",
+   "url": "https://aosabook.org/en/",
+   "orientacion": "Estudia una aplicación real, dibuja sus componentes y justifica un límite de módulo.",
+   "buscar": "Architecture",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2N"
+   ]
+  },
+  "arc2": {
+   "id": "arc2",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Fowler · Software Architecture Guide",
+   "url": "https://martinfowler.com/architecture/",
+   "orientacion": "Compara estilos y costes de cambio. Documenta una decisión y sus alternativas.",
+   "buscar": "microservices",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2N"
+   ]
+  },
+  "test": {
+   "id": "test",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "pytest · How-to guides",
+   "url": "https://docs.pytest.org/en/stable/how-to/index.html",
+   "orientacion": "Prueba fixtures, parametrización y excepciones con entradas de frontera.",
+   "buscar": "fixtures",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1J",
+    "2A"
+   ]
+  },
+  "test2": {
+   "id": "test2",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Hypothesis · Property-based testing",
+   "url": "https://hypothesis.readthedocs.io/en/latest/",
+   "orientacion": "Genera entradas a partir de una propiedad y reduce un fallo al ejemplo mínimo.",
+   "buscar": "property",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2A"
+   ]
+  },
+  "ci": {
+   "id": "ci",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "GitHub Actions · Inicio rápido",
+   "url": "https://docs.github.com/es/actions/get-started/quickstart",
+   "orientacion": "Dibuja el flujo de prueba y sus permisos. Ensaya los comandos localmente antes de activar servicios.",
+   "buscar": "flujo de trabajo",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "atajos": [],
+   "modulos": [
+    "2A",
+    "2L",
+    "2O"
+   ]
+  },
+  "sre2": {
+   "id": "sre2",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Google · Site Reliability Engineering",
+   "url": "https://sre.google/sre-book/table-of-contents/",
+   "orientacion": "SLO, monitorización, respuesta a incidentes y análisis posterior. Presupuesta indisponibilidad.",
+   "buscar": "Service Level Objectives",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2O",
+    "3L"
+   ]
+  },
+  "sre3": {
+   "id": "sre3",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Google · The Site Reliability Workbook",
+   "url": "https://sre.google/workbook/table-of-contents/",
+   "orientacion": "Construye un objetivo y una alerta con el cuaderno. Ensaya un incidente de sobremesa.",
+   "buscar": "SLO",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2O",
+    "3L"
+   ]
+  },
+  "cloud": {
+   "id": "cloud",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "ES",
+   "nombre": "Kubernetes · Conceptos",
+   "url": "https://kubernetes.io/es/docs/concepts/",
+   "orientacion": "Pasa de contenedor a pod, servicio, configuración y almacenamiento. Modela un despliegue local.",
+   "buscar": "Pods",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "atajos": [
+    {
+     "seccion": "Contenedores",
+     "url": "https://kubernetes.io/es/docs/concepts/containers/"
+    },
+    {
+     "seccion": "Pods",
+     "url": "https://kubernetes.io/es/docs/concepts/workloads/pods/"
+    },
+    {
+     "seccion": "Servicios, balanceo de carga y redes",
+     "url": "https://kubernetes.io/es/docs/concepts/services-networking/"
+    },
+    {
+     "seccion": "Servicios",
+     "url": "https://kubernetes.io/es/docs/tutorials/services/"
+    }
+   ],
+   "modulos": [
+    "2O"
+   ]
+  },
+  "cost": {
+   "id": "cost",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "FinOps Foundation · Framework",
+   "url": "https://www.finops.org/framework/",
+   "orientacion": "Separa costes fijos, uso marginal y responsabilidad del equipo. Presupuesta tres escenarios.",
+   "buscar": "allocation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2N",
+    "2O"
+   ]
+  },
+  "earth": {
+   "id": "earth",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Green Software Foundation · SCI",
+   "url": "https://sci.greensoftware.foundation/",
+   "orientacion": "Define límites y unidad funcional. Separa energía operativa de emisiones incorporadas y declara supuestos.",
+   "buscar": "functional unit",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2N",
+    "T6",
+    "3L"
+   ]
+  },
+  "web": {
+   "id": "web",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Curso",
+   "idioma": "ES",
+   "nombre": "MDN · Aprende desarrollo web",
+   "url": "https://developer.mozilla.org/es/docs/Learn_web_development",
+   "orientacion": "Estudia estándares, HTML semántico, CSS y JavaScript. Construye primero una ficha navegable sin framework.",
+   "buscar": "HTML",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "atajos": [
+    {
+     "seccion": "HTML: Markup language",
+     "url": "https://developer.mozilla.org/es/docs/Web/HTML"
+    },
+    {
+     "seccion": "CSS: Styling language",
+     "url": "https://developer.mozilla.org/es/docs/Web/CSS"
+    },
+    {
+     "seccion": "JavaScript: Scripting language",
+     "url": "https://developer.mozilla.org/es/docs/Web/JavaScript"
+    },
+    {
+     "seccion": "HTML DOM API",
+     "url": "https://developer.mozilla.org/es/docs/Web/API/HTML_DOM_API"
+    },
+    {
+     "seccion": "CSS styling basics module",
+     "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics"
+    },
+    {
+     "seccion": "CSS layout module",
+     "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/CSS_layout"
+    },
+    {
+     "seccion": "HTML: Estructura de la web",
+     "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content"
+    },
+    {
+     "seccion": "CSS text styling",
+     "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Text_styling"
+    },
+    {
+     "seccion": "JavaScript frameworks and libraries",
+     "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Frameworks_libraries"
+    },
+    {
+     "seccion": "HTML accesible",
+     "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Accessibility/HTML"
+    }
+   ],
+   "modulos": [
+    "2B"
+   ]
+  },
+  "css": {
+   "id": "css",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Curso",
+   "idioma": "ES",
+   "nombre": "Universidad de Helsinki · Full Stack Open",
+   "url": "https://fullstackopen.com/es/",
+   "orientacion": "Aplica navegador, servidor, pruebas, API y persistencia en un proyecto integrador. Requiere soltura previa en programación.",
+   "buscar": "JavaScript",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [
+    {
+     "seccion": "Parte 0",
+     "url": "https://fullstackopen.com/es/part0/informacion_general"
+    }
+   ],
+   "modulos": [
+    "2L"
+   ]
+  },
+  "ux": {
+   "id": "ux",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "Stanford CS147 · Diseño centrado en personas",
+   "url": "https://hci.stanford.edu/courses/cs147/2024/au/",
+   "orientacion": "Contrasta necesidades, prototipos y pruebas con usuarios en un proyecto iterativo de equipo.",
+   "buscar": "design project",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [],
+   "modulos": [
+    "2B",
+    "3K"
+   ]
+  },
+  "ux3": {
+   "id": "ux3",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "GOV.UK · User Research",
+   "url": "https://www.gov.uk/service-manual/user-research",
+   "orientacion": "Planifica sesiones y documenta consentimiento, hallazgos y límites de la muestra.",
+   "buscar": "usability",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "Using moderated usability testing",
+     "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing"
+    }
+   ],
+   "modulos": [
+    "2B",
+    "T3",
+    "3K"
+   ]
+  },
+  "w": {
+   "id": "w",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "W3C WAI · Introducción a la accesibilidad",
+   "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/es",
+   "orientacion": "Reconoce barreras visuales, motoras, cognitivas y auditivas antes del primer prototipo.",
+   "buscar": "discapacidad",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2B",
+    "2J"
+   ]
+  },
+  "wcag": {
+   "id": "wcag",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "W3C · WCAG 2.2",
+   "url": "https://www.w3.org/TR/WCAG22/",
+   "orientacion": "Revisa criterios de teclado, foco, contraste y tamaño de objetivo con pruebas manuales. Una prueba aislada no certifica conformidad.",
+   "buscar": "Focus Not Obscured",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2B",
+    "2M",
+    "2F",
+    "3K"
+   ]
+  },
+  "ax": {
+   "id": "ax",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "W3C WAI · Tutorials",
+   "url": "https://www.w3.org/WAI/tutorials/",
+   "orientacion": "Aplica formularios, tablas, menús e imágenes al explorador de temas. Comprueba lectores de pantalla.",
+   "buscar": "Forms",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2B",
+    "2L"
+   ]
+  },
+  "ar": {
+   "id": "ar",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Curso",
+   "idioma": "ES",
+   "nombre": "Android Basics with Compose",
+   "url": "https://developer.android.com/courses/android-basics-compose/course?hl=es-419",
+   "orientacion": "Aprende estado, navegación y adaptación a tamaños de pantalla. Prueba rotación y preservación del progreso.",
+   "buscar": "Kotlin",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [],
+   "modulos": [
+    "2M"
+   ]
+  },
+  "webg": {
+   "id": "webg",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "Godot · Tu primer juego 2D",
+   "url": "https://docs.godotengine.org/es/stable/getting_started/first_2d_game/index.html",
+   "orientacion": "Practica escenas, señales, entrada y actualización mediante un prototipo propio con figuras simples.",
+   "buscar": "jugador",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "destino_consultado": "https://docs.godotengine.org/es/4.x/getting_started/first_2d_game/index.html",
+   "atajos": [],
+   "modulos": [
+    "2M",
+    "T3"
+   ]
+  },
+  "webxr": {
+   "id": "webxr",
+   "area": "Ingeniería de software, experiencia de usuario y plataformas",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "MDN · WebXR Device API",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API",
+   "orientacion": "Identifica sesión, espacio de referencia, permisos y dispositivos. Incluye una alternativa sin visor.",
+   "buscar": "XRSession",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2M"
+   ]
+  },
+  "ns5": {
+   "id": "ns5",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NASA · Systems Engineering Handbook, §5",
+   "url": "https://www.nasa.gov/reference/5-0-product-realization/",
+   "orientacion": "Distingue implementación, integración, verificación, validación y transición. Conserva evidencias independientes.",
+   "buscar": "Product Validation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2H",
+    "2F"
+   ]
+  },
+  "ns6": {
+   "id": "ns6",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NASA · Systems Engineering Handbook, §6",
+   "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/",
+   "orientacion": "Revisa interfaces, riesgos, configuración y decisiones. Crea un registro de supuestos y cambios.",
+   "buscar": "Decision Analysis",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2H",
+    "2N",
+    "3L"
+   ]
+  },
+  "nspe": {
+   "id": "nspe",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NSPE · Código de ética para ingeniería",
+   "url": "https://www.nspe.org/resources/ethics/code-ethics",
+   "orientacion": "Consulta los cánones y elige un conflicto de interés. Comprueba la jurisdicción antes de aplicar una norma.",
+   "buscar": "Code of Ethics for Engineers",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://www.nspe.org/career-growth/ethics/nspe-code-ethics-engineers",
+   "atajos": [],
+   "modulos": [
+    "2J",
+    "43"
+   ]
+  },
+  "eth2": {
+   "id": "eth2",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "IETF · RFC 8890",
+   "url": "https://www.rfc-editor.org/rfc/rfc8890.html",
+   "orientacion": "Usa el interés de usuarios finales para discutir conflictos entre decisiones técnicas y sociales.",
+   "buscar": "end users",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2J"
+   ]
+  },
+  "eths": {
+   "id": "eths",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "ES",
+   "nombre": "UNESCO · Ética de la inteligencia artificial",
+   "url": "https://www.unesco.org/es/artificial-intelligence/recommendation-ethics",
+   "orientacion": "Analiza derechos, supervisión y equidad con un caso de recomendación automática.",
+   "buscar": "derechos humanos",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1K",
+    "2J",
+    "T6"
+   ]
+  },
+  "priv2": {
+   "id": "priv2",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "ES",
+   "nombre": "AEPD · Privacidad desde el diseño",
+   "url": "https://www.aepd.es/guias/guia-privacidad-desde-diseno.pdf",
+   "orientacion": "Deriva requisitos de minimización, control y protección de datos por defecto. Revisa normativa local.",
+   "buscar": "minimizar",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2J",
+    "2C",
+    "2P",
+    "T6"
+   ]
+  },
+  "priv": {
+   "id": "priv",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NIST · Privacy Framework",
+   "url": "https://www.nist.gov/privacy-framework",
+   "orientacion": "Contrasta gestión de riesgos de privacidad con controles de seguridad. Revisa versión y perfiles.",
+   "buscar": "Privacy Framework",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2C"
+   ]
+  },
+  "dmz": {
+   "id": "dmz",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NIST · Cybersecurity Framework",
+   "url": "https://www.nist.gov/cyberframework",
+   "orientacion": "Ubica gobierno, inventario, protección, detección, respuesta y recuperación en la versión 2.0.",
+   "buscar": "CSF",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2C",
+    "2P",
+    "T4"
+   ]
+  },
+  "ssdf": {
+   "id": "ssdf",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NIST SP 800-218 · SSDF 1.1",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-218.pdf",
+   "orientacion": "Contrasta responsabilidades, protección del proceso de entrega y desarrollo seguro con evidencias de revisión.",
+   "buscar": "Prepare the Organization",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2C",
+    "2P",
+    "3L"
+   ]
+  },
+  "sec": {
+   "id": "sec",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "OWASP · ASVS",
+   "url": "https://owasp.org/www-project-application-security-verification-standard/",
+   "orientacion": "Selecciona un requisito verificable por control de la aplicación propia. Registra identificador y versión exacta.",
+   "buscar": "Verification",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://asvs.owasp.org/",
+   "atajos": [],
+   "modulos": [
+    "2C"
+   ]
+  },
+  "threat": {
+   "id": "threat",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "OWASP · Threat Modeling",
+   "url": "https://owasp.org/www-community/Threat_Modeling",
+   "orientacion": "Dibuja flujos de datos y fronteras, prioriza riesgos y documenta medidas de protección.",
+   "buscar": "modeling",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://community.owasp.org/Threat_Modeling",
+   "atajos": [],
+   "modulos": [
+    "2C"
+   ]
+  },
+  "safe": {
+   "id": "safe",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "OWASP · Authorization",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+   "orientacion": "Redacta una matriz de roles, denegación por defecto y comprobaciones de acceso con datos sintéticos.",
+   "buscar": "Least Privilege",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2C",
+    "2P"
+   ]
+  },
+  "tls": {
+   "id": "tls",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Python · ssl",
+   "url": "https://docs.python.org/3/library/ssl.html",
+   "orientacion": "Estudia certificados, validación y contexto seguro predeterminado mediante API estándar. Comprueba configuración en una prueba local.",
+   "buscar": "create_default_context",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2C"
+   ]
+  },
+  "evd": {
+   "id": "evd",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "IETF · RFC 3227, histórico",
+   "url": "https://www.rfc-editor.org/rfc/rfc3227.html",
+   "orientacion": "Discute preservación y cadena de custodia sobre un registro ficticio. Contrasta con la legislación vigente y políticas locales.",
+   "buscar": "chain of custody",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2P"
+   ]
+  },
+  "tls2": {
+   "id": "tls2",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "OWASP · Key Management",
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html",
+   "orientacion": "Distingue finalidad, ciclo de vida, almacenamiento y rotación mediante un servicio gestionado. Trabaja con identificadores ficticios.",
+   "buscar": "Key Storage",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2C",
+    "T4"
+   ]
+  },
+  "mr": {
+   "id": "mr",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "W3C · XR Accessibility User Requirements",
+   "url": "https://www.w3.org/TR/xaur/",
+   "orientacion": "Analiza alternativas al movimiento físico y a señales únicamente visuales o sonoras. Es una nota de grupo de trabajo.",
+   "buscar": "accessibility",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2M",
+    "T3"
+   ]
+  },
+  "ea1": {
+   "id": "ea1",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "IEA · Energy and AI",
+   "url": "https://www.iea.org/reports/energy-and-ai",
+   "orientacion": "Distingue estimaciones, supuestos de crecimiento y proyecciones de consumo eléctrico de centros de datos.",
+   "buscar": "electricity",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2N",
+    "T6"
+   ]
+  },
+  "lca": {
+   "id": "lca",
+   "area": "Talleres de profundización",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "EPA · Electronics Donation and Recycling",
+   "url": "https://www.epa.gov/recycle/electronics-donation-and-recycling",
+   "orientacion": "Añade vida útil, reparación y reutilización a la comparación de dispositivos. Verifica normativa local.",
+   "buscar": "electronics",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2N",
+    "T6"
+   ]
+  }
+ },
+ "cs2023": [
+  {
+   "unidad": "AI-SEP",
+   "area": "AI",
+   "tema": "Applications and Societal Impact",
+   "pagina": 13,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=13",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "FPL-Event-Driven",
+   "area": "FPL",
+   "tema": "Event-Driven and Reactive Programming",
+   "pagina": 72,
+   "modulo": "2B",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=72",
+   "fuente_apoyo": "web"
+  },
+  {
+   "unidad": "FPL-SEP",
+   "area": "FPL",
+   "tema": "Society, Ethics, and the Profession",
+   "pagina": 85,
+   "modulo": "2J",
+   "estado": "Parcial",
+   "pendiente": "Evaluar mantenibilidad, inclusión y portabilidad al elegir lenguaje.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=85",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "GIT-Animation",
+   "area": "GIT",
+   "tema": "Computer Animation",
+   "pagina": 98,
+   "modulo": "2M",
+   "estado": "Parcial",
+   "pendiente": "Comparar interpolación temporal, esqueletos y simulación física.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=98",
+   "fuente_apoyo": "ar"
+  },
+  {
+   "unidad": "GIT-Interaction",
+   "area": "GIT",
+   "tema": "Interaction",
+   "pagina": 100,
+   "modulo": "2M",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=100",
+   "fuente_apoyo": "ar"
+  },
+  {
+   "unidad": "HCI-User",
+   "area": "HCI",
+   "tema": "Understanding the User",
+   "pagina": 112,
+   "modulo": "2B",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=112",
+   "fuente_apoyo": "web"
+  },
+  {
+   "unidad": "HCI-Accessibility",
+   "area": "HCI",
+   "tema": "Accessibility and Inclusive Design",
+   "pagina": 115,
+   "modulo": "2B",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=115",
+   "fuente_apoyo": "web"
+  },
+  {
+   "unidad": "HCI-Design",
+   "area": "HCI",
+   "tema": "System Design",
+   "pagina": 117,
+   "modulo": "2B",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=117",
+   "fuente_apoyo": "web"
+  },
+  {
+   "unidad": "HCI-SEP",
+   "area": "HCI",
+   "tema": "Society, Ethics, and the Profession",
+   "pagina": 119,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=119",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "NC-Security",
+   "area": "NC",
+   "tema": "Network Security",
+   "pagina": 138,
+   "modulo": "2C",
+   "estado": "Parcial",
+   "pendiente": "Comparar autenticación de servicio y control de acceso de red con datos ficticios.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=138",
+   "fuente_apoyo": "threat"
+  },
+  {
+   "unidad": "OS-SEP",
+   "area": "OS",
+   "tema": "Society, Ethics, and the Profession",
+   "pagina": 153,
+   "modulo": "2J",
+   "estado": "Parcial",
+   "pendiente": "Analizar equidad de planificación y accesibilidad de servicios del sistema.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=153",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "SE-Teamwork",
+   "area": "SE",
+   "tema": "Teamwork",
+   "pagina": 178,
+   "modulo": "2N",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=178",
+   "fuente_apoyo": "soft2"
+  },
+  {
+   "unidad": "SE-Tools",
+   "area": "SE",
+   "tema": "Tools and Environments",
+   "pagina": 179,
+   "modulo": "2A",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=179",
+   "fuente_apoyo": "soft"
+  },
+  {
+   "unidad": "SE-Design",
+   "area": "SE",
+   "tema": "Software Design",
+   "pagina": 181,
+   "modulo": "2N",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=181",
+   "fuente_apoyo": "soft2"
+  },
+  {
+   "unidad": "SE-Construction",
+   "area": "SE",
+   "tema": "Software Construction",
+   "pagina": 183,
+   "modulo": "2A",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=183",
+   "fuente_apoyo": "soft"
+  },
+  {
+   "unidad": "SE-Validation",
+   "area": "SE",
+   "tema": "Software Verification and Validation",
+   "pagina": 184,
+   "modulo": "2A",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=184",
+   "fuente_apoyo": "soft"
+  },
+  {
+   "unidad": "SE-Refactoring",
+   "area": "SE",
+   "tema": "Refactoring and Code Evolution",
+   "pagina": 187,
+   "modulo": "2A",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=187",
+   "fuente_apoyo": "soft"
+  },
+  {
+   "unidad": "SE-Reliability",
+   "area": "SE",
+   "tema": "Software Reliability",
+   "pagina": 188,
+   "modulo": "2O",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=188",
+   "fuente_apoyo": "sre2"
+  },
+  {
+   "unidad": "SEC-Foundations",
+   "area": "SEC",
+   "tema": "Foundational Security",
+   "pagina": 195,
+   "modulo": "2C",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=195",
+   "fuente_apoyo": "threat"
+  },
+  {
+   "unidad": "SEC-SEP",
+   "area": "SEC",
+   "tema": "Society, Ethics, and the Profession",
+   "pagina": 196,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=196",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "SEC-Coding",
+   "area": "SEC",
+   "tema": "Secure Coding",
+   "pagina": 197,
+   "modulo": "2C",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=197",
+   "fuente_apoyo": "threat"
+  },
+  {
+   "unidad": "SEC-Engineering",
+   "area": "SEC",
+   "tema": "Security Analysis, Design, and Engineering",
+   "pagina": 199,
+   "modulo": "2P",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=199",
+   "fuente_apoyo": "dmz"
+  },
+  {
+   "unidad": "SEC-Forensics",
+   "area": "SEC",
+   "tema": "Digital Forensics",
+   "pagina": 200,
+   "modulo": "2P",
+   "estado": "Parcial",
+   "pendiente": "Contrastar custodia y admisibilidad con normativa local y revisión profesional.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=200",
+   "fuente_apoyo": "dmz"
+  },
+  {
+   "unidad": "SEC-Governance",
+   "area": "SEC",
+   "tema": "Security Governance",
+   "pagina": 201,
+   "modulo": "2P",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=201",
+   "fuente_apoyo": "dmz"
+  },
+  {
+   "unidad": "SEP-Context",
+   "area": "SEP",
+   "tema": "Social Context",
+   "pagina": 211,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=211",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "SEP-Ethical-Analysis",
+   "area": "SEP",
+   "tema": "Methods for Ethical Analysis",
+   "pagina": 212,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=212",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "SEP-Professional-Ethics",
+   "area": "SEP",
+   "tema": "Professional Ethics",
+   "pagina": 214,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=214",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "SEP-Privacy",
+   "area": "SEP",
+   "tema": "Privacy and Civil Liberties",
+   "pagina": 216,
+   "modulo": "2C",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=216",
+   "fuente_apoyo": "threat"
+  },
+  {
+   "unidad": "SEP-Sustainability",
+   "area": "SEP",
+   "tema": "Sustainability",
+   "pagina": 219,
+   "modulo": "2N",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=219",
+   "fuente_apoyo": "soft2"
+  },
+  {
+   "unidad": "SEP-Economies",
+   "area": "SEP",
+   "tema": "Economies of Computing",
+   "pagina": 221,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=221",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "SEP-Security",
+   "area": "SEP",
+   "tema": "Security Policies, Laws and Computer Crimes",
+   "pagina": 222,
+   "modulo": "2P",
+   "estado": "Parcial",
+   "pendiente": "Revisar obligaciones de notificación y límites jurídicos en la jurisdicción del estudiante.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=222",
+   "fuente_apoyo": "dmz"
+  },
+  {
+   "unidad": "SEP-DEIA",
+   "area": "SEP",
+   "tema": "Diversity, Equity, Inclusion, and Accessibility",
+   "pagina": 223,
+   "modulo": "2J",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=223",
+   "fuente_apoyo": "nspe"
+  },
+  {
+   "unidad": "SF-Reliability",
+   "area": "SF",
+   "tema": "System Reliability",
+   "pagina": 234,
+   "modulo": "2O",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=234",
+   "fuente_apoyo": "sre2"
+  },
+  {
+   "unidad": "SF-Security",
+   "area": "SF",
+   "tema": "System Security",
+   "pagina": 235,
+   "modulo": "2C",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=235",
+   "fuente_apoyo": "threat"
+  },
+  {
+   "unidad": "SPD-Common",
+   "area": "SPD",
+   "tema": "Common Aspects/Shared Concerns",
+   "pagina": 240,
+   "modulo": "2M",
+   "estado": "Parcial",
+   "pendiente": "Construir una matriz de restricciones por plataforma, accesibilidad y hardware.",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=240",
+   "fuente_apoyo": "ar"
+  },
+  {
+   "unidad": "SPD-Web",
+   "area": "SPD",
+   "tema": "Web Platforms",
+   "pagina": 241,
+   "modulo": "2L",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=241",
+   "fuente_apoyo": "css"
+  },
+  {
+   "unidad": "SPD-Mobile",
+   "area": "SPD",
+   "tema": "Mobile Platforms",
+   "pagina": 241,
+   "modulo": "2M",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=241",
+   "fuente_apoyo": "ar"
+  },
+  {
+   "unidad": "SPD-Game",
+   "area": "SPD",
+   "tema": "Game Platforms",
+   "pagina": 244,
+   "modulo": "2M",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=244",
+   "fuente_apoyo": "ar"
+  }
+ ],
+ "version": "3.0",
+ "puentes": [
+  "dato-e-informacion",
+  "estado",
+  "representacion",
+  "abstraccion",
+  "descomposicion",
+  "prediccion",
+  "correspondencia-uno-a-uno",
+  "magnitud-y-orden",
+  "comparacion-de-cantidades",
+  "agrupacion-decimal",
+  "lectura-de-tablas",
+  "estimacion-mental",
+  "objeto",
+  "propiedad",
+  "definicion",
+  "ejemplo",
+  "logica",
+  "negacion",
+  "conjuncion",
+  "disyuncion",
+  "evidencia",
+  "sistema-de-carpetas",
+  "texto-plano",
+  "historial-de-cambios",
+  "respaldo",
+  "git",
+  "algoritmo",
+  "python",
+  "expresion",
+  "tipo",
+  "bucle",
+  "funcion-de-programa",
+  "entrada-de-usuario",
+  "firma",
+  "especificacion-por-ejemplos",
+  "precondicion",
+  "postcondicion",
+  "caso-de-prueba",
+  "descomposicion-funcional",
+  "cliente-web",
+  "servidor-web",
+  "enlace-de-red",
+  "latencia",
+  "fuente-primaria",
+  "derecho-de-autor",
+  "audiencia-tecnica",
+  "numero",
+  "valor-posicional",
+  "suma",
+  "producto",
+  "division",
+  "fraccion",
+  "proporciones",
+  "porcentaje",
+  "magnitud",
+  "unidad",
+  "medida",
+  "registro-de-observaciones",
+  "dos-estados-distinguibles",
+  "bit",
+  "sistema-binario",
+  "conjunto",
+  "producto-cartesiano",
+  "relacion",
+  "grafo",
+  "camino",
+  "ciclo",
+  "algebra-de-boole",
+  "puerta",
+  "multiplexor",
+  "acarreo",
+  "sumador-completo",
+  "unidad-aritmetico-logica",
+  "biestable",
+  "registro",
+  "memoria",
+  "instruccion-de-maquina",
+  "contador-de-programa",
+  "cpu",
+  "pila",
+  "recorrido-en-profundidad",
+  "so",
+  "proceso",
+  "red",
+  "paquete",
+  "puerto",
+  "tcp",
+  "modelo-cliente-servidor",
+  "http",
+  "entidad",
+  "modelo-relacional",
+  "sql",
+  "parte-interesada",
+  "necesidad",
+  "requisito-funcional",
+  "atributo-de-calidad",
+  "restriccion-de-diseno",
+  "descomposicion-logica",
+  "interfaz-de-sistema",
+  "decision-multicriterio",
+  "verificacion",
+  "validacion"
+ ]
+}

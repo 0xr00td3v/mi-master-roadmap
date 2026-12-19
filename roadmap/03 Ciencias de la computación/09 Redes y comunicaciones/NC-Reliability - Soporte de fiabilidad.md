@@ -88,7 +88,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-nc-reliability 
 **Meta** · explica con un ejemplo «Unreliable delivery (e.g., UDP)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Latencia
-> {'id': 'tcp', 'nombre': 'TCP', 'alias': ['protocolo TCP'], 'base': ['red'], 'ayuda': ['estado'], 'debajo': ['red'], 'problema': '¿Cómo entregar un flujo ordenado pese a pérdidas?', 'mecanismo': 'Usa números de secuencia, confirmaciones y retransmisiones, entre otros mecanismos. Puede informar un fallo si se pierde la conexión.', 'prueba': '¿Cada envío coincide con una lectura?', 'contraste': 'El receptor puede leer fragmentos o varios envíos juntos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=TCP'}
+> {'id': 'tcp', 'nombre': 'TCP', 'alias': ['protocolo TCP'], 'base': ['red'], 'ayuda': ['estado'], 'debajo': ['red'], 'problema': '¿Cómo entregar un flujo ordenado pese a pérdidas?', 'mecanismo': 'Usa números de secuencia, confirmaciones y retransmisiones, entre otros mecanismos. Puede informar un fallo si se pierde la conexión.', 'prueba': '¿Cada envío coincide con una lectura?', 'contraste': 'El receptor puede leer fragmentos o varios envíos juntos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=TCP', 'pendiente': False}
 >
 > 1000 bytes a 1 Mbit/s requieren 8 ms de transmisión. Con propagación de 2 ms el último bit llega tras 10 ms sin colas.
 >

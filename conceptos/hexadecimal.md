@@ -7,9 +7,11 @@ aliases:
 area: arquitectura-de-computadores
 temario:
   - cs-ar-representation
-requiere: []
+requiere:
+  - conversion-entre-bases
 prueba: Explica Hexadecimal con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1G
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

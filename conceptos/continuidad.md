@@ -17,6 +17,9 @@ mecanismo: "En un punto del dominio que también es de acumulación, la continui
 prueba: "Si f(x)=x salvo f(0)=1, ¿es continua en cero?"
 contraste: El límite vale cero y el valor asignado vale uno. La diferencia impide la continuidad en ese punto.
 nucleo: false
+modulo: "15"
+bases_propuestas:
+  - limite
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

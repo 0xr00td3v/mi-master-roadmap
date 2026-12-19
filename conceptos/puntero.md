@@ -22,6 +22,11 @@ mecanismo: "Un puntero a objeto en C puede designar un objeto mediante su direcc
 prueba: ¿Requiere necesariamente una MMU?
 contraste: También existen punteros en microcontroladores sin traducción virtual.
 nucleo: false
+modulo: 1A
+bases_propuestas:
+  - direccion
+  - c
+  - tipo
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

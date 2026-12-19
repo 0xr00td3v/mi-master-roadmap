@@ -103,7 +103,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-dm-processing -
 **Meta** · explica con un ejemplo «Page structures» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> {'id': 'plan', 'nombre': 'Plan de consulta', 'alias': ['optimizador', 'query planner'], 'base': ['relacion'], 'ayuda': ['indice'], 'debajo': ['indice', 'pagina'], 'problema': '¿Cómo elegir entre recorridos que calculan el mismo resultado?', 'mecanismo': 'El planificador estima costes para elegir operaciones, órdenes de combinación y posibles índices.', 'prueba': '¿EXPLAIN QUERY PLAN mide el tiempo real?', 'contraste': 'Describe una estrategia. Medir tiempo requiere ejecutar bajo condiciones controladas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Plan%20de%20consulta'}
+> {'id': 'plan', 'nombre': 'Plan de consulta', 'alias': ['optimizador', 'query planner'], 'base': ['relacion'], 'ayuda': ['indice'], 'debajo': ['indice', 'pagina'], 'problema': '¿Cómo elegir entre recorridos que calculan el mismo resultado?', 'mecanismo': 'El planificador estima costes para elegir operaciones, órdenes de combinación y posibles índices.', 'prueba': '¿EXPLAIN QUERY PLAN mide el tiempo real?', 'contraste': 'Describe una estrategia. Medir tiempo requiere ejecutar bajo condiciones controladas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Plan%20de%20consulta', 'pendiente': False}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

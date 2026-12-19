@@ -18,6 +18,8 @@ mecanismo: "Intenta producir la respuesta antes de mirar, contrasta el error y c
 prueba: ¿Reconocer una solución demuestra que puedes producirla?
 contraste: Se requiere otra prueba sin verla.
 nucleo: false
+modulo: "10"
+bases_propuestas: []
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

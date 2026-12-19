@@ -6,9 +6,11 @@ aliases:
 area: fundamentos-de-programacion
 temario:
   - cs-sdf-fundamentals
-requiere: []
+requiere:
+  - algoritmo
 prueba: Explica Bucle con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "19"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

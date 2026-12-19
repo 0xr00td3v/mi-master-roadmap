@@ -16,6 +16,7 @@ mecanismo: Para negar una afirmación universal basta exhibir un objeto que cump
 prueba: ¿El número 1 refuta «todo primo es impar»?
 contraste: El 1 queda fuera de los primos. El 2 cumple la hipótesis y es par.
 nucleo: false
+modulo: "11"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

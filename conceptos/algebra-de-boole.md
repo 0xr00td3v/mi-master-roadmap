@@ -8,6 +8,11 @@ requiere:
   - puerta
 prueba: Explica Álgebra de Boole con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "18"
+bases_propuestas:
+  - negacion
+  - conjuncion
+  - disyuncion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

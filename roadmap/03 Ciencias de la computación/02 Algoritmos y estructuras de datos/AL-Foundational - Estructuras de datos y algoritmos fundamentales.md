@@ -132,7 +132,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-al-foundational
 **Meta** · explica con un ejemplo «Abstract Data Type (ADT) and operations on an ADT» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Invariante
-> {'id': 'orden', 'nombre': 'Orden', 'alias': ['comparación', 'orden total'], 'base': ['relacion'], 'ayuda': ['prueba'], 'debajo': ['relacion'], 'problema': '¿Cómo descartar candidatos sin visitarlos todos?', 'mecanismo': 'Un orden total permite comparar cada pareja con una regla consistente.', 'prueba': '¿Ser de la misma edad ordena a las personas sin empates?', 'contraste': 'No. Para distinguir identidades necesitas una regla de desempate.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Orden'}
+> {'id': 'orden', 'nombre': 'Orden', 'alias': ['comparación', 'orden total'], 'base': ['relacion'], 'ayuda': ['prueba'], 'debajo': ['relacion'], 'problema': '¿Cómo descartar candidatos sin visitarlos todos?', 'mecanismo': 'Un orden total permite comparar cada pareja con una regla consistente.', 'prueba': '¿Ser de la misma edad ordena a las personas sin empates?', 'contraste': 'No. Para distinguir identidades necesitas una regla de desempate.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Orden', 'pendiente': False}
 >
 > Tras procesar 2 y 5, el máximo parcial es 5. Añadir 1 conserva el máximo.
 >

@@ -7,9 +7,11 @@ aliases:
 area: sistemas-operativos
 temario:
   - cs-os-process
-requiere: []
+requiere:
+  - so
 prueba: Explica Proceso con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1C
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -4,7 +4,6 @@ titulo: Red de computadores
 aliases:
   - redes
   - internet
-  - paquete
 area: redes-y-comunicaciones
 temario:
   - cs-nc-fundamentals
@@ -20,6 +19,9 @@ mecanismo: Los protocolos definen representación y entrega en cada tramo. Disti
 prueba: ¿Dos paquetes del mismo origen requieren la misma ruta?
 contraste: La red puede cambiar de ruta durante el envío.
 nucleo: false
+modulo: 1D
+bases_propuestas:
+  - dato-e-informacion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

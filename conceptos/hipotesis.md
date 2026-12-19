@@ -3,7 +3,6 @@ id: hipotesis
 titulo: Hipótesis
 aliases:
   - hipótesis científica
-  - predicción
 area: metodo-cientifico-y-empirico
 requiere:
   - modelo

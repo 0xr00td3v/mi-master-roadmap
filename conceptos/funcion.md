@@ -18,6 +18,9 @@ mecanismo: Exige una salida para cada entrada del dominio y que sea única.
 prueba: ¿Puede haber dos entradas con la misma salida?
 contraste: Sí. La inyectividad es una exigencia adicional.
 nucleo: true
+modulo: "12"
+bases_propuestas:
+  - variable
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

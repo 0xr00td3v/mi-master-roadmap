@@ -1,0 +1,94 @@
+﻿ruta,modulo,concepto,bases_directas,fuente,localizador,demostracion,url
+#/objeto,11,Objeto,,logic2,"Parte V, nombres y predicados","Señala un objeto, dos nombres para él y algo que sea cierto sobre él.",https://forallx.openlogicproject.org/html/
+#/identidad,11,Identidad,objeto,logic2,"Parte V, Identity",Distingue dos tarjetas de texto idéntico de dos nombres para una tarjeta.,https://forallx.openlogicproject.org/html/
+#/propiedad,11,Propiedad,objeto,prop,Predicación,Da una propiedad compartida por dos objetos diferentes.,https://plato.stanford.edu/entries/properties/
+#/definicion,11,Definición,propiedad,df,Tipos y finalidad de las definiciones,Enuncia qué cuenta como triángulo y descarta un caso límite.,https://plato.stanford.edu/entries/definitions/
+#/logica,11,Proposición,definicion,mcs,§1.1 Propositions,"Clasifica una pregunta, una afirmación falsa y una expresión con incógnita.",https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+#/imp,11,Implicación,logica,mcs,§1.5 y capítulo 3,Explica por qué una implicación solo falla con antecedente verdadero y conclusión falsa.,https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+#/cuantificador,11,Cuantificador,predicado,logic2,"Parte V, Sentences with one quantifier",Niega «todo archivo tiene nombre» sin cambiar el dominio.,https://forallx.openlogicproject.org/html/
+#/prueba,11,Demostración,imp,mcs,§§1.5–1.9,Justifica que la suma de dos enteros pares es par partiendo de su definición.,https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+#/contraejemplo,11,Contraejemplo,cuantificador · imp,proof,Refutación de enunciados,Refuta «todo número primo es impar» y explica por qué basta un ejemplo.,https://richardhammack.github.io/BookOfProof/
+#/evidencia,11,Evidencia,logica,ev,Evidencia e hipótesis,Enumera datos a favor y en contra de que un programa ordene siempre.,https://plato.stanford.edu/entries/evidence/
+#/modelo,11,Modelo,evidencia,model,Idealización y representación,Dibuja un modelo de una cola y nombra un comportamiento que omite.,https://plato.stanford.edu/entries/models-science/
+#/numero,12,Número natural,correspondencia-uno-a-uno,arithes,Los números naturales,Cuenta un conjunto vacío y declara si tu convención incluye el cero.,https://proyectodescartes.org/EDAD/mat_1eso_cast-LOMLOE.htm
+#/suma,12,Suma,numero,arith,"Cap. 1, números naturales",Suma 28 y 15 reagrupando unidades y explica el acarreo.,https://math.libretexts.org/Bookshelves/PreAlgebra/Prealgebra_2e_(OpenStax)
+#/producto,12,Multiplicación,suma,arith,"Cap. 1, números naturales",Representa 4 por 6 con un rectángulo y reordena los factores.,https://math.libretexts.org/Bookshelves/PreAlgebra/Prealgebra_2e_(OpenStax)
+#/division,12,División,producto,arith,"Cap. 1, números naturales",Reparte 23 objetos en cinco grupos y comprueba cociente y resto.,https://math.libretexts.org/Bookshelves/PreAlgebra/Prealgebra_2e_(OpenStax)
+#/entero,12,Número entero,resta,arithes,Los números enteros,Sitúa −3 y −5 en la recta y ordena ambos.,https://proyectodescartes.org/EDAD/mat_1eso_cast-LOMLOE.htm
+#/fraccion,12,Fracción,division,arith,"Cap. 4, fracciones",Justifica 3/4 = 6/8 mediante un dibujo.,https://math.libretexts.org/Bookshelves/PreAlgebra/Prealgebra_2e_(OpenStax)
+#/proporciones,12,Proporciones,fraccion,arithes,Proporcionalidad,Distingue un coste proporcional de otro con cuota fija.,https://proyectodescartes.org/EDAD/mat_1eso_cast-LOMLOE.htm
+#/potencia,12,Potencia,producto,bas,Potencias y bases,Escribe 2⁵ como producto y contrástalo con 2 × 5.,https://www.mathsisfun.com/numbers/index.html
+#/raiz,12,Raíz cuadrada,potencia,bas,Raíces y cuadrados,Acota la raíz de 30 entre enteros y justifica ambos límites.,https://www.mathsisfun.com/numbers/index.html
+#/real,12,Número real,entero · fraccion · raiz,arith,"Cap. 7, propiedades de los reales","Clasifica −2, 1/3 y √2 e indica cuáles son racionales.",https://math.libretexts.org/Bookshelves/PreAlgebra/Prealgebra_2e_(OpenStax)
+#/algebra,12,Ecuación,variable · producto,alges,Ecuaciones,Resuelve 3x + 5 = 20 y verifica sustituyendo.,https://proyectodescartes.org/EDAD/mat_3eso_cast_LOMLOE.htm
+#/funcion,12,Función,variable,esc,§1.1,Dibuja una correspondencia que falle por tener dos salidas para una entrada.,https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-introduccion
+#/logaritmo,12,Logaritmo,exponencial · funcion-inversa,maths,Potencia inversa,Resuelve log₂(32) y explica por qué la base no puede ser uno.,https://www.mathsisfun.com/algebra/logarithms.html
+#/angulo,13,Ángulo,punto-y-recta,geo,Ángulos,Dibuja un giro de 90° y otro de 270° con el mismo origen.,https://www.mathsisfun.com/geometry/index.html
+#/pi,13,Pi,circunferencia · division,geo,Circunferencia y diámetro,Estima π midiendo tres círculos e indica una fuente de error.,https://www.mathsisfun.com/geometry/index.html
+#/seno,13,Seno,angulo · triangulo · fraccion,prealg,Razones trigonométricas,Calcula el seno de un ángulo agudo de un triángulo 3–4–5.,https://www.mathsisfun.com/algebra/trigonometry.html
+#/distancia,13,Distancia,teorema-de-pitagoras · coordenadas,geo,Pitágoras,"Calcula la separación entre (−1,2) y (2,6) y comprueba simetría.",https://www.mathsisfun.com/geometry/index.html
+#/vector,13,Vector,coordenadas,laes,"Vectores, distancias y proyecciones",Describe un desplazamiento con dos componentes y calcula el opuesto.,https://aga.frba.utn.edu.ar/
+#/conjunto,14,Conjunto,objeto,mcs,§4.1 Sets,Distingue ∅ de {∅} y da su cardinalidad.,https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+#/relacion,14,Relación,producto-cartesiano,mcs,§4.4 Binary Relations,Representa la relación menor que sobre tres elementos con pares ordenados.,https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+#/conteo,14,Conteo,conjunto · producto,dmread,Conteo,Resuelve un problema con alternativas y etapas. Justifica cuándo sumar y cuándo multiplicar.,https://discrete.openmathbooks.org/dmoi4/frontmatter.html
+#/induccion,14,Inducción matemática,prueba · numero · cuantificador,mcs,§§5.1–5.2,Demuestra una fórmula de suma finita separando base e hipótesis.,https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+#/grafo,14,Grafo,conjunto,dmread,Graph Theory,Modela tres cursos con sus requisitos y distingue flechas de nodos.,https://discrete.openmathbooks.org/dmoi4/frontmatter.html
+#/arbol,14,Árbol,ciclo,dmread,Árboles en teoría de grafos,Muestra que al retirar una arista de un árbol se pierde conectividad.,https://discrete.openmathbooks.org/dmoi4/frontmatter.html
+#/limite,15,Límite,funcion · real,cal3,Límite de una función,Compara el valor en un punto con el límite de una función con un hueco.,https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-introduccion
+#/continuidad,15,Continuidad,limite,cal3,Continuidad,Construye un salto y comprueba ambos límites laterales.,https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-introduccion
+#/derivada,15,Derivada,limite,cal4,Definir la derivada,Calcula la derivada de x² desde el cociente incremental.,https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-introduccion
+#/integral,15,Integral,limite,cal5,Integral definida,Aproxima el área bajo y=x entre cero y uno con rectángulos.,https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-introduccion
+#/diferenciacion-numerica,15,Diferenciación numérica,derivada,numer,Convergence of finite differences,Tabula el error al reducir el paso y explica por qué deja de mejorar.,https://fncbook.com/fd-converge/
+#/datos,16,Muestra estadística,poblacion,stat,Recolección de datos,Propón dos muestras con igual tamaño y diferente riesgo de sesgo.,https://www.openintro.org/book/os/
+#/prob,16,Probabilidad,evento · fraccion,ss,Cap. 1,Enumera resultados equiprobables y calcula una probabilidad con dos dados.,https://seeing-theory.brown.edu/es.html
+#/cond,16,Probabilidad condicional,prob,ss,Cap. 2,Calcula P(A dado B) y el sentido inverso con la misma tabla.,https://seeing-theory.brown.edu/es.html
+#/varianza,16,Varianza,esperanza · potencia,ss,Cap. 1 y distribuciones,Compara dos distribuciones de igual media y distinta dispersión.,https://seeing-theory.brown.edu/es.html
+#/medida,1E,Medición,unidad,met2,Magnitudes y unidades,Registra longitud como cantidad y unidad y conviértela a milímetros.,https://www.bipm.org/en/publications/si-brochure
+#/incertidumbre,1E,Incertidumbre de medida,resolucion-instrumental,met,Evaluating uncertainty components,Distingue la variación entre lecturas de la incertidumbre por resolución.,https://physics.nist.gov/cuu/Uncertainty/
+#/movimiento,17,Movimiento,medida,fq,Movimiento rectilíneo,Dibuja posición en el tiempo para un objeto que va y regresa.,https://proyectodescartes.org/EDAD/fyq_4eso.htm
+#/energia,17,Energía,trabajo,ph1,Trabajo y energía,Compara lo que cambia al duplicar masa y al duplicar velocidad.,https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)
+#/conservacion-de-energia,17,Conservación de energía,energia,ph1,Energía potencial y conservación,Haz un balance de energía que incluya el rozamiento.,https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)
+#/onda,17,Onda,movimiento,fq,Las ondas,Distingue el movimiento de una partícula y la propagación de la perturbación.,https://proyectodescartes.org/EDAD/fyq_4eso.htm
+#/carga,17,Carga eléctrica,medida,phys3,Cargas y campos eléctricos,Calcula la carga neta de un conjunto con dos signos.,https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)
+#/circuito,17,Circuito eléctrico,corriente · voltaje,elect,Circuitos y magnitudes básicas,Explica qué cambia al abrir un interruptor en un circuito de pila y resistencia.,https://www.allaboutcircuits.com/textbook/direct-current/
+#/ley-de-ohm,17,Ley de Ohm,circuito · resistencia,elect,Ohm’s Law,Calcula la corriente para 5 V y 1 kΩ. Declara el supuesto óhmico.,https://www.allaboutcircuits.com/textbook/direct-current/
+#/transistor,17,Transistor,semiconductor · circuito,cmos,"§6, red de transistores",Explica en qué condiciones conduce el transistor de un inversor digital idealizado.,https://computationstructures.org/notes/cmos/notes.html
+#/bit,1G,Bit,dos-estados-distinguibles,cput,Información y representación,Da dos interpretaciones diferentes del mismo bit.,https://computationstructures.org/notes/information/notes.html
+#/hexadecimal,1G,Hexadecimal,conversion-entre-bases,csf,Data Representation,Convierte 1010 1111 a hexadecimal y recupera los bits.,https://www.csfieldguide.org.nz/en/chapters/
+#/byte,1G,Byte,bit,cput,Bits y codificación,Enumera cuántos patrones tiene un octeto y distingue esa convención del byte de C.,https://computationstructures.org/notes/information/notes.html
+#/algebra-de-boole,18,Álgebra de Boole,negacion · conjuncion · disyuncion,mcs,§3.4 The Algebra of Propositions,Verifica una ley de De Morgan con las cuatro entradas posibles.,https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+#/puerta,18,Puerta lógica,algebra-de-boole · bit,nand,Proyecto 1,Describe una NAND por su tabla de verdad y construye una negación.,https://www.nand2tetris.org/course
+#/sumador-completo,18,Sumador completo,puerta · acarreo,nd,"Proyecto 2, FullAdder",Obtén suma y acarreo para las ocho ternas posibles.,https://www.nand2tetris.org/project02
+#/registro,18,Registro,biestable,nand,Proyecto 3,Traza una carga y dos ciclos con escritura desactivada.,https://www.nand2tetris.org/course
+#/memoria,18,Memoria,registro,nand,"Proyecto 3, RAM",Explica cómo leer la segunda palabra sin modificar las demás.,https://www.nand2tetris.org/course
+#/contador-de-programa,18,Contador de programa,registro · instruccion-de-maquina,sg,Proyecto 5,Dibuja el valor siguiente tras una instrucción ordinaria y tras un salto tomado.,https://www.nand2tetris.org/project05
+#/cpu,18,Procesador,unidad-aritmetico-logica · memoria · contador-de-programa,sg,"Proyecto 5, CPU","Sigue lectura, cálculo y escritura de una instrucción con valores concretos.",https://www.nand2tetris.org/project05
+#/algoritmo,19,Algoritmo,descomposicion,csf,Capítulo 2,Da instrucciones finitas para encontrar el máximo e indica qué ocurre con una lista vacía.,https://www.csfieldguide.org.nz/en/chapters/
+#/tipo,19,Tipo de dato,expresion,py4,Variables y expresiones,Predice qué hace el operador + con dos textos y con dos números.,https://es.py4e.com/lessons
+#/bucle,19,Bucle,algoritmo,py4,Iteraciones,Traza contador y acumulador y explica cuándo termina.,https://es.py4e.com/lessons
+#/c,1A,C,algoritmo,cs50,Semana 1,Escribe y ejecuta un programa mínimo indicando cuál es el punto de entrada.,https://cs50.harvard.edu/x/
+#/compilador,1A,Compilador,codigo-fuente,arch2,Machine Programming,Compara fuente y ensamblador de una función de suma.,https://www.cs.cmu.edu/~213/schedule.html
+#/enlazador,1A,Enlazador,compilador,link,Símbolos y bibliotecas,Explica un fallo de enlace con dos unidades de traducción y un símbolo ausente.,https://sourceware.org/binutils/docs/ld/
+#/array,1A,Array,c · tipo,c2,Arrays,Traza tres posiciones contiguas e indica el último índice válido.,https://beej.us/guide/bgc/html/split/
+#/direccion,1A,Dirección de memoria,memoria,bc,Dirección de un objeto,Distingue dirección de contenido en un dibujo de memoria.,https://beej.us/guide/bgc/html/split/pointers.html
+#/puntero,1A,Puntero,direccion · c · tipo,bc,Dereferencing,Explica por qué escribir a través de un puntero cambia la variable apuntada.,https://beej.us/guide/bgc/html/split/pointers.html
+#/cadena-de-c,1A,Cadena de C,array · terminador-nulo,c2,Strings,Reserva espacio para tres letras ASCII y el terminador nulo.,https://beej.us/guide/bgc/html/split/
+#/comportamiento-indefinido,1A,Comportamiento indefinido,c · tipo,cref,Comportamiento del programa,Explica por qué una lectura fuera del array no garantiza un resultado concreto.,https://en.cppreference.com/w/c.html
+#/complejidad,1B,Complejidad asintótica,coste-temporal · funcion,algon,Introducción y análisis,Cuenta comparaciones en una búsqueda lineal y deriva el peor caso.,https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/
+#/busqueda-binaria,1B,Búsqueda binaria,secuencia-indexada · bucle,alg4,indexOf y orden previo,"Traza un intervalo que se reduce, incluidos el caso vacío y una clave ausente.",https://algs4.cs.princeton.edu/11model/BinarySearch.java.html
+#/recursion,1B,Recursión,funcion-de-programa · condicional,jeff,Recursion,Distingue caso base y medida que decrece y traza tres llamadas.,https://jeffe.cs.illinois.edu/teaching/algorithms/
+#/lista-enlazada,1B,Lista enlazada,tipo,ds3,"Cap. 3, Linked Lists",Inserta al principio sin perder el resto de la secuencia.,https://opendatastructures.org/ods-python/Contents.html
+#/tabla-hash,1B,Tabla hash,funcion,ds3,"Cap. 5, Hash Tables",Propón dos claves que colisionen y explica cómo recuperar cada valor.,https://opendatastructures.org/ods-python/Contents.html
+#/btree,1B,Árbol B,arbol,bb,§14.2,Inserta claves hasta dividir un nodo y conserva la misma profundidad de las hojas.,https://opendatastructures.org/ods-python/14_2_B_Trees.html
+#/so,1C,Sistema operativo,cpu,os,Introducción y virtualización,Nombra un recurso que comparte el sistema y la abstracción que recibe un programa.,https://pages.cs.wisc.edu/~remzi/OSTEP/
+#/sys,1C,Llamada al sistema,so,h94,intro(2),Distingue una llamada a la biblioteca de una petición al núcleo.,https://man7.org/linux/man-pages/man2/intro.2.html
+#/proceso,1C,Proceso,so,os,Processes,Explica por qué dos ejecuciones del mismo programa tienen estados distintos.,https://pages.cs.wisc.edu/~remzi/OSTEP/
+#/fork,1C,fork,proceso · sys,h91,Return value,Traza la bifurcación y distingue éxito en cada rama de un fallo.,https://man7.org/linux/man-pages/man2/fork.2.html
+#/archivo,1C,Archivo,so,os,Files and Directories,"Distingue ruta, contenido y descriptor abierto en un ejemplo.",https://pages.cs.wisc.edu/~remzi/OSTEP/
+#/virtual,1C,Memoria virtual,direccion · proceso,os,Address Spaces,Dibuja cómo dos procesos pueden usar la misma dirección virtual.,https://pages.cs.wisc.edu/~remzi/OSTEP/
+#/paginacion,1C,Paginación,virtual,os,Paging,Divide una dirección de ejemplo en número de página y desplazamiento.,https://pages.cs.wisc.edu/~remzi/OSTEP/
+#/hilo,1C,Hilo,proceso,h93,Descripción de atributos,Separa dos recursos compartidos y dos privados de cada hilo.,https://man7.org/linux/man-pages/man7/pthreads.7.html
+#/red,1D,Red de computadores,dato-e-informacion,network,Principios y servicios,Traza un mensaje entre dos nodos y explica qué hace el enlace.,https://beta.computer-networking.info/syllabus/default/index.html
+#/tcp,1D,TCP,paquete · puerto,tcp,"§3, estados y secuencias",Distingue entrega de bytes ordenados de preservación de límites de mensajes.,https://www.rfc-editor.org/rfc/rfc9293
+#/socket,1D,Socket,red · sys,bs,"§5, llamadas del sistema",Traza connect y accept para un ejemplo local y señala el descriptor resultante.,https://beej.us/guide/bgnet/html/split/system-calls-or-bust.html
+#/http,1D,HTTP,modelo-cliente-servidor,http,§§9 y 15,"Explica el método, recurso y estado de una petición, sin asumir que todo HTTP usa TCP.",https://www.rfc-editor.org/rfc/rfc9110

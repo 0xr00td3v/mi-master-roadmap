@@ -1,8 +1,7 @@
 ---
 id: circuito
 titulo: Circuito eléctrico
-aliases:
-  - voltaje
+aliases: []
 area: circuitos-y-electronica
 temario:
   - ce-cae3
@@ -19,6 +18,10 @@ mecanismo: En una resistencia ideal la caída de tensión es proporcional a la c
 prueba: ¿Qué intensidad predice una resistencia de 2 Ω con 4 V?
 contraste: 2 A en el modelo óhmico. No supone que todos los dispositivos sean lineales.
 nucleo: false
+modulo: "17"
+bases_propuestas:
+  - corriente
+  - voltaje
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "numeracion", "punto": "Numeración", "nivel": 1, "saltar": ["1F"], "recuperar": "valor-posicional", "actividad": 9,
+    "preguntas": [
+      {"texto": "Agrupas 37 fichas de diez en diez. ¿Qué representa el 3 de 37?",
+       "opciones": [
+         {"texto": "Tres fichas sueltas", "correcta": false, "ayuda": "Las sueltas son las que no completan un grupo: aquí son 7."},
+         {"texto": "Tres grupos de diez fichas", "correcta": true},
+         {"texto": "Treinta grupos", "correcta": false, "ayuda": "Cuenta los grupos completos que puedes formar con 37 fichas."}]},
+      {"texto": "En 103, ¿qué indica el 0?",
+       "opciones": [
+         {"texto": "Que no hay grupos de diez sueltos; sin él, el 1 pasaría a valer una decena", "correcta": true},
+         {"texto": "Nada: se puede quitar sin cambiar el número", "correcta": false, "ayuda": "Quítalo: queda 13. ¿Es la misma cantidad?"},
+         {"texto": "Que hay cero unidades", "correcta": false, "ayuda": "Las unidades son la última cifra: aquí hay 3."}]}
+    ]
+  },
+  {
+    "id": "razonamiento", "punto": "Razonamiento", "nivel": 1, "saltar": ["11"], "recuperar": "imp", "actividad": 12,
+    "preguntas": [
+      {"texto": "Es cierto que todo múltiplo de 4 es par. ¿Entonces todo número par es múltiplo de 4?",
+       "opciones": [
+         {"texto": "Sí, es la misma frase al revés", "correcta": false, "ayuda": "Prueba con 6. ¿Es par? ¿Es múltiplo de 4?"},
+         {"texto": "No: 6 es par y no es múltiplo de 4", "correcta": true},
+         {"texto": "Solo los pares mayores que 4", "correcta": false, "ayuda": "6 y 10 son pares mayores que 4. ¿Los divide 4?"}]},
+      {"texto": "«Si llueve, la calle se moja» es verdad. Ves la calle mojada. ¿Llovió necesariamente?",
+       "opciones": [
+         {"texto": "Sí", "correcta": false, "ayuda": "Piensa en otra forma de mojar la calle. La regla solo habla de lo que pasa cuando llueve."},
+         {"texto": "No: algo distinto pudo mojarla, como una manguera", "correcta": true},
+         {"texto": "No se puede saber nada de la calle", "correcta": false, "ayuda": "Sí sabemos algo: si hubiera llovido, estaría mojada. Lo que no sabemos es la causa."}]}
+    ]
+  },
+  {
+    "id": "representacion", "punto": "Representación", "nivel": 1, "saltar": ["1G"], "recuperar": "sistema-binario", "actividad": 9,
+    "preguntas": [
+      {"texto": "¿Cuál es el mayor entero sin signo que cabe en 8 bits?",
+       "opciones": [
+         {"texto": "256", "correcta": false, "ayuda": "Hay 256 patrones, pero uno de ellos es el cero."},
+         {"texto": "255", "correcta": true},
+         {"texto": "128", "correcta": false, "ayuda": "128 es el valor de la posición más alta. Súmale las demás posiciones."}]},
+      {"texto": "Si añades un bit más (9 bits), ¿cuántos patrones distintos hay?",
+       "opciones": [
+         {"texto": "512", "correcta": true},
+         {"texto": "511", "correcta": false, "ayuda": "511 es el mayor valor sin signo. Pregunto por la cantidad de patrones, cero incluido."},
+         {"texto": "257", "correcta": false, "ayuda": "Cada bit nuevo no suma uno: duplica las combinaciones."}]}
+    ]
+  },
+  {
+    "id": "programacion", "punto": "Programación", "nivel": 1, "saltar": ["19"], "recuperar": "funcion-de-programa", "actividad": 11,
+    "preguntas": [
+      {"texto": "Esta función de Python devuelve la primera posición donde aparece una clave, o -1 si no está. ¿Qué devuelve primero([5, 3, 5], 5)? Las posiciones empiezan en 0.",
+       "codigo": "def primero(lista, clave):\n    for i in range(len(lista)):\n        if lista[i] == clave:\n            return i\n    return -1",
+       "opciones": [
+         {"texto": "0", "correcta": true},
+         {"texto": "2", "correcta": false, "ayuda": "return termina la función en cuanto encuentra la primera coincidencia."},
+         {"texto": "-1", "correcta": false, "ayuda": "La clave 5 sí está en la lista."}]},
+      {"texto": "¿Y primero([], 7), con la lista vacía?",
+       "codigo": "def primero(lista, clave):\n    for i in range(len(lista)):\n        if lista[i] == clave:\n            return i\n    return -1",
+       "opciones": [
+         {"texto": "Da un error", "correcta": false, "ayuda": "range(0) no produce ningún valor: el bucle no se ejecuta y se llega a la última línea."},
+         {"texto": "-1", "correcta": true},
+         {"texto": "0", "correcta": false, "ayuda": "0 significaría que la clave está en la primera posición. ¿Hay primera posición?"}]}
+    ]
+  },
+  {
+    "id": "estadistica", "punto": "Estadística", "nivel": 1, "saltar": ["16"], "recuperar": "cond", "actividad": null,
+    "preguntas": [
+      {"texto": "De 1.000 piezas, 10 tienen defecto. Un sensor marca 9 de las defectuosas y también, por error, 99 buenas. ¿Qué proporción de las alertas es correcta?",
+       "opciones": [
+         {"texto": "9 de 10, el 90 %", "correcta": false, "ayuda": "Eso es cuántas defectuosas detecta. Pregunto cuántas alertas son acertadas: cuenta todas las alertas."},
+         {"texto": "9 de 108, cerca del 8,3 %", "correcta": true},
+         {"texto": "9 de 1.000, el 0,9 %", "correcta": false, "ayuda": "El denominador son las alertas, no todas las piezas."}]},
+      {"texto": "Si el sensor marcara por error solo 9 piezas buenas (y las mismas 9 defectuosas), ¿qué proporción de alertas sería correcta?",
+       "opciones": [
+         {"texto": "50 %", "correcta": true},
+         {"texto": "90 %", "correcta": false, "ayuda": "Hay 9 + 9 = 18 alertas. ¿Cuántas son acertadas?"},
+         {"texto": "9 %", "correcta": false, "ayuda": "Divide las alertas acertadas entre el total de alertas."}]}
+    ]
+  },
+  {
+    "id": "electronica", "punto": "Electrónica", "nivel": 1, "saltar": ["17"], "recuperar": "circuito", "actividad": null,
+    "preguntas": [
+      {"texto": "Dos resistencias ideales de 1 kΩ en serie se conectan a 6 V. ¿Qué corriente circula y cuánta tensión cae en cada una?",
+       "opciones": [
+         {"texto": "3 mA y 3 V en cada una", "correcta": true},
+         {"texto": "6 mA y 6 V en cada una", "correcta": false, "ayuda": "En serie las resistencias se suman: 2 kΩ en total. Aplica I = V / R."},
+         {"texto": "3 mA y 6 V en cada una", "correcta": false, "ayuda": "Las caídas en serie suman la tensión de la fuente: no pueden ser 6 V cada una."}]},
+      {"texto": "Con tres resistencias de 1 kΩ en serie a 6 V, ¿qué cambia?",
+       "opciones": [
+         {"texto": "2 mA y 2 V en cada una", "correcta": true},
+         {"texto": "2 mA y 6 V en cada una", "correcta": false, "ayuda": "Las tres caídas suman 6 V."},
+         {"texto": "6 mA y 2 V en cada una", "correcta": false, "ayuda": "La resistencia total es 3 kΩ: 6 V / 3 kΩ."}]}
+    ]
+  },
+  {
+    "id": "sistemas", "punto": "Sistemas", "nivel": 1, "saltar": ["1C"], "recuperar": "direccion-virtual", "actividad": null,
+    "preguntas": [
+      {"texto": "Dos procesos usan la misma dirección virtual. ¿Leen el mismo dato?",
+       "opciones": [
+         {"texto": "Sí, siempre: es la misma dirección", "correcta": false, "ayuda": "Cada proceso traduce sus direcciones con su propia tabla de páginas."},
+         {"texto": "No necesariamente: cada proceso traduce la dirección a su propia memoria física", "correcta": true},
+         {"texto": "Nunca pueden leer el mismo dato", "correcta": false, "ayuda": "El sistema operativo puede hacer que dos traducciones lleguen al mismo marco."}]},
+      {"texto": "¿Cómo pueden dos procesos compartir de verdad unos datos en memoria?",
+       "opciones": [
+         {"texto": "Usando la misma dirección virtual", "correcta": false, "ayuda": "Acabamos de ver que la misma dirección virtual no basta."},
+         {"texto": "Si el sistema operativo hace que páginas de los dos apunten al mismo marco físico", "correcta": true},
+         {"texto": "No es posible", "correcta": false, "ayuda": "La memoria compartida existe; la decide el sistema operativo."}]}
+    ]
+  },
+  {
+    "id": "ingenieria", "punto": "Ingeniería", "nivel": 2, "saltar": ["2A"], "recuperar": "criterio-de-aceptacion", "actividad": null,
+    "preguntas": [
+      {"texto": "¿Cómo demuestras que una migración de datos conserva el progreso de cada estudiante?",
+       "opciones": [
+         {"texto": "Abro la web y compruebo que carga", "correcta": false, "ayuda": "Que cargue no dice nada de si cada registro conserva su estado."},
+         {"texto": "Con datos de ensayo, comparo antes y después por identificador estable, importo dos veces y compruebo que no hay duplicados", "correcta": true},
+         {"texto": "Cuento que haya el mismo número de archivos", "correcta": false, "ayuda": "El número puede coincidir con contenidos cambiados o intercambiados."}]},
+      {"texto": "Importas 93 registros. Al repetir la importación hay 186. ¿Qué indica?",
+       "opciones": [
+         {"texto": "Todo bien: se guardaron dos veces por seguridad", "correcta": false, "ayuda": "Ahora cada estudiante tiene dos estados. ¿Cuál vale?"},
+         {"texto": "La importación no es idempotente: duplica en lugar de reconocer lo que ya existe", "correcta": true},
+         {"texto": "Se perdieron datos", "correcta": false, "ayuda": "No falta nada: sobra."}]}
+    ]
+  },
+  {
+    "id": "investigacion", "punto": "Investigación", "nivel": 3, "saltar": ["31"], "recuperar": "reproducibilidad", "actividad": null,
+    "preguntas": [
+      {"texto": "Un artículo informa que su método reduce la latencia media. ¿Qué podría empeorar sin que la media lo muestre?",
+       "opciones": [
+         {"texto": "Nada: si la media mejora, mejora todo", "correcta": false, "ayuda": "Una media puede bajar aunque unas pocas peticiones se vuelvan mucho más lentas."},
+         {"texto": "Los casos más lentos (percentiles altos), los errores, la energía o el coste", "correcta": true},
+         {"texto": "Solo el uso de memoria", "correcta": false, "ayuda": "La memoria es una posibilidad, pero no la única."}]},
+      {"texto": "¿Qué ensayo distingue mejor si la mejora es real?",
+       "opciones": [
+         {"texto": "Ejecutarlo una vez en otra máquina", "correcta": false, "ayuda": "Una sola ejecución en otro equipo mezcla dos cambios y no mide la variabilidad."},
+         {"texto": "Repetir con la misma carga y el mismo hardware, informar percentiles y variabilidad y comparar con un método de referencia", "correcta": true},
+         {"texto": "Preguntar a los autores", "correcta": false, "ayuda": "Puede ayudar a reproducir, pero no sustituye la medición."}]}
+    ]
+  }
+]

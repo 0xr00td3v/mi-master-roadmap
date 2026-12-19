@@ -35,6 +35,8 @@ class Atlas(unittest.TestCase):
         self.assertEqual(len(codes), len(set(codes)))
         atlas = (capas.DATA/"Atlas por capas.md").read_text(encoding="utf8")
         for idea in ideas.values():
+            if idea["pendiente"]:
+                continue
             self.assertIn("\n## "+idea["nombre"]+"\n", atlas)
             self.assertIn(idea["contraste"], atlas)
         for key, unit in units.items():

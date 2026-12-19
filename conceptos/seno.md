@@ -3,7 +3,6 @@ id: seno
 titulo: Seno
 aliases:
   - trigonometría
-  - coseno
   - función seno
 area: matematicas-elementales
 temario:
@@ -21,6 +20,11 @@ mecanismo: "Mide desde el eje horizontal positivo en sentido antihorario. En el 
 prueba: ¿Qué cambia al pasar de un cuarto de vuelta a tres cuartos?
 contraste: La coordenada horizontal sigue siendo cero y la vertical pasa de 1 a −1.
 nucleo: false
+modulo: "13"
+bases_propuestas:
+  - angulo
+  - triangulo
+  - fraccion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

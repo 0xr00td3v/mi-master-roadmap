@@ -52,9 +52,14 @@ def graph(path=ROOT/"conceptos"):
         if not row["nombre"]:
             raise SystemExit(f"Falta el título en {file.name}")
         row["wiki"] = wiki(row["nombre"])
+        row["pendiente"] = fields.get("desarrollo") == "pendiente"
         ideas[key] = row
+    # Un título solo puede nombrar una ficha. Las pendientes (solo título) ceden el nombre
+    # a una ficha escrita con el mismo título o alias.
+    for key, row in sorted(ideas.items(), key=lambda kv: kv[1]["pendiente"]):
         for term in [row["nombre"], *row["alias"]]:
-            if lookup.setdefault(norm(term), key) != key:
+            owner = lookup.setdefault(norm(term), key)
+            if owner != key and not row["pendiente"]:
                 raise SystemExit(f"Nombre ambiguo · {term}")
     for key, row in ideas.items():
         for link in LINKS:
@@ -117,6 +122,8 @@ def generate(ideas, units):
              "Las bases se eligieron para este ejemplo. Las exploraciones muestran otra escala, "
              "una construcción o un mecanismo posible. Esta página se genera desde conceptos/: edita la ficha, no este archivo."]
     for row in sorted(ideas.values(), key=lambda x: norm(x["nombre"])):
+        if row["pendiente"]:
+            continue  # sin lección todavía: el inventario completo está en la web y en Roadmap.md
         name = row["nombre"]
         lines += ["## "+name] + (["**"+row["problema"]+"**"] if row["problema"] else []) + \
                  ([row["mecanismo"]] if row["mecanismo"] else []) + [f"Ficha · {ref(row)} · [Wikipedia]({row['wiki']})"]
