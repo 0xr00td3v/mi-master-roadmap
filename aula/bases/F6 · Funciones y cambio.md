@@ -19,4 +19,4 @@ El cambio por libro se calcula dividiendo una diferencia de tiempos por la difer
 
 **Defensa F6** · Ahora la primera máquina admite tres libros por lote. Para cuatro libros se requieren dos preparaciones. Redibuja la tabla del 1 al 7. Identifica dónde se rompe el supuesto lineal y explica qué mide la pendiente.
 
-**Para leer** · [[MEL-02 - Lenguaje algebraico y ecuaciones lineales]] y [[MEL-06 - Funciones]]. Más adelante compara una tasa media con la [[Def · Derivada|derivada]].
+**Para leer** · [[MEL-02 - Lenguaje algebraico y ecuaciones lineales]] y [[MEL-06 - Funciones]]. Más adelante compara una tasa media con la [[derivada|derivada]].

@@ -10,7 +10,7 @@ Responde en papel y anota una predicción que puedas comprobar.
 ## Idea clave
 Una recta minimiza error sobre ejemplos observados. Separar datos antes de ajustar protege la interpretación de la evaluación.
 
-En [[Def · Regresión lineal|regresión lineal]] puedes minimizar el [[Def · Error cuadrático medio|error cuadrático medio]]. La tasa de aprendizaje es un [[Def · Hiperparámetro|hiperparámetro]]. Si duplicas la tasa de aprendizaje, ¿cambia el [[Def · Gradiente|gradiente]] inicial o solo el primer paso?
+En [[regresion-lineal|regresión lineal]] puedes minimizar el [[error-cuadratico-medio|error cuadrático medio]]. La tasa de aprendizaje es un [[hiperparametro|hiperparámetro]]. Si duplicas la tasa de aprendizaje, ¿cambia el [[grad|gradiente]] inicial o solo el primer paso?
 
 **Lectura focal** · [D2L · regresión desde cero](https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html). Busca el mecanismo que explica tu predicción.
 

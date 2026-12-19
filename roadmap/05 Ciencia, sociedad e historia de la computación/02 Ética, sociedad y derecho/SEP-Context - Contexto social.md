@@ -62,7 +62,7 @@ titulo_original: Social Context
 
 Identifica quién toma una decisión automatizada y quién soporta sus consecuencias. Distingue capacidad de poder legítimo.
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-context --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-context --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Context.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -75,7 +75,7 @@ Identifica quién toma una decisión automatizada y quién soporta sus consecuen
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-context --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Contexto social](https://es.wikipedia.org/wiki/Special:Search?search=Contexto%20social) · Social Context · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Contexto social](https://es.wikipedia.org/wiki/Special:Search?search=Contexto%20social) · Social Context · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Social implications (e.g., political and cultural ideologies) in a hyper-networked world where the capabilities and impact of social media, artificial intelligence, and computing in general are rapidly» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

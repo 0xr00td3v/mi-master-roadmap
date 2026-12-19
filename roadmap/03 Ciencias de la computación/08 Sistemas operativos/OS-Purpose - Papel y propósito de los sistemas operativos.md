@@ -75,7 +75,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Imagina dos programas que pretenden usar el mismo dispositivo. ¿Qué conflicto obliga a introducir arbitraje?
 
-**Si te atascas** · [[Atlas por capas#Sistema operativo|Sistema operativo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-purpose --niveles 1`.
+**Si te atascas** · [[so|Sistema operativo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-purpose --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Purpose.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -88,12 +88,12 @@ Imagina dos programas que pretenden usar el mismo dispositivo. ¿Qué conflicto 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-os-purpose --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Papel y propósito de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Papel%20y%20prop%C3%B3sito%20de%20los%20sistemas%20operativos) · Role and Purpose of Operating Systems · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Papel y propósito de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Papel%20y%20prop%C3%B3sito%20de%20los%20sistemas%20operativos) · Role and Purpose of Operating Systems · [[paginacion|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Operating systems mediate between general purpose hardware and application-specific software.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> {'id': 'so', 'nombre': 'Sistema operativo', 'alias': ['linux', 'kernel', 'núcleo', 'sistemas operativos'], 'base': ['estado'], 'ayuda': ['cpu', 'memoria'], 'debajo': ['cpu', 'memoria'], 'problema': '¿Cómo compartir recursos entre programas?', 'mecanismo': 'El núcleo arbitra operaciones protegidas y aplica políticas de planificación y acceso a recursos.', 'prueba': '¿Cien procesos requieren cien núcleos físicos?', 'contraste': 'Pueden alternarse en el tiempo sobre menos núcleos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Sistema%20operativo'}
+> {'id': 'so', 'nombre': 'Sistema operativo', 'alias': ['linux', 'sistemas operativos'], 'base': ['estado'], 'ayuda': ['cpu', 'memoria'], 'debajo': ['cpu', 'memoria'], 'problema': '¿Cómo compartir recursos entre programas?', 'mecanismo': 'El núcleo arbitra operaciones protegidas y aplica políticas de planificación y acceso a recursos.', 'prueba': '¿Cien procesos requieren cien núcleos físicos?', 'contraste': 'Pueden alternarse en el tiempo sobre menos núcleos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Sistema%20operativo'}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

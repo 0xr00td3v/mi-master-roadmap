@@ -1,19 +1,14 @@
 ---
-id: "reproducibilidad"
-titulo: "Reproducibilidad"
-alias: []
-unidad: "cs-sep-communication"
+id: reproducibilidad
+titulo: Reproducibilidad
+area: etica-sociedad-y-derecho
+temario:
+  - cs-sep-communication
 requiere: []
-relaciones: {}
+prueba: Explica Reproducibilidad con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Reproducibilidad"
-prueba: "Explica Reproducibilidad con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-reproducibilidad"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Reproducibilidad
 

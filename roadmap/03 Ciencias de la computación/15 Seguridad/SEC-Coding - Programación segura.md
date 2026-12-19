@@ -89,7 +89,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja las fronteras de entrada y las condiciones de aceptación de un formulario. Define una prueba de rechazo inocua.
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-coding --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-coding --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe un activo ficticio y quién puede actuar sobre él. Dibuja la frontera de confianza y comprueba en papel qué permiso mínimo satisface la tarea y cuál sobra. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEC-Coding.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -102,7 +102,7 @@ Dibuja las fronteras de entrada y las condiciones de aceptación de un formulari
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sec-coding --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Programación segura](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20segura) · Secure Coding · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Programación segura](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20segura) · Secure Coding · [[priv|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Common vulnerabilities and weaknesses» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

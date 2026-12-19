@@ -8,9 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-El [[Def · Contador de programa|contador de programa]] selecciona la instrucción. La decodificación separa operación y [[Def · Operando|operando]]. Define un [[Def · Acumulador|acumulador]] de ocho [[Def · Bit|bits]] que desborda [[Def · Módulo|módulo]] 256.
+El [[contador-de-programa|contador de programa]] selecciona la instrucción. La decodificación separa operación y [[operando|operando]]. Define un [[acumulador|acumulador]] de ocho [[bit|bits]] que desborda [[modulo|módulo]] 256.
 
-Anota el contador de programa antes y después de cada instrucción. ¿Qué [[Def · Registro|registro]] conserva el resultado parcial?
+Anota el contador de programa antes y después de cada instrucción. ¿Qué [[registro|registro]] conserva el resultado parcial?
 
 **Lectura focal** · [Berkeley · instrucciones y registros](https://cs61c.org/). Busca el mecanismo que explica tu predicción.
 

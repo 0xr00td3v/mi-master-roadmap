@@ -1,19 +1,15 @@
 ---
-id: "automata-finito"
-titulo: "Autómata finito"
-alias: []
-unidad: "own-dig-02"
-requiere: ["estado"]
-relaciones: {}
+id: automata-finito
+titulo: Autómata finito
+area: diseno-digital
+temario:
+  - own-dig-02
+requiere:
+  - estado
+prueba: Explica Autómata finito con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Aut%C3%B3mata%20finito"
-prueba: "Explica Autómata finito con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-automata-finito"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Autómata finito
 

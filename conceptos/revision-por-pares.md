@@ -1,19 +1,14 @@
 ---
-id: "revision-por-pares"
-titulo: "Revisión por pares"
-alias: []
-unidad: "cs-sep-communication"
+id: revision-por-pares
+titulo: Revisión por pares
+area: etica-sociedad-y-derecho
+temario:
+  - cs-sep-communication
 requiere: []
-relaciones: {}
+prueba: Explica Revisión por pares con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20por%20pares"
-prueba: "Explica Revisión por pares con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-revision-por-pares"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Revisión por pares
 

@@ -74,7 +74,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja posiciones clave con tiempos iguales y dos interpolaciones distintas. ¿Dónde difieren las velocidades?
 
-**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-animation --niveles 1`.
+**Si te atascas** · [[funcion|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-animation --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Animation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -87,7 +87,7 @@ Interpola linealmente entre las posiciones 2 y 10 al recorrer una cuarta parte d
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-animation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Animación por computador](https://es.wikipedia.org/wiki/Special:Search?search=Animaci%C3%B3n%20por%20computador) · Computer Animation · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Animación por computador](https://es.wikipedia.org/wiki/Special:Search?search=Animaci%C3%B3n%20por%20computador) · Computer Animation · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Principles of Animation: Squash and Stretch, Timing, Anticipation, Staging, Follow Through and Overlapping Action, Straight Ahead Action, and Pose-to-Pose Action, Slow In and Out, Arcs, Exaggeration, and» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

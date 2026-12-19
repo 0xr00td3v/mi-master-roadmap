@@ -76,7 +76,7 @@ titulo_original: Complexity
 
 Define el tamaño de entrada y la operación contada. ¿Cómo cambia la interpretación si mides un entero por valor o por número de dígitos?
 
-**Si te atascas** · [[Atlas por capas#Algoritmo|Algoritmo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-complexity --niveles 1`.
+**Si te atascas** · [[algoritmo|Algoritmo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-complexity --niveles 1`.
 
 **Para estudiar un tema concreto** · Define el modelo de cómputo y sus recursos. Distingue una instancia concreta de la afirmación sobre todas las entradas. Señala qué requeriría una demostración general. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Complexity.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -89,7 +89,7 @@ Si duplicas n, ¿cómo cambia el término dominante n² frente a n?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-al-complexity --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Complejidad](https://es.wikipedia.org/wiki/Special:Search?search=Complejidad) · Complexity · [[Def · Autómata finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Complejidad](https://es.wikipedia.org/wiki/Special:Search?search=Complejidad) · Complexity · [[automata-finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Complexity Analysis Framework» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

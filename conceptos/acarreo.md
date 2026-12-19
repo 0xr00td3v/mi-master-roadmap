@@ -1,27 +1,26 @@
 ---
-id: "acarreo"
-titulo: "Acarreo"
-alias: ["carry"]
-unidad: "cs-ar-logic"
+id: acarreo
+titulo: Acarreo
+aliases:
+  - carry
+area: diseno-digital
+temario:
+  - cs-ar-logic
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://www.nand2tetris.org/project02"
+prueba: Explica Acarreo con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://www.nand2tetris.org/project02"
-prueba: "Explica Acarreo con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-acarreo"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Acarreo
 
 Parte del resultado de una suma que se transmite a la posición de mayor peso siguiente.
 
-**Ejemplo** · En 0111 + 0001 el acarreo se propaga hasta producir 1000. ¿Sale un acarreo del cuarto [[Def · Bit|bit]]?
+**Ejemplo** · En 0111 + 0001 el acarreo se propaga hasta producir 1000. ¿Sale un acarreo del cuarto [[bit|bit]]?
 
-**Conecta** · [[Def · Sumador completo|Sumador completo]] · [[Def · Registro|Registro]] · [[Def · HDL|HDL]]
+**Conecta** · [[sumador-completo|Sumador completo]] · [[registro|Registro]] · [[hdl|HDL]]
 
 **Practica** · [[07 · Lógica digital]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Parte del resultado de una suma que se transmite a la posición de mayor peso si
 
 **Pista histórica** · Shannon relacionó álgebra booleana y circuitos de relés en su artículo de 1938.
 
-[Buscar Acarreo en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acarreo) · [[Seminarios por área]]
+[[Seminarios por área]]

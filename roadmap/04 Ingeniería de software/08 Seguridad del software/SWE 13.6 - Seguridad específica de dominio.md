@@ -45,7 +45,7 @@ titulo_original: Domain-Specific Software Security
 
 Compara requisitos de conservación de datos de dos contextos distintos. ¿Qué decisión exige consultar la normativa local?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-6 --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-6 --niveles 1`.
 
 **Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Compara requisitos de conservación de datos de dos contextos distintos. ¿Qué 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-13-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Seguridad específica de dominio](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20espec%C3%ADfica%20de%20dominio) · Domain-Specific Software Security · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Seguridad específica de dominio](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20espec%C3%ADfica%20de%20dominio) · Domain-Specific Software Security · [[validacion-de-entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security for Container and Cloud» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

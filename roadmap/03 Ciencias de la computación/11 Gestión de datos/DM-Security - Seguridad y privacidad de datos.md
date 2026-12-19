@@ -75,7 +75,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa los campos necesarios para contar préstamos de los que identifican personas. ¿Qué puede omitirse en el informe?
 
-**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-security --niveles 1`.
+**Si te atascas** · [[priv|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-security --niveles 1`.
 
 **Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Security.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -88,7 +88,7 @@ Separa los campos necesarios para contar préstamos de los que identifican perso
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-dm-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Seguridad y privacidad de datos](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20y%20privacidad%20de%20datos) · Data Security and Privacy · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Seguridad y privacidad de datos](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20y%20privacidad%20de%20datos) · Data Security and Privacy · [[indice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Differences between data security and data privacy» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

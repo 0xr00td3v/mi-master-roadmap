@@ -50,7 +50,7 @@ titulo_original: Recording Software Designs
 
 Reconstruye una decisión a partir de contexto, alternativas y consecuencias. ¿Qué dato falta si solo ves el diagrama final?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-4 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 3.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -63,7 +63,7 @@ Reconstruye una decisión a partir de contexto, alternativas y consecuencias. ¿
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-3-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Registro de diseños](https://es.wikipedia.org/wiki/Special:Search?search=Registro%20de%20dise%C3%B1os) · Recording Software Designs · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Registro de diseños](https://es.wikipedia.org/wiki/Special:Search?search=Registro%20de%20dise%C3%B1os) · Recording Software Designs · [[acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Model-Based Design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -117,7 +117,7 @@ def test_width(browser, width, base, captures):
     check("grafo")
     page.click('[data-zoom="1.3"]')
     page.select_option("#graphmode","global")
-    expect(page.locator("#stage a")).to_have_count(107)
+    expect(page.locator("#stage a")).to_have_count(len(list((Path(__file__).parents[1]/"conceptos").glob("*.md"))))
     check("global")
     page.select_option("#graphmode","areas")
     expect(page.locator("#stage a")).to_have_count(55)

@@ -71,7 +71,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Descompón un sensor táctil en señal, umbral y decisión. ¿Qué cambia si fluctúa cerca del umbral?
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-physical --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-physical --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Physical.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,7 +84,7 @@ Un botón físico genera varios cambios al pulsarlo una vez. ¿Cómo distinguir 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-physical --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Computación tangible y física](https://es.wikipedia.org/wiki/Special:Search?search=Computaci%C3%B3n%20tangible%20y%20f%C3%ADsica) · Tangible/Physical Computing · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Computación tangible y física](https://es.wikipedia.org/wiki/Special:Search?search=Computaci%C3%B3n%20tangible%20y%20f%C3%ADsica) · Tangible/Physical Computing · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Interaction with the physical world» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

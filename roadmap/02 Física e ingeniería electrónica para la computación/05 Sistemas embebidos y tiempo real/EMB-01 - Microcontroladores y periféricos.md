@@ -46,7 +46,7 @@ estado: sin-empezar
 
 Traza desde un pulso de reloj hasta un desbordamiento. ¿Qué cambia con el prescalador y qué permanece fijo?
 
-**Si te atascas** · [[Atlas por capas#Registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-emb-01 --niveles 1`.
+**Si te atascas** · [[registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-emb-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa el comportamiento lógico del tiempo disponible. Traza una entrada, una interrupción y una salida. Calcula el margen cuando coinciden dos eventos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "EMB-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Un temporizador recibe 1 MHz y divide por 100. ¿Cuántos pulsos divididos forma
 
 Practica en la terminal con `python3 estudio.py examen --tema own-emb-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Microcontroladores y periféricos](https://es.wikipedia.org/wiki/Special:Search?search=Microcontroladores%20y%20perif%C3%A9ricos) · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Microcontroladores y periféricos](https://es.wikipedia.org/wiki/Special:Search?search=Microcontroladores%20y%20perif%C3%A9ricos) · [[plazo-de-ejecucion|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Microcontroller architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

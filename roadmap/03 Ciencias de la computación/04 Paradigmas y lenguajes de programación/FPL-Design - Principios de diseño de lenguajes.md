@@ -67,7 +67,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Inventa dos políticas de conversión implícita y una expresión que produzca resultados diferentes. ¿A quién corresponde resolver la ambigüedad?
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-design --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-design --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Design.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -80,7 +80,7 @@ Inventa dos políticas de conversión implícita y una expresión que produzca r
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-design --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Principios de diseño de lenguajes](https://es.wikipedia.org/wiki/Special:Search?search=Principios%20de%20dise%C3%B1o%20de%20lenguajes) · Design Principles of Programming Languages · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Principios de diseño de lenguajes](https://es.wikipedia.org/wiki/Special:Search?search=Principios%20de%20dise%C3%B1o%20de%20lenguajes) · Design Principles of Programming Languages · [[transparencia-referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Language design principles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

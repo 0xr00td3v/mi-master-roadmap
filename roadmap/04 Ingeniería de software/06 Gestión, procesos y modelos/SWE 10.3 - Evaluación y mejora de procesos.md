@@ -47,7 +47,7 @@ titulo_original: Software Process Assessment and Improvement
 
 Compara dos periodos con distinto tamaño de equipo. ¿Qué parte de una mejora puedes atribuir al proceso?
 
-**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-10-3 --niveles 1`.
+**Si te atascas** · [[experimento|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-10-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 10.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Compara dos periodos con distinto tamaño de equipo. ¿Qué parte de una mejora 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-10-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Evaluación y mejora de procesos](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20y%20mejora%20de%20procesos) · Software Process Assessment and Improvement · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Evaluación y mejora de procesos](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20y%20mejora%20de%20procesos) · Software Process Assessment and Improvement · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview of Software Process Assessment and Improvement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

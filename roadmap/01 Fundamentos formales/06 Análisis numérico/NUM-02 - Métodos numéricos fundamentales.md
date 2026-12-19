@@ -49,7 +49,7 @@ estado: sin-empezar
 
 Dibuja un intervalo con cambio de signo. Justifica bisección por continuidad y usa 1/x para mostrar por qué hace falta ese supuesto.
 
-**Si te atascas** · [[Atlas por capas#Continuidad|Continuidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-num-02 --niveles 1`.
+**Si te atascas** · [[continuidad|Continuidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-num-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Construye un caso con solución conocida. Refina el paso y después la precisión por separado. Compara los errores y explica si tu referencia también es aproximada. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NUM-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -62,7 +62,7 @@ Para acotar √2 por bisección desde [1,2], ¿qué intervalo queda tras dos pas
 
 Practica en la terminal con `python3 estudio.py examen --tema own-num-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Métodos numéricos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20num%C3%A9ricos%20fundamentales) · [[Def · Cancelación|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Métodos numéricos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20num%C3%A9ricos%20fundamentales) · [[cancelacion|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Root finding (bisection, Newton)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

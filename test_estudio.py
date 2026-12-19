@@ -20,7 +20,7 @@ class Aula(unittest.TestCase):
     def test_flujo(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            for name in ("aula", "biblioteca", "roadmap", "sistema"):
+            for name in ("aula", "biblioteca", "roadmap", "sistema", "conceptos"):
                 copytree(estudio.ROOT / name, root / name, ignore=ignore_patterns("privado", "avance.json"))
             (root / "aula/avance.json").unlink(missing_ok=True)
             (root / "estudio.py").write_bytes(Path(estudio.__file__).read_bytes())
@@ -51,12 +51,13 @@ class Aula(unittest.TestCase):
             cli("validar")
             self.assertIn("Puntero —", cli("definir", "POINTER"))
             self.assertIn("Página —", cli("definir", "pagina"))
-            note = root / "aula/conceptos/Def · Prueba local.md"
-            content = "# Prueba local\n\nUna definición propia.\n"
+            note = root / "conceptos/prueba-local.md"
+            content = ("---\nid: prueba-local\ntitulo: Prueba local\narea: logica-y-demostracion\n"
+                       "requiere: []\nprueba: ¿Qué la distingue?\nestado_redaccion: borrador\n"
+                       "autor_esqueleto: propio\n---\n# Prueba local\n\nUna definición propia.\n")
+            note.write_text(content.replace("titulo: Prueba local\n", ""), encoding="utf8")
+            cli("definir", "prueba local", ok=False)
             note.write_text(content, encoding="utf8")
-            cli("validar", ok=False)
-            cli("hoy")
-            cli("validar")
             self.assertIn("definición propia", cli("definir", "prueba local"))
             self.assertEqual(note.read_text(encoding="utf8"), content)
 

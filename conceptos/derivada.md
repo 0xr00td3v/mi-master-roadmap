@@ -1,23 +1,39 @@
 ---
-id: "derivada"
-titulo: "Derivada"
-alias: ["derivadas", "cálculo", "diferenciación"]
-unidad: "swe-17-12"
-requiere: ["limite", "fraccion"]
-relaciones: {"contrasta_con": ["continuidad"], "se_aplica_en": ["grad", "movimiento"]}
-nucleo: true
-principal: "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative"
-prueba: "¿Qué falla para el valor absoluto en cero?"
+id: derivada
+titulo: Derivada
+aliases:
+  - derivadas
+  - cálculo
+  - diferenciación
+area: calculo-y-analisis
+temario:
+  - swe-17-12
+requiere:
+  - limite
+  - fraccion
+recomienda:
+  - algebra
+  - continuidad
+mecanismos:
+  - limite
+se_aplica_en:
+  - grad
+  - movimiento
+contrasta_con:
+  - continuidad
+lecturas:
+  - "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative"
+problema: ¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?
+mecanismo: Toma el límite del cociente de incrementos con paso distinto de cero.
+prueba: ¿Qué falla para el valor absoluto en cero?
 contraste: "Los cocientes laterales tienden a −1 y 1, sin derivada bilateral."
-problema: "¿Cómo medir cambio instantáneo si dividir entre cero carece de sentido?"
-mecanismo: "Toma el límite del cociente de incrementos con paso distinto de cero."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-derivada"
+nucleo: true
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Derivada
 
-La **derivada** de una [[Atlas por capas#Función|función]] mide la rapidez con la que cambia su valor respecto a una variable. Geométricamente, es la pendiente de la [[Def · Derivada#Interpretación geométrica|recta tangente]] a la curva en un punto. En [[Física para la computación|física]], la derivada de la posición respecto al tiempo es la velocidad instantánea.
+La **derivada** de una [[Atlas por capas#Función|función]] mide la rapidez con la que cambia su valor respecto a una variable. Geométricamente, es la pendiente de la [[derivada#Interpretación geométrica|recta tangente]] a la curva en un punto. En [[Física para la computación|física]], la derivada de la posición respecto al tiempo es la velocidad instantánea.
 
 %% web:grafica tangente %%
 

@@ -88,7 +88,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja estados para recordar si una palabra termina en 01. Encuentra dos prefijos que exijan estados diferentes mediante un sufijo común.
 
-**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-models --niveles 1`.
+**Si te atascas** · [[estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-models --niveles 1`.
 
 **Para estudiar un tema concreto** · Define el modelo de cómputo y sus recursos. Distingue una instancia concreta de la afirmación sobre todas las entradas. Señala qué requeriría una demostración general. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Models.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -101,12 +101,12 @@ Dibuja estados para recordar si una palabra termina en 01. Encuentra dos prefijo
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-al-models --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Modelos computacionales y lenguajes formales](https://es.wikipedia.org/wiki/Special:Search?search=Modelos%20computacionales%20y%20lenguajes%20formales) · Computational Models and Formal Languages · [[Def · Autómata finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Modelos computacionales y lenguajes formales](https://es.wikipedia.org/wiki/Special:Search?search=Modelos%20computacionales%20y%20lenguajes%20formales) · Computational Models and Formal Languages · [[automata-finito|Autómata finito]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Formal automata» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Autómata finito
-> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Dos estados bastan para la paridad de unos. 101 termina en par.
 >

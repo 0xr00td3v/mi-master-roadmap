@@ -4,7 +4,7 @@
 
 ## Buscar sin perder el hilo
 
-Prueba con [[Def · Puntero|puntero]]. En el ordenador pasa el cursor sobre el enlace y mantén Ctrl o Cmd si lo requiere el modo de edición. Si no aparece la vista previa, revisa el complemento principal Vista previa de página. Un clic abre la ficha. Usa Atrás para volver al párrafo.
+Prueba con [[puntero|puntero]]. En el ordenador pasa el cursor sobre el enlace y mantén Ctrl o Cmd si lo requiere el modo de edición. Si no aparece la vista previa, revisa el complemento principal Vista previa de página. Un clic abre la ficha. Usa Atrás para volver al párrafo.
 
 - Si el término bloquea tu próxima acción, consulta [[Glosario]] y resuelve el ejemplo.
 - Si solo despierta curiosidad, anótalo en un Post-it y continúa.
@@ -24,7 +24,7 @@ Definir prioriza términos y alias exactos e ignora acentos y mayúsculas. Busca
 
 ## Cuándo basta con un enlace externo
 
-Con `python3 estudio.py wiki "coherencia de caché"` obtienes un enlace Markdown a Wikipedia. Pégalo sobre el primer término que necesites explicar. Usa `--leer` para solicitar un extracto si tienes red. Puedes guardar el enlace del artículo concreto cuando confirmes el significado. Reserva las notas locales para tus propios modelos, experimentos y errores. Abre [[Def · Caché]] como ejemplo y [[Entrada de enciclopedia]] para copiar la estructura.
+Con `python3 estudio.py wiki "coherencia de caché"` obtienes un enlace Markdown a Wikipedia. Pégalo sobre el primer término que necesites explicar. Usa `--leer` para solicitar un extracto si tienes red. Puedes guardar el enlace del artículo concreto cuando confirmes el significado. Reserva las notas locales para tus propios modelos, experimentos y errores. Abre [[cache|Caché]] como ejemplo y [[Entrada de enciclopedia]] para copiar la estructura.
 
 ## Tu primera ficha
 
@@ -42,7 +42,7 @@ Bloque de datos que se transfiere como unidad entre niveles de memoria.
 
 **Ejemplo** · Recorre dos veces un array. ¿Bajo qué condiciones sería más rápida la segunda pasada?
 
-**Conecta** · [[Def · Byte|byte]] y [[Def · Dirección virtual|dirección virtual]].
+**Conecta** · [[byte|byte]] y [[direccion-virtual|dirección virtual]].
 
 **Para ampliar** · [[csapp3]], capítulo 6.
 ```

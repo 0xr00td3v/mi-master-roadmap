@@ -1,19 +1,14 @@
 ---
-id: "coordenadas-homogeneas"
-titulo: "Coordenadas homogéneas"
-alias: []
-unidad: "cs-git-fundamentals"
+id: coordenadas-homogeneas
+titulo: Coordenadas homogéneas
+area: graficos-y-tecnicas-interactivas
+temario:
+  - cs-git-fundamentals
 requiere: []
-relaciones: {}
+prueba: Explica Coordenadas homogéneas con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Coordenadas%20homog%C3%A9neas"
-prueba: "Explica Coordenadas homogéneas con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-coordenadas-homogeneas"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Coordenadas homogéneas
 

@@ -73,7 +73,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Compara una relación matemática con el resultado de proyectar títulos repetidos en SQL. ¿Dónde hace falta DISTINCT?
 
-**Si te atascas** · [[Atlas por capas#Relación|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-relational --niveles 1`.
+**Si te atascas** · [[relacion|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-relational --niveles 1`.
 
 **Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Relational.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -86,7 +86,7 @@ Compara una relación matemática con el resultado de proyectar títulos repetid
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-dm-relational --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Bases de datos relacionales](https://es.wikipedia.org/wiki/Special:Search?search=Bases%20de%20datos%20relacionales) · Relational Databases · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Bases de datos relacionales](https://es.wikipedia.org/wiki/Special:Search?search=Bases%20de%20datos%20relacionales) · Relational Databases · [[indice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Entity and referential integrity: Candidate key, superkeys» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

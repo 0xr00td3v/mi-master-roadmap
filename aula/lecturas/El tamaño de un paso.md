@@ -1,6 +1,6 @@
 # ¿Por qué un paso grande puede arruinar el aprendizaje?
 
-Imagina que tu modelo predice siempre w y que tu única observación vale 3. El [[Def · Error cuadrático medio|error cuadrático medio]] es (w − 3)². Su [[Def · Gradiente|gradiente]] en una dimensión es 2(w − 3). Para reducir el error, resta al valor actual el gradiente multiplicado por una tasa h.
+Imagina que tu modelo predice siempre w y que tu única observación vale 3. El [[error-cuadratico-medio|error cuadrático medio]] es (w − 3)². Su [[grad|gradiente]] en una dimensión es 2(w − 3). Para reducir el error, resta al valor actual el gradiente multiplicado por una tasa h.
 
 ## Un cálculo que puedes hacer en papel
 
@@ -13,6 +13,6 @@ Resta 3 a ambos lados de la actualización. La nueva distancia con signo al obje
 
 ## El puente con la física
 
-Si describes el movimiento con la ecuación w′ = −2(w − 3), aplicar el [[Def · Método de Euler|método de Euler]] produce exactamente la misma actualización. Un sistema continuo que vuelve al equilibrio puede parecer inestable en tu simulación. Repite con pasos cada vez menores hasta el mismo tiempo final. ¿Qué cambia si comparas siempre diez pasos?
+Si describes el movimiento con la ecuación w′ = −2(w − 3), aplicar el [[metodo-de-euler|método de Euler]] produce exactamente la misma actualización. Un sistema continuo que vuelve al equilibrio puede parecer inestable en tu simulación. Repite con pasos cada vez menores hasta el mismo tiempo final. ¿Qué cambia si comparas siempre diez pasos?
 
 **Practica** · [[14 · Física y simulación]] · [[15 · Aprendizaje automático]] · [D2L, descenso de gradiente](https://d2l.ai/chapter_optimization/gd.html)

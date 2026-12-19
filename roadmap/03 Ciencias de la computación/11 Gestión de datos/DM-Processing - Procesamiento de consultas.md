@@ -85,7 +85,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Descompón una consulta en operaciones lógicas y dos maneras de ejecutarlas. ¿Qué tendría que observar para distinguir los planes?
 
-**Si te atascas** · [[Atlas por capas#Plan de consulta|Plan de consulta]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-processing --niveles 1`.
+**Si te atascas** · [[plan|Plan de consulta]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-processing --niveles 1`.
 
 **Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Processing.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -98,7 +98,7 @@ Descompón una consulta en operaciones lógicas y dos maneras de ejecutarlas. ¿
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-dm-processing --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Procesamiento de consultas](https://es.wikipedia.org/wiki/Special:Search?search=Procesamiento%20de%20consultas) · Query Processing · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Procesamiento de consultas](https://es.wikipedia.org/wiki/Special:Search?search=Procesamiento%20de%20consultas) · Query Processing · [[indice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Page structures» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

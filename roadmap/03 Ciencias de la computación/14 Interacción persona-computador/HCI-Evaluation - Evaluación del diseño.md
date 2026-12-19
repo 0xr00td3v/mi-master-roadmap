@@ -73,7 +73,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Define éxito antes de probar una interfaz. ¿Qué diferencia hay entre acabar deprisa y alcanzar el objetivo correcto?
 
-**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-evaluation --niveles 1`.
+**Si te atascas** · [[experimento|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-evaluation --niveles 1`.
 
 **Para estudiar un tema concreto** · Define una tarea observable. Dibuja dos secuencias de interacción y prueba una sin color o sin ratón. Separa tu predicción de los datos que faltaría recoger con personas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HCI-Evaluation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -86,7 +86,7 @@ Cinco de ocho personas terminan una tarea. ¿Cuál es la tasa observada y qué n
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-hci-evaluation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Evaluación del diseño](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20del%20dise%C3%B1o) · Evaluating the Design · [[Def · Accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Evaluación del diseño](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20del%20dise%C3%B1o) · Evaluating the Design · [[accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Methods for evaluation with users» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

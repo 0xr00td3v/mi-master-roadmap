@@ -48,7 +48,7 @@ titulo_original: Group Dynamics and Psychology
 
 Separa el efecto de la dificultad y el de la coordinación en una tarea compartida. Diseña una comparación justa.
 
-**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-14-2 --niveles 1`.
+**Si te atascas** · [[experimento|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-14-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una decisión profesional, sus afectados y el deber aplicable. Separa interés personal de obligación y documenta el mejor argumento contrario. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 14.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Separa el efecto de la dificultad y el de la coordinación en una tarea comparti
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-14-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Dinámica de grupos y psicología](https://es.wikipedia.org/wiki/Special:Search?search=Din%C3%A1mica%20de%20grupos%20y%20psicolog%C3%ADa) · Group Dynamics and Psychology · [[Def · Revisión por pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Dinámica de grupos y psicología](https://es.wikipedia.org/wiki/Special:Search?search=Din%C3%A1mica%20de%20grupos%20y%20psicolog%C3%ADa) · Group Dynamics and Psychology · [[revision-por-pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Dynamics of Working in Teams/Groups» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,19 +1,26 @@
 ---
-id: "fraccion"
-titulo: "Fracción"
-alias: ["racional", "fracciones", "proporciones"]
-unidad: "cs-dm-analytics"
-requiere: ["numero", "division"]
-relaciones: {}
+id: fraccion
+titulo: Fracción
+aliases:
+  - racional
+  - fracciones
+area: gestion-de-datos
+temario:
+  - cs-dm-analytics
+requiere:
+  - numero
+  - division
+recomienda:
+  - entero
+mecanismos:
+  - division
+problema: ¿Cómo representar una parte sin depender del tamaño del corte?
+mecanismo: El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.
+prueba: ¿Es un medio siempre mayor que un tercio en cantidad física?
+contraste: Solo si comparas partes de la misma unidad o conoces sus tamaños.
 nucleo: false
-principal: "cs-dm-analytics"
-prueba: "¿Es un medio siempre mayor que un tercio en cantidad física?"
-contraste: "Solo si comparas partes de la misma unidad o conoces sus tamaños."
-problema: "¿Cómo representar una parte sin depender del tamaño del corte?"
-mecanismo: "El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-fraccion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Fracción
 
@@ -31,4 +38,4 @@ $$
 
 Para determinar $a/b$ busca una solución única de $bq=a$. Si $b=0$ y $a\ne0$, no hay solución. Si ambos son cero, cualquier número sirve. En ninguno de los dos casos queda determinado un único cociente.
 
-En la [[Def · Derivada|derivada]], explica por qué se toman pasos no nulos mientras el paso tiende a cero.
+En la [[derivada|derivada]], explica por qué se toman pasos no nulos mientras el paso tiende a cero.

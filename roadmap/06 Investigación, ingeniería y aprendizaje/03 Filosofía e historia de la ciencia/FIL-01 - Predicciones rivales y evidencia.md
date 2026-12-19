@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Inventa dos curvas que pasen por las mismas observaciones. Elige un nuevo punto donde discrepen más que el error de medida.
 
-**Si te atascas** · [[Atlas por capas#Hipótesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fil-01 --niveles 1`.
+**Si te atascas** · [[hipotesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fil-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe tesis, premisas y criterio de justificación. Propón una explicación rival compatible con la evidencia y explica qué observación o argumento cambiaría tu posición. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FIL-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Inventa dos curvas que pasen por las mismas observaciones. Elige un nuevo punto 
 
 Practica en la terminal con `python3 estudio.py examen --tema own-fil-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Predicciones rivales y evidencia](https://es.wikipedia.org/wiki/Special:Search?search=Predicciones%20rivales%20y%20evidencia) · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Predicciones rivales y evidencia](https://es.wikipedia.org/wiki/Special:Search?search=Predicciones%20rivales%20y%20evidencia) · [[experimento|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Hipótesis auxiliares» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

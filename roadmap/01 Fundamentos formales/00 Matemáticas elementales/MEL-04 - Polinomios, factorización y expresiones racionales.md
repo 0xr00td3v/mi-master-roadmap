@@ -78,7 +78,7 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 Construye x²−1 como diferencia de dos áreas. Justifica la factorización y señala el valor prohibido al dividir por x−1.
 
-**Si te atascas** · [[Atlas por capas#Ecuación|Ecuación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-04 --niveles 1`.
+**Si te atascas** · [[algebra|Ecuación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-04 --niveles 1`.
 
 **Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-04.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -91,7 +91,7 @@ Construye x²−1 como diferencia de dos áreas. Justifica la factorización y s
 
 Practica en la terminal con `python3 estudio.py examen --tema own-mel-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Polinomios, factorización y expresiones racionales](https://es.wikipedia.org/wiki/Special:Search?search=Polinomios%2C%20factorizaci%C3%B3n%20y%20expresiones%20racionales) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Polinomios, factorización y expresiones racionales](https://es.wikipedia.org/wiki/Special:Search?search=Polinomios%2C%20factorizaci%C3%B3n%20y%20expresiones%20racionales) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Add and Subtract Polynomials (Elementary Algebra §6.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

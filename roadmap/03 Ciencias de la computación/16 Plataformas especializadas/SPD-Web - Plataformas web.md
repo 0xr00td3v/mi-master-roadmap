@@ -80,7 +80,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Descompón abrir una página en resolución, transporte, solicitud y representación. ¿Qué cambia si el navegador reutiliza una respuesta?
 
-**Si te atascas** · [[Atlas por capas#HTTP|HTTP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-web --niveles 1`.
+**Si te atascas** · [[http|HTTP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-web --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija dos plataformas con restricciones distintas. Conserva una tarea y compara recursos, interfaces y supuestos. ¿Qué comportamiento exige una adaptación? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SPD-Web.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -93,7 +93,7 @@ Descompón abrir una página en resolución, transporte, solicitud y representac
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-spd-web --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Plataformas web](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20web) · Web Platforms · [[Def · Presupuesto de cuadro|Presupuesto de cuadro]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Plataformas web](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20web) · Web Platforms · [[presupuesto-de-cuadro|Presupuesto de cuadro]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Web programming languages (e.g., HTML5, JavaScript, PHP, CSS)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -66,7 +66,7 @@ estado: sin-empezar
 
 Prepara dos preguntas equivalentes para días distintos. ¿Qué ventaja aparente aparece al repetir siempre el mismo enunciado?
 
-**Si te atascas** · [[Atlas por capas#Recuperación activa|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-01 --niveles 1`.
+**Si te atascas** · [[recuerdo|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -79,7 +79,7 @@ Prepara dos preguntas equivalentes para días distintos. ¿Qué ventaja aparente
 
 Practica en la terminal con `python3 estudio.py examen --tema own-apr-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Recuperación y práctica distribuida](https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20y%20pr%C3%A1ctica%20distribuida) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Recuperación y práctica distribuida](https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20y%20pr%C3%A1ctica%20distribuida) · [[recuerdo|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Retrieval practice (testing effect)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

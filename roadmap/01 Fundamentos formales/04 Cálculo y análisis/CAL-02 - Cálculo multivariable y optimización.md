@@ -60,7 +60,7 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 3* © OpenStax (
 
 Dibuja curvas de nivel de x²−y². En el origen prueba dos direcciones antes de clasificar un punto con gradiente nulo.
 
-**Si te atascas** · [[Atlas por capas#Gradiente|Gradiente]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cal-02 --niveles 1`.
+**Si te atascas** · [[grad|Gradiente]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cal-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija dominio y cuantificadores. Dibuja un caso regular y otro de frontera. Justifica el paso al límite o identifica el supuesto exacto que lo impide. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CAL-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -73,7 +73,7 @@ Para f(x,y)=x²+3y², ¿en qué dirección desciende más rápido en (1,1)?
 
 Practica en la terminal con `python3 estudio.py examen --tema own-cal-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Cálculo multivariable y optimización](https://es.wikipedia.org/wiki/Special:Search?search=C%C3%A1lculo%20multivariable%20y%20optimizaci%C3%B3n) · [[Def · Derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Cálculo multivariable y optimización](https://es.wikipedia.org/wiki/Special:Search?search=C%C3%A1lculo%20multivariable%20y%20optimizaci%C3%B3n) · [[derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Partial derivatives and gradients» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

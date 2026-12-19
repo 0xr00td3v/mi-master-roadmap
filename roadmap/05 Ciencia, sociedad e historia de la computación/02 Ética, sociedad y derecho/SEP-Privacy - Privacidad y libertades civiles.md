@@ -61,7 +61,7 @@ titulo_original: Privacy and Civil Liberties
 
 Traza un dato desde su recogida hasta su eliminación. ¿Qué propósito justifica conservarlo y durante cuánto tiempo?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-privacy --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-privacy --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Privacy.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -74,7 +74,7 @@ Traza un dato desde su recogida hasta su eliminación. ¿Qué propósito justifi
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-privacy --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Privacidad y libertades civiles](https://es.wikipedia.org/wiki/Special:Search?search=Privacidad%20y%20libertades%20civiles) · Privacy and Civil Liberties · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Privacidad y libertades civiles](https://es.wikipedia.org/wiki/Special:Search?search=Privacidad%20y%20libertades%20civiles) · Privacy and Civil Liberties · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Privacy implications of widespread data collection including but not limited to transactional databases, data warehouses, surveillance systems, cloud computing, and artificial intelligence» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

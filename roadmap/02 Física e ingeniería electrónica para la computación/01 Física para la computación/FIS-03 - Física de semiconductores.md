@@ -61,7 +61,7 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 3* © 
 
 Dibuja material, portadores y campo. Distingue qué se desplaza de qué controla el movimiento en un transistor de efecto de campo.
 
-**Si te atascas** · [[Atlas por capas#Transistor|Transistor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-03 --niveles 1`.
+**Si te atascas** · [[transistor|Transistor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-03 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja el sistema y su frontera. Enumera unidades, fuerzas o flujos y una idealización. Deduce una predicción dimensionalmente coherente y estima su incertidumbre. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FIS-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -74,7 +74,7 @@ Dibuja material, portadores y campo. Distingue qué se desplaza de qué controla
 
 Practica en la terminal con `python3 estudio.py examen --tema own-fis-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Física de semiconductores](https://es.wikipedia.org/wiki/Special:Search?search=F%C3%ADsica%20de%20semiconductores) · [[Def · Conservación de energía|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Física de semiconductores](https://es.wikipedia.org/wiki/Special:Search?search=F%C3%ADsica%20de%20semiconductores) · [[conservacion-de-energia|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Band structure and doping» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

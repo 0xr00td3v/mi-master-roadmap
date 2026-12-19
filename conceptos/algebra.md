@@ -1,19 +1,27 @@
 ---
-id: "algebra"
-titulo: "Ecuación"
-alias: ["álgebra", "ecuaciones"]
-unidad: "own-mel-02"
-requiere: ["suma"]
-relaciones: {}
+id: algebra
+titulo: Ecuación
+aliases:
+  - álgebra
+  - ecuaciones
+area: matematicas-elementales
+temario:
+  - own-mel-02
+requiere:
+  - suma
+recomienda:
+  - prueba
+mecanismos:
+  - suma
+lecturas:
+  - "https://openstax.org/books/prealgebra-2e/pages/2-1-use-the-language-of-algebra"
+problema: ¿Qué valor hace verdadera una igualdad?
+mecanismo: Busca el conjunto de soluciones. Aplicar una transformación reversible a ambos lados lo conserva.
+prueba: ¿Por qué al elevar al cuadrado aparecen soluciones extra?
+contraste: 1 y −1 tienen el mismo cuadrado. La operación pierde el signo.
 nucleo: true
-principal: "https://openstax.org/books/prealgebra-2e/pages/2-1-use-the-language-of-algebra"
-prueba: "¿Por qué al elevar al cuadrado aparecen soluciones extra?"
-contraste: "1 y −1 tienen el mismo cuadrado. La operación pierde el signo."
-problema: "¿Qué valor hace verdadera una igualdad?"
-mecanismo: "Busca el conjunto de soluciones. Aplicar una transformación reversible a ambos lados lo conserva."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-algebra"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Ecuación
 

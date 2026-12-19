@@ -62,7 +62,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Compara caminos posibles y ejecutados en una condición constante. ¿Qué simplificación conserva la seguridad de un análisis conservador?
 
-**Si te atascas** · [[Atlas por capas#Demostración|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-analysis --niveles 1`.
+**Si te atascas** · [[prueba|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-analysis --niveles 1`.
 
 **Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Analysis.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -75,7 +75,7 @@ Una variable se inicializa solo en una rama de un condicional. ¿Es seguro leerl
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-analysis --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis de programas y analizadores](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20programas%20y%20analizadores) · Program Analysis and Analyzers · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis de programas y analizadores](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20programas%20y%20analizadores) · Program Analysis and Analyzers · [[arbol-sintactico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Relevant program representations, such as basic blocks, control-flow graphs, def-use chains, and static single assignment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -62,7 +62,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Compara dos políticas de actualización. Explica el conflicto entre continuidad del servicio y rapidez de corrección.
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-sep --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-sep --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -75,7 +75,7 @@ Compara dos políticas de actualización. Explica el conflicto entre continuidad
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-os-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sociedad, ética y profesión en sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20sistemas%20operativos) · Society, Ethics, and the Profession · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sociedad, ética y profesión en sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20sistemas%20operativos) · Society, Ethics, and the Profession · [[paginacion|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Open source in operating systems. Example concepts» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

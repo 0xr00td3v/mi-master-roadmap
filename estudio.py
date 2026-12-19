@@ -131,20 +131,19 @@ def dashboard(units, state, today):
 
 
 def conceptos():
-    """Lee notas editables. La primera línea tras el título es la definición."""
+    """Fichas de conceptos/: título → (alias, primera frase del texto, id)."""
+    from sistema import ficha
     entries = {}
-    for path in (AULA / "conceptos").glob("Def · *.md"):
-        lines = path.read_text(encoding="utf8").splitlines()
-        name = path.stem.removeprefix("Def · ")
-        header = "# " + name
-        if header not in lines:
-            raise SystemExit(f"Falta el encabezado {header} en {path}")
-        intro = next((s for s in lines[lines.index(header)+1:] if s.strip()), "")
-        if not intro:
-            raise SystemExit(f"Falta la definición de {name}")
-        aliases = [s[2:] for s in lines[:lines.index(header)] if s.startswith("- ")]
+    for path in sorted((ROOT / "conceptos").glob("*.md")):
+        fields, body = ficha.parse(path.read_text(encoding="utf8"), str(path))
+        errors = ficha.validate(fields, body, path.stem)
+        if errors:
+            raise SystemExit(f"Revisa {path} · " + "; ".join(errors))
+        lines = body.splitlines()[1:]
+        intro = next((s for s in lines if s.strip() and not s.startswith(("#", "%%", ">", "|"))), "")
         plain = re.sub(r"\[\[([^\]|]+\|)?([^\]]+)\]\]", r"\2", intro)
-        entries[name] = (aliases, plain)
+        plain = re.sub(r"\*\*([^*]+)\*\*", r"\1", plain)
+        entries[fields["titulo"]] = (fields.get("aliases", []), plain, path.stem)
     return entries
 
 
@@ -153,38 +152,37 @@ def glosario():
            "Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y practicar."]
     ideas, lookup = capas.graph()
     letter = ""
-    for name, (aliases, intro) in sorted(conceptos().items(), key=lambda item: normal(item[0])):
-        if name[0].upper() != letter:
-            letter = name[0].upper()
+    for name, (aliases, intro, key) in sorted(conceptos().items(), key=lambda item: normal(item[0])):
+        if normal(name)[0].upper() != letter:
+            letter = normal(name)[0].upper()
             out.append("## " + letter)
         synonyms = f" ({', '.join(aliases)})" if aliases else ""
-        link = " · " + capas.ref(ideas[lookup[normal(name)]]) if normal(name) in lookup else ""
-        out.append(f"- **[[Def · {name}|{name}]]**{synonyms} — {intro}{link}")
+        out.append(f"- **[[{key}|{name}]]**{synonyms} — {intro}")
     return "\n".join(out)
 
 
 def definir(query):
     key = normal(query.strip())
     matches = []
-    for name, (aliases, intro) in conceptos().items():
+    for name, (aliases, intro, file) in conceptos().items():
         terms = [normal(t) for t in [name, *aliases]]
         if key and any(key in t for t in terms):
-            matches.append((key not in terms, name, intro))
+            matches.append((key not in terms, name, intro, file))
     campus.wikipedia(query)
     ideas, lookup = capas.graph()
     if key in lookup:
         idea = ideas[lookup[key]]
         print("Explora ·", capas.ref(idea), "·", idea["mecanismo"])
         print(f'python3 estudio.py profundidad "{idea["nombre"]}"')
-        if not any(not partial for partial, _, _ in matches):
+        if not any(not partial for partial, *_ in matches):
             return
     if not matches:
         print("Sin ficha local. Consulta Wikipedia o usa wiki --leer.")
         return
-    for partial, name, intro in sorted(matches):
+    for partial, name, intro, file in sorted(matches):
         if partial and not min(matches)[0]:
             break
-        print(f"{name} — {intro}\n  aula/conceptos/Def · {name}.md")
+        print(f"{name} — {intro}\n  conceptos/{file}.md")
 
 
 def wiki():
@@ -220,7 +218,7 @@ def check_urls():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="cmd", required=True)
-    for cmd in ("enlaces", "validar", "progreso", "repasar"):
+    for cmd in ("enlaces", "validar", "progreso", "repasar", "indices"):
         commands.add_parser(cmd)
     panel = commands.add_parser("hoy").add_mutually_exclusive_group()
     panel.add_argument("--privado", action="store_true", help="Usar Mi día.md en aula/privado")
@@ -343,10 +341,15 @@ def main():
         content = MARK + "\n" + body + "\n"
         if a.cmd == "validar":
             if name != "Hoy" and path.read_text(encoding="utf8") != content:
-                raise SystemExit("Regenera los índices con hoy")
+                raise SystemExit("Regenera los índices con: python3 estudio.py indices")
+        elif a.cmd == "indices":
+            if name != "Hoy":
+                save(path, content)
         else:
             save(path, content)
-    if a.cmd == "validar":
+    if a.cmd == "indices":
+        print("Índices regenerados · Glosario, Índice por área, Catálogo")
+    elif a.cmd == "validar":
         bases = sum(k.startswith("F") for k in units)
         print(bases, "fundamentos,", len(units)-bases, "retos,", len(list(sources())), "entradas")
     else:

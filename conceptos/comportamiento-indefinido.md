@@ -1,27 +1,26 @@
 ---
-id: "comportamiento-indefinido"
-titulo: "Comportamiento indefinido"
-alias: ["undefined behavior"]
-unidad: "cs-sdf-fundamentals"
+id: comportamiento-indefinido
+titulo: Comportamiento indefinido
+aliases:
+  - undefined behavior
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+prueba: Explica Comportamiento indefinido con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
-prueba: "Explica Comportamiento indefinido con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-comportamiento-indefinido"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Comportamiento indefinido
 
 Situación para la que el estándar de C no impone requisitos sobre el comportamiento del programa.
 
-**Ejemplo** · Leer fuera de un [[Def · Array|array]] podría parecer funcionar. ¿Por qué repetir la prueba mil veces no demuestra que el acceso sea válido?
+**Ejemplo** · Leer fuera de un [[array|array]] podría parecer funcionar. ¿Por qué repetir la prueba mil veces no demuestra que el acceso sea válido?
 
-**Conecta** · [[Def · Hilo|Hilo]] · [[Def · Carrera de datos|Carrera de datos]] · [[Def · Mutex|Mutex]]
+**Conecta** · [[hilo|Hilo]] · [[carrera-de-datos|Carrera de datos]] · [[mutex|Mutex]]
 
 **Practica** · [[10 · Concurrencia y tareas]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Situación para la que el estándar de C no impone requisitos sobre el comportam
 
 **Pista histórica** · Dijkstra publicó en 1965 una solución al problema del control de programación concurrente.
 
-[Buscar Comportamiento indefinido en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Comportamiento%20indefinido) · [[Seminarios por área]]
+[[Seminarios por área]]

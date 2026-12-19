@@ -82,7 +82,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Identifica a quienes quedaron fuera de una prueba de uso y limita la población a la que extrapolas.
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-sep --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-sep --niveles 1`.
 
 **Para estudiar un tema concreto** · Define una tarea observable. Dibuja dos secuencias de interacción y prueba una sin color o sin ratón. Separa tu predicción de los datos que faltaría recoger con personas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HCI-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -95,7 +95,7 @@ Identifica a quienes quedaron fuera de una prueba de uso y limita la población 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-hci-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sociedad, ética y profesión en HCI](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20HCI) · Society, Ethics, and the Profession · [[Def · Accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sociedad, ética y profesión en HCI](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20HCI) · Society, Ethics, and the Profession · [[accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Universal and user-centered design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

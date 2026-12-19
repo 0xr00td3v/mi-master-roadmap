@@ -46,7 +46,7 @@ titulo_original: The Engineering Process
 
 Distingue problema, restricciones y solución. Retira una restricción y explica qué alternativa antes inviable aparece.
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-1 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Explicita objetivo, restricciones y margen de error. Compara dos diseños bajo la misma carga y muestra una condición en que cambie tu preferencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Distingue problema, restricciones y solución. Retira una restricción y explica
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-18-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [El proceso de ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=El%20proceso%20de%20ingenier%C3%ADa) · The Engineering Process · [[Def · Restricción de diseño|Restricción de diseño]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [El proceso de ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=El%20proceso%20de%20ingenier%C3%ADa) · The Engineering Process · [[restriccion-de-diseno|Restricción de diseño]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Descomposición de necesidades en restricciones medibles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

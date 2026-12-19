@@ -73,7 +73,7 @@ Usa el cuaderno para predicciones y errores, las hojas sueltas para cálculos y 
 
 ## Consulta una palabra sin perder el hilo
 
-En Obsidian, coloca el cursor sobre [[Def · Puntero|puntero]]. En modo edición mantén Ctrl o Cmd si la vista previa lo requiere. Si no aparece, activa el complemento principal Vista previa de página. Un clic abre la ficha completa. Vuelve con el historial o usa el enlace de práctica de la ficha.
+En Obsidian, coloca el cursor sobre [[puntero|puntero]]. En modo edición mantén Ctrl o Cmd si la vista previa lo requiere. Si no aparece, activa el complemento principal Vista previa de página. Un clic abre la ficha completa. Vuelve con el historial o usa el enlace de práctica de la ficha.
 
 Abre [[Glosario]] para ver definiciones en orden alfabético. También puedes ejecutar `python3 estudio.py definir pointer` o `python3 estudio.py definir pagina`. La búsqueda reconoce alias, ignora acentos y prioriza coincidencias exactas. Si te faltan tres conceptos a la vez, consulta solo el que impide hacer la próxima prueba y anota los demás.
 

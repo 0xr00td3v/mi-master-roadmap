@@ -81,7 +81,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja una secuencia de ocho accesos con líneas de cuatro bytes. Varía alineación y cuenta bloques antes de predecir fallos.
 
-**Si te atascas** · [[Atlas por capas#Caché|Caché]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-memory --niveles 1`.
+**Si te atascas** · [[cache|Caché]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-memory --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Memory.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -94,12 +94,12 @@ Una caché tiene 4 líneas directas. ¿Qué ocurre al alternar bloques 0 y 4 des
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-memory --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Jerarquía de memoria](https://es.wikipedia.org/wiki/Special:Search?search=Jerarqu%C3%ADa%20de%20memoria) · Memory Hierarchy · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Jerarquía de memoria](https://es.wikipedia.org/wiki/Special:Search?search=Jerarqu%C3%ADa%20de%20memoria) · Memory Hierarchy · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Memory hierarchy: the importance of temporal and spatial locality» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> {'id': 'cache', 'nombre': 'Caché', 'alias': ['cache memory', 'localidad espacial'], 'base': ['memoria'], 'ayuda': ['prob'], 'debajo': ['memoria'], 'problema': '¿Cómo reducir esperas por accesos repetidos?', 'mecanismo': 'Retén copias por bloques y comprueba si el solicitado está presente. Identifica en qué nivel haces la medida.', 'prueba': '¿Repetir una lectura garantiza un acierto?', 'contraste': 'El bloque puede haber sido expulsado o invalidado.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Cach%C3%A9'}
+> {'id': 'cache', 'nombre': 'Caché', 'alias': ['cache memory'], 'base': ['memoria'], 'ayuda': ['prob'], 'debajo': ['memoria'], 'problema': '¿Cómo reducir esperas por accesos repetidos?', 'mecanismo': 'Retén copias por bloques y comprueba si el solicitado está presente. Identifica en qué nivel haces la medida.', 'prueba': '¿Repetir una lectura garantiza un acierto?', 'contraste': 'El bloque puede haber sido expulsado o invalidado.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Cach%C3%A9'}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Separa en una diferencia finita el error de aproximación del de representar números. ¿Por qué reducir el paso puede empeorar el total?
 
-**Si te atascas** · [[Atlas por capas#Error numérico|Error numérico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sci-01 --niveles 1`.
+**Si te atascas** · [[error|Error numérico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sci-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Deriva una predicción con un modelo de solución conocida. Cambia resolución y precisión por separado. Distingue convergencia numérica de validez del modelo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SCI-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ En x=3 y h=0,25, ¿cuánto dan las diferencias hacia delante y centrada para x²
 
 Practica en la terminal con `python3 estudio.py examen --tema own-sci-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Diferencias finitas y error de redondeo](https://es.wikipedia.org/wiki/Special:Search?search=Diferencias%20finitas%20y%20error%20de%20redondeo) · [[Def · Cancelación|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Diferencias finitas y error de redondeo](https://es.wikipedia.org/wiki/Special:Search?search=Diferencias%20finitas%20y%20error%20de%20redondeo) · [[cancelacion|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Derivada numérica» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

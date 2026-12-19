@@ -1,19 +1,22 @@
 ---
-id: "simulacion"
-titulo: "Simulación"
-alias: []
-unidad: "cs-git-simulation"
-requiere: ["movimiento", "modelo", "algoritmo"]
-relaciones: {}
+id: simulacion
+titulo: Simulación
+area: graficos-y-tecnicas-interactivas
+temario:
+  - cs-git-simulation
+requiere:
+  - movimiento
+  - modelo
+  - algoritmo
+lecturas:
+  - "https://fncbook.com/euler/"
+problema: ¿Qué se pierde entre dos instantes del modelo?
+mecanismo: Para una velocidad v avanza desde x hasta x+v·Δt. Con v(t)=2t y pasos de 1 s desde cero se estiman 2 m tras 2 s.
+prueba: ¿Qué predice un paso de medio segundo?
+contraste: Se obtienen 3 m frente a los 4 m exactos. Comparar pasos permite estimar el sesgo.
 nucleo: true
-principal: "https://fncbook.com/euler/"
-prueba: "¿Qué predice un paso de medio segundo?"
-contraste: "Se obtienen 3 m frente a los 4 m exactos. Comparar pasos permite estimar el sesgo."
-problema: "¿Qué se pierde entre dos instantes del modelo?"
-mecanismo: "Para una velocidad v avanza desde x hasta x+v·Δt. Con v(t)=2t y pasos de 1 s desde cero se estiman 2 m tras 2 s."
-origen: "ia"
-revision: "borrador"
-pagina: "idea-simulacion"
+estado_redaccion: borrador
+autor_esqueleto: ia
 ---
 # Simulación
 

@@ -1,19 +1,24 @@
 ---
-id: "estado"
-titulo: "Estado"
-alias: ["máquina de estados", "autómata finito"]
-unidad: "own-dig-02"
-requiere: ["modelo"]
-relaciones: {}
+id: estado
+titulo: Estado
+aliases:
+  - máquina de estados
+area: diseno-digital
+temario:
+  - own-dig-02
+requiere:
+  - modelo
+recomienda:
+  - funcion
+mecanismos:
+  - bit
+problema: ¿Qué parte del pasado influye en la siguiente decisión?
+mecanismo: Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.
+prueba: ¿Cuántos estados bastan para indicar si el número de pulsos fue par?
+contraste: Dos. Alterna en cada pulso.
 nucleo: false
-principal: "own-dig-02"
-prueba: "¿Cuántos estados bastan para indicar si el número de pulsos fue par?"
-contraste: "Dos. Alterna en cada pulso."
-problema: "¿Qué parte del pasado influye en la siguiente decisión?"
-mecanismo: "Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-estado"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Estado
 

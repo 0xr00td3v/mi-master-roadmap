@@ -48,7 +48,7 @@ titulo_original: Software Maintenance Techniques
 
 Antes de refactorizar enumera comportamientos que deben permanecer iguales, incluidos los errores visibles.
 
-**Si te atascas** · [[Atlas por capas#Invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-4 --niveles 1`.
+**Si te atascas** · [[invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 7.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Antes de refactorizar enumera comportamientos que deben permanecer iguales, incl
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-7-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Técnicas de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=T%C3%A9cnicas%20de%20mantenimiento) · Software Maintenance Techniques · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Técnicas de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=T%C3%A9cnicas%20de%20mantenimiento) · Software Maintenance Techniques · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Program Comprehension» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -47,7 +47,7 @@ titulo_original: Number Theory
 
 Reparte 17 fichas en grupos de cinco y prueba que dos restos distintos entre cero y cuatro no pueden corresponder al mismo dividendo y divisor.
 
-**Si te atascas** · [[Atlas por capas#División|División]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-7 --niveles 1`.
+**Si te atascas** · [[division|División]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-7 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Dos tareas periódicas se activan juntas y se repiten cada 12 y 18 segundos. ¿C
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Teoría de números](https://es.wikipedia.org/wiki/Special:Search?search=Teor%C3%ADa%20de%20n%C3%BAmeros) · Number Theory · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Teoría de números](https://es.wikipedia.org/wiki/Special:Search?search=Teor%C3%ADa%20de%20n%C3%BAmeros) · Number Theory · [[conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Types of Numbers» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -68,7 +68,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Calcula la mejora máxima si una cuarta parte del tiempo es inseparable. Distingue aumentar recursos de reducir trabajo.
 
-**Si te atascas** · [[Atlas por capas#Latencia|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-pdc-evaluation --niveles 1`.
+**Si te atascas** · [[tiempo|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-pdc-evaluation --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe qué eventos deben preceder a otros. Construye dos órdenes compatibles y compara el resultado. Declara qué garantía exige coordinación adicional. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "PDC-Evaluation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -81,7 +81,7 @@ Una tarea tarda 80 s en serie y 25 s con cuatro trabajadores. Calcula aceleraci�
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-pdc-evaluation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Evaluación](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n) · Evaluation · [[Def · Exclusión mutua|Exclusión mutua]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Evaluación](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n) · Evaluation · [[exclusion-mutua|Exclusión mutua]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Safety and liveness requirements in terms of temporal logic constructs to express always and eventually» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

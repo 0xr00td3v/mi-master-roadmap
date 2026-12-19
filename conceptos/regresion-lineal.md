@@ -1,19 +1,18 @@
 ---
-id: "regresion-lineal"
-titulo: "Regresión lineal"
-alias: ["linear regression"]
-unidad: "cs-ai-ml"
+id: regresion-lineal
+titulo: Regresión lineal
+aliases:
+  - linear regression
+area: inteligencia-artificial
+temario:
+  - cs-ai-ml
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
+prueba: Explica Regresión lineal con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
-prueba: "Explica Regresión lineal con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-regresion-lineal"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Regresión lineal
 
@@ -21,7 +20,7 @@ Modelo que predice un valor mediante una combinación lineal de características
 
 **Ejemplo** · En y = 3x + 2, aumentar x en uno incrementa la predicción en tres. ¿Qué representa el 2?
 
-**Conecta** · [[Def · Gradiente|Gradiente]] · [[Def · Error cuadrático medio|Error cuadrático medio]] · [[Def · Hiperparámetro|Hiperparámetro]]
+**Conecta** · [[grad|Gradiente]] · [[error-cuadratico-medio|Error cuadrático medio]] · [[hiperparametro|Hiperparámetro]]
 
 **Practica** · [[15 · Aprendizaje automático]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Modelo que predice un valor mediante una combinación lineal de características
 
 **Pista histórica** · Legendre publicó el método de mínimos cuadrados en 1805. Distingue el criterio de ajuste de los algoritmos para minimizarlo.
 
-[Buscar Regresión lineal en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Regresi%C3%B3n%20lineal) · [[Seminarios por área]]
+[[Seminarios por área]]

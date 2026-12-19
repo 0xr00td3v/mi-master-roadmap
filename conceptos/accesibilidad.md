@@ -1,19 +1,14 @@
 ---
-id: "accesibilidad"
-titulo: "Accesibilidad"
-alias: []
-unidad: "cs-hci-accessibility"
+id: accesibilidad
+titulo: Accesibilidad
+area: interaccion-persona-computador
+temario:
+  - cs-hci-accessibility
 requiere: []
-relaciones: {}
+prueba: Explica Accesibilidad con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Accesibilidad"
-prueba: "Explica Accesibilidad con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-accesibilidad"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Accesibilidad
 

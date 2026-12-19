@@ -1,19 +1,24 @@
 ---
-id: "muestreo"
-titulo: "Muestreo"
-alias: ["sampling"]
-unidad: "own-sen-02"
-requiere: ["onda"]
-relaciones: {}
+id: muestreo
+titulo: Muestreo
+aliases:
+  - sampling
+area: senales-y-sistemas
+temario:
+  - own-sen-02
+requiere:
+  - onda
+recomienda:
+  - funcion
+mecanismos:
+  - onda
+problema: ¿Qué información sobrevive al medir en instantes separados?
+mecanismo: Una señal continua produce una sucesión. Distintas señales pueden coincidir en cada muestra.
+prueba: ¿Qué ves al medir un seno puro en cada periodo empezando por cero?
+contraste: Solo ceros. Las muestras también serían compatibles con silencio.
 nucleo: false
-principal: "own-sen-02"
-prueba: "¿Qué ves al medir un seno puro en cada periodo empezando por cero?"
-contraste: "Solo ceros. Las muestras también serían compatibles con silencio."
-problema: "¿Qué información sobrevive al medir en instantes separados?"
-mecanismo: "Una señal continua produce una sucesión. Distintas señales pueden coincidir en cada muestra."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-muestreo"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Muestreo
 

@@ -1,19 +1,24 @@
 ---
-id: "conjunto"
-titulo: "Conjunto"
-alias: ["conjuntos"]
-unidad: "cs-msf-discrete"
-requiere: ["objeto"]
-relaciones: {}
+id: conjunto
+titulo: Conjunto
+aliases:
+  - conjuntos
+area: matematicas-discretas
+temario:
+  - cs-msf-discrete
+requiere:
+  - objeto
+recomienda:
+  - logica
+mecanismos:
+  - objeto
+problema: ¿Qué significa agrupar sin atender al orden?
+mecanismo: La pertenencia determina la igualdad de conjuntos. Enumerar dos veces un miembro no cambia el conjunto.
+prueba: ¿Qué se pierde al convertir una lista en conjunto?
+contraste: Multiplicidades y orden de aparición.
 nucleo: true
-principal: "nota-f5-conjuntos-y-relaciones"
-prueba: "¿Qué se pierde al convertir una lista en conjunto?"
-contraste: "Multiplicidades y orden de aparición."
-problema: "¿Qué significa agrupar sin atender al orden?"
-mecanismo: "La pertenencia determina la igualdad de conjuntos. Enumerar dos veces un miembro no cambia el conjunto."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-conjunto"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Conjunto
 
@@ -21,7 +26,7 @@ Un **conjunto** queda determinado por sus elementos. Cambiar el orden en que se 
 
 ## Cuándo dos conjuntos coinciden
 
-El símbolo $x\in A$ afirma que el [[Def · Objeto|objeto]] pertenece a $A$. Para probar la igualdad de dos conjuntos basta justificar que todo miembro de cada uno pertenece también al otro.
+El símbolo $x\in A$ afirma que el [[objeto|objeto]] pertenece a $A$. Para probar la igualdad de dos conjuntos basta justificar que todo miembro de cada uno pertenece también al otro.
 
 $$
 A=B\iff \forall x\;(x\in A\iff x\in B).
@@ -36,7 +41,7 @@ Dibuja una caja vacía y otra que contenga esa caja. La primera representa $\var
 > [!tip]- Contraste
 > El conjunto vacío tiene cero elementos. El conjunto que lo contiene como único elemento tiene uno. Todo conjunto incluye al vacío como subconjunto.
 
-Sigue con [[F5 · Conjuntos y relaciones]] o [[Def · Número natural]].
+Sigue con [[F5 · Conjuntos y relaciones]] o [[numero|Número natural]].
 
 ## En papel
 

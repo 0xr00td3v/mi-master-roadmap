@@ -44,7 +44,7 @@ titulo_original: Software Security Engineering and Processes
 
 Vincula una exigencia de protección a una revisión de diseño y una prueba de aceptación defensiva.
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-3 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -57,7 +57,7 @@ Vincula una exigencia de protección a una revisión de diseño y una prueba de 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-13-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Ingeniería y procesos de seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Ingenier%C3%ADa%20y%20procesos%20de%20seguridad) · Software Security Engineering and Processes · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Ingeniería y procesos de seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Ingenier%C3%ADa%20y%20procesos%20de%20seguridad) · Software Security Engineering and Processes · [[validacion-de-entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security Engineering and Secure Development Life Cycle (SDLC)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

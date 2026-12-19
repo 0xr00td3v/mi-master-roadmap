@@ -46,7 +46,7 @@ estado: sin-empezar
 
 Dibuja un nodo con dos salidas. Deduce la suma de corrientes suponiendo que no se acumula carga y explica cuándo revisar ese supuesto.
 
-**Si te atascas** · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ele-04 --niveles 1`.
+**Si te atascas** · [[circuito|Circuito eléctrico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ele-04 --niveles 1`.
 
 **Para estudiar un tema concreto** · Marca referencias de tensión y sentidos de corriente. Justifica el balance en un nodo. Cambia una carga en el esquema y predice qué lectura variará antes de simular. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "ELE-04.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,12 +59,12 @@ Dos resistencias iguales en serie dividen 10 V. ¿Qué pasa si pones otra igual 
 
 Practica en la terminal con `python3 estudio.py examen --tema own-ele-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis de circuitos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20circuitos) · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis de circuitos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20circuitos) · [[ley-de-ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Kirchhoff's laws» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Ley de Ohm
-> {'id': 'circuito', 'nombre': 'Circuito eléctrico', 'alias': ['ley de Ohm', 'voltaje'], 'base': ['carga', 'energia'], 'ayuda': ['algebra'], 'debajo': ['carga', 'energia'], 'problema': '¿Qué limita la corriente en una trayectoria cerrada?', 'mecanismo': 'En una resistencia ideal la caída de tensión es proporcional a la corriente. El voltio expresa energía por unidad de carga.', 'prueba': '¿Qué intensidad predice una resistencia de 2 Ω con 4 V?', 'contraste': '2 A en el modelo óhmico. No supone que todos los dispositivos sean lineales.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Circuito%20el%C3%A9ctrico'}
+> {'id': 'circuito', 'nombre': 'Circuito eléctrico', 'alias': ['voltaje'], 'base': ['carga', 'energia'], 'ayuda': ['algebra'], 'debajo': ['carga', 'energia'], 'problema': '¿Qué limita la corriente en una trayectoria cerrada?', 'mecanismo': 'En una resistencia ideal la caída de tensión es proporcional a la corriente. El voltio expresa energía por unidad de carga.', 'prueba': '¿Qué intensidad predice una resistencia de 2 Ω con 4 V?', 'contraste': '2 A en el modelo óhmico. No supone que todos los dispositivos sean lineales.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Circuito%20el%C3%A9ctrico'}
 >
 > En simulación, 3 V sobre 1 kΩ producen 3 mA y disipan 9 mW.
 >

@@ -45,7 +45,7 @@ titulo_original: Algebraic Structures
 
 Construye la tabla de suma módulo tres. Identifica cierre, neutro e inversos. ¿Qué propiedad requiere comprobar ternas?
 
-**Si te atascas** · [[Atlas por capas#Conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-11 --niveles 1`.
+**Si te atascas** · [[conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-11 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.11.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Construye la tabla de suma módulo tres. Identifica cierre, neutro e inversos. �
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-11 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Estructuras algebraicas](https://es.wikipedia.org/wiki/Special:Search?search=Estructuras%20algebraicas) · Algebraic Structures · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Estructuras algebraicas](https://es.wikipedia.org/wiki/Special:Search?search=Estructuras%20algebraicas) · Algebraic Structures · [[conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Group» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

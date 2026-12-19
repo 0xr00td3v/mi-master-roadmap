@@ -88,7 +88,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Compara posición estimada y medida. Distingue ruido de sesgo persistente cambiando la misma lectura en varias rondas.
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-robotics --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-robotics --niveles 1`.
 
 **Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-Robotics.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -101,7 +101,7 @@ El robot cree estar en x=2 y mide x=3 con ruido. ¿Por qué no sustituir siempre
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ai-robotics --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Robótica](https://es.wikipedia.org/wiki/Special:Search?search=Rob%C3%B3tica) · Robotics · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Robótica](https://es.wikipedia.org/wiki/Special:Search?search=Rob%C3%B3tica) · Robotics · [[generalizacion|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview: problems and progress» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

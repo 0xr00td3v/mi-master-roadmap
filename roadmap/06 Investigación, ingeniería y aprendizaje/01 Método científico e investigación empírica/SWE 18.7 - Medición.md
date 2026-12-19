@@ -49,7 +49,7 @@ titulo_original: Measurement
 
 Repite una lectura con el mismo instrumento y luego con un patrón. Distingue reproducibilidad y calibración.
 
-**Si te atascas** · [[Atlas por capas#Incertidumbre de medida|Incertidumbre de medida]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-7 --niveles 1`.
+**Si te atascas** · [[incertidumbre|Incertidumbre de medida]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-7 --niveles 1`.
 
 **Para estudiar un tema concreto** · Plantea dos hipótesis que expliquen el mismo dato. Diseña una observación en que difieran, fija el criterio antes de mirar y declara una explicación alternativa. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -62,7 +62,7 @@ Un instrumento muestra tres decimales. ¿Garantiza esa exactitud?
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-18-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Medición](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n) · Measurement · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Medición](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n) · Measurement · [[experimento|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Levels (Scales) of Measurement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

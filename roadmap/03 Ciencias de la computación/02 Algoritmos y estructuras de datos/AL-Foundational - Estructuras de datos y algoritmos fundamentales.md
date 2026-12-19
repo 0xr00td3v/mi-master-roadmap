@@ -114,7 +114,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja las comparaciones de una búsqueda lineal y una binaria sobre las mismas ocho claves. Identifica la propiedad que autoriza descartar la mitad.
 
-**Si te atascas** · [[Atlas por capas#Orden|Orden]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-foundational --niveles 1`.
+**Si te atascas** · [[orden|Orden]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-foundational --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija el tamaño de entrada y la operación que vas a contar. Traza un caso mínimo y uno desfavorable. Justifica una propiedad que conserve cada paso. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Foundational.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -127,7 +127,7 @@ Inserta A, B y C. ¿Qué devuelve la primera extracción en pila y en cola?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-al-foundational --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Estructuras de datos y algoritmos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Estructuras%20de%20datos%20y%20algoritmos%20fundamentales) · Foundational Data Structures and Algorithms · [[Def · Invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Estructuras de datos y algoritmos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Estructuras%20de%20datos%20y%20algoritmos%20fundamentales) · Foundational Data Structures and Algorithms · [[invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Abstract Data Type (ADT) and operations on an ADT» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,19 +1,21 @@
 ---
-id: "logica"
-titulo: "Proposición"
-alias: ["lógica", "proposiciones"]
-unidad: "swe-1-3"
-requiere: ["objeto"]
-relaciones: {}
+id: logica
+titulo: Proposición
+aliases:
+  - lógica
+  - proposiciones
+area: requisitos
+temario:
+  - swe-1-3
+requiere:
+  - objeto
+problema: ¿Qué podría ser verdadero o falso?
+mecanismo: Fija una interpretación y las condiciones de verdad. En lógica clásica hay dos valores.
+prueba: ¿Es «abre la puerta» una proposición?
+contraste: Es una orden. «La puerta está abierta» admite una evaluación en un contexto.
 nucleo: false
-principal: "nota-f3-logica-y-condiciones"
-prueba: "¿Es «abre la puerta» una proposición?"
-contraste: "Es una orden. «La puerta está abierta» admite una evaluación en un contexto."
-problema: "¿Qué podría ser verdadero o falso?"
-mecanismo: "Fija una interpretación y las condiciones de verdad. En lógica clásica hay dos valores."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-logica"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Proposición
 
@@ -21,7 +23,7 @@ Una **proposición** es el contenido de una afirmación que, fijada su interpret
 
 ## De las palabras al argumento
 
-«Devuelve el libro» es una orden. «El ejemplar A está libre a las doce» permite contrastar una afirmación si identificas el día y el ejemplar. «El número $x$ es par» todavía depende del valor asignado o de un [[Def · Cuantificador|cuantificador]].
+«Devuelve el libro» es una orden. «El ejemplar A está libre a las doce» permite contrastar una afirmación si identificas el día y el ejemplar. «El número $x$ es par» todavía depende del valor asignado o de un [[cuantificador|cuantificador]].
 
 ## Una garantía que puede fallar
 

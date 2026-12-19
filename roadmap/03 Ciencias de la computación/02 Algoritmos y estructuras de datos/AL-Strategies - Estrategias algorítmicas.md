@@ -69,7 +69,7 @@ titulo_original: Algorithmic Strategies
 
 Separa la intuición voraz de una justificación. Busca un conjunto de monedas que permita resolver localmente cada paso y falle globalmente.
 
-**Si te atascas** · [[Atlas por capas#Demostración|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-strategies --niveles 1`.
+**Si te atascas** · [[prueba|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-strategies --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija el tamaño de entrada y la operación que vas a contar. Traza un caso mínimo y uno desfavorable. Justifica una propiedad que conserve cada paso. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-Strategies.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -82,7 +82,7 @@ Con monedas 1, 3 y 4, ¿es óptimo tomar siempre la mayor para formar 6?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-al-strategies --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Estrategias algorítmicas](https://es.wikipedia.org/wiki/Special:Search?search=Estrategias%20algor%C3%ADtmicas) · Algorithmic Strategies · [[Def · Invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Estrategias algorítmicas](https://es.wikipedia.org/wiki/Special:Search?search=Estrategias%20algor%C3%ADtmicas) · Algorithmic Strategies · [[invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Paradigms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

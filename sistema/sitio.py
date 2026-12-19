@@ -123,7 +123,7 @@ def make_index():
             raise SystemExit("Clave de idea duplicada · " + key)
         pages[key] = dict(title=idea["nombre"], stem=idea["nombre"], kind="idea", idea=k,
                           aliases=idea["alias"], text=local["text"] if local else "",
-                          path=local["path"] if local else "aula/capas/ideas.tsv")
+                          path=local["path"] if local else f"conceptos/{k}.md")
         if local:
             local["redirect"] = key
     for stem, key in names.items():
@@ -185,7 +185,7 @@ def save_notes(profile):
 
 def stamp():
     files = [MANIFEST, ROOT/"rutas/principal.yml", ROOT/"rutas/especializaciones/series.json", *(ROOT/p for p in public_paths()), *WEB.glob("*.mjs"), *WEB.glob("*.css"),
-             WEB/"index.html", *capas.DATA.glob("*.tsv")]
+             WEB/"index.html", *capas.DATA.glob("*.tsv"), *(ROOT/"conceptos").glob("*.md")]
     return tuple(p.stat().st_mtime_ns for p in files)
 
 

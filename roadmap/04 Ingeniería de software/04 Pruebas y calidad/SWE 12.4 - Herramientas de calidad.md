@@ -48,7 +48,7 @@ titulo_original: Software Quality Tools
 
 Compara avisos de un analizador con defectos confirmados. Dibuja las cuatro combinaciones posibles.
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-4 --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 12.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Un analizador estático señala cien avisos. ¿Cómo evitar convertir ese númer
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-12-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Herramientas de calidad](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20calidad) · Software Quality Tools · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Herramientas de calidad](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20calidad) · Software Quality Tools · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Análisis estático y clasificación de diagnósticos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

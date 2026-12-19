@@ -1,27 +1,26 @@
 ---
-id: "bufer"
-titulo: "Búfer"
-alias: ["buffer"]
-unidad: "cs-sdf-fundamentals"
+id: bufer
+titulo: Búfer
+aliases:
+  - buffer
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
+prueba: Explica Búfer con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
-prueba: "Explica Búfer con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-bufer"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Búfer
 
 Región de memoria usada para guardar datos temporalmente.
 
-**Ejemplo** · Un búfer de 32 [[Def · Byte|bytes]] puede contener solo 5 bytes útiles. ¿Qué cantidad pasarías al escribirlos en un archivo binario?
+**Ejemplo** · Un búfer de 32 [[byte|bytes]] puede contener solo 5 bytes útiles. ¿Qué cantidad pasarías al escribirlos en un archivo binario?
 
-**Conecta** · [[Def · Alias|Alias]] · [[Def · Arena|Arena]] · [[Def · Alineación|Alineación]]
+**Conecta** · [[alias|Alias]] · [[arena|Arena]] · [[alineacion|Alineación]]
 
 **Practica** · [[04 · Punteros y reserva]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Región de memoria usada para guardar datos temporalmente.
 
 **Pista histórica** · El manual de C de Kernighan y Ritchie de 1978 ya estudiaba la implementación de asignadores.
 
-[Buscar Búfer en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=B%C3%BAfer) · [[Seminarios por área]]
+[[Seminarios por área]]

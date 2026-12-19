@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Cuenta caras expuestas antes y después de reunir ocho cubos. ¿Qué se conserva y qué cambia con la forma externa?
 
-**Si te atascas** · [[Atlas por capas#Escala|Escala]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-bio-01 --niveles 1`.
+**Si te atascas** · [[escala|Escala]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-bio-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos escalas de organización. Separa estructura observada de función propuesta y busca una explicación alternativa. Especifica qué comparación discriminaría entre ambas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "BIO-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Al triplicar el lado de un cubo, ¿por qué factor cambia su superficie por unid
 
 Practica en la terminal con `python3 estudio.py examen --tema own-bio-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Escala y geometría de los organismos](https://es.wikipedia.org/wiki/Special:Search?search=Escala%20y%20geometr%C3%ADa%20de%20los%20organismos) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Escala y geometría de los organismos](https://es.wikipedia.org/wiki/Special:Search?search=Escala%20y%20geometr%C3%ADa%20de%20los%20organismos) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Semejanza geométrica» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

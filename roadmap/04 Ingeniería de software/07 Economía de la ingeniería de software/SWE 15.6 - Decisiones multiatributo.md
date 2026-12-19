@@ -40,7 +40,7 @@ titulo_original: Multiple-Attribute Decision-Making
 
 Normaliza dos escalas con unidades distintas antes de ponderar. Localiza el peso que invierte la elección.
 
-**Si te atascas** · [[Atlas por capas#Suma|Suma]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-6 --niveles 1`.
+**Si te atascas** · [[suma|Suma]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-6 --niveles 1`.
 
 **Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -53,7 +53,7 @@ Una opción puntúa 8 en fiabilidad y 5 en coste favorable con pesos 0,7 y 0,3. 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-15-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Decisiones multiatributo](https://es.wikipedia.org/wiki/Special:Search?search=Decisiones%20multiatributo) · Multiple-Attribute Decision-Making · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Decisiones multiatributo](https://es.wikipedia.org/wiki/Special:Search?search=Decisiones%20multiatributo) · Multiple-Attribute Decision-Making · [[coste|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Compensatory Techniques» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

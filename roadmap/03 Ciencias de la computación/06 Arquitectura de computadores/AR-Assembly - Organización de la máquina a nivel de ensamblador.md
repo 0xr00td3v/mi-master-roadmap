@@ -84,7 +84,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Reconstruye una suma señalando registros de entrada, resultado y siguiente instrucción. Separa datos de control.
 
-**Si te atascas** · [[Atlas por capas#Registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-assembly --niveles 1`.
+**Si te atascas** · [[registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-assembly --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Assembly.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -97,7 +97,7 @@ Reconstruye una suma señalando registros de entrada, resultado y siguiente inst
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-assembly --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Organización de la máquina a nivel de ensamblador](https://es.wikipedia.org/wiki/Special:Search?search=Organizaci%C3%B3n%20de%20la%20m%C3%A1quina%20a%20nivel%20de%20ensamblador) · Assembly Level Machine Organization · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Organización de la máquina a nivel de ensamblador](https://es.wikipedia.org/wiki/Special:Search?search=Organizaci%C3%B3n%20de%20la%20m%C3%A1quina%20a%20nivel%20de%20ensamblador) · Assembly Level Machine Organization · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «von Neumann machine architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

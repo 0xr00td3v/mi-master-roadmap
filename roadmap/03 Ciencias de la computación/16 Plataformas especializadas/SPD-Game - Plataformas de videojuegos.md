@@ -93,7 +93,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Deduce el presupuesto de tiempo por imagen a 60 Hz. Distingue tasa media y regularidad de presentación.
 
-**Si te atascas** · [[Atlas por capas#Latencia|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-game --niveles 1`.
+**Si te atascas** · [[tiempo|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-game --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija dos plataformas con restricciones distintas. Conserva una tarea y compara recursos, interfaces y supuestos. ¿Qué comportamiento exige una adaptación? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SPD-Game.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -106,7 +106,7 @@ Un objeto avanza un píxel por cuadro. ¿Qué cambia al pasar de 30 a 60 cuadros
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-spd-game --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Plataformas de videojuegos](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20de%20videojuegos) · Game Platforms · [[Def · Presupuesto de cuadro|Presupuesto de cuadro]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Plataformas de videojuegos](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20de%20videojuegos) · Game Platforms · [[presupuesto-de-cuadro|Presupuesto de cuadro]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Historical and contemporary platforms for games» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

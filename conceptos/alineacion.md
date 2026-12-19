@@ -1,19 +1,18 @@
 ---
-id: "alineacion"
-titulo: "Alineación"
-alias: ["alignment"]
-unidad: "cs-sdf-fundamentals"
+id: alineacion
+titulo: Alineación
+aliases:
+  - alignment
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
+prueba: Explica Alineación con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
-prueba: "Explica Alineación con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-alineacion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Alineación
 
@@ -21,7 +20,7 @@ Restricción sobre las direcciones en las que puede comenzar un objeto de cierto
 
 **Ejemplo** · Si una dirección debe ser múltiplo de cuatro y el cursor absoluto vale 13, se avanza hasta 16. ¿Cuánto espacio de relleno se consume?
 
-**Conecta** · [[Def · Alias|Alias]] · [[Def · Arena|Arena]] · [[Def · Búfer|Búfer]]
+**Conecta** · [[alias|Alias]] · [[arena|Arena]] · [[bufer|Búfer]]
 
 **Practica** · [[04 · Punteros y reserva]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Restricción sobre las direcciones en las que puede comenzar un objeto de cierto
 
 **Pista histórica** · El manual de C de Kernighan y Ritchie de 1978 ya estudiaba la implementación de asignadores.
 
-[Buscar Alineación en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Alineaci%C3%B3n) · [[Seminarios por área]]
+[[Seminarios por área]]

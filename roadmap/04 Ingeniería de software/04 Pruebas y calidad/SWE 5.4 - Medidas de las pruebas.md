@@ -48,7 +48,7 @@ titulo_original: Test-Related Measures
 
 Calcula cobertura de líneas y de ramas de una condición. ¿Qué comportamiento podría faltar incluso con cobertura total?
 
-**Si te atascas** · [[Atlas por capas#Fracción|Fracción]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-4 --niveles 1`.
+**Si te atascas** · [[fraccion|Fracción]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 5.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,12 +61,12 @@ Una suite recorre 18 de 20 ramas. ¿Qué porcentaje cubre y qué falta saber?
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-5-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Medidas de las pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Medidas%20de%20las%20pruebas) · Test-Related Measures · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Medidas de las pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Medidas%20de%20las%20pruebas) · Test-Related Measures · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Cobertura de instrucciones y ramas» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cobertura
-> {'id': 'fraccion', 'nombre': 'Fracción', 'alias': ['racional', 'fracciones', 'proporciones'], 'base': ['numero', 'division'], 'ayuda': ['entero'], 'debajo': ['division'], 'problema': '¿Cómo representar una parte sin depender del tamaño del corte?', 'mecanismo': 'El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.', 'prueba': '¿Es un medio siempre mayor que un tercio en cantidad física?', 'contraste': 'Solo si comparas partes de la misma unidad o conoces sus tamaños.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n'}
+> {'id': 'fraccion', 'nombre': 'Fracción', 'alias': ['racional', 'fracciones'], 'base': ['numero', 'division'], 'ayuda': ['entero'], 'debajo': ['division'], 'problema': '¿Cómo representar una parte sin depender del tamaño del corte?', 'mecanismo': 'El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.', 'prueba': '¿Es un medio siempre mayor que un tercio en cantidad física?', 'contraste': 'Solo si comparas partes de la misma unidad o conoces sus tamaños.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n'}
 >
 > Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
 >

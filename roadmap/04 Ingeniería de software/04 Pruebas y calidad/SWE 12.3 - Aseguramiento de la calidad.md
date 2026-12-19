@@ -47,7 +47,7 @@ titulo_original: Software Quality Assurance Process
 
 Relaciona una afirmación de calidad con una inspección y un ensayo. ¿Qué falta para justificar la versión publicada?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-3 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 12.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Relaciona una afirmación de calidad con una inspección y un ensayo. ¿Qué fal
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-12-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Aseguramiento de la calidad](https://es.wikipedia.org/wiki/Special:Search?search=Aseguramiento%20de%20la%20calidad) · Software Quality Assurance Process · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Aseguramiento de la calidad](https://es.wikipedia.org/wiki/Special:Search?search=Aseguramiento%20de%20la%20calidad) · Software Quality Assurance Process · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Prepare for Quality Assurance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,19 +1,23 @@
 ---
-id: "cond"
-titulo: "Probabilidad condicional"
-alias: ["bayes", "probabilidad condicionada"]
-unidad: "cs-msf-probability"
-requiere: ["prob"]
-relaciones: {}
-nucleo: false
-principal: "cs-msf-probability"
+id: cond
+titulo: Probabilidad condicional
+aliases:
+  - bayes
+  - probabilidad condicionada
+area: probabilidad-y-estadistica
+temario:
+  - cs-msf-probability
+requiere:
+  - prob
+mecanismos:
+  - prob
+problema: ¿Qué cambia al saber que ocurrió B?
+mecanismo: "Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B."
 prueba: "En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?"
 contraste: "Un tercio. Los resultados restantes son 2, 4 y 6."
-problema: "¿Qué cambia al saber que ocurrió B?"
-mecanismo: "Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-cond"
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Probabilidad condicional
 

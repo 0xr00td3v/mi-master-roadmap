@@ -46,7 +46,7 @@ titulo_original: Initiation and Scope Definition
 
 Traza los límites de una entrega con tres ejemplos incluidos y uno excluido. ¿Qué regla explica la frontera?
 
-**Si te atascas** · [[Atlas por capas#Conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-1 --niveles 1`.
+**Si te atascas** · [[conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 9.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Define una exclusión explícita para un primer buscador local de PDF.
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-9-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Inicio y definición del alcance](https://es.wikipedia.org/wiki/Special:Search?search=Inicio%20y%20definici%C3%B3n%20del%20alcance) · Initiation and Scope Definition · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Inicio y definición del alcance](https://es.wikipedia.org/wiki/Special:Search?search=Inicio%20y%20definici%C3%B3n%20del%20alcance) · Initiation and Scope Definition · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Determination and Negotiation of Requirements» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,19 +1,15 @@
 ---
-id: "paginacion"
-titulo: "Paginación"
-alias: []
-unidad: "cs-os-memory"
-requiere: ["virtual"]
-relaciones: {}
+id: paginacion
+titulo: Paginación
+area: sistemas-operativos
+temario:
+  - cs-os-memory
+requiere:
+  - virtual
+prueba: Explica Paginación con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Paginaci%C3%B3n"
-prueba: "Explica Paginación con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-paginacion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Paginación
 

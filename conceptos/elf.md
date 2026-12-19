@@ -1,27 +1,26 @@
 ---
-id: "elf"
-titulo: "ELF"
-alias: ["Executable and Linkable Format"]
-unidad: "cs-fpl-translation"
+id: elf
+titulo: ELF
+aliases:
+  - Executable and Linkable Format
+area: compiladores-e-implementacion
+temario:
+  - cs-fpl-translation
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://man7.org/linux/man-pages/man5/elf.5.html"
+prueba: Explica ELF con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://man7.org/linux/man-pages/man5/elf.5.html"
-prueba: "Explica ELF con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-elf"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # ELF
 
-Formato que describe [[Def · Archivo objeto|archivos objeto]], ejecutables, bibliotecas compartidas y volcados de memoria en muchos sistemas Unix.
+Formato que describe [[archivo-objeto|archivos objeto]], ejecutables, bibliotecas compartidas y volcados de memoria en muchos sistemas Unix.
 
-**Ejemplo** · Un .o y un ejecutable pueden empezar por los mismos cuatro [[Def · Byte|bytes]]. ¿Qué indica el campo Type de readelf -h en cada caso?
+**Ejemplo** · Un .o y un ejecutable pueden empezar por los mismos cuatro [[byte|bytes]]. ¿Qué indica el campo Type de readelf -h en cada caso?
 
-**Conecta** · [[Def · Archivo objeto|Archivo objeto]] · [[Def · Símbolo|Símbolo]]
+**Conecta** · [[archivo-objeto|Archivo objeto]] · [[simbolo|Símbolo]]
 
 **Practica** · [[05 · Objetos y ELF]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Formato que describe [[Def · Archivo objeto|archivos objeto]], ejecutables, bib
 
 **Pista histórica** · La ABI de System V documentó ELF para interoperar entre herramientas y arquitecturas.
 
-[Buscar ELF en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=ELF) · [[Seminarios por área]]
+[[Seminarios por área]]

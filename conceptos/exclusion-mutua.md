@@ -1,19 +1,15 @@
 ---
-id: "exclusion-mutua"
-titulo: "Exclusión mutua"
-alias: []
-unidad: "cs-fpl-parallel"
-requiere: ["paralelo"]
-relaciones: {}
+id: exclusion-mutua
+titulo: Exclusión mutua
+area: paradigmas-y-lenguajes
+temario:
+  - cs-fpl-parallel
+requiere:
+  - paralelo
+prueba: Explica Exclusión mutua con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Exclusi%C3%B3n%20mutua"
-prueba: "Explica Exclusión mutua con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-exclusion-mutua"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Exclusión mutua
 

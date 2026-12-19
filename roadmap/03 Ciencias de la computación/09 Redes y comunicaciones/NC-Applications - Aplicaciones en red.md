@@ -77,7 +77,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja método, ruta, estado y cuerpo. ¿Qué parte de una solicitud se conservaría al cambiar el transporte?
 
-**Si te atascas** · [[Atlas por capas#HTTP|HTTP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-applications --niveles 1`.
+**Si te atascas** · [[http|HTTP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-applications --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Applications.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -90,7 +90,7 @@ Dibuja método, ruta, estado y cuerpo. ¿Qué parte de una solicitud se conserva
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-nc-applications --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Aplicaciones en red](https://es.wikipedia.org/wiki/Special:Search?search=Aplicaciones%20en%20red) · Networked Applications · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Aplicaciones en red](https://es.wikipedia.org/wiki/Special:Search?search=Aplicaciones%20en%20red) · Networked Applications · [[tiempo|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Naming and address schemes (e.g., DNS, and Uniform Resource Identifiers)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

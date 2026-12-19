@@ -1,19 +1,22 @@
 ---
-id: "implementacion-c"
-titulo: "Implementación en C"
-alias: []
-unidad: "own-num-02"
-requiere: ["c", "diferenciacion-numerica", "simulacion"]
-relaciones: {}
-nucleo: true
-principal: "https://en.cppreference.com/w/c/types/limits.html"
-prueba: "¿Reducir h mejora siempre el resultado?"
-contraste: "Cuando x+h y x−h redondean a x, el numerador se anula. Compara con la derivada exacta."
-problema: "¿Por qué una fórmula correcta da cero en una máquina?"
+id: implementacion-c
+titulo: Implementación en C
+area: analisis-numerico
+temario:
+  - own-num-02
+requiere:
+  - c
+  - diferenciacion-numerica
+  - simulacion
+lecturas:
+  - "https://en.cppreference.com/w/c/types/limits.html"
+problema: ¿Por qué una fórmula correcta da cero en una máquina?
 mecanismo: "En double, dos números diferentes pueden redondearse al mismo valor. Compara x+h con x antes de dividir. Reproduce la tabla del laboratorio."
-origen: "ia"
-revision: "borrador"
-pagina: "idea-implementacion-c"
+prueba: ¿Reducir h mejora siempre el resultado?
+contraste: "Cuando x+h y x−h redondean a x, el numerador se anula. Compara con la derivada exacta."
+nucleo: true
+estado_redaccion: borrador
+autor_esqueleto: ia
 ---
 # Implementación en C
 

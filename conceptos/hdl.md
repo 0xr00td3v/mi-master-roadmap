@@ -1,19 +1,18 @@
 ---
-id: "hdl"
-titulo: "HDL"
-alias: ["hardware description language"]
-unidad: "cs-ar-logic"
+id: hdl
+titulo: HDL
+aliases:
+  - hardware description language
+area: diseno-digital
+temario:
+  - cs-ar-logic
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://www.nand2tetris.org/project02"
+prueba: Explica HDL con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://www.nand2tetris.org/project02"
-prueba: "Explica HDL con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-hdl"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # HDL
 
@@ -21,7 +20,7 @@ Lenguaje para describir estructuras y comportamiento de circuitos digitales.
 
 **Ejemplo** · Dos puertas independientes pueden operar en paralelo aunque sus conexiones estén escritas en líneas sucesivas. ¿Cuál es el camino más largo de tu circuito?
 
-**Conecta** · [[Def · Sumador completo|Sumador completo]] · [[Def · Acarreo|Acarreo]] · [[Def · Registro|Registro]]
+**Conecta** · [[sumador-completo|Sumador completo]] · [[acarreo|Acarreo]] · [[registro|Registro]]
 
 **Practica** · [[07 · Lógica digital]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Lenguaje para describir estructuras y comportamiento de circuitos digitales.
 
 **Pista histórica** · Shannon relacionó álgebra booleana y circuitos de relés en su artículo de 1938.
 
-[Buscar HDL en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=HDL) · [[Seminarios por área]]
+[[Seminarios por área]]

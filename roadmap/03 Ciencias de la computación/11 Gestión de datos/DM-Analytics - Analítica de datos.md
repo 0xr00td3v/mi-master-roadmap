@@ -82,7 +82,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Reconstruye una media global a partir de sumas y recuentos. ¿Qué error cometes si promedias grupos desiguales?
 
-**Si te atascas** · [[Atlas por capas#Fracción|Fracción]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-analytics --niveles 1`.
+**Si te atascas** · [[fraccion|Fracción]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-analytics --niveles 1`.
 
 **Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Analytics.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -95,12 +95,12 @@ Una tienda vende 1 artículo a 100 y otra 9 a 10. ¿Qué precio medio por artíc
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-dm-analytics --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Analítica de datos](https://es.wikipedia.org/wiki/Special:Search?search=Anal%C3%ADtica%20de%20datos) · Data Analytics · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Analítica de datos](https://es.wikipedia.org/wiki/Special:Search?search=Anal%C3%ADtica%20de%20datos) · Data Analytics · [[indice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Exploratory data techniques (motivation, representation, descriptive statistics, visualizations)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> {'id': 'fraccion', 'nombre': 'Fracción', 'alias': ['racional', 'fracciones', 'proporciones'], 'base': ['numero', 'division'], 'ayuda': ['entero'], 'debajo': ['division'], 'problema': '¿Cómo representar una parte sin depender del tamaño del corte?', 'mecanismo': 'El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.', 'prueba': '¿Es un medio siempre mayor que un tercio en cantidad física?', 'contraste': 'Solo si comparas partes de la misma unidad o conoces sus tamaños.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n'}
+> {'id': 'fraccion', 'nombre': 'Fracción', 'alias': ['racional', 'fracciones'], 'base': ['numero', 'division'], 'ayuda': ['entero'], 'debajo': ['division'], 'problema': '¿Cómo representar una parte sin depender del tamaño del corte?', 'mecanismo': 'El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.', 'prueba': '¿Es un medio siempre mayor que un tercio en cantidad física?', 'contraste': 'Solo si comparas partes de la misma unidad o conoces sus tamaños.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n'}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

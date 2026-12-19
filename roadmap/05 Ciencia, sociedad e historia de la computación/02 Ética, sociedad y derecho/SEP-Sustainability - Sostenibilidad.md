@@ -57,7 +57,7 @@ titulo_original: Sustainability
 
 Separa energía por operación de consumo total. Inventa una reducción por tarea que coincida con mayor demanda total.
 
-**Si te atascas** · [[Atlas por capas#Energía|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-sustainability --niveles 1`.
+**Si te atascas** · [[energia|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-sustainability --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Sustainability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Separa energía por operación de consumo total. Inventa una reducción por tare
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-sustainability --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sostenibilidad](https://es.wikipedia.org/wiki/Special:Search?search=Sostenibilidad) · Sustainability · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sostenibilidad](https://es.wikipedia.org/wiki/Special:Search?search=Sostenibilidad) · Sustainability · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Environmental, social, and cultural impacts of implementation decisions (e.g., sustainability goals, algorithmic bias/outcomes, economic viability, and resource consumption)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

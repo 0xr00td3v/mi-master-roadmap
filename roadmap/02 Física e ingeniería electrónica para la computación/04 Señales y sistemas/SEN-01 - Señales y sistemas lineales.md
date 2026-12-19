@@ -47,7 +47,7 @@ estado: sin-empezar
 
 Ensaya una señal cero y una suma de señales. Explica por qué superar la primera prueba es necesario pero insuficiente para linealidad.
 
-**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sen-01 --niveles 1`.
+**Si te atascas** · [[funcion|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sen-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una señal y sus muestras con escala. Intenta construir otra señal que produzca las mismas lecturas. Declara qué restricción permitiría distinguirlas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEN-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Ensaya una señal cero y una suma de señales. Explica por qué superar la prime
 
 Practica en la terminal con `python3 estudio.py examen --tema own-sen-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Señales y sistemas lineales](https://es.wikipedia.org/wiki/Special:Search?search=Se%C3%B1ales%20y%20sistemas%20lineales) · [[Def · Muestreo|Muestreo]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Señales y sistemas lineales](https://es.wikipedia.org/wiki/Special:Search?search=Se%C3%B1ales%20y%20sistemas%20lineales) · [[muestreo|Muestreo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Continuous and discrete-time signals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

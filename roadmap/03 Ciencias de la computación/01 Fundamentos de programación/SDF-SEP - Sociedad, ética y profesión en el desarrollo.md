@@ -58,7 +58,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Traza el recorrido de un dato de usuario. ¿Qué parte de la funcionalidad se conserva si nunca lo guardas?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sdf-sep --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sdf-sep --niveles 1`.
 
 **Para estudiar un tema concreto** · Nombra valores, operaciones y reglas de evaluación. Simula tres pasos en papel y cambia solo un dato de entrada. Explica la primera divergencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SDF-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -71,7 +71,7 @@ Traza el recorrido de un dato de usuario. ¿Qué parte de la funcionalidad se co
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sociedad, ética y profesión en el desarrollo](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20el%20desarrollo) · Society, Ethics, and the Profession · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sociedad, ética y profesión en el desarrollo](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20el%20desarrollo) · Society, Ethics, and the Profession · [[estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Intellectual property rights of programmers for programs they develop.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

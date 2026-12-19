@@ -77,7 +77,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Descompón una transferencia en datos y señales de control. ¿Qué dato debe mantenerse estable mientras espera el receptor?
 
-**Si te atascas** · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-io --niveles 1`.
+**Si te atascas** · [[circuito|Circuito eléctrico]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-io --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-IO.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -90,12 +90,12 @@ Descompón una transferencia en datos y señales de control. ¿Qué dato debe ma
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-io --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Interfaces y comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Interfaces%20y%20comunicaci%C3%B3n) · Interfacing and Communication · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Interfaces y comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Interfaces%20y%20comunicaci%C3%B3n) · Interfacing and Communication · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «I/O fundamentals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> {'id': 'circuito', 'nombre': 'Circuito eléctrico', 'alias': ['ley de Ohm', 'voltaje'], 'base': ['carga', 'energia'], 'ayuda': ['algebra'], 'debajo': ['carga', 'energia'], 'problema': '¿Qué limita la corriente en una trayectoria cerrada?', 'mecanismo': 'En una resistencia ideal la caída de tensión es proporcional a la corriente. El voltio expresa energía por unidad de carga.', 'prueba': '¿Qué intensidad predice una resistencia de 2 Ω con 4 V?', 'contraste': '2 A en el modelo óhmico. No supone que todos los dispositivos sean lineales.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Circuito%20el%C3%A9ctrico'}
+> {'id': 'circuito', 'nombre': 'Circuito eléctrico', 'alias': ['voltaje'], 'base': ['carga', 'energia'], 'ayuda': ['algebra'], 'debajo': ['carga', 'energia'], 'problema': '¿Qué limita la corriente en una trayectoria cerrada?', 'mecanismo': 'En una resistencia ideal la caída de tensión es proporcional a la corriente. El voltio expresa energía por unidad de carga.', 'prueba': '¿Qué intensidad predice una resistencia de 2 Ω con 4 V?', 'contraste': '2 A en el modelo óhmico. No supone que todos los dispositivos sean lineales.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Circuito%20el%C3%A9ctrico'}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

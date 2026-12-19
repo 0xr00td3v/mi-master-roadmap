@@ -68,7 +68,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Modela dos tareas que compiten por memoria. ¿Qué condición permite atender ambas y qué política decide en escasez?
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-resource --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-resource --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja productor, consumidor y recurso compartido. Sigue una petición completa. Estima demanda y capacidad antes de aumentar solo una de ellas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SF-Resource.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -81,7 +81,7 @@ Una cola recibe 120 tareas por segundo y atiende 100. ¿Cuánto crece en medio m
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sf-resource --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión de recursos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20recursos) · Resource Management · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión de recursos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20recursos) · Resource Management · [[ley-de-amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Different types of resources (e.g., processor share, memory, disk, net bandwidth)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,27 +1,27 @@
 ---
-id: "marco-fisico"
-titulo: "Marco físico"
-alias: ["marco", "page frame"]
-unidad: "cs-os-memory"
+id: marco-fisico
+titulo: Marco físico
+aliases:
+  - marco
+  - page frame
+area: sistemas-operativos
+temario:
+  - cs-os-memory
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+prueba: Explica Marco físico con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
-prueba: "Explica Marco físico con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-marco-fisico"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Marco físico
 
-Bloque de memoria física que puede alojar una [[Def · Página|página]] del tamaño correspondiente.
+Bloque de memoria física que puede alojar una [[def-pagina|página]] del tamaño correspondiente.
 
-**Ejemplo** · Si los marcos tienen 16 [[Def · Byte|bytes]], el marco 5 empieza en 80. ¿Dónde termina?
+**Ejemplo** · Si los marcos tienen 16 [[byte|bytes]], el marco 5 empieza en 80. ¿Dónde termina?
 
-**Conecta** · [[Def · Dirección virtual|Dirección virtual]] · [[Def · Página|Página]] · [[Def · Desplazamiento|Desplazamiento]] · [[Def · Fallo de página|Fallo de página]]
+**Conecta** · [[direccion-virtual|Dirección virtual]] · [[def-pagina|Página]] · [[desplazamiento|Desplazamiento]] · [[fallo-de-pagina|Fallo de página]]
 
 **Practica** · [[09 · Páginas y traducción]] · [[Glosario]]
 
@@ -37,4 +37,4 @@ Bloque de memoria física que puede alojar una [[Def · Página|página]] del ta
 
 **Pista histórica** · El sistema Atlas de Manchester incorporó en 1962 una memoria de un solo nivel con paginación.
 
-[Buscar Marco físico en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Marco%20f%C3%ADsico) · [[Seminarios por área]]
+[[Seminarios por área]]

@@ -48,7 +48,7 @@ titulo_original: Software Architecture Evaluation
 
 Define un escenario de carga y fallo. Compara dos arquitecturas manteniendo idéntica la exigencia de recuperación.
 
-**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-2-4 --niveles 1`.
+**Si te atascas** · [[experimento|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-2-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 2.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Un cambio mejora la latencia y duplica el coste. ¿Cómo justificar aceptarlo?
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-2-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Evaluación de arquitecturas](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20de%20arquitecturas) · Software Architecture Evaluation · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Evaluación de arquitecturas](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20de%20arquitecturas) · Software Architecture Evaluation · [[acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Goodness in Architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

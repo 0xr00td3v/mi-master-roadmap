@@ -67,7 +67,7 @@ titulo_original: Intellectual Property
 
 Separa autoría, permiso de uso y permiso de redistribución. Contrasta con la licencia de un repositorio elegido.
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-ip --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-ip --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-IP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -80,7 +80,7 @@ Separa autoría, permiso de uso y permiso de redistribución. Contrasta con la l
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-ip --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Propiedad intelectual](https://es.wikipedia.org/wiki/Special:Search?search=Propiedad%20intelectual) · Intellectual Property · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Propiedad intelectual](https://es.wikipedia.org/wiki/Special:Search?search=Propiedad%20intelectual) · Intellectual Property · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Intellectual property rights» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

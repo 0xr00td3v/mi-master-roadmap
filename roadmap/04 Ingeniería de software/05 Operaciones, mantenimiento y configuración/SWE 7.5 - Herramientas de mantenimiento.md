@@ -47,7 +47,7 @@ titulo_original: Software Maintenance Tools
 
 Reconstruye una decisión mediante historial y pruebas. ¿Por qué la última persona en editar una línea quizá no tomó la decisión?
 
-**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-5 --niveles 1`.
+**Si te atascas** · [[historica|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-5 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 7.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Sabes que una versión antigua funciona y la actual falla. ¿Qué requiere usar 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-7-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Herramientas de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20mantenimiento) · Software Maintenance Tools · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Herramientas de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20mantenimiento) · Software Maintenance Tools · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Análisis de impacto mediante el grafo de dependencias» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

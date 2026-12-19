@@ -46,7 +46,7 @@ titulo_original: Testing of and Testing Through Emerging Technologies
 
 Distingue respuesta exacta de propiedad esperada en una salida variable. ¿Cómo informarías la dispersión de resultados?
 
-**Si te atascas** · [[Atlas por capas#Aprendizaje automático|Aprendizaje automático]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-7 --niveles 1`.
+**Si te atascas** · [[ml|Aprendizaje automático]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-7 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 5.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,12 +59,12 @@ Distingue respuesta exacta de propiedad esperada en una salida variable. ¿Cómo
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-5-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Pruebas y tecnologías emergentes](https://es.wikipedia.org/wiki/Special:Search?search=Pruebas%20y%20tecnolog%C3%ADas%20emergentes) · Testing of and Testing Through Emerging Technologies · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Pruebas y tecnologías emergentes](https://es.wikipedia.org/wiki/Special:Search?search=Pruebas%20y%20tecnolog%C3%ADas%20emergentes) · Testing of and Testing Through Emerging Technologies · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Testing of Emerging Technologies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cobertura
-> {'id': 'ml', 'nombre': 'Aprendizaje automático', 'alias': ['machine learning', 'inteligencia artificial', 'generalización', 'IA'], 'base': ['funcion', 'datos'], 'ayuda': ['grad', 'prob'], 'debajo': ['grad', 'datos'], 'problema': '¿Cómo ajustar una regla a ejemplos sin confundir recuerdo con generalización?', 'mecanismo': 'Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.', 'prueba': '¿Qué demuestra acierto perfecto en entrenamiento?', 'contraste': 'Que se acertó ese conjunto. Falta comprobar casos independientes representativos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico'}
+> {'id': 'ml', 'nombre': 'Aprendizaje automático', 'alias': ['machine learning', 'inteligencia artificial', 'IA'], 'base': ['funcion', 'datos'], 'ayuda': ['grad', 'prob'], 'debajo': ['grad', 'datos'], 'problema': '¿Cómo ajustar una regla a ejemplos sin confundir recuerdo con generalización?', 'mecanismo': 'Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.', 'prueba': '¿Qué demuestra acierto perfecto en entrenamiento?', 'contraste': 'Que se acertó ese conjunto. Falta comprobar casos independientes representativos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico'}
 >
 > Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
 >

@@ -76,7 +76,7 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 
 Dibuja flechas antes de escribir fórmulas. Modifica el dominio de x² para poder invertir la correspondencia y explica qué se perdió.
 
-**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-06 --niveles 1`.
+**Si te atascas** · [[funcion|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-06 --niveles 1`.
 
 **Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-06.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -89,7 +89,7 @@ Dibuja flechas antes de escribir fórmulas. Modifica el dominio de x² para pode
 
 Practica en la terminal con `python3 estudio.py examen --tema own-mel-06 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Funciones](https://es.wikipedia.org/wiki/Special:Search?search=Funciones) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Funciones](https://es.wikipedia.org/wiki/Special:Search?search=Funciones) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Functions and Function Notation (Precalculus §1.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

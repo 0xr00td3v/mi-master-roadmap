@@ -46,7 +46,7 @@ estado: sin-empezar
 
 Separa el modelo de interruptor del de amplificador. Dibuja qué regiones de una misma curva utiliza cada uno.
 
-**Si te atascas** · [[Atlas por capas#Transistor|Transistor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ele-05 --niveles 1`.
+**Si te atascas** · [[transistor|Transistor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ele-05 --niveles 1`.
 
 **Para estudiar un tema concreto** · Marca referencias de tensión y sentidos de corriente. Justifica el balance en un nodo. Cambia una carga en el esquema y predice qué lectura variará antes de simular. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "ELE-05.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Una etapa ideal de ganancia 10 tiene salida limitada a ±5 V. ¿Puede reproducir
 
 Practica en la terminal con `python3 estudio.py examen --tema own-ele-05 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Dispositivos semiconductores y circuitos analógicos](https://es.wikipedia.org/wiki/Special:Search?search=Dispositivos%20semiconductores%20y%20circuitos%20anal%C3%B3gicos) · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Dispositivos semiconductores y circuitos analógicos](https://es.wikipedia.org/wiki/Special:Search?search=Dispositivos%20semiconductores%20y%20circuitos%20anal%C3%B3gicos) · [[ley-de-ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Diodes» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

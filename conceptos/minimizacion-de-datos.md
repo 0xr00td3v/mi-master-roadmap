@@ -1,19 +1,14 @@
 ---
-id: "minimizacion-de-datos"
-titulo: "Minimización de datos"
-alias: []
-unidad: "cs-sep-privacy"
+id: minimizacion-de-datos
+titulo: Minimización de datos
+area: etica-sociedad-y-derecho
+temario:
+  - cs-sep-privacy
 requiere: []
-relaciones: {}
+prueba: Explica Minimización de datos con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Minimizaci%C3%B3n%20de%20datos"
-prueba: "Explica Minimización de datos con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-minimizacion-de-datos"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Minimización de datos
 

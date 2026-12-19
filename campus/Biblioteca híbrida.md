@@ -17,7 +17,7 @@ Definir busca la ficha o alias local e imprime un enlace de búsqueda, incluso c
 
 Ejemplo en una nota · «El [enlazado dinámico](https://es.wikipedia.org/wiki/Special:Search?search=enlazado%20din%C3%A1mico) puede posponer parte de la resolución». Sustituye la búsqueda por la dirección permanente del artículo si lo vas a citar. Para estudiar una afirmación busca también la referencia original.
 
-Crea una ficha propia cuando tengas un ejemplo, un error recurrente o evidencia personal. Usa [[Entrada de enciclopedia]], el ejemplo completo [[Def · Caché]] y [[07 · Consultar y ampliar la wiki]]. Prueba la vista previa sobre [[Def · Caché|caché]]. Para el siguiente ejercicio de la guía usa un nombre libre, por ejemplo Línea de caché. Los términos generales pueden quedar como enlaces externos.
+Crea una ficha propia cuando tengas un ejemplo, un error recurrente o evidencia personal. Usa [[Entrada de enciclopedia]], el ejemplo completo [[cache|Caché]] y [[07 · Consultar y ampliar la wiki]]. Prueba la vista previa sobre [[cache|caché]]. Para el siguiente ejercicio de la guía usa un nombre libre, por ejemplo Línea de caché. Los términos generales pueden quedar como enlaces externos.
 
 ## Cuatro tipos de fuente
 

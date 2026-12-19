@@ -1,19 +1,26 @@
 ---
-id: "bit"
-titulo: "Bit"
-alias: ["binario", "bits", "información"]
-unidad: "cs-ar-representation"
-requiere: ["numero"]
-relaciones: {}
+id: bit
+titulo: Bit
+aliases:
+  - binario
+  - bits
+  - información
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-representation
+requiere:
+  - numero
+recomienda:
+  - logica
+mecanismos:
+  - puerta
+problema: ¿Cómo codificar una elección entre dos alternativas?
+mecanismo: Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.
+prueba: ¿Cuántas palabras distintas producen tres posiciones binarias libres?
+contraste: Ocho. Cada posición duplica las combinaciones.
 nucleo: false
-principal: "cs-ar-representation"
-prueba: "¿Cuántas palabras distintas producen tres posiciones binarias libres?"
-contraste: "Ocho. Cada posición duplica las combinaciones."
-problema: "¿Cómo codificar una elección entre dos alternativas?"
-mecanismo: "Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-bit"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Bit
 
@@ -21,7 +28,7 @@ Dígito binario que puede valer cero o uno.
 
 **Ejemplo** · Tres bits admiten ocho patrones. Enuméralos. ¿Cuál es el mayor entero sin signo que representan?
 
-**Conecta** · [[Def · Byte|Byte]] · [[Def · Hexadecimal|Hexadecimal]] · [[Def · Endianness|Endianness]]
+**Conecta** · [[byte|Byte]] · [[hexadecimal|Hexadecimal]] · [[endianness|Endianness]]
 
 **Practica** · [[03 · Bytes y representación]] · [[Glosario]]
 
@@ -37,4 +44,4 @@ Dígito binario que puede valer cero o uno.
 
 **Pista histórica** · En On Holy Wars and a Plea for Peace (1980), Danny Cohen popularizó la terminología de los órdenes de bytes.
 
-[Buscar Bit en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bit) · [[Seminarios por área]]
+[[Seminarios por área]]

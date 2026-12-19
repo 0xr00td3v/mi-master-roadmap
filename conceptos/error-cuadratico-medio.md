@@ -1,19 +1,19 @@
 ---
-id: "error-cuadratico-medio"
-titulo: "Error cuadrático medio"
-alias: ["MSE", "error cuadrático"]
-unidad: "cs-ai-ml"
+id: error-cuadratico-medio
+titulo: Error cuadrático medio
+aliases:
+  - MSE
+  - error cuadrático
+area: inteligencia-artificial
+temario:
+  - cs-ai-ml
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
+prueba: Explica Error cuadrático medio con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
-prueba: "Explica Error cuadrático medio con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-error-cuadratico-medio"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Error cuadrático medio
 
@@ -21,7 +21,7 @@ Promedio de los cuadrados de las diferencias entre predicciones y observaciones.
 
 **Ejemplo** · Con residuos de 1 y −3 el promedio de cuadrados es 5. ¿Por qué no se cancelan los errores?
 
-**Conecta** · [[Def · Gradiente|Gradiente]] · [[Def · Regresión lineal|Regresión lineal]] · [[Def · Hiperparámetro|Hiperparámetro]]
+**Conecta** · [[grad|Gradiente]] · [[regresion-lineal|Regresión lineal]] · [[hiperparametro|Hiperparámetro]]
 
 **Practica** · [[15 · Aprendizaje automático]] · [[Glosario]]
 
@@ -37,4 +37,4 @@ Promedio de los cuadrados de las diferencias entre predicciones y observaciones.
 
 **Pista histórica** · Legendre publicó el método de mínimos cuadrados en 1805. Distingue el criterio de ajuste de los algoritmos para minimizarlo.
 
-[Buscar Error cuadrático medio en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Error%20cuadr%C3%A1tico%20medio) · [[Seminarios por área]]
+[[Seminarios por área]]

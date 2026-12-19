@@ -55,7 +55,7 @@ estado: sin-empezar
 
 Distingue la pregunta del artículo, el método y la conclusión. Identifica qué dato necesitarías para cuestionar el salto entre ambos.
 
-**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-lec-01 --niveles 1`.
+**Si te atascas** · [[historica|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-lec-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Aísla una afirmación y su evidencia. Redáctala sin copiar, registra la ubicación y vuelve al original. Señala una salvedad que tu versión haya perdido. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "LEC-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -68,7 +68,7 @@ Un resumen promete una mejora de 40 %. ¿Qué buscarías en el texto completo?
 
 Practica en la terminal con `python3 estudio.py examen --tema own-lec-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Leer artículos y documentación técnica](https://es.wikipedia.org/wiki/Special:Search?search=Leer%20art%C3%ADculos%20y%20documentaci%C3%B3n%20t%C3%A9cnica) · [[Def · Trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Leer artículos y documentación técnica](https://es.wikipedia.org/wiki/Special:Search?search=Leer%20art%C3%ADculos%20y%20documentaci%C3%B3n%20t%C3%A9cnica) · [[trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Multiple-pass reading» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -41,7 +41,7 @@ titulo_original: Requirements Management Activities
 
 Dibuja un cambio de requisito y sigue sus dependencias hasta una prueba y un documento afectados.
 
-**Si te atascas** · [[Atlas por capas#Relación|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-6 --niveles 1`.
+**Si te atascas** · [[relacion|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-6 --niveles 1`.
 
 **Para estudiar un tema concreto** · Transforma una frase ambigua en dos interpretaciones. Identifica quién decide y escribe una prueba de aceptación que produzca resultados distintos para cada una. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 1.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -54,7 +54,7 @@ Cambia el máximo de minutos diarios de una aplicación. ¿Qué debe enlazar tu 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-1-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20requisitos) · Requirements Management Activities · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20requisitos) · Requirements Management Activities · [[criterio-de-aceptacion|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Requirements Scrubbing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

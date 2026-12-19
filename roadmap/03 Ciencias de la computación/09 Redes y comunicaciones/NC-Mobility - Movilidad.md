@@ -61,7 +61,7 @@ titulo_original: Mobility
 
 Mueve un dispositivo entre dos redes. Separa identidad, ubicación y continuidad de una conexión.
 
-**Si te atascas** · [[Atlas por capas#Red de computadores|Red de computadores]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-mobility --niveles 1`.
+**Si te atascas** · [[red|Red de computadores]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-mobility --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Mobility.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -74,7 +74,7 @@ Mueve un dispositivo entre dos redes. Separa identidad, ubicación y continuidad
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-nc-mobility --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Movilidad](https://es.wikipedia.org/wiki/Special:Search?search=Movilidad) · Mobility · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Movilidad](https://es.wikipedia.org/wiki/Special:Search?search=Movilidad) · Mobility · [[tiempo|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Principles of cellular communication (e.g., 4G, 5G)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

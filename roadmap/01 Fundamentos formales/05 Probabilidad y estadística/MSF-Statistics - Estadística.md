@@ -76,7 +76,7 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 
 Construye dos muestras con media idéntica y dispersión diferente. Explica qué información destruye el promedio y qué decisión podría cambiar.
 
-**Si te atascas** · [[Atlas por capas#Varianza|Varianza]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-statistics --niveles 1`.
+**Si te atascas** · [[varianza|Varianza]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-statistics --niveles 1`.
 
 **Para estudiar un tema concreto** · Indica la población o el espacio de resultados. Construye una tabla pequeña y cambia el mecanismo de selección. ¿Qué frecuencia o estimación deja de ser comparable? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MSF-Statistics.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -89,7 +89,7 @@ Mide la latencia típica en 1, 2, 2, 3 y 92 ms. ¿Por qué informar dos medidas?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-msf-statistics --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Estadística](https://es.wikipedia.org/wiki/Special:Search?search=Estad%C3%ADstica) · Statistics · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Estadística](https://es.wikipedia.org/wiki/Special:Search?search=Estad%C3%ADstica) · Statistics · [[cond|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic definitions and concepts: populations, samples, measures of central tendency, variance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

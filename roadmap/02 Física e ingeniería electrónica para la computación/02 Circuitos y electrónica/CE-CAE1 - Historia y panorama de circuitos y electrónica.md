@@ -67,7 +67,7 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 
 Compara una válvula y un transistor como interruptores. Busca una fuente de época para distinguir fecha de invención y uso extendido.
 
-**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad ce-cae1 --niveles 1`.
+**Si te atascas** · [[historica|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad ce-cae1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Marca referencias de tensión y sentidos de corriente. Justifica el balance en un nodo. Cambia una carga en el esquema y predice qué lectura variará antes de simular. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CE-CAE1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -80,7 +80,7 @@ Compara una válvula y un transistor como interruptores. Busca una fuente de ép
 
 Practica en la terminal con `python3 estudio.py examen --tema ce-cae1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Historia y panorama de circuitos y electrónica](https://es.wikipedia.org/wiki/Special:Search?search=Historia%20y%20panorama%20de%20circuitos%20y%20electr%C3%B3nica) · History and Overview · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Historia y panorama de circuitos y electrónica](https://es.wikipedia.org/wiki/Special:Search?search=Historia%20y%20panorama%20de%20circuitos%20y%20electr%C3%B3nica) · History and Overview · [[ley-de-ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «De los componentes discretos al circuito integrado» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

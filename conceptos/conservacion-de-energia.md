@@ -1,19 +1,14 @@
 ---
-id: "conservacion-de-energia"
-titulo: "Conservación de energía"
-alias: []
-unidad: "cs-git-simulation"
+id: conservacion-de-energia
+titulo: Conservación de energía
+area: graficos-y-tecnicas-interactivas
+temario:
+  - cs-git-simulation
 requiere: []
-relaciones: {}
+prueba: Explica Conservación de energía con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Conservaci%C3%B3n%20de%20energ%C3%ADa"
-prueba: "Explica Conservación de energía con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-conservacion-de-energia"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Conservación de energía
 

@@ -1,19 +1,18 @@
 ---
-id: "alias"
-titulo: "Alias"
-alias: ["aliasing"]
-unidad: "cs-sdf-fundamentals"
+id: alias
+titulo: Alias
+aliases:
+  - aliasing
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
+prueba: Explica Alias con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
-prueba: "Explica Alias con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-alias"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Alias
 
@@ -21,7 +20,7 @@ Dos expresiones son alias cuando permiten acceder al mismo objeto.
 
 **Ejemplo** · Tras copiar q = p, cambiar el objeto mediante q afecta lo que se lee mediante p. ¿Por qué hacer p = NULL no actualiza q?
 
-**Conecta** · [[Def · Arena|Arena]] · [[Def · Alineación|Alineación]] · [[Def · Búfer|Búfer]]
+**Conecta** · [[arena|Arena]] · [[alineacion|Alineación]] · [[bufer|Búfer]]
 
 **Practica** · [[04 · Punteros y reserva]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Dos expresiones son alias cuando permiten acceder al mismo objeto.
 
 **Pista histórica** · El manual de C de Kernighan y Ritchie de 1978 ya estudiaba la implementación de asignadores.
 
-[Buscar Alias en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Alias) · [[Seminarios por área]]
+[[Seminarios por área]]

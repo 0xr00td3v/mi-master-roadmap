@@ -1,19 +1,20 @@
 ---
-id: "objeto"
-titulo: "Objeto"
-alias: ["ontología", "objeto de estudio"]
-unidad: "cs-msf-discrete"
+id: objeto
+titulo: Objeto
+aliases:
+  - ontología
+  - objeto de estudio
+area: matematicas-discretas
+temario:
+  - cs-msf-discrete
 requiere: []
-relaciones: {}
+problema: ¿Qué dos cosas estamos tratando como la misma?
+mecanismo: Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad.
+prueba: ¿Dos copias de una foto son una o dos?
+contraste: Pueden ser dos archivos con el mismo contenido. Explicita el criterio.
 nucleo: true
-principal: "nota-f1-objeto-e-identidad"
-prueba: "¿Dos copias de una foto son una o dos?"
-contraste: "Pueden ser dos archivos con el mismo contenido. Explicita el criterio."
-problema: "¿Qué dos cosas estamos tratando como la misma?"
-mecanismo: "Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-objeto"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Objeto
 
@@ -29,7 +30,7 @@ Cambia el nombre de un archivo conservando su contenido. Después cambia el cont
 
 ## Transferencia
 
-Ensaya el mismo argumento con la edición y los ejemplares de un libro en [[F1 · Objeto e identidad]]. Construye después un [[Def · Conjunto|conjunto]] por cada criterio. Para investigar el problema filosófico consulta [Stanford Encyclopedia of Philosophy, Identity](https://plato.stanford.edu/entries/identity/).
+Ensaya el mismo argumento con la edición y los ejemplares de un libro en [[F1 · Objeto e identidad]]. Construye después un [[conjunto|conjunto]] por cada criterio. Para investigar el problema filosófico consulta [Stanford Encyclopedia of Philosophy, Identity](https://plato.stanford.edu/entries/identity/).
 
 ## En papel
 

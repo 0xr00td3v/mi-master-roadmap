@@ -45,7 +45,7 @@ titulo_original: Graph and Tree
 
 Une cuatro puntos sin ciclos. Elimina una arista y explica qué propiedad conecta la unicidad de caminos con la pérdida de conectividad.
 
-**Si te atascas** · [[Atlas por capas#Árbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-4 --niveles 1`.
+**Si te atascas** · [[arbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Un árbol con ocho vértices recibe una arista nueva entre vértices no adyacent
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Grafos y árboles](https://es.wikipedia.org/wiki/Special:Search?search=Grafos%20y%20%C3%A1rboles) · Graph and Tree · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Grafos y árboles](https://es.wikipedia.org/wiki/Special:Search?search=Grafos%20y%20%C3%A1rboles) · Graph and Tree · [[conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Graph» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

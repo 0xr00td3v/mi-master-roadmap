@@ -49,7 +49,7 @@ titulo_original: Software Design Quality Analysis and Evaluation
 
 Elige una cualidad difícil de medir y dos indicadores. Construye un contraejemplo donde mejoren sin mejorar la cualidad.
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-6 --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-6 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 3.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -62,7 +62,7 @@ Elige una cualidad difícil de medir y dos indicadores. Construye un contraejemp
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-3-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis y evaluación de la calidad del diseño](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20y%20evaluaci%C3%B3n%20de%20la%20calidad%20del%20dise%C3%B1o) · Software Design Quality Analysis and Evaluation · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis y evaluación de la calidad del diseño](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20y%20evaluaci%C3%B3n%20de%20la%20calidad%20del%20dise%C3%B1o) · Software Design Quality Analysis and Evaluation · [[acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Design Reviews and Audits» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -25,7 +25,7 @@
 
 ## Un ejemplo de navegación
 
-Quieres entender por qué falla una reserva. Abre [[04 · Punteros y reserva]], consulta [[Def · Arena|arena]] y dibuja el cursor. Si la duda es sobre direcciones, abre [[Del puntero a la memoria física]]. Si quieres profundizar otro día, deja [[Ruta - Asignación de memoria]] apuntada en tu diario.
+Quieres entender por qué falla una reserva. Abre [[04 · Punteros y reserva]], consulta [[arena|arena]] y dibuja el cursor. Si la duda es sobre direcciones, abre [[Del puntero a la memoria física]]. Si quieres profundizar otro día, deja [[Ruta - Asignación de memoria]] apuntada en tu diario.
 
 ## Dónde conservar lo que produces
 

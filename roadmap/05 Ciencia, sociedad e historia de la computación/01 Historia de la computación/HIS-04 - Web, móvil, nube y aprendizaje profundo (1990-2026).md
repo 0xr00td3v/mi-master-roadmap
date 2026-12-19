@@ -56,7 +56,7 @@ estado: sin-empezar
 
 Distingue fecha de publicación de un modelo y disponibilidad de cómputo para entrenarlo. ¿Qué evidencia mediría adopción?
 
-**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-04 --niveles 1`.
+**Si te atascas** · [[historica|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-04 --niveles 1`.
 
 **Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HIS-04.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -69,7 +69,7 @@ Distingue fecha de publicación de un modelo y disponibilidad de cómputo para e
 
 Practica en la terminal con `python3 estudio.py examen --tema own-his-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Web, móvil, nube y aprendizaje profundo (1990-2026)](https://es.wikipedia.org/wiki/Special:Search?search=Web%2C%20m%C3%B3vil%2C%20nube%20y%20aprendizaje%20profundo%20%281990-2026%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Web, móvil, nube y aprendizaje profundo (1990-2026)](https://es.wikipedia.org/wiki/Special:Search?search=Web%2C%20m%C3%B3vil%2C%20nube%20y%20aprendizaje%20profundo%20%281990-2026%29) · [[historica|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The World Wide Web» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

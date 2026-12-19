@@ -64,7 +64,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Sigue una fila desde la captura al borrado. Identifica qué copias siguen permitiendo reconstruirla.
 
-**Si te atascas** · [[Atlas por capas#Objeto|Objeto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-data --niveles 1`.
+**Si te atascas** · [[objeto|Objeto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-data --niveles 1`.
 
 **Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Data.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -77,12 +77,12 @@ Si corriges un dato de origen, ¿qué informes debes revisar?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-dm-data --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Papel de los datos y ciclo de vida](https://es.wikipedia.org/wiki/Special:Search?search=Papel%20de%20los%20datos%20y%20ciclo%20de%20vida) · The Role of Data and the Data Life Cycle · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Papel de los datos y ciclo de vida](https://es.wikipedia.org/wiki/Special:Search?search=Papel%20de%20los%20datos%20y%20ciclo%20de%20vida) · The Role of Data and the Data Life Cycle · [[indice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The Data Life Cycle: Creation-Processing-Review/Reporting-Retention/Retrieval-Destruction (See also: SEP-Context, SEP-Ethical-Analysis, SEP-Professional-Ethics» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> {'id': 'objeto', 'nombre': 'Objeto', 'alias': ['identidad', 'ontología', 'objeto de estudio'], 'base': [], 'ayuda': [], 'debajo': [], 'problema': '¿Qué dos cosas estamos tratando como la misma?', 'mecanismo': 'Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad.', 'prueba': '¿Dos copias de una foto son una o dos?', 'contraste': 'Pueden ser dos archivos con el mismo contenido. Explicita el criterio.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Objeto'}
+> {'id': 'objeto', 'nombre': 'Objeto', 'alias': ['ontología', 'objeto de estudio'], 'base': [], 'ayuda': [], 'debajo': [], 'problema': '¿Qué dos cosas estamos tratando como la misma?', 'mecanismo': 'Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad.', 'prueba': '¿Dos copias de una foto son una o dos?', 'contraste': 'Pueden ser dos archivos con el mismo contenido. Explicita el criterio.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Objeto'}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

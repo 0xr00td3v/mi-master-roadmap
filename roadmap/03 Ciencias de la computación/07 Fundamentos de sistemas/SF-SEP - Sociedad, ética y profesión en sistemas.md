@@ -63,7 +63,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Pregunta quién paga el coste de una interrupción. Compara el promedio global con la disponibilidad de una región pequeña.
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-sep --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-sep --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja productor, consumidor y recurso compartido. Sigue una petición completa. Estima demanda y capacidad antes de aumentar solo una de ellas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SF-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -76,7 +76,7 @@ Pregunta quién paga el coste de una interrupción. Compara el promedio global c
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sf-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sociedad, ética y profesión en sistemas](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20sistemas) · Society, Ethics, and the Profession · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sociedad, ética y profesión en sistemas](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20sistemas) · Society, Ethics, and the Profession · [[ley-de-amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Intellectual property rights of computer systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

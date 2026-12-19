@@ -62,7 +62,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Traduce una política de retención en responsabilidades y fechas. Identifica quién puede autorizar una excepción.
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-governance --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-governance --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe un activo ficticio y quién puede actuar sobre él. Dibuja la frontera de confianza y comprueba en papel qué permiso mínimo satisface la tarea y cuál sobra. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEC-Governance.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -75,7 +75,7 @@ Traduce una política de retención en responsabilidades y fechas. Identifica qu
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sec-governance --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gobernanza de la seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Gobernanza%20de%20la%20seguridad) · Security Governance · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gobernanza de la seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Gobernanza%20de%20la%20seguridad) · Security Governance · [[priv|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Protecting critical assets from threats» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

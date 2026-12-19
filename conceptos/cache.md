@@ -1,19 +1,24 @@
 ---
-id: "cache"
-titulo: "Caché"
-alias: ["cache memory", "localidad espacial"]
-unidad: "cs-ar-memory"
-requiere: ["memoria"]
-relaciones: {}
+id: cache
+titulo: Caché
+aliases:
+  - cache memory
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-memory
+requiere:
+  - memoria
+recomienda:
+  - prob
+mecanismos:
+  - memoria
+problema: ¿Cómo reducir esperas por accesos repetidos?
+mecanismo: Retén copias por bloques y comprueba si el solicitado está presente. Identifica en qué nivel haces la medida.
+prueba: ¿Repetir una lectura garantiza un acierto?
+contraste: El bloque puede haber sido expulsado o invalidado.
 nucleo: false
-principal: "cs-ar-memory"
-prueba: "¿Repetir una lectura garantiza un acierto?"
-contraste: "El bloque puede haber sido expulsado o invalidado."
-problema: "¿Cómo reducir esperas por accesos repetidos?"
-mecanismo: "Retén copias por bloques y comprueba si el solicitado está presente. Identifica en qué nivel haces la medida."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-cache"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Caché
 
@@ -40,4 +45,4 @@ Una línea de 64 bytes admite 16 enteros de cuatro bytes si el primero empieza a
 
 CSAPP, tercera edición, §§6.2–6.4 · [[csapp3]] · [Wikipedia](https://es.wikipedia.org/wiki/Cach%C3%A9_%28inform%C3%A1tica%29)
 
-[[Def · Byte|Byte]] · [[Def · Página|Página]] · [[Def · Dirección virtual|Dirección virtual]] · [[Def · Localidad espacial|Localidad espacial]] · [[Glosario]]
+[[byte|Byte]] · [[def-pagina|Página]] · [[direccion-virtual|Dirección virtual]] · [[cache|Localidad espacial]] · [[Glosario]]

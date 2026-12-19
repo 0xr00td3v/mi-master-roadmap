@@ -79,7 +79,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Traduce una expresión a operaciones con solo dos registros. Anota cuándo necesitas preservar un resultado parcial.
 
-**Si te atascas** · [[Atlas por capas#Procesador|Procesador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-code --niveles 1`.
+**Si te atascas** · [[cpu|Procesador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-code --niveles 1`.
 
 **Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Code.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -92,7 +92,7 @@ Genera instrucciones de pila para (2+3)×4.
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-code --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Generación de código](https://es.wikipedia.org/wiki/Special:Search?search=Generaci%C3%B3n%20de%20c%C3%B3digo) · Code Generation · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Generación de código](https://es.wikipedia.org/wiki/Special:Search?search=Generaci%C3%B3n%20de%20c%C3%B3digo) · Code Generation · [[arbol-sintactico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Instruction sets» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

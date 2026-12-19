@@ -1,19 +1,14 @@
 ---
-id: "restriccion-de-diseno"
-titulo: "Restricción de diseño"
-alias: []
-unidad: "cs-sdf-practices"
+id: restriccion-de-diseno
+titulo: Restricción de diseño
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+prueba: Explica Restricción de diseño con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Restricci%C3%B3n%20de%20dise%C3%B1o"
-prueba: "Explica Restricción de diseño con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-restriccion-de-diseno"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Restricción de diseño
 

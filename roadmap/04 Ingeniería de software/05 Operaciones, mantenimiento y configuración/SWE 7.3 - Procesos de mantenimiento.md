@@ -44,7 +44,7 @@ titulo_original: Software Maintenance Processes
 
 Separa reproducir el síntoma, explicar su origen y verificar la corrección. ¿Qué evidencia exige cada fase?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-3 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 7.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -57,7 +57,7 @@ Ordena reproducción, clasificación, corrección y verificación de un defecto 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-7-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Procesos de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Procesos%20de%20mantenimiento) · Software Maintenance Processes · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Procesos de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Procesos%20de%20mantenimiento) · Software Maintenance Processes · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Maintenance Processes» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

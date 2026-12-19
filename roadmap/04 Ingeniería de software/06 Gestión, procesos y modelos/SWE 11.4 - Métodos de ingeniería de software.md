@@ -47,7 +47,7 @@ titulo_original: Software Engineering Methods
 
 Compara dos métodos de diseño aplicados al mismo cambio. Fija el criterio de comparación antes de ver resultados.
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-11-4 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-11-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 11.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Compara dos métodos de diseño aplicados al mismo cambio. Fija el criterio de c
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-11-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Métodos de ingeniería de software](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20de%20ingenier%C3%ADa%20de%20software) · Software Engineering Methods · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Métodos de ingeniería de software](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20de%20ingenier%C3%ADa%20de%20software) · Software Engineering Methods · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Heuristic Methods» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

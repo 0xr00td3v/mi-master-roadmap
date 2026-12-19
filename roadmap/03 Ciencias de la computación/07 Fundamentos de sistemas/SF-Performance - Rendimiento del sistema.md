@@ -77,7 +77,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa servicio y espera en una cola. ¿Por qué una operación más rápida podría coincidir con mayor latencia total?
 
-**Si te atascas** · [[Atlas por capas#Latencia|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-performance --niveles 1`.
+**Si te atascas** · [[tiempo|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-performance --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja productor, consumidor y recurso compartido. Sigue una petición completa. Estima demanda y capacidad antes de aumentar solo una de ellas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SF-Performance.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -90,7 +90,7 @@ Dos etapas en serie tardan 2 y 5 ms. ¿Qué tasa alcanza una tubería ideal tras
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sf-performance --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Rendimiento del sistema](https://es.wikipedia.org/wiki/Special:Search?search=Rendimiento%20del%20sistema) · System Performance · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Rendimiento del sistema](https://es.wikipedia.org/wiki/Special:Search?search=Rendimiento%20del%20sistema) · System Performance · [[ley-de-amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Latencies in computer systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,27 +1,27 @@
 ---
-id: "hexadecimal"
-titulo: "Hexadecimal"
-alias: ["hex", "hexadecimales"]
-unidad: "cs-ar-representation"
+id: hexadecimal
+titulo: Hexadecimal
+aliases:
+  - hex
+  - hexadecimales
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-representation
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+prueba: Explica Hexadecimal con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
-prueba: "Explica Hexadecimal con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-hexadecimal"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Hexadecimal
 
-Sistema de numeración de base 16. Cada dígito representa cuatro [[Def · Bit|bits]].
+Sistema de numeración de base 16. Cada dígito representa cuatro [[bit|bits]].
 
 **Ejemplo** · 0x2A vale 2 × 16 + 10 = 42. ¿Cómo se escribe 255?
 
-**Conecta** · [[Def · Bit|Bit]] · [[Def · Byte|Byte]] · [[Def · Endianness|Endianness]]
+**Conecta** · [[bit|Bit]] · [[byte|Byte]] · [[endianness|Endianness]]
 
 **Practica** · [[03 · Bytes y representación]] · [[Glosario]]
 
@@ -37,4 +37,4 @@ Sistema de numeración de base 16. Cada dígito representa cuatro [[Def · Bit|b
 
 **Pista histórica** · En On Holy Wars and a Plea for Peace (1980), Danny Cohen popularizó la terminología de los órdenes de bytes.
 
-[Buscar Hexadecimal en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hexadecimal) · [[Seminarios por área]]
+[[Seminarios por área]]

@@ -86,7 +86,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Reconstruye el orden de foco de un formulario en papel. ¿Qué información se pierde sin color o sin ratón?
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-accessibility --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-accessibility --niveles 1`.
 
 **Para estudiar un tema concreto** · Define una tarea observable. Dibuja dos secuencias de interacción y prueba una sin color o sin ratón. Separa tu predicción de los datos que faltaría recoger con personas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HCI-Accessibility.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -99,7 +99,7 @@ Reconstruye el orden de foco de un formulario en papel. ¿Qué información se p
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-hci-accessibility --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Accesibilidad y diseño inclusivo](https://es.wikipedia.org/wiki/Special:Search?search=Accesibilidad%20y%20dise%C3%B1o%20inclusivo) · Accessibility and Inclusive Design · [[Def · Accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Accesibilidad y diseño inclusivo](https://es.wikipedia.org/wiki/Special:Search?search=Accesibilidad%20y%20dise%C3%B1o%20inclusivo) · Accessibility and Inclusive Design · [[accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Background» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -111,7 +111,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Diferencia persona, credencial y permiso. ¿Cuál puede caducar sin cambiar las otras dos entidades?
 
-**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-foundations --niveles 1`.
+**Si te atascas** · [[priv|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-foundations --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe un activo ficticio y quién puede actuar sobre él. Dibuja la frontera de confianza y comprueba en papel qué permiso mínimo satisface la tarea y cuál sobra. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEC-Foundations.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -124,7 +124,7 @@ Una copia de seguridad recupera datos tras un corte. ¿Qué propiedad protege pr
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sec-foundations --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Seguridad fundamental](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20fundamental) · Foundational Security · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Seguridad fundamental](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20fundamental) · Foundational Security · [[priv|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Developing a security mindset incorporating crosscutting concepts: confidentiality, integrity, availability, risk assessment, systems thinking, adversarial thinking, human-centered» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

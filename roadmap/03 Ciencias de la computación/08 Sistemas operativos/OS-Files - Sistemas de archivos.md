@@ -73,7 +73,7 @@ titulo_original: File Systems API and Implementation
 
 Dibuja el nombre, el objeto abierto y los bloques. ¿Qué cambia si se renombra un archivo abierto en Unix?
 
-**Si te atascas** · [[Atlas por capas#Archivo|Archivo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-files --niveles 1`.
+**Si te atascas** · [[archivo|Archivo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-files --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Files.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -86,7 +86,7 @@ En Unix se borra el último nombre de un archivo abierto. ¿Qué ocurre con el d
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-os-files --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sistemas de archivos](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20de%20archivos) · File Systems API and Implementation · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sistemas de archivos](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20de%20archivos) · File Systems API and Implementation · [[paginacion|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Concept of a file including data, metadata, operations, and access-mode» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

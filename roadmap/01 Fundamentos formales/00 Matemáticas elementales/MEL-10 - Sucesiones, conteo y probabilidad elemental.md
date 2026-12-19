@@ -61,7 +61,7 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 
 Enumera dos lanzamientos distinguiendo el orden. Agrupa por número de caras y explica por qué tres resultados posibles no implican tres pesos iguales.
 
-**Si te atascas** · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-10 --niveles 1`.
+**Si te atascas** · [[prob|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-10 --niveles 1`.
 
 **Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-10.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -74,7 +74,7 @@ Enumera dos lanzamientos distinguiendo el orden. Agrupa por número de caras y e
 
 Practica en la terminal con `python3 estudio.py examen --tema own-mel-10 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sucesiones, conteo y probabilidad elemental](https://es.wikipedia.org/wiki/Special:Search?search=Sucesiones%2C%20conteo%20y%20probabilidad%20elemental) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sucesiones, conteo y probabilidad elemental](https://es.wikipedia.org/wiki/Special:Search?search=Sucesiones%2C%20conteo%20y%20probabilidad%20elemental) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Sequences and Their Notations (Precalculus §11.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

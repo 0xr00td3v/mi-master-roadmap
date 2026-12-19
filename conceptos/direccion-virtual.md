@@ -1,27 +1,27 @@
 ---
-id: "direccion-virtual"
-titulo: "Dirección virtual"
-alias: ["virtual address"]
-unidad: "cs-os-memory"
-requiere: ["virtual"]
-relaciones: {}
+id: direccion-virtual
+titulo: Dirección virtual
+aliases:
+  - virtual address
+area: sistemas-operativos
+temario:
+  - cs-os-memory
+requiere:
+  - virtual
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+prueba: Explica Dirección virtual con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
-prueba: "Explica Dirección virtual con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-direccion-virtual"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Dirección virtual
 
-Número que identifica una ubicación en el espacio de direcciones de un [[Def · Proceso|proceso]] antes de traducirla.
+Número que identifica una ubicación en el espacio de direcciones de un [[proceso|proceso]] antes de traducirla.
 
 **Ejemplo** · Dos procesos pueden usar la dirección 35 y acceder a marcos distintos. ¿Qué información falta para identificar la ubicación física?
 
-**Conecta** · [[Def · Página|Página]] · [[Def · Marco físico|Marco físico]] · [[Def · Desplazamiento|Desplazamiento]] · [[Def · Fallo de página|Fallo de página]]
+**Conecta** · [[def-pagina|Página]] · [[marco-fisico|Marco físico]] · [[desplazamiento|Desplazamiento]] · [[fallo-de-pagina|Fallo de página]]
 
 **Practica** · [[09 · Páginas y traducción]] · [[Glosario]]
 
@@ -37,4 +37,4 @@ Número que identifica una ubicación en el espacio de direcciones de un [[Def �
 
 **Pista histórica** · El sistema Atlas de Manchester incorporó en 1962 una memoria de un solo nivel con paginación.
 
-[Buscar Dirección virtual en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Direcci%C3%B3n%20virtual) · [[Seminarios por área]]
+[[Seminarios por área]]

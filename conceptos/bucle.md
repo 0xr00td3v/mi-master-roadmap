@@ -1,19 +1,18 @@
 ---
-id: "bucle"
-titulo: "Bucle"
-alias: ["loop"]
-unidad: "cs-sdf-fundamentals"
+id: bucle
+titulo: Bucle
+aliases:
+  - loop
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://missing.csail.mit.edu/2020/course-shell/"
+prueba: Explica Bucle con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://missing.csail.mit.edu/2020/course-shell/"
-prueba: "Explica Bucle con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-bucle"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Bucle
 
@@ -21,7 +20,7 @@ Estructura que repite un bloque bajo una condición o recorre una colección.
 
 **Ejemplo** · En un for de C se comprueba la condición antes del cuerpo. ¿Cuántas veces se comprueba si el cuerpo se ejecuta cuatro veces y termina normalmente?
 
-**Conecta** · [[Def · Compilador|Compilador]] · [[Def · Enlazador|Enlazador]] · [[Def · Intérprete de órdenes|Intérprete de órdenes]]
+**Conecta** · [[compilador|Compilador]] · [[enlazador|Enlazador]] · [[interprete-de-ordenes|Intérprete de órdenes]]
 
 **Practica** · [[01 · Terminal y primer programa]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Estructura que repite un bloque bajo una condición o recorre una colección.
 
 **Pista histórica** · Ritchie y Thompson describieron en 1974 el papel de la shell de UNIX en The UNIX Time-Sharing System.
 
-[Buscar Bucle en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bucle) · [[Seminarios por área]]
+[[Seminarios por área]]

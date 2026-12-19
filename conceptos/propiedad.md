@@ -1,19 +1,18 @@
 ---
-id: "propiedad"
-titulo: "Propiedad"
-alias: []
-unidad: "cs-msf-discrete"
-requiere: ["objeto"]
-relaciones: {}
+id: propiedad
+titulo: Propiedad
+area: matematicas-discretas
+temario:
+  - cs-msf-discrete
+requiere:
+  - objeto
+problema: ¿Qué dato distingue dos ejemplares?
+mecanismo: Una propiedad asigna a cada objeto un valor o una condición. Dos libros distintos pueden compartir título.
+prueba: ¿Basta el color para identificar un coche?
+contraste: Dos coches rojos comparten color sin ser el mismo.
 nucleo: true
-principal: "nota-f1-objeto-e-identidad"
-prueba: "¿Basta el color para identificar un coche?"
-contraste: "Dos coches rojos comparten color sin ser el mismo."
-problema: "¿Qué dato distingue dos ejemplares?"
-mecanismo: "Una propiedad asigna a cada objeto un valor o una condición. Dos libros distintos pueden compartir título."
-origen: "ia"
-revision: "borrador"
-pagina: "idea-propiedad"
+estado_redaccion: borrador
+autor_esqueleto: ia
 ---
 # Propiedad
 

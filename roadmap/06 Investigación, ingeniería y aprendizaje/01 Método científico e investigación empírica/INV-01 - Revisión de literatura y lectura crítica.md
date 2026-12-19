@@ -47,7 +47,7 @@ estado: sin-empezar
 
 Sigue una afirmación a través de dos citas hasta su origen. ¿Qué supuesto desapareció en la última paráfrasis?
 
-**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-inv-01 --niveles 1`.
+**Si te atascas** · [[historica|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-inv-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Plantea dos hipótesis que expliquen el mismo dato. Diseña una observación en que difieran, fija el criterio antes de mirar y declara una explicación alternativa. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "INV-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Sigue una afirmación a través de dos citas hasta su origen. ¿Qué supuesto de
 
 Practica en la terminal con `python3 estudio.py examen --tema own-inv-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Revisión de literatura y lectura crítica](https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20de%20literatura%20y%20lectura%20cr%C3%ADtica) · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Revisión de literatura y lectura crítica](https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20de%20literatura%20y%20lectura%20cr%C3%ADtica) · [[experimento|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Finding and following references» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

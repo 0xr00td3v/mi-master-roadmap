@@ -45,7 +45,7 @@ titulo_original: Software Engineering Process Fundamentals
 
 Separa entradas, actividades y resultados de un proceso. ¿Qué parte es una decisión local y qué parte una obligación externa?
 
-**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-10-1 --niveles 1`.
+**Si te atascas** · [[modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-10-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 10.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Separa entradas, actividades y resultados de un proceso. ¿Qué parte es una dec
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-10-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de procesos](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20procesos) · Software Engineering Process Fundamentals · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de procesos](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20procesos) · Software Engineering Process Fundamentals · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Introduction» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

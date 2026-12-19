@@ -1,27 +1,26 @@
 ---
-id: "desplazamiento"
-titulo: "Desplazamiento"
-alias: ["offset"]
-unidad: "cs-ar-assembly"
+id: desplazamiento
+titulo: Desplazamiento
+aliases:
+  - offset
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-assembly
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+prueba: Explica Desplazamiento con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
-prueba: "Explica Desplazamiento con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-desplazamiento"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Desplazamiento
 
 Distancia en unidades de dirección desde el comienzo de una región.
 
-**Ejemplo** · Con bloques de 16 [[Def · Byte|bytes]], 35 = 2 × 16 + 3. ¿Por qué se conserva el 3 al traducir?
+**Ejemplo** · Con bloques de 16 [[byte|bytes]], 35 = 2 × 16 + 3. ¿Por qué se conserva el 3 al traducir?
 
-**Conecta** · [[Def · Dirección virtual|Dirección virtual]] · [[Def · Página|Página]] · [[Def · Marco físico|Marco físico]] · [[Def · Fallo de página|Fallo de página]]
+**Conecta** · [[direccion-virtual|Dirección virtual]] · [[def-pagina|Página]] · [[marco-fisico|Marco físico]] · [[fallo-de-pagina|Fallo de página]]
 
 **Practica** · [[09 · Páginas y traducción]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Distancia en unidades de dirección desde el comienzo de una región.
 
 **Pista histórica** · El sistema Atlas de Manchester incorporó en 1962 una memoria de un solo nivel con paginación.
 
-[Buscar Desplazamiento en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Desplazamiento) · [[Seminarios por área]]
+[[Seminarios por área]]

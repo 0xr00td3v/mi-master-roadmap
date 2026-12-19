@@ -22,7 +22,7 @@ titulo: Master Roadmap
 
 Para explorar cualquier materia abre [[Atlas por capas]] o el [explorador interactivo](campus/Capas.html). Si una idea te frena, guarda el punto de retorno con [[Registro de un bloqueo]].
 
-**[[Glosario|Consultar una palabra]]** · Prueba con [[Def · Compilador|compilador]], [[Def · Puntero|puntero]] o [[Def · Gradiente|gradiente]].
+**[[Glosario|Consultar una palabra]]** · Prueba con [[compilador|compilador]], [[puntero|puntero]] o [[grad|gradiente]].
 
 ## Elegir otro camino
 - [[Itinerario]] · todos los retos y las 34 rutas en una sola página.

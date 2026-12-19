@@ -45,7 +45,7 @@ titulo_original: Software Security Fundamentals
 
 Dibuja activos, usuarios y acciones necesarias. Distingue una garantía del sistema de una suposición sobre su entorno.
 
-**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-1 --niveles 1`.
+**Si te atascas** · [[priv|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Dibuja activos, usuarios y acciones necesarias. Distingue una garantía del sist
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-13-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de seguridad del software](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20seguridad%20del%20software) · Software Security Fundamentals · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de seguridad del software](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20seguridad%20del%20software) · Software Security Fundamentals · [[validacion-de-entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Security» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

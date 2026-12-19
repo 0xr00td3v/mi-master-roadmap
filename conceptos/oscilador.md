@@ -1,27 +1,26 @@
 ---
-id: "oscilador"
-titulo: "Oscilador"
-alias: ["oscilador armónico"]
-unidad: "cs-git-simulation"
+id: oscilador
+titulo: Oscilador
+aliases:
+  - oscilador armónico
+area: graficos-y-tecnicas-interactivas
+temario:
+  - cs-git-simulation
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://openstax.org/details/books/university-physics-volume-1"
+prueba: Explica Oscilador con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://openstax.org/details/books/university-physics-volume-1"
-prueba: "Explica Oscilador con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-oscilador"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Oscilador
 
-Sistema que evoluciona alrededor de una posición de equilibrio. En el caso armónico ideal la fuerza es proporcional y opuesta al [[Def · Desplazamiento|desplazamiento]].
+Sistema que evoluciona alrededor de una posición de equilibrio. En el caso armónico ideal la fuerza es proporcional y opuesta al [[desplazamiento|desplazamiento]].
 
 **Ejemplo** · Un resorte ideal comprimido se acelera hacia el equilibrio. ¿Dónde alcanza la rapidez máxima?
 
-**Conecta** · [[Def · Método de Euler|Método de Euler]] · [[Def · Energía|Energía]]
+**Conecta** · [[metodo-de-euler|Método de Euler]] · [[energia|Energía]]
 
 **Practica** · [[14 · Física y simulación]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Sistema que evoluciona alrededor de una posición de equilibrio. En el caso arm�
 
 **Pista histórica** · Euler publicó Institutionum calculi integralis a partir de 1768. Contrasta las aproximaciones manuales con un integrador moderno.
 
-[Buscar Oscilador en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Oscilador) · [[Seminarios por área]]
+[[Seminarios por área]]

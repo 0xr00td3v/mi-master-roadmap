@@ -45,7 +45,7 @@ titulo_original: Root Cause Analysis
 
 Propón dos causas de un mismo síntoma. Diseña una observación que separe sus predicciones antes de intervenir.
 
-**Si te atascas** · [[Atlas por capas#Hipótesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-9 --niveles 1`.
+**Si te atascas** · [[hipotesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-9 --niveles 1`.
 
 **Para estudiar un tema concreto** · Plantea dos hipótesis que expliquen el mismo dato. Diseña una observación en que difieran, fija el criterio antes de mirar y declara una explicación alternativa. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.9.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Un fallo desaparece al reiniciar. ¿Demuestra eso su causa?
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-18-9 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis de causa raíz](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20causa%20ra%C3%ADz) · Root Cause Analysis · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis de causa raíz](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20causa%20ra%C3%ADz) · Root Cause Analysis · [[experimento|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Root Cause Analysis Techniques» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

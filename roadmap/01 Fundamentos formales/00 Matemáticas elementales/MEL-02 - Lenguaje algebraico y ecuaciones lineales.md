@@ -79,7 +79,7 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 Dibuja una balanza para 2x+3=11. Justifica cada transformación y explica por qué multiplicar ambos lados por cero pierde información.
 
-**Si te atascas** · [[Atlas por capas#Ecuación|Ecuación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-02 --niveles 1`.
+**Si te atascas** · [[algebra|Ecuación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -92,7 +92,7 @@ Un servidor cobra 5 más 2 por hora. ¿Cuántas horas cuesta 19?
 
 Practica en la terminal con `python3 estudio.py examen --tema own-mel-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Lenguaje algebraico y ecuaciones lineales](https://es.wikipedia.org/wiki/Special:Search?search=Lenguaje%20algebraico%20y%20ecuaciones%20lineales) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Lenguaje algebraico y ecuaciones lineales](https://es.wikipedia.org/wiki/Special:Search?search=Lenguaje%20algebraico%20y%20ecuaciones%20lineales) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Use the Language of Algebra (Prealgebra §2.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

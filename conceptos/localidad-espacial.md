@@ -1,19 +1,15 @@
 ---
-id: "localidad-espacial"
-titulo: "Localidad espacial"
-alias: []
-unidad: "cs-ar-memory"
-requiere: ["cache"]
-relaciones: {}
+id: localidad-espacial
+titulo: Localidad espacial
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-memory
+requiere:
+  - cache
+prueba: Explica Localidad espacial con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Localidad%20espacial"
-prueba: "Explica Localidad espacial con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-localidad-espacial"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Localidad espacial
 

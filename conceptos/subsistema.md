@@ -1,19 +1,18 @@
 ---
-id: "subsistema"
-titulo: "Subsistema"
-alias: ["subsystem"]
-unidad: "cs-sdf-practices"
+id: subsistema
+titulo: Subsistema
+aliases:
+  - subsystem
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://docs.kernel.org/process/submitting-patches.html"
+prueba: Explica Subsistema con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://docs.kernel.org/process/submitting-patches.html"
-prueba: "Explica Subsistema con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-subsistema"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Subsistema
 
@@ -21,7 +20,7 @@ Parte de un sistema organizada alrededor de una responsabilidad y unas interface
 
 **Ejemplo** · En Linux, el planificador decide qué tarea ejecutar. ¿Dónde consultarías quién revisa su código?
 
-**Conecta** · [[Def · Parche|Parche]] · [[Def · Commit|Commit]]
+**Conecta** · [[parche|Parche]] · [[commit|Commit]]
 
 **Practica** · [[12 · Primera contribución a Linux]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Parte de un sistema organizada alrededor de una responsabilidad y unas interface
 
 **Pista histórica** · En 2005 comenzó el desarrollo de Git para atender las necesidades del proyecto Linux.
 
-[Buscar Subsistema en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Subsistema) · [[Seminarios por área]]
+[[Seminarios por área]]

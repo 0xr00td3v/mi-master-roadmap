@@ -53,7 +53,7 @@ titulo_original: Economies of Computing
 
 Dibuja quién entrega tiempo, dinero o datos al usar una plataforma. ¿Qué precio no aparece en la factura?
 
-**Si te atascas** · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-economies --niveles 1`.
+**Si te atascas** · [[coste|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-economies --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Economies.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -66,7 +66,7 @@ Dibuja quién entrega tiempo, dinero o datos al usar una plataforma. ¿Qué prec
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-economies --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Economías de la computación](https://es.wikipedia.org/wiki/Special:Search?search=Econom%C3%ADas%20de%20la%20computaci%C3%B3n) · Economies of Computing · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Economías de la computación](https://es.wikipedia.org/wiki/Special:Search?search=Econom%C3%ADas%20de%20la%20computaci%C3%B3n) · Economies of Computing · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Economic models: regulated and unregulated, monopolies, network effects, and open market; knowledge and attention economies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

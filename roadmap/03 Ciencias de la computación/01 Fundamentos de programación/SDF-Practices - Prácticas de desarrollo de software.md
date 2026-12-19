@@ -66,7 +66,7 @@ titulo_original: Software Development Practices
 
 Separa comportamiento prometido, ejemplo de entrada y resultado observable antes de elegir herramientas para probarlo.
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sdf-practices --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sdf-practices --niveles 1`.
 
 **Para estudiar un tema concreto** · Nombra valores, operaciones y reglas de evaluación. Simula tres pasos en papel y cambia solo un dato de entrada. Explica la primera divergencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SDF-Practices.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -79,7 +79,7 @@ Una prueba pasa en tu equipo pero falla en CI. ¿Qué compararías primero?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sdf-practices --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Prácticas de desarrollo de software](https://es.wikipedia.org/wiki/Special:Search?search=Pr%C3%A1cticas%20de%20desarrollo%20de%20software) · Software Development Practices · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Prácticas de desarrollo de software](https://es.wikipedia.org/wiki/Special:Search?search=Pr%C3%A1cticas%20de%20desarrollo%20de%20software) · Software Development Practices · [[estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic testing, including test case design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

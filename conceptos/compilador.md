@@ -1,19 +1,26 @@
 ---
-id: "compilador"
-titulo: "Compilador"
-alias: ["compiladores", "compilación"]
-unidad: "cs-fpl-translation"
-requiere: ["algoritmo"]
-relaciones: {}
-nucleo: false
-principal: "cs-fpl-translation"
-prueba: "¿Qué debe agruparse antes en 2+3×4?"
-contraste: "El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14."
-problema: "¿Cómo pasar de expresiones a operaciones ejecutables?"
+id: compilador
+titulo: Compilador
+aliases:
+  - compiladores
+  - compilación
+area: compiladores-e-implementacion
+temario:
+  - cs-fpl-translation
+requiere:
+  - algoritmo
+recomienda:
+  - arbol
+mecanismos:
+  - cpu
+  - arbol
+problema: ¿Cómo pasar de expresiones a operaciones ejecutables?
 mecanismo: "Un compilador analiza la estructura, comprueba reglas y genera otra representación. Un destino posible es código de máquina."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-compilador"
+prueba: ¿Qué debe agruparse antes en 2+3×4?
+contraste: El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Compilador
 
@@ -21,7 +28,7 @@ Traduce código de un lenguaje a otro conservando el comportamiento definido del
 
 **Ejemplo** · Con GCC, `cc -S cuenta.c` produce ensamblador. Compara dos niveles de optimización. ¿Cambia también el resultado observable?
 
-**Conecta** · [[Def · Enlazador|Enlazador]] · [[Def · Intérprete de órdenes|Intérprete de órdenes]] · [[Def · Bucle|Bucle]]
+**Conecta** · [[enlazador|Enlazador]] · [[interprete-de-ordenes|Intérprete de órdenes]] · [[bucle|Bucle]]
 
 **Practica** · [[01 · Terminal y primer programa]] · [[Glosario]]
 
@@ -37,4 +44,4 @@ Traduce código de un lenguaje a otro conservando el comportamiento definido del
 
 **Pista histórica** · Ritchie y Thompson describieron en 1974 el papel de la shell de UNIX en The UNIX Time-Sharing System.
 
-[Buscar Compilador en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Compilador) · [[Seminarios por área]]
+[[Seminarios por área]]

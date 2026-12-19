@@ -45,7 +45,7 @@ titulo_original: Identifying and Characterizing Intangible Assets
 
 Propón dos señales del valor del conocimiento compartido. ¿Cómo evitarías contar dos veces el mismo beneficio?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-7 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-7 --niveles 1`.
 
 **Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Propón dos señales del valor del conocimiento compartido. ¿Cómo evitarías c
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-15-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Activos intangibles](https://es.wikipedia.org/wiki/Special:Search?search=Activos%20intangibles) · Identifying and Characterizing Intangible Assets · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Activos intangibles](https://es.wikipedia.org/wiki/Special:Search?search=Activos%20intangibles) · Identifying and Characterizing Intangible Assets · [[coste|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Identify Processes and Define Business Goals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

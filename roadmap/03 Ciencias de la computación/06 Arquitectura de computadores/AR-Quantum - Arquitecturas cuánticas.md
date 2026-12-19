@@ -79,7 +79,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Distingue amplitud, probabilidad y resultado de una medida. Cambia una fase relativa y predice qué base la detecta.
 
-**Si te atascas** · [[Atlas por capas#Vector|Vector]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-quantum --niveles 1`.
+**Si te atascas** · [[vector|Vector]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-quantum --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Quantum.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -92,7 +92,7 @@ Un qubit se prepara con amplitudes reales 3/5 y 4/5. ¿Qué probabilidades se ob
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-quantum --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Arquitecturas cuánticas](https://es.wikipedia.org/wiki/Special:Search?search=Arquitecturas%20cu%C3%A1nticas) · Quantum Architectures · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Arquitecturas cuánticas](https://es.wikipedia.org/wiki/Special:Search?search=Arquitecturas%20cu%C3%A1nticas) · Quantum Architectures · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Principles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

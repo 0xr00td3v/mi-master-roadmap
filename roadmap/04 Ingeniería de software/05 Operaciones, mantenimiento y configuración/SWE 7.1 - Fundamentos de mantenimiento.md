@@ -49,7 +49,7 @@ titulo_original: Software Maintenance Fundamentals
 
 Clasifica una modificación según corrija, adapte o prevenga un problema. Inventa un cambio que admita dos categorías.
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-1 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 7.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -62,7 +62,7 @@ Actualizar el lector porque cambió el formato externo, ¿qué tipo de mantenimi
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-7-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20mantenimiento) · Software Maintenance Fundamentals · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20mantenimiento) · Software Maintenance Fundamentals · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Definitions and Terminology» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

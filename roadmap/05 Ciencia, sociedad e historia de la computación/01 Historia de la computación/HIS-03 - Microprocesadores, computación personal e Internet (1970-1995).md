@@ -58,7 +58,7 @@ estado: sin-empezar
 
 Separa el efecto de integrar componentes del de estandarizar protocolos. Busca dos cronologías que no coincidan.
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-03 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-03 --niveles 1`.
 
 **Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HIS-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -71,7 +71,7 @@ Separa el efecto de integrar componentes del de estandarizar protocolos. Busca d
 
 Practica en la terminal con `python3 estudio.py examen --tema own-his-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Microprocesadores, computación personal e Internet (1970-1995)](https://es.wikipedia.org/wiki/Special:Search?search=Microprocesadores%2C%20computaci%C3%B3n%20personal%20e%20Internet%20%281970-1995%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Microprocesadores, computación personal e Internet (1970-1995)](https://es.wikipedia.org/wiki/Special:Search?search=Microprocesadores%2C%20computaci%C3%B3n%20personal%20e%20Internet%20%281970-1995%29) · [[historica|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The microprocessor» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

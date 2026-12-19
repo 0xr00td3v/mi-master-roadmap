@@ -47,7 +47,7 @@ estado: sin-empezar
 
 Traza dos registros que intercambian datos en un flanco. Distingue el circuito simultáneo de dos asignaciones consecutivas.
 
-**Si te atascas** · [[Atlas por capas#Registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-dig-03 --niveles 1`.
+**Si te atascas** · [[registro|Registro]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-dig-03 --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe entradas, estado y salidas. Completa la tabla para un circuito pequeño y dibuja una traza temporal. ¿Qué cambia si dos señales llegan en instantes distintos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DIG-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ En Verilog secuencial, ¿qué hace un flanco con a <= b y b <= a si a=1 y b=0?
 
 Practica en la terminal con `python3 estudio.py examen --tema own-dig-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Lenguajes de descripción de hardware y FPGA](https://es.wikipedia.org/wiki/Special:Search?search=Lenguajes%20de%20descripci%C3%B3n%20de%20hardware%20y%20FPGA) · [[Def · Álgebra de Boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Lenguajes de descripción de hardware y FPGA](https://es.wikipedia.org/wiki/Special:Search?search=Lenguajes%20de%20descripci%C3%B3n%20de%20hardware%20y%20FPGA) · [[algebra-de-boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Hardware description languages (Verilog, VHDL)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

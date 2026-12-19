@@ -46,7 +46,7 @@ titulo_original: Software Testing in the Development Processes and the Applicati
 
 Compara el daño de un fallo en una agenda y un instrumento médico. ¿Qué exigencia de evidencia debería cambiar?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-6 --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-6 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 5.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Compara el daño de un fallo en una agenda y un instrumento médico. ¿Qué exig
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-5-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Pruebas en procesos y dominios](https://es.wikipedia.org/wiki/Special:Search?search=Pruebas%20en%20procesos%20y%20dominios) · Software Testing in the Development Processes and the Application Domains · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Pruebas en procesos y dominios](https://es.wikipedia.org/wiki/Special:Search?search=Pruebas%20en%20procesos%20y%20dominios) · Software Testing in the Development Processes and the Application Domains · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Testing Inside Software Development Processes 6.1.1. Testing in Traditional Processes 6.1.2. Testing in Line with Shift-Left Movement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

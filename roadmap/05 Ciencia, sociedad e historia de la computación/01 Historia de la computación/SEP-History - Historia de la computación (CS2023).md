@@ -70,7 +70,7 @@ titulo_original: Computing History
 
 Elige una invención y distingue idea, demostración, producción y adopción. Localiza qué fecha respalda cada fuente.
 
-**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-history --niveles 1`.
+**Si te atascas** · [[historica|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-history --niveles 1`.
 
 **Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-History.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -83,7 +83,7 @@ Elige una invención y distingue idea, demostración, producción y adopción. L
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-history --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Historia de la computación (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=Historia%20de%20la%20computaci%C3%B3n%20%28CS2023%29) · Computing History · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Historia de la computación (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=Historia%20de%20la%20computaci%C3%B3n%20%28CS2023%29) · Computing History · [[historica|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «The history of computing: hardware, software, and human/organizational.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

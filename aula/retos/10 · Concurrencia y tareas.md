@@ -8,9 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Leer, incrementar y guardar son pasos separados. Dos trabajadores pueden leer el mismo valor. En C una [[Def · Carrera de datos|carrera]] sobre un entero ordinario tiene [[Def · Comportamiento indefinido|comportamiento indefinido]].
+Leer, incrementar y guardar son pasos separados. Dos trabajadores pueden leer el mismo valor. En C una [[carrera-de-datos|carrera]] sobre un entero ordinario tiene [[comportamiento-indefinido|comportamiento indefinido]].
 
-Cada [[Def · Hilo|hilo]] debe usar el mismo [[Def · Mutex|mutex]] al consultar o modificar el estado compartido. Compara el acceso al contador con el acceso al [[Def · Búfer|búfer]].
+Cada [[hilo|hilo]] debe usar el mismo [[mutex|mutex]] al consultar o modificar el estado compartido. Compara el acceso al contador con el acceso al [[bufer|búfer]].
 
 **Lectura focal** · [OSTEP 28 · locks](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf). Busca el mecanismo que explica tu predicción.
 

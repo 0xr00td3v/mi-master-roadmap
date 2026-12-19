@@ -72,7 +72,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja qué propiedades hereda una clase y cuáles son excepciones. ¿Qué inferencia errónea genera tratar lo típico como universal?
 
-**Si te atascas** · [[Atlas por capas#Relación|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-krr --niveles 1`.
+**Si te atascas** · [[relacion|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-krr --niveles 1`.
 
 **Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-KRR.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -85,7 +85,7 @@ Dibuja qué propiedades hereda una clase y cuáles son excepciones. ¿Qué infer
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ai-krr --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Representación del conocimiento y razonamiento](https://es.wikipedia.org/wiki/Special:Search?search=Representaci%C3%B3n%20del%20conocimiento%20y%20razonamiento) · Fundamental Knowledge Representation and Reasoning · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Representación del conocimiento y razonamiento](https://es.wikipedia.org/wiki/Special:Search?search=Representaci%C3%B3n%20del%20conocimiento%20y%20razonamiento) · Fundamental Knowledge Representation and Reasoning · [[generalizacion|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Types of representations» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

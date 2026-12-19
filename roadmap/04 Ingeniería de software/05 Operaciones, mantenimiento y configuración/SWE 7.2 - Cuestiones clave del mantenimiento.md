@@ -46,7 +46,7 @@ titulo_original: Key Issues in Software Maintenance
 
 Traza un formato antiguo hasta dos consumidores. ¿Qué contrato implícito limita una modificación aparentemente local?
 
-**Si te atascas** · [[Atlas por capas#Relación|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-2 --niveles 1`.
+**Si te atascas** · [[relacion|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-7-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 7.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Traza un formato antiguo hasta dos consumidores. ¿Qué contrato implícito limi
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-7-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Cuestiones clave del mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Cuestiones%20clave%20del%20mantenimiento) · Key Issues in Software Maintenance · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Cuestiones clave del mantenimiento](https://es.wikipedia.org/wiki/Special:Search?search=Cuestiones%20clave%20del%20mantenimiento) · Key Issues in Software Maintenance · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Technical Issues 2.1.1. Limited Understanding 2.1.2. Testing 2.1.3. Impact Analysis 2.1.4. Maintainability» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

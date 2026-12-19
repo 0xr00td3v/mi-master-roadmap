@@ -1,19 +1,25 @@
 ---
-id: "recuerdo"
-titulo: "Recuperación activa"
-alias: ["aprendizaje", "memoria humana"]
-unidad: "own-apr-01"
-requiere: ["evidencia"]
-relaciones: {}
-nucleo: false
-principal: "own-apr-01"
-prueba: "¿Reconocer una solución demuestra que puedes producirla?"
-contraste: "Se requiere otra prueba sin verla."
-problema: "¿Cómo distinguir familiaridad de recuerdo independiente?"
+id: recuerdo
+titulo: Recuperación activa
+aliases:
+  - aprendizaje
+  - memoria humana
+area: aprender-a-aprender
+temario:
+  - own-apr-01
+requiere:
+  - evidencia
+recomienda:
+  - experimento
+mecanismos:
+  - experimento
+problema: ¿Cómo distinguir familiaridad de recuerdo independiente?
 mecanismo: "Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-recuerdo"
+prueba: ¿Reconocer una solución demuestra que puedes producirla?
+contraste: Se requiere otra prueba sin verla.
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Recuperación activa
 

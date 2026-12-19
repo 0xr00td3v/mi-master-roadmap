@@ -40,7 +40,7 @@ titulo_original: Nonprofit Decision-Making
 
 Define impacto social y presupuesto por separado. Construye dos repartos que favorezcan grupos diferentes.
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-4 --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -53,7 +53,7 @@ Dos iniciativas cuestan lo mismo y atienden a grupos diferentes. ¿Cómo decidir
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-15-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Decisiones sin ánimo de lucro](https://es.wikipedia.org/wiki/Special:Search?search=Decisiones%20sin%20%C3%A1nimo%20de%20lucro) · Nonprofit Decision-Making · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Decisiones sin ánimo de lucro](https://es.wikipedia.org/wiki/Special:Search?search=Decisiones%20sin%20%C3%A1nimo%20de%20lucro) · Nonprofit Decision-Making · [[coste|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Benefit-Cost Analysis» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

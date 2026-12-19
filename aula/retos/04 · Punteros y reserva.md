@@ -8,14 +8,14 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Una reserva tiene duración limitada. Al liberar el bloque quedan inválidos sus [[Def · Alias|alias]]. Un [[Def · Arena|asignador de arena]] entrega segmentos de un [[Def · Búfer|búfer]] y recupera el conjunto al reiniciarlo.
+Una reserva tiene duración limitada. Al liberar el bloque quedan inválidos sus [[alias|alias]]. Un [[arena|asignador de arena]] entrega segmentos de un [[bufer|búfer]] y recupera el conjunto al reiniciarlo.
 
-Una arena puede dejar huecos para cumplir las exigencias de [[Def · Alineación|alineación]]. Dibuja dos reservas con distinto tamaño y alineación.
+Una arena puede dejar huecos para cumplir las exigencias de [[alineacion|alineación]]. Dibuja dos reservas con distinto tamaño y alineación.
 
 **Lectura focal** · [OSTEP 14 · errores comunes](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf). Busca el mecanismo que explica tu predicción.
 
 ## Laboratorio
-Dibuja una arena de 32 [[Def · Byte|bytes]]. Implementa reservas de bytes con cursor y rechazo cuando pedido supera capacidad menos cursor. Mantén cursor dentro del búfer.
+Dibuja una arena de 32 [[byte|bytes]]. Implementa reservas de bytes con cursor y rechazo cuando pedido supera capacidad menos cursor. Mantén cursor dentro del búfer.
 
 ## Prueba sin ayuda
 Prueba 12, 20 y 1 bytes. ¿Dónde queda el cursor tras fallar?

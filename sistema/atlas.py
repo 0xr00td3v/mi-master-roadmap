@@ -26,26 +26,27 @@ def read(path):
 
 
 def concept(path):
-    head, body = path.read_text(encoding="utf8").removeprefix("---\n").split("\n---\n", 1)
-    fields = {}
-    for line in head.splitlines():
-        name, raw = line.split(": ", 1)
-        if name in fields:
-            raise ValueError(f"{path}: campo duplicado {name}")
-        fields[name] = json.loads(raw)
+    """Lee una ficha de conceptos/ y la traduce al registro interno del programa."""
+    from sistema import ficha
+    fields, body = ficha.parse(path.read_text(encoding="utf8"), str(path))
     key = path.stem
-    if (fields.get("id") != key or not re.fullmatch("[a-z][a-z0-9-]*", key)
-            or not all(isinstance(fields.get(f), str) and fields[f].strip()
-                       for f in ("titulo","unidad","principal","prueba","pagina"))
-            or not isinstance(fields.get("requiere"), list)
-            or fields.get("revision") not in ("heredado","borrador","revisado")
-            or fields.get("origen") not in ("archivo","ia","propio","importado")
-            or fields["origen"] == "ia" and fields["revision"] == "heredado"
-            or not body.startswith("# "+fields["titulo"]+"\n")
-            or not body.partition("\n")[2].strip()
-            or re.search(r"^## (Mi recorrido|Mis preguntas|Mi trabajo|Mis notas de lectura|Mis registros)\b", body, re.M)):
-        raise ValueError(f"Ficha incompleta o privada · {key}")
-    return fields, body.partition("\n")[2].strip()
+    errors = ficha.validate(fields, body, key)
+    if errors:
+        raise ValueError(f"Ficha incompleta o privada · {key} · " + "; ".join(errors))
+    temario = fields.get("temario", [])
+    card = dict(id=key, titulo=fields["titulo"], alias=fields.get("aliases", []), area=fields["area"],
+                unidad=temario[0] if temario else fields["area"], temario=temario,
+                requiere=fields.get("requiere", []),
+                relaciones={k: fields[k] for k in ("contrasta_con", "parte_de", "se_aplica_en") if fields.get(k)},
+                recomienda=fields.get("recomienda", []), mecanismos=fields.get("mecanismos", []),
+                lecturas=fields.get("lecturas", []), nucleo=bool(fields.get("nucleo")),
+                principal=temario[0] if temario else fields["area"],
+                prueba=fields["prueba"], contraste=fields.get("contraste") or "",
+                problema=fields.get("problema") or "", mecanismo=fields.get("mecanismo") or "",
+                origen=fields["autor_esqueleto"],
+                revision={"sin-revisar": "heredado"}.get(fields["estado_redaccion"], fields["estado_redaccion"]),
+                pagina="idea-"+key)
+    return card, body.partition("\n")[2].strip()
 
 
 def order(cards, goals):
@@ -86,37 +87,27 @@ def program(cards, stages):
 
 def integrate(paths, pages, names, ideas):
     cards = {}
-    page_ids = set()
     for path in paths:
         if path.parts[0] != "conceptos":
             continue
         c, body = concept(ROOT/path)
         k, page = c["id"], c["pagina"]
-        if page in page_ids or pages.get(c["unidad"], {}).get("kind") != "unidad":
-            raise ValueError(f"Unidad o página inválida · {k}")
-        page_ids.add(page)
+        if pages.get(c["area"], {}).get("kind") not in ("area", "unidad"):
+            raise ValueError(f"Área inexistente · {k} · {c['area']}")
+        for unit in c["temario"]:
+            if pages.get(unit, {}).get("kind") != "unidad":
+                raise ValueError(f"Unidad inexistente en temario · {k} · {unit}")
         if page not in pages:
-            if page != "idea-"+k:
-                raise ValueError("Identificador de página incorrecto · "+k)
-            pages[page] = dict(kind="idea", idea=k, stem=c["titulo"])
-        if pages[page]["kind"] not in ("idea","definicion"):
-            raise ValueError("Página reservada · "+page)
+            raise ValueError("Ficha sin idea · " + k)
         pages[page].update(text=body, title=c["titulo"], aliases=c["alias"],
                            path=path.as_posix(), ficha=k)
         names[path.as_posix()] = page
-        if page == "idea-"+k:
-            from sistema.capas import wiki
-            row = ideas.setdefault(k, dict(id=k, ayuda=[], debajo=[]))
-            row.update(nombre=c["titulo"], base=c["requiere"], alias=c["alias"],
-                       wiki=wiki(c["titulo"]), **{f:c[f] for f in ("problema","mecanismo","prueba","contraste")})
+        names[path.stem] = page
+        names["Def · " + c["titulo"]] = page
         cards[k] = c
     for key, c in cards.items():
-        source = c["principal"]
-        if source not in pages and not re.fullmatch(r"https://[^\s]+", source):
-            raise ValueError("Fuente inválida · "+key)
         for group, targets in c["relaciones"].items():
-            if (group not in ("contrasta_con","parte_de","se_aplica_en","ver_tambien")
-                    or not isinstance(targets, list) or any(t not in cards or t == key for t in targets)):
+            if any(t not in cards or t == key for t in targets):
                 raise ValueError("Relación inválida · "+key)
     stages = program(cards, read(ROOT/"rutas/principal.yml"))
     for page, p in pages.items():
@@ -248,17 +239,17 @@ def execute(args, data):
                 data["pages"].get(args.unidad,{}).get("kind") != "unidad" or
                 not re.fullmatch(r"https://[^\s]+",args.fuente)):
             raise ValueError("Revisa título único, unidad y fuente HTTPS")
-        draft = dict(id=k,titulo=args.titulo,alias=[],unidad=args.unidad,requiere=[],relaciones={},
-                     nucleo=False,principal=args.fuente,prueba="Explica la idea con un caso nuevo.",
-                     contraste="",problema="",mecanismo="",origen="propio",revision="borrador",pagina="idea-"+k)
+        from sistema import ficha
+        page = data["pages"][args.unidad]
+        area = page.get("parent") if page.get("kind") == "unidad" else args.unidad
+        draft = dict(id=k, titulo=args.titulo, area=area, temario=[args.unidad], requiere=[],
+                     lecturas=[args.fuente], prueba="Explica la idea con un caso nuevo y un caso límite.",
+                     estado_redaccion="borrador", autor_esqueleto="propio")
         folder = home()/"bandeja"
         folder.mkdir(exist_ok=True)
         path = folder/(k+".md")
         with path.open("x",encoding="utf8") as out:
-            print("---",file=out)
-            for field,value in draft.items():
-                print(field+": "+json.dumps(value,ensure_ascii=False),file=out)
-            print("---\n# "+args.titulo+"\n",file=out)
+            out.write(ficha.dump(draft, "# "+args.titulo+"\n\nDos a cuatro frases propias. Lo largo va en las lecturas.\n"))
         return print(path)
     if args.cmd == "programa":
         for stage in data["etapas"]:

@@ -48,7 +48,7 @@ titulo_original: Software Architecture Process
 
 Separa una hipótesis de diseño de una decisión irreversible. ¿Qué prototipo barato permitiría revisar la primera?
 
-**Si te atascas** · [[Atlas por capas#Hipótesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-2-3 --niveles 1`.
+**Si te atascas** · [[hipotesis|Hipótesis]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-2-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 2.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Antes de dividir un servicio, ¿qué incertidumbre resolverías con un prototipo
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-2-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Proceso de arquitectura](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20arquitectura) · Software Architecture Process · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Proceso de arquitectura](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20arquitectura) · Software Architecture Process · [[acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Architecture in Context 3.1.1. Relation of Architecture to Design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

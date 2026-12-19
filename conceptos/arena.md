@@ -1,27 +1,26 @@
 ---
-id: "arena"
-titulo: "Arena"
-alias: ["asignador de arena"]
-unidad: "cs-sdf-fundamentals"
+id: arena
+titulo: Arena
+aliases:
+  - asignador de arena
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
+prueba: Explica Arena con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf"
-prueba: "Explica Arena con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-arena"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Arena
 
 Bloque del que se entregan regiones sucesivas que se recuperan juntas.
 
-**Ejemplo** · Dos pedidos de 3 y 5 [[Def · Byte|bytes]] dejan el cursor en 8 si no hay relleno. ¿Qué referencias hay que abandonar antes de reiniciar?
+**Ejemplo** · Dos pedidos de 3 y 5 [[byte|bytes]] dejan el cursor en 8 si no hay relleno. ¿Qué referencias hay que abandonar antes de reiniciar?
 
-**Conecta** · [[Def · Alias|Alias]] · [[Def · Alineación|Alineación]] · [[Def · Búfer|Búfer]]
+**Conecta** · [[alias|Alias]] · [[alineacion|Alineación]] · [[bufer|Búfer]]
 
 **Practica** · [[04 · Punteros y reserva]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Bloque del que se entregan regiones sucesivas que se recuperan juntas.
 
 **Pista histórica** · El manual de C de Kernighan y Ritchie de 1978 ya estudiaba la implementación de asignadores.
 
-[Buscar Arena en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Arena) · [[Seminarios por área]]
+[[Seminarios por área]]

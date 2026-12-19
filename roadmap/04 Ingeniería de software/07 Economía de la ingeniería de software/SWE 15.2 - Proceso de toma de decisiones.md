@@ -45,7 +45,7 @@ titulo_original: The Engineering Decision-Making Process
 
 Distingue restricciones obligatorias y preferencias. ¿Qué opción queda descartada aunque tenga muy buena puntuación media?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-2 --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Dos opciones satisfacen los requisitos. ¿Qué definir antes de puntuar cada una
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-15-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Proceso de toma de decisiones](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20toma%20de%20decisiones) · The Engineering Decision-Making Process · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Proceso de toma de decisiones](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20toma%20de%20decisiones) · The Engineering Decision-Making Process · [[coste|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Process Overview» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

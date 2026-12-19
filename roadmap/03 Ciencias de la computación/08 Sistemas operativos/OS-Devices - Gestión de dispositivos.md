@@ -78,7 +78,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Compara espera activa e interrupciones para un dispositivo lento. ¿Qué trabajo hace la CPU entre dos eventos?
 
-**Si te atascas** · [[Atlas por capas#Llamada al sistema|Llamada al sistema]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-devices --niveles 1`.
+**Si te atascas** · [[sys|Llamada al sistema]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-devices --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Devices.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -91,7 +91,7 @@ Compara espera activa e interrupciones para un dispositivo lento. ¿Qué trabajo
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-os-devices --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión de dispositivos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20dispositivos) · Device management · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión de dispositivos](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20dispositivos) · Device management · [[paginacion|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Buffering strategies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

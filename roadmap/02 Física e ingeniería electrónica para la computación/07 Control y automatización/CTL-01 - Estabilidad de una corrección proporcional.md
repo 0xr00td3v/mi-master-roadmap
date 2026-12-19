@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Resta la referencia a ambos lados de la actualización. Localiza el factor de error y dibuja la frontera entre convergencia y oscilación persistente.
 
-**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ctl-01 --niveles 1`.
+**Si te atascas** · [[funcion|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-ctl-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja referencia, salida, sensor y realimentación. Predice la respuesta ante un escalón. Introduce un retardo y explica cómo cambia tu argumento de estabilidad. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CTL-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Con referencia 10, estado 0 y k=1,5, ¿cuáles son los dos siguientes estados?
 
 Practica en la terminal con `python3 estudio.py examen --tema own-ctl-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Estabilidad de una corrección proporcional](https://es.wikipedia.org/wiki/Special:Search?search=Estabilidad%20de%20una%20correcci%C3%B3n%20proporcional) · [[Def · Estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Estabilidad de una corrección proporcional](https://es.wikipedia.org/wiki/Special:Search?search=Estabilidad%20de%20una%20correcci%C3%B3n%20proporcional) · [[estado|Estado]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Referencia y error» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

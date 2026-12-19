@@ -8,14 +8,14 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Una [[Def · Cadena de C|cadena de C]] acaba en un [[Def · Byte|byte]] cero. Un [[Def · Puntero|puntero]] solo proporciona una dirección, sin garantizar un terminador ni una longitud. Un límite explícito permite acotar las lecturas si el llamador garantiza ese espacio.
+Una [[cadena-de-c|cadena de C]] acaba en un [[byte|byte]] cero. Un [[puntero|puntero]] solo proporciona una dirección, sin garantizar un terminador ni una longitud. Un límite explícito permite acotar las lecturas si el llamador garantiza ese espacio.
 
-Usa el [[Def · Cortocircuito|cortocircuito]] para proteger la lectura. Dibuja el puntero sobre la primera celda y avanza hasta el límite.
+Usa el [[cortocircuito|cortocircuito]] para proteger la lectura. Dibuja el puntero sobre la primera celda y avanza hasta el límite.
 
 **Lectura focal** · [Beej · arrays y cadenas](https://beej.us/guide/bgc/html/split/). Busca el mecanismo que explica tu predicción.
 
 ## Laboratorio
-Implementa longitud_acotada(const char *s, size_t n). Detente en cero o al alcanzar n. Prueba una cadena vacía y un [[Def · Array|array]] de tres letras sin terminador.
+Implementa longitud_acotada(const char *s, size_t n). Detente en cero o al alcanzar n. Prueba una cadena vacía y un [[array|array]] de tres letras sin terminador.
 
 ## Prueba sin ayuda
 ¿Qué cambia si compruebas s[i] antes de i < n?

@@ -36,9 +36,9 @@ gcc hola.o -o hola
 |---|---|
 | hola.i | ¿Qué declaraciones incorporó el preprocesador? |
 | hola.s | ¿Dónde empieza main en el ensamblador? |
-| hola.o | ¿Qué [[Def · Símbolo|símbolo]] externo falta por resolver? |
-| hola | ¿Qué produjo el [[Def · Enlazador|enlazador]]? |
-| Hola mundo | ¿Qué diferencia hay entre el archivo y el [[Def · Proceso|proceso]]? |
+| hola.o | ¿Qué [[simbolo|símbolo]] externo falta por resolver? |
+| hola | ¿Qué produjo el [[enlazador|enlazador]]? |
+| Hola mundo | ¿Qué diferencia hay entre el archivo y el [[proceso|proceso]]? |
 
 ```bash
 file hola

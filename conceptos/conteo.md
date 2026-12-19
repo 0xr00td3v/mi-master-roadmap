@@ -1,19 +1,15 @@
 ---
-id: "conteo"
-titulo: "Conteo"
-alias: []
-unidad: "own-mel-01"
-requiere: ["numero"]
-relaciones: {}
+id: conteo
+titulo: Conteo
+area: matematicas-elementales
+temario:
+  - own-mel-01
+requiere:
+  - numero
+prueba: Explica Conteo con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Conteo"
-prueba: "Explica Conteo con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-conteo"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Conteo
 

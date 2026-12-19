@@ -1,19 +1,14 @@
 ---
-id: "ley-de-amdahl"
-titulo: "Ley de Amdahl"
-alias: []
-unidad: "cs-pdc-evaluation"
+id: ley-de-amdahl
+titulo: Ley de Amdahl
+area: computacion-paralela-y-distribuida
+temario:
+  - cs-pdc-evaluation
 requiere: []
-relaciones: {}
+prueba: Explica Ley de Amdahl con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Amdahl"
-prueba: "Explica Ley de Amdahl con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-ley-de-amdahl"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Ley de Amdahl
 

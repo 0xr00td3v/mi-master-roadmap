@@ -47,7 +47,7 @@ titulo_original: Software Engineering Operations Control
 
 Distingue síntoma de causa en una gráfica de latencia. Propón una segunda medida que permita separarlas.
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-6-4 --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-6-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 6.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Distingue síntoma de causa en una gráfica de latencia. Propón una segunda med
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-6-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Control de operaciones](https://es.wikipedia.org/wiki/Special:Search?search=Control%20de%20operaciones) · Software Engineering Operations Control · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Control de operaciones](https://es.wikipedia.org/wiki/Special:Search?search=Control%20de%20operaciones) · Software Engineering Operations Control · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Incident Management» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

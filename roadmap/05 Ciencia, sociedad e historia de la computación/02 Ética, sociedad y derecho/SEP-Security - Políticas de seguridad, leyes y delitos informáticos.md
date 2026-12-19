@@ -61,7 +61,7 @@ titulo_original: Security Policies, Laws and Computer Crimes
 
 Separa una conducta observada de una interpretación jurídica. ¿Qué jurisdicción, fecha y texto oficial faltan?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-security --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-security --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Security.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -74,7 +74,7 @@ Separa una conducta observada de una interpretación jurídica. ¿Qué jurisdicc
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Políticas de seguridad, leyes y delitos informáticos](https://es.wikipedia.org/wiki/Special:Search?search=Pol%C3%ADticas%20de%20seguridad%2C%20leyes%20y%20delitos%20inform%C3%A1ticos) · Security Policies, Laws and Computer Crimes · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Políticas de seguridad, leyes y delitos informáticos](https://es.wikipedia.org/wiki/Special:Search?search=Pol%C3%ADticas%20de%20seguridad%2C%20leyes%20y%20delitos%20inform%C3%A1ticos) · Security Policies, Laws and Computer Crimes · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Computer crimes, legal redress for computer criminals and impact on victims and society» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

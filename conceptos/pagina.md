@@ -1,19 +1,26 @@
 ---
-id: "pagina"
-titulo: "Página de SQLite"
-alias: ["página de base de datos", "páginas de SQLite"]
-unidad: "cs-dm-internals"
-requiere: ["byte"]
-relaciones: {}
+id: pagina
+titulo: Página de SQLite
+aliases:
+  - página de base de datos
+  - páginas de SQLite
+area: gestion-de-datos
+temario:
+  - cs-dm-internals
+requiere:
+  - byte
+recomienda:
+  - archivo
+mecanismos:
+  - archivo
+  - cache
+problema: ¿Cómo agrupar varias claves para leerlas juntas?
+mecanismo: SQLite divide un archivo de base de datos en páginas de tamaño fijo. Algunos tipos contienen celdas de árboles y otros guardan datos adicionales.
+prueba: ¿La página 1 comienza directamente con un árbol?
+contraste: Los primeros 100 bytes son la cabecera del archivo SQLite.
 nucleo: false
-principal: "cs-dm-internals"
-prueba: "¿La página 1 comienza directamente con un árbol?"
-contraste: "Los primeros 100 bytes son la cabecera del archivo SQLite."
-problema: "¿Cómo agrupar varias claves para leerlas juntas?"
-mecanismo: "SQLite divide un archivo de base de datos en páginas de tamaño fijo. Algunos tipos contienen celdas de árboles y otros guardan datos adicionales."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-pagina"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Página de SQLite
 

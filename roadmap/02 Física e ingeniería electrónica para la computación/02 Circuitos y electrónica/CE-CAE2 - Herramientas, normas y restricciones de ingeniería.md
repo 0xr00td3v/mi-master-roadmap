@@ -56,7 +56,7 @@ titulo_original: Relevant tools, standards, and/or engineering constraints
 
 Modela un voltímetro como una resistencia en paralelo. ¿Qué condición debe cumplir para alterar poco la lectura?
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad ce-cae2 --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad ce-cae2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Marca referencias de tensión y sentidos de corriente. Justifica el balance en un nodo. Cambia una carga en el esquema y predice qué lectura variará antes de simular. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CE-CAE2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -69,7 +69,7 @@ Una resistencia de 100 Ω con tolerancia del 5 % mide 104 Ω. ¿Está dentro del
 
 Practica en la terminal con `python3 estudio.py examen --tema ce-cae2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Herramientas, normas y restricciones de ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%2C%20normas%20y%20restricciones%20de%20ingenier%C3%ADa) · Relevant tools, standards, and/or engineering constraints · [[Def · Ley de Ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Herramientas, normas y restricciones de ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%2C%20normas%20y%20restricciones%20de%20ingenier%C3%ADa) · Relevant tools, standards, and/or engineering constraints · [[ley-de-ohm|Ley de Ohm]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Lectura de una hoja de datos y valores máximos absolutos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

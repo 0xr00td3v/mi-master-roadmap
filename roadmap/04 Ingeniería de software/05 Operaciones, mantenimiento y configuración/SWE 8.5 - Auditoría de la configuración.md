@@ -46,7 +46,7 @@ titulo_original: Software Configuration Auditing
 
 Compara el manifiesto esperado con un inventario independiente. ¿Qué divergencia no revelaría revisar solo el manifiesto?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-5 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-5 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 8.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Un binario tiene la etiqueta correcta. ¿Qué comprobarías en una auditoría de
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-8-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Auditoría de la configuración](https://es.wikipedia.org/wiki/Special:Search?search=Auditor%C3%ADa%20de%20la%20configuraci%C3%B3n) · Software Configuration Auditing · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Auditoría de la configuración](https://es.wikipedia.org/wiki/Special:Search?search=Auditor%C3%ADa%20de%20la%20configuraci%C3%B3n) · Software Configuration Auditing · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Functional Configuration Audit» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

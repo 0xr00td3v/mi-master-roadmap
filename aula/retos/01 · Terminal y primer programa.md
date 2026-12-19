@@ -8,9 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-El [[Def · Compilador|compilador]] transforma el código fuente. El [[Def · Enlazador|enlazador]] resuelve referencias entre objetos. El [[Def · Intérprete de órdenes|intérprete de órdenes]] busca un programa y lo ejecuta como [[Def · Proceso|proceso]]. Un error en una etapa no implica que hayas llegado a la siguiente.
+El [[compilador|compilador]] transforma el código fuente. El [[enlazador|enlazador]] resuelve referencias entre objetos. El [[interprete-de-ordenes|intérprete de órdenes]] busca un programa y lo ejecuta como [[proceso|proceso]]. Un error en una etapa no implica que hayas llegado a la siguiente.
 
-Un [[Def · Archivo objeto|archivo objeto]] es una parada intermedia. Prueba `cc -c cuenta.c` y busca cuenta.o. ¿Qué paso falta para poder ejecutarlo?
+Un [[archivo-objeto|archivo objeto]] es una parada intermedia. Prueba `cc -c cuenta.c` y busca cuenta.o. ¿Qué paso falta para poder ejecutarlo?
 
 **Lectura focal** · [MIT · rutas y ejecución](https://missing.csail.mit.edu/2020/course-shell/). Busca el mecanismo que explica tu predicción.
 
@@ -31,7 +31,7 @@ int main(void) {
 cc -std=c17 -Wall -Wextra cuenta.c -o cuenta && ./cuenta
 ```
 
-Si te cuesta leer el [[Def · Bucle|bucle]], dibuja dos columnas para i y total. Empieza en 0, comprueba la condición antes de cada vuelta y suma el valor actual antes de incrementar i. ¿Qué cambia con <=?
+Si te cuesta leer el [[bucle|bucle]], dibuja dos columnas para i y total. Empieza en 0, comprueba la condición antes de cada vuelta y suma el valor actual antes de incrementar i. ¿Qué cambia con <=?
 
 ## Prueba sin ayuda
 Quita un punto y coma y guarda el diagnóstico. ¿Por qué podría ejecutarse todavía el binario anterior?

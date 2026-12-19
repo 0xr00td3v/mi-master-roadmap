@@ -1,27 +1,26 @@
 ---
-id: "cortocircuito"
-titulo: "Cortocircuito"
-alias: ["short circuit"]
-unidad: "cs-sdf-fundamentals"
+id: cortocircuito
+titulo: Cortocircuito
+aliases:
+  - short circuit
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://beej.us/guide/bgc/html/split/"
+prueba: Explica Cortocircuito con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://beej.us/guide/bgc/html/split/"
-prueba: "Explica Cortocircuito con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-cortocircuito"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Cortocircuito
 
-Regla que omite evaluar el segundo [[Def · Operando|operando]] lógico cuando el primero determina el resultado.
+Regla que omite evaluar el segundo [[operando|operando]] lógico cuando el primero determina el resultado.
 
 **Ejemplo** · En C, si i vale n, la expresión `i < n && s[i]` evita leer s[n]. ¿Qué riesgo introduces al invertir los operandos?
 
-**Conecta** · [[Def · Puntero|Puntero]] · [[Def · Array|Array]] · [[Def · Cadena de C|Cadena de C]]
+**Conecta** · [[puntero|Puntero]] · [[array|Array]] · [[cadena-de-c|Cadena de C]]
 
 **Practica** · [[02 · C y contratos]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Regla que omite evaluar el segundo [[Def · Operando|operando]] lógico cuando e
 
 **Pista histórica** · El estándar ANSI C de 1989 formalizó interfaces portables entre implementaciones de C.
 
-[Buscar Cortocircuito en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cortocircuito) · [[Seminarios por área]]
+[[Seminarios por área]]

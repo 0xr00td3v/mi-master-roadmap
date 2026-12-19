@@ -1,19 +1,18 @@
 ---
-id: "identidad"
-titulo: "Identidad"
-alias: []
-unidad: "cs-msf-discrete"
-requiere: ["propiedad"]
-relaciones: {}
-nucleo: true
-principal: "nota-f1-objeto-e-identidad"
-prueba: "Dos fotos idénticas en dos discos, ¿cuántos archivos borras?"
-contraste: "Igual contenido no implica igual ubicación ni la misma entrada del directorio."
-problema: "¿Cambiar la matrícula cambia el coche?"
+id: identidad
+titulo: Identidad
+area: matematicas-discretas
+temario:
+  - cs-msf-discrete
+requiere:
+  - propiedad
+problema: ¿Cambiar la matrícula cambia el coche?
 mecanismo: "Un criterio de identidad determina cuándo dos referencias designan el mismo objeto. Para contar ediciones compara edición y obra, para prestar compara ejemplares."
-origen: "ia"
-revision: "borrador"
-pagina: "idea-identidad"
+prueba: "Dos fotos idénticas en dos discos, ¿cuántos archivos borras?"
+contraste: Igual contenido no implica igual ubicación ni la misma entrada del directorio.
+nucleo: true
+estado_redaccion: borrador
+autor_esqueleto: ia
 ---
 # Identidad
 

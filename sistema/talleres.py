@@ -41,7 +41,7 @@ def update(unit, block):
 def main():
     nodes,_ = roadmap.scan(ROOT)
     questions = bank(nodes)
-    ideas, _ = capas.graph()
+    ideas, lookup = capas.graph()
     units_by_id = capas.activities(nodes, ideas)
     cases = {}
     for row in (ROOT/"campus/casos.tsv").read_text(encoding="utf8").splitlines():
@@ -51,6 +51,10 @@ def main():
     groups = [n for n in nodes.values() if n["tipo"] == "area" and n["hijos"]]
     index = ["# Seminarios por área", "[[Campus]] · [[Índice por área]]",
              "Elige una unidad. Debajo de sus fuentes encontrarás el taller. Cada área comparte un caso para comparar perspectivas. Los capítulos son orientaciones de lectura, pendientes de contraste con la edición que uses."]
+    def vocab(term):
+        key = lookup.get(capas.norm(term))
+        return f"[[{key}|{term}]]" if key else term
+
     for area in groups:
         name, idea, example, question, reading, lab = cases[area["id"]]
         challenge = next((ROOT/"aula/retos").glob(f"{int(lab):02} *.md"))
@@ -102,7 +106,7 @@ def main():
 
 Practica en la terminal con `python3 estudio.py examen --tema {unit["id"]} --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · {wiki(title)}{translation} · [[Def · {name}|{name}]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · {wiki(title)}{translation} · {vocab(name)}. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «{focus}» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

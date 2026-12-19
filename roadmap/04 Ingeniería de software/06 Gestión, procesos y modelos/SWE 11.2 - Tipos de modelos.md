@@ -45,7 +45,7 @@ titulo_original: Types of Models
 
 Contrasta una tabla estática con una regla de transición. ¿Cuál puede predecir el estado de mañana y bajo qué condiciones?
 
-**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-11-2 --niveles 1`.
+**Si te atascas** · [[funcion|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-11-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 11.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Contrasta una tabla estática con una regla de transición. ¿Cuál puede predec
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-11-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Tipos de modelos](https://es.wikipedia.org/wiki/Special:Search?search=Tipos%20de%20modelos) · Types of Models · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Tipos de modelos](https://es.wikipedia.org/wiki/Special:Search?search=Tipos%20de%20modelos) · Types of Models · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Structural Modeling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

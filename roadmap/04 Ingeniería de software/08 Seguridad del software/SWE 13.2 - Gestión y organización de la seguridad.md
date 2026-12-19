@@ -45,7 +45,7 @@ titulo_original: Security Management and Organization
 
 Asigna responsabilidades de actualización y revisión. ¿Qué ocurre cuando falta la persona que conoce una dependencia?
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-2 --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Asigna responsabilidades de actualización y revisión. ¿Qué ocurre cuando fal
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-13-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión y organización de la seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20y%20organizaci%C3%B3n%20de%20la%20seguridad) · Security Management and Organization · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión y organización de la seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20y%20organizaci%C3%B3n%20de%20la%20seguridad) · Security Management and Organization · [[validacion-de-entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Capability Maturity Model» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

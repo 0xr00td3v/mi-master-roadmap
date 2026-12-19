@@ -73,7 +73,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa política de elección y mecanismo de cambio de contexto. ¿Puedes sustituir una manteniendo el otro?
 
-**Si te atascas** · [[Atlas por capas#Llamada al sistema|Llamada al sistema]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-principles --niveles 1`.
+**Si te atascas** · [[sys|Llamada al sistema]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-principles --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Principles.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -86,7 +86,7 @@ Separa política de elección y mecanismo de cambio de contexto. ¿Puedes sustit
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-os-principles --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Principios de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Principios%20de%20los%20sistemas%20operativos) · Principles of Operating System · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Principios de los sistemas operativos](https://es.wikipedia.org/wiki/Special:Search?search=Principios%20de%20los%20sistemas%20operativos) · Principles of Operating System · [[paginacion|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Operating system software design and approaches (e.g., monolithic, layered, modular, micro-kernel, unikernel)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

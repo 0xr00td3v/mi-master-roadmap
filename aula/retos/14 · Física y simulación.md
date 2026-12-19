@@ -8,7 +8,7 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-[[Def · Método de Euler|Euler]] avanza usando la pendiente local. En un [[Def · Oscilador|oscilador]] ideal con masa y constante unidad, la [[Def · Energía|energía]] es (x² + v²)/2.
+[[metodo-de-euler|Euler]] avanza usando la pendiente local. En un [[oscilador|oscilador]] ideal con masa y constante unidad, la [[energia|energía]] es (x² + v²)/2.
 
 El método de Euler aproxima el movimiento del oscilador. ¿Cómo separarías un error del algoritmo de una fuerza física real?
 
