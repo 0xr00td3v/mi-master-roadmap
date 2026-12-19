@@ -4,9 +4,7 @@ titulo: Algoritmo
 aliases:
   - algoritmos
   - procedimiento
-area: teoria-de-la-computacion
-temario:
-  - cs-al-complexity
+area: algoritmos-y-estructuras-de-datos
 requiere:
   - estado
   - logica

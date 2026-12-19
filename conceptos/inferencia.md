@@ -5,9 +5,7 @@ aliases:
   - razonamiento
   - deducción
   - argumentación
-area: aprender-a-aprender
-temario:
-  - own-apr-05
+area: probabilidad-y-estadistica
 requiere:
   - imp
   - evidencia

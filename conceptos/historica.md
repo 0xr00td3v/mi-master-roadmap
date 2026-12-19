@@ -4,9 +4,7 @@ titulo: Fuente primaria
 aliases:
   - historia
   - fuentes primarias
-area: circuitos-y-electronica
-temario:
-  - ce-cae1
+area: historia-de-la-computacion
 requiere:
   - evidencia
 mecanismos:

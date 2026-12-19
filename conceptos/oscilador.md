@@ -3,9 +3,7 @@ id: oscilador
 titulo: Oscilador
 aliases:
   - oscilador armónico
-area: graficos-y-tecnicas-interactivas
-temario:
-  - cs-git-simulation
+area: fisica-para-computacion
 requiere: []
 lecturas:
   - "https://openstax.org/details/books/university-physics-volume-1"

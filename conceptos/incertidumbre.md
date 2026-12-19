@@ -4,9 +4,7 @@ titulo: Incertidumbre de medida
 aliases:
   - incertidumbre
   - resolución instrumental
-area: analisis-numerico
-temario:
-  - swe-17-10
+area: metodo-cientifico-y-empirico
 requiere:
   - medida
   - datos

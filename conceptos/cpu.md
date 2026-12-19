@@ -5,9 +5,7 @@ aliases:
   - CPU
   - arquitectura de computadores
   - ensamblador
-area: compiladores-e-implementacion
-temario:
-  - cs-fpl-code
+area: arquitectura-de-computadores
 requiere:
   - estado
   - bit

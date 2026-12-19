@@ -9,7 +9,9 @@ temario:
   - cs-sdf-fundamentals
 requiere:
   - objeto
-  - memoria
+  - direccion
+  - tipo
+  - array
 recomienda:
   - array
 mecanismos:

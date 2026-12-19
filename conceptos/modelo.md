@@ -4,9 +4,7 @@ titulo: Modelo
 aliases:
   - abstracción
   - modelado
-area: gestion-de-datos
-temario:
-  - cs-dm-nosql
+area: filosofia-de-la-ciencia
 requiere:
   - objeto
 recomienda:

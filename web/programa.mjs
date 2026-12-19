@@ -125,11 +125,11 @@ export function program() {
           e,
         ) => `<details ${e.pasos.includes(recommended) ? 'open' : ''}><summary>${esc(e.etapa)} ${percent(e.pasos)}</summary>
     <p>${esc(e.salida)}</p>
-    <ol>${e.pasos.map((id) => `<li><div class="linea">${keyLink(id)} <small>${status(id)}</small></div></li>`).join('')}</ol>
-    ${e.pendientes.length ? 'En revisión · ' + e.pendientes.map(keyLink).join(' · ') : ''}</details>`,
+    <ol>${e.pasos.map((id) => `<li><div class="linea">${keyLink(id)} <small>${(e.verificar || []).includes(id) ? 'Verificar borrador · ' : ''}${status(id)}</small></div></li>`).join('')}</ol>
+    ${e.pendientes.length ? 'Bloqueado por requisitos · ' + e.pendientes.map(keyLink).join(' · ') : ''}</details>`,
       )
       .join('')}
-    <h2>Piloto · Del objeto al código</h2><p>Recorrido experimental. Las fichas en revisión quedan fuera de la acreditación del programa.</p>
+    <h2>Piloto · Del objeto al código</h2><p>Recorrido experimental. Un borrador aparece en la ruta como tarea de verificación: contrástalo con su lectura antes de estudiarlo.</p>
     <ol>${piloto.map((id) => `<li>${keyLink(id)} ${fichas[id].revision === 'borrador' ? '· borrador' : ''}</li>`).join('')}</ol>
     <details><summary>Revisión del contenido</summary>
     <p>Las fichas heredadas conservan su procedencia. Revisa los borradores con su lectura principal antes de incorporarlos.</p>

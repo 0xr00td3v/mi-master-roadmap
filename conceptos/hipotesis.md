@@ -4,9 +4,7 @@ titulo: Hipótesis
 aliases:
   - hipótesis científica
   - predicción
-area: arquitectura-y-diseno-de-software
-temario:
-  - swe-2-3
+area: metodo-cientifico-y-empirico
 requiere:
   - modelo
   - evidencia

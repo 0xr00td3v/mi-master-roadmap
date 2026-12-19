@@ -72,15 +72,19 @@ def program(cards, stages):
     order(cards, cards)
     scheduled = set()
     for stage in stages:
-        stage["pasos"], stage["pendientes"] = [], []
+        stage["pasos"], stage["pendientes"], stage["verificar"] = [], [], []
         for k in order(cards, stage["metas"]):
             if k in scheduled:
                 continue
-            if cards[k]["revision"] == "borrador" or not scheduled.issuperset(cards[k]["requiere"]):
+            if not scheduled.issuperset(cards[k]["requiere"]):
                 stage["pendientes"].append(k)
                 continue
             scheduled.add(k)
             stage["pasos"].append(k)
+            if cards[k]["revision"] == "borrador":
+                # Un borrador entra en la ruta como tarea de verificación: contrastar la ficha
+                # con su lectura antes de estudiarla. Así el programa nunca queda bloqueado.
+                stage["verificar"].append(k)
         stage["pasos"].extend("reto-"+r for r in stage["retos"])
     return stages
 
@@ -221,7 +225,10 @@ def panel(data, events):
     ref = data["pages"].get(c["principal"],{}).get("path",c["principal"])
     code = k.removeprefix("reto-")
     target = page["path"].removesuffix(".md")
-    return (f"# Hoy\n\nAbre [[{target}|{c['titulo']}]] · {k}\n\n{c.get('problema','')}\n\n"
+    check = ("\n\n> [!warning] Borrador sin verificar. Contrasta la ficha con su lectura. Si es correcta, "
+             "cambia `estado_redaccion: revisado` en la ficha; si no, corrígela antes de estudiarla."
+             if c.get("revision") == "borrador" else "")
+    return (f"# Hoy\n\nAbre [[{target}|{c['titulo']}]] · {k}{check}\n\n{c.get('problema','')}\n\n"
             f"Lectura · {ref}\n\n{c['prueba']}\n\n"
             f'`python3 estudio.py listo {code} "tu evidencia"`')
 
@@ -255,8 +262,10 @@ def execute(args, data):
         for stage in data["etapas"]:
             print(stage["etapa"], "→", stage["salida"])
             print(" · ".join(stage["pasos"]))
+            if stage["verificar"]:
+                print("Verifica antes de estudiar (borrador) ·",", ".join(stage["verificar"]))
             if stage["pendientes"]:
-                print("En revisión ·",", ".join(stage["pendientes"]))
+                print("Bloqueado por requisitos ·",", ".join(stage["pendientes"]))
         return
     batch = []
     if args.cmd=="importar-eventos":

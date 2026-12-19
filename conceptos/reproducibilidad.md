@@ -1,9 +1,7 @@
 ---
 id: reproducibilidad
 titulo: Reproducibilidad
-area: etica-sociedad-y-derecho
-temario:
-  - cs-sep-communication
+area: metodo-cientifico-y-empirico
 requiere: []
 prueba: Explica Reproducibilidad con un ejemplo propio y un caso límite.
 nucleo: false

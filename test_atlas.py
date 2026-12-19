@@ -27,9 +27,12 @@ class Programa(unittest.TestCase):
         steps = [k for stage in self.data["etapas"] for k in stage["pasos"]]
         self.assertEqual(len(steps),len(set(steps)))
         self.assertEqual(len(self.data["piloto"]),15)
+        verify = {k for stage in self.data["etapas"] for k in stage["verificar"]}
         for i,k in enumerate(steps):
-            self.assertNotEqual(self.cards[k]["revision"],"borrador")
+            self.assertEqual(self.cards[k]["revision"]=="borrador", k in verify, k)
             self.assertTrue(set(self.cards[k]["requiere"]) <= set(steps[:i]))
+        for stage in self.data["etapas"]:
+            self.assertEqual(stage["pendientes"], [], stage["etapa"])
         with self.assertRaises(ValueError):
             atlas.order({"a":{"requiere":["b"]},"b":{"requiere":["a"]}},["a"])
 

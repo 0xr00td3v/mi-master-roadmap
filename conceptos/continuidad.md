@@ -4,9 +4,7 @@ titulo: Continuidad
 aliases:
   - función continua
   - continuo
-area: analisis-numerico
-temario:
-  - own-num-02
+area: calculo-y-analisis
 requiere:
   - limite
   - funcion

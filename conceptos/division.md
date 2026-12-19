@@ -5,9 +5,7 @@ aliases:
   - cociente
   - resto
   - división euclídea
-area: matematicas-discretas
-temario:
-  - swe-17-7
+area: matematicas-elementales
 requiere:
   - producto
   - cero

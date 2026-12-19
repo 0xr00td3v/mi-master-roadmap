@@ -1,9 +1,7 @@
 ---
 id: simulacion
 titulo: Simulación
-area: graficos-y-tecnicas-interactivas
-temario:
-  - cs-git-simulation
+area: computacion-cientifica
 requiere:
   - movimiento
   - modelo

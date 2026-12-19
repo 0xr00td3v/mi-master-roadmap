@@ -4,9 +4,7 @@ titulo: Control experimental
 aliases:
   - experimento
   - método científico
-area: probabilidad-y-estadistica
-temario:
-  - swe-18-5
+area: metodo-cientifico-y-empirico
 requiere:
   - modelo
   - evidencia

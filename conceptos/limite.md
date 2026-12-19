@@ -7,9 +7,10 @@ area: calculo-y-analisis
 temario:
   - swe-17-12
 requiere:
-  - funcion
-  - distancia
   - cuantificador
+  - distancia
+  - funcion
+  - real
 recomienda:
   - prueba
 mecanismos:

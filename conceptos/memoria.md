@@ -4,9 +4,7 @@ titulo: Memoria
 aliases:
   - RAM
   - memoria del computador
-area: sistemas-embebidos
-temario:
-  - cs-spd-embedded
+area: arquitectura-de-computadores
 requiere:
   - byte
   - estado

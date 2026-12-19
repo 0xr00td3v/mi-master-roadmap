@@ -14,7 +14,9 @@
       "funcion",
       "operacion",
       "algoritmo",
-      "prueba"
+      "prueba",
+      "fraccion",
+      "real"
     ],
     "retos": [
       "F1",
@@ -34,6 +36,9 @@
       "byte",
       "c",
       "memoria",
+      "direccion",
+      "tipo",
+      "array",
       "puntero",
       "compilador"
     ],
@@ -81,7 +86,29 @@
     "salida": "Traza una instrucción en tu procesador de juguete."
   },
   {
-    "etapa": "E4 · Sistema operativo",
+    "etapa": "E4 · Datos y algoritmos",
+    "metas": [
+      "complejidad",
+      "recursion",
+      "orden",
+      "coste",
+      "arbol",
+      "btree",
+      "indice",
+      "plan",
+      "sql",
+      "lista-enlazada",
+      "tabla-hash"
+    ],
+    "retos": [],
+    "salida": "Construye y prueba un índice B-tree.",
+    "proyecto": {
+      "pagina": "nota-del-prestamo-al-disco",
+      "prueba": "Entrega tu índice B-tree. Inserta claves en orden inverso hasta dividir la raíz. Comprueba que todas las hojas estén al mismo nivel y compara las búsquedas con una lista ordenada."
+    }
+  },
+  {
+    "etapa": "E5 · Sistema operativo",
     "metas": [
       "so",
       "virtual",
@@ -96,24 +123,6 @@
       "11"
     ],
     "salida": "Documenta una modificación y una prueba de xv6."
-  },
-  {
-    "etapa": "E5 · Datos y algoritmos",
-    "metas": [
-      "orden",
-      "coste",
-      "arbol",
-      "btree",
-      "indice",
-      "plan",
-      "sql"
-    ],
-    "retos": [],
-    "salida": "Construye y prueba un índice B-tree.",
-    "proyecto": {
-      "pagina": "nota-del-prestamo-al-disco",
-      "prueba": "Entrega tu índice B-tree. Inserta claves en orden inverso hasta dividir la raíz. Comprueba que todas las hojas estén al mismo nivel y compara las búsquedas con una lista ordenada."
-    }
   },
   {
     "etapa": "E6 · Ciencia con código",

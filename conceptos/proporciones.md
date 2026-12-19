@@ -1,9 +1,7 @@
 ---
 id: proporciones
 titulo: Proporciones
-area: gestion-de-datos
-temario:
-  - cs-dm-analytics
+area: matematicas-elementales
 requiere:
   - fraccion
 prueba: Explica Proporciones con un ejemplo propio y un caso límite.

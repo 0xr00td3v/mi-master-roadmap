@@ -1,9 +1,7 @@
 ---
 id: mutex
 titulo: Mutex
-area: paradigmas-y-lenguajes
-temario:
-  - cs-fpl-parallel
+area: computacion-paralela-y-distribuida
 requiere:
   - paralelo
 lecturas:

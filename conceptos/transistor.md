@@ -4,9 +4,7 @@ titulo: Transistor
 aliases:
   - MOSFET
   - semiconductor
-area: fisica-para-computacion
-temario:
-  - own-fis-03
+area: circuitos-y-electronica
 requiere:
   - circuito
 recomienda:

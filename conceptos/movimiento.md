@@ -1,9 +1,7 @@
 ---
 id: movimiento
 titulo: Movimiento
-area: graficos-y-tecnicas-interactivas
-temario:
-  - cs-git-simulation
+area: fisica-para-computacion
 requiere:
   - funcion
   - medida

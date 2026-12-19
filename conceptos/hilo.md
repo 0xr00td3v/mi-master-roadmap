@@ -4,9 +4,7 @@ titulo: Hilo
 aliases:
   - hilos
   - thread
-area: paradigmas-y-lenguajes
-temario:
-  - cs-fpl-parallel
+area: sistemas-operativos
 requiere:
   - paralelo
 lecturas:

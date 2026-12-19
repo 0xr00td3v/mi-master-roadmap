@@ -3,9 +3,7 @@ id: paralelo
 titulo: Concurrencia
 aliases:
   - paralelismo
-area: paradigmas-y-lenguajes
-temario:
-  - cs-fpl-parallel
+area: computacion-paralela-y-distribuida
 requiere:
   - estado
 recomienda:

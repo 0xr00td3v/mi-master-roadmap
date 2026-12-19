@@ -44,6 +44,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[cobertura|Cobertura]]** — Ejecutar código aporta evidencia de alcance, sin garantizar que se comprobaron los resultados.
 - **[[commit|Commit]]** (revisión Git) — Objeto de Git que registra una instantánea del árbol, sus padres cuando existen y metadatos del cambio.
 - **[[compilador|Compilador]]** (compiladores, compilación) — Traduce código de un lenguaje a otro conservando el comportamiento definido del programa.
+- **[[complejidad|Complejidad asintótica]]** (notación O, big O, complejidad) — La complejidad asintótica describe cómo crece el coste de un algoritmo (tiempo o memoria) al aumentar el tamaño de la entrada. La notación O acota ese crecimiento por arriba, ignorando constantes.
 - **[[comportamiento-indefinido|Comportamiento indefinido]]** (undefined behavior) — Situación para la que el estándar de C no impone requisitos sobre el comportamiento del programa.
 - **[[paralelo|Concurrencia]]** (paralelismo) — Traza intercalados y recursos compartidos. Un mutex protege una sección cuando todos los participantes respetan el protocolo.
 - **[[conjunto|Conjunto]]** (conjuntos) — Un conjunto queda determinado por sus elementos. Cambiar el orden en que se nombran o repetir uno de ellos conserva el mismo conjunto.
@@ -66,6 +67,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[fd|Descriptor de archivo]]** (file descriptor, fd) — En Unix un entero no negativo referencia una entrada en la tabla de descriptores del proceso.
 - **[[desplazamiento|Desplazamiento]]** (offset) — Distancia en unidades de dirección desde el comienzo de una región.
 - **[[diferenciacion-numerica|Diferenciación numérica]]** — Compara valores a ambos lados. La diferencia central divide f(x+h) − f(x−h) por 2h. Para x³ en 2 se obtiene 12+h².
+- **[[direccion|Dirección de memoria]]** (dirección, address) — Número que identifica una posición en un espacio de memoria. En C, el operador `&` obtiene la dirección de un objeto y `*` accede al objeto que hay en una dirección.
 - **[[direccion-virtual|Dirección virtual]]** (virtual address) — Número que identifica una ubicación en el espacio de direcciones de un proceso antes de traducirla.
 - **[[diseno|Diseño de ingeniería]]** (ingeniería, arquitectura de software) — Compara opciones bajo una misma carga y documenta qué sacrificas y qué conservarías al sustituir una parte.
 - **[[distancia|Distancia]]** (métrica, valor absoluto) — La distancia asigna un número a la separación entre dos objetos. Qué significa «cerca» depende de cómo decidas medir.
@@ -121,6 +123,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[ley-de-amdahl|Ley de Amdahl]]** — La parte sin mejorar limita la aceleración global.
 - **[[ley-de-ohm|Ley de Ohm]]** — En una resistencia ideal la corriente es proporcional a la diferencia de potencial.
 - **[[limite|Límite]]** (límites) — El límite describe el valor al que se acerca la salida de una función al acercar su entrada a un punto. Preguntamos si podemos controlar el error de salida haciendo suficientemente pequeño el error de entrada.
+- **[[lista-enlazada|Lista enlazada]]** (linked list) — Secuencia de nodos en la que cada uno guarda un valor y un puntero al siguiente. Insertar o eliminar en una posición conocida no mueve los demás elementos, pero llegar a la posición i exige recorrer la lista.
 - **[[sys|Llamada al sistema]]** (syscall, syscalls) — Solicitud de un programa al núcleo mediante la interfaz que ofrece el sistema operativo.
 - **[[localidad-espacial|Localidad espacial]]** — Accesos próximos aprovechan líneas contiguas de caché.
 - **[[logaritmo|Logaritmo]]** (logaritmos, log) — Para base positiva distinta de 1, el logaritmo de x positivo es el exponente que da x. Multiplicar dos valores suma los exponentes de la misma base.
@@ -173,6 +176,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 ## R
 - **[[raiz|Raíz cuadrada]]** (raíz, raíces, radical) — Sobre los números no negativos, elevar al cuadrado conserva el orden y cada área no negativa tiene una única raíz no negativa. Una ecuación cuadrática puede admitir más soluciones.
 - **[[recuerdo|Recuperación activa]]** (aprendizaje, memoria humana) — Intentar reconstruir una respuesta antes de consultar hace visibles las lagunas.
+- **[[recursion|Recursión]]** (recursividad, recursion) — Una función es recursiva cuando se define en términos de sí misma sobre entradas más pequeñas, con uno o más casos base que no se llaman a sí mismos. Su corrección se prueba por inducción sobre el tamaño de la entrada.
 - **[[red|Red de computadores]]** (redes, internet, paquete) — Los protocolos definen representación y entrega en cada tramo. Distingue la ruta lógica del medio físico.
 - **[[registro|Registro]]** (registro de procesador) — Elemento de almacenamiento digital que retiene una palabra de bits.
 - **[[regresion-lineal|Regresión lineal]]** (linear regression) — Modelo que predice un valor mediante una combinación lineal de características y un término independiente.
@@ -192,7 +196,9 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[suma|Suma]]** (adición) — Para conjuntos disjuntos suma sus cantidades. Con solapamiento, descuenta lo contado dos veces.
 - **[[sumador-completo|Sumador completo]]** (full adder) — Circuito que suma dos bits y un acarreo de entrada y produce un bit de suma y otro de acarreo.
 ## T
+- **[[tabla-hash|Tabla hash]]** (tabla de dispersión, hash table) — Estructura que guarda pares clave-valor en un array usando una función hash para calcular el índice. Con una buena función y suficiente espacio, buscar, insertar y borrar cuestan tiempo constante en promedio.
 - **[[tcp|TCP]]** (protocolo TCP) — Usa números de secuencia, confirmaciones y retransmisiones, entre otros mecanismos. Puede informar un fallo si se pierde la conexión.
+- **[[tipo|Tipo de dato]]** (tipo, data type) — Un tipo asocia a unos bytes un conjunto de valores, una representación y las operaciones válidas. En C, `sizeof` informa del tamaño de un tipo en bytes y el tipo de un puntero decide cuánto avanza `p+1`.
 - **[[trampa|Trampa]]** (trap) — Transferencia de control a un manejador por un evento como una excepción o una interrupción en RISC-V.
 - **[[matriz|Transformación lineal]]** (matriz, matrices) — Una matriz queda determinada por las imágenes de los vectores de una base.
 - **[[transistor|Transistor]]** (MOSFET, semiconductor) — En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.

@@ -5,9 +5,7 @@ aliases:
   - radianes
   - radián
   - ángulos
-area: robotica
-temario:
-  - own-rob-01
+area: matematicas-elementales
 requiere:
   - fraccion
   - medida

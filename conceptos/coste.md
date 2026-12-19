@@ -3,9 +3,7 @@ id: coste
 titulo: Coste de oportunidad
 aliases:
   - economía
-area: pruebas-y-calidad
-temario:
-  - swe-12-2
+area: algoritmos-y-estructuras-de-datos
 requiere:
   - valor
 recomienda:

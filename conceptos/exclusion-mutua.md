@@ -1,9 +1,7 @@
 ---
 id: exclusion-mutua
 titulo: Exclusión mutua
-area: paradigmas-y-lenguajes
-temario:
-  - cs-fpl-parallel
+area: computacion-paralela-y-distribuida
 requiere:
   - paralelo
 prueba: Explica Exclusión mutua con un ejemplo propio y un caso límite.

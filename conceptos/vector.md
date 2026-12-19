@@ -4,9 +4,7 @@ titulo: Vector
 aliases:
   - vectores
   - álgebra lineal
-area: arquitectura-de-computadores
-temario:
-  - cs-ar-quantum
+area: algebra-lineal
 requiere:
   - suma
 recomienda:

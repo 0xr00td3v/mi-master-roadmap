@@ -9,8 +9,11 @@ area: inteligencia-artificial
 temario:
   - cs-ai-ml
 requiere:
-  - funcion
   - datos
+  - funcion
+  - grad
+  - matriz
+  - prob
 recomienda:
   - grad
   - prob

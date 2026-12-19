@@ -117,7 +117,7 @@ Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdi
 
 Ficha · [[ml|Aprendizaje automático]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico)
 
-Base para este ejemplo · [[funcion|Función]] · [[datos|Muestra estadística]]
+Base para este ejemplo · [[datos|Muestra estadística]] · [[funcion|Función]] · [[grad|Gradiente]] · [[matriz|Transformación lineal]] · [[prob|Probabilidad]]
 
 Ayuda opcional · [[grad|Gradiente]] · [[prob|Probabilidad]]
 
@@ -503,6 +503,21 @@ Hacia arriba · [[c|C]]
 > [!tip]- Contraste después del intento
 > El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.
 
+## Complejidad asintótica
+
+**¿Cómo comparar algoritmos sin depender de la máquina?**
+
+Se cuenta cuántas operaciones crecen con el tamaño de la entrada y se ignoran constantes y términos menores.
+
+Ficha · [[complejidad|Complejidad asintótica]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Complejidad%20asint%C3%B3tica)
+
+Base para este ejemplo · [[algoritmo|Algoritmo]] · [[funcion|Función]]
+
+Un algoritmo hace 3n² + 100n pasos. ¿Cuál es su orden y por qué domina?
+
+> [!tip]- Contraste después del intento
+> O(n²): para n grande, n² crece más rápido que n y las constantes no cambian el orden.
+
 ## Comportamiento indefinido
 
 Ficha · [[comportamiento-indefinido|Comportamiento indefinido]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Comportamiento%20indefinido)
@@ -806,6 +821,21 @@ Base para este ejemplo · [[derivada|Derivada]] · [[algebra|Ecuación]]
 > [!tip]- Contraste después del intento
 > El término h² se reduce a un cuarto. Con precisión finita acaba dominando el redondeo.
 
+## Dirección de memoria
+
+**¿Cómo nombrar el lugar donde está un dato?**
+
+Cada byte direccionable tiene un número; leer o escribir usa ese número para seleccionar la posición.
+
+Ficha · [[direccion|Dirección de memoria]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Direcci%C3%B3n%20de%20memoria)
+
+Base para este ejemplo · [[byte|Byte]]
+
+Si un int de 4 bytes empieza en la dirección 1000, ¿en qué dirección empieza el siguiente int de un array?
+
+> [!tip]- Contraste después del intento
+> En 1004: la aritmética de direcciones avanza en bytes, y el tamaño del tipo decide el salto.
+
 ## Dirección virtual
 
 Ficha · [[direccion-virtual|Dirección virtual]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Direcci%C3%B3n%20virtual)
@@ -841,7 +871,7 @@ En la recta real usa el valor absoluto de la diferencia. La distancia no es nega
 
 Ficha · [[distancia|Distancia]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Distancia)
 
-Base para este ejemplo · [[numero|Número natural]]
+Base para este ejemplo · [[real|Número real]]
 
 Ayuda opcional · [[fraccion|Fracción]]
 
@@ -1487,7 +1517,7 @@ Para toda tolerancia positiva de salida debe existir un radio positivo de entrad
 
 Ficha · [[limite|Límite]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%ADmite)
 
-Base para este ejemplo · [[funcion|Función]] · [[distancia|Distancia]] · [[cuantificador|Cuantificador]]
+Base para este ejemplo · [[cuantificador|Cuantificador]] · [[distancia|Distancia]] · [[funcion|Función]] · [[real|Número real]]
 
 Ayuda opcional · [[prueba|Demostración]]
 
@@ -1499,6 +1529,21 @@ Para f(x)=2x cerca de 3, ¿qué radio basta para error menor que ε?
 
 > [!tip]- Contraste después del intento
 > ε/2, porque la distancia a 6 es dos veces la distancia a 3.
+
+## Lista enlazada
+
+**¿Cómo guardar una secuencia que crece sin mover los elementos ya guardados?**
+
+Cada nodo guarda un valor y la dirección del siguiente; insertar cambia punteros en lugar de copiar.
+
+Ficha · [[lista-enlazada|Lista enlazada]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Lista%20enlazada)
+
+Base para este ejemplo · [[puntero|Puntero]]
+
+¿Por qué acceder al elemento i cuesta más en una lista enlazada que en un array?
+
+> [!tip]- Contraste después del intento
+> Hay que recorrer i nodos desde el inicio; el array calcula la dirección directamente.
 
 ## Llamada al sistema
 
@@ -2158,7 +2203,7 @@ Un puntero a objeto en C puede designar un objeto mediante su dirección. Su val
 
 Ficha · [[puntero|Puntero]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Puntero)
 
-Base para este ejemplo · [[objeto|Objeto]] · [[memoria|Memoria]]
+Base para este ejemplo · [[objeto|Objeto]] · [[direccion|Dirección de memoria]] · [[tipo|Tipo de dato]] · [[array|Array]]
 
 Ayuda opcional · [[array|Array]]
 
@@ -2208,6 +2253,21 @@ Explora por debajo · [[experimento|Control experimental]]
 
 > [!tip]- Contraste después del intento
 > Se requiere otra prueba sin verla.
+
+## Recursión
+
+**¿Cómo resolver un problema apoyándose en versiones más pequeñas de sí mismo?**
+
+Una definición recursiva tiene casos base y una regla que reduce el problema; la inducción demuestra que termina y es correcta.
+
+Ficha · [[recursion|Recursión]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Recursi%C3%B3n)
+
+Base para este ejemplo · [[funcion|Función]] · [[induccion|Inducción matemática]]
+
+¿Qué pasa con una función factorial que no tiene caso base para 0?
+
+> [!tip]- Contraste después del intento
+> Se llama a sí misma sin fin hasta agotar la pila: el caso base es parte de la corrección.
 
 ## Red de computadores
 
@@ -2432,6 +2492,21 @@ Ficha · [[sumador-completo|Sumador completo]] · [Wikipedia](https://es.wikiped
 
 Explica Sumador completo con un ejemplo propio y un caso límite.
 
+## Tabla hash
+
+**¿Cómo encontrar un valor por su clave sin recorrer todo?**
+
+Una función hash convierte la clave en un índice del array; las colisiones se resuelven con listas o sondeo.
+
+Ficha · [[tabla-hash|Tabla hash]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Tabla%20hash)
+
+Base para este ejemplo · [[array|Array]] · [[funcion|Función]]
+
+Si dos claves distintas dan el mismo índice, ¿se pierde una de ellas?
+
+> [!tip]- Contraste después del intento
+> No, si la tabla resuelve colisiones; sí se degrada el tiempo si hay demasiadas.
+
 ## TCP
 
 **¿Cómo entregar un flujo ordenado pese a pérdidas?**
@@ -2452,6 +2527,21 @@ Hacia arriba · [[http|HTTP]] · [[socket|Socket]]
 
 > [!tip]- Contraste después del intento
 > El receptor puede leer fragmentos o varios envíos juntos.
+
+## Tipo de dato
+
+**¿Cómo saber qué significan unos bytes?**
+
+Un tipo fija el conjunto de valores posibles, cuántos bytes ocupan y qué operaciones admiten.
+
+Ficha · [[tipo|Tipo de dato]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Tipo%20de%20dato)
+
+Base para este ejemplo · [[byte|Byte]] · [[conjunto|Conjunto]]
+
+Los mismos cuatro bytes, ¿pueden ser un int y un float con valores distintos?
+
+> [!tip]- Contraste después del intento
+> Sí: el patrón de bits es igual, pero cada tipo lo interpreta con una codificación diferente.
 
 ## Trampa
 

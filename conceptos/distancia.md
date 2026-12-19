@@ -8,7 +8,7 @@ area: matematicas-elementales
 temario:
   - own-mel-09
 requiere:
-  - numero
+  - real
 recomienda:
   - fraccion
 mecanismos:

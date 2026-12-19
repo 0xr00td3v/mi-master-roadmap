@@ -4,9 +4,7 @@ titulo: Fracción
 aliases:
   - racional
   - fracciones
-area: gestion-de-datos
-temario:
-  - cs-dm-analytics
+area: matematicas-elementales
 requiere:
   - numero
   - division

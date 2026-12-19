@@ -4,9 +4,7 @@ titulo: Probabilidad
 aliases:
   - probabilidades
   - azar
-area: matematicas-elementales
-temario:
-  - own-mel-10
+area: probabilidad-y-estadistica
 requiere:
   - conjunto
   - fraccion

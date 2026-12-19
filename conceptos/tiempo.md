@@ -4,9 +4,7 @@ titulo: Latencia
 aliases:
   - rendimiento
   - tiempo de respuesta
-area: sistemas-embebidos
-temario:
-  - own-emb-02
+area: redes-y-comunicaciones
 requiere:
   - medida
 recomienda:

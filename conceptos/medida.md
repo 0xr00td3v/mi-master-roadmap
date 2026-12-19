@@ -4,9 +4,7 @@ titulo: Medición
 aliases:
   - magnitud
   - unidades
-area: circuitos-y-electronica
-temario:
-  - ce-cae2
+area: fisica-para-computacion
 requiere:
   - numero
   - objeto

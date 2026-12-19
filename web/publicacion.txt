@@ -1023,3 +1023,9 @@ conceptos/vector.md
 conceptos/virtual.md
 conceptos/waitpid.md
 guia/Atlas 2.md
+conceptos/direccion.md
+conceptos/tipo.md
+conceptos/recursion.md
+conceptos/lista-enlazada.md
+conceptos/tabla-hash.md
+conceptos/complejidad.md

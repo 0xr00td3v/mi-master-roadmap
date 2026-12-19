@@ -3,9 +3,7 @@ id: suma
 titulo: Suma
 aliases:
   - adición
-area: economia-de-la-ingenieria
-temario:
-  - swe-15-6
+area: matematicas-elementales
 requiere:
   - numero
 mecanismos:

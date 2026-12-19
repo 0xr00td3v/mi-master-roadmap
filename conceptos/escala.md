@@ -4,9 +4,7 @@ titulo: Escala
 aliases:
   - semejanza geométrica
   - escalado
-area: biologia
-temario:
-  - own-bio-01
+area: fisica-para-computacion
 requiere:
   - producto
   - medida

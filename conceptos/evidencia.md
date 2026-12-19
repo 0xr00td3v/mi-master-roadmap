@@ -3,9 +3,7 @@ id: evidencia
 titulo: Evidencia
 aliases:
   - epistemología
-area: interaccion-persona-computador
-temario:
-  - cs-hci-user
+area: filosofia-de-la-ciencia
 requiere:
   - objeto
 problema: ¿Qué respalda una afirmación?

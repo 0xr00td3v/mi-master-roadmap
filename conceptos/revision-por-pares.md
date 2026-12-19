@@ -1,9 +1,7 @@
 ---
 id: revision-por-pares
 titulo: Revisión por pares
-area: etica-sociedad-y-derecho
-temario:
-  - cs-sep-communication
+area: metodo-cientifico-y-empirico
 requiere: []
 prueba: Explica Revisión por pares con un ejemplo propio y un caso límite.
 nucleo: false

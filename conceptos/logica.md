@@ -4,9 +4,7 @@ titulo: Proposición
 aliases:
   - lógica
   - proposiciones
-area: requisitos
-temario:
-  - swe-1-3
+area: logica-y-demostracion
 requiere:
   - objeto
 problema: ¿Qué podría ser verdadero o falso?

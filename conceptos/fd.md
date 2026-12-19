@@ -4,9 +4,7 @@ titulo: Descriptor de archivo
 aliases:
   - file descriptor
   - fd
-area: paradigmas-y-lenguajes
-temario:
-  - cs-fpl-scripting
+area: sistemas-operativos
 requiere:
   - estado
 recomienda:
