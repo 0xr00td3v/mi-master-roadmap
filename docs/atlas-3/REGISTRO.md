@@ -2,7 +2,7 @@
 
 Registro persistente del encargo [01_CLAUDE.md](01_CLAUDE.md). Si se corta el trabajo, se retoma desde «Siguiente acción», sin volver a planificar.
 
-## Estado · 2026-12-19
+## Estado · 2026-12-19 (segunda sesión)
 
 | Bloque | Estado | Comprobación |
 | --- | --- | --- |
@@ -10,22 +10,25 @@ Registro persistente del encargo [01_CLAUDE.md](01_CLAUDE.md). Si se corta el tr
 | 2 · Web: tres puertas, 12 actividades, diagnóstico, áreas, niveles, módulos, rutas, «¿qué necesito antes?» con regreso | hecho | `web/navegador.py` a 1360 y 390 px · `web validar` |
 | 3 · Lecciones completas con fuentes verificadas | 8 hechas | `test_atlas3.test_lecciones_completas_y_citadas`, código de las lecciones ejecutado |
 | 4 · Pruebas, registro y subida | hecho | ver «Pruebas» |
+| 5 · Python ejecutable con pruebas automáticas | hecho | `navegador.py` ejecuta un ejercicio, lo corrige y corta un bucle infinito |
+| 6 · Vista Hoy e inicio simplificado | hecho | `navegador.py`; `Inicio.md` con una sola entrada; Obsidian oculta el temario anterior |
+| 7 · Lecciones del camino principal y proyecto de salida | 7 nuevas | `test_atlas3`: secciones, citas, bloques de Python que compilan |
 
-Último identificador revisado: `pixel`.
+Último identificador revisado: `proyecto-contador`.
 
 ## Qué hay, con honestidad
 
 | Tipo | Cantidad | Qué significa |
 | --- | --- | --- |
 | Actividades listas | 12 | Entrada desde cero, con pista, ayuda por error, segundo intento, caso nuevo y solución separada |
-| Lecciones | 8 | Entender, hacer, profundizar, errores, ejercicios con solución, evaluación y fuentes consultadas |
-| Fichas de referencia | 187 | Las fichas anteriores: problema, prueba, a veces resumen citado; 13 son borradores |
-| Pendientes | 1 037 | Título, módulo, bases propuestas y fuentes del módulo. **No** son lecciones y la web lo dice |
+| Lecciones | 15 | Entender, hacer, profundizar, errores, ejercicios con solución (varios ejecutables en la web), evaluación y fuentes consultadas |
+| Fichas de referencia | 186 | Las fichas anteriores: problema, prueba, a veces resumen citado; 13 son borradores |
+| Pendientes | 1 032 | Título, módulo, bases propuestas y fuentes del módulo. **No** son lecciones y la web lo dice |
 | Módulos / áreas / ramas / rutas | 89 / 9 / 60 / 27 | Navegables; sus preguntas, retos y fuentes vienen del paquete |
 | Ítems de diagnóstico | 9 | Dos casos distintos cada uno; un fallo remite a un concepto concreto |
 | Metas («quiero aprender…») | 6 | Transformer (4 modos), foto, CPU, web, buscador, primer programa |
 
-Lecciones: `funcion-con-parametros`, `acarreo`, `demostracion-por-casos` (las tres continuaciones de las doce actividades) y `promedio-ponderado`, `producto-escalar`, `softmax`, `atencion`, `pixel` (metas Transformer y foto). Todas están marcadas `estado_redaccion: borrador`, `autor_esqueleto: ia`: las escribió la IA y nadie las ha revisado todavía.
+Lecciones: `funcion-con-parametros`, `acarreo`, `demostracion-por-casos` (las tres continuaciones de las doce actividades) y `promedio-ponderado`, `producto-escalar`, `softmax`, `atencion`, `pixel` (metas Transformer y foto). Segunda sesión: `valor-posicional`, `sistema-binario`, `asignacion`, `condicional`, `bucle`, `caso-de-prueba` y el `proyecto-contador` (salida del ciclo básico, nuevo en `ampliaciones.json`). Todas están marcadas `estado_redaccion: borrador`, `autor_esqueleto: ia`: las escribió la IA y nadie las ha revisado todavía.
 
 ## Decisiones (reversibles)
 
@@ -58,6 +61,8 @@ Las 8 lecciones citan solo lo consultado:
 - MIT 6.042J (2015), §1.7.
 - Wikipedia: «Media ponderada», «Producto escalar» y «Píxel» (es); «Softmax function» (en).
 - MathWorld, «Softmax Function».
+- Python Tutorial §3.1.1, §3.2, §4.1, §4.2 y §4.3; Python Reference §7.3 (`assert`).
+- Wikipedia (es): «Sistema binario» y «Notación posicional».
 - arXiv:1706.03762v7, §3.2 y §3.2.1, ec. (1).
 
 No se reprodujo ningún entrenamiento ni resultado experimental.
@@ -65,7 +70,7 @@ No se reprodujo ningún entrenamiento ni resultado experimental.
 ## Pruebas
 
 - `python3 atlas3/verificar.py atlas3/ATLAS.json` · correcto.
-- `python3 -B sistema/comprobar.py` · 57 pruebas OK, `errores=0`.
+- `python3 -B sistema/comprobar.py` · 58 pruebas OK, `errores=0`.
 - `python3 estudio.py web validar` · 7/7.
 - `python3 web/navegador.py`, a 1360 y 390 px. Comprueba:
   - teclado en la actividad 1, el error con segundo intento, la recarga y el botón Atrás;
@@ -78,8 +83,8 @@ No se reprodujo ningún entrenamiento ni resultado experimental.
 
 ## Pendiente
 
-1. Revisar a mano las 8 lecciones. Si están bien, pasarlas de `borrador` a `revisado`.
-2. Escribir lecciones para el resto del ciclo básico, en orden de bases y empezando por lo que usan las actividades: `sistema-binario`, `bit`, `dos-estados-distinguibles`, `algoritmo`, `bucle`, `condicion` y `estado`.
+1. Revisar a mano las 15 lecciones. Si están bien, pasarlas de `borrador` a `revisado`.
+2. Escribir lecciones para el resto del ciclo básico, en orden de bases. Las ideas de las actividades (correspondencia uno a uno, pseudocódigo, expresión, depuración…) ya se enseñan en la propia actividad; lo siguiente es `bit`, `algoritmo`, `estado`, `variable` en C y los módulos activos (Números y álgebra, Pensar con precisión, Programación en C).
 3. Las 28 unidades CS2023 marcadas «Parcial». Para cada una hay que fijar la competencia que falta, una fuente, el módulo receptor, una actividad y un criterio de aceptación. No se ha empezado.
 4. Revisar las 86 `bases_propuestas` con la pregunta: «¿qué paso concreto no podría hacer el estudiante sin esta base?».
 5. Choque de títulos: la ficha `matriz` se titula «Transformación lineal» y Atlas 3 tiene `matriz` y `transformacion-lineal` por separado. Hay que decidir si se retitula o se divide.
@@ -87,4 +92,4 @@ No se reprodujo ningún entrenamiento ni resultado experimental.
 
 ## Siguiente acción
 
-Escribir la lección `sistema-binario`. Es la base que más usan las actividades 7–9 y el acarreo. Luego seguir con la lista del punto 2 y, al terminar cada una, actualizar este registro.
+Escribir la lección `bit` (pasar la ficha a lección) y después `algoritmo` y `estado`. Al terminar cada una, actualizar este registro.

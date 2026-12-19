@@ -13,7 +13,7 @@ Universidad personal de computación, matemáticas, física e ingeniería, de ce
 Necesitas Python 3.10+ y, para la web, Node.js 22+ con npm.
 
 ```bash
-python3 estudio.py web servir   # lector local en http://127.0.0.1:4321/, se rehace al guardar en Obsidian
+python3 estudio.py web servir   # http://127.0.0.1:4321/ · Hoy, lecciones y Python sin conexión; se rehace al guardar en Obsidian
 python3 estudio.py hoy          # un paso por cada rama activa y los repasos que tocan
 python3 estudio.py programa     # el roadmap, rama por rama
 python3 estudio.py listo objeto "Cuaderno 1, p. 3: distingo edición y copia"

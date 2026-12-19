@@ -276,3 +276,8 @@ thead td { font: 700 12px var(--mono); color: var(--faint); }
 .cmd { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .cmd code { font-size: 12.5px; }
 .boton.copiar { font-size: 11px; padding: 1px 8px; margin: 0; }
+@media (max-width: 760px) {
+  .barra nav { gap: 10px; font-size: 13px; flex-wrap: wrap; }
+  .marca { font-size: 18px; }
+  #tema { margin-left: auto; }
+}
