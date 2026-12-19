@@ -91,8 +91,8 @@ Para compartir una ficha selecciona solo su ruta con git add, revisa `git diff -
 
 - **No encuentra estudio.py**. Comprueba la ruta con pwd y ls. Vuelve a la raíz.
 - **El panel muestra otra fecha**. Ejecuta hoy y vuelve a abrir la nota. Comprueba el reloj del equipo.
-- **Falta una definición**. Revisa el nombre Def · Término.md, el título y la línea de definición. Regenera con hoy.
-- **Índices desactualizados**. Ejecuta hoy y luego validar. Si falla, revisa el último enlace añadido.
+- **Falta una definición**. Revisa `conceptos/<id>.md`: el id debe coincidir con el nombre del archivo y el cuerpo empezar por `# Título`. Regenera con `python3 estudio.py indices`.
+- **Índices desactualizados**. Ejecuta `python3 estudio.py indices` y luego validar. Si falla, revisa el último enlace añadido.
 - **Faltan retos con avances**. Recupera el número y archivo originales antes de modificar el historial.
 - **Push rechazado**. Guarda las ediciones, consulta git fetch origin y git status -sb. Si las ramas divergen, revisa el historial antes de elegir cómo integrarlas.
 

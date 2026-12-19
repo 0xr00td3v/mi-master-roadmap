@@ -23,7 +23,7 @@ python3 estudio.py importar-eventos ~/atlas-eventos.json
 
 Usa `python3 estudio.py listo objeto "tu evidencia real"` o `python3 estudio.py reintentar objeto "qué falló"`. Sustituye los ejemplos por tu trabajo. También se admiten F1 a F7 y números de reto de 1 a 15.
 
-Los intentos distinguen Sin empezar, En curso, Demostrado y Consolidado. Para consolidar, supera la prueba inicial y dos repasos con al menos catorce días entre el primero y el último repaso. Los intervalos son 1, 3, 7, 14 y 30 días. Un fallo reinicia la secuencia. Dos éxitos el mismo día la avanzan una vez.
+Los intentos distinguen Sin empezar, En curso, Demostrado y Consolidado. Para consolidar, supera la prueba inicial y dos repasos con al menos catorce días entre el primero y el último repaso. Los intervalos son 1, 3, 7, 14 y 30 días. Un repaso solo cuenta en su fecha prevista o después: un éxito anterior queda como práctica y no adelanta el calendario. Un fallo reinicia la secuencia.
 
 Servidor local y CLI comparten `~/.local/share/atlas/progreso.db`. Configura ATLAS_HOME para cambiar la carpeta privada en ambos clientes. Recarga tras registrar desde otro cliente. El historial anterior de aula/avance.json se importa una vez sin borrar el original. En la copia HTML y Pages, Mi espacio permite exportar e importar evidencias del navegador. Haz otra copia desde Mis apuntes para conservar notas, listas y marcas.
 
@@ -45,8 +45,10 @@ Repite el comando para sincronizar. Conserva las líneas anteriores. Cada línea
 
 ## Ampliar el programa
 
-Crea un borrador privado con `python3 estudio.py proponer "Ejemplo nuevo" cs-msf-discrete https://example.org`. Completa el texto y los metadatos. Las fichas de conceptos/ usan un campo por línea con valores JSON. Conserva el id y el nombre de archivo. Para publicar una ficha copia el archivo a conceptos/ y añade su ruta en web/publicacion.txt.
+Crea un borrador privado con `python3 estudio.py proponer "Ejemplo nuevo" cs-msf-discrete https://example.org`. Aparece en `ATLAS_HOME/bandeja`. Completa el texto y las propiedades. Para incorporarlo, muévelo a `conceptos/` y añade su ruta en `web/publicacion.txt`.
 
-Los borradores y sus dependientes quedan fuera de la ruta acreditable. Indica el origen, contrasta la fuente, prueba los ejemplos y cambia revision a "revisado" solo después de verificar. El programa está en rutas/principal.yml con sintaxis JSON compatible con YAML. Solo requiere determina el orden. Las relaciones parte_de, contrasta_con y se_aplica_en amplían el grafo. Los documentos antiguos y sus identificadores siguen disponibles por compatibilidad.
+Las fichas usan YAML estándar: puedes editarlas desde el panel de Propiedades de Obsidian. Campos obligatorios: `id` (igual al nombre del archivo), `titulo`, `area`, `requiere`, `prueba`, `estado_redaccion` (`borrador`, `sin-revisar` o `revisado`) y `autor_esqueleto` (`propio`, `ia` o `importado`). Opcionales: `aliases`, `temario`, `recomienda`, `mecanismos`, `se_aplica_en`, `contrasta_con`, `parte_de`, `lecturas`, `problema`, `mecanismo`, `contraste`, `nucleo`.
+
+Solo `requiere` determina el orden. Un borrador entra en la ruta como **tarea de verificación**: contrasta la ficha con su lectura, prueba los ejemplos y cambia `estado_redaccion: revisado` solo después de verificar. Las fichas importadas del sistema anterior están como `sin-revisar`: puedes estudiarlas, pero ninguna afirmación suya está contrastada por ti todavía.
 
 Ejecuta `python3 -B sistema/comprobar.py` y `python3 estudio.py web validar` antes de publicar. Durante la primera semana registra el punto donde perdiste el hilo, qué fuente ayudó y qué pudiste repetir al día siguiente.

@@ -9,7 +9,7 @@
 | [[Hoy]] | Inicio de sesión | Se regenera, escribe fuera del panel |
 | [[Itinerario]] | Elegir un reto o ruta | Enlaces a tus nuevos retos |
 | aula/retos | Experimentos guiados | Instrucciones y pruebas |
-| aula/conceptos y [[Glosario]] | Una palabra te bloquea | Edita la ficha individual |
+| conceptos/ y [[Glosario]] | Una palabra te bloquea | Edita la ficha `conceptos/<id>.md` |
 | aula/lecturas | Conectar ideas | Explicaciones y ejemplos |
 | aula/fuentes y [[Catálogo]] | Buscar libros, PDF, cursos y código | Edita [[Mis fuentes]] |
 | biblioteca | Revisar referencia y acceso | Consulta las fichas originales |

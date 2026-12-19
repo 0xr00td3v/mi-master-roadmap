@@ -1,6 +1,6 @@
 # Término
 
-Definición de una línea que puedas comprobar. Crea la nota como Def · Término.md en aula/conceptos y haz coincidir el encabezado. Añade alias en las propiedades de Obsidian.
+Definición de dos a cuatro frases que puedas comprobar. Guarda la ficha como conceptos/<id>.md con las propiedades id, titulo, area, requiere, lecturas, prueba, estado_redaccion y autor_esqueleto (ver la guía 07).
 
 ## Por qué existe
 Problema, contexto histórico y alternativa anterior.
