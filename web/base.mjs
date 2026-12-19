@@ -249,23 +249,38 @@ function read() {
   }
 }
 export const profile = read()
+const localToken = document.querySelector('meta[name=atlas-local]')?.content
+export const notesOnDisk = Boolean(localToken)
+let diskTimer
+function saveToDisk() {
+  clearTimeout(diskTimer)
+  diskTimer = setTimeout(() => {
+    fetch('/api/apuntes', {
+      method: 'POST',
+      headers: { 'X-Atlas': localToken, 'Content-Type': 'application/json' },
+      body: JSON.stringify(profile),
+    }).catch(() => toast('No se pudo copiar los apuntes al disco. Exporta una copia.'))
+  }, 1500)
+}
 export function save() {
   try {
     localStorage.setItem(profileKey, JSON.stringify(profile))
+    if (localToken) saveToDisk()
     return true
   } catch {
     toast('Sin almacenamiento local. Descarga una copia antes de salir.')
     return false
   }
 }
+// Marcas de lectura libre. No miden dominio: eso solo lo dan las evidencias del programa.
 export const states = {
-  estudio: 'Estudiando',
-  repaso: 'Por repasar',
+  estudio: 'Leyendo',
+  repaso: 'Releer',
   duda: 'Con dudas',
-  dominado: 'Dominado',
+  dominado: 'Leído',
 }
 export const dot = (k) =>
-  `<span class="status ${profile.states[k] || ''}" title="${states[profile.states[k]] || 'Sin explorar'}"></span>`
+  `<span class="status ${profile.states[k] || ''}" title="${states[profile.states[k]] || 'Sin leer'}"></span>`
 export function download(name, content, type = 'text/markdown') {
   const a = document.createElement('a')
   a.href = URL.createObjectURL(new Blob([content], { type }))

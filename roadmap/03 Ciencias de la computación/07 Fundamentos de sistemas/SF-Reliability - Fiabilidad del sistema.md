@@ -72,7 +72,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja dos componentes redundantes. ¿Qué término de tu cálculo deja de valer si comparten alimentación?
 
-**Si te atascas** · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-reliability --niveles 1`.
+**Si te atascas** · [[prob|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-reliability --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja productor, consumidor y recurso compartido. Sigue una petición completa. Estima demanda y capacidad antes de aumentar solo una de ellas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SF-Reliability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -85,7 +85,7 @@ Dos componentes independientes en serie tienen disponibilidad 0,99 cada uno. ¿C
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sf-reliability --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fiabilidad del sistema](https://es.wikipedia.org/wiki/Special:Search?search=Fiabilidad%20del%20sistema) · System Reliability · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fiabilidad del sistema](https://es.wikipedia.org/wiki/Special:Search?search=Fiabilidad%20del%20sistema) · System Reliability · [[ley-de-amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Distinction between bugs, faults, and failures» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

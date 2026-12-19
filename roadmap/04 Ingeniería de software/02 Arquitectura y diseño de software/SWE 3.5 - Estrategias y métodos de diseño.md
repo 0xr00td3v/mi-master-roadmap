@@ -54,7 +54,7 @@ titulo_original: Software Design Strategies and Methods
 
 Divide por funciones y después por objetos. Compara las modificaciones necesarias ante un mismo cambio.
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-5 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-5 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 3.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -67,7 +67,7 @@ Dos proveedores de calendario usan formatos distintos. ¿Qué patrón permitirí
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-3-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Estrategias y métodos de diseño](https://es.wikipedia.org/wiki/Special:Search?search=Estrategias%20y%20m%C3%A9todos%20de%20dise%C3%B1o) · Software Design Strategies and Methods · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Estrategias y métodos de diseño](https://es.wikipedia.org/wiki/Special:Search?search=Estrategias%20y%20m%C3%A9todos%20de%20dise%C3%B1o) · Software Design Strategies and Methods · [[acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «General Strategies» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

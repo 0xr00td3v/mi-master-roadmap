@@ -69,7 +69,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Distingue imagen medida y reconstruida. ¿Qué transformación debes revelar para que el público interprete la evidencia?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-sep --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-sep --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -82,7 +82,7 @@ Distingue imagen medida y reconstruida. ¿Qué transformación debes revelar par
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sociedad, ética y profesión en gráficos](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20gr%C3%A1ficos) · Society, Ethics, and the Profession · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sociedad, ética y profesión en gráficos](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20gr%C3%A1ficos) · Society, Ethics, and the Profession · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Accessibility in immersive, interactive, and physical computing applications» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

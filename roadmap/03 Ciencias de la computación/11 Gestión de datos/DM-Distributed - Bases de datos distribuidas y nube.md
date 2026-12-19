@@ -61,7 +61,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja dos réplicas y retrasa una escritura. ¿Qué lecturas serían compatibles con cada garantía de consistencia?
 
-**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-distributed --niveles 1`.
+**Si te atascas** · [[estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-distributed --niveles 1`.
 
 **Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Distributed.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -74,12 +74,12 @@ Una lectura desde una réplica devuelve el valor anterior tras escribir. ¿Qué 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-dm-distributed --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Bases de datos distribuidas y nube](https://es.wikipedia.org/wiki/Special:Search?search=Bases%20de%20datos%20distribuidas%20y%20nube) · Distributed Databases/Cloud Computing · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Bases de datos distribuidas y nube](https://es.wikipedia.org/wiki/Special:Search?search=Bases%20de%20datos%20distribuidas%20y%20nube) · Distributed Databases/Cloud Computing · [[indice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Distributed DBMS» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Índice
-> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Un índice ordenado por apellido permite buscar un rango de apellidos. No ordena por edad.
 >

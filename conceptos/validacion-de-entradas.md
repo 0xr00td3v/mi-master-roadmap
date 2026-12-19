@@ -1,19 +1,14 @@
 ---
-id: "validacion-de-entradas"
-titulo: "Validación de entradas"
-alias: []
-unidad: "cs-sec-coding"
+id: validacion-de-entradas
+titulo: Validación de entradas
+area: seguridad
+temario:
+  - cs-sec-coding
 requiere: []
-relaciones: {}
+prueba: Explica Validación de entradas con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Validaci%C3%B3n%20de%20entradas"
-prueba: "Explica Validación de entradas con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-validacion-de-entradas"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Validación de entradas
 

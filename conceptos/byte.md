@@ -1,27 +1,31 @@
 ---
-id: "byte"
-titulo: "Byte"
-alias: ["bytes", "octeto"]
-unidad: "cs-ar-representation"
-requiere: ["bit"]
-relaciones: {}
+id: byte
+titulo: Byte
+aliases:
+  - bytes
+  - octeto
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-representation
+requiere:
+  - bit
+mecanismos:
+  - bit
+problema: ¿Qué unidad mínima direcciona un sistema?
+mecanismo: En C un byte mide un char. En la mayoría de máquinas actuales equivale a ocho bits. Verifica CHAR_BIT.
+prueba: ¿Cuántos patrones caben en un octeto?
+contraste: 256. Interpretarlos como números o texto requiere una convención.
 nucleo: false
-principal: "cs-ar-representation"
-prueba: "¿Cuántos patrones caben en un octeto?"
-contraste: "256. Interpretarlos como números o texto requiere una convención."
-problema: "¿Qué unidad mínima direcciona un sistema?"
-mecanismo: "En C un byte mide un char. En la mayoría de máquinas actuales equivale a ocho bits. Verifica CHAR_BIT."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-byte"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Byte
 
-Unidad mínima direccionable en C. Ocupa lo mismo que un char y contiene CHAR_BIT [[Def · Bit|bits]].
+Unidad mínima direccionable en C. Ocupa lo mismo que un char y contiene CHAR_BIT [[bit|bits]].
 
 **Ejemplo** · Si CHAR_BIT vale 8, un byte tiene 256 patrones. ¿Por qué el entero 256 ya necesita más espacio?
 
-**Conecta** · [[Def · Bit|Bit]] · [[Def · Hexadecimal|Hexadecimal]] · [[Def · Endianness|Endianness]]
+**Conecta** · [[bit|Bit]] · [[hexadecimal|Hexadecimal]] · [[endianness|Endianness]]
 
 **Practica** · [[03 · Bytes y representación]] · [[Glosario]]
 
@@ -37,4 +41,4 @@ Unidad mínima direccionable en C. Ocupa lo mismo que un char y contiene CHAR_BI
 
 **Pista histórica** · En On Holy Wars and a Plea for Peace (1980), Danny Cohen popularizó la terminología de los órdenes de bytes.
 
-[Buscar Byte en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Byte) · [[Seminarios por área]]
+[[Seminarios por área]]

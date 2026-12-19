@@ -17,7 +17,7 @@ Una máquina transforma una tarjeta en dos puntos y dos tarjetas en cuatro. La r
 > [!tip]- Contraste
 > A predice 6 y 8. B predice 8 y 14. Si para tres tarjetas observas 6 con conteo exacto, B falla bajo las condiciones declaradas. Otras reglas podrían coincidir con A en los tres casos. Si el lector omitió una tarjeta, revisa también ese supuesto.
 
-**Capa ética**. Para resolver la desaparición del libro, ¿puedes registrar solo un identificador de préstamo y una fecha? ¿Quién necesita conocer el nombre de la persona? Justifica cuándo borrarías esa relación. Compara [[Def · Minimización de datos]].
+**Capa ética**. Para resolver la desaparición del libro, ¿puedes registrar solo un identificador de préstamo y una fecha? ¿Quién necesita conocer el nombre de la persona? Justifica cuándo borrarías esa relación. Compara [[minimizacion-de-datos|Minimización de datos]].
 
 **Defensa F2** · Distingue observar, inferir y decidir. Propón una prueba pequeña que separe dos explicaciones de un resultado lento sin cambiar dos factores a la vez.
 

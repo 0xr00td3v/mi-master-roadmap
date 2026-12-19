@@ -78,7 +78,7 @@ Títulos de capítulos y secciones tomados de: *Precalculus 2e* © OpenStax (Ric
 
 Compara dos triángulos semejantes. ¿Por qué el seno conserva una razón al cambiar la escala? Busca un ángulo donde el cociente de la tangente falle.
 
-**Si te atascas** · [[Atlas por capas#Seno|Seno]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-08 --niveles 1`.
+**Si te atascas** · [[seno|Seno]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-08 --niveles 1`.
 
 **Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-08.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -91,7 +91,7 @@ Compara dos triángulos semejantes. ¿Por qué el seno conserva una razón al ca
 
 Practica en la terminal con `python3 estudio.py examen --tema own-mel-08 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Trigonometría](https://es.wikipedia.org/wiki/Special:Search?search=Trigonometr%C3%ADa) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Trigonometría](https://es.wikipedia.org/wiki/Special:Search?search=Trigonometr%C3%ADa) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Angles (Precalculus §5.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

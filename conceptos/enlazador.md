@@ -1,27 +1,26 @@
 ---
-id: "enlazador"
-titulo: "Enlazador"
-alias: ["linker"]
-unidad: "cs-fpl-translation"
+id: enlazador
+titulo: Enlazador
+aliases:
+  - linker
+area: compiladores-e-implementacion
+temario:
+  - cs-fpl-translation
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://missing.csail.mit.edu/2020/course-shell/"
+prueba: Explica Enlazador con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://missing.csail.mit.edu/2020/course-shell/"
-prueba: "Explica Enlazador con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-enlazador"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Enlazador
 
-Une [[Def · Archivo objeto|archivos objeto]] y resuelve referencias entre [[Def · Símbolo|símbolos]] para producir otro objeto, una biblioteca o un ejecutable.
+Une [[archivo-objeto|archivos objeto]] y resuelve referencias entre [[simbolo|símbolos]] para producir otro objeto, una biblioteca o un ejecutable.
 
 **Ejemplo** · Si main llama a suma pero olvidas enlazar suma.o, compilar main.c puede funcionar. ¿En qué paso aparecerá la referencia pendiente?
 
-**Conecta** · [[Def · Compilador|Compilador]] · [[Def · Intérprete de órdenes|Intérprete de órdenes]] · [[Def · Bucle|Bucle]]
+**Conecta** · [[compilador|Compilador]] · [[interprete-de-ordenes|Intérprete de órdenes]] · [[bucle|Bucle]]
 
 **Practica** · [[01 · Terminal y primer programa]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Une [[Def · Archivo objeto|archivos objeto]] y resuelve referencias entre [[Def
 
 **Pista histórica** · Ritchie y Thompson describieron en 1974 el papel de la shell de UNIX en The UNIX Time-Sharing System.
 
-[Buscar Enlazador en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Enlazador) · [[Seminarios por área]]
+[[Seminarios por área]]

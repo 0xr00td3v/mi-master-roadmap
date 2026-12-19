@@ -71,7 +71,7 @@ estado: sin-empezar
 
 Señala qué inferencia hizo la IA por ti. Reconstrúyela sin chat y contrasta una afirmación con su fuente original.
 
-**Si te atascas** · [[Atlas por capas#Inferencia|Inferencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-05 --niveles 1`.
+**Si te atascas** · [[inferencia|Inferencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-05 --niveles 1`.
 
 **Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-05.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,7 +84,7 @@ Señala qué inferencia hizo la IA por ti. Reconstrúyela sin chat y contrasta u
 
 Practica en la terminal con `python3 estudio.py examen --tema own-apr-05 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Aprender con IA sin delegar el razonamiento](https://es.wikipedia.org/wiki/Special:Search?search=Aprender%20con%20IA%20sin%20delegar%20el%20razonamiento) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Aprender con IA sin delegar el razonamiento](https://es.wikipedia.org/wiki/Special:Search?search=Aprender%20con%20IA%20sin%20delegar%20el%20razonamiento) · [[recuerdo|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Cognitive offloading» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

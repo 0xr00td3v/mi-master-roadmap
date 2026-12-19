@@ -1,27 +1,27 @@
 ---
-id: "nucleo"
-titulo: "Núcleo"
-alias: ["kernel"]
-unidad: "cs-sf-overview"
-requiere: ["so"]
-relaciones: {}
+id: nucleo
+titulo: Núcleo
+aliases:
+  - kernel
+area: fundamentos-de-sistemas
+temario:
+  - cs-sf-overview
+requiere:
+  - so
+lecturas:
+  - "https://github.com/mit-pdos/xv6-riscv"
+prueba: Explica Núcleo con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://github.com/mit-pdos/xv6-riscv"
-prueba: "Explica Núcleo con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-nucleo"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Núcleo
 
 Parte privilegiada del sistema operativo que gestiona recursos y controla accesos al hardware.
 
-**Ejemplo** · El núcleo comprueba si un [[Def · Proceso|proceso]] tiene permiso para una operación. ¿Por qué no confiar en una dirección enviada por el usuario?
+**Ejemplo** · El núcleo comprueba si un [[proceso|proceso]] tiene permiso para una operación. ¿Por qué no confiar en una dirección enviada por el usuario?
 
-**Conecta** · [[Def · Llamada al sistema|Llamada al sistema]] · [[Def · Trampa|Trampa]] · [[Def · Stub|Stub]]
+**Conecta** · [[sys|Llamada al sistema]] · [[trampa|Trampa]] · [[stub|Stub]]
 
 **Practica** · [[11 · Laboratorio xv6]] · [[Glosario]]
 
@@ -37,4 +37,4 @@ Parte privilegiada del sistema operativo que gestiona recursos y controla acceso
 
 **Pista histórica** · El MIT desarrolló xv6 como sucesor docente de UNIX V6. Compara la edición x86 con RISC-V.
 
-[Buscar Núcleo en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAcleo) · [[Seminarios por área]]
+[[Seminarios por área]]

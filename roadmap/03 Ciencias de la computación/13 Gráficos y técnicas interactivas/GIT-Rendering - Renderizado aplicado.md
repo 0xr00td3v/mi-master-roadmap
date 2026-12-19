@@ -72,7 +72,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Sigue un triángulo desde vértices continuos hasta centros de píxeles. ¿Dónde aparece la discretización?
 
-**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-rendering --niveles 1`.
+**Si te atascas** · [[modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-rendering --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Rendering.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -85,7 +85,7 @@ Dos fragmentos opacos cubren el mismo píxel. ¿Cómo decide el búfer de profun
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-rendering --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Renderizado aplicado](https://es.wikipedia.org/wiki/Special:Search?search=Renderizado%20aplicado) · Applied Rendering and Techniques · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Renderizado aplicado](https://es.wikipedia.org/wiki/Special:Search?search=Renderizado%20aplicado) · Applied Rendering and Techniques · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Object and scene modeling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

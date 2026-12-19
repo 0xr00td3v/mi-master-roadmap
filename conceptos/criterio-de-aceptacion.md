@@ -1,19 +1,14 @@
 ---
-id: "criterio-de-aceptacion"
-titulo: "Criterio de aceptación"
-alias: []
-unidad: "cs-sdf-practices"
+id: criterio-de-aceptacion
+titulo: Criterio de aceptación
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+prueba: Explica Criterio de aceptación con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Criterio%20de%20aceptaci%C3%B3n"
-prueba: "Explica Criterio de aceptación con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-criterio-de-aceptacion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Criterio de aceptación
 

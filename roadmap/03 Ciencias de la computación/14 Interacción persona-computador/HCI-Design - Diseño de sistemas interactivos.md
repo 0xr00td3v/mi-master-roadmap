@@ -87,7 +87,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Especifica los estados de guardar, cancelar y deshacer. ¿Qué dato debe conservarse para revertir la última acción?
 
-**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-design --niveles 1`.
+**Si te atascas** · [[estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-hci-design --niveles 1`.
 
 **Para estudiar un tema concreto** · Define una tarea observable. Dibuja dos secuencias de interacción y prueba una sin color o sin ratón. Separa tu predicción de los datos que faltaría recoger con personas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HCI-Design.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -100,12 +100,12 @@ Especifica los estados de guardar, cancelar y deshacer. ¿Qué dato debe conserv
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-hci-design --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Diseño de sistemas interactivos](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20sistemas%20interactivos) · System Design � · [[Def · Accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Diseño de sistemas interactivos](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20sistemas%20interactivos) · System Design � · [[accesibilidad|Accesibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Prototyping techniques and tools» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Accesibilidad
-> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Un aviso solo rojo pierde significado sin color. Añadir texto de error identifica la causa.
 >

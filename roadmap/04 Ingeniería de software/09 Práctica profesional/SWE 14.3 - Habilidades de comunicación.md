@@ -46,7 +46,7 @@ titulo_original: Communication Skills
 
 Explica la misma decisión a quien la usa y a quien la mantiene. ¿Qué evidencia debe mantenerse en ambas versiones?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-14-3 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-14-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una decisión profesional, sus afectados y el deber aplicable. Separa interés personal de obligación y documenta el mejor argumento contrario. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 14.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Explica 99,9 % de disponibilidad en un mes de 30 días usando tiempo total.
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-14-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Habilidades de comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Habilidades%20de%20comunicaci%C3%B3n) · Communication Skills · [[Def · Revisión por pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Habilidades de comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Habilidades%20de%20comunicaci%C3%B3n) · Communication Skills · [[revision-por-pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Reading, Understanding, and Summarizing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

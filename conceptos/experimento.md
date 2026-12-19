@@ -1,19 +1,26 @@
 ---
-id: "experimento"
-titulo: "Control experimental"
-alias: ["experimento", "método científico"]
-unidad: "swe-18-5"
-requiere: ["modelo", "evidencia"]
-relaciones: {}
+id: experimento
+titulo: Control experimental
+aliases:
+  - experimento
+  - método científico
+area: metodo-cientifico-y-empirico
+requiere:
+  - modelo
+  - evidencia
+recomienda:
+  - datos
+  - hipotesis
+mecanismos:
+  - hipotesis
+  - evidencia
+problema: ¿Qué observación separa dos explicaciones?
+mecanismo: Compara condiciones controladas y anticipa fuentes de confusión y error.
+prueba: ¿Medir de nuevo con otro equipo y otro algoritmo aísla la mejora?
+contraste: No permite atribuirla a uno solo.
 nucleo: false
-principal: "swe-18-5"
-prueba: "¿Medir de nuevo con otro equipo y otro algoritmo aísla la mejora?"
-contraste: "No permite atribuirla a uno solo."
-problema: "¿Qué observación separa dos explicaciones?"
-mecanismo: "Compara condiciones controladas y anticipa fuentes de confusión y error."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-experimento"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Control experimental
 

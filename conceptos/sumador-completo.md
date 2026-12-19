@@ -1,27 +1,26 @@
 ---
-id: "sumador-completo"
-titulo: "Sumador completo"
-alias: ["full adder"]
-unidad: "cs-ar-logic"
+id: sumador-completo
+titulo: Sumador completo
+aliases:
+  - full adder
+area: diseno-digital
+temario:
+  - cs-ar-logic
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://www.nand2tetris.org/project02"
+prueba: Explica Sumador completo con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://www.nand2tetris.org/project02"
-prueba: "Explica Sumador completo con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-sumador-completo"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Sumador completo
 
-Circuito que suma dos [[Def · Bit|bits]] y un [[Def · Acarreo|acarreo]] de entrada y produce un bit de suma y otro de acarreo.
+Circuito que suma dos [[bit|bits]] y un [[acarreo|acarreo]] de entrada y produce un bit de suma y otro de acarreo.
 
 **Ejemplo** · Uno más uno más uno da 11 en binario. ¿Qué salidas corresponden a dos entradas activas?
 
-**Conecta** · [[Def · Acarreo|Acarreo]] · [[Def · Registro|Registro]] · [[Def · HDL|HDL]]
+**Conecta** · [[acarreo|Acarreo]] · [[registro|Registro]] · [[hdl|HDL]]
 
 **Practica** · [[07 · Lógica digital]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Circuito que suma dos [[Def · Bit|bits]] y un [[Def · Acarreo|acarreo]] de ent
 
 **Pista histórica** · Shannon relacionó álgebra booleana y circuitos de relés en su artículo de 1938.
 
-[Buscar Sumador completo en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Sumador%20completo) · [[Seminarios por área]]
+[[Seminarios por área]]

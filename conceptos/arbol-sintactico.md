@@ -1,19 +1,14 @@
 ---
-id: "arbol-sintactico"
-titulo: "Árbol sintáctico"
-alias: []
-unidad: "cs-fpl-translation"
+id: arbol-sintactico
+titulo: Árbol sintáctico
+area: compiladores-e-implementacion
+temario:
+  - cs-fpl-translation
 requiere: []
-relaciones: {}
+prueba: Explica Árbol sintáctico con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol%20sint%C3%A1ctico"
-prueba: "Explica Árbol sintáctico con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-arbol-sintactico"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Árbol sintáctico
 

@@ -48,7 +48,7 @@ titulo_original: Numerical Precision, Accuracy, and Error
 
 Separa error sistemático y variación con cinco lecturas idénticas desplazadas del patrón. ¿Qué mejora promediar y qué permanece?
 
-**Si te atascas** · [[Atlas por capas#Incertidumbre de medida|Incertidumbre de medida]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-10 --niveles 1`.
+**Si te atascas** · [[incertidumbre|Incertidumbre de medida]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-10 --niveles 1`.
 
 **Para estudiar un tema concreto** · Construye un caso con solución conocida. Refina el paso y después la precisión por separado. Compara los errores y explica si tu referencia también es aproximada. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.10.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Un sensor siempre lee 9,8 cuando la referencia es 10. ¿Qué tipo de error sugie
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-10 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Precisión, exactitud y error numérico](https://es.wikipedia.org/wiki/Special:Search?search=Precisi%C3%B3n%2C%20exactitud%20y%20error%20num%C3%A9rico) · Numerical Precision, Accuracy, and Error · [[Def · Cancelación|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Precisión, exactitud y error numérico](https://es.wikipedia.org/wiki/Special:Search?search=Precisi%C3%B3n%2C%20exactitud%20y%20error%20num%C3%A9rico) · Numerical Precision, Accuracy, and Error · [[cancelacion|Cancelación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Error absoluto, relativo y cifras significativas» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

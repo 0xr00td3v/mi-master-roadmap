@@ -60,7 +60,7 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 2* © 
 
 Dibuja el límite del sistema que disipa calor. ¿Por qué el límite ideal de borrar un bit no predice por sí solo el consumo de un portátil?
 
-**Si te atascas** · [[Atlas por capas#Energía|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-04 --niveles 1`.
+**Si te atascas** · [[energia|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-04 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja el sistema y su frontera. Enumera unidades, fuerzas o flujos y una idealización. Deduce una predicción dimensionalmente coherente y estima su incertidumbre. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FIS-04.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -73,7 +73,7 @@ Un procesador disipa 20 W durante cinco minutos. ¿Qué energía debe evacuar a 
 
 Practica en la terminal con `python3 estudio.py examen --tema own-fis-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Termodinámica y límites físicos de la computación](https://es.wikipedia.org/wiki/Special:Search?search=Termodin%C3%A1mica%20y%20l%C3%ADmites%20f%C3%ADsicos%20de%20la%20computaci%C3%B3n) · [[Def · Conservación de energía|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Termodinámica y límites físicos de la computación](https://es.wikipedia.org/wiki/Special:Search?search=Termodin%C3%A1mica%20y%20l%C3%ADmites%20f%C3%ADsicos%20de%20la%20computaci%C3%B3n) · [[conservacion-de-energia|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Energy, power and heat dissipation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

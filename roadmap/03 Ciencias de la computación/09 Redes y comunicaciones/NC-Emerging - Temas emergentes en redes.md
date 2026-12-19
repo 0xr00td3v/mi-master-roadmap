@@ -60,7 +60,7 @@ titulo_original: Emerging Topics
 
 Elige una mejora de red anunciada. Diseña una comparación a igual distancia y tráfico y explica qué resultado la refutaría.
 
-**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-emerging --niveles 1`.
+**Si te atascas** · [[experimento|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-emerging --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Emerging.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -73,7 +73,7 @@ Elige una mejora de red anunciada. Diseña una comparación a igual distancia y 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-nc-emerging --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Temas emergentes en redes](https://es.wikipedia.org/wiki/Special:Search?search=Temas%20emergentes%20en%20redes) · Emerging Topics · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Temas emergentes en redes](https://es.wikipedia.org/wiki/Special:Search?search=Temas%20emergentes%20en%20redes) · Emerging Topics · [[tiempo|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Middleboxes (e.g., advances in usage of AI, intent-based networking, filtering, deep packet inspection, load balancing, NAT, CDN)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

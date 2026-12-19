@@ -10,12 +10,12 @@ Intenta una prueba sin apuntes por disciplina. Escribe tu predicción y explica 
 |---|---|---|
 | Identidad | Distingue ejemplares de una obra y justifica tu criterio | [[F1 · Objeto e identidad]] |
 | Evidencia | Inventa dos explicaciones de una ausencia y un dato que las separe | [[F2 · Evidencia y modelos]] |
-| C | Traza total=0 sumando i desde 0 mientras i sea menor que 4 | [[Def · Bucle]] |
-| Memoria | Con páginas de 16, página 2 en marco 5, traduce 35 | [[Def · Desplazamiento]] |
+| C | Traza total=0 sumando i desde 0 mientras i sea menor que 4 | [[bucle|Bucle]] |
+| Memoria | Con páginas de 16, página 2 en marco 5, traduce 35 | [[desplazamiento|Desplazamiento]] |
 | Lógica | Construye la tabla de XOR y explica en qué fila difiere de OR | [[07 · Lógica digital]] |
-| Matemáticas | Estima el cambio de x² en x=3 con paso 0,1 | [[Def · Derivada]] |
-| Física | Energía de un resorte de 2 N/m estirado 3 m | [[Def · Energía]] |
-| ML | Da un paso desde w=0 para minimizar (w−3)² con tasa 0,25 | [[Def · Gradiente]] |
+| Matemáticas | Estima el cambio de x² en x=3 con paso 0,1 | [[derivada|Derivada]] |
+| Física | Energía de un resorte de 2 N/m estirado 3 m | [[energia|Energía]] |
+| ML | Da un paso desde w=0 para minimizar (w−3)² con tasa 0,25 | [[grad|Gradiente]] |
 
 > [!tip]- Corrección orientativa
 > C suma 0+1+2+3=6. Memoria conserva el resto 3 y obtiene 5×16+3=83. XOR difiere de OR en 11. La derivada predice 0,6 frente a 0,61 real. La energía es ½×2×3²=9 J. El gradiente inicial es −6, así que w pasa a 1,5.

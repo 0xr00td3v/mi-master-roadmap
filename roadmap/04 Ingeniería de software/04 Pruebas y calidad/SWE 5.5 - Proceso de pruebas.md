@@ -45,7 +45,7 @@ titulo_original: Test Process
 
 Traza un defecto desde su informe hasta la prueba de regresión. ¿Qué prueba permite declararlo reproducible?
 
-**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-5 --niveles 1`.
+**Si te atascas** · [[estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-5 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 5.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,12 +58,12 @@ Traza un defecto desde su informe hasta la prueba de regresión. ¿Qué prueba p
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-5-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Proceso de pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20pruebas) · Test Process · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Proceso de pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Proceso%20de%20pruebas) · Test Process · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Staffing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Cobertura
-> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Una prueba que llama a suma(2,3) sin verificar 5 puede recorrer toda la función y pasar con un resultado erróneo.
 >

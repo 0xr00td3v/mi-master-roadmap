@@ -63,7 +63,7 @@ titulo_original: Diversity, Equity, Inclusion, and Accessibility
 
 Desagrega una tasa global de finalización por grupo. Construye un caso donde el promedio oculte una barrera.
 
-**Si te atascas** · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-deia --niveles 1`.
+**Si te atascas** · [[datos|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-deia --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-DEIA.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -76,7 +76,7 @@ Desagrega una tasa global de finalización por grupo. Construye un caso donde el
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-deia --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Diversidad, equidad, inclusión y accesibilidad](https://es.wikipedia.org/wiki/Special:Search?search=Diversidad%2C%20equidad%2C%20inclusi%C3%B3n%20y%20accesibilidad) · Diversity, Equity, Inclusion, and Accessibility · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Diversidad, equidad, inclusión y accesibilidad](https://es.wikipedia.org/wiki/Special:Search?search=Diversidad%2C%20equidad%2C%20inclusi%C3%B3n%20y%20accesibilidad) · Diversity, Equity, Inclusion, and Accessibility · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «How identity impacts and is impacted by computing technologies and environments (academic and professional)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

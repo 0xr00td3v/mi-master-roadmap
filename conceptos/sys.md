@@ -1,27 +1,33 @@
 ---
-id: "sys"
-titulo: "Llamada al sistema"
-alias: ["syscall", "syscalls"]
-unidad: "cs-os-devices"
-requiere: ["so"]
-relaciones: {}
+id: sys
+titulo: Llamada al sistema
+aliases:
+  - syscall
+  - syscalls
+area: sistemas-operativos
+temario:
+  - cs-os-devices
+requiere:
+  - so
+recomienda:
+  - puntero
+mecanismos:
+  - so
+problema: ¿Cómo solicita un programa un servicio protegido?
+mecanismo: En Linux una interfaz definida permite pasar de código de usuario al núcleo para pedir una operación y recibir un resultado.
+prueba: ¿Toda función de biblioteca entra en el núcleo?
+contraste: Una suma local o un cálculo de longitud pueden completarse en modo usuario.
 nucleo: false
-principal: "cs-os-devices"
-prueba: "¿Toda función de biblioteca entra en el núcleo?"
-contraste: "Una suma local o un cálculo de longitud pueden completarse en modo usuario."
-problema: "¿Cómo solicita un programa un servicio protegido?"
-mecanismo: "En Linux una interfaz definida permite pasar de código de usuario al núcleo para pedir una operación y recibir un resultado."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-sys"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Llamada al sistema
 
-Solicitud de un programa al [[Def · Núcleo|núcleo]] mediante la interfaz que ofrece el sistema operativo.
+Solicitud de un programa al [[nucleo|núcleo]] mediante la interfaz que ofrece el sistema operativo.
 
-**Ejemplo** · En xv6, getpid pide el identificador del [[Def · Proceso|proceso]] actual. ¿Qué parte se ejecuta en modo usuario?
+**Ejemplo** · En xv6, getpid pide el identificador del [[proceso|proceso]] actual. ¿Qué parte se ejecuta en modo usuario?
 
-**Conecta** · [[Def · Trampa|Trampa]] · [[Def · Núcleo|Núcleo]] · [[Def · Stub|Stub]]
+**Conecta** · [[trampa|Trampa]] · [[nucleo|Núcleo]] · [[stub|Stub]]
 
 **Practica** · [[11 · Laboratorio xv6]] · [[Glosario]]
 
@@ -37,4 +43,4 @@ Solicitud de un programa al [[Def · Núcleo|núcleo]] mediante la interfaz que 
 
 **Pista histórica** · El MIT desarrolló xv6 como sucesor docente de UNIX V6. Compara la edición x86 con RISC-V.
 
-[Buscar Llamada al sistema en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Llamada%20al%20sistema) · [[Seminarios por área]]
+[[Seminarios por área]]

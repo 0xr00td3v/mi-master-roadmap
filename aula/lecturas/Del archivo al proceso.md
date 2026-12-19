@@ -1,6 +1,6 @@
 # ¿Por qué mi programa sigue imprimiendo el resultado de ayer?
 
-Cambiaste una línea y el [[Def · Compilador|compilador]] mostró un error. Luego ejecutaste el programa y apareció el resultado anterior. El archivo que editaste y el que ejecutaste tienen vidas distintas.
+Cambiaste una línea y el [[compilador|compilador]] mostró un error. Luego ejecutaste el programa y apareció el resultado anterior. El archivo que editaste y el que ejecutaste tienen vidas distintas.
 
 ## Sigue los archivos
 
@@ -16,9 +16,9 @@ cc cuenta.o -o cuenta
 
 1. El preprocesador incorpora las declaraciones de las cabeceras en cuenta.i. Busca printf y distingue su declaración de la llamada.
 2. El compilador traduce el resultado a ensamblador. Busca main en cuenta.s.
-3. El ensamblador produce un [[Def · Archivo objeto|archivo objeto]]. Con `nm cuenta.o` puedes encontrar un [[Def · Símbolo|símbolo]] externo pendiente, como printf. La optimización puede cambiar la llamada.
-4. El [[Def · Enlazador|enlazador]] prepara el ejecutable. En un enlace dinámico parte de la resolución se completa al cargar o ejecutar el programa.
-5. Al pedir la ejecución desde la [[Def · Intérprete de órdenes|shell]], el sistema carga el programa en un [[Def · Proceso|proceso]]. El archivo en disco puede seguir ahí cuando ese proceso termine.
+3. El ensamblador produce un [[archivo-objeto|archivo objeto]]. Con `nm cuenta.o` puedes encontrar un [[simbolo|símbolo]] externo pendiente, como printf. La optimización puede cambiar la llamada.
+4. El [[enlazador|enlazador]] prepara el ejecutable. En un enlace dinámico parte de la resolución se completa al cargar o ejecutar el programa.
+5. Al pedir la ejecución desde la [[interprete-de-ordenes|shell]], el sistema carga el programa en un [[proceso|proceso]]. El archivo en disco puede seguir ahí cuando ese proceso termine.
 
 ## Distingue dos hipótesis
 

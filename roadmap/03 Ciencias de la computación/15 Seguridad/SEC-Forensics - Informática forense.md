@@ -71,7 +71,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Distingue una observación original de su copia de trabajo. ¿Qué registros de procedencia necesita un auditor?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-forensics --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-forensics --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe un activo ficticio y quién puede actuar sobre él. Dibuja la frontera de confianza y comprueba en papel qué permiso mínimo satisface la tarea y cuál sobra. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEC-Forensics.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,7 +84,7 @@ En un ejercicio con archivos ficticios, ¿por qué registrar la huella antes y d
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sec-forensics --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Informática forense](https://es.wikipedia.org/wiki/Special:Search?search=Inform%C3%A1tica%20forense) · Digital Forensics · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Informática forense](https://es.wikipedia.org/wiki/Special:Search?search=Inform%C3%A1tica%20forense) · Digital Forensics · [[priv|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic principles and methodologies for digital forensics» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

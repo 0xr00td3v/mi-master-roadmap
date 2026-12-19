@@ -70,7 +70,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Distingue confidencialidad, integridad y autenticidad para una comunicación legítima. ¿Cuál acredita una identidad verificada?
 
-**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-security --niveles 1`.
+**Si te atascas** · [[priv|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-security --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Security.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -83,7 +83,7 @@ Distingue confidencialidad, integridad y autenticidad para una comunicación leg
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-nc-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Seguridad de redes](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20de%20redes) · Network Security · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Seguridad de redes](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20de%20redes) · Network Security · [[tiempo|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «General intro about security (Threats, vulnerabilities, and countermeasures)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

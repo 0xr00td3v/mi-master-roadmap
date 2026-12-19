@@ -1,19 +1,22 @@
 ---
-id: "imp"
-titulo: "Implicación"
-alias: ["condicional lógico"]
-unidad: "swe-17-1"
-requiere: ["logica"]
-relaciones: {}
+id: imp
+titulo: Implicación
+aliases:
+  - condicional lógico
+area: logica-y-demostracion
+temario:
+  - swe-17-1
+requiere:
+  - logica
+mecanismos:
+  - logica
+problema: ¿Cuándo falla una garantía condicional?
+mecanismo: P implica Q descarta el caso P verdadera y Q falsa.
+prueba: ¿Q verdadera obliga a P?
+contraste: No. Un número puede ser par sin ser múltiplo de cuatro.
 nucleo: false
-principal: "nota-f3-logica-y-condiciones"
-prueba: "¿Q verdadera obliga a P?"
-contraste: "No. Un número puede ser par sin ser múltiplo de cuatro."
-problema: "¿Cuándo falla una garantía condicional?"
-mecanismo: "P implica Q descarta el caso P verdadera y Q falsa."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-imp"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Implicación
 

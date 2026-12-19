@@ -1,27 +1,32 @@
 ---
-id: "array"
-titulo: "Array"
-alias: ["arreglo", "vector de C"]
-unidad: "cs-sdf-fundamentals"
-requiere: ["memoria", "numero"]
-relaciones: {}
+id: array
+titulo: Array
+aliases:
+  - arreglo
+  - vector de C
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
+requiere:
+  - memoria
+  - numero
+mecanismos:
+  - memoria
+problema: ¿Cómo calcular dónde empieza un elemento?
+mecanismo: Un array en C tiene elementos consecutivos de un tipo. El desplazamiento en bytes es el índice por el tamaño del elemento.
+prueba: ¿A cuántos bytes del inicio queda el tercer entero si ocupa cuatro bytes?
+contraste: Ocho. Los índices comienzan en cero.
 nucleo: false
-principal: "cs-sdf-fundamentals"
-prueba: "¿A cuántos bytes del inicio queda el tercer entero si ocupa cuatro bytes?"
-contraste: "Ocho. Los índices comienzan en cero."
-problema: "¿Cómo calcular dónde empieza un elemento?"
-mecanismo: "Un array en C tiene elementos consecutivos de un tipo. El desplazamiento en bytes es el índice por el tamaño del elemento."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-array"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Array
 
 Secuencia contigua de elementos del mismo tipo con índices que en C comienzan en cero.
 
-**Ejemplo** · Para tres enteros los índices válidos son 0, 1 y 2. ¿Qué índice se alcanza si la condición del [[Def · Bucle|bucle]] usa i <= 3?
+**Ejemplo** · Para tres enteros los índices válidos son 0, 1 y 2. ¿Qué índice se alcanza si la condición del [[bucle|bucle]] usa i <= 3?
 
-**Conecta** · [[Def · Puntero|Puntero]] · [[Def · Cadena de C|Cadena de C]] · [[Def · Cortocircuito|Cortocircuito]]
+**Conecta** · [[puntero|Puntero]] · [[cadena-de-c|Cadena de C]] · [[cortocircuito|Cortocircuito]]
 
 **Practica** · [[02 · C y contratos]] · [[Glosario]]
 
@@ -37,4 +42,4 @@ Secuencia contigua de elementos del mismo tipo con índices que en C comienzan e
 
 **Pista histórica** · El estándar ANSI C de 1989 formalizó interfaces portables entre implementaciones de C.
 
-[Buscar Array en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Array) · [[Seminarios por área]]
+[[Seminarios por área]]

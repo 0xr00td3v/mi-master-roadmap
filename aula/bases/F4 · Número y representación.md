@@ -19,4 +19,4 @@ En base diez la posición izquierda representa una decena. En base dos cada posi
 
 **Defensa F4** · Divide 23 objetos en cajas de cinco. Da cociente y resto, reconstruye 23 y represéntalo en binario. Explica por qué un número de carnet que empieza con ceros puede ser mejor etiqueta que cantidad.
 
-**Para leer** · [[MEL-01 - Números y operaciones]] y [[Def · Bit]]. Investiga por qué Leibniz pudo describir aritmética binaria en 1703, mucho antes de las computadoras electrónicas.
+**Para leer** · [[MEL-01 - Números y operaciones]] y [[bit|Bit]]. Investiga por qué Leibniz pudo describir aritmética binaria en 1703, mucho antes de las computadoras electrónicas.

@@ -1,19 +1,16 @@
 ---
-id: "waitpid"
-titulo: "waitpid"
-alias: []
-unidad: "cs-os-process"
+id: waitpid
+titulo: waitpid
+area: sistemas-operativos
+temario:
+  - cs-os-process
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+prueba: Explica waitpid con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
-prueba: "Explica waitpid con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-waitpid"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # waitpid
 
@@ -21,7 +18,7 @@ Función que permite al padre observar cambios de estado de un hijo y recoger su
 
 **Ejemplo** · Si un hijo termina con 7, comprueba WIFEXITED antes de leer WEXITSTATUS. ¿Qué ocurre si terminó por una señal?
 
-**Conecta** · [[Def · Proceso|Proceso]] · [[Def · fork|fork]] · [[Def · exec|exec]]
+**Conecta** · [[proceso|Proceso]] · [[fork|fork]] · [[exec|exec]]
 
 **Practica** · [[08 · Procesos y shell]] · [[Glosario]]
 
@@ -37,4 +34,4 @@ Función que permite al padre observar cambios de estado de un hijo y recoger su
 
 **Pista histórica** · El artículo de UNIX de 1974 explica la separación de creación y ejecución de procesos.
 
-[Buscar waitpid en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=waitpid) · [[Seminarios por área]]
+[[Seminarios por área]]

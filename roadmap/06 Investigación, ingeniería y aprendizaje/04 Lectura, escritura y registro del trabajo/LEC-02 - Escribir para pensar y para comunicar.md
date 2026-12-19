@@ -57,7 +57,7 @@ estado: sin-empezar
 
 Subraya premisas y conclusión de un párrafo propio. Redáctalo de nuevo dejando explícito un supuesto que dabas por obvio.
 
-**Si te atascas** · [[Atlas por capas#Inferencia|Inferencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-lec-02 --niveles 1`.
+**Si te atascas** · [[inferencia|Inferencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-lec-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Aísla una afirmación y su evidencia. Redáctala sin copiar, registra la ubicación y vuelve al original. Señala una salvedad que tu versión haya perdido. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "LEC-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Reformula «el nuevo método es mucho mejor» como afirmación verificable.
 
 Practica en la terminal con `python3 estudio.py examen --tema own-lec-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Escribir para pensar y para comunicar](https://es.wikipedia.org/wiki/Special:Search?search=Escribir%20para%20pensar%20y%20para%20comunicar) · [[Def · Trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Escribir para pensar y para comunicar](https://es.wikipedia.org/wiki/Special:Search?search=Escribir%20para%20pensar%20y%20para%20comunicar) · [[trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Explaining in one's own words» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

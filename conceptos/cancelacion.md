@@ -1,19 +1,14 @@
 ---
-id: "cancelacion"
-titulo: "Cancelación"
-alias: []
-unidad: "own-num-02"
+id: cancelacion
+titulo: Cancelación
+area: analisis-numerico
+temario:
+  - own-num-02
 requiere: []
-relaciones: {}
+prueba: Explica Cancelación con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Cancelaci%C3%B3n"
-prueba: "Explica Cancelación con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-cancelacion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Cancelación
 

@@ -57,7 +57,7 @@ estado: sin-empezar
 
 Separa en una página predicción, observación y corrección fechada. ¿Podría un tercero reproducir el orden de los hechos?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-lec-03 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-lec-03 --niveles 1`.
 
 **Para estudiar un tema concreto** · Aísla una afirmación y su evidencia. Redáctala sin copiar, registra la ubicación y vuelve al original. Señala una salvedad que tu versión haya perdido. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "LEC-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Separa en una página predicción, observación y corrección fechada. ¿Podría
 
 Practica en la terminal con `python3 estudio.py examen --tema own-lec-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Cuaderno de investigación, errores y diagramas propios](https://es.wikipedia.org/wiki/Special:Search?search=Cuaderno%20de%20investigaci%C3%B3n%2C%20errores%20y%20diagramas%20propios) · [[Def · Trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Cuaderno de investigación, errores y diagramas propios](https://es.wikipedia.org/wiki/Special:Search?search=Cuaderno%20de%20investigaci%C3%B3n%2C%20errores%20y%20diagramas%20propios) · [[trazabilidad|Trazabilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Laboratory notebooks» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -49,7 +49,7 @@ titulo_original: Discrete Probability
 
 Usa una moneda sesgada en dos rondas. Deriva la distribución del número de caras e indica exactamente dónde introduces independencia.
 
-**Si te atascas** · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-9 --niveles 1`.
+**Si te atascas** · [[prob|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-9 --niveles 1`.
 
 **Para estudiar un tema concreto** · Indica la población o el espacio de resultados. Construye una tabla pequeña y cambia el mecanismo de selección. ¿Qué frecuencia o estimación deja de ser comparable? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.9.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -62,7 +62,7 @@ Con dos dados justos independientes, ¿qué probabilidad tiene sumar siete?
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-9 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Probabilidad discreta](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20discreta) · Discrete Probability · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Probabilidad discreta](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20discreta) · Discrete Probability · [[cond|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Espacio muestral de dos lanzamientos de dados» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

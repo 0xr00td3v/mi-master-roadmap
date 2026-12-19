@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Reconstruye dos columnas de observaciones agregadas con igual proporción y tamaños distintos. ¿Qué afirmación no se puede deducir de esos porcentajes?
 
-**Si te atascas** · [[Atlas por capas#Fracción|Fracción]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-bioinf-01 --niveles 1`.
+**Si te atascas** · [[fraccion|Fracción]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-bioinf-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Trabaja con una tabla ficticia de recuentos agregados. Distingue lo medido del tratamiento estadístico. Compara denominadores y explica qué interpretación excede los datos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "BIOINF-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,12 +70,12 @@ Dos catálogos incluyen 12 registros de una clase. Sus totales son 60 y 120. ¿Q
 
 Practica en la terminal con `python3 estudio.py examen --tema own-bioinf-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Interpretación de una matriz de datos agregados](https://es.wikipedia.org/wiki/Special:Search?search=Interpretaci%C3%B3n%20de%20una%20matriz%20de%20datos%20agregados) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Interpretación de una matriz de datos agregados](https://es.wikipedia.org/wiki/Special:Search?search=Interpretaci%C3%B3n%20de%20una%20matriz%20de%20datos%20agregados) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Denominador común» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> {'id': 'fraccion', 'nombre': 'Fracción', 'alias': ['racional', 'fracciones', 'proporciones'], 'base': ['numero', 'division'], 'ayuda': ['entero'], 'debajo': ['division'], 'problema': '¿Cómo representar una parte sin depender del tamaño del corte?', 'mecanismo': 'El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.', 'prueba': '¿Es un medio siempre mayor que un tercio en cantidad física?', 'contraste': 'Solo si comparas partes de la misma unidad o conoces sus tamaños.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n'}
+> {'id': 'fraccion', 'nombre': 'Fracción', 'alias': ['racional', 'fracciones'], 'base': ['numero', 'division'], 'ayuda': ['entero'], 'debajo': ['division'], 'problema': '¿Cómo representar una parte sin depender del tamaño del corte?', 'mecanismo': 'El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.', 'prueba': '¿Es un medio siempre mayor que un tercio en cantidad física?', 'contraste': 'Solo si comparas partes de la misma unidad o conoces sus tamaños.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n'}
 >
 > Un cero en una tabla puede indicar ausencia de registros, sin probar ausencia real.
 >

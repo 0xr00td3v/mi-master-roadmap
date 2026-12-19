@@ -1,19 +1,14 @@
 ---
-id: "presupuesto-de-cuadro"
-titulo: "Presupuesto de cuadro"
-alias: []
-unidad: "cs-git-fundamentals"
+id: presupuesto-de-cuadro
+titulo: Presupuesto de cuadro
+area: graficos-y-tecnicas-interactivas
+temario:
+  - cs-git-fundamentals
 requiere: []
-relaciones: {}
+prueba: Explica Presupuesto de cuadro con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Presupuesto%20de%20cuadro"
-prueba: "Explica Presupuesto de cuadro con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-presupuesto-de-cuadro"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Presupuesto de cuadro
 

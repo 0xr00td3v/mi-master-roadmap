@@ -70,7 +70,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Sigue una instrucción desde lectura hasta escritura. Localiza qué depende de la instrucción anterior.
 
-**Si te atascas** · [[Atlas por capas#Procesador|Procesador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-organization --niveles 1`.
+**Si te atascas** · [[cpu|Procesador]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-organization --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Organization.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -83,7 +83,7 @@ Una instrucción necesita el resultado de la anterior. ¿Qué problema surge en 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-organization --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Organización funcional](https://es.wikipedia.org/wiki/Special:Search?search=Organizaci%C3%B3n%20funcional) · Functional Organization · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Organización funcional](https://es.wikipedia.org/wiki/Special:Search?search=Organizaci%C3%B3n%20funcional) · Functional Organization · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Implementation of simple datapaths, including instruction pipelining, hazard detection, and resolution (e.g., stalls, forwarding)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

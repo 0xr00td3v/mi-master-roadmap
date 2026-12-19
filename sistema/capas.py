@@ -33,18 +33,26 @@ def rows(path, columns, optional=()):
             yield {key: value.strip() for key, value in row.items()}
 
 
-def graph(path=DATA/"ideas.tsv"):
+def graph(path=ROOT/"conceptos"):
+    """Red de ideas construida desde las fichas de conceptos/ (la única fuente)."""
+    try:
+        from sistema import ficha
+    except ImportError:  # ejecutado como script desde sistema/
+        import ficha
     ideas, lookup = {}, {}
-    fields = "id nombre alias base ayuda debajo problema mecanismo prueba contraste"
-    for row in rows(path, fields, ("alias", *LINKS)):
-        key = row["id"]
-        if key in ideas or not re.fullmatch("[a-z][a-z0-9-]*", key):
-            raise SystemExit(f"Id repetido o inválido en {path.name} · {key}")
-        ideas[key] = row
-        for field in LINKS:
-            row[field] = row[field].split()
-        row["alias"] = [s.strip() for s in row["alias"].split(";") if s.strip()]
+    for file in sorted(Path(path).glob("*.md")):
+        fields, body = ficha.parse(file.read_text(encoding="utf8"), str(file))
+        key = fields.get("id")
+        if key in ideas or not re.fullmatch("[a-z][a-z0-9-]*", key or "") or key != file.stem:
+            raise SystemExit(f"Id repetido o inválido en {file.name} · {key}")
+        row = dict(id=key, nombre=fields.get("titulo", ""), alias=list(fields.get("aliases", [])),
+                   base=list(fields.get("requiere", [])), ayuda=list(fields.get("recomienda", [])),
+                   debajo=list(fields.get("mecanismos", [])),
+                   **{f: fields.get(f) or "" for f in ("problema", "mecanismo", "prueba", "contraste")})
+        if not row["nombre"]:
+            raise SystemExit(f"Falta el título en {file.name}")
         row["wiki"] = wiki(row["nombre"])
+        ideas[key] = row
         for term in [row["nombre"], *row["alias"]]:
             if lookup.setdefault(norm(term), key) != key:
                 raise SystemExit(f"Nombre ambiguo · {term}")
@@ -100,26 +108,27 @@ def activities(nodes, ideas, path=DATA/"unidades.tsv"):
 
 
 def ref(row):
-    return "[[Atlas por capas#" + row["nombre"] + "|" + row["nombre"] + "]]"
+    return "[[" + row["id"] + "|" + row["nombre"] + "]]"
 
 
 def generate(ideas, units):
     lines = ["# Atlas por capas", "[[Antes de programar]] · [[Estudiar por capas]] · [[Glosario]]",
              "Elige una pregunta. Baja un paso, comprueba una predicción y vuelve con Atrás. "
              "Las bases se eligieron para este ejemplo. Las exploraciones muestran otra escala, "
-             "una construcción o un mecanismo posible. Edita aula/capas/ideas.tsv para ampliar esta página."]
+             "una construcción o un mecanismo posible. Esta página se genera desde conceptos/: edita la ficha, no este archivo."]
     for row in sorted(ideas.values(), key=lambda x: norm(x["nombre"])):
         name = row["nombre"]
-        local = ROOT/"aula/conceptos"/("Def · "+name+".md")
-        lines += ["## "+name, "**"+row["problema"]+"**", row["mecanismo"],
-                  f"[Wikipedia]({row['wiki']})" + (f" · [[{local.stem}]]" if local.exists() else "")]
+        lines += ["## "+name] + (["**"+row["problema"]+"**"] if row["problema"] else []) + \
+                 ([row["mecanismo"]] if row["mecanismo"] else []) + [f"Ficha · {ref(row)} · [Wikipedia]({row['wiki']})"]
         for field, label in LINKS.items():
             if row[field]:
                 lines.append(label+" · "+" · ".join(ref(ideas[k]) for k in row[field]))
         parents = [ref(v) for v in ideas.values() if row["id"] in v["debajo"]]
         if parents:
             lines.append("Hacia arriba · "+" · ".join(parents))
-        lines += [row["prueba"], "> [!tip]- Contraste después del intento\n> "+row["contraste"]]
+        lines.append(row["prueba"])
+        if row["contraste"]:
+            lines.append("> [!tip]- Contraste después del intento\n> "+row["contraste"])
     (DATA/"Atlas por capas.md").write_text("\n\n".join(lines)+"\n", encoding="utf8")
     payload = json.dumps([ideas, units], ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     template = (ROOT/"sistema/explorador.html").read_text(encoding="utf8")
@@ -145,9 +154,9 @@ def register(commands):
 
 def detect(text, ideas, lookup, glossary):
     refs = {}
-    for name, (aliases, _) in glossary.items():
+    for name, (aliases, _, key) in glossary.items():
         for term in [name, *aliases]:
-            refs[norm(term)] = (f"[[Def · {name}|{name}]]", name)
+            refs[norm(term)] = (f"[[{key}|{name}]]", name)
     refs.update({k: (ref(ideas[v]), ideas[v]["nombre"]) for k,v in lookup.items()})
     options = sorted((k for k in refs if k), key=len, reverse=True)
     pattern = r"(?<!\w)(?:" + "|".join(map(re.escape, options)) + r")(?!\w)"

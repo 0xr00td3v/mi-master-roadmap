@@ -46,7 +46,7 @@ titulo_original: Abstraction and Encapsulation
 
 Dibuja una interfaz y dos implementaciones. ¿Qué detalle oculto se filtra si el usuario depende del tiempo de respuesta?
 
-**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-3 --niveles 1`.
+**Si te atascas** · [[modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Explicita objetivo, restricciones y margen de error. Compara dos diseños bajo la misma carga y muestra una condición en que cambie tu preferencia. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Dibuja una interfaz y dos implementaciones. ¿Qué detalle oculto se filtra si e
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-18-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Abstracción y encapsulación](https://es.wikipedia.org/wiki/Special:Search?search=Abstracci%C3%B3n%20y%20encapsulaci%C3%B3n) · Abstraction and Encapsulation · [[Def · Restricción de diseño|Restricción de diseño]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Abstracción y encapsulación](https://es.wikipedia.org/wiki/Special:Search?search=Abstracci%C3%B3n%20y%20encapsulaci%C3%B3n) · Abstraction and Encapsulation · [[restriccion-de-diseno|Restricción de diseño]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Levels of Abstraction» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

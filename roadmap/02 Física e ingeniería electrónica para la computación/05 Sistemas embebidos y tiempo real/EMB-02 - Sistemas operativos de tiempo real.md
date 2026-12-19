@@ -45,7 +45,7 @@ estado: sin-empezar
 
 Dibuja liberación, espera y ejecución de dos tareas. Construye un caso donde el tiempo medio sea bueno y se incumpla un plazo.
 
-**Si te atascas** · [[Atlas por capas#Latencia|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-emb-02 --niveles 1`.
+**Si te atascas** · [[tiempo|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-emb-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa el comportamiento lógico del tiempo disponible. Traza una entrada, una interrupción y una salida. Calcula el margen cuando coinciden dos eventos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "EMB-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Una tarea tarda hasta 3 ms y otra la bloquea 4 ms. ¿Puedes garantizar un plazo 
 
 Practica en la terminal con `python3 estudio.py examen --tema own-emb-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sistemas operativos de tiempo real](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20operativos%20de%20tiempo%20real) · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sistemas operativos de tiempo real](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20operativos%20de%20tiempo%20real) · [[plazo-de-ejecucion|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Real-time scheduling (rate monotonic, EDF)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,19 +1,25 @@
 ---
-id: "contrato"
-titulo: "Contrato"
-alias: ["requisito", "especificación"]
-unidad: "cs-sdf-practices"
-requiere: ["imp"]
-relaciones: {}
-nucleo: false
-principal: "cs-sdf-practices"
-prueba: "¿Qué falta en «procesar rápido»?"
+id: contrato
+titulo: Contrato
+aliases:
+  - requisito
+  - especificación
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
+requiere:
+  - imp
+recomienda:
+  - modelo
+mecanismos:
+  - imp
+problema: ¿Qué puede esperar alguien que usa un componente?
+mecanismo: Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio.
+prueba: ¿Qué falta en «procesar rápido»?
 contraste: "Carga, entorno, métrica, umbral y forma de comprobarlos."
-problema: "¿Qué puede esperar alguien que usa un componente?"
-mecanismo: "Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-contrato"
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Contrato
 

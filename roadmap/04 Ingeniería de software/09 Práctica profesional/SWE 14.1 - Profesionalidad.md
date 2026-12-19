@@ -50,7 +50,7 @@ titulo_original: Professionalism
 
 Identifica un conflicto entre plazo y deber de informar una limitación. ¿A quién afecta cada opción?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-14-1 --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-14-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una decisión profesional, sus afectados y el deber aplicable. Separa interés personal de obligación y documenta el mejor argumento contrario. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 14.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -63,7 +63,7 @@ Descubres una limitación que invalida una medición publicada. ¿Qué harías?
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-14-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Profesionalidad](https://es.wikipedia.org/wiki/Special:Search?search=Profesionalidad) · Professionalism · [[Def · Revisión por pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Profesionalidad](https://es.wikipedia.org/wiki/Special:Search?search=Profesionalidad) · Professionalism · [[revision-por-pares|Revisión por pares]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Accreditation, Certification and Qualification, and Licensing 1.1.1. Accreditation 1.1.2. Certification and Qualification 1.1.3. Licensing» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

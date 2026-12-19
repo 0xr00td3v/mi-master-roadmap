@@ -47,7 +47,7 @@ titulo_original: Software Configuration Management Tools
 
 Dibuja dos ramas que comparten historial. ¿Por qué un commit con dos padres obliga a generalizar de árbol a grafo?
 
-**Si te atascas** · [[Atlas por capas#Árbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-7 --niveles 1`.
+**Si te atascas** · [[arbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-7 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 8.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Dibuja dos ramas que comparten historial. ¿Por qué un commit con dos padres ob
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-8-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Herramientas de gestión de la configuración](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20gesti%C3%B3n%20de%20la%20configuraci%C3%B3n) · Software Configuration Management Tools · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Herramientas de gestión de la configuración](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20gesti%C3%B3n%20de%20la%20configuraci%C3%B3n) · Software Configuration Management Tools · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Control de versiones y etiquetado de entregas» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

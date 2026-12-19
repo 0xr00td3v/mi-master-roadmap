@@ -47,7 +47,7 @@ estado: sin-empezar
 
 Dibuja dos ondas distintas que coinciden en instantes enteros. Separa el error temporal del redondeo de amplitud.
 
-**Si te atascas** · [[Atlas por capas#Muestreo|Muestreo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sen-02 --niveles 1`.
+**Si te atascas** · [[muestreo|Muestreo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-sen-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una señal y sus muestras con escala. Intenta construir otra señal que produzca las mismas lecturas. Declara qué restricción permitiría distinguirlas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEN-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Dibuja dos ondas distintas que coinciden en instantes enteros. Separa el error t
 
 Practica en la terminal con `python3 estudio.py examen --tema own-sen-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Muestreo y cuantificación](https://es.wikipedia.org/wiki/Special:Search?search=Muestreo%20y%20cuantificaci%C3%B3n) · [[Def · Muestreo|Muestreo]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Muestreo y cuantificación](https://es.wikipedia.org/wiki/Special:Search?search=Muestreo%20y%20cuantificaci%C3%B3n) · [[muestreo|Muestreo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Sampling theorem» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

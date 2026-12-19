@@ -42,7 +42,7 @@ titulo_original: Requirements Analysis
 
 Traduce dos restricciones a predicados. Encuentra una entrada que cumpla ambas o explica por qué son incompatibles.
 
-**Si te atascas** · [[Atlas por capas#Proposición|Proposición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-3 --niveles 1`.
+**Si te atascas** · [[logica|Proposición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Transforma una frase ambigua en dos interpretaciones. Identifica quién decide y escribe una prueba de aceptación que produzca resultados distintos para cada una. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 1.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -55,7 +55,7 @@ Un requisito pide borrar todos los datos y otro conservar auditorías durante un
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-1-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20requisitos) · Requirements Analysis · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20requisitos) · Requirements Analysis · [[criterio-de-aceptacion|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic Requirements Analysis» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

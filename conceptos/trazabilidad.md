@@ -1,19 +1,14 @@
 ---
-id: "trazabilidad"
-titulo: "Trazabilidad"
-alias: []
-unidad: "cs-sdf-practices"
+id: trazabilidad
+titulo: Trazabilidad
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+prueba: Explica Trazabilidad con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Trazabilidad"
-prueba: "Explica Trazabilidad con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-trazabilidad"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Trazabilidad
 

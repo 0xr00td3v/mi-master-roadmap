@@ -54,7 +54,7 @@ titulo_original: Sustainability Issues
 
 Define la unidad funcional de una comparación de equipos. Separa energía de fabricación, uso y vida útil.
 
-**Si te atascas** · [[Atlas por capas#Energía|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-sep --niveles 1`.
+**Si te atascas** · [[energia|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-sep --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -67,7 +67,7 @@ Fabricar un equipo cuesta 300 kg de CO₂ equivalente y usarlo ahorra 50 kg anua
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sostenibilidad del hardware](https://es.wikipedia.org/wiki/Special:Search?search=Sostenibilidad%20del%20hardware) · Sustainability Issues · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sostenibilidad del hardware](https://es.wikipedia.org/wiki/Special:Search?search=Sostenibilidad%20del%20hardware) · Sustainability Issues · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Environmental impacts of implementation decisions» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

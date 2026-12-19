@@ -46,7 +46,7 @@ titulo_original: Empirical Methods and Experimental Techniques
 
 Desmonta una afirmación causal en tratamiento, resultado y variables de confusión. Formula una predicción refutable.
 
-**Si te atascas** · [[Atlas por capas#Causalidad|Causalidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-4 --niveles 1`.
+**Si te atascas** · [[causalidad|Causalidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Plantea dos hipótesis que expliquen el mismo dato. Diseña una observación en que difieran, fija el criterio antes de mirar y declara una explicación alternativa. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Desmonta una afirmación causal en tratamiento, resultado y variables de confusi
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-18-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Métodos empíricos y técnicas experimentales](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20emp%C3%ADricos%20y%20t%C3%A9cnicas%20experimentales) · Empirical Methods and Experimental Techniques · [[Def · Control experimental|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Métodos empíricos y técnicas experimentales](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todos%20emp%C3%ADricos%20y%20t%C3%A9cnicas%20experimentales) · Empirical Methods and Experimental Techniques · [[experimento|Control experimental]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Designed Experiment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -67,7 +67,7 @@ titulo_original: Fundamental Issues
 
 Define qué observa un agente y qué optimiza. Encuentra una solución que maximice la puntuación pero incumpla la intención.
 
-**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-introduction --niveles 1`.
+**Si te atascas** · [[modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-introduction --niveles 1`.
 
 **Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-Introduction.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -80,7 +80,7 @@ Define qué observa un agente y qué optimiza. Encuentra una solución que maxim
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ai-introduction --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Cuestiones fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Cuestiones%20fundamentales) · Fundamental Issues · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Cuestiones fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Cuestiones%20fundamentales) · Fundamental Issues · [[generalizacion|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview of AI problems, Examples of successful recent AI applications» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

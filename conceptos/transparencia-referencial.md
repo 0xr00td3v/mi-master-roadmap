@@ -1,19 +1,14 @@
 ---
-id: "transparencia-referencial"
-titulo: "Transparencia referencial"
-alias: []
-unidad: "cs-fpl-functional"
+id: transparencia-referencial
+titulo: Transparencia referencial
+area: paradigmas-y-lenguajes
+temario:
+  - cs-fpl-functional
 requiere: []
-relaciones: {}
+prueba: Explica Transparencia referencial con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Transparencia%20referencial"
-prueba: "Explica Transparencia referencial con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-transparencia-referencial"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Transparencia referencial
 

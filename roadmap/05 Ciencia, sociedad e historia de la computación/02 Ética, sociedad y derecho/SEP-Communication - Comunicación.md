@@ -60,7 +60,7 @@ titulo_original: Communication
 
 Reescribe una alerta técnica para personas afectadas. ¿Qué incertidumbre y acciones deberían quedar explícitas?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-communication --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sep-communication --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa descripción, norma y juicio de valor. Identifica quién asume el coste y construye la objeción más fuerte de esa parte. Cita jurisdicción y fecha si invocas una ley. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEP-Communication.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -73,7 +73,7 @@ Reescribe una alerta técnica para personas afectadas. ¿Qué incertidumbre y ac
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sep-communication --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Comunicaci%C3%B3n) · Communication · [[Def · Minimización de datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Comunicación](https://es.wikipedia.org/wiki/Special:Search?search=Comunicaci%C3%B3n) · Communication · [[minimizacion-de-datos|Minimización de datos]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Oral, written, and electronic team and group communication» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

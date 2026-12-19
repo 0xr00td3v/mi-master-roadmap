@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Desenrolla dos arcos concéntricos en rectas. Deduce el giro por diferencia de longitudes y describe cómo falsaría la predicción una rueda que patina.
 
-**Si te atascas** · [[Atlas por capas#Ángulo|Ángulo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-rob-01 --niveles 1`.
+**Si te atascas** · [[angulo|Ángulo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-rob-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa posición real, lectura e inferencia. Traza dos desplazamientos y repite con un pequeño sesgo constante. Explica cómo y dónde se acumula el error. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "ROB-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Las ruedas recorren 0,2 y 0,3 m en un giro con separación 0,5 m. ¿Qué cambio 
 
 Practica en la terminal con `python3 estudio.py examen --tema own-rob-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Odometría de un robot diferencial](https://es.wikipedia.org/wiki/Special:Search?search=Odometr%C3%ADa%20de%20un%20robot%20diferencial) · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Odometría de un robot diferencial](https://es.wikipedia.org/wiki/Special:Search?search=Odometr%C3%ADa%20de%20un%20robot%20diferencial) · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Marco del robot» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

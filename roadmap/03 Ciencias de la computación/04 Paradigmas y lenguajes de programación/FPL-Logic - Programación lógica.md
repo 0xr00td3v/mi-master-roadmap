@@ -71,7 +71,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja hechos y variables compartidas en una regla. Elimina una coincidencia y construye una conclusión espuria.
 
-**Si te atascas** · [[Atlas por capas#Implicación|Implicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-logic --niveles 1`.
+**Si te atascas** · [[imp|Implicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-logic --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Logic.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,7 +84,7 @@ De padre(A,B) y padre(B,C), ¿qué regla permite deducir abuelo(A,C)?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-logic --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Programación lógica](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20l%C3%B3gica) · Logic Programming · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Programación lógica](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20l%C3%B3gica) · Logic Programming · [[transparencia-referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Universal vs existential quantifiers.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -123,7 +123,7 @@ def make_index():
             raise SystemExit("Clave de idea duplicada · " + key)
         pages[key] = dict(title=idea["nombre"], stem=idea["nombre"], kind="idea", idea=k,
                           aliases=idea["alias"], text=local["text"] if local else "",
-                          path=local["path"] if local else "aula/capas/ideas.tsv")
+                          path=local["path"] if local else f"conceptos/{k}.md")
         if local:
             local["redirect"] = key
     for stem, key in names.items():
@@ -164,9 +164,28 @@ def build(check=False):
             print("Web lista · web/dist/index.html", flush=True)
 
 
+def save_notes(profile):
+    """Copia en disco de los apuntes del navegador. Conserva las diez últimas versiones."""
+    if not isinstance(profile, dict) or not isinstance(profile.get("notes", {}), dict):
+        raise ValueError("Formato de apuntes incorrecto")
+    from datetime import datetime
+    folder = atlas.home()/"apuntes-web"
+    folder.mkdir(exist_ok=True)
+    raw = json.dumps(profile, ensure_ascii=False, indent=1)
+    target = atlas.home()/"apuntes-web.json"
+    tmp = target.with_suffix(".tmp")
+    tmp.write_text(raw, encoding="utf8")
+    tmp.replace(target)
+    copy = folder/(datetime.now().strftime("%Y%m%d-%H%M%S")+".json")
+    copy.write_text(raw, encoding="utf8")
+    for old in sorted(folder.glob("*.json"))[:-10]:
+        old.unlink()
+    return {"guardado": str(target), "notas": len(profile.get("notes", {}))}
+
+
 def stamp():
     files = [MANIFEST, ROOT/"rutas/principal.yml", ROOT/"rutas/especializaciones/series.json", *(ROOT/p for p in public_paths()), *WEB.glob("*.mjs"), *WEB.glob("*.css"),
-             WEB/"index.html", *capas.DATA.glob("*.tsv")]
+             WEB/"index.html", *capas.DATA.glob("*.tsv"), *(ROOT/"conceptos").glob("*.md")]
     return tuple(p.stat().st_mtime_ns for p in files)
 
 
@@ -181,7 +200,7 @@ def serve(port):
 
     class Atlas(BaseHTTPRequestHandler):
         def do_POST(self):
-            if (self.path not in ("/api/eventos","/api/wiki") or self.headers.get("Host") not in
+            if (self.path not in ("/api/eventos","/api/wiki","/api/apuntes") or self.headers.get("Host") not in
                     (f"127.0.0.1:{port}", f"localhost:{port}") or self.headers.get("X-Atlas") != token):
                 return self.send_error(403)
             try:
@@ -189,7 +208,9 @@ def serve(port):
                 if not 0 < size <= 8_000_000:
                     return self.send_error(413)
                 request = json.loads(self.rfile.read(size))
-                if self.path == "/api/wiki":
+                if self.path == "/api/apuntes":
+                    events = save_notes(request)
+                elif self.path == "/api/wiki":
                     from sistema.recursos import wiki
                     key, lang = request
                     events = wiki(cards[key],lang)

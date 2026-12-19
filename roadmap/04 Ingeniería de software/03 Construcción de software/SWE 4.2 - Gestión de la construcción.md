@@ -49,7 +49,7 @@ titulo_original: Managing Construction
 
 Dibuja dependencias entre tres tareas de construcción. ¿Qué puede avanzar en paralelo sin rehacer trabajo?
 
-**Si te atascas** · [[Atlas por capas#Árbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-4-2 --niveles 1`.
+**Si te atascas** · [[arbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-4-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Explica qué propiedad hace comprensible una modificación pequeña. Compara dos versiones con el mismo comportamiento y razona sobre lectura, prueba y mantenimiento. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 4.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -62,7 +62,7 @@ Tres funciones dependen de un lector común todavía incompleto. ¿Cómo avanzar
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-4-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión de la construcción](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20la%20construcci%C3%B3n) · Managing Construction · [[Def · Contrato|Contrato]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión de la construcción](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20la%20construcci%C3%B3n) · Managing Construction · [[contrato|Contrato]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Construction in Life Cycle Models» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

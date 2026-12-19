@@ -27,9 +27,12 @@ class Programa(unittest.TestCase):
         steps = [k for stage in self.data["etapas"] for k in stage["pasos"]]
         self.assertEqual(len(steps),len(set(steps)))
         self.assertEqual(len(self.data["piloto"]),15)
+        verify = {k for stage in self.data["etapas"] for k in stage["verificar"]}
         for i,k in enumerate(steps):
-            self.assertNotEqual(self.cards[k]["revision"],"borrador")
+            self.assertEqual(self.cards[k]["revision"]=="borrador", k in verify, k)
             self.assertTrue(set(self.cards[k]["requiere"]) <= set(steps[:i]))
+        for stage in self.data["etapas"]:
+            self.assertEqual(stage["pendientes"], [], stage["etapa"])
         with self.assertRaises(ValueError):
             atlas.order({"a":{"requiere":["b"]},"b":{"requiere":["a"]}},["a"])
 
@@ -56,6 +59,41 @@ class Programa(unittest.TestCase):
         self.assertEqual(state(["01","02","16"])["estado"],"Consolidado")
         self.assertEqual(atlas.next_step(self.data,{}),"objeto")
         self.assertEqual(atlas.next_step(self.data,{"objeto":state(["01"])}),"objeto")
+
+    def test_repaso_adelantado_no_avanza(self):
+        def state(days):
+            return atlas.states([atlas.event("objeto","folio",True,"2020-01-"+day) for day in days])["objeto"]
+        seguidos = state(["01","02","03","04","05"])
+        self.assertEqual(seguidos["etapa"],2)
+        self.assertEqual(seguidos["repaso"],"2020-01-12")
+        self.assertEqual(seguidos["practicas"],2)
+        self.assertNotEqual(state(["01","02","05","12"])["estado"],"Consolidado")
+        self.assertEqual(state(["01","02","05","12"])["etapa"],3)
+        fallo = atlas.states([atlas.event("objeto","x",True,"2020-01-01"),
+                              atlas.event("objeto","x",False,"2020-01-02")])["objeto"]
+        self.assertEqual((fallo["etapa"],fallo["estado"],fallo["repaso"]),(-1,"En curso","2020-01-03"))
+
+    def test_apuntes_en_disco(self):
+        for i in range(12):
+            result = sitio.save_notes({"notes": {"derivada": f"nota {i}"}, "states": {}})
+        self.assertEqual(result["notas"], 1)
+        saved = json.loads((self.path/"apuntes-web.json").read_text(encoding="utf8"))
+        self.assertEqual(saved["notes"]["derivada"], "nota 11")
+        self.assertLessEqual(len(list((self.path/"apuntes-web").glob("*.json"))), 10)
+        with self.assertRaises(ValueError):
+            sitio.save_notes(["no es un perfil"])
+
+    def test_cuaderno_obsidian(self):
+        source = self.path/"apuntes.json"
+        source.write_text(json.dumps({"notes": {"idea-puntero": "p+3 se forma, *(p+3) no", "vacia": " "}}))
+        self.assertEqual(atlas.import_notes(source, self.data), 1)
+        self.assertEqual(atlas.import_notes(source, self.data), 0)
+        note = (self.path/"cuaderno/notas/puntero.md").read_text(encoding="utf8")
+        self.assertIn('conceptos: ["[[puntero]]"]', note)
+        self.assertTrue((self.path/"cuaderno/plantillas/experimento.md").exists())
+        import tarfile
+        with tarfile.open(atlas.backup()) as tar:
+            self.assertIn("cuaderno/notas/puntero.md", tar.getnames())
 
     def test_wikipedia_local(self):
         fixture = {"query":{"pages":[dict(title="Derivada",extract="Cambio instantáneo",

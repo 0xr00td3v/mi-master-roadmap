@@ -70,7 +70,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja tiempo de vida de un objeto y visibilidad de su nombre por separado. Busca un intervalo en que difieran.
 
-**Si te atascas** · [[Atlas por capas#Memoria|Memoria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-systems --niveles 1`.
+**Si te atascas** · [[memoria|Memoria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-systems --niveles 1`.
 
 **Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Systems.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -83,7 +83,7 @@ Dibuja tiempo de vida de un objeto y visibilidad de su nombre por separado. Busc
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-systems --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Modelo de ejecución y de memoria](https://es.wikipedia.org/wiki/Special:Search?search=Modelo%20de%20ejecuci%C3%B3n%20y%20de%20memoria) · Systems Execution and Memory Model · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Modelo de ejecución y de memoria](https://es.wikipedia.org/wiki/Special:Search?search=Modelo%20de%20ejecuci%C3%B3n%20y%20de%20memoria) · Systems Execution and Memory Model · [[arbol-sintactico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Data structures for translation, execution, translation, and code mobility such as stack, heap, aliasing (sharing using pointers), indexed sequence and string» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

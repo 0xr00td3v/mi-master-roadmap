@@ -48,7 +48,7 @@ titulo_original: Software Quality Management Process
 
 Distingue prevenir un defecto de detectarlo y repararlo. Construye un ejemplo con costes en etapas distintas.
 
-**Si te atascas** · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-2 --niveles 1`.
+**Si te atascas** · [[coste|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 12.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Distingue prevenir un defecto de detectarlo y repararlo. Construye un ejemplo co
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-12-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión de la calidad](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20la%20calidad) · Software Quality Management Process · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión de la calidad](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20la%20calidad) · Software Quality Management Process · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Quality Improvement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

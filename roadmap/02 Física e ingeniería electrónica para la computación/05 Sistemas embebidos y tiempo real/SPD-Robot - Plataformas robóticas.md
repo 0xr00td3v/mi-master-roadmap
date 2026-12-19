@@ -76,7 +76,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa sensor, estimador y actuador. Identifica qué variable puede seguir siendo desconocida incluso si el sensor funciona.
 
-**Si te atascas** · [[Atlas por capas#Estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-robot --niveles 1`.
+**Si te atascas** · [[estado|Estado]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-robot --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa el comportamiento lógico del tiempo disponible. Traza una entrada, una interrupción y una salida. Calcula el margen cuando coinciden dos eventos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SPD-Robot.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -89,12 +89,12 @@ Un robot de dos ruedas iguales avanza con la derecha más rápida que la izquier
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-spd-robot --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Plataformas robóticas](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20rob%C3%B3ticas) · Robot Platforms · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Plataformas robóticas](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20rob%C3%B3ticas) · Robot Platforms · [[plazo-de-ejecucion|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Types of robotic platforms and devices» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Plazo de ejecución
-> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados', 'autómata finito'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
+> {'id': 'estado', 'nombre': 'Estado', 'alias': ['máquina de estados'], 'base': ['modelo'], 'ayuda': ['funcion'], 'debajo': ['bit'], 'problema': '¿Qué parte del pasado influye en la siguiente decisión?', 'mecanismo': 'Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.', 'prueba': '¿Cuántos estados bastan para indicar si el número de pulsos fue par?', 'contraste': 'Dos. Alterna en cada pulso.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Estado'}
 >
 > Un ciclo de 10 ms con 3 ms de lectura y 6 de cálculo deja 1 ms para salida.
 >

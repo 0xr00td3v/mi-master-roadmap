@@ -58,7 +58,7 @@ titulo_original: Simulation
 
 Convierte velocidad en desplazamiento durante un paso. Cambia solo la duración del paso y compara tiempos finales iguales.
 
-**Si te atascas** · [[Atlas por capas#Derivada|Derivada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-simulation --niveles 1`.
+**Si te atascas** · [[derivada|Derivada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-simulation --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Simulation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -71,7 +71,7 @@ Para una velocidad constante de 3 m/s, ¿qué desplazamiento corresponde a un pa
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-simulation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Simulación](https://es.wikipedia.org/wiki/Special:Search?search=Simulaci%C3%B3n) · Simulation · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Simulación](https://es.wikipedia.org/wiki/Special:Search?search=Simulaci%C3%B3n) · Simulation · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Collision detection and response» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

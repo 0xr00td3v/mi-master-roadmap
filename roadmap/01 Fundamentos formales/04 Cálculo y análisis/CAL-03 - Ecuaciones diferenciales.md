@@ -57,7 +57,7 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 2* © OpenStax (
 
 Para y′=y sustituye dos múltiplos distintos de la exponencial. ¿Qué información adicional selecciona uno y por qué no basta la tasa relativa?
 
-**Si te atascas** · [[Atlas por capas#Derivada|Derivada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cal-03 --niveles 1`.
+**Si te atascas** · [[derivada|Derivada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cal-03 --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija dominio y cuantificadores. Dibuja un caso regular y otro de frontera. Justifica el paso al límite o identifica el supuesto exacto que lo impide. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "CAL-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Verifica si y=5e^(−2t) satisface y′=−2y con y(0)=5.
 
 Practica en la terminal con `python3 estudio.py examen --tema own-cal-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Ecuaciones diferenciales](https://es.wikipedia.org/wiki/Special:Search?search=Ecuaciones%20diferenciales) · [[Def · Derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Ecuaciones diferenciales](https://es.wikipedia.org/wiki/Special:Search?search=Ecuaciones%20diferenciales) · [[derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «First-order ODEs» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

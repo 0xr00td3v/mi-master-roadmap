@@ -71,7 +71,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Calcula una expresión dos veces. Añade una dependencia del reloj y explica qué sustitución antes válida deja de estar justificada.
 
-**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-functional --niveles 1`.
+**Si te atascas** · [[funcion|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-functional --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Functional.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,7 +84,7 @@ Evalúa filtrar pares y luego duplicar en [1,2,3]. ¿Conmutan ambas operaciones?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-functional --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Programación funcional](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20funcional) · Functional Programming · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Programación funcional](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20funcional) · Functional Programming · [[transparencia-referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Lambda expressions and evaluation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

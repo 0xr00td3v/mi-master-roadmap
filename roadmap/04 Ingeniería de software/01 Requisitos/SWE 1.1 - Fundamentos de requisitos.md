@@ -49,7 +49,7 @@ titulo_original: Software Requirements Fundamentals
 
 Separa una necesidad del mecanismo propuesto para satisfacerla. Imagina dos diseños que permitan la misma prueba final.
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-1 --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Transforma una frase ambigua en dos interpretaciones. Identifica quién decide y escribe una prueba de aceptación que produzca resultados distintos para cada una. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 1.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -62,7 +62,7 @@ Distingue «exportar notas» de «exportar 500 notas en menos de cinco segundos�
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-1-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20requisitos) · Software Requirements Fundamentals · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20requisitos) · Software Requirements Fundamentals · [[criterio-de-aceptacion|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Definition of a Software Requirement» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

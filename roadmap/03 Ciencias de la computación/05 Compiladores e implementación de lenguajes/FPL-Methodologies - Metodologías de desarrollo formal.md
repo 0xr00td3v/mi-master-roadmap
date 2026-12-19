@@ -59,7 +59,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Descompón la verificación de un bucle en inicio, preservación, salida y terminación. Omite una y exhibe qué queda sin probar.
 
-**Si te atascas** · [[Atlas por capas#Invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-methodologies --niveles 1`.
+**Si te atascas** · [[invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-methodologies --niveles 1`.
 
 **Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Methodologies.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -72,7 +72,7 @@ Para sumar los primeros k elementos, ¿qué invariante relaciona acumulador e í
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-methodologies --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Metodologías de desarrollo formal](https://es.wikipedia.org/wiki/Special:Search?search=Metodolog%C3%ADas%20de%20desarrollo%20formal) · Formal Development Methodologies · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Metodologías de desarrollo formal](https://es.wikipedia.org/wiki/Special:Search?search=Metodolog%C3%ADas%20de%20desarrollo%20formal) · Formal Development Methodologies · [[arbol-sintactico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Especificación por precondiciones y postcondiciones» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

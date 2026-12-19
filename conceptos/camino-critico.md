@@ -1,19 +1,14 @@
 ---
-id: "camino-critico"
-titulo: "Camino crítico"
-alias: []
-unidad: "cs-pdc-evaluation"
+id: camino-critico
+titulo: Camino crítico
+area: computacion-paralela-y-distribuida
+temario:
+  - cs-pdc-evaluation
 requiere: []
-relaciones: {}
+prueba: Explica Camino crítico con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Camino%20cr%C3%ADtico"
-prueba: "Explica Camino crítico con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-camino-critico"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Camino crítico
 

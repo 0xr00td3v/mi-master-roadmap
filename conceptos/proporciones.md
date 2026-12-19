@@ -1,19 +1,13 @@
 ---
-id: "proporciones"
-titulo: "Proporciones"
-alias: []
-unidad: "cs-dm-analytics"
-requiere: ["fraccion"]
-relaciones: {}
+id: proporciones
+titulo: Proporciones
+area: matematicas-elementales
+requiere:
+  - fraccion
+prueba: Explica Proporciones con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Proporciones"
-prueba: "Explica Proporciones con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-proporciones"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Proporciones
 

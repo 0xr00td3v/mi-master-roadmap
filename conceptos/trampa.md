@@ -1,27 +1,26 @@
 ---
-id: "trampa"
-titulo: "Trampa"
-alias: ["trap"]
-unidad: "cs-os-process"
+id: trampa
+titulo: Trampa
+aliases:
+  - trap
+area: sistemas-operativos
+temario:
+  - cs-os-process
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://github.com/mit-pdos/xv6-riscv"
+prueba: Explica Trampa con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://github.com/mit-pdos/xv6-riscv"
-prueba: "Explica Trampa con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-trampa"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Trampa
 
 Transferencia de control a un manejador por un evento como una excepción o una interrupción en RISC-V.
 
-**Ejemplo** · La instrucción ecall desde usuario provoca una excepción síncrona. ¿Cómo distingue el [[Def · Núcleo|núcleo]] esa causa de una interrupción del temporizador?
+**Ejemplo** · La instrucción ecall desde usuario provoca una excepción síncrona. ¿Cómo distingue el [[nucleo|núcleo]] esa causa de una interrupción del temporizador?
 
-**Conecta** · [[Def · Llamada al sistema|Llamada al sistema]] · [[Def · Núcleo|Núcleo]] · [[Def · Stub|Stub]]
+**Conecta** · [[sys|Llamada al sistema]] · [[nucleo|Núcleo]] · [[stub|Stub]]
 
 **Practica** · [[11 · Laboratorio xv6]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Transferencia de control a un manejador por un evento como una excepción o una 
 
 **Pista histórica** · El MIT desarrolló xv6 como sucesor docente de UNIX V6. Compara la edición x86 con RISC-V.
 
-[Buscar Trampa en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Trampa) · [[Seminarios por área]]
+[[Seminarios por área]]

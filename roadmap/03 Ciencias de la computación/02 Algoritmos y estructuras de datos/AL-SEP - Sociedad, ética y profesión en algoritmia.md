@@ -71,7 +71,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Cambia solo el desempate de un algoritmo de asignación. ¿A quién beneficia y qué medida agregada podría ocultarlo?
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-sep --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-al-sep --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija el tamaño de entrada y la operación que vas a contar. Traza un caso mínimo y uno desfavorable. Justifica una propiedad que conserve cada paso. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AL-SEP.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,7 +84,7 @@ Dos solicitudes empatan. ¿Qué sesgo puede introducir ordenar siempre por antig
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-al-sep --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sociedad, ética y profesión en algoritmia](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20algoritmia) · Society, Ethics, and the Profession · [[Def · Invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sociedad, ética y profesión en algoritmia](https://es.wikipedia.org/wiki/Special:Search?search=Sociedad%2C%20%C3%A9tica%20y%20profesi%C3%B3n%20en%20algoritmia) · Society, Ethics, and the Profession · [[invariante|Invariante]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Social, ethical, and secure algorithms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

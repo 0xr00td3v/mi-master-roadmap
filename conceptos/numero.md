@@ -1,19 +1,26 @@
 ---
-id: "numero"
-titulo: "Número natural"
-alias: ["números", "número", "aritmética", "conteo"]
-unidad: "own-mel-01"
-requiere: ["conjunto"]
-relaciones: {"contrasta_con": ["real"]}
+id: numero
+titulo: Número natural
+aliases:
+  - números
+  - número
+  - aritmética
+area: matematicas-elementales
+temario:
+  - own-mel-01
+requiere:
+  - conjunto
+mecanismos:
+  - conjunto
+contrasta_con:
+  - real
+problema: ¿Qué permanece al cambiar cinco piedras por cinco fichas?
+mecanismo: La cardinalidad finita se conserva con un emparejamiento uno a uno y exhaustivo.
+prueba: ¿Por qué empezar en cero?
+contraste: Es la cantidad de miembros del conjunto vacío en esta convención.
 nucleo: true
-principal: "nota-f4-numero-y-representacion"
-prueba: "¿Por qué empezar en cero?"
-contraste: "Es la cantidad de miembros del conjunto vacío en esta convención."
-problema: "¿Qué permanece al cambiar cinco piedras por cinco fichas?"
-mecanismo: "La cardinalidad finita se conserva con un emparejamiento uno a uno y exhaustivo."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-numero"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Número natural
 
@@ -21,11 +28,11 @@ Un **número natural** permite expresar cuántos objetos tiene una colección fi
 
 ## Antes de las cifras
 
-Reparte una ficha por cada libro. Si cada libro tiene exactamente una ficha y no sobra ninguna, las dos colecciones tienen la misma cantidad. Esa [[Def · Relación|correspondencia]] permite comparar cantidades aunque desconozcas el nombre del número.
+Reparte una ficha por cada libro. Si cada libro tiene exactamente una ficha y no sobra ninguna, las dos colecciones tienen la misma cantidad. Esa [[relacion|correspondencia]] permite comparar cantidades aunque desconozcas el nombre del número.
 
 ## Del vacío al sucesor
 
-Partimos de $0$, la cantidad de elementos del [[Def · Conjunto|conjunto]] vacío. Agregar un objeto distinto a una colección con $n$ elementos da su sucesor, $n+1$. Especificar una operación por su valor inicial y su regla de sucesión permite reconstruir la suma.
+Partimos de $0$, la cantidad de elementos del [[conjunto|conjunto]] vacío. Agregar un objeto distinto a una colección con $n$ elementos da su sucesor, $n+1$. Especificar una operación por su valor inicial y su regla de sucesión permite reconstruir la suma.
 
 $$
 a+0=a,\qquad a+(b+1)=(a+b)+1.

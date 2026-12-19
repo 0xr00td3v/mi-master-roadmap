@@ -1,19 +1,26 @@
 ---
-id: "indice"
-titulo: "Índice"
-alias: ["índices", "índice de base de datos", "index"]
-unidad: "cs-dm-internals"
-requiere: ["orden"]
-relaciones: {}
+id: indice
+titulo: Índice
+aliases:
+  - índices
+  - índice de base de datos
+  - index
+area: gestion-de-datos
+temario:
+  - cs-dm-internals
+requiere:
+  - orden
+recomienda:
+  - btree
+mecanismos:
+  - btree
+problema: ¿Cómo localizar filas sin recorrerlas todas?
+mecanismo: Una estructura auxiliar traduce claves en accesos a filas o datos. Seguimos un índice ordenado en SQLite. Mantenerlo cuesta espacio y escrituras.
+prueba: ¿Un índice siempre reduce el coste?
+contraste: Leer casi todas las filas puede hacer preferible recorrer la tabla.
 nucleo: false
-principal: "cs-dm-internals"
-prueba: "¿Un índice siempre reduce el coste?"
-contraste: "Leer casi todas las filas puede hacer preferible recorrer la tabla."
-problema: "¿Cómo localizar filas sin recorrerlas todas?"
-mecanismo: "Una estructura auxiliar traduce claves en accesos a filas o datos. Seguimos un índice ordenado en SQLite. Mantenerlo cuesta espacio y escrituras."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-indice"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Índice
 

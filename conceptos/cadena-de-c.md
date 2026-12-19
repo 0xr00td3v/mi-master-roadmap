@@ -1,27 +1,26 @@
 ---
-id: "cadena-de-c"
-titulo: "Cadena de C"
-alias: ["string"]
-unidad: "cs-sdf-fundamentals"
+id: cadena-de-c
+titulo: Cadena de C
+aliases:
+  - string
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://beej.us/guide/bgc/html/split/"
+prueba: Explica Cadena de C con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://beej.us/guide/bgc/html/split/"
-prueba: "Explica Cadena de C con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-cadena-de-c"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Cadena de C
 
-Secuencia de caracteres que termina en el primer [[Def · Byte|byte]] de valor cero, incluido ese terminador.
+Secuencia de caracteres que termina en el primer [[byte|byte]] de valor cero, incluido ese terminador.
 
 **Ejemplo** · El literal "sol" ocupa cuatro bytes en ASCII. ¿En qué se distingue el carácter '0' del terminador?
 
-**Conecta** · [[Def · Puntero|Puntero]] · [[Def · Array|Array]] · [[Def · Cortocircuito|Cortocircuito]]
+**Conecta** · [[puntero|Puntero]] · [[array|Array]] · [[cortocircuito|Cortocircuito]]
 
 **Practica** · [[02 · C y contratos]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Secuencia de caracteres que termina en el primer [[Def · Byte|byte]] de valor c
 
 **Pista histórica** · El estándar ANSI C de 1989 formalizó interfaces portables entre implementaciones de C.
 
-[Buscar Cadena de C en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cadena%20de%20C) · [[Seminarios por área]]
+[[Seminarios por área]]

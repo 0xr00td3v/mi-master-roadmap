@@ -1,19 +1,25 @@
 ---
-id: "priv"
-titulo: "Mínimo privilegio"
-alias: ["seguridad", "permisos"]
-unidad: "cs-ar-security"
-requiere: ["contrato"]
-relaciones: {}
-nucleo: false
-principal: "cs-ar-security"
-prueba: "¿Un visor de informes necesita modificar originales?"
-contraste: "Si solo consulta, el permiso de escritura excede su tarea."
-problema: "¿Cómo limitar el daño accidental?"
+id: priv
+titulo: Mínimo privilegio
+aliases:
+  - seguridad
+  - permisos
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-security
+requiere:
+  - contrato
+recomienda:
+  - valor
+mecanismos:
+  - contrato
+problema: ¿Cómo limitar el daño accidental?
 mecanismo: "Asigna a cada función solo los recursos, acciones y duración que necesita."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-priv"
+prueba: ¿Un visor de informes necesita modificar originales?
+contraste: "Si solo consulta, el permiso de escritura excede su tarea."
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Mínimo privilegio
 

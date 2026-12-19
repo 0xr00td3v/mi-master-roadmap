@@ -1,19 +1,14 @@
 ---
-id: "cobertura"
-titulo: "Cobertura"
-alias: []
-unidad: "cs-sdf-practices"
+id: cobertura
+titulo: Cobertura
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+prueba: Explica Cobertura con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Cobertura"
-prueba: "Explica Cobertura con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-cobertura"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Cobertura
 

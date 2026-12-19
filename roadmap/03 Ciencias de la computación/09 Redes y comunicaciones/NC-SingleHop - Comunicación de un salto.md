@@ -65,7 +65,7 @@ titulo_original: Single Hop Communication
 
 Distingue un error de transmisión de una colisión en el medio. ¿Qué observación local permitiría diferenciarlos?
 
-**Si te atascas** · [[Atlas por capas#Onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-singlehop --niveles 1`.
+**Si te atascas** · [[onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-singlehop --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-SingleHop.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -78,7 +78,7 @@ Distingue un error de transmisión de una colisión en el medio. ¿Qué observac
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-nc-singlehop --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Comunicación de un salto](https://es.wikipedia.org/wiki/Special:Search?search=Comunicaci%C3%B3n%20de%20un%20salto) · Single Hop Communication · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Comunicación de un salto](https://es.wikipedia.org/wiki/Special:Search?search=Comunicaci%C3%B3n%20de%20un%20salto) · Single Hop Communication · [[tiempo|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Introduction to modulation, bandwidth, and communication media» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

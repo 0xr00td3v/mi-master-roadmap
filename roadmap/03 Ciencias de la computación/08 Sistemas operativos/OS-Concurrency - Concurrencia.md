@@ -94,7 +94,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Intercala dos actualizaciones de un contador en una tabla de pasos abstractos. Localiza la decisión que debe ser indivisible.
 
-**Si te atascas** · [[Atlas por capas#Concurrencia|Concurrencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-concurrency --niveles 1`.
+**Si te atascas** · [[paralelo|Concurrencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-concurrency --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Concurrency.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -107,12 +107,12 @@ Intercala dos actualizaciones de un contador en una tabla de pasos abstractos. L
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-os-concurrency --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Concurrencia](https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia) · Concurrency · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Concurrencia](https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia) · Concurrency · [[paginacion|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Thread abstraction relative to concurrency» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> {'id': 'paralelo', 'nombre': 'Concurrencia', 'alias': ['hilo', 'mutex', 'exclusión mutua', 'paralelismo'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['so', 'estado'], 'problema': '¿Cómo coordinar operaciones que se solapan?', 'mecanismo': 'Traza intercalados y recursos compartidos. Un mutex protege una sección cuando todos los participantes respetan el protocolo.', 'prueba': '¿Dos incrementos de una misma variable siempre suman dos?', 'contraste': 'Dos lecturas del mismo valor seguidas de escrituras pueden perder una actualización en un modelo de pasos separados.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia'}
+> {'id': 'paralelo', 'nombre': 'Concurrencia', 'alias': ['paralelismo'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['so', 'estado'], 'problema': '¿Cómo coordinar operaciones que se solapan?', 'mecanismo': 'Traza intercalados y recursos compartidos. Un mutex protege una sección cuando todos los participantes respetan el protocolo.', 'prueba': '¿Dos incrementos de una misma variable siempre suman dos?', 'contraste': 'Dos lecturas del mismo valor seguidas de escrituras pueden perder una actualización en un modelo de pasos separados.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia'}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

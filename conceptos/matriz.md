@@ -1,19 +1,27 @@
 ---
-id: "matriz"
-titulo: "Transformación lineal"
-alias: ["matriz", "matrices"]
-unidad: "cs-msf-linear"
-requiere: ["vector", "funcion"]
-relaciones: {}
-nucleo: false
-principal: "cs-msf-linear"
-prueba: "¿Sumar un desplazamiento fijo no nulo es lineal?"
-contraste: "No. La imagen del cero dejaría de ser cero."
-problema: "¿Cómo predecir el efecto sobre cualquier vector a partir de una base?"
+id: matriz
+titulo: Transformación lineal
+aliases:
+  - matriz
+  - matrices
+area: algebra-lineal
+temario:
+  - cs-msf-linear
+requiere:
+  - vector
+  - funcion
+recomienda:
+  - base
+mecanismos:
+  - vector
+  - funcion
+problema: ¿Cómo predecir el efecto sobre cualquier vector a partir de una base?
 mecanismo: "Conserva sumas y escalas. En bases fijas, cada columna de la matriz representa la imagen de un vector de la base de partida."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-matriz"
+prueba: ¿Sumar un desplazamiento fijo no nulo es lineal?
+contraste: No. La imagen del cero dejaría de ser cero.
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Transformación lineal
 

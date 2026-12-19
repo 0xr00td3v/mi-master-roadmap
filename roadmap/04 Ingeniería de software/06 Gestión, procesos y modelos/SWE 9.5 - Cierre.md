@@ -45,7 +45,7 @@ titulo_original: Closure
 
 Separa aceptación, transferencia de conocimiento y archivo. ¿Cómo verificar que otro equipo puede operar la entrega?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-5 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-5 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 9.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Separa aceptación, transferencia de conocimiento y archivo. ¿Cómo verificar q
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-9-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Cierre](https://es.wikipedia.org/wiki/Special:Search?search=Cierre) · Closure · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Cierre](https://es.wikipedia.org/wiki/Special:Search?search=Cierre) · Closure · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Determining Closure» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

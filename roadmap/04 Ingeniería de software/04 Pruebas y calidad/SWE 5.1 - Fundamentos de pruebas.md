@@ -45,7 +45,7 @@ titulo_original: Software Testing Fundamentals
 
 Define de dónde sale el resultado esperado de una prueba. ¿Qué error podría compartir con la implementación?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-1 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-5-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 5.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Define de dónde sale el resultado esperado de una prueba. ¿Qué error podría 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-5-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20pruebas) · Software Testing Fundamentals · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de pruebas](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20pruebas) · Software Testing Fundamentals · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Relationship of Testing to Other Activities» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -44,7 +44,7 @@ titulo_original: Practical Considerations
 
 Ordena dos necesidades incompatibles. Explica quién decide el desempate y qué evidencia podría modificarlo.
 
-**Si te atascas** · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-7 --niveles 1`.
+**Si te atascas** · [[valor|Juicio de valor]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-7 --niveles 1`.
 
 **Para estudiar un tema concreto** · Transforma una frase ambigua en dos interpretaciones. Identifica quién decide y escribe una prueba de aceptación que produzca resultados distintos para cada una. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 1.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -57,7 +57,7 @@ Solo cabe una función antes de la entrega. ¿Cómo priorizar sin elegir por vol
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-1-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Consideraciones prácticas de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Consideraciones%20pr%C3%A1cticas%20de%20requisitos) · Practical Considerations · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Consideraciones prácticas de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Consideraciones%20pr%C3%A1cticas%20de%20requisitos) · Practical Considerations · [[criterio-de-aceptacion|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Iterative Nature of the Requirements Process» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

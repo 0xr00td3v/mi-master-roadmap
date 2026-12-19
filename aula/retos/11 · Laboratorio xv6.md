@@ -8,7 +8,7 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Para solicitar una [[Def · Llamada al sistema|llamada al sistema]], el programa usa un [[Def · Stub|stub]] que prepara [[Def · Registro|registros]]. Una [[Def · Trampa|trampa]] transfiere el control al [[Def · Núcleo|núcleo]] y un despachador selecciona el manejador.
+Para solicitar una [[sys|llamada al sistema]], el programa usa un [[stub|stub]] que prepara [[registro|registros]]. Una [[trampa|trampa]] transfiere el control al [[nucleo|núcleo]] y un despachador selecciona el manejador.
 
 El kernel puede modificar registros al atender la trampa. Dibuja el recorrido de los argumentos y del retorno.
 
@@ -18,7 +18,7 @@ El kernel puede modificar registros al atender la trampa. Dibuja el recorrido de
 Con la versión y herramientas RISC-V del curso arranca make qemu. Sigue getpid por user/usys.pl, kernel/trap.c, kernel/syscall.c y kernel/sysproc.c.
 
 ## Prueba sin ayuda
-Predice el resultado de getpid antes y después de [[Def · fork|fork]]. Escribe un programa de usuario para probarlo.
+Predice el resultado de getpid antes y después de [[fork|fork]]. Escribe un programa de usuario para probarlo.
 
 > [!tip]- Contraste y criterio de salida
 > Entrega un diagrama con el registro del número de llamada y el del retorno, versión de Git y salida. Distingue padre e hijo.

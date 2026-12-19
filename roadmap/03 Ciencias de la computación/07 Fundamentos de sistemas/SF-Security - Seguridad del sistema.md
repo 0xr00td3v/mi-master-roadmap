@@ -71,7 +71,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa identidad, acción permitida y registro de auditoría en una consulta de solo lectura.
 
-**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-security --niveles 1`.
+**Si te atascas** · [[priv|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-security --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja productor, consumidor y recurso compartido. Sigue una petición completa. Estima demanda y capacidad antes de aumentar solo una de ellas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SF-Security.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,7 +84,7 @@ Separa identidad, acción permitida y registro de auditoría en una consulta de 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sf-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Seguridad del sistema](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20del%20sistema) · System Security · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Seguridad del sistema](https://es.wikipedia.org/wiki/Special:Search?search=Seguridad%20del%20sistema) · System Security · [[ley-de-amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Common system security issues (e.g., viruses, denial-of-service attacks, and eavesdropping)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

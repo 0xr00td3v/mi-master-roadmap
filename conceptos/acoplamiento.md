@@ -1,19 +1,14 @@
 ---
-id: "acoplamiento"
-titulo: "Acoplamiento"
-alias: []
-unidad: "cs-sdf-practices"
+id: acoplamiento
+titulo: Acoplamiento
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+prueba: Explica Acoplamiento con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Acoplamiento"
-prueba: "Explica Acoplamiento con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-acoplamiento"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Acoplamiento
 

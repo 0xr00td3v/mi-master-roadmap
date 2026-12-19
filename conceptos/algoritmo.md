@@ -1,19 +1,25 @@
 ---
-id: "algoritmo"
-titulo: "Algoritmo"
-alias: ["algoritmos", "procedimiento"]
-unidad: "cs-al-complexity"
-requiere: ["estado", "logica"]
-relaciones: {}
-nucleo: false
-principal: "nota-f7-algoritmo-y-demostracion"
-prueba: "¿Por qué restar dos hasta llegar exactamente a cero puede fallar?"
-contraste: "Desde un entero positivo impar nunca se alcanza cero."
-problema: "¿Cómo ejecutar una regla sin decisiones implícitas?"
+id: algoritmo
+titulo: Algoritmo
+aliases:
+  - algoritmos
+  - procedimiento
+area: algoritmos-y-estructuras-de-datos
+requiere:
+  - estado
+  - logica
+recomienda:
+  - prueba
+mecanismos:
+  - estado
+  - logica
+problema: ¿Cómo ejecutar una regla sin decisiones implícitas?
 mecanismo: "Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-algoritmo"
+prueba: ¿Por qué restar dos hasta llegar exactamente a cero puede fallar?
+contraste: Desde un entero positivo impar nunca se alcanza cero.
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Algoritmo
 

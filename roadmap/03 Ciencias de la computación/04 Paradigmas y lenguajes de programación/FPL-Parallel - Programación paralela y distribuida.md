@@ -80,7 +80,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Divide una suma en dos. Explica qué propiedad algebraica permite reagrupar y por qué el redondeo puede cambiar el último dígito.
 
-**Si te atascas** · [[Atlas por capas#Concurrencia|Concurrencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-parallel --niveles 1`.
+**Si te atascas** · [[paralelo|Concurrencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-parallel --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Parallel.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -93,12 +93,12 @@ Separa una suma de ocho valores en dos tareas. ¿Qué comunicación necesitas al
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-parallel --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Programación paralela y distribuida](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20paralela%20y%20distribuida) · Parallel and Distributed Computing · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Programación paralela y distribuida](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20paralela%20y%20distribuida) · Parallel and Distributed Computing · [[transparencia-referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Safety and liveness» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Transparencia referencial
-> {'id': 'paralelo', 'nombre': 'Concurrencia', 'alias': ['hilo', 'mutex', 'exclusión mutua', 'paralelismo'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['so', 'estado'], 'problema': '¿Cómo coordinar operaciones que se solapan?', 'mecanismo': 'Traza intercalados y recursos compartidos. Un mutex protege una sección cuando todos los participantes respetan el protocolo.', 'prueba': '¿Dos incrementos de una misma variable siempre suman dos?', 'contraste': 'Dos lecturas del mismo valor seguidas de escrituras pueden perder una actualización en un modelo de pasos separados.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia'}
+> {'id': 'paralelo', 'nombre': 'Concurrencia', 'alias': ['paralelismo'], 'base': ['estado'], 'ayuda': ['so'], 'debajo': ['so', 'estado'], 'problema': '¿Cómo coordinar operaciones que se solapan?', 'mecanismo': 'Traza intercalados y recursos compartidos. Un mutex protege una sección cuando todos los participantes respetan el protocolo.', 'prueba': '¿Dos incrementos de una misma variable siempre suman dos?', 'contraste': 'Dos lecturas del mismo valor seguidas de escrituras pueden perder una actualización en un modelo de pasos separados.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia'}
 >
 > Duplicar una llamada a cuadrado(3) es inocuo si es pura. Leer dos veces un contador mutable puede diferir.
 >

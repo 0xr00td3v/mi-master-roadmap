@@ -70,7 +70,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja la frontera entre modos de ejecución. ¿Qué operación exige mediación y cómo comprobarías que se deniega sin permiso?
 
-**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-security --niveles 1`.
+**Si te atascas** · [[priv|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-security --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Security.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -83,7 +83,7 @@ Dibuja la frontera entre modos de ejecución. ¿Qué operación exige mediación
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-security --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Arquitecturas de procesador seguras](https://es.wikipedia.org/wiki/Special:Search?search=Arquitecturas%20de%20procesador%20seguras) · Secure Processor Architectures · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Arquitecturas de procesador seguras](https://es.wikipedia.org/wiki/Special:Search?search=Arquitecturas%20de%20procesador%20seguras) · Secure Processor Architectures · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Principles of Secure Hardware» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

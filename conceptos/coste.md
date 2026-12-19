@@ -1,19 +1,22 @@
 ---
-id: "coste"
-titulo: "Coste de oportunidad"
-alias: ["economía"]
-unidad: "swe-12-2"
-requiere: ["valor"]
-relaciones: {}
+id: coste
+titulo: Coste de oportunidad
+aliases:
+  - economía
+area: algoritmos-y-estructuras-de-datos
+requiere:
+  - valor
+recomienda:
+  - medida
+mecanismos:
+  - valor
+problema: ¿Qué se sacrifica al elegir?
+mecanismo: Identifica la mejor alternativa viable descartada y su beneficio perdido.
+prueba: ¿Una herramienta gratuita tiene coste de oportunidad?
+contraste: Aprenderla ocupa tiempo que podrías dedicar a otra alternativa.
 nucleo: false
-principal: "swe-12-2"
-prueba: "¿Una herramienta gratuita tiene coste de oportunidad?"
-contraste: "Aprenderla ocupa tiempo que podrías dedicar a otra alternativa."
-problema: "¿Qué se sacrifica al elegir?"
-mecanismo: "Identifica la mejor alternativa viable descartada y su beneficio perdido."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-coste"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Coste de oportunidad
 

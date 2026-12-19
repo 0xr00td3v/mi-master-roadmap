@@ -1,27 +1,24 @@
 ---
-id: "fork"
-titulo: "fork"
-alias: []
-unidad: "cs-os-process"
+id: fork
+titulo: fork
+area: sistemas-operativos
+temario:
+  - cs-os-process
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+prueba: Explica fork con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
-prueba: "Explica fork con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-fork"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # fork
 
-Operación de Unix que crea un [[Def · Proceso|proceso]] hijo a partir del que la invoca.
+Operación de Unix que crea un [[proceso|proceso]] hijo a partir del que la invoca.
 
 **Ejemplo** · Si funciona, devuelve cero en el hijo y el identificador del hijo en el padre. ¿Cómo detectarías un fallo?
 
-**Conecta** · [[Def · Proceso|Proceso]] · [[Def · exec|exec]] · [[Def · waitpid|waitpid]]
+**Conecta** · [[proceso|Proceso]] · [[exec|exec]] · [[waitpid|waitpid]]
 
 **Practica** · [[08 · Procesos y shell]] · [[Glosario]]
 
@@ -37,4 +34,4 @@ Operación de Unix que crea un [[Def · Proceso|proceso]] hijo a partir del que 
 
 **Pista histórica** · El artículo de UNIX de 1974 explica la separación de creación y ejecución de procesos.
 
-[Buscar fork en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=fork) · [[Seminarios por área]]
+[[Seminarios por área]]

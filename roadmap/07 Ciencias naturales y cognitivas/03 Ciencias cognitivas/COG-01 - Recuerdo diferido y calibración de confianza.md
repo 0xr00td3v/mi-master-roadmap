@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Distingue acertar de anticipar que acertarás. Construye dos series con igual acierto y diferente error de confianza.
 
-**Si te atascas** · [[Atlas por capas#Recuperación activa|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cog-01 --niveles 1`.
+**Si te atascas** · [[recuerdo|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-cog-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Define el proceso mental propuesto y la tarea observable. Formula una predicción rival basada en atención o familiaridad y diseña una comparación que las distinga. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "COG-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Predijiste 0,8 y 0,6 para dos preguntas. Acertaste la primera y fallaste la segu
 
 Practica en la terminal con `python3 estudio.py examen --tema own-cog-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Recuerdo diferido y calibración de confianza](https://es.wikipedia.org/wiki/Special:Search?search=Recuerdo%20diferido%20y%20calibraci%C3%B3n%20de%20confianza) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Recuerdo diferido y calibración de confianza](https://es.wikipedia.org/wiki/Special:Search?search=Recuerdo%20diferido%20y%20calibraci%C3%B3n%20de%20confianza) · [[recuerdo|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Predicción de recuerdo» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

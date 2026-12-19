@@ -59,7 +59,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja una reducción en árbol y una secuencial. ¿Qué propiedad hace comparable la salida si llegan datos en distinto orden?
 
-**Si te atascas** · [[Atlas por capas#Invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-pdc-algorithms --niveles 1`.
+**Si te atascas** · [[invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-pdc-algorithms --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe qué eventos deben preceder a otros. Construye dos órdenes compatibles y compara el resultado. Declara qué garantía exige coordinación adicional. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "PDC-Algorithms.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -72,7 +72,7 @@ Dibuja una reducción en árbol y una secuencial. ¿Qué propiedad hace comparab
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-pdc-algorithms --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Algoritmos paralelos y distribuidos](https://es.wikipedia.org/wiki/Special:Search?search=Algoritmos%20paralelos%20y%20distribuidos) · Algorithms · [[Def · Exclusión mutua|Exclusión mutua]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Algoritmos paralelos y distribuidos](https://es.wikipedia.org/wiki/Special:Search?search=Algoritmos%20paralelos%20y%20distribuidos) · Algorithms · [[exclusion-mutua|Exclusión mutua]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Expressing and implementing algorithms in given languages and frameworks, to initiate activities (for example threads), use shared memory constructs, and channel, socket, and/or remote procedure call» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

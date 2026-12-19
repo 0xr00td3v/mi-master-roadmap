@@ -45,7 +45,7 @@ titulo_original: Software Release Management and Delivery
 
 Distingue versión del código y versión de los datos. Explica en qué orden introducirías un cambio compatible.
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-6 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-6 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 8.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Distingue versión del código y versión de los datos. Explica en qué orden in
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-8-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión de versiones y entrega](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20versiones%20y%20entrega) · Software Release Management and Delivery · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión de versiones y entrega](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20de%20versiones%20y%20entrega) · Software Release Management and Delivery · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Building» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

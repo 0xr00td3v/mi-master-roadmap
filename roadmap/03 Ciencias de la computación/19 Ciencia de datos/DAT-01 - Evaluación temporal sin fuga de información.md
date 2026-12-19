@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Dibuja la frontera temporal exacta de un pronóstico. ¿Qué atributos existen en el archivo final pero aún no en ese instante?
 
-**Si te atascas** · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-dat-01 --niveles 1`.
+**Si te atascas** · [[datos|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-dat-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Identifica la unidad observada y reconstruye cómo llegó a la tabla. Compara una medida agregada con su desglose. Busca una variable que cambie la interpretación. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DAT-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Si las observaciones son 4, 7, 7 y 10, ¿qué error absoluto medio logra predeci
 
 Practica en la terminal con `python3 estudio.py examen --tema own-dat-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Evaluación temporal sin fuga de información](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20temporal%20sin%20fuga%20de%20informaci%C3%B3n) · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Evaluación temporal sin fuga de información](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20temporal%20sin%20fuga%20de%20informaci%C3%B3n) · [[generalizacion|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Instante de predicción» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

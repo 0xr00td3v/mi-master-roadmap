@@ -48,7 +48,7 @@ titulo_original: Proof Techniques
 
 Demuestra que la suma de dos impares es par desde la definición de impar. Señala por qué revisar los cien primeros pares de ejemplos no sustituye el argumento.
 
-**Si te atascas** · [[Atlas por capas#Demostración|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-2 --niveles 1`.
+**Si te atascas** · [[prueba|Demostración]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe la proposición con sus cuantificadores, formula su negación y marca la regla de cada paso. Busca una interpretación que invalide una premisa omitida. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Demuestra que la suma de dos impares es par sin probar casos individuales.
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Técnicas de demostración](https://es.wikipedia.org/wiki/Special:Search?search=T%C3%A9cnicas%20de%20demostraci%C3%B3n) · Proof Techniques · [[Def · Implicación|Implicación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Técnicas de demostración](https://es.wikipedia.org/wiki/Special:Search?search=T%C3%A9cnicas%20de%20demostraci%C3%B3n) · Proof Techniques · [[imp|Implicación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Direct Proof» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

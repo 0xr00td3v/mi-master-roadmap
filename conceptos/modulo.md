@@ -1,27 +1,26 @@
 ---
-id: "modulo"
-titulo: "Módulo"
-alias: ["modulo"]
-unidad: "cs-sdf-fundamentals"
+id: modulo
+titulo: Módulo
+aliases:
+  - modulo
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://cs61c.org/"
+prueba: Explica Módulo con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://cs61c.org/"
-prueba: "Explica Módulo con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-modulo"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Módulo
 
 Para un entero no negativo y divisor positivo, valor del resto de la división entera.
 
-**Ejemplo** · Un contador de ocho [[Def · Bit|bits]] sin signo vuelve a cero tras 255. ¿Qué valor queda después de 260 incrementos desde cero?
+**Ejemplo** · Un contador de ocho [[bit|bits]] sin signo vuelve a cero tras 255. ¿Qué valor queda después de 260 incrementos desde cero?
 
-**Conecta** · [[Def · Contador de programa|Contador de programa]] · [[Def · Acumulador|Acumulador]] · [[Def · Operando|Operando]]
+**Conecta** · [[contador-de-programa|Contador de programa]] · [[acumulador|Acumulador]] · [[operando|Operando]]
 
 **Practica** · [[06 · Procesador de juguete]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Para un entero no negativo y divisor positivo, valor del resto de la división e
 
 **Pista histórica** · El informe sobre EDVAC de 1945 permite estudiar la idea de programa almacenado.
 
-[Buscar Módulo en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%B3dulo) · [[Seminarios por área]]
+[[Seminarios por área]]

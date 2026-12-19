@@ -12,106 +12,6 @@ aula/bases/F4 · Número y representación.md
 aula/bases/F5 · Conjuntos y relaciones.md
 aula/bases/F6 · Funciones y cambio.md
 aula/bases/F7 · Algoritmo y demostración.md
-aula/conceptos/Def · Acarreo.md
-aula/conceptos/Def · Accesibilidad.md
-aula/conceptos/Def · Acoplamiento.md
-aula/conceptos/Def · Acumulador.md
-aula/conceptos/Def · Alias.md
-aula/conceptos/Def · Alineación.md
-aula/conceptos/Def · Archivo objeto.md
-aula/conceptos/Def · Arena.md
-aula/conceptos/Def · Array.md
-aula/conceptos/Def · Autómata finito.md
-aula/conceptos/Def · Bit.md
-aula/conceptos/Def · Bucle.md
-aula/conceptos/Def · Byte.md
-aula/conceptos/Def · Búfer.md
-aula/conceptos/Def · Búsqueda binaria.md
-aula/conceptos/Def · Caché.md
-aula/conceptos/Def · Cadena de C.md
-aula/conceptos/Def · Camino crítico.md
-aula/conceptos/Def · Cancelación.md
-aula/conceptos/Def · Carrera de datos.md
-aula/conceptos/Def · Cobertura.md
-aula/conceptos/Def · Commit.md
-aula/conceptos/Def · Compilador.md
-aula/conceptos/Def · Comportamiento indefinido.md
-aula/conceptos/Def · Conservación de energía.md
-aula/conceptos/Def · Contador de programa.md
-aula/conceptos/Def · Conteo.md
-aula/conceptos/Def · Contrato.md
-aula/conceptos/Def · Control experimental.md
-aula/conceptos/Def · Coordenadas homogéneas.md
-aula/conceptos/Def · Cortocircuito.md
-aula/conceptos/Def · Coste de oportunidad.md
-aula/conceptos/Def · Criterio de aceptación.md
-aula/conceptos/Def · Derivada.md
-aula/conceptos/Def · Desplazamiento.md
-aula/conceptos/Def · Dirección virtual.md
-aula/conceptos/Def · ELF.md
-aula/conceptos/Def · Endianness.md
-aula/conceptos/Def · Energía.md
-aula/conceptos/Def · Enlazador.md
-aula/conceptos/Def · Error cuadrático medio.md
-aula/conceptos/Def · Estado.md
-aula/conceptos/Def · Exclusión mutua.md
-aula/conceptos/Def · Fallo de página.md
-aula/conceptos/Def · Fuente primaria.md
-aula/conceptos/Def · Generalización.md
-aula/conceptos/Def · Gradiente.md
-aula/conceptos/Def · HDL.md
-aula/conceptos/Def · Hexadecimal.md
-aula/conceptos/Def · Hilo.md
-aula/conceptos/Def · Hiperparámetro.md
-aula/conceptos/Def · Implicación.md
-aula/conceptos/Def · Intervalo semiabierto.md
-aula/conceptos/Def · Intérprete de órdenes.md
-aula/conceptos/Def · Invariante.md
-aula/conceptos/Def · Latencia.md
-aula/conceptos/Def · Ley de Amdahl.md
-aula/conceptos/Def · Ley de Ohm.md
-aula/conceptos/Def · Llamada al sistema.md
-aula/conceptos/Def · Localidad espacial.md
-aula/conceptos/Def · Marco físico.md
-aula/conceptos/Def · Minimización de datos.md
-aula/conceptos/Def · Muestreo.md
-aula/conceptos/Def · Mutex.md
-aula/conceptos/Def · Método de Euler.md
-aula/conceptos/Def · Mínimo privilegio.md
-aula/conceptos/Def · Módulo.md
-aula/conceptos/Def · Núcleo.md
-aula/conceptos/Def · Operando.md
-aula/conceptos/Def · Oscilador.md
-aula/conceptos/Def · Paginación.md
-aula/conceptos/Def · Parche.md
-aula/conceptos/Def · Plazo de ejecución.md
-aula/conceptos/Def · Presupuesto de cuadro.md
-aula/conceptos/Def · Probabilidad condicional.md
-aula/conceptos/Def · Proceso.md
-aula/conceptos/Def · Proporciones.md
-aula/conceptos/Def · Puntero.md
-aula/conceptos/Def · Página.md
-aula/conceptos/Def · Recuperación activa.md
-aula/conceptos/Def · Registro.md
-aula/conceptos/Def · Regresión lineal.md
-aula/conceptos/Def · Reproducibilidad.md
-aula/conceptos/Def · Restricción de diseño.md
-aula/conceptos/Def · Revisión por pares.md
-aula/conceptos/Def · Stub.md
-aula/conceptos/Def · Subsistema.md
-aula/conceptos/Def · Sumador completo.md
-aula/conceptos/Def · Símbolo.md
-aula/conceptos/Def · Trampa.md
-aula/conceptos/Def · Transformación lineal.md
-aula/conceptos/Def · Transparencia referencial.md
-aula/conceptos/Def · Trazabilidad.md
-aula/conceptos/Def · Validación de entradas.md
-aula/conceptos/Def · exec.md
-aula/conceptos/Def · fork.md
-aula/conceptos/Def · waitpid.md
-aula/conceptos/Def · Álgebra de Boole.md
-aula/conceptos/Def · Árbol sintáctico.md
-aula/conceptos/Def · Índice.md
 aula/fuentes/Selección.md
 aula/fuentes/Universidades.md
 aula/lecturas/Del archivo al proceso.md
@@ -937,17 +837,6 @@ rutas/05 Ruta - Especializaciones/Ruta - Especializaciones.md
 rutas/05 Ruta - Especializaciones/mapa - ruta-especializaciones.canvas
 rutas/05 Ruta - Especializaciones/mapa - ruta-especializaciones.svg
 rutas/Rutas.md
-aula/conceptos/Def · Límite.md
-aula/conceptos/Def · Distancia.md
-aula/conceptos/Def · Número natural.md
-aula/conceptos/Def · Conjunto.md
-aula/conceptos/Def · Objeto.md
-aula/conceptos/Def · Función.md
-aula/conceptos/Def · Relación.md
-aula/conceptos/Def · Cuantificador.md
-aula/conceptos/Def · Proposición.md
-aula/conceptos/Def · Continuidad.md
-aula/conceptos/Def · Fracción.md
 guia/13 · Atlas web.md
 
 # Conceptos aprobados para lectura
@@ -1134,3 +1023,9 @@ conceptos/vector.md
 conceptos/virtual.md
 conceptos/waitpid.md
 guia/Atlas 2.md
+conceptos/direccion.md
+conceptos/tipo.md
+conceptos/recursion.md
+conceptos/lista-enlazada.md
+conceptos/tabla-hash.md
+conceptos/complejidad.md

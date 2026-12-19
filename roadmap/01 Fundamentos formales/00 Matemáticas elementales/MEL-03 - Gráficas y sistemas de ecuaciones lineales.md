@@ -68,7 +68,7 @@ Títulos de capítulos y secciones tomados de: *Elementary Algebra 2e* © OpenSt
 
 Construye dos tablas con igual incremento por paso y distinto origen. ¿Qué impide que sus rectas se corten? Cambia solo un incremento.
 
-**Si te atascas** · [[Atlas por capas#Función|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-03 --niveles 1`.
+**Si te atascas** · [[funcion|Función]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-mel-03 --niveles 1`.
 
 **Para estudiar un tema concreto** · Identifica la unidad que cuentas o comparas. Representa la operación con fichas y con símbolos. Explica qué cambia si inviertes el orden o aparece el cero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MEL-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -81,7 +81,7 @@ Compara los costes 2x+4 y 3x. ¿Cuándo se cruzan y cuál conviene después?
 
 Practica en la terminal con `python3 estudio.py examen --tema own-mel-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gráficas y sistemas de ecuaciones lineales](https://es.wikipedia.org/wiki/Special:Search?search=Gr%C3%A1ficas%20y%20sistemas%20de%20ecuaciones%20lineales) · [[Def · Proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gráficas y sistemas de ecuaciones lineales](https://es.wikipedia.org/wiki/Special:Search?search=Gr%C3%A1ficas%20y%20sistemas%20de%20ecuaciones%20lineales) · [[proporciones|Proporciones]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Use the Rectangular Coordinate System (Elementary Algebra §4.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

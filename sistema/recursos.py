@@ -1,6 +1,7 @@
 """Consultas explícitas. La caché local nunca forma parte de la publicación."""
 import json
 import sqlite3
+from contextlib import closing
 import subprocess
 from datetime import date
 from pathlib import Path
@@ -51,7 +52,7 @@ def wiki(card, lang, refresh=False, title=None):
 
 
 def index(data):
-    with sqlite3.connect(home()/"indice.db") as db:
+    with closing(sqlite3.connect(home()/"indice.db")) as conn, conn as db:
         db.execute("DROP TABLE IF EXISTS textos")
         db.execute("CREATE VIRTUAL TABLE textos USING fts5(origen, texto)")
         rows = [(p["path"],p["title"]+"\n"+p["text"]) for p in data["pages"].values()]
@@ -86,6 +87,9 @@ def register(commands):
     commands.add_parser("exportar-eventos")
     commands.add_parser("programa")
     commands.add_parser("obsidian")
+    sub = commands.add_parser("importar-apuntes", help="Pasar los apuntes del navegador al cuaderno de Obsidian")
+    sub.add_argument("archivo", type=Path, nargs="?", help="JSON exportado; por defecto ATLAS_HOME/apuntes-web.json")
+    commands.add_parser("respaldo", help="Copia comprimida de ATLAS_HOME (cuaderno, eventos, apuntes)")
 
 
 def run(a,data):
@@ -94,7 +98,7 @@ def run(a,data):
     if a.cmd=="consultar":
         if not (home()/"indice.db").exists():
             index(data)
-        with sqlite3.connect(home()/"indice.db") as db:
+        with closing(sqlite3.connect(home()/"indice.db")) as conn, conn as db:
             for row in db.execute("SELECT origen,snippet(textos,1,'[',']','…',18) FROM textos "
                                   "WHERE textos MATCH ? ORDER BY rank LIMIT 20",
                                   ('"'+a.texto.replace('"','""')+'"',)):

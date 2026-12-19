@@ -1,19 +1,19 @@
 ---
-id: "operacion"
-titulo: "Operación"
-alias: []
-unidad: "own-mel-01"
-requiere: ["numero", "funcion"]
-relaciones: {}
+id: operacion
+titulo: Operación
+area: matematicas-elementales
+temario:
+  - own-mel-01
+requiere:
+  - numero
+  - funcion
+problema: ¿Qué significa combinar dos cantidades?
+mecanismo: Una operación binaria interna sobre A es una función de A × A en A. Sumar dos naturales siempre produce otro natural.
+prueba: ¿Es interna la resta en los naturales?
+contraste: 2 − 5 queda fuera. Hay que ampliar el conjunto o restringir el dominio.
 nucleo: true
-principal: "nota-f4-numero-y-representacion"
-prueba: "¿Es interna la resta en los naturales?"
-contraste: "2 − 5 queda fuera. Hay que ampliar el conjunto o restringir el dominio."
-problema: "¿Qué significa combinar dos cantidades?"
-mecanismo: "Una operación binaria interna sobre A es una función de A × A en A. Sumar dos naturales siempre produce otro natural."
-origen: "ia"
-revision: "borrador"
-pagina: "idea-operacion"
+estado_redaccion: borrador
+autor_esqueleto: ia
 ---
 # Operación
 

@@ -77,7 +77,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa esquema, datos e implementación. ¿Qué pregunta sobre un préstamo puedes responder sin conocer el archivo?
 
-**Si te atascas** · [[Atlas por capas#SQL|SQL]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-core --niveles 1`.
+**Si te atascas** · [[sql|SQL]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-dm-core --niveles 1`.
 
 **Para estudiar un tema concreto** · Crea tres registros, uno repetido o con un dato ausente. Define identidad y regla de consulta. Cambia el orden físico y verifica qué resultado debe permanecer igual. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "DM-Core.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -90,7 +90,7 @@ Una transferencia descuenta saldo y falla antes de abonarlo. ¿Qué garantiza la
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-dm-core --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Conceptos básicos de sistemas de bases de datos](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20b%C3%A1sicos%20de%20sistemas%20de%20bases%20de%20datos) · Core Database System Concepts · [[Def · Índice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Conceptos básicos de sistemas de bases de datos](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20b%C3%A1sicos%20de%20sistemas%20de%20bases%20de%20datos) · Core Database System Concepts · [[indice|Índice]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Purpose and advantages of database systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

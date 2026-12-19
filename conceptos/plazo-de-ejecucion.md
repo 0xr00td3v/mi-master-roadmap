@@ -1,19 +1,14 @@
 ---
-id: "plazo-de-ejecucion"
-titulo: "Plazo de ejecución"
-alias: []
-unidad: "cs-os-scheduling"
+id: plazo-de-ejecucion
+titulo: Plazo de ejecución
+area: sistemas-operativos
+temario:
+  - cs-os-scheduling
 requiere: []
-relaciones: {}
+prueba: Explica Plazo de ejecución con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Plazo%20de%20ejecuci%C3%B3n"
-prueba: "Explica Plazo de ejecución con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-plazo-de-ejecucion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Plazo de ejecución
 

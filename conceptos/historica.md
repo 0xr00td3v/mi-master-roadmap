@@ -1,19 +1,21 @@
 ---
-id: "historica"
-titulo: "Fuente primaria"
-alias: ["historia", "fuentes primarias"]
-unidad: "ce-cae1"
-requiere: ["evidencia"]
-relaciones: {}
-nucleo: false
-principal: "ce-cae1"
-prueba: "¿Una patente demuestra adopción comercial?"
-contraste: "Documenta una reivindicación registrada. La adopción requiere otra evidencia."
-problema: "¿Cómo distinguir lo que se dijo entonces de una lectura posterior?"
+id: historica
+titulo: Fuente primaria
+aliases:
+  - historia
+  - fuentes primarias
+area: historia-de-la-computacion
+requiere:
+  - evidencia
+mecanismos:
+  - evidencia
+problema: ¿Cómo distinguir lo que se dijo entonces de una lectura posterior?
 mecanismo: "Identifica fecha, autoría, destinatario y contexto. Una fuente es primaria respecto a una pregunta concreta."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-historica"
+prueba: ¿Una patente demuestra adopción comercial?
+contraste: Documenta una reivindicación registrada. La adopción requiere otra evidencia.
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Fuente primaria
 

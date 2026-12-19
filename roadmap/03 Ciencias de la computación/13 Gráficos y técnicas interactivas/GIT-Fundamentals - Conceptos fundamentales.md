@@ -85,7 +85,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja coordenadas del objeto, cámara y pantalla. ¿Qué transformación pierde la profundidad?
 
-**Si te atascas** · [[Atlas por capas#Vector|Vector]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-fundamentals --niveles 1`.
+**Si te atascas** · [[vector|Vector]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-fundamentals --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Fundamentals.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -98,7 +98,7 @@ En una imagen de 800 por 600 con cuatro bytes por píxel, ¿cuánta memoria plan
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-fundamentals --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Conceptos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20fundamentales) · Fundamental Concepts · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Conceptos fundamentales](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20fundamentales) · Fundamental Concepts · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Uses of computer graphics and interactive techniques and their potential risks and abuses.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

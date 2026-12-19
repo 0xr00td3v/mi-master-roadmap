@@ -1,27 +1,26 @@
 ---
-id: "stub"
-titulo: "Stub"
-alias: ["envoltorio"]
-unidad: "cs-sdf-practices"
+id: stub
+titulo: Stub
+aliases:
+  - envoltorio
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://github.com/mit-pdos/xv6-riscv"
+prueba: Explica Stub con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://github.com/mit-pdos/xv6-riscv"
-prueba: "Explica Stub con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-stub"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Stub
 
 Pequeña rutina que adapta una llamada a otra interfaz.
 
-**Ejemplo** · En xv6 para RISC-V el stub de getpid carga el número de llamada en a7 y ejecuta ecall. ¿Qué [[Def · Registro|registro]] recibe el resultado?
+**Ejemplo** · En xv6 para RISC-V el stub de getpid carga el número de llamada en a7 y ejecuta ecall. ¿Qué [[registro|registro]] recibe el resultado?
 
-**Conecta** · [[Def · Llamada al sistema|Llamada al sistema]] · [[Def · Trampa|Trampa]] · [[Def · Núcleo|Núcleo]]
+**Conecta** · [[sys|Llamada al sistema]] · [[trampa|Trampa]] · [[nucleo|Núcleo]]
 
 **Practica** · [[11 · Laboratorio xv6]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Pequeña rutina que adapta una llamada a otra interfaz.
 
 **Pista histórica** · El MIT desarrolló xv6 como sucesor docente de UNIX V6. Compara la edición x86 con RISC-V.
 
-[Buscar Stub en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Stub) · [[Seminarios por área]]
+[[Seminarios por área]]

@@ -62,7 +62,7 @@ titulo_original: Construction Technologies
 
 Identifica la operación que una biblioteca oculta. Reproduce su caso mínimo y compara garantías de error.
 
-**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-4-4 --niveles 1`.
+**Si te atascas** · [[modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-4-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Explica qué propiedad hace comprensible una modificación pequeña. Compara dos versiones con el mismo comportamiento y razona sobre lectura, prueba y mantenimiento. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 4.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -75,7 +75,7 @@ Identifica la operación que una biblioteca oculta. Reproduce su caso mínimo y 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-4-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Tecnologías de construcción](https://es.wikipedia.org/wiki/Special:Search?search=Tecnolog%C3%ADas%20de%20construcci%C3%B3n) · Construction Technologies · [[Def · Contrato|Contrato]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Tecnologías de construcción](https://es.wikipedia.org/wiki/Special:Search?search=Tecnolog%C3%ADas%20de%20construcci%C3%B3n) · Construction Technologies · [[contrato|Contrato]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «API Design and Use» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

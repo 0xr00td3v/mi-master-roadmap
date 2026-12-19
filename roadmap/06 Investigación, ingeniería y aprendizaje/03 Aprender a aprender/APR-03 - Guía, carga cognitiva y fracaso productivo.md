@@ -66,7 +66,7 @@ estado: sin-empezar
 
 Identifica el paso exacto donde necesitas una pista. Retira solo esa ayuda en una segunda tarea comparable.
 
-**Si te atascas** · [[Atlas por capas#Recuperación activa|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-03 --niveles 1`.
+**Si te atascas** · [[recuerdo|Recuperación activa]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-03 --niveles 1`.
 
 **Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-03.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -79,7 +79,7 @@ Un principiante se bloquea antes de empezar un problema. ¿Cómo graduarías la 
 
 Practica en la terminal con `python3 estudio.py examen --tema own-apr-03 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Guía, carga cognitiva y fracaso productivo](https://es.wikipedia.org/wiki/Special:Search?search=Gu%C3%ADa%2C%20carga%20cognitiva%20y%20fracaso%20productivo) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Guía, carga cognitiva y fracaso productivo](https://es.wikipedia.org/wiki/Special:Search?search=Gu%C3%ADa%2C%20carga%20cognitiva%20y%20fracaso%20productivo) · [[recuerdo|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Worked examples and cognitive load» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

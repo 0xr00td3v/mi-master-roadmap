@@ -1,27 +1,26 @@
 ---
-id: "parche"
-titulo: "Parche"
-alias: ["patch"]
-unidad: "cs-sdf-practices"
+id: parche
+titulo: Parche
+aliases:
+  - patch
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://docs.kernel.org/process/submitting-patches.html"
+prueba: Explica Parche con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://docs.kernel.org/process/submitting-patches.html"
-prueba: "Explica Parche con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-parche"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Parche
 
 Representación de los cambios que se quieren aplicar a una versión de archivos.
 
-**Ejemplo** · Un diff muestra líneas añadidas y retiradas con contexto. ¿Por qué indicar el [[Def · Commit|commit]] base facilita reproducir el cambio?
+**Ejemplo** · Un diff muestra líneas añadidas y retiradas con contexto. ¿Por qué indicar el [[commit|commit]] base facilita reproducir el cambio?
 
-**Conecta** · [[Def · Commit|Commit]] · [[Def · Subsistema|Subsistema]]
+**Conecta** · [[commit|Commit]] · [[subsistema|Subsistema]]
 
 **Practica** · [[12 · Primera contribución a Linux]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Representación de los cambios que se quieren aplicar a una versión de archivos
 
 **Pista histórica** · En 2005 comenzó el desarrollo de Git para atender las necesidades del proyecto Linux.
 
-[Buscar Parche en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Parche) · [[Seminarios por área]]
+[[Seminarios por área]]

@@ -47,7 +47,7 @@ titulo_original: Software Engineering Management Tools
 
 Dibuja con papel un tablero de tareas y sus dependencias ocultas. Identifica qué decisión no puede tomarse por el color.
 
-**Si te atascas** · [[Atlas por capas#Relación|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-7 --niveles 1`.
+**Si te atascas** · [[relacion|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-7 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 9.7.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Dos tarjetas del tablero llevan diez días en curso. ¿Qué indicador usarías a
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-9-7 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Herramientas de gestión](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20gesti%C3%B3n) · Software Engineering Management Tools · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Herramientas de gestión](https://es.wikipedia.org/wiki/Special:Search?search=Herramientas%20de%20gesti%C3%B3n) · Software Engineering Management Tools · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Tablero de tareas y límites de trabajo simultáneo» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

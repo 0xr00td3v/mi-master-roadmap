@@ -1,19 +1,15 @@
 ---
-id: "generalizacion"
-titulo: "Generalización"
-alias: []
-unidad: "cs-ai-ml"
-requiere: ["ml"]
-relaciones: {}
+id: generalizacion
+titulo: Generalización
+area: inteligencia-artificial
+temario:
+  - cs-ai-ml
+requiere:
+  - ml
+prueba: Explica Generalización con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Generalizaci%C3%B3n"
-prueba: "Explica Generalización con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-generalizacion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Generalización
 

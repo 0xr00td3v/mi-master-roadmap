@@ -59,7 +59,7 @@ estado: sin-empezar
 
 Compara una descripción temprana de Unix con un manual actual. ¿Qué restricción técnica de entonces explica una interfaz?
 
-**Si te atascas** · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-02 --niveles 1`.
+**Si te atascas** · [[historica|Fuente primaria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HIS-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -72,7 +72,7 @@ Compara una descripción temprana de Unix con un manual actual. ¿Qué restricci
 
 Practica en la terminal con `python3 estudio.py examen --tema own-his-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Lenguajes, sistemas operativos y la industria del software (1950-1975)](https://es.wikipedia.org/wiki/Special:Search?search=Lenguajes%2C%20sistemas%20operativos%20y%20la%20industria%20del%20software%20%281950-1975%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Lenguajes, sistemas operativos y la industria del software (1950-1975)](https://es.wikipedia.org/wiki/Special:Search?search=Lenguajes%2C%20sistemas%20operativos%20y%20la%20industria%20del%20software%20%281950-1975%29) · [[historica|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «High-level languages and compilers» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

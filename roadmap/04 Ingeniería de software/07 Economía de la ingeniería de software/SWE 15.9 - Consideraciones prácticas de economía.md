@@ -41,7 +41,7 @@ titulo_original: Practical Considerations
 
 Dibuja el coste de mantener dos opciones abiertas. ¿Qué información futura justificaría posponer una elección?
 
-**Si te atascas** · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-9 --niveles 1`.
+**Si te atascas** · [[coste|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-9 --niveles 1`.
 
 **Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.9.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -54,7 +54,7 @@ Un proveedor cobra poco al entrar pero mucho por exportar datos. ¿Qué comparac
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-15-9 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Consideraciones prácticas de economía](https://es.wikipedia.org/wiki/Special:Search?search=Consideraciones%20pr%C3%A1cticas%20de%20econom%C3%ADa) · Practical Considerations · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Consideraciones prácticas de economía](https://es.wikipedia.org/wiki/Special:Search?search=Consideraciones%20pr%C3%A1cticas%20de%20econom%C3%ADa) · Practical Considerations · [[coste|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Business Case» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

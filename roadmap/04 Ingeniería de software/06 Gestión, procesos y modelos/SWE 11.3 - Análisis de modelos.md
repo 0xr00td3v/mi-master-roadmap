@@ -48,7 +48,7 @@ titulo_original: Analysis of Models
 
 Recorre todas las transiciones de un modelo pequeño. Identifica un estado inalcanzable y justifica el descarte.
 
-**Si te atascas** · [[Atlas por capas#Invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-11-3 --niveles 1`.
+**Si te atascas** · [[invariante|Invariante]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-11-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 11.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Recorre todas las transiciones de un modelo pequeño. Identifica un estado inalc
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-11-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis de modelos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20modelos) · Analysis of Models · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis de modelos](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20de%20modelos) · Analysis of Models · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Analyzing for Completeness» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -63,7 +63,7 @@ titulo_original: Visualization
 
 Representa los mismos datos con dos orígenes de eje. ¿Qué inferencia visual cambia sin cambiar los valores?
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-visualization --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-visualization --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Visualization.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -76,7 +76,7 @@ Representa los mismos datos con dos orígenes de eje. ¿Qué inferencia visual c
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-visualization --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Visualización](https://es.wikipedia.org/wiki/Special:Search?search=Visualizaci%C3%B3n) · Visualization · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Visualización](https://es.wikipedia.org/wiki/Special:Search?search=Visualizaci%C3%B3n) · Visualization · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Scientific Data Visualization and Information Visualization» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

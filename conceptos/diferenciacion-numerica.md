@@ -1,19 +1,21 @@
 ---
-id: "diferenciacion-numerica"
-titulo: "Diferenciación numérica"
-alias: []
-unidad: "own-num-02"
-requiere: ["derivada", "algebra"]
-relaciones: {}
+id: diferenciacion-numerica
+titulo: Diferenciación numérica
+area: analisis-numerico
+temario:
+  - own-num-02
+requiere:
+  - derivada
+  - algebra
+lecturas:
+  - "https://fncbook.com/finitediffs/"
+problema: ¿Cómo estimar la velocidad a partir de muestras?
+mecanismo: Compara valores a ambos lados. La diferencia central divide f(x+h) − f(x−h) por 2h. Para x³ en 2 se obtiene 12+h².
+prueba: ¿Qué pasa con el error al dividir h por dos?
+contraste: El término h² se reduce a un cuarto. Con precisión finita acaba dominando el redondeo.
 nucleo: true
-principal: "https://fncbook.com/finitediffs/"
-prueba: "¿Qué pasa con el error al dividir h por dos?"
-contraste: "El término h² se reduce a un cuarto. Con precisión finita acaba dominando el redondeo."
-problema: "¿Cómo estimar la velocidad a partir de muestras?"
-mecanismo: "Compara valores a ambos lados. La diferencia central divide f(x+h) − f(x−h) por 2h. Para x³ en 2 se obtiene 12+h²."
-origen: "ia"
-revision: "borrador"
-pagina: "idea-diferenciacion-numerica"
+estado_redaccion: borrador
+autor_esqueleto: ia
 ---
 # Diferenciación numérica
 

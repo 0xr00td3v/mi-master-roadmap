@@ -46,7 +46,7 @@ titulo_original: Software Design Processes
 
 Parte de un caso concreto y luego de una regla general. ¿Qué detalles de diseño descubre cada dirección?
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-2 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-3-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 3.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Parte de un caso concreto y luego de una regla general. ¿Qué detalles de dise�
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-3-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Procesos de diseño](https://es.wikipedia.org/wiki/Special:Search?search=Procesos%20de%20dise%C3%B1o) · Software Design Processes · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Procesos de diseño](https://es.wikipedia.org/wiki/Special:Search?search=Procesos%20de%20dise%C3%B1o) · Software Design Processes · [[acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «High-Level Design» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -8,9 +8,9 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Un objeto puede dejar [[Def · Símbolo|símbolos]] pendientes. El [[Def · Enlazador|enlazador]] combina definiciones y referencias. La cabecera [[Def · ELF|ELF]] indica clase, arquitectura y ubicación de varias tablas.
+Un objeto puede dejar [[simbolo|símbolos]] pendientes. El [[enlazador|enlazador]] combina definiciones y referencias. La cabecera [[elf|ELF]] indica clase, arquitectura y ubicación de varias tablas.
 
-Relaciona el símbolo que falta con el [[Def · Archivo objeto|archivo objeto]] que lo define. ¿Qué papel tiene el enlazador?
+Relaciona el símbolo que falta con el [[archivo-objeto|archivo objeto]] que lo define. ¿Qué papel tiene el enlazador?
 
 **Lectura focal** · [elf(5) · encabezado](https://man7.org/linux/man-pages/man5/elf.5.html). Busca el mecanismo que explica tu predicción.
 

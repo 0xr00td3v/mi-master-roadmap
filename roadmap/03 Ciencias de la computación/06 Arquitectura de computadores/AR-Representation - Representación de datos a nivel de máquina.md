@@ -74,7 +74,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Interpreta el patrón 11111111 con y sin signo en complemento a dos. Señala qué dato falta para elegir la lectura.
 
-**Si te atascas** · [[Atlas por capas#Bit|Bit]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-representation --niveles 1`.
+**Si te atascas** · [[bit|Bit]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-representation --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe una secuencia mínima y registra los cambios de estado visibles. Separa los efectos exigidos por la arquitectura de una posible realización interna. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Representation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -87,7 +87,7 @@ Interpreta 11111110 como entero sin signo de ocho bits y como complemento a dos.
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-representation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Representación de datos a nivel de máquina](https://es.wikipedia.org/wiki/Special:Search?search=Representaci%C3%B3n%20de%20datos%20a%20nivel%20de%20m%C3%A1quina) · Machine-Level Data Representation · [[Def · Localidad espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Representación de datos a nivel de máquina](https://es.wikipedia.org/wiki/Special:Search?search=Representaci%C3%B3n%20de%20datos%20a%20nivel%20de%20m%C3%A1quina) · Machine-Level Data Representation · [[localidad-espacial|Localidad espacial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview and history of computer architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

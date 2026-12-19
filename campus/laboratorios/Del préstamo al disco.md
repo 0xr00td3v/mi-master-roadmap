@@ -40,6 +40,6 @@ Desde la raíz, ejecuta `python3 campus/laboratorios/prestamos.py`. Crea una bas
 
 ## Bajar más y saber cuándo regresar
 
-Una página de SQLite y una [[Def · Página|página de memoria virtual]] pertenecen a abstracciones distintas aunque ambas midan 4096 bytes en tu máquina. Una consulta puede hallar la página en la caché privada del motor. Una lectura de archivo puede satisfacerse en la caché del sistema operativo. La salida de EXPLAIN no te dice qué dispositivo atendió la lectura. Sigue [[Del puntero a la memoria física]] si necesitas entender la traducción.
+Una página de SQLite y una [[def-pagina|página de memoria virtual]] pertenecen a abstracciones distintas aunque ambas midan 4096 bytes en tu máquina. Una consulta puede hallar la página en la caché privada del motor. Una lectura de archivo puede satisfacerse en la caché del sistema operativo. La salida de EXPLAIN no te dice qué dispositivo atendió la lectura. Sigue [[Del puntero a la memoria física]] si necesitas entender la traducción.
 
 **Defensa** · Sin mirar, traza un cambio que modifique el coste sin modificar los identificadores, otro que modifique el significado y uno que solo altere la representación física. Compara [planificador §1.3](https://www.sqlite.org/queryplanner.html#lookup_by_index), [arquitectura](https://www.sqlite.org/arch.html), [formato §§1.2 y 1.6](https://www.sqlite.org/fileformat2.html) y [códigos de operación](https://www.sqlite.org/opcode.html).

@@ -72,7 +72,7 @@ Títulos de capítulos y secciones tomados de: *Introductory Statistics 2e* © O
 
 Construye una tabla de cien personas ficticias. Intercambia la condición y el evento. ¿Qué denominador usaste en cada dirección?
 
-**Si te atascas** · [[Atlas por capas#Probabilidad condicional|Probabilidad condicional]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-probability --niveles 1`.
+**Si te atascas** · [[cond|Probabilidad condicional]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-probability --niveles 1`.
 
 **Para estudiar un tema concreto** · Indica la población o el espacio de resultados. Construye una tabla pequeña y cambia el mecanismo de selección. ¿Qué frecuencia o estimación deja de ser comparable? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MSF-Probability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -85,7 +85,7 @@ Si P(A)=0,6, P(B)=0,5 y P(A y B)=0,3, ¿son independientes?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-msf-probability --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Probabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad) · Probability · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Probabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad) · Probability · [[cond|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Basic notions: sample spaces, events, probability, conditional probability, Bayes rule» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

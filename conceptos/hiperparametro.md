@@ -1,19 +1,19 @@
 ---
-id: "hiperparametro"
-titulo: "Hiperparámetro"
-alias: ["hiperparámetros", "hyperparameter"]
-unidad: "cs-ai-ml"
+id: hiperparametro
+titulo: Hiperparámetro
+aliases:
+  - hiperparámetros
+  - hyperparameter
+area: inteligencia-artificial
+temario:
+  - cs-ai-ml
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
+prueba: Explica Hiperparámetro con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html"
-prueba: "Explica Hiperparámetro con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-hiperparametro"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Hiperparámetro
 
@@ -21,7 +21,7 @@ Configuración que guía el ajuste del modelo y que se selecciona fuera del entr
 
 **Ejemplo** · La tasa de aprendizaje controla el tamaño del paso. ¿Por qué escogerla mirando el conjunto final sesga tu evaluación?
 
-**Conecta** · [[Def · Gradiente|Gradiente]] · [[Def · Error cuadrático medio|Error cuadrático medio]] · [[Def · Regresión lineal|Regresión lineal]]
+**Conecta** · [[grad|Gradiente]] · [[error-cuadratico-medio|Error cuadrático medio]] · [[regresion-lineal|Regresión lineal]]
 
 **Practica** · [[15 · Aprendizaje automático]] · [[Glosario]]
 
@@ -37,4 +37,4 @@ Configuración que guía el ajuste del modelo y que se selecciona fuera del entr
 
 **Pista histórica** · Legendre publicó el método de mínimos cuadrados en 1805. Distingue el criterio de ajuste de los algoritmos para minimizarlo.
 
-[Buscar Hiperparámetro en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hiperpar%C3%A1metro) · [[Seminarios por área]]
+[[Seminarios por área]]

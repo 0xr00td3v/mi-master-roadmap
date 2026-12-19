@@ -1,19 +1,18 @@
 ---
-id: "commit"
-titulo: "Commit"
-alias: ["revisión Git"]
-unidad: "cs-sdf-practices"
+id: commit
+titulo: Commit
+aliases:
+  - revisión Git
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-practices
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://docs.kernel.org/process/submitting-patches.html"
+prueba: Explica Commit con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://docs.kernel.org/process/submitting-patches.html"
-prueba: "Explica Commit con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-commit"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Commit
 
@@ -21,7 +20,7 @@ Objeto de Git que registra una instantánea del árbol, sus padres cuando existe
 
 **Ejemplo** · Dos commits pueden apuntar al mismo árbol y tener mensajes distintos. ¿Coincidirán sus identificadores?
 
-**Conecta** · [[Def · Parche|Parche]] · [[Def · Subsistema|Subsistema]]
+**Conecta** · [[parche|Parche]] · [[subsistema|Subsistema]]
 
 **Practica** · [[12 · Primera contribución a Linux]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Objeto de Git que registra una instantánea del árbol, sus padres cuando existe
 
 **Pista histórica** · En 2005 comenzó el desarrollo de Git para atender las necesidades del proyecto Linux.
 
-[Buscar Commit en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Commit) · [[Seminarios por área]]
+[[Seminarios por área]]

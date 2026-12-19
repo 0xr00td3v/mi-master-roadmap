@@ -68,7 +68,7 @@ estado: sin-empezar
 
 Enseña un concepto con una analogía. Identifica dos relaciones que conserva y una predicción falsa que podría inducir.
 
-**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-02 --niveles 1`.
+**Si te atascas** · [[modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -81,7 +81,7 @@ Enseña un concepto con una analogía. Identifica dos relaciones que conserva y 
 
 Practica en la terminal con `python3 estudio.py examen --tema own-apr-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Comprensión profunda](https://es.wikipedia.org/wiki/Special:Search?search=Comprensi%C3%B3n%20profunda) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Comprensión profunda](https://es.wikipedia.org/wiki/Special:Search?search=Comprensi%C3%B3n%20profunda) · [[recuerdo|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Elaborative interrogation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

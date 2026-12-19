@@ -59,7 +59,7 @@ Títulos de capítulos y secciones tomados de: *University Physics Volume 1* © 
 
 Desplaza una cresta en dos dibujos sucesivos. Distingue velocidad del patrón, oscilación local y transporte de energía.
 
-**Si te atascas** · [[Atlas por capas#Onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-02 --niveles 1`.
+**Si te atascas** · [[onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-fis-02 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja el sistema y su frontera. Enumera unidades, fuerzas o flujos y una idealización. Deduce una predicción dimensionalmente coherente y estima su incertidumbre. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FIS-02.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -72,7 +72,7 @@ Una señal viaja a 2×10⁸ m/s por 100 km de fibra. ¿Cuál es la demora mínim
 
 Practica en la terminal con `python3 estudio.py examen --tema own-fis-02 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Ondas y propagación de señales](https://es.wikipedia.org/wiki/Special:Search?search=Ondas%20y%20propagaci%C3%B3n%20de%20se%C3%B1ales) · [[Def · Conservación de energía|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Ondas y propagación de señales](https://es.wikipedia.org/wiki/Special:Search?search=Ondas%20y%20propagaci%C3%B3n%20de%20se%C3%B1ales) · [[conservacion-de-energia|Conservación de energía]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Waves, frequency and wavelength» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

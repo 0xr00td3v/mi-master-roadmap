@@ -1,19 +1,18 @@
 ---
-id: "busqueda-binaria"
-titulo: "Búsqueda binaria"
-alias: ["binary search"]
-unidad: "cs-al-foundational"
+id: busqueda-binaria
+titulo: Búsqueda binaria
+aliases:
+  - binary search
+area: algoritmos-y-estructuras-de-datos
+temario:
+  - cs-al-foundational
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
+prueba: Explica Búsqueda binaria con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
-prueba: "Explica Búsqueda binaria con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-busqueda-binaria"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Búsqueda binaria
 
@@ -21,7 +20,7 @@ Procedimiento que usa una condición monótona para descartar aproximadamente la
 
 **Ejemplo** · Para [1, 4, 4, 9] y objetivo 4, busca la primera posición válida. ¿Por qué no conviene terminar al encontrar el segundo 4?
 
-**Conecta** · [[Def · Invariante|Invariante]] · [[Def · Intervalo semiabierto|Intervalo semiabierto]]
+**Conecta** · [[invariante|Invariante]] · [[intervalo-semiabierto|Intervalo semiabierto]]
 
 **Practica** · [[13 · Prueba matemática]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Procedimiento que usa una condición monótona para descartar aproximadamente la
 
 **Pista histórica** · La obra de Hoare de 1969 sobre razonamiento axiomático es un antecedente para justificar bucles.
 
-[Buscar Búsqueda binaria en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=B%C3%BAsqueda%20binaria) · [[Seminarios por área]]
+[[Seminarios por área]]

@@ -71,7 +71,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Construye XOR con AND, OR y NOT. Verifica cuatro filas y explica qué oculta la tabla acerca del tiempo de propagación.
 
-**Si te atascas** · [[Atlas por capas#Puerta lógica|Puerta lógica]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-logic --niveles 1`.
+**Si te atascas** · [[puerta|Puerta lógica]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ar-logic --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe entradas, estado y salidas. Completa la tabla para un circuito pequeño y dibuja una traza temporal. ¿Qué cambia si dos señales llegan en instantes distintos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AR-Logic.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -84,12 +84,12 @@ Construye XOR con AND, OR y NOT. Verifica cuatro filas y explica qué oculta la 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ar-logic --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Lógica digital y sistemas digitales](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20digital%20y%20sistemas%20digitales) · Digital Logic and Digital Systems · [[Def · Álgebra de Boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Lógica digital y sistemas digitales](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20digital%20y%20sistemas%20digitales) · Digital Logic and Digital Systems · [[algebra-de-boole|Álgebra de Boole]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Combinational vs sequential logic/field programmable gate arrays (FPGAs)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Álgebra de Boole
-> {'id': 'puerta', 'nombre': 'Puerta lógica', 'alias': ['compuerta', 'álgebra de Boole', 'lógica digital'], 'base': ['logica'], 'ayuda': ['bit'], 'debajo': ['transistor', 'logica'], 'problema': '¿Cómo realizar una operación booleana en un circuito?', 'mecanismo': 'Asigna intervalos de tensión a estados y diseña redes de transistores que implementen la tabla.', 'prueba': '¿Qué entrada distingue OR de XOR con dos bits?', 'contraste': 'Cuando ambos son uno, OR da uno y XOR cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Puerta%20l%C3%B3gica'}
+> {'id': 'puerta', 'nombre': 'Puerta lógica', 'alias': ['compuerta', 'lógica digital'], 'base': ['logica'], 'ayuda': ['bit'], 'debajo': ['transistor', 'logica'], 'problema': '¿Cómo realizar una operación booleana en un circuito?', 'mecanismo': 'Asigna intervalos de tensión a estados y diseña redes de transistores que implementen la tabla.', 'prueba': '¿Qué entrada distingue OR de XOR con dos bits?', 'contraste': 'Cuando ambos son uno, OR da uno y XOR cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Puerta%20l%C3%B3gica'}
 >
 > XOR da uno en 01 y 10. OR además acepta 11.
 >

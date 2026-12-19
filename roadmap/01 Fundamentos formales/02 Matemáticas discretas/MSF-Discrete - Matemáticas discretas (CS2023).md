@@ -63,7 +63,7 @@ titulo_original: Discrete Mathematics
 
 Dibuja todas las selecciones de tres fichas. Explica por qué añadir una cuarta duplica el total, incluida la selección vacía.
 
-**Si te atascas** · [[Atlas por capas#Conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-discrete --niveles 1`.
+**Si te atascas** · [[conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-discrete --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja todos los casos para un conjunto de tres elementos. Justifica qué hace distintas dos configuraciones. Repite permitiendo repeticiones o cambiando el orden. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MSF-Discrete.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -76,7 +76,7 @@ Dibuja todas las selecciones de tres fichas. Explica por qué añadir una cuarta
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-msf-discrete --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Matemáticas discretas (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=Matem%C3%A1ticas%20discretas%20%28CS2023%29) · Discrete Mathematics · [[Def · Conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Matemáticas discretas (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=Matem%C3%A1ticas%20discretas%20%28CS2023%29) · Discrete Mathematics · [[conteo|Conteo]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Sets, relations, functions, cardinality» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

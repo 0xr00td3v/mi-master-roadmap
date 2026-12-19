@@ -47,7 +47,7 @@ titulo_original: Software Engineering Measurement
 
 Define unidad, escala y propósito de una métrica. ¿Tiene sentido duplicar una puntuación ordinal y hablar de doble calidad?
 
-**Si te atascas** · [[Atlas por capas#Medición|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-6 --niveles 1`.
+**Si te atascas** · [[medida|Medición]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-6 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 9.6.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Define unidad, escala y propósito de una métrica. ¿Tiene sentido duplicar una
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-9-6 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Medición en ingeniería de software](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n%20en%20ingenier%C3%ADa%20de%20software) · Software Engineering Measurement · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Medición en ingeniería de software](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n%20en%20ingenier%C3%ADa%20de%20software) · Software Engineering Measurement · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Establish and Sustain Measurement Commitment» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

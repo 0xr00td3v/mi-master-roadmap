@@ -1,19 +1,25 @@
 ---
-id: "energia"
-titulo: "Energía"
-alias: ["trabajo mecánico"]
-unidad: "own-fis-04"
-requiere: ["medida", "modelo"]
-relaciones: {}
+id: energia
+titulo: Energía
+aliases:
+  - trabajo mecánico
+area: fisica-para-computacion
+temario:
+  - own-fis-04
+requiere:
+  - medida
+  - modelo
+recomienda:
+  - integral
+mecanismos:
+  - medida
+problema: ¿Cómo llevar la cuenta de cambios físicos distintos?
+mecanismo: Elige el sistema y registra almacenamiento y transferencias. Una fuerza constante en la dirección del desplazamiento realiza trabajo igual a fuerza por distancia.
+prueba: ¿Pierde energía total un péndulo ideal aislado al subir?
+contraste: Disminuye la cinética y aumenta la potencial en el sistema péndulo y Tierra.
 nucleo: false
-principal: "own-fis-04"
-prueba: "¿Pierde energía total un péndulo ideal aislado al subir?"
-contraste: "Disminuye la cinética y aumenta la potencial en el sistema péndulo y Tierra."
-problema: "¿Cómo llevar la cuenta de cambios físicos distintos?"
-mecanismo: "Elige el sistema y registra almacenamiento y transferencias. Una fuerza constante en la dirección del desplazamiento realiza trabajo igual a fuerza por distancia."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-energia"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Energía
 
@@ -21,7 +27,7 @@ Magnitud física que puede transferirse y transformarse. En un sistema aislado l
 
 **Ejemplo** · Con masa y constante de resorte unidad, x = 0 y v = 2 dan energía 2. ¿Cuál es la amplitud del movimiento ideal?
 
-**Conecta** · [[Def · Método de Euler|Método de Euler]] · [[Def · Oscilador|Oscilador]]
+**Conecta** · [[metodo-de-euler|Método de Euler]] · [[oscilador|Oscilador]]
 
 **Practica** · [[14 · Física y simulación]] · [[Glosario]]
 
@@ -37,4 +43,4 @@ Magnitud física que puede transferirse y transformarse. En un sistema aislado l
 
 **Pista histórica** · Euler publicó Institutionum calculi integralis a partir de 1768. Contrasta las aproximaciones manuales con un integrador moderno.
 
-[Buscar Energía en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa) · [[Seminarios por área]]
+[[Seminarios por área]]

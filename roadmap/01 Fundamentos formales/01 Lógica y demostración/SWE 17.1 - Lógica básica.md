@@ -46,7 +46,7 @@ titulo_original: Basic Logic
 
 Traduce «solo si» y «si» en dos flechas. Construye la fila que distingue una afirmación de su recíproca.
 
-**Si te atascas** · [[Atlas por capas#Implicación|Implicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-1 --niveles 1`.
+**Si te atascas** · [[imp|Implicación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Escribe la proposición con sus cuantificadores, formula su negación y marca la regla de cada paso. Busca una interpretación que invalide una premisa omitida. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Traduce «solo si» y «si» en dos flechas. Construye la fila que distingue una
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Lógica básica](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20b%C3%A1sica) · Basic Logic · [[Def · Implicación|Implicación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Lógica básica](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%B3gica%20b%C3%A1sica) · Basic Logic · [[imp|Implicación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Propositional Logic» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

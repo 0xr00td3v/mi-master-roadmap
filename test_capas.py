@@ -48,16 +48,19 @@ class Atlas(unittest.TestCase):
         self.assertEqual(json.JSONDecoder().raw_decode(raw)[0], [ideas, units])
 
     def test_errores_del_grafo(self):
+        def card(key, title, extra=""):
+            return (f"---\nid: {key}\ntitulo: {title}\narea: x\n{extra}prueba: P\n"
+                    f"estado_redaccion: borrador\nautor_esqueleto: propio\n---\n# {title}\n\nTexto.\n")
         with tempfile.TemporaryDirectory() as tmp:
-            path = Path(tmp)/"ideas.tsv"
-            header = (capas.DATA/"ideas.tsv").read_text(encoding="utf8").splitlines()[0]
-            for relation, expected in [
-                ("Otro|b||||", "ambiguo"), ("B|dos|c|||", "inválida"),
-                ("B|dos|a|||", "Ciclo de base"), ("B|dos|||a|", "Ciclo de debajo")]:
-                with self.subTest(relation=relation):
-                    path.write_text(header+"\na|A|otro|b||b|P|M|Q|R\nb|"+relation+"P|M|Q|R\n")
+            folder = Path(tmp)
+            for b_extra, expected in [
+                    ("aliases:\n  - A\n", "ambiguo"), ("requiere:\n  - c\n", "inválida"),
+                    ("requiere:\n  - a\n", "Ciclo de base"), ("mecanismos:\n  - a\n", "Ciclo de debajo")]:
+                with self.subTest(expected=expected):
+                    (folder/"a.md").write_text(card("a", "A", "requiere:\n  - b\nmecanismos:\n  - b\n"))
+                    (folder/"b.md").write_text(card("b", "B", b_extra))
                     with self.assertRaisesRegex(SystemExit, expected):
-                        capas.graph(path)
+                        capas.graph(folder)
 
     def test_niveles_ayudas_y_defensa(self):
         plan = cli("requisitos", "DERIVADAS", "--niveles", "2")
@@ -74,10 +77,10 @@ class Atlas(unittest.TestCase):
         answer = capas.graph()[0]["limite"]["contraste"]
         self.assertNotIn(answer, cli("explicar", "limite"))
         self.assertIn(answer, cli("explicar", "límite", "--contraste"))
-        self.assertIn("Atlas por capas#Derivada", cli("definir", "derivada"))
+        self.assertIn("[[derivada|Derivada]]", cli("definir", "derivada"))
         result = cli("detectar", "La derivada, derivadas y el LIMITE")
-        self.assertEqual(result.count("Atlas por capas#Derivada"), 1)
-        self.assertIn("Atlas por capas#Límite", result)
+        self.assertEqual(result.count("[[derivada|Derivada]]"), 1)
+        self.assertIn("[[limite|Límite]]", result)
         self.assertIn("Sin términos conocidos", cli("detectar", "derivadamentex"))
 
     def test_busqueda_por_tema(self):

@@ -5,6 +5,7 @@ import os
 import re
 import sqlite3
 import uuid
+from contextlib import closing
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -25,26 +26,27 @@ def read(path):
 
 
 def concept(path):
-    head, body = path.read_text(encoding="utf8").removeprefix("---\n").split("\n---\n", 1)
-    fields = {}
-    for line in head.splitlines():
-        name, raw = line.split(": ", 1)
-        if name in fields:
-            raise ValueError(f"{path}: campo duplicado {name}")
-        fields[name] = json.loads(raw)
+    """Lee una ficha de conceptos/ y la traduce al registro interno del programa."""
+    from sistema import ficha
+    fields, body = ficha.parse(path.read_text(encoding="utf8"), str(path))
     key = path.stem
-    if (fields.get("id") != key or not re.fullmatch("[a-z][a-z0-9-]*", key)
-            or not all(isinstance(fields.get(f), str) and fields[f].strip()
-                       for f in ("titulo","unidad","principal","prueba","pagina"))
-            or not isinstance(fields.get("requiere"), list)
-            or fields.get("revision") not in ("heredado","borrador","revisado")
-            or fields.get("origen") not in ("archivo","ia","propio","importado")
-            or fields["origen"] == "ia" and fields["revision"] == "heredado"
-            or not body.startswith("# "+fields["titulo"]+"\n")
-            or not body.partition("\n")[2].strip()
-            or re.search(r"^## (Mi recorrido|Mis preguntas|Mi trabajo|Mis notas de lectura|Mis registros)\b", body, re.M)):
-        raise ValueError(f"Ficha incompleta o privada · {key}")
-    return fields, body.partition("\n")[2].strip()
+    errors = ficha.validate(fields, body, key)
+    if errors:
+        raise ValueError(f"Ficha incompleta o privada · {key} · " + "; ".join(errors))
+    temario = fields.get("temario", [])
+    card = dict(id=key, titulo=fields["titulo"], alias=fields.get("aliases", []), area=fields["area"],
+                unidad=temario[0] if temario else fields["area"], temario=temario,
+                requiere=fields.get("requiere", []),
+                relaciones={k: fields[k] for k in ("contrasta_con", "parte_de", "se_aplica_en") if fields.get(k)},
+                recomienda=fields.get("recomienda", []), mecanismos=fields.get("mecanismos", []),
+                lecturas=fields.get("lecturas", []), nucleo=bool(fields.get("nucleo")),
+                principal=temario[0] if temario else fields["area"],
+                prueba=fields["prueba"], contraste=fields.get("contraste") or "",
+                problema=fields.get("problema") or "", mecanismo=fields.get("mecanismo") or "",
+                origen=fields["autor_esqueleto"],
+                revision={"sin-revisar": "heredado"}.get(fields["estado_redaccion"], fields["estado_redaccion"]),
+                pagina="idea-"+key)
+    return card, body.partition("\n")[2].strip()
 
 
 def order(cards, goals):
@@ -70,52 +72,46 @@ def program(cards, stages):
     order(cards, cards)
     scheduled = set()
     for stage in stages:
-        stage["pasos"], stage["pendientes"] = [], []
+        stage["pasos"], stage["pendientes"], stage["verificar"] = [], [], []
         for k in order(cards, stage["metas"]):
             if k in scheduled:
                 continue
-            if cards[k]["revision"] == "borrador" or not scheduled.issuperset(cards[k]["requiere"]):
+            if not scheduled.issuperset(cards[k]["requiere"]):
                 stage["pendientes"].append(k)
                 continue
             scheduled.add(k)
             stage["pasos"].append(k)
+            if cards[k]["revision"] == "borrador":
+                # Un borrador entra en la ruta como tarea de verificación: contrastar la ficha
+                # con su lectura antes de estudiarla. Así el programa nunca queda bloqueado.
+                stage["verificar"].append(k)
         stage["pasos"].extend("reto-"+r for r in stage["retos"])
     return stages
 
 
 def integrate(paths, pages, names, ideas):
     cards = {}
-    page_ids = set()
     for path in paths:
         if path.parts[0] != "conceptos":
             continue
         c, body = concept(ROOT/path)
         k, page = c["id"], c["pagina"]
-        if page in page_ids or pages.get(c["unidad"], {}).get("kind") != "unidad":
-            raise ValueError(f"Unidad o página inválida · {k}")
-        page_ids.add(page)
+        if pages.get(c["area"], {}).get("kind") not in ("area", "unidad"):
+            raise ValueError(f"Área inexistente · {k} · {c['area']}")
+        for unit in c["temario"]:
+            if pages.get(unit, {}).get("kind") != "unidad":
+                raise ValueError(f"Unidad inexistente en temario · {k} · {unit}")
         if page not in pages:
-            if page != "idea-"+k:
-                raise ValueError("Identificador de página incorrecto · "+k)
-            pages[page] = dict(kind="idea", idea=k, stem=c["titulo"])
-        if pages[page]["kind"] not in ("idea","definicion"):
-            raise ValueError("Página reservada · "+page)
+            raise ValueError("Ficha sin idea · " + k)
         pages[page].update(text=body, title=c["titulo"], aliases=c["alias"],
                            path=path.as_posix(), ficha=k)
         names[path.as_posix()] = page
-        if page == "idea-"+k:
-            from sistema.capas import wiki
-            row = ideas.setdefault(k, dict(id=k, ayuda=[], debajo=[]))
-            row.update(nombre=c["titulo"], base=c["requiere"], alias=c["alias"],
-                       wiki=wiki(c["titulo"]), **{f:c[f] for f in ("problema","mecanismo","prueba","contraste")})
+        names[path.stem] = page
+        names["Def · " + c["titulo"]] = page
         cards[k] = c
     for key, c in cards.items():
-        source = c["principal"]
-        if source not in pages and not re.fullmatch(r"https://[^\s]+", source):
-            raise ValueError("Fuente inválida · "+key)
         for group, targets in c["relaciones"].items():
-            if (group not in ("contrasta_con","parte_de","se_aplica_en","ver_tambien")
-                    or not isinstance(targets, list) or any(t not in cards or t == key for t in targets)):
+            if any(t not in cards or t == key for t in targets):
                 raise ValueError("Relación inválida · "+key)
     stages = program(cards, read(ROOT/"rutas/principal.yml"))
     for page, p in pages.items():
@@ -155,7 +151,7 @@ def event(key, evidence, passed, day=None, uid=None):
 
 def store(cards, batch=()):
     """Transacción idempotente. La migración nunca altera el JSON de origen."""
-    with sqlite3.connect(home()/"progreso.db") as db:
+    with closing(sqlite3.connect(home()/"progreso.db")) as conn, conn as db:
         db.execute("CREATE TABLE IF NOT EXISTS eventos (id TEXT PRIMARY KEY, dato TEXT NOT NULL)")
         db.execute("CREATE TABLE IF NOT EXISTS migraciones (nombre TEXT PRIMARY KEY)")
         old = ROOT/"aula/avance.json"
@@ -185,21 +181,29 @@ def store(cards, batch=()):
 
 
 def states(events):
+    """Un éxito solo avanza la etapa si llega en la fecha prevista o después.
+
+    Los éxitos anteriores al repaso previsto cuentan como práctica: quedan en el
+    historial, pero no adelantan el calendario ni la consolidación.
+    """
     result = {}
     for e in sorted(events, key=lambda e:e["fecha"]):
-        r = result.setdefault(e["concepto"], dict(historial=[], etapa=-1, repasos=[]))
+        r = result.setdefault(e["concepto"], dict(historial=[], etapa=-1, repasos=[], practicas=0))
         day, ok = date.fromisoformat(e["fecha"]), e["resultado"]
         r["historial"].append([str(day),ok,e["evidencia"]])
         if not ok:
             r.update(etapa=-1, repasos=[], estado="En curso")
-        elif r.get("ultimo") != day.isoformat() or r["etapa"] < 0:
-            r["etapa"] = min(4,r["etapa"]+1)
+            r["repaso"] = str(day+timedelta(days=STEPS[0]))
+        elif r["etapa"] < 0 or str(day) >= r["repaso"]:
+            r["etapa"] = min(len(STEPS)-1, r["etapa"]+1)
             if r["etapa"]:
                 r["repasos"].append(day)
             r["estado"] = ("Consolidado" if len(r["repasos"])>=2 and
                            (day-r["repasos"][0]).days >= 14 else "Demostrado")
+            r["repaso"] = str(day+timedelta(days=STEPS[r["etapa"]]))
+        else:
+            r["practicas"] += 1
         r["ultimo"] = str(day)
-        r["repaso"] = str(day+timedelta(days=STEPS[max(0,r["etapa"])]))
     return result
 
 
@@ -221,10 +225,82 @@ def panel(data, events):
     ref = data["pages"].get(c["principal"],{}).get("path",c["principal"])
     code = k.removeprefix("reto-")
     target = page["path"].removesuffix(".md")
-    return (f"# Hoy\n\nAbre [[{target}|{c['titulo']}]] · {k}\n\n{c.get('problema','')}\n\n"
+    check = ("\n\n> [!warning] Borrador sin verificar. Contrasta la ficha con su lectura. Si es correcta, "
+             "cambia `estado_redaccion: revisado` en la ficha; si no, corrígela antes de estudiarla."
+             if c.get("revision") == "borrador" else "")
+    return (f"# Hoy\n\nAbre [[{target}|{c['titulo']}]] · {k}{check}\n\n{c.get('problema','')}\n\n"
             f"Lectura · {ref}\n\n{c['prueba']}\n\n"
             f'`python3 estudio.py listo {code} "tu evidencia"`')
 
+
+
+NOTE_TYPES = {
+    "nota": "## Qué entendí\n\n## Qué no entiendo todavía\n\n## Fuente (obra, sección, página)\n",
+    "pregunta": "## Pregunta\n\n## Por qué importa\n\n## Qué probaría para responderla\n",
+    "experimento": "## Hipótesis\n\n## Predicción\n\n## Montaje\n\n## Resultado\n\n## Límite de la conclusión\n",
+    "error": "## Qué esperaba\n\n## Qué ocurrió\n\n## Causa\n\n## Cómo lo detecto la próxima vez\n",
+    "lectura": "## Obra y sección\n\n## Idea central en mis palabras\n\n## Una objeción\n",
+    "demostracion": "## Enunciado\n\n## Prueba\n\n## Paso más delicado\n",
+}
+
+
+def notebook_folder():
+    """Bóveda personal de Obsidian en ATLAS_HOME, con carpetas y plantillas."""
+    folder = home()/"cuaderno"
+    for sub in ("notas", "preguntas", "experimentos", "errores", "lecturas", "proyectos", "adjuntos", "plantillas"):
+        (folder/sub).mkdir(parents=True, exist_ok=True)
+    for name, body in NOTE_TYPES.items():
+        template = folder/"plantillas"/f"{name}.md"
+        if not template.exists():
+            template.write_text(f"---\ntipo: {name}\nconceptos: []\nsoporte: \nfecha: {{{{date}}}}\n---\n{body}",
+                                encoding="utf8")
+    return folder
+
+
+def import_notes(path, data):
+    """Convierte el perfil del navegador en notas Markdown. Nunca sobrescribe una nota distinta."""
+    from sistema.sitio import slug
+    raw = read(path)
+    notes = raw.get("notes", {}) if isinstance(raw, dict) else {}
+    if not isinstance(notes, dict):
+        raise ValueError("El archivo no contiene apuntes")
+    folder = notebook_folder()/"notas"
+    created = same = 0
+    for key, text in notes.items():
+        if not isinstance(text, str) or not text.strip():
+            continue
+        page = data["pages"].get(key, {})
+        title = page.get("title") or key
+        card = page.get("ficha")
+        concept = f'"[[{card}]]"' if card in data["fichas"] and not card.startswith(("reto-", "proyecto-")) else ""
+        content = (f"---\ntipo: nota\nconceptos: [{concept}]\norigen: apuntes-web\n---\n"
+                   f"# {title}\n\n{text.strip()}\n")
+        target = folder/(slug(title) or "nota")
+        candidate, n = target.with_suffix(".md"), 1
+        while candidate.exists() and candidate.read_text(encoding="utf8") != content:
+            n += 1
+            candidate = target.with_name(f"{target.name}-{n}.md")
+        if candidate.exists():
+            same += 1
+            continue
+        candidate.write_text(content, encoding="utf8")
+        created += 1
+    print(f"{created} notas nuevas · {same} ya estaban · {folder}")
+    return created
+
+
+def backup():
+    import tarfile
+    from datetime import datetime
+    base = home()
+    target = base/"respaldos"/f"atlas-{datetime.now():%Y%m%d-%H%M%S}.tar.gz"
+    target.parent.mkdir(exist_ok=True)
+    with tarfile.open(target, "w:gz") as tar:
+        for name in ("cuaderno", "progreso.db", "apuntes-web.json", "apuntes-web", "bandeja", "documentos"):
+            if (base/name).exists():
+                tar.add(base/name, arcname=name)
+    print(target)
+    return target
 
 
 def execute(args, data):
@@ -239,24 +315,30 @@ def execute(args, data):
                 data["pages"].get(args.unidad,{}).get("kind") != "unidad" or
                 not re.fullmatch(r"https://[^\s]+",args.fuente)):
             raise ValueError("Revisa título único, unidad y fuente HTTPS")
-        draft = dict(id=k,titulo=args.titulo,alias=[],unidad=args.unidad,requiere=[],relaciones={},
-                     nucleo=False,principal=args.fuente,prueba="Explica la idea con un caso nuevo.",
-                     contraste="",problema="",mecanismo="",origen="propio",revision="borrador",pagina="idea-"+k)
+        from sistema import ficha
+        page = data["pages"][args.unidad]
+        area = page.get("parent") if page.get("kind") == "unidad" else args.unidad
+        draft = dict(id=k, titulo=args.titulo, area=area, temario=[args.unidad], requiere=[],
+                     lecturas=[args.fuente], prueba="Explica la idea con un caso nuevo y un caso límite.",
+                     estado_redaccion="borrador", autor_esqueleto="propio")
         folder = home()/"bandeja"
         folder.mkdir(exist_ok=True)
         path = folder/(k+".md")
         with path.open("x",encoding="utf8") as out:
-            print("---",file=out)
-            for field,value in draft.items():
-                print(field+": "+json.dumps(value,ensure_ascii=False),file=out)
-            print("---\n# "+args.titulo+"\n",file=out)
+            out.write(ficha.dump(draft, "# "+args.titulo+"\n\nDos a cuatro frases propias. Lo largo va en las lecturas.\n"))
         return print(path)
+    if args.cmd == "importar-apuntes":
+        return import_notes(args.archivo or home()/"apuntes-web.json", data)
+    if args.cmd == "respaldo":
+        return backup()
     if args.cmd == "programa":
         for stage in data["etapas"]:
             print(stage["etapa"], "→", stage["salida"])
             print(" · ".join(stage["pasos"]))
+            if stage["verificar"]:
+                print("Verifica antes de estudiar (borrador) ·",", ".join(stage["verificar"]))
             if stage["pendientes"]:
-                print("En revisión ·",", ".join(stage["pendientes"]))
+                print("Bloqueado por requisitos ·",", ".join(stage["pendientes"]))
         return
     batch = []
     if args.cmd=="importar-eventos":
@@ -270,8 +352,7 @@ def execute(args, data):
         if k not in cards:
             k="reto-"+k
         batch.append(event(k,args.evidencia,args.cmd=="listo"))
-    notebook=home()/"cuaderno"
-    notebook.mkdir(exist_ok=True)
+    notebook=notebook_folder()
     if args.cmd=="obsidian":
         inbox=notebook/"Entradas.md"
         if not inbox.exists():
@@ -290,8 +371,14 @@ def execute(args, data):
         return print(json.dumps(events,ensure_ascii=False,indent=2))
     progress=states(events)
     if args.cmd=="progreso":
+        if not progress:
+            k = next_step(data, progress)
+            print("Sin evidencias todavía. Siguiente paso:",
+                  data["fichas"][k]["titulo"] if k else "ruta al día",
+                  f'· python3 estudio.py listo {k} "tu evidencia"' if k else "")
         for k,r in progress.items():
-            print(k,r["estado"],r["repaso"],r["historial"][-1][2])
+            extra = f' · {r["practicas"]} práctica(s) antes de fecha' if r.get("practicas") else ""
+            print(k,r["estado"],"repaso",r["repaso"],"·",r["historial"][-1][2]+extra)
         return
     if args.cmd in ("semana","estadisticas","sesion"):
         from estudio import tasks, save, AULA, campus

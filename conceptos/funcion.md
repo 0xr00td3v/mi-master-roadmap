@@ -1,23 +1,29 @@
 ---
-id: "funcion"
-titulo: "Función"
-alias: ["funciones", "function"]
-unidad: "own-mel-06"
-requiere: ["relacion"]
-relaciones: {"se_aplica_en": ["derivada"]}
+id: funcion
+titulo: Función
+aliases:
+  - funciones
+  - function
+area: matematicas-elementales
+temario:
+  - own-mel-06
+requiere:
+  - relacion
+mecanismos:
+  - relacion
+se_aplica_en:
+  - derivada
+problema: ¿Cuándo una entrada determina una salida?
+mecanismo: Exige una salida para cada entrada del dominio y que sea única.
+prueba: ¿Puede haber dos entradas con la misma salida?
+contraste: Sí. La inyectividad es una exigencia adicional.
 nucleo: true
-principal: "nota-f6-funciones-y-cambio"
-prueba: "¿Puede haber dos entradas con la misma salida?"
-contraste: "Sí. La inyectividad es una exigencia adicional."
-problema: "¿Cuándo una entrada determina una salida?"
-mecanismo: "Exige una salida para cada entrada del dominio y que sea única."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-funcion"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Función
 
-Una **función** asocia a cada elemento de su dominio exactamente un valor de su codominio. Es una [[Def · Relación|relación]] que cumple existencia y unicidad.
+Una **función** asocia a cada elemento de su dominio exactamente un valor de su codominio. Es una [[relacion|relación]] que cumple existencia y unicidad.
 
 ## Una tabla antes de una fórmula
 
@@ -35,7 +41,7 @@ Aquí el dominio restringido permite recuperar una entrada única. Dibuja ambas 
 
 ## Un cambio de escala
 
-Compara $f(3+h)$ con $f(3)$. ¿Qué cambia al dividir la diferencia por $h$? Conecta la pendiente media con [[Def · Límite]] y [[Def · Derivada]].
+Compara $f(3+h)$ con $f(3)$. ¿Qué cambia al dividir la diferencia por $h$? Conecta la pendiente media con [[limite|Límite]] y [[derivada|Derivada]].
 
 ## En papel
 

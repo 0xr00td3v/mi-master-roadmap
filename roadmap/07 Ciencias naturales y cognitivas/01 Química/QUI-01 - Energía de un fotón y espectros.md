@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Sustituye frecuencia por velocidad entre longitud de onda en la energía del fotón. Comprueba las dimensiones antes de calcular.
 
-**Si te atascas** · [[Atlas por capas#Onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-qui-01 --niveles 1`.
+**Si te atascas** · [[onda|Onda]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-qui-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Distingue la lectura macroscópica, el modelo microscópico y el símbolo. Comprueba unidades y conservación en un ejemplo. Señala qué parte del dibujo es inferida. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "QUI-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Sustituye frecuencia por velocidad entre longitud de onda en la energía del fot
 
 Practica en la terminal con `python3 estudio.py examen --tema own-qui-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Energía de un fotón y espectros](https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa%20de%20un%20fot%C3%B3n%20y%20espectros) · [[Def · Energía|Energía]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Energía de un fotón y espectros](https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa%20de%20un%20fot%C3%B3n%20y%20espectros) · [[energia|Energía]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Longitud de onda» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -45,7 +45,7 @@ titulo_original: Software Configuration Status Accounting
 
 Conecta incidencia, cambio y entrega. ¿Puedes deducir qué versión contiene la corrección a partir de una fecha sola?
 
-**Si te atascas** · [[Atlas por capas#Relación|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-4 --niveles 1`.
+**Si te atascas** · [[relacion|Relación]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 8.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -58,7 +58,7 @@ Conecta incidencia, cambio y entrega. ¿Puedes deducir qué versión contiene la
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-8-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Contabilidad del estado de la configuración](https://es.wikipedia.org/wiki/Special:Search?search=Contabilidad%20del%20estado%20de%20la%20configuraci%C3%B3n) · Software Configuration Status Accounting · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Contabilidad del estado de la configuración](https://es.wikipedia.org/wiki/Special:Search?search=Contabilidad%20del%20estado%20de%20la%20configuraci%C3%B3n) · Software Configuration Status Accounting · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Configuration Status Information» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

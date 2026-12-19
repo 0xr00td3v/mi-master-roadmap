@@ -8,14 +8,14 @@
 Responde en papel y anota una predicción que puedas comprobar.
 
 ## Idea clave
-Una [[Def · Dirección virtual|dirección virtual]] se divide en [[Def · Página|página]] y [[Def · Desplazamiento|desplazamiento]]. La tabla da el [[Def · Marco físico|marco físico]] y permisos. El desplazamiento se conserva.
+Una [[direccion-virtual|dirección virtual]] se divide en [[def-pagina|página]] y [[desplazamiento|desplazamiento]]. La tabla da el [[marco-fisico|marco físico]] y permisos. El desplazamiento se conserva.
 
-Una dirección virtual puede provocar un [[Def · Fallo de página|fallo de página]]. Distingue la ausencia de un marco físico de la falta de permiso.
+Una dirección virtual puede provocar un [[fallo-de-pagina|fallo de página]]. Distingue la ausencia de un marco físico de la falta de permiso.
 
 **Lectura focal** · [OSTEP 18 · traducción](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf). Busca el mecanismo que explica tu predicción.
 
 ## Laboratorio
-Simula páginas de 16 [[Def · Byte|bytes]] y una tabla que envía la página 2 al marco 5. Traduce 35 y registra cada paso.
+Simula páginas de 16 [[byte|bytes]] y una tabla que envía la página 2 al marco 5. Traduce 35 y registra cada paso.
 
 ## Prueba sin ayuda
 Compara 47 y 48. Marca la página 3 ausente.

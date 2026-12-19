@@ -81,7 +81,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Construye una matriz de permisos para lector y bibliotecario. Justifica cada casilla con una tarea observable.
 
-**Si te atascas** · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-protection --niveles 1`.
+**Si te atascas** · [[priv|Mínimo privilegio]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-os-protection --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa lo que ve el proceso de lo que administra el núcleo. Dibuja una transición con dos procesos y un solo recurso. ¿Qué propiedad garantiza el aislamiento? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "OS-Protection.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -94,7 +94,7 @@ Un archivo solo permite lectura a un rol. ¿Qué dos pruebas mínimas requiere e
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-os-protection --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Protección y seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Protecci%C3%B3n%20y%20seguridad) · Protection and Safety · [[Def · Paginación|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Protección y seguridad](https://es.wikipedia.org/wiki/Special:Search?search=Protecci%C3%B3n%20y%20seguridad) · Protection and Safety · [[paginacion|Paginación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview of operating system security mechanisms» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

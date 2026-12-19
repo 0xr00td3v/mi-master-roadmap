@@ -91,7 +91,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa memoria fija, pila y buffers en un dibujo de RAM. Aumenta una muestra hasta agotar el margen y justifica el límite.
 
-**Si te atascas** · [[Atlas por capas#Memoria|Memoria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-embedded --niveles 1`.
+**Si te atascas** · [[memoria|Memoria]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-embedded --niveles 1`.
 
 **Para estudiar un tema concreto** · Separa el comportamiento lógico del tiempo disponible. Traza una entrada, una interrupción y una salida. Calcula el margen cuando coinciden dos eventos. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SPD-Embedded.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -104,7 +104,7 @@ Cabían 500 muestras de 16 bits en 1 KiB de RAM. ¿Cuánto queda antes de contar
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-spd-embedded --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Plataformas embebidas](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20embebidas) · Embedded Platforms · [[Def · Plazo de ejecución|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Plataformas embebidas](https://es.wikipedia.org/wiki/Special:Search?search=Plataformas%20embebidas) · Embedded Platforms · [[plazo-de-ejecucion|Plazo de ejecución]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Introduction to the unique characteristics of embedded systems» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

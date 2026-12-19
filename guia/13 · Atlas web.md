@@ -14,7 +14,7 @@ python3 estudio.py web
 
 Entra en `http://127.0.0.1:4321/`. Para construir por primera vez necesitas Python 3.10 o posterior, Node.js 22 o posterior, npm y conexión al registro de paquetes. El comando instala las versiones de web/package-lock.json si faltan las dependencias. Para usar otro puerto añade `--puerto 4322`. Detén el servidor con Ctrl+C.
 
-La portada permite buscar, retomar y elegir un modo. Pulsa el globo de Atlas para volver. Si empiezas desde cero, busca F1. La primera sesión de [[F1 · Objeto e identidad]] solo requiere papel. Si quieres probar una gráfica, busca [[Def · Derivada]].
+La portada permite buscar, retomar y elegir un modo. Pulsa el globo de Atlas para volver. Si empiezas desde cero, busca F1. La primera sesión de [[F1 · Objeto e identidad]] solo requiere papel. Si quieres probar una gráfica, busca [[derivada|Derivada]].
 
 ## Elige cómo avanzar
 

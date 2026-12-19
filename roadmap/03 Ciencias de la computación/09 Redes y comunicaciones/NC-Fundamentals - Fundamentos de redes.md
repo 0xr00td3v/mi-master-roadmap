@@ -75,7 +75,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa un mensaje de sus representaciones en aplicación, transporte y enlace. ¿Qué cabecera deja de tener sentido tras cada salto?
 
-**Si te atascas** · [[Atlas por capas#Red de computadores|Red de computadores]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-fundamentals --niveles 1`.
+**Si te atascas** · [[red|Red de computadores]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-fundamentals --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Fundamentals.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -88,7 +88,7 @@ Separa un mensaje de sus representaciones en aplicación, transporte y enlace. �
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-nc-fundamentals --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de redes](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20redes) · Fundamentals · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de redes](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20redes) · Fundamentals · [[tiempo|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Importance of networking in contemporary computing, and associated challenges.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

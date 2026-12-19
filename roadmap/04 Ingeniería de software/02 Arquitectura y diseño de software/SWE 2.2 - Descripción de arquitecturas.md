@@ -48,7 +48,7 @@ titulo_original: Software Architecture Description
 
 Dibuja una vista de despliegue y otra de llamadas. ¿Qué pregunta solo puede contestar una de las dos?
 
-**Si te atascas** · [[Atlas por capas#Modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-2-2 --niveles 1`.
+**Si te atascas** · [[modelo|Modelo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-2-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja dos componentes y su contrato. Predice qué partes cambiarían ante un requisito nuevo. Cambia un límite de responsabilidad y vuelve a contar dependencias. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 2.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Dibuja una vista de despliegue y otra de llamadas. ¿Qué pregunta solo puede co
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-2-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Descripción de arquitecturas](https://es.wikipedia.org/wiki/Special:Search?search=Descripci%C3%B3n%20de%20arquitecturas) · Software Architecture Description · [[Def · Acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Descripción de arquitecturas](https://es.wikipedia.org/wiki/Special:Search?search=Descripci%C3%B3n%20de%20arquitecturas) · Software Architecture Description · [[acoplamiento|Acoplamiento]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Architecture Views and Viewpoints» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

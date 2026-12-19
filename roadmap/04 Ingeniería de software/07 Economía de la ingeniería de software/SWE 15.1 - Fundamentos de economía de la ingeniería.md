@@ -46,7 +46,7 @@ titulo_original: Software Engineering Economics Fundamentals
 
 Define la alternativa descartada antes de calcular beneficios. Separa desembolso futuro de coste ya incurrido.
 
-**Si te atascas** · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-1 --niveles 1`.
+**Si te atascas** · [[coste|Coste de oportunidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -59,7 +59,7 @@ Un proyecto consume dos horas que habrían producido una entrega de valor 40. ¿
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-15-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de economía de la ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20econom%C3%ADa%20de%20la%20ingenier%C3%ADa) · Software Engineering Economics Fundamentals · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de economía de la ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20econom%C3%ADa%20de%20la%20ingenier%C3%ADa) · Software Engineering Economics Fundamentals · [[coste|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Proposals» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

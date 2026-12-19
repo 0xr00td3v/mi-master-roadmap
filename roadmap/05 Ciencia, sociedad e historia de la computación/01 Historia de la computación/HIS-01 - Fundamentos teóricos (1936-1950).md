@@ -58,7 +58,7 @@ estado: sin-empezar
 
 Separa la pregunta de si existe un procedimiento de la de cuánto tarda. Reconstruye un paso de una máquina abstracta.
 
-**Si te atascas** · [[Atlas por capas#Algoritmo|Algoritmo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-01 --niveles 1`.
+**Si te atascas** · [[algoritmo|Algoritmo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-his-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Localiza una fuente de época y una retrospectiva. Distingue concebir, construir y difundir. ¿Qué fecha o prioridad quedaría en duda si retiraras una fuente? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "HIS-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -71,7 +71,7 @@ Separa la pregunta de si existe un procedimiento de la de cuánto tarda. Reconst
 
 Practica en la terminal con `python3 estudio.py examen --tema own-his-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos teóricos (1936-1950)](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20te%C3%B3ricos%20%281936-1950%29) · [[Def · Fuente primaria|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos teóricos (1936-1950)](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20te%C3%B3ricos%20%281936-1950%29) · [[historica|Fuente primaria]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Computability and the universal machine» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

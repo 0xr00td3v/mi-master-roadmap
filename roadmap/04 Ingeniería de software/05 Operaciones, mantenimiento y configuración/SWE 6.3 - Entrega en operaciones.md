@@ -48,7 +48,7 @@ titulo_original: Software Engineering Operations Delivery
 
 Descompón publicar un cambio en preparar, activar y revertir. ¿Qué dato persistente dificulta volver a la versión anterior?
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-6-3 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-6-3 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 6.3.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Descompón publicar un cambio en preparar, activar y revertir. ¿Qué dato persi
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-6-3 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Entrega en operaciones](https://es.wikipedia.org/wiki/Special:Search?search=Entrega%20en%20operaciones) · Software Engineering Operations Delivery · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Entrega en operaciones](https://es.wikipedia.org/wiki/Special:Search?search=Entrega%20en%20operaciones) · Software Engineering Operations Delivery · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Operational Testing, Verification, and Acceptance» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

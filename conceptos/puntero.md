@@ -1,27 +1,37 @@
 ---
-id: "puntero"
-titulo: "Puntero"
-alias: ["punteros", "pointer"]
-unidad: "cs-sdf-fundamentals"
-requiere: ["objeto", "memoria"]
-relaciones: {}
-nucleo: false
-principal: "cs-sdf-fundamentals"
-prueba: "¿Requiere necesariamente una MMU?"
-contraste: "También existen punteros en microcontroladores sin traducción virtual."
-problema: "¿Cómo referirse a un objeto sin copiarlo?"
+id: puntero
+titulo: Puntero
+aliases:
+  - punteros
+  - pointer
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-fundamentals
+requiere:
+  - objeto
+  - direccion
+  - tipo
+  - array
+recomienda:
+  - array
+mecanismos:
+  - memoria
+  - virtual
+problema: ¿Cómo referirse a un objeto sin copiarlo?
 mecanismo: "Un puntero a objeto en C puede designar un objeto mediante su dirección. Su validez depende del tipo, los límites y la vida del objeto."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-puntero"
+prueba: ¿Requiere necesariamente una MMU?
+contraste: También existen punteros en microcontroladores sin traducción virtual.
+nucleo: false
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Puntero
 
-Valor que puede señalar un objeto, una función o la posición inmediatamente posterior a un [[Def · Array|array]]. También puede ser nulo.
+Valor que puede señalar un objeto, una función o la posición inmediatamente posterior a un [[array|array]]. También puede ser nulo.
 
 **Ejemplo** · Si p apunta al primer entero de un array de tres, p+1 apunta al segundo. ¿Por qué puedes formar p+3 pero no leer su contenido?
 
-**Conecta** · [[Def · Array|Array]] · [[Def · Cadena de C|Cadena de C]] · [[Def · Cortocircuito|Cortocircuito]]
+**Conecta** · [[array|Array]] · [[cadena-de-c|Cadena de C]] · [[cortocircuito|Cortocircuito]]
 
 **Practica** · [[02 · C y contratos]] · [[Glosario]]
 
@@ -37,4 +47,4 @@ Valor que puede señalar un objeto, una función o la posición inmediatamente p
 
 **Pista histórica** · El estándar ANSI C de 1989 formalizó interfaces portables entre implementaciones de C.
 
-[Buscar Puntero en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Puntero) · [[Seminarios por área]]
+[[Seminarios por área]]

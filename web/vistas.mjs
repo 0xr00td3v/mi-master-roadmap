@@ -1,4 +1,4 @@
-import { journal, evidenceBox } from './programa.mjs'
+import { journal, evidenceBox, statusLine } from './programa.mjs'
 import { registerPath, meter, passed, start, localGraph, options, collections } from './estudiar.mjs'
 import { esc, url, norm } from './lectura.mjs'
 import {
@@ -48,7 +48,7 @@ const conceptLink = (k) => link(ideaKey(k), ideas[k].nombre)
 const btnLink = (key, name, symbol) =>
   `<a class="text-link" href="${url(key)}">${esc(name)} ${icon(symbol, 15)}</a>`
 export function statusBox(k) {
-  return `<div class="status-box">${dot(k)}<select id="progress" aria-label="Mi progreso en este artículo"><option value="">Sin explorar</option>
+  return `<div class="status-box">${dot(k)}<select id="progress" aria-label="Marca de lectura (no mide dominio)"><option value="">Sin leer</option>
   ${Object.entries(states)
     .map(([s, v]) => `<option value="${s}" ${profile.states[k] === s ? 'selected' : ''}>${v}</option>`)
     .join('')}</select></div>`
@@ -83,7 +83,7 @@ function steps(ids, here = '') {
     <div class="muted tiny">${meter(ids)}</div>`
 }
 function compactMap(key) {
-  return `<section class="mapbox"><h3>Mapa conceptual <a class="icon" href="${url('grafo/' + key)}" aria-label="Ampliar mapa" title="Ampliar mapa">${icon('Maximize2', 16)}</a></h3>
+  return `<section class="mapbox"><h3>¿Qué necesito antes? <a class="icon" href="${url('grafo/' + key)}" aria-label="Ampliar el árbol de prerrequisitos" title="Ampliar">${icon('Maximize2', 16)}</a></h3>
     <div class="minimap">${diagram(model(key, 'base', true), true)}</div>
     ${btnLink('grafo/' + key, 'Ver grafo completo', 'ArrowUpRight')}</section>`
 }
@@ -122,9 +122,14 @@ function related(k, p) {
       ),
     )
   if (profile.recent.length > 1) sections.push(section('Lecturas recientes', lastPages()))
-  return localGraph(k) + sections.join('')
+  // En los conceptos basta un solo diagrama: el árbol de prerrequisitos. El grafo radial
+  // mezclaba relaciones de tipos distintos y páginas que no son conceptos.
+  return (key ? '' : localGraph(k)) + sections.join('')
 }
 function breadcrumb(p) {
+  const card = data.fichas?.[p.ficha]
+  if (p.kind === 'idea' && card?.area && pages[card.area])
+    return [link('conceptos', 'Enciclopedia'), link(card.area)]
   if (p.kind === 'idea') {
     const i = tracks.findIndex(([, ids]) => ids.includes(p.idea))
     const areas = [
@@ -149,6 +154,16 @@ function breadcrumb(p) {
   return [link('conceptos', 'Enciclopedia'), ...ancestry(p.parent).map((k) => link(k)), esc(kind(p))]
 }
 
+function readings(p) {
+  const list = data.fichas?.[p.ficha]?.lecturas || []
+  if (!list.length) return ''
+  const item = (r) => {
+    const m = r.match(/^(https:\/\/\S+)\s*(.*)$/)
+    if (!m) return `<li>${esc(r)}</li>`
+    return `<li><a href="${esc(m[1])}" target="_blank" rel="noreferrer">${esc(new URL(m[1]).hostname)}${m[2] ? ' · ' + esc(m[2]) : ''}</a></li>`
+  }
+  return `<h2 id="lecturas">Lecturas</h2><ol class="lecturas-ancla">${list.map(item).join('')}</ol>`
+}
 function ideaBody(k, p) {
   const v = ideas[p.idea]
   const refs = Object.values(ideas).filter(
@@ -162,8 +177,9 @@ function ideaBody(k, p) {
     ['Ideas que la utilizan', refs.map((i) => i.id)],
   ]
   return `${p.text ? render(p.text, k) : `<p><strong>${esc(v.problema)}</strong></p><p>${esc(v.mecanismo)}</p>`}
+  ${readings(p)}
   <h2 id="capas">Conceptos relacionados</h2>
-  ${p.text ? `<p>${esc(v.problema)} ${esc(v.mecanismo)}</p>` : ''}
+  ${p.text && v.problema ? `<p><strong>${esc(v.problema)}</strong>${v.mecanismo && !p.text.includes(v.mecanismo) ? ' ' + esc(v.mecanismo) : ''}</p>` : ''}
   ${lists
     .filter(([, ids]) => ids.length)
     .map(([name, ids]) => `<p><strong>${name}</strong> · ${ids.map(conceptLink).join(', ')}</p>`)
@@ -196,13 +212,14 @@ export function article(k) {
     ${action('bookmark', 'Bookmark', saved ? 'Quitar de favoritos' : 'Añadir a favoritos', saved ? 'icon saved' : 'icon')}
     ${action('copy', 'Link2', 'Copiar enlace')}
     </div></div>
-    ${evidenceBox(k)}${options(k)}<div class="smallnav">${action('toc', 'List', 'Contenido', 'btn', true)}
+    ${statusLine(k)}<div class="smallnav">${action('toc', 'List', 'Contenido', 'btn', true)}
       ${p.idea ? btnLink('grafo/' + p.idea, 'Mapa conceptual', 'Network') : btnLink('estudio', 'Mi espacio', 'GraduationCap')}</div>
     <div id="prose" class="prose">
       ${content}
       ${incoming.length ? `<details class="references"><summary>Enlaces entrantes (${incoming.length})</summary>${joinKeys(incoming)}</details>` : ''}
     </div>
-    <div class="article-end">${action('notebook', 'NotebookPen', 'Escribir en mi cuaderno', 'btn', true)}${statusBox(k)}</div>
+    <section id="estudiar" class="estudiar"><h2>Estudiar y fuentes</h2>${evidenceBox(k)}${options(k)}</section>
+    <div class="article-end">${action('notebook', 'NotebookPen', 'Escribir en mi cuaderno', 'btn', true)}</div>
     <footer>${esc(p.path)} · ${link('licencias', 'Créditos')}</footer>
   </article>
   <aside class="right"><div class="side sticky">${related(k, p)}</div></aside>`
@@ -346,7 +363,7 @@ export function graph(key, mode) {
       )
       .join('')}</div></div>
     <div class="graphfoot"><span>${g.nodes.size} nodos · ${g.edges.length} relaciones · Arrastra para moverte. Pulsa un nodo para leer.</span>${btnLink('plan/' + key, 'Ruta paso a paso', 'ArrowRight')}</div>
-    <div class="legend-states">${Object.entries(states)
+    <div class="legend-states"><span>Marcas de lectura:</span>${Object.entries(states)
       .map(([id, label]) => `<span><i class="status ${id}"></i>${label}</span>`)
       .join('')}</div>
     <details><summary>Relaciones en texto</summary><ul>${[...g.nodes.entries()]

@@ -103,7 +103,7 @@ Las 17 direcciones externas citadas directamente en las bases, los laboratorios 
 
 ## Ampliar el atlas
 
-1. En aula/capas/ideas.tsv añade una línea siguiendo la cabecera. El separador es una barra vertical. Usa un id nuevo en minúsculas, términos de búsqueda separados por punto y coma y referencias por id separadas por espacios. Las listas base, ayuda y debajo pueden quedar vacías. Evita símbolos especiales de enlaces en el nombre.
+1. Crea una ficha en `conceptos/<id>.md` (formato en la guía 07). `requiere` son las bases, `recomienda` las ayudas opcionales y `mecanismos` lo que hay por debajo. El atlas por capas y el explorador se generan desde las fichas.
 2. En aula/capas/unidades.tsv vincula el id de cada unidad a una idea y una actividad exclusiva. En aula/capas/raices.tsv indica por cada área su id, una pregunta motivadora, el nombre de una ficha de biblioteca/ sin la extensión .md y un método de comprobación apropiado para los temas de esa materia. Usa barras verticales en ambas tablas. La lectura sirve para investigar el problema. Para atribuir su origen a una persona o fecha, localiza y contrasta la fuente histórica. Si incorporas una unidad nueva, añade también su pregunta y contraste según [[Práctica por unidad]].
 3. Ejecuta `python3 -B sistema/talleres.py`, `python3 -B estudio.py hoy --privado` y `python3 -B sistema/comprobar.py`. En caso de cambiar la estructura de unidades regenera mapas e impresos según [[11 · Comandos, mantenimiento y Git]].
 4. El atlas Markdown, el HTML, el glosario y los bloques de taller son generados. Las explicaciones propias van en las fuentes editables o en notas separadas. Conserva una copia de tus datos privados al cambiar de equipo.

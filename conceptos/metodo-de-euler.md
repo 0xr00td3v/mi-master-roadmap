@@ -1,19 +1,19 @@
 ---
-id: "metodo-de-euler"
-titulo: "Método de Euler"
-alias: ["Euler", "Euler explícito"]
-unidad: "own-num-02"
+id: metodo-de-euler
+titulo: Método de Euler
+aliases:
+  - Euler
+  - Euler explícito
+area: analisis-numerico
+temario:
+  - own-num-02
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://openstax.org/details/books/university-physics-volume-1"
+prueba: Explica Método de Euler con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://openstax.org/details/books/university-physics-volume-1"
-prueba: "Explica Método de Euler con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-metodo-de-euler"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Método de Euler
 
@@ -21,7 +21,7 @@ Método numérico que estima el siguiente estado sumando al actual la pendiente 
 
 **Ejemplo** · Para x′ = 2x, x inicial 1 y paso 0.1, la primera aproximación vale 1.2. ¿Cuánto da tras otro paso?
 
-**Conecta** · [[Def · Oscilador|Oscilador]] · [[Def · Energía|Energía]]
+**Conecta** · [[oscilador|Oscilador]] · [[energia|Energía]]
 
 **Practica** · [[14 · Física y simulación]] · [[Glosario]]
 
@@ -37,4 +37,4 @@ Método numérico que estima el siguiente estado sumando al actual la pendiente 
 
 **Pista histórica** · Euler publicó Institutionum calculi integralis a partir de 1768. Contrasta las aproximaciones manuales con un integrador moderno.
 
-[Buscar Método de Euler en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todo%20de%20Euler) · [[Seminarios por área]]
+[[Seminarios por área]]

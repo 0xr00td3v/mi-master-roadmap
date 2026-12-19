@@ -58,7 +58,7 @@ Elige una sola fila. Un ejemplo pequeño comprueba una idea. Reserva la palabra 
 | [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) · [PDF](https://arxiv.org/pdf/1512.03385) | §3.2 y suma de caminos | Dibuja las dimensiones de entrada y salida. ¿Cuándo requiere proyección sumar los dos caminos? |
 | [Finding Structure with Randomness](https://arxiv.org/abs/0909.4061) · [PDF](https://arxiv.org/pdf/0909.4061) | Proyección sobre una base de menor dimensión | Elige una matriz diagonal 3 × 3 y mide el residuo de proyectar sobre dos ejes. Contrasta otra base. |
 | [MCMC using Hamiltonian dynamics](https://arxiv.org/abs/1206.1901) · [PDF](https://arxiv.org/pdf/1206.1901) | Integrador de salto de rana en simulación | Compara el error de energía de dos integradores para el mismo oscilador y tiempo final. [[14 · Física y simulación]]. |
-| [FlashAttention](https://arxiv.org/abs/2205.14135) · [PDF](https://arxiv.org/pdf/2205.14135) | Tráfico entre niveles de memoria | Dibuja los bloques y cuenta lecturas de un ejemplo de juguete. Distingue operaciones aritméticas y transferencias. [[Def · Caché]]. |
+| [FlashAttention](https://arxiv.org/abs/2205.14135) · [PDF](https://arxiv.org/pdf/2205.14135) | Tráfico entre niveles de memoria | Dibuja los bloques y cuenta lecturas de un ejemplo de juguete. Distingue operaciones aritméticas y transferencias. [[cache|Caché]]. |
 
 ## Semana de investigación
 

@@ -73,7 +73,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja valores admitidos por un tipo y añade ausencia como caso separado. ¿Qué ambigüedad introduce usar un valor legítimo para ausencia?
 
-**Si te atascas** · [[Atlas por capas#Conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-types --niveles 1`.
+**Si te atascas** · [[conjunto|Conjunto]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-types --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Types.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -86,7 +86,7 @@ Dibuja valores admitidos por un tipo y añade ausencia como caso separado. ¿Qu�
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-types --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sistemas de tipos](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20de%20tipos) · Type Systems · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sistemas de tipos](https://es.wikipedia.org/wiki/Special:Search?search=Sistemas%20de%20tipos) · Type Systems · [[transparencia-referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «A type as a set of values together with a set of operations Primitive types (e.g., numbers, Booleans) Compound types built from other types (e.g., records/structs, unions, arrays, lists, functions» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

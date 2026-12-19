@@ -1,27 +1,26 @@
 ---
-id: "acumulador"
-titulo: "Acumulador"
-alias: ["accumulator"]
-unidad: "cs-ar-assembly"
+id: acumulador
+titulo: Acumulador
+aliases:
+  - accumulator
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-assembly
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://cs61c.org/"
+prueba: Explica Acumulador con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://cs61c.org/"
-prueba: "Explica Acumulador con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-acumulador"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Acumulador
 
-[[Def · Registro|Registro]] que conserva el resultado parcial de una operación para usarlo en la siguiente.
+[[registro|Registro]] que conserva el resultado parcial de una operación para usarlo en la siguiente.
 
 **Ejemplo** · CARGA 5 y SUMA 3 dejan 8. ¿Qué sucede si inviertes las instrucciones?
 
-**Conecta** · [[Def · Contador de programa|Contador de programa]] · [[Def · Operando|Operando]] · [[Def · Módulo|Módulo]]
+**Conecta** · [[contador-de-programa|Contador de programa]] · [[operando|Operando]] · [[modulo|Módulo]]
 
 **Practica** · [[06 · Procesador de juguete]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ pagina: "nota-def-acumulador"
 
 **Pista histórica** · El informe sobre EDVAC de 1945 permite estudiar la idea de programa almacenado.
 
-[Buscar Acumulador en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acumulador) · [[Seminarios por área]]
+[[Seminarios por área]]

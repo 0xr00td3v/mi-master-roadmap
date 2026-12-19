@@ -48,7 +48,7 @@ titulo_original: Security Engineering for Software Systems
 
 Dibuja qué información cruza una frontera de confianza. ¿Qué datos podría el sistema dejar de transmitir?
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-4 --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-13-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Traza el recorrido de una entrada ficticia y anota las garantías de cada componente. Define qué debe rechazarse y cómo verificar el rechazo con un caso de prueba inocuo. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 13.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Dibuja qué información cruza una frontera de confianza. ¿Qué datos podría e
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-13-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Ingeniería de seguridad para sistemas de software](https://es.wikipedia.org/wiki/Special:Search?search=Ingenier%C3%ADa%20de%20seguridad%20para%20sistemas%20de%20software) · Security Engineering for Software Systems · [[Def · Validación de entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Ingeniería de seguridad para sistemas de software](https://es.wikipedia.org/wiki/Special:Search?search=Ingenier%C3%ADa%20de%20seguridad%20para%20sistemas%20de%20software) · Security Engineering for Software Systems · [[validacion-de-entradas|Validación de entradas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security Requirements» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

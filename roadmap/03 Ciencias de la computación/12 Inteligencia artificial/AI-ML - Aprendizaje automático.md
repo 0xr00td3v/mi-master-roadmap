@@ -110,7 +110,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Sigue una observación desde la recolección hasta el cálculo de pérdida. Marca qué parámetros solo deberían aprenderse en entrenamiento.
 
-**Si te atascas** · [[Atlas por capas#Aprendizaje automático|Aprendizaje automático]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-ml --niveles 1`.
+**Si te atascas** · [[ml|Aprendizaje automático]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-ai-ml --niveles 1`.
 
 **Para estudiar un tema concreto** · Especifica tarea, información disponible y medida de éxito. Compara una decisión con una regla simple y prueba un caso distinto a los usados para elegirla. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "AI-ML.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -123,12 +123,12 @@ Sigue una observación desde la recolección hasta el cálculo de pérdida. Marc
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-ai-ml --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Aprendizaje automático](https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico) · Machine Learning · [[Def · Generalización|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Aprendizaje automático](https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico) · Machine Learning · [[generalizacion|Generalización]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Definition and examples of a broad variety of machine learning tasks» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Generalización
-> {'id': 'ml', 'nombre': 'Aprendizaje automático', 'alias': ['machine learning', 'inteligencia artificial', 'generalización', 'IA'], 'base': ['funcion', 'datos'], 'ayuda': ['grad', 'prob'], 'debajo': ['grad', 'datos'], 'problema': '¿Cómo ajustar una regla a ejemplos sin confundir recuerdo con generalización?', 'mecanismo': 'Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.', 'prueba': '¿Qué demuestra acierto perfecto en entrenamiento?', 'contraste': 'Que se acertó ese conjunto. Falta comprobar casos independientes representativos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico'}
+> {'id': 'ml', 'nombre': 'Aprendizaje automático', 'alias': ['machine learning', 'inteligencia artificial', 'IA'], 'base': ['datos', 'funcion', 'grad', 'matriz', 'prob'], 'ayuda': ['grad', 'prob'], 'debajo': ['grad', 'datos'], 'problema': '¿Cómo ajustar una regla a ejemplos sin confundir recuerdo con generalización?', 'mecanismo': 'Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.', 'prueba': '¿Qué demuestra acierto perfecto en entrenamiento?', 'contraste': 'Que se acertó ese conjunto. Falta comprobar casos independientes representativos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico'}
 >
 > Un modelo que memoriza un identificador por fila acierta en entrenamiento y carece de regla para un identificador nuevo.
 >

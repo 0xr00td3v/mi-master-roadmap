@@ -78,7 +78,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja los argumentos antes y después de expandir un nombre con espacios en la shell. ¿Qué parte pertenece al intérprete?
 
-**Si te atascas** · [[Atlas por capas#Descriptor de archivo|Descriptor de archivo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-scripting --niveles 1`.
+**Si te atascas** · [[fd|Descriptor de archivo]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-scripting --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe qué observa un programa. Expresa un ejemplo en dos estilos y cambia el orden de evaluación. ¿Qué efecto es visible y qué detalle depende del intérprete? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Scripting.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -91,7 +91,7 @@ Dibuja los argumentos antes y después de expandir un nombre con espacios en la 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-scripting --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Programación de scripts de shell](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20de%20scripts%20de%20shell) · Shell Scripting · [[Def · Transparencia referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Programación de scripts de shell](https://es.wikipedia.org/wiki/Special:Search?search=Programaci%C3%B3n%20de%20scripts%20de%20shell) · Shell Scripting · [[transparencia-referencial|Transparencia referencial]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Error/exception handling» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

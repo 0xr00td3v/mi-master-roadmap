@@ -1,19 +1,18 @@
 ---
-id: "operando"
-titulo: "Operando"
-alias: ["operand"]
-unidad: "cs-ar-assembly"
+id: operando
+titulo: Operando
+aliases:
+  - operand
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-assembly
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://cs61c.org/"
+prueba: Explica Operando con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://cs61c.org/"
-prueba: "Explica Operando con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-operando"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Operando
 
@@ -21,7 +20,7 @@ Dato o referencia que una instrucción usa para realizar una operación.
 
 **Ejemplo** · En SUMA 3, el 3 puede ser un valor inmediato. ¿Qué cambiaría si fuera una dirección de memoria?
 
-**Conecta** · [[Def · Contador de programa|Contador de programa]] · [[Def · Acumulador|Acumulador]] · [[Def · Módulo|Módulo]]
+**Conecta** · [[contador-de-programa|Contador de programa]] · [[acumulador|Acumulador]] · [[modulo|Módulo]]
 
 **Practica** · [[06 · Procesador de juguete]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Dato o referencia que una instrucción usa para realizar una operación.
 
 **Pista histórica** · El informe sobre EDVAC de 1945 permite estudiar la idea de programa almacenado.
 
-[Buscar Operando en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Operando) · [[Seminarios por área]]
+[[Seminarios por área]]

@@ -15,6 +15,7 @@ import {
   download,
   toast,
   ideas,
+  notesOnDisk,
 } from './base.mjs'
 import { statusBox, wide } from './vistas.mjs'
 import { sketch } from './figuras.mjs'
@@ -107,7 +108,7 @@ export function edit(k, seed = '') {
     ${action('preview', 'Eye', 'Vista previa', 'btn', true)}${action('md', 'FileDown', 'Descargar Markdown')}</div>
     <textarea id="editor" aria-label="Nota en Markdown" placeholder="¿Qué entiendes hasta aquí? Escribe una explicación, una duda o una fórmula entre signos de dólar."></textarea>
     <div id="preview" class="prose" hidden></div>
-    <span id="autosave" class="tiny muted">Solo en este navegador</span>
+    <span id="autosave" class="tiny muted">${notesOnDisk ? 'Copia en ATLAS_HOME/apuntes-web.json' : 'Solo en este navegador · <a href="#/apuntes">exporta una copia</a>'}</span>
     <div class="pad-bottom">${statusBox(k).replace('id="progress"', 'id="pad-progress"')}${link('apuntes', 'Mis apuntes')}</div>`
   const input = $('editor')
   input.value = profile.notes[k] || ''
@@ -115,7 +116,9 @@ export function edit(k, seed = '') {
     if (input.value) profile.notes[k] = input.value
     else delete profile.notes[k]
     $('autosave').textContent = save()
-      ? 'Guardado en este navegador'
+      ? notesOnDisk
+        ? 'Guardado · copia en disco en ATLAS_HOME'
+        : 'Guardado solo en este navegador · exporta una copia'
       : 'Descarga la nota para conservarla'
   }
   function append(text) {

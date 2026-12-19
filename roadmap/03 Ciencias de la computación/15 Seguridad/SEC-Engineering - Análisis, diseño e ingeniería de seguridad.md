@@ -77,7 +77,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Relaciona cada activo con un responsable y un control preventivo. ¿Qué riesgo residual requiere una decisión explícita?
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-engineering --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sec-engineering --niveles 1`.
 
 **Para estudiar un tema concreto** · Describe un activo ficticio y quién puede actuar sobre él. Dibuja la frontera de confianza y comprueba en papel qué permiso mínimo satisface la tarea y cuál sobra. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SEC-Engineering.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -90,7 +90,7 @@ Relaciona cada activo con un responsable y un control preventivo. ¿Qué riesgo 
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sec-engineering --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis, diseño e ingeniería de seguridad](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%2C%20dise%C3%B1o%20e%20ingenier%C3%ADa%20de%20seguridad) · Security Analysis, Design, and Engineering · [[Def · Mínimo privilegio|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis, diseño e ingeniería de seguridad](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%2C%20dise%C3%B1o%20e%20ingenier%C3%ADa%20de%20seguridad) · Security Analysis, Design, and Engineering · [[priv|Mínimo privilegio]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Security engineering goals: building systems that remain dependable despite errors, accidents, or malicious adversaries (See also: SE-Construction, SE-Validation» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

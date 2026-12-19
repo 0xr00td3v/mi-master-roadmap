@@ -1,19 +1,18 @@
 ---
-id: "intervalo-semiabierto"
-titulo: "Intervalo semiabierto"
-alias: ["half-open interval"]
-unidad: "cs-al-foundational"
+id: intervalo-semiabierto
+titulo: Intervalo semiabierto
+aliases:
+  - half-open interval
+area: algoritmos-y-estructuras-de-datos
+temario:
+  - cs-al-foundational
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
+prueba: Explica Intervalo semiabierto con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
-prueba: "Explica Intervalo semiabierto con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-intervalo-semiabierto"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Intervalo semiabierto
 
@@ -21,7 +20,7 @@ Intervalo que incluye solo uno de sus extremos. En programación suele incluir e
 
 **Ejemplo** · El intervalo [2, 5) contiene los enteros 2, 3 y 4. ¿Cómo representas un intervalo vacío?
 
-**Conecta** · [[Def · Invariante|Invariante]] · [[Def · Búsqueda binaria|Búsqueda binaria]]
+**Conecta** · [[invariante|Invariante]] · [[busqueda-binaria|Búsqueda binaria]]
 
 **Practica** · [[13 · Prueba matemática]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Intervalo que incluye solo uno de sus extremos. En programación suele incluir e
 
 **Pista histórica** · La obra de Hoare de 1969 sobre razonamiento axiomático es un antecedente para justificar bucles.
 
-[Buscar Intervalo semiabierto en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Intervalo%20semiabierto) · [[Seminarios por área]]
+[[Seminarios por área]]

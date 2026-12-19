@@ -60,7 +60,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja una frontera de fallo entre dos componentes. Cambia la ubicación del estado y revisa cómo se recuperan.
 
-**Si te atascas** · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-design --niveles 1`.
+**Si te atascas** · [[diseno|Diseño de ingeniería]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-design --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja productor, consumidor y recurso compartido. Sigue una petición completa. Estima demanda y capacidad antes de aumentar solo una de ellas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SF-Design.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -73,7 +73,7 @@ Un cliente repite una solicitud tras un corte. ¿Cómo evitar registrar dos vece
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sf-design --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Diseño de sistemas](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20sistemas) · System Design · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Diseño de sistemas](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20sistemas) · System Design · [[ley-de-amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Common criteria of system design (e.g., liveness, safety, robustness, scalability, and security)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -1,19 +1,23 @@
 ---
-id: "invariante"
-titulo: "Invariante"
-alias: ["invariante de bucle"]
-unidad: "cs-sdf-algorithms"
-requiere: ["prueba", "algoritmo"]
-relaciones: {}
+id: invariante
+titulo: Invariante
+aliases:
+  - invariante de bucle
+area: fundamentos-de-programacion
+temario:
+  - cs-sdf-algorithms
+requiere:
+  - prueba
+  - algoritmo
+mecanismos:
+  - prueba
+problema: ¿Qué sigue siendo cierto tras cada paso?
+mecanismo: Establece la propiedad inicial y comprueba su conservación. Añade una razón separada para terminar.
+prueba: ¿Mantener x positivo demuestra que el bucle terminará?
+contraste: No. Repetir x=1 lo conserva indefinidamente.
 nucleo: false
-principal: "cs-sdf-algorithms"
-prueba: "¿Mantener x positivo demuestra que el bucle terminará?"
-contraste: "No. Repetir x=1 lo conserva indefinidamente."
-problema: "¿Qué sigue siendo cierto tras cada paso?"
-mecanismo: "Establece la propiedad inicial y comprueba su conservación. Añade una razón separada para terminar."
-origen: "archivo"
-revision: "heredado"
-pagina: "idea-invariante"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Invariante
 
@@ -21,7 +25,7 @@ Propiedad que se cumple en puntos determinados de todas las iteraciones y permit
 
 **Ejemplo** · Al buscar el primer elemento mayor o igual a x, todo índice anterior al límite izquierdo contiene un valor menor que x. ¿Cómo lo preserva cada rama?
 
-**Conecta** · [[Def · Intervalo semiabierto|Intervalo semiabierto]] · [[Def · Búsqueda binaria|Búsqueda binaria]]
+**Conecta** · [[intervalo-semiabierto|Intervalo semiabierto]] · [[busqueda-binaria|Búsqueda binaria]]
 
 **Practica** · [[13 · Prueba matemática]] · [[Glosario]]
 
@@ -37,4 +41,4 @@ Propiedad que se cumple en puntos determinados de todas las iteraciones y permit
 
 **Pista histórica** · La obra de Hoare de 1969 sobre razonamiento axiomático es un antecedente para justificar bucles.
 
-[Buscar Invariante en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Invariante) · [[Seminarios por área]]
+[[Seminarios por área]]

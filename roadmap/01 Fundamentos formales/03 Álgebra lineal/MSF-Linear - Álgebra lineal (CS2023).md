@@ -63,7 +63,7 @@ titulo_original: Linear Algebra
 
 Dibuja los dos vectores de una base. Reconstruye desde sus imágenes la de (2,−1) y describe qué pasa si ambas imágenes son paralelas.
 
-**Si te atascas** · [[Atlas por capas#Transformación lineal|Transformación lineal]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-linear --niveles 1`.
+**Si te atascas** · [[matriz|Transformación lineal]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-msf-linear --niveles 1`.
 
 **Para estudiar un tema concreto** · Elige un espacio pequeño y una base. Separa el objeto de sus coordenadas, trabaja con dos vectores y predice qué se conserva al cambiar la base. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "MSF-Linear.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -76,7 +76,7 @@ Un sistema tiene filas (1,2) y (2,4), con resultados 3 y 7. ¿Tiene solución?
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-msf-linear --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Álgebra lineal (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81lgebra%20lineal%20%28CS2023%29) · Linear Algebra · [[Def · Transformación lineal|Transformación lineal]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Álgebra lineal (CS2023)](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81lgebra%20lineal%20%28CS2023%29) · Linear Algebra · [[matriz|Transformación lineal]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Vectors: definitions, vector operations, geometric interpretation, angles: Matrices: definition, matrix operations, meaning of Ax=b.» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

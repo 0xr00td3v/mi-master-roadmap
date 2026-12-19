@@ -81,7 +81,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa luz incidente, material y dirección de observación. ¿Qué combinaciones pueden producir el mismo brillo aparente?
 
-**Si te atascas** · [[Atlas por capas#Energía|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-shading --niveles 1`.
+**Si te atascas** · [[energia|Energía]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-git-shading --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja un objeto en dos sistemas de coordenadas. Traza un punto hasta el píxel y explica qué información se pierde al proyectar o discretizar. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "GIT-Shading.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -94,7 +94,7 @@ Separa luz incidente, material y dirección de observación. ¿Qué combinacione
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-git-shading --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Sombreado y renderizado avanzado](https://es.wikipedia.org/wiki/Special:Search?search=Sombreado%20y%20renderizado%20avanzado) · Shading and Advanced Rendering · [[Def · Coordenadas homogéneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Sombreado y renderizado avanzado](https://es.wikipedia.org/wiki/Special:Search?search=Sombreado%20y%20renderizado%20avanzado) · Shading and Advanced Rendering · [[coordenadas-homogeneas|Coordenadas homogéneas]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Solutions and approximations to the rendering equation, for example» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

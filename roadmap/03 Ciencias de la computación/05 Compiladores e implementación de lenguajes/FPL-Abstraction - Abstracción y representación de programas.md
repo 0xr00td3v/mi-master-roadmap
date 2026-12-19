@@ -78,7 +78,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Dibuja dos textos con distintos paréntesis redundantes y un mismo árbol. ¿Qué información tipográfica pierde la representación?
 
-**Si te atascas** · [[Atlas por capas#Árbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-abstraction --niveles 1`.
+**Si te atascas** · [[arbol|Árbol]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-fpl-abstraction --niveles 1`.
 
 **Para estudiar un tema concreto** · Elige una expresión diminuta. Dibuja su representación antes y después de una fase. Explica qué significado debe conservarse y da una entrada que deba rechazarse. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "FPL-Abstraction.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -91,7 +91,7 @@ Dibuja dos textos con distintos paréntesis redundantes y un mismo árbol. ¿Qu�
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-abstraction --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Abstracción y representación de programas](https://es.wikipedia.org/wiki/Special:Search?search=Abstracci%C3%B3n%20y%20representaci%C3%B3n%20de%20programas) · Program Abstraction and Representation · [[Def · Árbol sintáctico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Abstracción y representación de programas](https://es.wikipedia.org/wiki/Special:Search?search=Abstracci%C3%B3n%20y%20representaci%C3%B3n%20de%20programas) · Program Abstraction and Representation · [[arbol-sintactico|Árbol sintáctico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «BNF and regular expressions» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

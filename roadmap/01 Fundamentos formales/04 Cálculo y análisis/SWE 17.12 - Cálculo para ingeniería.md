@@ -66,7 +66,7 @@ Títulos de capítulos y secciones tomados de: *Calculus Volume 1* © OpenStax (
 
 Calcula el cambio medio de x² entre 2 y 2+h. Cancela con h distinto de cero y justifica el paso al límite. ¿Dónde usaste continuidad?
 
-**Si te atascas** · [[Atlas por capas#Derivada|Derivada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-12 --niveles 1`.
+**Si te atascas** · [[derivada|Derivada]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-17-12 --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija dominio y cuantificadores. Dibuja un caso regular y otro de frontera. Justifica el paso al límite o identifica el supuesto exacto que lo impide. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 17.12.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -79,7 +79,7 @@ La potencia es P(t)=2t vatios durante tres segundos. ¿Cuánta energía se consu
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-17-12 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Cálculo para ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=C%C3%A1lculo%20para%20ingenier%C3%ADa) · Engineering Calculus · [[Def · Derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Cálculo para ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=C%C3%A1lculo%20para%20ingenier%C3%ADa) · Engineering Calculus · [[derivada|Derivada]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Tasa de cambio de una señal y unidades de la derivada» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

@@ -50,7 +50,7 @@ titulo_original: Software Project Planning
 
 Dibuja dos cadenas de tareas simultáneas. Acorta la menor y demuestra por qué la fecha final puede quedar igual.
 
-**Si te atascas** · [[Atlas por capas#Latencia|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-2 --niveles 1`.
+**Si te atascas** · [[tiempo|Latencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-9-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Representa tres tareas con una dependencia y un recurso limitado. Estima plazos con y sin espera. Explica qué pierde el modelo al sumar horas individuales. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 9.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -63,7 +63,7 @@ Dos tareas de tres días requieren a la misma persona a jornada completa. ¿Pued
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-9-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Planificación del proyecto](https://es.wikipedia.org/wiki/Special:Search?search=Planificaci%C3%B3n%20del%20proyecto) · Software Project Planning · [[Def · Camino crítico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Planificación del proyecto](https://es.wikipedia.org/wiki/Special:Search?search=Planificaci%C3%B3n%20del%20proyecto) · Software Project Planning · [[camino-critico|Camino crítico]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Process Planning» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

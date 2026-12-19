@@ -67,7 +67,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Separa la interfaz común de una garantía específica del dispositivo. Diseña una alternativa cuando falte esa capacidad.
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-common --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-spd-common --niveles 1`.
 
 **Para estudiar un tema concreto** · Fija dos plataformas con restricciones distintas. Conserva una tarea y compara recursos, interfaces y supuestos. ¿Qué comportamiento exige una adaptación? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SPD-Common.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -80,7 +80,7 @@ Dos plataformas usan finales de línea diferentes. ¿Cómo evitar que se confund
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-spd-common --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Aspectos comunes de las plataformas](https://es.wikipedia.org/wiki/Special:Search?search=Aspectos%20comunes%20de%20las%20plataformas) · Common Aspects/Shared Concerns · [[Def · Presupuesto de cuadro|Presupuesto de cuadro]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Aspectos comunes de las plataformas](https://es.wikipedia.org/wiki/Special:Search?search=Aspectos%20comunes%20de%20las%20plataformas) · Common Aspects/Shared Concerns · [[presupuesto-de-cuadro|Presupuesto de cuadro]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Overview of development platforms (i.e., web, mobile, game, robotics, embedded, and interactive).» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

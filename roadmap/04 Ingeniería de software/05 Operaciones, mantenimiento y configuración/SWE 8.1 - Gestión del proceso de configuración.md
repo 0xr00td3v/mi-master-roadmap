@@ -47,7 +47,7 @@ titulo_original: Management of the SCM Process
 
 Define qué cambios requieren revisión y quién puede aprobarlos. ¿Qué registro prueba que se siguió la regla?
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-1 --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-8-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja una línea temporal de cambio, señal y recuperación. Especifica qué dato distingue una coincidencia de un efecto del cambio. Define un criterio de reversión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 8.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Define qué cambios requieren revisión y quién puede aprobarlos. ¿Qué regist
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-8-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Gestión del proceso de configuración](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20del%20proceso%20de%20configuraci%C3%B3n) · Management of the SCM Process · [[Def · Reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Gestión del proceso de configuración](https://es.wikipedia.org/wiki/Special:Search?search=Gesti%C3%B3n%20del%20proceso%20de%20configuraci%C3%B3n) · Management of the SCM Process · [[reproducibilidad|Reproducibilidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Organizational Context for SCM» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

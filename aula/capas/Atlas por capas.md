@@ -2,7 +2,39 @@
 
 [[Antes de programar]] · [[Estudiar por capas]] · [[Glosario]]
 
-Elige una pregunta. Baja un paso, comprueba una predicción y vuelve con Atrás. Las bases se eligieron para este ejemplo. Las exploraciones muestran otra escala, una construcción o un mecanismo posible. Edita aula/capas/ideas.tsv para ampliar esta página.
+Elige una pregunta. Baja un paso, comprueba una predicción y vuelve con Atrás. Las bases se eligieron para este ejemplo. Las exploraciones muestran otra escala, una construcción o un mecanismo posible. Esta página se genera desde conceptos/: edita la ficha, no este archivo.
+
+## Acarreo
+
+Ficha · [[acarreo|Acarreo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acarreo)
+
+Explica Acarreo con un ejemplo propio y un caso límite.
+
+## Accesibilidad
+
+Ficha · [[accesibilidad|Accesibilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Accesibilidad)
+
+Explica Accesibilidad con un ejemplo propio y un caso límite.
+
+## Acoplamiento
+
+Ficha · [[acoplamiento|Acoplamiento]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acoplamiento)
+
+Explica Acoplamiento con un ejemplo propio y un caso límite.
+
+## Acumulador
+
+Ficha · [[acumulador|Acumulador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acumulador)
+
+Explica Acumulador con un ejemplo propio y un caso límite.
+
+## Álgebra de Boole
+
+Ficha · [[algebra-de-boole|Álgebra de Boole]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81lgebra%20de%20Boole)
+
+Base para este ejemplo · [[puerta|Puerta lógica]]
+
+Explica Álgebra de Boole con un ejemplo propio y un caso límite.
 
 ## Algoritmo
 
@@ -10,18 +42,30 @@ Elige una pregunta. Baja un paso, comprueba una predicción y vuelve con Atrás.
 
 Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo)
+Ficha · [[algoritmo|Algoritmo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]] · [[Atlas por capas#Proposición|Proposición]]
+Base para este ejemplo · [[estado|Estado]] · [[logica|Proposición]]
 
-Ayuda opcional · [[Atlas por capas#Demostración|Demostración]]
+Ayuda opcional · [[prueba|Demostración]]
 
-Explora por debajo · [[Atlas por capas#Estado|Estado]] · [[Atlas por capas#Proposición|Proposición]]
+Explora por debajo · [[estado|Estado]] · [[logica|Proposición]]
 
 ¿Por qué restar dos hasta llegar exactamente a cero puede fallar?
 
 > [!tip]- Contraste después del intento
 > Desde un entero positivo impar nunca se alcanza cero.
+
+## Alias
+
+Ficha · [[alias|Alias]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Alias)
+
+Explica Alias con un ejemplo propio y un caso límite.
+
+## Alineación
+
+Ficha · [[alineacion|Alineación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Alineaci%C3%B3n)
+
+Explica Alineación con un ejemplo propio y un caso límite.
 
 ## Almacenamiento
 
@@ -29,15 +73,15 @@ Explora por debajo · [[Atlas por capas#Estado|Estado]] · [[Atlas por capas#Pro
 
 En un SSD de memoria flash, celdas con distintos umbrales codifican datos y el controlador traduce direcciones lógicas.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Almacenamiento)
+Ficha · [[almacenamiento|Almacenamiento]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Almacenamiento)
 
-Base para este ejemplo · [[Atlas por capas#Byte|Byte]]
+Base para este ejemplo · [[byte|Byte]]
 
-Ayuda opcional · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]]
+Ayuda opcional · [[circuito|Circuito eléctrico]]
 
-Explora por debajo · [[Atlas por capas#Transistor|Transistor]]
+Explora por debajo · [[transistor|Transistor]]
 
-Hacia arriba · [[Atlas por capas#Archivo|Archivo]]
+Hacia arriba · [[archivo|Archivo]]
 
 ¿Un número de bloque identifica una celda fija?
 
@@ -50,15 +94,15 @@ Hacia arriba · [[Atlas por capas#Archivo|Archivo]]
 
 Divide la longitud del arco por el radio. Al escalar el dibujo se multiplican ambos por el mismo factor. La razón es la medida angular en radianes.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81ngulo)
+Ficha · [[angulo|Ángulo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81ngulo)
 
-Base para este ejemplo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por capas#Medición|Medición]]
+Base para este ejemplo · [[fraccion|Fracción]] · [[medida|Medición]]
 
-Ayuda opcional · [[Atlas por capas#Pi|Pi]]
+Ayuda opcional · [[pi|Pi]]
 
-Explora por debajo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por capas#Medición|Medición]]
+Explora por debajo · [[fraccion|Fracción]] · [[medida|Medición]]
 
-Hacia arriba · [[Atlas por capas#Seno|Seno]]
+Hacia arriba · [[seno|Seno]]
 
 Un arco mide 6 cm en un círculo de radio 3 cm. ¿Qué arco produce el mismo giro en radio 5 cm?
 
@@ -71,13 +115,13 @@ Un arco mide 6 cm en un círculo de radio 3 cm. ¿Qué arco produce el mismo gir
 
 Separa ajuste y evaluación. En modelos diferenciables puedes reducir una pérdida mediante gradientes. También existen otros métodos.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico)
+Ficha · [[ml|Aprendizaje automático]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Aprendizaje%20autom%C3%A1tico)
 
-Base para este ejemplo · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Muestra estadística|Muestra estadística]]
+Base para este ejemplo · [[datos|Muestra estadística]] · [[funcion|Función]] · [[grad|Gradiente]] · [[matriz|Transformación lineal]] · [[prob|Probabilidad]]
 
-Ayuda opcional · [[Atlas por capas#Gradiente|Gradiente]] · [[Atlas por capas#Probabilidad|Probabilidad]]
+Ayuda opcional · [[grad|Gradiente]] · [[prob|Probabilidad]]
 
-Explora por debajo · [[Atlas por capas#Gradiente|Gradiente]] · [[Atlas por capas#Muestra estadística|Muestra estadística]]
+Explora por debajo · [[grad|Gradiente]] · [[datos|Muestra estadística]]
 
 ¿Qué demuestra acierto perfecto en entrenamiento?
 
@@ -90,15 +134,15 @@ Explora por debajo · [[Atlas por capas#Gradiente|Gradiente]] · [[Atlas por cap
 
 En un árbol no dirigido conexo y sin ciclos existe un camino simple único entre dos vértices.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol)
+Ficha · [[arbol|Árbol]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol)
 
-Base para este ejemplo · [[Atlas por capas#Grafo|Grafo]]
+Base para este ejemplo · [[grafo|Grafo]]
 
-Ayuda opcional · [[Atlas por capas#Orden|Orden]]
+Ayuda opcional · [[orden|Orden]]
 
-Explora por debajo · [[Atlas por capas#Grafo|Grafo]]
+Explora por debajo · [[grafo|Grafo]]
 
-Hacia arriba · [[Atlas por capas#Compilador|Compilador]] · [[Atlas por capas#Árbol B|Árbol B]]
+Hacia arriba · [[btree|Árbol B]] · [[compilador|Compilador]]
 
 ¿Qué crea una arista nueva entre vértices distintos que no eran vecinos?
 
@@ -111,20 +155,26 @@ Hacia arriba · [[Atlas por capas#Compilador|Compilador]] · [[Atlas por capas#�
 
 Cada nodo ordena claves y separa varios subárboles. Los árboles B mantienen las hojas a igual profundidad. Hay variantes en la ubicación de los registros.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol%20B)
+Ficha · [[btree|Árbol B]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol%20B)
 
-Base para este ejemplo · [[Atlas por capas#Árbol|Árbol]] · [[Atlas por capas#Orden|Orden]]
+Base para este ejemplo · [[arbol|Árbol]] · [[orden|Orden]]
 
-Ayuda opcional · [[Atlas por capas#Página de SQLite|Página de SQLite]]
+Ayuda opcional · [[pagina|Página de SQLite]]
 
-Explora por debajo · [[Atlas por capas#Página de SQLite|Página de SQLite]] · [[Atlas por capas#Árbol|Árbol]]
+Explora por debajo · [[pagina|Página de SQLite]] · [[arbol|Árbol]]
 
-Hacia arriba · [[Atlas por capas#Índice|Índice]]
+Hacia arriba · [[indice|Índice]]
 
 ¿Un nodo interno con tres claves separadoras puede tener cuatro hijos?
 
 > [!tip]- Contraste después del intento
 > Sí, separa cuatro intervalos. La política para claves iguales depende del diseño.
+
+## Árbol sintáctico
+
+Ficha · [[arbol-sintactico|Árbol sintáctico]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%81rbol%20sint%C3%A1ctico)
+
+Explica Árbol sintáctico con un ejemplo propio y un caso límite.
 
 ## Archivo
 
@@ -132,20 +182,32 @@ Hacia arriba · [[Atlas por capas#Índice|Índice]]
 
 Un sistema de archivos asocia nombres con objetos y organiza bloques. Una lectura puede satisfacerse en memoria.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Archivo)
+Ficha · [[archivo|Archivo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Archivo)
 
-Base para este ejemplo · [[Atlas por capas#Byte|Byte]]
+Base para este ejemplo · [[byte|Byte]]
 
-Ayuda opcional · [[Atlas por capas#Descriptor de archivo|Descriptor de archivo]]
+Ayuda opcional · [[fd|Descriptor de archivo]]
 
-Explora por debajo · [[Atlas por capas#Llamada al sistema|Llamada al sistema]] · [[Atlas por capas#Almacenamiento|Almacenamiento]]
+Explora por debajo · [[sys|Llamada al sistema]] · [[almacenamiento|Almacenamiento]]
 
-Hacia arriba · [[Atlas por capas#Página de SQLite|Página de SQLite]]
+Hacia arriba · [[pagina|Página de SQLite]]
 
 ¿Cada lectura del programa es una lectura del disco?
 
 > [!tip]- Contraste después del intento
 > La caché del sistema puede contener ya los bytes pedidos.
+
+## Archivo objeto
+
+Ficha · [[archivo-objeto|Archivo objeto]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Archivo%20objeto)
+
+Explica Archivo objeto con un ejemplo propio y un caso límite.
+
+## Arena
+
+Ficha · [[arena|Arena]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Arena)
+
+Explica Arena con un ejemplo propio y un caso límite.
 
 ## Array
 
@@ -153,16 +215,24 @@ Hacia arriba · [[Atlas por capas#Página de SQLite|Página de SQLite]]
 
 Un array en C tiene elementos consecutivos de un tipo. El desplazamiento en bytes es el índice por el tamaño del elemento.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Array) · [[Def · Array]]
+Ficha · [[array|Array]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Array)
 
-Base para este ejemplo · [[Atlas por capas#Memoria|Memoria]] · [[Atlas por capas#Número natural|Número natural]]
+Base para este ejemplo · [[memoria|Memoria]] · [[numero|Número natural]]
 
-Explora por debajo · [[Atlas por capas#Memoria|Memoria]]
+Explora por debajo · [[memoria|Memoria]]
 
 ¿A cuántos bytes del inicio queda el tercer entero si ocupa cuatro bytes?
 
 > [!tip]- Contraste después del intento
 > Ocho. Los índices comienzan en cero.
+
+## Autómata finito
+
+Ficha · [[automata-finito|Autómata finito]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Aut%C3%B3mata%20finito)
+
+Base para este ejemplo · [[estado|Estado]]
+
+Explica Autómata finito con un ejemplo propio y un caso límite.
 
 ## Axioma
 
@@ -170,15 +240,15 @@ Explora por debajo · [[Atlas por capas#Memoria|Memoria]]
 
 Un sistema toma ciertos enunciados como punto de partida. Un modelo interpreta sus términos y satisface los axiomas. Investiga qué conclusiones sobreviven si cambias uno.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Axioma)
+Ficha · [[axioma|Axioma]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Axioma)
 
-Base para este ejemplo · [[Atlas por capas#Proposición|Proposición]] · [[Atlas por capas#Definición|Definición]]
+Base para este ejemplo · [[logica|Proposición]] · [[definicion|Definición]]
 
-Ayuda opcional · [[Atlas por capas#Modelo|Modelo]]
+Ayuda opcional · [[modelo|Modelo]]
 
-Explora por debajo · [[Atlas por capas#Proposición|Proposición]]
+Explora por debajo · [[logica|Proposición]]
 
-Hacia arriba · [[Atlas por capas#Demostración|Demostración]]
+Hacia arriba · [[prueba|Demostración]]
 
 Si supones que toda pareja de puntos distintos determina una recta única, ¿qué pasa si encuentras dos rectas distintas que contienen ambos?
 
@@ -191,13 +261,13 @@ Si supones que toda pareja de puntos distintos determina una recta única, ¿qu�
 
 Los vectores de una base generan el espacio y son linealmente independientes. Una diferencia entre dos representaciones daría una combinación nula que obliga a que coincidan todos los coeficientes.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Base%20vectorial)
+Ficha · [[base|Base vectorial]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Base%20vectorial)
 
-Base para este ejemplo · [[Atlas por capas#Vector|Vector]]
+Base para este ejemplo · [[vector|Vector]]
 
-Ayuda opcional · [[Atlas por capas#Demostración|Demostración]]
+Ayuda opcional · [[prueba|Demostración]]
 
-Explora por debajo · [[Atlas por capas#Vector|Vector]]
+Explora por debajo · [[vector|Vector]]
 
 ¿Sirven (1,0) y (2,0) como base del plano?
 
@@ -210,20 +280,38 @@ Explora por debajo · [[Atlas por capas#Vector|Vector]]
 
 Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bit) · [[Def · Bit]]
+Ficha · [[bit|Bit]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bit)
 
-Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]]
+Base para este ejemplo · [[numero|Número natural]]
 
-Ayuda opcional · [[Atlas por capas#Proposición|Proposición]]
+Ayuda opcional · [[logica|Proposición]]
 
-Explora por debajo · [[Atlas por capas#Puerta lógica|Puerta lógica]]
+Explora por debajo · [[puerta|Puerta lógica]]
 
-Hacia arriba · [[Atlas por capas#Byte|Byte]] · [[Atlas por capas#Estado|Estado]] · [[Atlas por capas#Memoria|Memoria]] · [[Atlas por capas#Red de computadores|Red de computadores]]
+Hacia arriba · [[byte|Byte]] · [[estado|Estado]] · [[memoria|Memoria]] · [[red|Red de computadores]]
 
 ¿Cuántas palabras distintas producen tres posiciones binarias libres?
 
 > [!tip]- Contraste después del intento
 > Ocho. Cada posición duplica las combinaciones.
+
+## Bucle
+
+Ficha · [[bucle|Bucle]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bucle)
+
+Explica Bucle con un ejemplo propio y un caso límite.
+
+## Búfer
+
+Ficha · [[bufer|Búfer]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=B%C3%BAfer)
+
+Explica Búfer con un ejemplo propio y un caso límite.
+
+## Búsqueda binaria
+
+Ficha · [[busqueda-binaria|Búsqueda binaria]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=B%C3%BAsqueda%20binaria)
+
+Explica Búsqueda binaria con un ejemplo propio y un caso límite.
 
 ## Byte
 
@@ -231,11 +319,11 @@ Hacia arriba · [[Atlas por capas#Byte|Byte]] · [[Atlas por capas#Estado|Estado
 
 En C un byte mide un char. En la mayoría de máquinas actuales equivale a ocho bits. Verifica CHAR_BIT.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Byte) · [[Def · Byte]]
+Ficha · [[byte|Byte]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Byte)
 
-Base para este ejemplo · [[Atlas por capas#Bit|Bit]]
+Base para este ejemplo · [[bit|Bit]]
 
-Explora por debajo · [[Atlas por capas#Bit|Bit]]
+Explora por debajo · [[bit|Bit]]
 
 ¿Cuántos patrones caben en un octeto?
 
@@ -248,13 +336,13 @@ Explora por debajo · [[Atlas por capas#Bit|Bit]]
 
 El lenguaje define una máquina abstracta. Una implementación puede traducir operaciones a instrucciones preservando el comportamiento observable exigido.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=C)
+Ficha · [[c|C]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=C)
 
-Base para este ejemplo · [[Atlas por capas#Algoritmo|Algoritmo]]
+Base para este ejemplo · [[algoritmo|Algoritmo]]
 
-Ayuda opcional · [[Atlas por capas#Memoria|Memoria]] · [[Atlas por capas#Puntero|Puntero]]
+Ayuda opcional · [[memoria|Memoria]] · [[puntero|Puntero]]
 
-Explora por debajo · [[Atlas por capas#Compilador|Compilador]] · [[Atlas por capas#Puntero|Puntero]]
+Explora por debajo · [[compilador|Compilador]] · [[puntero|Puntero]]
 
 ¿Dos compilaciones correctas tienen que producir instrucciones idénticas?
 
@@ -267,20 +355,38 @@ Explora por debajo · [[Atlas por capas#Compilador|Compilador]] · [[Atlas por c
 
 Retén copias por bloques y comprueba si el solicitado está presente. Identifica en qué nivel haces la medida.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cach%C3%A9) · [[Def · Caché]]
+Ficha · [[cache|Caché]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cach%C3%A9)
 
-Base para este ejemplo · [[Atlas por capas#Memoria|Memoria]]
+Base para este ejemplo · [[memoria|Memoria]]
 
-Ayuda opcional · [[Atlas por capas#Probabilidad|Probabilidad]]
+Ayuda opcional · [[prob|Probabilidad]]
 
-Explora por debajo · [[Atlas por capas#Memoria|Memoria]]
+Explora por debajo · [[memoria|Memoria]]
 
-Hacia arriba · [[Atlas por capas#Página de SQLite|Página de SQLite]]
+Hacia arriba · [[pagina|Página de SQLite]]
 
 ¿Repetir una lectura garantiza un acierto?
 
 > [!tip]- Contraste después del intento
 > El bloque puede haber sido expulsado o invalidado.
+
+## Cadena de C
+
+Ficha · [[cadena-de-c|Cadena de C]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cadena%20de%20C)
+
+Explica Cadena de C con un ejemplo propio y un caso límite.
+
+## Camino crítico
+
+Ficha · [[camino-critico|Camino crítico]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Camino%20cr%C3%ADtico)
+
+Explica Camino crítico con un ejemplo propio y un caso límite.
+
+## Cancelación
+
+Ficha · [[cancelacion|Cancelación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cancelaci%C3%B3n)
+
+Explica Cancelación con un ejemplo propio y un caso límite.
 
 ## Carga eléctrica
 
@@ -288,18 +394,24 @@ Hacia arriba · [[Atlas por capas#Página de SQLite|Página de SQLite]]
 
 La corriente media es carga neta que atraviesa una sección por unidad de tiempo.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Carga%20el%C3%A9ctrica)
+Ficha · [[carga|Carga eléctrica]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Carga%20el%C3%A9ctrica)
 
-Base para este ejemplo · [[Atlas por capas#Medición|Medición]]
+Base para este ejemplo · [[medida|Medición]]
 
-Explora por debajo · [[Atlas por capas#Medición|Medición]]
+Explora por debajo · [[medida|Medición]]
 
-Hacia arriba · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]] · [[Atlas por capas#Transistor|Transistor]]
+Hacia arriba · [[circuito|Circuito eléctrico]] · [[transistor|Transistor]]
 
 ¿Cuántos amperios corresponden a 6 C en 3 s?
 
 > [!tip]- Contraste después del intento
 > Dos en promedio, sin determinar los valores instantáneos.
+
+## Carrera de datos
+
+Ficha · [[carrera-de-datos|Carrera de datos]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Carrera%20de%20datos)
+
+Explica Carrera de datos con un ejemplo propio y un caso límite.
 
 ## Causalidad
 
@@ -307,13 +419,13 @@ Hacia arriba · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]] · [
 
 Distingue comparar grupos ya formados de asignar una intervención. Una causa común puede producir asociación. La aleatorización bien realizada ayuda a equilibrar causas previas en promedio.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Causalidad)
+Ficha · [[causalidad|Causalidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Causalidad)
 
-Base para este ejemplo · [[Atlas por capas#Control experimental|Control experimental]] · [[Atlas por capas#Probabilidad condicional|Probabilidad condicional]]
+Base para este ejemplo · [[experimento|Control experimental]] · [[cond|Probabilidad condicional]]
 
-Ayuda opcional · [[Atlas por capas#Hipótesis|Hipótesis]]
+Ayuda opcional · [[hipotesis|Hipótesis]]
 
-Explora por debajo · [[Atlas por capas#Control experimental|Control experimental]] · [[Atlas por capas#Probabilidad condicional|Probabilidad condicional]]
+Explora por debajo · [[experimento|Control experimental]] · [[cond|Probabilidad condicional]]
 
 ¿Vender más helados provoca más días de playa porque suelen coincidir?
 
@@ -326,13 +438,13 @@ Explora por debajo · [[Atlas por capas#Control experimental|Control experimenta
 
 La colección vacía aporta cero elementos al reunirla con otra. En notación posicional, un cero registra que cierta potencia de la base no aporta unidades.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cero)
+Ficha · [[cero|Cero]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cero)
 
-Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]]
+Base para este ejemplo · [[numero|Número natural]]
 
-Ayuda opcional · [[Atlas por capas#Suma|Suma]]
+Ayuda opcional · [[suma|Suma]]
 
-Explora por debajo · [[Atlas por capas#Conjunto|Conjunto]]
+Explora por debajo · [[conjunto|Conjunto]]
 
 ¿Por qué quitar el cero de 105 altera el valor?
 
@@ -345,18 +457,30 @@ Explora por debajo · [[Atlas por capas#Conjunto|Conjunto]]
 
 En una resistencia ideal la caída de tensión es proporcional a la corriente. El voltio expresa energía por unidad de carga.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Circuito%20el%C3%A9ctrico)
+Ficha · [[circuito|Circuito eléctrico]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Circuito%20el%C3%A9ctrico)
 
-Base para este ejemplo · [[Atlas por capas#Carga eléctrica|Carga eléctrica]] · [[Atlas por capas#Energía|Energía]]
+Base para este ejemplo · [[carga|Carga eléctrica]] · [[energia|Energía]]
 
-Ayuda opcional · [[Atlas por capas#Ecuación|Ecuación]]
+Ayuda opcional · [[algebra|Ecuación]]
 
-Explora por debajo · [[Atlas por capas#Carga eléctrica|Carga eléctrica]] · [[Atlas por capas#Energía|Energía]]
+Explora por debajo · [[carga|Carga eléctrica]] · [[energia|Energía]]
 
 ¿Qué intensidad predice una resistencia de 2 Ω con 4 V?
 
 > [!tip]- Contraste después del intento
 > 2 A en el modelo óhmico. No supone que todos los dispositivos sean lineales.
+
+## Cobertura
+
+Ficha · [[cobertura|Cobertura]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cobertura)
+
+Explica Cobertura con un ejemplo propio y un caso límite.
+
+## Commit
+
+Ficha · [[commit|Commit]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Commit)
+
+Explica Commit con un ejemplo propio y un caso límite.
 
 ## Compilador
 
@@ -364,20 +488,41 @@ Explora por debajo · [[Atlas por capas#Carga eléctrica|Carga eléctrica]] · [
 
 Un compilador analiza la estructura, comprueba reglas y genera otra representación. Un destino posible es código de máquina.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Compilador) · [[Def · Compilador]]
+Ficha · [[compilador|Compilador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Compilador)
 
-Base para este ejemplo · [[Atlas por capas#Algoritmo|Algoritmo]]
+Base para este ejemplo · [[algoritmo|Algoritmo]]
 
-Ayuda opcional · [[Atlas por capas#Árbol|Árbol]]
+Ayuda opcional · [[arbol|Árbol]]
 
-Explora por debajo · [[Atlas por capas#Procesador|Procesador]] · [[Atlas por capas#Árbol|Árbol]]
+Explora por debajo · [[cpu|Procesador]] · [[arbol|Árbol]]
 
-Hacia arriba · [[Atlas por capas#C|C]]
+Hacia arriba · [[c|C]]
 
 ¿Qué debe agruparse antes en 2+3×4?
 
 > [!tip]- Contraste después del intento
 > El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.
+
+## Complejidad asintótica
+
+**¿Cómo comparar algoritmos sin depender de la máquina?**
+
+Se cuenta cuántas operaciones crecen con el tamaño de la entrada y se ignoran constantes y términos menores.
+
+Ficha · [[complejidad|Complejidad asintótica]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Complejidad%20asint%C3%B3tica)
+
+Base para este ejemplo · [[algoritmo|Algoritmo]] · [[funcion|Función]]
+
+Un algoritmo hace 3n² + 100n pasos. ¿Cuál es su orden y por qué domina?
+
+> [!tip]- Contraste después del intento
+> O(n²): para n grande, n² crece más rápido que n y las constantes no cambian el orden.
+
+## Comportamiento indefinido
+
+Ficha · [[comportamiento-indefinido|Comportamiento indefinido]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Comportamiento%20indefinido)
+
+Explica Comportamiento indefinido con un ejemplo propio y un caso límite.
 
 ## Concurrencia
 
@@ -385,13 +530,13 @@ Hacia arriba · [[Atlas por capas#C|C]]
 
 Traza intercalados y recursos compartidos. Un mutex protege una sección cuando todos los participantes respetan el protocolo.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia)
+Ficha · [[paralelo|Concurrencia]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Concurrencia)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]]
+Base para este ejemplo · [[estado|Estado]]
 
-Ayuda opcional · [[Atlas por capas#Sistema operativo|Sistema operativo]]
+Ayuda opcional · [[so|Sistema operativo]]
 
-Explora por debajo · [[Atlas por capas#Sistema operativo|Sistema operativo]] · [[Atlas por capas#Estado|Estado]]
+Explora por debajo · [[so|Sistema operativo]] · [[estado|Estado]]
 
 ¿Dos incrementos de una misma variable siempre suman dos?
 
@@ -404,20 +549,40 @@ Explora por debajo · [[Atlas por capas#Sistema operativo|Sistema operativo]] ·
 
 La pertenencia determina la igualdad de conjuntos. Enumerar dos veces un miembro no cambia el conjunto.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conjunto) · [[Def · Conjunto]]
+Ficha · [[conjunto|Conjunto]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conjunto)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
+Base para este ejemplo · [[objeto|Objeto]]
 
-Ayuda opcional · [[Atlas por capas#Proposición|Proposición]]
+Ayuda opcional · [[logica|Proposición]]
 
-Explora por debajo · [[Atlas por capas#Objeto|Objeto]]
+Explora por debajo · [[objeto|Objeto]]
 
-Hacia arriba · [[Atlas por capas#Número natural|Número natural]] · [[Atlas por capas#Relación|Relación]] · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Atlas por capas#Cero|Cero]]
+Hacia arriba · [[cero|Cero]] · [[datos|Muestra estadística]] · [[numero|Número natural]] · [[prob|Probabilidad]] · [[relacion|Relación]]
 
 ¿Qué se pierde al convertir una lista en conjunto?
 
 > [!tip]- Contraste después del intento
 > Multiplicidades y orden de aparición.
+
+## Conservación de energía
+
+Ficha · [[conservacion-de-energia|Conservación de energía]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conservaci%C3%B3n%20de%20energ%C3%ADa)
+
+Explica Conservación de energía con un ejemplo propio y un caso límite.
+
+## Contador de programa
+
+Ficha · [[contador-de-programa|Contador de programa]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contador%20de%20programa)
+
+Explica Contador de programa con un ejemplo propio y un caso límite.
+
+## Conteo
+
+Ficha · [[conteo|Conteo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conteo)
+
+Base para este ejemplo · [[numero|Número natural]]
+
+Explica Conteo con un ejemplo propio y un caso límite.
 
 ## Continuidad
 
@@ -425,13 +590,13 @@ Hacia arriba · [[Atlas por capas#Número natural|Número natural]] · [[Atlas p
 
 En un punto del dominio que también es de acumulación, la continuidad exige que el límite coincida con el valor de la función. Hay que comprobar las dos cosas.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Continuidad) · [[Def · Continuidad]]
+Ficha · [[continuidad|Continuidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Continuidad)
 
-Base para este ejemplo · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Función|Función]]
+Base para este ejemplo · [[limite|Límite]] · [[funcion|Función]]
 
-Ayuda opcional · [[Atlas por capas#Cuantificador|Cuantificador]]
+Ayuda opcional · [[cuantificador|Cuantificador]]
 
-Explora por debajo · [[Atlas por capas#Límite|Límite]]
+Explora por debajo · [[limite|Límite]]
 
 Si f(x)=x salvo f(0)=1, ¿es continua en cero?
 
@@ -444,11 +609,11 @@ Si f(x)=x salvo f(0)=1, ¿es continua en cero?
 
 Para negar una afirmación universal basta exhibir un objeto que cumpla todas las hipótesis y falle la conclusión. Comprueba explícitamente el dominio.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contraejemplo)
+Ficha · [[contraejemplo|Contraejemplo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contraejemplo)
 
-Base para este ejemplo · [[Atlas por capas#Cuantificador|Cuantificador]] · [[Atlas por capas#Implicación|Implicación]]
+Base para este ejemplo · [[cuantificador|Cuantificador]] · [[imp|Implicación]]
 
-Explora por debajo · [[Atlas por capas#Cuantificador|Cuantificador]]
+Explora por debajo · [[cuantificador|Cuantificador]]
 
 ¿El número 1 refuta «todo primo es impar»?
 
@@ -461,15 +626,15 @@ Explora por debajo · [[Atlas por capas#Cuantificador|Cuantificador]]
 
 Fija precondiciones y obligaciones observables. Las pruebas deben distinguir incumplimientos reales de usos fuera de dominio.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contrato) · [[Def · Contrato]]
+Ficha · [[contrato|Contrato]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contrato)
 
-Base para este ejemplo · [[Atlas por capas#Implicación|Implicación]]
+Base para este ejemplo · [[imp|Implicación]]
 
-Ayuda opcional · [[Atlas por capas#Modelo|Modelo]]
+Ayuda opcional · [[modelo|Modelo]]
 
-Explora por debajo · [[Atlas por capas#Implicación|Implicación]]
+Explora por debajo · [[imp|Implicación]]
 
-Hacia arriba · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Atlas por capas#Mínimo privilegio|Mínimo privilegio]]
+Hacia arriba · [[diseno|Diseño de ingeniería]] · [[priv|Mínimo privilegio]]
 
 ¿Qué falta en «procesar rápido»?
 
@@ -482,20 +647,32 @@ Hacia arriba · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]
 
 Compara condiciones controladas y anticipa fuentes de confusión y error.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Control%20experimental) · [[Def · Control experimental]]
+Ficha · [[experimento|Control experimental]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Control%20experimental)
 
-Base para este ejemplo · [[Atlas por capas#Modelo|Modelo]] · [[Atlas por capas#Evidencia|Evidencia]]
+Base para este ejemplo · [[modelo|Modelo]] · [[evidencia|Evidencia]]
 
-Ayuda opcional · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Atlas por capas#Hipótesis|Hipótesis]]
+Ayuda opcional · [[datos|Muestra estadística]] · [[hipotesis|Hipótesis]]
 
-Explora por debajo · [[Atlas por capas#Hipótesis|Hipótesis]] · [[Atlas por capas#Evidencia|Evidencia]]
+Explora por debajo · [[hipotesis|Hipótesis]] · [[evidencia|Evidencia]]
 
-Hacia arriba · [[Atlas por capas#Recuperación activa|Recuperación activa]] · [[Atlas por capas#Causalidad|Causalidad]]
+Hacia arriba · [[causalidad|Causalidad]] · [[recuerdo|Recuperación activa]]
 
 ¿Medir de nuevo con otro equipo y otro algoritmo aísla la mejora?
 
 > [!tip]- Contraste después del intento
 > No permite atribuirla a uno solo.
+
+## Coordenadas homogéneas
+
+Ficha · [[coordenadas-homogeneas|Coordenadas homogéneas]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Coordenadas%20homog%C3%A9neas)
+
+Explica Coordenadas homogéneas con un ejemplo propio y un caso límite.
+
+## Cortocircuito
+
+Ficha · [[cortocircuito|Cortocircuito]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cortocircuito)
+
+Explica Cortocircuito con un ejemplo propio y un caso límite.
 
 ## Coste de oportunidad
 
@@ -503,18 +680,24 @@ Hacia arriba · [[Atlas por capas#Recuperación activa|Recuperación activa]] ·
 
 Identifica la mejor alternativa viable descartada y su beneficio perdido.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Coste%20de%20oportunidad) · [[Def · Coste de oportunidad]]
+Ficha · [[coste|Coste de oportunidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Coste%20de%20oportunidad)
 
-Base para este ejemplo · [[Atlas por capas#Juicio de valor|Juicio de valor]]
+Base para este ejemplo · [[valor|Juicio de valor]]
 
-Ayuda opcional · [[Atlas por capas#Medición|Medición]]
+Ayuda opcional · [[medida|Medición]]
 
-Explora por debajo · [[Atlas por capas#Juicio de valor|Juicio de valor]]
+Explora por debajo · [[valor|Juicio de valor]]
 
 ¿Una herramienta gratuita tiene coste de oportunidad?
 
 > [!tip]- Contraste después del intento
 > Aprenderla ocupa tiempo que podrías dedicar a otra alternativa.
+
+## Criterio de aceptación
+
+Ficha · [[criterio-de-aceptacion|Criterio de aceptación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Criterio%20de%20aceptaci%C3%B3n)
+
+Explica Criterio de aceptación con un ejemplo propio y un caso límite.
 
 ## Cuantificador
 
@@ -522,13 +705,13 @@ Explora por debajo · [[Atlas por capas#Juicio de valor|Juicio de valor]]
 
 En «para cada x existe un y» el testigo puede depender de x. Si el mismo y debe servir a todos, la exigencia cambia.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cuantificador) · [[Def · Cuantificador]]
+Ficha · [[cuantificador|Cuantificador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cuantificador)
 
-Base para este ejemplo · [[Atlas por capas#Proposición|Proposición]] · [[Atlas por capas#Conjunto|Conjunto]]
+Base para este ejemplo · [[logica|Proposición]] · [[conjunto|Conjunto]]
 
-Explora por debajo · [[Atlas por capas#Proposición|Proposición]]
+Explora por debajo · [[logica|Proposición]]
 
-Hacia arriba · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Contraejemplo|Contraejemplo]]
+Hacia arriba · [[contraejemplo|Contraejemplo]] · [[limite|Límite]]
 
 Para enteros, ¿hay un y mayor que cada x? ¿Y un y para cada x?
 
@@ -541,13 +724,13 @@ Para enteros, ¿hay un y mayor que cada x? ¿Y un y para cada x?
 
 Indica el universo y una condición de pertenencia. Construye un ejemplo, un caso excluido y otro en el borde. Una descripción por ejemplos puede dejar varios criterios compatibles.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Definici%C3%B3n)
+Ficha · [[definicion|Definición]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Definici%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
+Base para este ejemplo · [[objeto|Objeto]]
 
-Ayuda opcional · [[Atlas por capas#Proposición|Proposición]]
+Ayuda opcional · [[logica|Proposición]]
 
-Explora por debajo · [[Atlas por capas#Objeto|Objeto]]
+Explora por debajo · [[objeto|Objeto]]
 
 ¿«2, 4, 6» define los pares positivos?
 
@@ -560,15 +743,15 @@ Explora por debajo · [[Atlas por capas#Objeto|Objeto]]
 
 Separa definiciones, axiomas y pasos permitidos. Una deducción preserva verdad bajo sus hipótesis.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n)
+Ficha · [[prueba|Demostración]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Demostraci%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Implicación|Implicación]] · [[Atlas por capas#Axioma|Axioma]]
+Base para este ejemplo · [[imp|Implicación]] · [[axioma|Axioma]]
 
-Ayuda opcional · [[Atlas por capas#Conjunto|Conjunto]] · [[Atlas por capas#Contraejemplo|Contraejemplo]]
+Ayuda opcional · [[conjunto|Conjunto]] · [[contraejemplo|Contraejemplo]]
 
-Explora por debajo · [[Atlas por capas#Implicación|Implicación]] · [[Atlas por capas#Axioma|Axioma]]
+Explora por debajo · [[imp|Implicación]] · [[axioma|Axioma]]
 
-Hacia arriba · [[Atlas por capas#Invariante|Invariante]] · [[Atlas por capas#Inducción matemática|Inducción matemática]]
+Hacia arriba · [[induccion|Inducción matemática]] · [[invariante|Invariante]]
 
 ¿Bastan cien ejemplos para todo natural?
 
@@ -581,15 +764,15 @@ Hacia arriba · [[Atlas por capas#Invariante|Invariante]] · [[Atlas por capas#I
 
 Toma el límite del cociente de incrementos con paso distinto de cero.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Derivada) · [[Def · Derivada]]
+Ficha · [[derivada|Derivada]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Derivada)
 
-Base para este ejemplo · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Fracción|Fracción]]
+Base para este ejemplo · [[limite|Límite]] · [[fraccion|Fracción]]
 
-Ayuda opcional · [[Atlas por capas#Ecuación|Ecuación]] · [[Atlas por capas#Continuidad|Continuidad]]
+Ayuda opcional · [[algebra|Ecuación]] · [[continuidad|Continuidad]]
 
-Explora por debajo · [[Atlas por capas#Límite|Límite]]
+Explora por debajo · [[limite|Límite]]
 
-Hacia arriba · [[Atlas por capas#Gradiente|Gradiente]]
+Hacia arriba · [[grad|Gradiente]]
 
 ¿Qué falla para el valor absoluto en cero?
 
@@ -602,20 +785,64 @@ Hacia arriba · [[Atlas por capas#Gradiente|Gradiente]]
 
 En Unix un entero no negativo referencia una entrada en la tabla de descriptores del proceso.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Descriptor%20de%20archivo)
+Ficha · [[fd|Descriptor de archivo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Descriptor%20de%20archivo)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]]
+Base para este ejemplo · [[estado|Estado]]
 
-Ayuda opcional · [[Atlas por capas#Sistema operativo|Sistema operativo]]
+Ayuda opcional · [[so|Sistema operativo]]
 
-Explora por debajo · [[Atlas por capas#Llamada al sistema|Llamada al sistema]]
+Explora por debajo · [[sys|Llamada al sistema]]
 
-Hacia arriba · [[Atlas por capas#Socket|Socket]]
+Hacia arriba · [[socket|Socket]]
 
 ¿El descriptor 4 de dos procesos identifica siempre lo mismo?
 
 > [!tip]- Contraste después del intento
 > No. Depende de sus tablas, que también pueden apuntar a una misma descripción abierta.
+
+## Desplazamiento
+
+Ficha · [[desplazamiento|Desplazamiento]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Desplazamiento)
+
+Explica Desplazamiento con un ejemplo propio y un caso límite.
+
+## Diferenciación numérica
+
+**¿Cómo estimar la velocidad a partir de muestras?**
+
+Compara valores a ambos lados. La diferencia central divide f(x+h) − f(x−h) por 2h. Para x³ en 2 se obtiene 12+h².
+
+Ficha · [[diferenciacion-numerica|Diferenciación numérica]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Diferenciaci%C3%B3n%20num%C3%A9rica)
+
+Base para este ejemplo · [[derivada|Derivada]] · [[algebra|Ecuación]]
+
+¿Qué pasa con el error al dividir h por dos?
+
+> [!tip]- Contraste después del intento
+> El término h² se reduce a un cuarto. Con precisión finita acaba dominando el redondeo.
+
+## Dirección de memoria
+
+**¿Cómo nombrar el lugar donde está un dato?**
+
+Cada byte direccionable tiene un número; leer o escribir usa ese número para seleccionar la posición.
+
+Ficha · [[direccion|Dirección de memoria]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Direcci%C3%B3n%20de%20memoria)
+
+Base para este ejemplo · [[byte|Byte]]
+
+Si un int de 4 bytes empieza en la dirección 1000, ¿en qué dirección empieza el siguiente int de un array?
+
+> [!tip]- Contraste después del intento
+> En 1004: la aritmética de direcciones avanza en bytes, y el tamaño del tipo decide el salto.
+
+## Dirección virtual
+
+Ficha · [[direccion-virtual|Dirección virtual]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Direcci%C3%B3n%20virtual)
+
+Base para este ejemplo · [[virtual|Memoria virtual]]
+
+Explica Dirección virtual con un ejemplo propio y un caso límite.
 
 ## Diseño de ingeniería
 
@@ -623,13 +850,13 @@ Hacia arriba · [[Atlas por capas#Socket|Socket]]
 
 Compara opciones bajo una misma carga y documenta qué sacrificas y qué conservarías al sustituir una parte.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20ingenier%C3%ADa)
+Ficha · [[diseno|Diseño de ingeniería]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Dise%C3%B1o%20de%20ingenier%C3%ADa)
 
-Base para este ejemplo · [[Atlas por capas#Modelo|Modelo]] · [[Atlas por capas#Contrato|Contrato]]
+Base para este ejemplo · [[modelo|Modelo]] · [[contrato|Contrato]]
 
-Ayuda opcional · [[Atlas por capas#Juicio de valor|Juicio de valor]]
+Ayuda opcional · [[valor|Juicio de valor]]
 
-Explora por debajo · [[Atlas por capas#Contrato|Contrato]] · [[Atlas por capas#Modelo|Modelo]]
+Explora por debajo · [[contrato|Contrato]] · [[modelo|Modelo]]
 
 ¿Reducir piezas implica mayor fiabilidad?
 
@@ -642,15 +869,15 @@ Explora por debajo · [[Atlas por capas#Contrato|Contrato]] · [[Atlas por capas
 
 En la recta real usa el valor absoluto de la diferencia. La distancia no es negativa y respeta la desigualdad triangular.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Distancia) · [[Def · Distancia]]
+Ficha · [[distancia|Distancia]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Distancia)
 
-Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]]
+Base para este ejemplo · [[real|Número real]]
 
-Ayuda opcional · [[Atlas por capas#Fracción|Fracción]]
+Ayuda opcional · [[fraccion|Fracción]]
 
-Explora por debajo · [[Atlas por capas#Número natural|Número natural]]
+Explora por debajo · [[numero|Número natural]]
 
-Hacia arriba · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Error numérico|Error numérico]]
+Hacia arriba · [[error|Error numérico]] · [[limite|Límite]]
 
 ¿Cuánto separa −2 de 3?
 
@@ -663,15 +890,15 @@ Hacia arriba · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Error n
 
 Para n natural y d positivo, busca el mayor múltiplo de d que no exceda n. Escribe n=dq+r. El resto cumple 0 ≤ r < d. Con d=0 ese intervalo es vacío.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Divisi%C3%B3n)
+Ficha · [[division|División]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Divisi%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Multiplicación|Multiplicación]] · [[Atlas por capas#Cero|Cero]]
+Base para este ejemplo · [[producto|Multiplicación]] · [[cero|Cero]]
 
-Ayuda opcional · [[Atlas por capas#Orden|Orden]]
+Ayuda opcional · [[orden|Orden]]
 
-Explora por debajo · [[Atlas por capas#Multiplicación|Multiplicación]]
+Explora por debajo · [[producto|Multiplicación]]
 
-Hacia arriba · [[Atlas por capas#Fracción|Fracción]]
+Hacia arriba · [[fraccion|Fracción]]
 
 ¿Es 23=5×3+8 una división euclídea válida?
 
@@ -684,18 +911,30 @@ Hacia arriba · [[Atlas por capas#Fracción|Fracción]]
 
 Busca el conjunto de soluciones. Aplicar una transformación reversible a ambos lados lo conserva.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ecuaci%C3%B3n)
+Ficha · [[algebra|Ecuación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ecuaci%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Suma|Suma]]
+Base para este ejemplo · [[suma|Suma]]
 
-Ayuda opcional · [[Atlas por capas#Demostración|Demostración]]
+Ayuda opcional · [[prueba|Demostración]]
 
-Explora por debajo · [[Atlas por capas#Suma|Suma]]
+Explora por debajo · [[suma|Suma]]
 
 ¿Por qué al elevar al cuadrado aparecen soluciones extra?
 
 > [!tip]- Contraste después del intento
 > 1 y −1 tienen el mismo cuadrado. La operación pierde el signo.
+
+## ELF
+
+Ficha · [[elf|ELF]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=ELF)
+
+Explica ELF con un ejemplo propio y un caso límite.
+
+## Endianness
+
+Ficha · [[endianness|Endianness]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Endianness)
+
+Explica Endianness con un ejemplo propio y un caso límite.
 
 ## Energía
 
@@ -703,20 +942,26 @@ Explora por debajo · [[Atlas por capas#Suma|Suma]]
 
 Elige el sistema y registra almacenamiento y transferencias. Una fuerza constante en la dirección del desplazamiento realiza trabajo igual a fuerza por distancia.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa) · [[Def · Energía]]
+Ficha · [[energia|Energía]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Energ%C3%ADa)
 
-Base para este ejemplo · [[Atlas por capas#Medición|Medición]] · [[Atlas por capas#Modelo|Modelo]]
+Base para este ejemplo · [[medida|Medición]] · [[modelo|Modelo]]
 
-Ayuda opcional · [[Atlas por capas#Integral|Integral]]
+Ayuda opcional · [[integral|Integral]]
 
-Explora por debajo · [[Atlas por capas#Medición|Medición]]
+Explora por debajo · [[medida|Medición]]
 
-Hacia arriba · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]]
+Hacia arriba · [[circuito|Circuito eléctrico]]
 
 ¿Pierde energía total un péndulo ideal aislado al subir?
 
 > [!tip]- Contraste después del intento
 > Disminuye la cinética y aumenta la potencial en el sistema péndulo y Tierra.
+
+## Enlazador
+
+Ficha · [[enlazador|Enlazador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Enlazador)
+
+Explica Enlazador con un ejemplo propio y un caso límite.
 
 ## Entropía de Shannon
 
@@ -724,18 +969,24 @@ Hacia arriba · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]]
 
 Para cada resultado de probabilidad positiva calcula el logaritmo en base dos de su probabilidad inversa. Promedia esos valores ponderando por su probabilidad.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Entrop%C3%ADa%20de%20Shannon)
+Ficha · [[entropia|Entropía de Shannon]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Entrop%C3%ADa%20de%20Shannon)
 
-Base para este ejemplo · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Atlas por capas#Logaritmo|Logaritmo]]
+Base para este ejemplo · [[prob|Probabilidad]] · [[logaritmo|Logaritmo]]
 
-Ayuda opcional · [[Atlas por capas#Bit|Bit]]
+Ayuda opcional · [[bit|Bit]]
 
-Explora por debajo · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Atlas por capas#Logaritmo|Logaritmo]]
+Explora por debajo · [[prob|Probabilidad]] · [[logaritmo|Logaritmo]]
 
 Compara un símbolo seguro con una moneda justa.
 
 > [!tip]- Contraste después del intento
 > El símbolo seguro aporta cero bits de incertidumbre. Cada cara de la moneda tiene sorpresa de un bit y el promedio vale un bit.
+
+## Error cuadrático medio
+
+Ficha · [[error-cuadratico-medio|Error cuadrático medio]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Error%20cuadr%C3%A1tico%20medio)
+
+Explica Error cuadrático medio con un ejemplo propio y un caso límite.
 
 ## Error numérico
 
@@ -743,13 +994,13 @@ Compara un símbolo seguro con una moneda justa.
 
 Compara el valor calculado con una referencia. El error absoluto es la distancia entre ambos. Dividir por el valor absoluto de la referencia no nula da el error relativo.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Error%20num%C3%A9rico)
+Ficha · [[error|Error numérico]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Error%20num%C3%A9rico)
 
-Base para este ejemplo · [[Atlas por capas#Distancia|Distancia]] · [[Atlas por capas#Número real|Número real]]
+Base para este ejemplo · [[distancia|Distancia]] · [[real|Número real]]
 
-Ayuda opcional · [[Atlas por capas#Límite|Límite]]
+Ayuda opcional · [[limite|Límite]]
 
-Explora por debajo · [[Atlas por capas#Distancia|Distancia]]
+Explora por debajo · [[distancia|Distancia]]
 
 ¿Qué sucede con la medida relativa cuando la referencia es cero?
 
@@ -762,13 +1013,13 @@ Explora por debajo · [[Atlas por capas#Distancia|Distancia]]
 
 Para un cubo de lado L compara 6L² con L³. Aplica el factor a cada dimensión. El cociente superficie entre volumen cambia en proporción inversa al lado.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Escala)
+Ficha · [[escala|Escala]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Escala)
 
-Base para este ejemplo · [[Atlas por capas#Multiplicación|Multiplicación]] · [[Atlas por capas#Medición|Medición]]
+Base para este ejemplo · [[producto|Multiplicación]] · [[medida|Medición]]
 
-Ayuda opcional · [[Atlas por capas#Potencia|Potencia]]
+Ayuda opcional · [[potencia|Potencia]]
 
-Explora por debajo · [[Atlas por capas#Multiplicación|Multiplicación]] · [[Atlas por capas#Medición|Medición]]
+Explora por debajo · [[producto|Multiplicación]] · [[medida|Medición]]
 
 Si se duplica el lado, ¿qué ocurre con el cociente?
 
@@ -781,15 +1032,15 @@ Si se duplica el lado, ¿qué ocurre con el cociente?
 
 Representa la información necesaria para que estado y entrada determinen el siguiente estado en un modelo determinista.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Estado) · [[Def · Estado]]
+Ficha · [[estado|Estado]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Estado)
 
-Base para este ejemplo · [[Atlas por capas#Modelo|Modelo]]
+Base para este ejemplo · [[modelo|Modelo]]
 
-Ayuda opcional · [[Atlas por capas#Función|Función]]
+Ayuda opcional · [[funcion|Función]]
 
-Explora por debajo · [[Atlas por capas#Bit|Bit]]
+Explora por debajo · [[bit|Bit]]
 
-Hacia arriba · [[Atlas por capas#Algoritmo|Algoritmo]] · [[Atlas por capas#Concurrencia|Concurrencia]]
+Hacia arriba · [[algoritmo|Algoritmo]] · [[paralelo|Concurrencia]]
 
 ¿Cuántos estados bastan para indicar si el número de pulsos fue par?
 
@@ -802,16 +1053,42 @@ Hacia arriba · [[Atlas por capas#Algoritmo|Algoritmo]] · [[Atlas por capas#Con
 
 Conserva procedencia, observación y paso inferencial por separado.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Evidencia)
+Ficha · [[evidencia|Evidencia]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Evidencia)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
+Base para este ejemplo · [[objeto|Objeto]]
 
-Hacia arriba · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Atlas por capas#Control experimental|Control experimental]] · [[Atlas por capas#Medición|Medición]] · [[Atlas por capas#Fuente primaria|Fuente primaria]] · [[Atlas por capas#Hipótesis|Hipótesis]] · [[Atlas por capas#Inferencia|Inferencia]]
+Hacia arriba · [[datos|Muestra estadística]] · [[experimento|Control experimental]] · [[hipotesis|Hipótesis]] · [[historica|Fuente primaria]] · [[inferencia|Inferencia]] · [[medida|Medición]]
 
 ¿Dos artículos que citan el mismo ensayo son dos ensayos?
 
 > [!tip]- Contraste después del intento
 > Ambos dependen de una misma medición.
+
+## Exclusión mutua
+
+Ficha · [[exclusion-mutua|Exclusión mutua]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Exclusi%C3%B3n%20mutua)
+
+Base para este ejemplo · [[paralelo|Concurrencia]]
+
+Explica Exclusión mutua con un ejemplo propio y un caso límite.
+
+## exec
+
+Ficha · [[exec|exec]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=exec)
+
+Explica exec con un ejemplo propio y un caso límite.
+
+## Fallo de página
+
+Ficha · [[fallo-de-pagina|Fallo de página]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fallo%20de%20p%C3%A1gina)
+
+Explica Fallo de página con un ejemplo propio y un caso límite.
+
+## fork
+
+Ficha · [[fork|fork]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=fork)
+
+Explica fork con un ejemplo propio y un caso límite.
 
 ## Fracción
 
@@ -819,15 +1096,15 @@ Hacia arriba · [[Atlas por capas#Muestra estadística|Muestra estadística]] ·
 
 El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n) · [[Def · Fracción]]
+Ficha · [[fraccion|Fracción]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]] · [[Atlas por capas#División|División]]
+Base para este ejemplo · [[numero|Número natural]] · [[division|División]]
 
-Ayuda opcional · [[Atlas por capas#Número entero|Número entero]]
+Ayuda opcional · [[entero|Número entero]]
 
-Explora por debajo · [[Atlas por capas#División|División]]
+Explora por debajo · [[division|División]]
 
-Hacia arriba · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Atlas por capas#Número real|Número real]] · [[Atlas por capas#Ángulo|Ángulo]] · [[Atlas por capas#Pi|Pi]]
+Hacia arriba · [[angulo|Ángulo]] · [[pi|Pi]] · [[prob|Probabilidad]] · [[real|Número real]]
 
 ¿Es un medio siempre mayor que un tercio en cantidad física?
 
@@ -840,11 +1117,11 @@ Hacia arriba · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Atlas por cap
 
 Identifica fecha, autoría, destinatario y contexto. Una fuente es primaria respecto a una pregunta concreta.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fuente%20primaria) · [[Def · Fuente primaria]]
+Ficha · [[historica|Fuente primaria]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fuente%20primaria)
 
-Base para este ejemplo · [[Atlas por capas#Evidencia|Evidencia]]
+Base para este ejemplo · [[evidencia|Evidencia]]
 
-Explora por debajo · [[Atlas por capas#Evidencia|Evidencia]]
+Explora por debajo · [[evidencia|Evidencia]]
 
 ¿Una patente demuestra adopción comercial?
 
@@ -857,18 +1134,26 @@ Explora por debajo · [[Atlas por capas#Evidencia|Evidencia]]
 
 Exige una salida para cada entrada del dominio y que sea única.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n) · [[Def · Función]]
+Ficha · [[funcion|Función]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Relación|Relación]]
+Base para este ejemplo · [[relacion|Relación]]
 
-Explora por debajo · [[Atlas por capas#Relación|Relación]]
+Explora por debajo · [[relacion|Relación]]
 
-Hacia arriba · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Transformación lineal|Transformación lineal]] · [[Atlas por capas#Onda|Onda]] · [[Atlas por capas#Logaritmo|Logaritmo]] · [[Atlas por capas#Seno|Seno]]
+Hacia arriba · [[limite|Límite]] · [[logaritmo|Logaritmo]] · [[matriz|Transformación lineal]] · [[onda|Onda]] · [[seno|Seno]]
 
 ¿Puede haber dos entradas con la misma salida?
 
 > [!tip]- Contraste después del intento
 > Sí. La inyectividad es una exigencia adicional.
+
+## Generalización
+
+Ficha · [[generalizacion|Generalización]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Generalizaci%C3%B3n)
+
+Base para este ejemplo · [[ml|Aprendizaje automático]]
+
+Explica Generalización con un ejemplo propio y un caso límite.
 
 ## Gradiente
 
@@ -876,15 +1161,15 @@ Hacia arriba · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Transfo
 
 En espacio euclídeo reúne las derivadas parciales de una función diferenciable. Su producto escalar con un paso aproxima el cambio.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Gradiente) · [[Def · Gradiente]]
+Ficha · [[grad|Gradiente]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Gradiente)
 
-Base para este ejemplo · [[Atlas por capas#Derivada|Derivada]] · [[Atlas por capas#Vector|Vector]]
+Base para este ejemplo · [[derivada|Derivada]] · [[vector|Vector]]
 
-Ayuda opcional · [[Atlas por capas#Transformación lineal|Transformación lineal]]
+Ayuda opcional · [[matriz|Transformación lineal]]
 
-Explora por debajo · [[Atlas por capas#Derivada|Derivada]] · [[Atlas por capas#Vector|Vector]]
+Explora por debajo · [[derivada|Derivada]] · [[vector|Vector]]
 
-Hacia arriba · [[Atlas por capas#Aprendizaje automático|Aprendizaje automático]]
+Hacia arriba · [[ml|Aprendizaje automático]]
 
 ¿Restar el gradiente siempre reduce la función?
 
@@ -897,18 +1182,44 @@ Hacia arriba · [[Atlas por capas#Aprendizaje automático|Aprendizaje automátic
 
 Conserva vértices y aristas. Define si cada conexión tiene dirección. Dos dibujos pueden preservar las mismas adyacencias aunque se crucen líneas en uno de ellos.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Grafo)
+Ficha · [[grafo|Grafo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Grafo)
 
-Base para este ejemplo · [[Atlas por capas#Conjunto|Conjunto]] · [[Atlas por capas#Relación|Relación]]
+Base para este ejemplo · [[conjunto|Conjunto]] · [[relacion|Relación]]
 
-Explora por debajo · [[Atlas por capas#Relación|Relación]]
+Explora por debajo · [[relacion|Relación]]
 
-Hacia arriba · [[Atlas por capas#Árbol|Árbol]]
+Hacia arriba · [[arbol|Árbol]]
 
 ¿Dos carreteras que se cruzan en un dibujo siempre permiten cambiar de una a otra?
 
 > [!tip]- Contraste después del intento
 > Para cambiar necesitas una conexión representada en el modelo. Puede haber un puente sin salida al otro tramo.
+
+## HDL
+
+Ficha · [[hdl|HDL]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=HDL)
+
+Explica HDL con un ejemplo propio y un caso límite.
+
+## Hexadecimal
+
+Ficha · [[hexadecimal|Hexadecimal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hexadecimal)
+
+Explica Hexadecimal con un ejemplo propio y un caso límite.
+
+## Hilo
+
+Ficha · [[hilo|Hilo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hilo)
+
+Base para este ejemplo · [[paralelo|Concurrencia]]
+
+Explica Hilo con un ejemplo propio y un caso límite.
+
+## Hiperparámetro
+
+Ficha · [[hiperparametro|Hiperparámetro]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hiperpar%C3%A1metro)
+
+Explica Hiperparámetro con un ejemplo propio y un caso límite.
 
 ## Hipótesis
 
@@ -916,15 +1227,15 @@ Hacia arriba · [[Atlas por capas#Árbol|Árbol]]
 
 Deriva una predicción para una situación nueva bajo cada explicación. Explicita las condiciones auxiliares. Elige una observación en la que las predicciones difieran.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hip%C3%B3tesis)
+Ficha · [[hipotesis|Hipótesis]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hip%C3%B3tesis)
 
-Base para este ejemplo · [[Atlas por capas#Modelo|Modelo]] · [[Atlas por capas#Evidencia|Evidencia]]
+Base para este ejemplo · [[modelo|Modelo]] · [[evidencia|Evidencia]]
 
-Ayuda opcional · [[Atlas por capas#Proposición|Proposición]]
+Ayuda opcional · [[logica|Proposición]]
 
-Explora por debajo · [[Atlas por capas#Modelo|Modelo]] · [[Atlas por capas#Evidencia|Evidencia]]
+Explora por debajo · [[modelo|Modelo]] · [[evidencia|Evidencia]]
 
-Hacia arriba · [[Atlas por capas#Control experimental|Control experimental]]
+Hacia arriba · [[experimento|Control experimental]]
 
 Un reloj parado y otro exacto coinciden al mediodía. ¿Cómo separarlos?
 
@@ -937,18 +1248,33 @@ Un reloj parado y otro exacto coinciden al mediodía. ¿Cómo separarlos?
 
 Métodos, recursos, cabeceras y estados dan semántica. Aquí seguimos HTTP/1.1 sobre TCP. HTTP/3 utiliza QUIC sobre UDP.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=HTTP)
+Ficha · [[http|HTTP]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=HTTP)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]]
+Base para este ejemplo · [[estado|Estado]]
 
-Ayuda opcional · [[Atlas por capas#Red de computadores|Red de computadores]]
+Ayuda opcional · [[red|Red de computadores]]
 
-Explora por debajo · [[Atlas por capas#TCP|TCP]] · [[Atlas por capas#Socket|Socket]]
+Explora por debajo · [[tcp|TCP]] · [[socket|Socket]]
 
 ¿Un código 404 prueba que falló la conexión TCP?
 
 > [!tip]- Contraste después del intento
 > Es una respuesta HTTP recibida, incluso si procede de un intermediario.
+
+## Identidad
+
+**¿Cambiar la matrícula cambia el coche?**
+
+Un criterio de identidad determina cuándo dos referencias designan el mismo objeto. Para contar ediciones compara edición y obra, para prestar compara ejemplares.
+
+Ficha · [[identidad|Identidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Identidad)
+
+Base para este ejemplo · [[propiedad|Propiedad]]
+
+Dos fotos idénticas en dos discos, ¿cuántos archivos borras?
+
+> [!tip]- Contraste después del intento
+> Igual contenido no implica igual ubicación ni la misma entrada del directorio.
 
 ## Igualdad
 
@@ -956,18 +1282,33 @@ Explora por debajo · [[Atlas por capas#TCP|TCP]] · [[Atlas por capas#Socket|So
 
 Bajo una misma interpretación, expresiones iguales designan el mismo valor. Decide si hablas del valor, de la grafía o de una propiedad compartida. Parecerse bajo una propiedad puede ser insuficiente.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Igualdad)
+Ficha · [[igualdad|Igualdad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Igualdad)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]] · [[Atlas por capas#Definición|Definición]]
+Base para este ejemplo · [[objeto|Objeto]] · [[definicion|Definición]]
 
-Ayuda opcional · [[Atlas por capas#Relación|Relación]]
+Ayuda opcional · [[relacion|Relación]]
 
-Explora por debajo · [[Atlas por capas#Objeto|Objeto]]
+Explora por debajo · [[objeto|Objeto]]
 
 ¿Son iguales 01 y 1?
 
 > [!tip]- Contraste después del intento
 > Como enteros decimales representan el mismo valor. Como cadenas de caracteres tienen distinta longitud.
+
+## Implementación en C
+
+**¿Por qué una fórmula correcta da cero en una máquina?**
+
+En double, dos números diferentes pueden redondearse al mismo valor. Compara x+h con x antes de dividir. Reproduce la tabla del laboratorio.
+
+Ficha · [[implementacion-c|Implementación en C]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Implementaci%C3%B3n%20en%20C)
+
+Base para este ejemplo · [[c|C]] · [[diferenciacion-numerica|Diferenciación numérica]] · [[simulacion|Simulación]]
+
+¿Reducir h mejora siempre el resultado?
+
+> [!tip]- Contraste después del intento
+> Cuando x+h y x−h redondean a x, el numerador se anula. Compara con la derivada exacta.
 
 ## Implicación
 
@@ -975,13 +1316,13 @@ Explora por debajo · [[Atlas por capas#Objeto|Objeto]]
 
 P implica Q descarta el caso P verdadera y Q falsa.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Implicaci%C3%B3n) · [[Def · Implicación]]
+Ficha · [[imp|Implicación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Implicaci%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Proposición|Proposición]]
+Base para este ejemplo · [[logica|Proposición]]
 
-Explora por debajo · [[Atlas por capas#Proposición|Proposición]]
+Explora por debajo · [[logica|Proposición]]
 
-Hacia arriba · [[Atlas por capas#Demostración|Demostración]] · [[Atlas por capas#Contrato|Contrato]] · [[Atlas por capas#Inferencia|Inferencia]]
+Hacia arriba · [[contrato|Contrato]] · [[inferencia|Inferencia]] · [[prueba|Demostración]]
 
 ¿Q verdadera obliga a P?
 
@@ -994,13 +1335,13 @@ Hacia arriba · [[Atlas por capas#Demostración|Demostración]] · [[Atlas por c
 
 Declara la resolución del instrumento, la variación entre réplicas y las fuentes de sesgo. Una estimación de incertidumbre requiere un modelo que indique cómo se combinan esas contribuciones.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Incertidumbre%20de%20medida)
+Ficha · [[incertidumbre|Incertidumbre de medida]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Incertidumbre%20de%20medida)
 
-Base para este ejemplo · [[Atlas por capas#Medición|Medición]] · [[Atlas por capas#Muestra estadística|Muestra estadística]]
+Base para este ejemplo · [[medida|Medición]] · [[datos|Muestra estadística]]
 
-Ayuda opcional · [[Atlas por capas#Varianza|Varianza]]
+Ayuda opcional · [[varianza|Varianza]]
 
-Explora por debajo · [[Atlas por capas#Medición|Medición]] · [[Atlas por capas#Muestra estadística|Muestra estadística]]
+Explora por debajo · [[medida|Medición]] · [[datos|Muestra estadística]]
 
 ¿Diez lecturas idénticas garantizan que una balanza está bien calibrada?
 
@@ -1013,15 +1354,15 @@ Explora por debajo · [[Atlas por capas#Medición|Medición]] · [[Atlas por cap
 
 Una estructura auxiliar traduce claves en accesos a filas o datos. Seguimos un índice ordenado en SQLite. Mantenerlo cuesta espacio y escrituras.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%8Dndice) · [[Def · Índice]]
+Ficha · [[indice|Índice]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=%C3%8Dndice)
 
-Base para este ejemplo · [[Atlas por capas#Orden|Orden]]
+Base para este ejemplo · [[orden|Orden]]
 
-Ayuda opcional · [[Atlas por capas#Árbol B|Árbol B]]
+Ayuda opcional · [[btree|Árbol B]]
 
-Explora por debajo · [[Atlas por capas#Árbol B|Árbol B]]
+Explora por debajo · [[btree|Árbol B]]
 
-Hacia arriba · [[Atlas por capas#Plan de consulta|Plan de consulta]]
+Hacia arriba · [[plan|Plan de consulta]]
 
 ¿Un índice siempre reduce el coste?
 
@@ -1034,13 +1375,13 @@ Hacia arriba · [[Atlas por capas#Plan de consulta|Plan de consulta]]
 
 Fija un caso inicial. Demuestra para cualquier n en el rango que, suponiendo el caso n, se obtiene el siguiente. El principio de inducción permite concluir para todos desde el inicial.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Inducci%C3%B3n%20matem%C3%A1tica)
+Ficha · [[induccion|Inducción matemática]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Inducci%C3%B3n%20matem%C3%A1tica)
 
-Base para este ejemplo · [[Atlas por capas#Demostración|Demostración]] · [[Atlas por capas#Número natural|Número natural]]
+Base para este ejemplo · [[prueba|Demostración]] · [[numero|Número natural]]
 
-Ayuda opcional · [[Atlas por capas#Cuantificador|Cuantificador]]
+Ayuda opcional · [[cuantificador|Cuantificador]]
 
-Explora por debajo · [[Atlas por capas#Demostración|Demostración]] · [[Atlas por capas#Número natural|Número natural]]
+Explora por debajo · [[prueba|Demostración]] · [[numero|Número natural]]
 
 ¿Qué falta si solo pruebas que n par implica n+2 par empezando en cero?
 
@@ -1053,13 +1394,13 @@ Explora por debajo · [[Atlas por capas#Demostración|Demostración]] · [[Atlas
 
 Separa validez deductiva, apoyo empírico y premisas de valor. En una deducción válida no hay interpretación que haga verdaderas todas las premisas y falsa la conclusión.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Inferencia)
+Ficha · [[inferencia|Inferencia]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Inferencia)
 
-Base para este ejemplo · [[Atlas por capas#Implicación|Implicación]] · [[Atlas por capas#Evidencia|Evidencia]]
+Base para este ejemplo · [[imp|Implicación]] · [[evidencia|Evidencia]]
 
-Ayuda opcional · [[Atlas por capas#Contraejemplo|Contraejemplo]]
+Ayuda opcional · [[contraejemplo|Contraejemplo]]
 
-Explora por debajo · [[Atlas por capas#Implicación|Implicación]] · [[Atlas por capas#Evidencia|Evidencia]]
+Explora por debajo · [[imp|Implicación]] · [[evidencia|Evidencia]]
 
 Si llueve se moja el patio y el patio está mojado, ¿se sigue que llovió?
 
@@ -1072,18 +1413,30 @@ Si llueve se moja el patio y el patio está mojado, ¿se sigue que llovió?
 
 En una integral de Riemann suma altura por ancho y exige un límite común cuando el mayor ancho tiende a cero, independientemente de las muestras.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Integral)
+Ficha · [[integral|Integral]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Integral)
 
-Base para este ejemplo · [[Atlas por capas#Suma|Suma]] · [[Atlas por capas#Límite|Límite]]
+Base para este ejemplo · [[suma|Suma]] · [[limite|Límite]]
 
-Ayuda opcional · [[Atlas por capas#Derivada|Derivada]]
+Ayuda opcional · [[derivada|Derivada]]
 
-Explora por debajo · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Suma|Suma]]
+Explora por debajo · [[limite|Límite]] · [[suma|Suma]]
 
 ¿Qué acumula integrar velocidad con signo?
 
 > [!tip]- Contraste después del intento
 > Desplazamiento. Para distancia recorrida se integra la rapidez.
+
+## Intérprete de órdenes
+
+Ficha · [[interprete-de-ordenes|Intérprete de órdenes]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Int%C3%A9rprete%20de%20%C3%B3rdenes)
+
+Explica Intérprete de órdenes con un ejemplo propio y un caso límite.
+
+## Intervalo semiabierto
+
+Ficha · [[intervalo-semiabierto|Intervalo semiabierto]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Intervalo%20semiabierto)
+
+Explica Intervalo semiabierto con un ejemplo propio y un caso límite.
 
 ## Invariante
 
@@ -1091,11 +1444,11 @@ Explora por debajo · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#S
 
 Establece la propiedad inicial y comprueba su conservación. Añade una razón separada para terminar.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Invariante) · [[Def · Invariante]]
+Ficha · [[invariante|Invariante]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Invariante)
 
-Base para este ejemplo · [[Atlas por capas#Demostración|Demostración]] · [[Atlas por capas#Algoritmo|Algoritmo]]
+Base para este ejemplo · [[prueba|Demostración]] · [[algoritmo|Algoritmo]]
 
-Explora por debajo · [[Atlas por capas#Demostración|Demostración]]
+Explora por debajo · [[prueba|Demostración]]
 
 ¿Mantener x positivo demuestra que el bucle terminará?
 
@@ -1108,15 +1461,15 @@ Explora por debajo · [[Atlas por capas#Demostración|Demostración]]
 
 Explicita afectados, principios en conflicto y consecuencias previsibles.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Juicio%20de%20valor)
+Ficha · [[valor|Juicio de valor]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Juicio%20de%20valor)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
+Base para este ejemplo · [[objeto|Objeto]]
 
-Ayuda opcional · [[Atlas por capas#Evidencia|Evidencia]]
+Ayuda opcional · [[evidencia|Evidencia]]
 
-Explora por debajo · [[Atlas por capas#Objeto|Objeto]]
+Explora por debajo · [[objeto|Objeto]]
 
-Hacia arriba · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]]
+Hacia arriba · [[coste|Coste de oportunidad]]
 
 ¿Una medición de rapidez basta para justificar una política?
 
@@ -1129,18 +1482,32 @@ Hacia arriba · [[Atlas por capas#Coste de oportunidad|Coste de oportunidad]]
 
 Define inicio y fin de la misma operación. Distingue duración individual y operaciones completadas por segundo.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Latencia) · [[Def · Latencia]]
+Ficha · [[tiempo|Latencia]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Latencia)
 
-Base para este ejemplo · [[Atlas por capas#Medición|Medición]]
+Base para este ejemplo · [[medida|Medición]]
 
-Ayuda opcional · [[Atlas por capas#Muestra estadística|Muestra estadística]]
+Ayuda opcional · [[datos|Muestra estadística]]
 
-Explora por debajo · [[Atlas por capas#Medición|Medición]]
+Explora por debajo · [[medida|Medición]]
 
 ¿Duplicar trabajadores reduce a la mitad cada espera?
 
 > [!tip]- Contraste después del intento
 > Puede aumentar la capacidad sin cambiar el tiempo de servicio individual.
+
+## Ley de Amdahl
+
+Ficha · [[ley-de-amdahl|Ley de Amdahl]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Amdahl)
+
+Explica Ley de Amdahl con un ejemplo propio y un caso límite.
+
+## Ley de Ohm
+
+Ficha · [[ley-de-ohm|Ley de Ohm]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Ohm)
+
+Base para este ejemplo · [[circuito|Circuito eléctrico]]
+
+Explica Ley de Ohm con un ejemplo propio y un caso límite.
 
 ## Límite
 
@@ -1148,20 +1515,35 @@ Explora por debajo · [[Atlas por capas#Medición|Medición]]
 
 Para toda tolerancia positiva de salida debe existir un radio positivo de entrada que funcione en todo el entorno perforado del dominio. El punto debe ser de acumulación.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%ADmite) · [[Def · Límite]]
+Ficha · [[limite|Límite]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%ADmite)
 
-Base para este ejemplo · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Distancia|Distancia]] · [[Atlas por capas#Cuantificador|Cuantificador]]
+Base para este ejemplo · [[cuantificador|Cuantificador]] · [[distancia|Distancia]] · [[funcion|Función]] · [[real|Número real]]
 
-Ayuda opcional · [[Atlas por capas#Demostración|Demostración]]
+Ayuda opcional · [[prueba|Demostración]]
 
-Explora por debajo · [[Atlas por capas#Distancia|Distancia]] · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Cuantificador|Cuantificador]]
+Explora por debajo · [[distancia|Distancia]] · [[funcion|Función]] · [[cuantificador|Cuantificador]]
 
-Hacia arriba · [[Atlas por capas#Derivada|Derivada]] · [[Atlas por capas#Integral|Integral]] · [[Atlas por capas#Continuidad|Continuidad]]
+Hacia arriba · [[continuidad|Continuidad]] · [[derivada|Derivada]] · [[integral|Integral]]
 
 Para f(x)=2x cerca de 3, ¿qué radio basta para error menor que ε?
 
 > [!tip]- Contraste después del intento
 > ε/2, porque la distancia a 6 es dos veces la distancia a 3.
+
+## Lista enlazada
+
+**¿Cómo guardar una secuencia que crece sin mover los elementos ya guardados?**
+
+Cada nodo guarda un valor y la dirección del siguiente; insertar cambia punteros en lugar de copiar.
+
+Ficha · [[lista-enlazada|Lista enlazada]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Lista%20enlazada)
+
+Base para este ejemplo · [[puntero|Puntero]]
+
+¿Por qué acceder al elemento i cuesta más en una lista enlazada que en un array?
+
+> [!tip]- Contraste después del intento
+> Hay que recorrer i nodos desde el inicio; el array calcula la dirección directamente.
 
 ## Llamada al sistema
 
@@ -1169,20 +1551,28 @@ Para f(x)=2x cerca de 3, ¿qué radio basta para error menor que ε?
 
 En Linux una interfaz definida permite pasar de código de usuario al núcleo para pedir una operación y recibir un resultado.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Llamada%20al%20sistema) · [[Def · Llamada al sistema]]
+Ficha · [[sys|Llamada al sistema]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Llamada%20al%20sistema)
 
-Base para este ejemplo · [[Atlas por capas#Sistema operativo|Sistema operativo]]
+Base para este ejemplo · [[so|Sistema operativo]]
 
-Ayuda opcional · [[Atlas por capas#Puntero|Puntero]]
+Ayuda opcional · [[puntero|Puntero]]
 
-Explora por debajo · [[Atlas por capas#Sistema operativo|Sistema operativo]]
+Explora por debajo · [[so|Sistema operativo]]
 
-Hacia arriba · [[Atlas por capas#Descriptor de archivo|Descriptor de archivo]] · [[Atlas por capas#Archivo|Archivo]]
+Hacia arriba · [[archivo|Archivo]] · [[fd|Descriptor de archivo]]
 
 ¿Toda función de biblioteca entra en el núcleo?
 
 > [!tip]- Contraste después del intento
 > Una suma local o un cálculo de longitud pueden completarse en modo usuario.
+
+## Localidad espacial
+
+Ficha · [[localidad-espacial|Localidad espacial]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Localidad%20espacial)
+
+Base para este ejemplo · [[cache|Caché]]
+
+Explica Localidad espacial con un ejemplo propio y un caso límite.
 
 ## Logaritmo
 
@@ -1190,20 +1580,26 @@ Hacia arriba · [[Atlas por capas#Descriptor de archivo|Descriptor de archivo]] 
 
 Para base positiva distinta de 1, el logaritmo de x positivo es el exponente que da x. Multiplicar dos valores suma los exponentes de la misma base.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Logaritmo)
+Ficha · [[logaritmo|Logaritmo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Logaritmo)
 
-Base para este ejemplo · [[Atlas por capas#Potencia|Potencia]] · [[Atlas por capas#Función|Función]]
+Base para este ejemplo · [[potencia|Potencia]] · [[funcion|Función]]
 
-Ayuda opcional · [[Atlas por capas#Número real|Número real]]
+Ayuda opcional · [[real|Número real]]
 
-Explora por debajo · [[Atlas por capas#Potencia|Potencia]] · [[Atlas por capas#Función|Función]]
+Explora por debajo · [[potencia|Potencia]] · [[funcion|Función]]
 
-Hacia arriba · [[Atlas por capas#Entropía de Shannon|Entropía de Shannon]]
+Hacia arriba · [[entropia|Entropía de Shannon]]
 
 ¿Por qué logaritmo en base dos de 8×4 vale 5?
 
 > [!tip]- Contraste después del intento
 > Ocho requiere tres duplicaciones desde uno y cuatro requiere dos. Juntas dan cinco duplicaciones.
+
+## Marco físico
+
+Ficha · [[marco-fisico|Marco físico]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Marco%20f%C3%ADsico)
+
+Explica Marco físico con un ejemplo propio y un caso límite.
 
 ## Medición
 
@@ -1211,15 +1607,15 @@ Hacia arriba · [[Atlas por capas#Entropía de Shannon|Entropía de Shannon]]
 
 Define magnitud, unidad, instrumento, procedimiento e incertidumbre.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n)
+Ficha · [[medida|Medición]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Medici%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]] · [[Atlas por capas#Objeto|Objeto]]
+Base para este ejemplo · [[numero|Número natural]] · [[objeto|Objeto]]
 
-Ayuda opcional · [[Atlas por capas#Modelo|Modelo]]
+Ayuda opcional · [[modelo|Modelo]]
 
-Explora por debajo · [[Atlas por capas#Número natural|Número natural]] · [[Atlas por capas#Evidencia|Evidencia]]
+Explora por debajo · [[numero|Número natural]] · [[evidencia|Evidencia]]
 
-Hacia arriba · [[Atlas por capas#Energía|Energía]] · [[Atlas por capas#Onda|Onda]] · [[Atlas por capas#Carga eléctrica|Carga eléctrica]] · [[Atlas por capas#Latencia|Latencia]] · [[Atlas por capas#Ángulo|Ángulo]] · [[Atlas por capas#Escala|Escala]] · [[Atlas por capas#Incertidumbre de medida|Incertidumbre de medida]]
+Hacia arriba · [[angulo|Ángulo]] · [[carga|Carga eléctrica]] · [[energia|Energía]] · [[escala|Escala]] · [[incertidumbre|Incertidumbre de medida]] · [[onda|Onda]] · [[tiempo|Latencia]]
 
 ¿Un termómetro con más decimales garantiza mayor exactitud?
 
@@ -1232,15 +1628,15 @@ Hacia arriba · [[Atlas por capas#Energía|Energía]] · [[Atlas por capas#Onda|
 
 En un modelo de memoria direccionable usas una dirección para seleccionar una unidad. La tecnología de almacenamiento puede variar.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Memoria)
+Ficha · [[memoria|Memoria]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Memoria)
 
-Base para este ejemplo · [[Atlas por capas#Byte|Byte]] · [[Atlas por capas#Estado|Estado]]
+Base para este ejemplo · [[byte|Byte]] · [[estado|Estado]]
 
-Ayuda opcional · [[Atlas por capas#Procesador|Procesador]]
+Ayuda opcional · [[cpu|Procesador]]
 
-Explora por debajo · [[Atlas por capas#Bit|Bit]]
+Explora por debajo · [[bit|Bit]]
 
-Hacia arriba · [[Atlas por capas#Puntero|Puntero]] · [[Atlas por capas#Array|Array]] · [[Atlas por capas#Memoria virtual|Memoria virtual]] · [[Atlas por capas#Caché|Caché]] · [[Atlas por capas#Sistema operativo|Sistema operativo]]
+Hacia arriba · [[array|Array]] · [[cache|Caché]] · [[puntero|Puntero]] · [[so|Sistema operativo]] · [[virtual|Memoria virtual]]
 
 ¿Es la dirección lo mismo que el contenido?
 
@@ -1253,20 +1649,32 @@ Hacia arriba · [[Atlas por capas#Puntero|Puntero]] · [[Atlas por capas#Array|A
 
 En paginación, traduce página virtual a marco físico, conserva el desplazamiento y comprueba permisos.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Memoria%20virtual)
+Ficha · [[virtual|Memoria virtual]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Memoria%20virtual)
 
-Base para este ejemplo · [[Atlas por capas#Memoria|Memoria]]
+Base para este ejemplo · [[memoria|Memoria]]
 
-Ayuda opcional · [[Atlas por capas#Función|Función]]
+Ayuda opcional · [[funcion|Función]]
 
-Explora por debajo · [[Atlas por capas#Memoria|Memoria]] · [[Atlas por capas#Procesador|Procesador]]
+Explora por debajo · [[memoria|Memoria]] · [[cpu|Procesador]]
 
-Hacia arriba · [[Atlas por capas#Puntero|Puntero]]
+Hacia arriba · [[puntero|Puntero]]
 
 Con páginas de 16 bytes, ¿qué representa 35?
 
 > [!tip]- Contraste después del intento
 > Página 2 y desplazamiento 3. Aún falta la traducción para saber la dirección física.
+
+## Método de Euler
+
+Ficha · [[metodo-de-euler|Método de Euler]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todo%20de%20Euler)
+
+Explica Método de Euler con un ejemplo propio y un caso límite.
+
+## Minimización de datos
+
+Ficha · [[minimizacion-de-datos|Minimización de datos]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Minimizaci%C3%B3n%20de%20datos)
+
+Explica Minimización de datos con un ejemplo propio y un caso límite.
 
 ## Mínimo privilegio
 
@@ -1274,13 +1682,13 @@ Con páginas de 16 bytes, ¿qué representa 35?
 
 Asigna a cada función solo los recursos, acciones y duración que necesita.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%ADnimo%20privilegio) · [[Def · Mínimo privilegio]]
+Ficha · [[priv|Mínimo privilegio]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%ADnimo%20privilegio)
 
-Base para este ejemplo · [[Atlas por capas#Contrato|Contrato]]
+Base para este ejemplo · [[contrato|Contrato]]
 
-Ayuda opcional · [[Atlas por capas#Juicio de valor|Juicio de valor]]
+Ayuda opcional · [[valor|Juicio de valor]]
 
-Explora por debajo · [[Atlas por capas#Contrato|Contrato]]
+Explora por debajo · [[contrato|Contrato]]
 
 ¿Un visor de informes necesita modificar originales?
 
@@ -1293,20 +1701,41 @@ Explora por debajo · [[Atlas por capas#Contrato|Contrato]]
 
 Selecciona variables, relaciones y un dominio de validez.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Modelo)
+Ficha · [[modelo|Modelo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Modelo)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
+Base para este ejemplo · [[objeto|Objeto]]
 
-Ayuda opcional · [[Atlas por capas#Evidencia|Evidencia]]
+Ayuda opcional · [[evidencia|Evidencia]]
 
-Explora por debajo · [[Atlas por capas#Objeto|Objeto]]
+Explora por debajo · [[objeto|Objeto]]
 
-Hacia arriba · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]] · [[Atlas por capas#Hipótesis|Hipótesis]]
+Hacia arriba · [[diseno|Diseño de ingeniería]] · [[hipotesis|Hipótesis]]
 
 ¿Puede un mapa del metro predecir distancias a pie?
 
 > [!tip]- Contraste después del intento
 > Puede conservar conexiones perdiendo escala y posición.
+
+## Módulo
+
+Ficha · [[modulo|Módulo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%B3dulo)
+
+Explica Módulo con un ejemplo propio y un caso límite.
+
+## Movimiento
+
+**¿Qué cambia al elegir otro observador?**
+
+Describe la posición en un marco de referencia como función del tiempo. Si x(t)=t² metros con t en segundos, entre 1 y 3 s el desplazamiento es 8 m.
+
+Ficha · [[movimiento|Movimiento]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Movimiento)
+
+Base para este ejemplo · [[funcion|Función]] · [[medida|Medición]]
+
+¿Es la velocidad media de ese tramo la velocidad inicial?
+
+> [!tip]- Contraste después del intento
+> La media es 4 m/s, la velocidad en t=1 es 2 m/s.
 
 ## Muestra estadística
 
@@ -1314,15 +1743,15 @@ Hacia arriba · [[Atlas por capas#Diseño de ingeniería|Diseño de ingeniería]
 
 Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Muestra%20estad%C3%ADstica)
+Ficha · [[datos|Muestra estadística]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Muestra%20estad%C3%ADstica)
 
-Base para este ejemplo · [[Atlas por capas#Conjunto|Conjunto]] · [[Atlas por capas#Modelo|Modelo]]
+Base para este ejemplo · [[conjunto|Conjunto]] · [[modelo|Modelo]]
 
-Ayuda opcional · [[Atlas por capas#Probabilidad|Probabilidad]]
+Ayuda opcional · [[prob|Probabilidad]]
 
-Explora por debajo · [[Atlas por capas#Conjunto|Conjunto]] · [[Atlas por capas#Evidencia|Evidencia]]
+Explora por debajo · [[conjunto|Conjunto]] · [[evidencia|Evidencia]]
 
-Hacia arriba · [[Atlas por capas#Aprendizaje automático|Aprendizaje automático]] · [[Atlas por capas#Incertidumbre de medida|Incertidumbre de medida]]
+Hacia arriba · [[incertidumbre|Incertidumbre de medida]] · [[ml|Aprendizaje automático]]
 
 ¿Más respuestas voluntarias eliminan el sesgo de selección?
 
@@ -1335,13 +1764,13 @@ Hacia arriba · [[Atlas por capas#Aprendizaje automático|Aprendizaje automátic
 
 Una señal continua produce una sucesión. Distintas señales pueden coincidir en cada muestra.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Muestreo) · [[Def · Muestreo]]
+Ficha · [[muestreo|Muestreo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Muestreo)
 
-Base para este ejemplo · [[Atlas por capas#Onda|Onda]]
+Base para este ejemplo · [[onda|Onda]]
 
-Ayuda opcional · [[Atlas por capas#Función|Función]]
+Ayuda opcional · [[funcion|Función]]
 
-Explora por debajo · [[Atlas por capas#Onda|Onda]]
+Explora por debajo · [[onda|Onda]]
 
 ¿Qué ves al medir un seno puro en cada periodo empezando por cero?
 
@@ -1354,20 +1783,36 @@ Explora por debajo · [[Atlas por capas#Onda|Onda]]
 
 Forma pares eligiendo una fila y una columna. Cada una de m filas aporta n posiciones. Intercambiar las coordenadas empareja las posiciones de ambos rectángulos.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Multiplicaci%C3%B3n)
+Ficha · [[producto|Multiplicación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Multiplicaci%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Suma|Suma]] · [[Atlas por capas#Número natural|Número natural]]
+Base para este ejemplo · [[suma|Suma]] · [[numero|Número natural]]
 
-Ayuda opcional · [[Atlas por capas#Conjunto|Conjunto]]
+Ayuda opcional · [[conjunto|Conjunto]]
 
-Explora por debajo · [[Atlas por capas#Suma|Suma]]
+Explora por debajo · [[suma|Suma]]
 
-Hacia arriba · [[Atlas por capas#División|División]] · [[Atlas por capas#Potencia|Potencia]] · [[Atlas por capas#Escala|Escala]]
+Hacia arriba · [[division|División]] · [[escala|Escala]] · [[potencia|Potencia]]
 
 ¿Cuántos pares puedes formar con tres filas y cero columnas?
 
 > [!tip]- Contraste después del intento
 > Ninguno. Falta una segunda coordenada para cada posible par.
+
+## Mutex
+
+Ficha · [[mutex|Mutex]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Mutex)
+
+Base para este ejemplo · [[paralelo|Concurrencia]]
+
+Explica Mutex con un ejemplo propio y un caso límite.
+
+## Núcleo
+
+Ficha · [[nucleo|Núcleo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAcleo)
+
+Base para este ejemplo · [[so|Sistema operativo]]
+
+Explica Núcleo con un ejemplo propio y un caso límite.
 
 ## Número entero
 
@@ -1375,13 +1820,13 @@ Hacia arriba · [[Atlas por capas#División|División]] · [[Atlas por capas#Pot
 
 Representa un saldo con dos conteos de ingresos y gastos. Añadir la misma cantidad a ambos conserva el saldo. Dos pares (a,b) y (c,d) coinciden cuando a+d=b+c.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20entero)
+Ficha · [[entero|Número entero]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20entero)
 
-Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]] · [[Atlas por capas#Suma|Suma]]
+Base para este ejemplo · [[numero|Número natural]] · [[suma|Suma]]
 
-Ayuda opcional · [[Atlas por capas#Igualdad|Igualdad]]
+Ayuda opcional · [[igualdad|Igualdad]]
 
-Explora por debajo · [[Atlas por capas#Suma|Suma]]
+Explora por debajo · [[suma|Suma]]
 
 ¿Por qué (2,5) y (0,3) representan el mismo entero?
 
@@ -1394,13 +1839,13 @@ Explora por debajo · [[Atlas por capas#Suma|Suma]]
 
 La cardinalidad finita se conserva con un emparejamiento uno a uno y exhaustivo.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20natural) · [[Def · Número natural]]
+Ficha · [[numero|Número natural]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20natural)
 
-Base para este ejemplo · [[Atlas por capas#Conjunto|Conjunto]]
+Base para este ejemplo · [[conjunto|Conjunto]]
 
-Explora por debajo · [[Atlas por capas#Conjunto|Conjunto]]
+Explora por debajo · [[conjunto|Conjunto]]
 
-Hacia arriba · [[Atlas por capas#Suma|Suma]] · [[Atlas por capas#Distancia|Distancia]] · [[Atlas por capas#Medición|Medición]] · [[Atlas por capas#Inducción matemática|Inducción matemática]]
+Hacia arriba · [[distancia|Distancia]] · [[induccion|Inducción matemática]] · [[medida|Medición]] · [[suma|Suma]]
 
 ¿Por qué empezar en cero?
 
@@ -1413,13 +1858,13 @@ Hacia arriba · [[Atlas por capas#Suma|Suma]] · [[Atlas por capas#Distancia|Dis
 
 En los reales, todo conjunto no vacío acotado superiormente tiene una menor cota superior. Considera los racionales positivos cuyo cuadrado es menor que 2. Su frontera positiva no es racional.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20real)
+Ficha · [[real|Número real]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20real)
 
-Base para este ejemplo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por capas#Orden|Orden]]
+Base para este ejemplo · [[fraccion|Fracción]] · [[orden|Orden]]
 
-Ayuda opcional · [[Atlas por capas#Raíz cuadrada|Raíz cuadrada]]
+Ayuda opcional · [[raiz|Raíz cuadrada]]
 
-Explora por debajo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por capas#Orden|Orden]]
+Explora por debajo · [[fraccion|Fracción]] · [[orden|Orden]]
 
 ¿Puede una fracción reducida a/b tener cuadrado 2?
 
@@ -1432,9 +1877,9 @@ Explora por debajo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por cap
 
 Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Objeto) · [[Def · Objeto]]
+Ficha · [[objeto|Objeto]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Objeto)
 
-Hacia arriba · [[Atlas por capas#Modelo|Modelo]] · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Atlas por capas#Conjunto|Conjunto]] · [[Atlas por capas#Definición|Definición]] · [[Atlas por capas#Igualdad|Igualdad]]
+Hacia arriba · [[conjunto|Conjunto]] · [[definicion|Definición]] · [[igualdad|Igualdad]] · [[modelo|Modelo]] · [[valor|Juicio de valor]]
 
 ¿Dos copias de una foto son una o dos?
 
@@ -1447,18 +1892,39 @@ Hacia arriba · [[Atlas por capas#Modelo|Modelo]] · [[Atlas por capas#Juicio de
 
 Para una onda periódica viajera, un periodo desplaza el patrón una longitud de onda.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Onda)
+Ficha · [[onda|Onda]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Onda)
 
-Base para este ejemplo · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Medición|Medición]]
+Base para este ejemplo · [[funcion|Función]] · [[medida|Medición]]
 
-Explora por debajo · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Medición|Medición]]
+Explora por debajo · [[funcion|Función]] · [[medida|Medición]]
 
-Hacia arriba · [[Atlas por capas#Muestreo|Muestreo]] · [[Atlas por capas#Red de computadores|Red de computadores]]
+Hacia arriba · [[muestreo|Muestreo]] · [[red|Red de computadores]]
 
 Si avanza a 10 m/s con frecuencia 2 Hz, ¿qué longitud tiene?
 
 > [!tip]- Contraste después del intento
 > 5 m porque tarda medio segundo por ciclo.
+
+## Operación
+
+**¿Qué significa combinar dos cantidades?**
+
+Una operación binaria interna sobre A es una función de A × A en A. Sumar dos naturales siempre produce otro natural.
+
+Ficha · [[operacion|Operación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Operaci%C3%B3n)
+
+Base para este ejemplo · [[numero|Número natural]] · [[funcion|Función]]
+
+¿Es interna la resta en los naturales?
+
+> [!tip]- Contraste después del intento
+> 2 − 5 queda fuera. Hay que ampliar el conjunto o restringir el dominio.
+
+## Operando
+
+Ficha · [[operando|Operando]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Operando)
+
+Explica Operando con un ejemplo propio y un caso límite.
 
 ## Orden
 
@@ -1466,20 +1932,32 @@ Si avanza a 10 m/s con frecuencia 2 Hz, ¿qué longitud tiene?
 
 Un orden total permite comparar cada pareja con una regla consistente.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Orden)
+Ficha · [[orden|Orden]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Orden)
 
-Base para este ejemplo · [[Atlas por capas#Relación|Relación]]
+Base para este ejemplo · [[relacion|Relación]]
 
-Ayuda opcional · [[Atlas por capas#Demostración|Demostración]]
+Ayuda opcional · [[prueba|Demostración]]
 
-Explora por debajo · [[Atlas por capas#Relación|Relación]]
+Explora por debajo · [[relacion|Relación]]
 
-Hacia arriba · [[Atlas por capas#Número real|Número real]]
+Hacia arriba · [[real|Número real]]
 
 ¿Ser de la misma edad ordena a las personas sin empates?
 
 > [!tip]- Contraste después del intento
 > No. Para distinguir identidades necesitas una regla de desempate.
+
+## Oscilador
+
+Ficha · [[oscilador|Oscilador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Oscilador)
+
+Explica Oscilador con un ejemplo propio y un caso límite.
+
+## Página
+
+Ficha · [[def-pagina|Página]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=P%C3%A1gina)
+
+Explica Página con un ejemplo propio y un caso límite.
 
 ## Página de SQLite
 
@@ -1487,20 +1965,34 @@ Hacia arriba · [[Atlas por capas#Número real|Número real]]
 
 SQLite divide un archivo de base de datos en páginas de tamaño fijo. Algunos tipos contienen celdas de árboles y otros guardan datos adicionales.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=P%C3%A1gina%20de%20SQLite)
+Ficha · [[pagina|Página de SQLite]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=P%C3%A1gina%20de%20SQLite)
 
-Base para este ejemplo · [[Atlas por capas#Byte|Byte]]
+Base para este ejemplo · [[byte|Byte]]
 
-Ayuda opcional · [[Atlas por capas#Archivo|Archivo]]
+Ayuda opcional · [[archivo|Archivo]]
 
-Explora por debajo · [[Atlas por capas#Archivo|Archivo]] · [[Atlas por capas#Caché|Caché]]
+Explora por debajo · [[archivo|Archivo]] · [[cache|Caché]]
 
-Hacia arriba · [[Atlas por capas#Árbol B|Árbol B]] · [[Atlas por capas#Plan de consulta|Plan de consulta]]
+Hacia arriba · [[btree|Árbol B]] · [[plan|Plan de consulta]]
 
 ¿La página 1 comienza directamente con un árbol?
 
 > [!tip]- Contraste después del intento
 > Los primeros 100 bytes son la cabecera del archivo SQLite.
+
+## Paginación
+
+Ficha · [[paginacion|Paginación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Paginaci%C3%B3n)
+
+Base para este ejemplo · [[virtual|Memoria virtual]]
+
+Explica Paginación con un ejemplo propio y un caso límite.
+
+## Parche
+
+Ficha · [[parche|Parche]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Parche)
+
+Explica Parche con un ejemplo propio y un caso límite.
 
 ## Pi
 
@@ -1508,13 +2000,13 @@ Hacia arriba · [[Atlas por capas#Árbol B|Árbol B]] · [[Atlas por capas#Plan 
 
 Una semejanza multiplica la longitud de la circunferencia y el diámetro por el mismo factor. Su razón común se llama π. Los perímetros de polígonos inscritos permiten aproximarla.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Pi)
+Ficha · [[pi|Pi]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Pi)
 
-Base para este ejemplo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por capas#Medición|Medición]]
+Base para este ejemplo · [[fraccion|Fracción]] · [[medida|Medición]]
 
-Ayuda opcional · [[Atlas por capas#Límite|Límite]]
+Ayuda opcional · [[limite|Límite]]
 
-Explora por debajo · [[Atlas por capas#Fracción|Fracción]]
+Explora por debajo · [[fraccion|Fracción]]
 
 ¿Qué estima el perímetro del hexágono regular inscrito dividido por el diámetro?
 
@@ -1527,20 +2019,26 @@ Explora por debajo · [[Atlas por capas#Fracción|Fracción]]
 
 El planificador estima costes para elegir operaciones, órdenes de combinación y posibles índices.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Plan%20de%20consulta)
+Ficha · [[plan|Plan de consulta]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Plan%20de%20consulta)
 
-Base para este ejemplo · [[Atlas por capas#Relación|Relación]]
+Base para este ejemplo · [[relacion|Relación]]
 
-Ayuda opcional · [[Atlas por capas#Índice|Índice]]
+Ayuda opcional · [[indice|Índice]]
 
-Explora por debajo · [[Atlas por capas#Índice|Índice]] · [[Atlas por capas#Página de SQLite|Página de SQLite]]
+Explora por debajo · [[indice|Índice]] · [[pagina|Página de SQLite]]
 
-Hacia arriba · [[Atlas por capas#SQL|SQL]]
+Hacia arriba · [[sql|SQL]]
 
 ¿EXPLAIN QUERY PLAN mide el tiempo real?
 
 > [!tip]- Contraste después del intento
 > Describe una estrategia. Medir tiempo requiere ejecutar bajo condiciones controladas.
+
+## Plazo de ejecución
+
+Ficha · [[plazo-de-ejecucion|Plazo de ejecución]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Plazo%20de%20ejecuci%C3%B3n)
+
+Explica Plazo de ejecución con un ejemplo propio y un caso límite.
 
 ## Potencia
 
@@ -1548,20 +2046,26 @@ Hacia arriba · [[Atlas por capas#SQL|SQL]]
 
 Con exponente natural multiplica una copia de la base por paso. Concatenar dos secuencias de factores de la misma base suma sus longitudes. El producto vacío vale uno.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Potencia)
+Ficha · [[potencia|Potencia]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Potencia)
 
-Base para este ejemplo · [[Atlas por capas#Multiplicación|Multiplicación]]
+Base para este ejemplo · [[producto|Multiplicación]]
 
-Ayuda opcional · [[Atlas por capas#Número entero|Número entero]]
+Ayuda opcional · [[entero|Número entero]]
 
-Explora por debajo · [[Atlas por capas#Multiplicación|Multiplicación]]
+Explora por debajo · [[producto|Multiplicación]]
 
-Hacia arriba · [[Atlas por capas#Logaritmo|Logaritmo]] · [[Atlas por capas#Raíz cuadrada|Raíz cuadrada]] · [[Atlas por capas#Varianza|Varianza]]
+Hacia arriba · [[logaritmo|Logaritmo]] · [[raiz|Raíz cuadrada]] · [[varianza|Varianza]]
 
 Si cada paso duplica una cantidad inicial de tres, ¿qué queda después de cero pasos?
 
 > [!tip]- Contraste después del intento
 > Tres. El factor acumulado es 2 elevado a cero, que vale uno.
+
+## Presupuesto de cuadro
+
+Ficha · [[presupuesto-de-cuadro|Presupuesto de cuadro]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Presupuesto%20de%20cuadro)
+
+Explica Presupuesto de cuadro con un ejemplo propio y un caso límite.
 
 ## Probabilidad
 
@@ -1569,15 +2073,15 @@ Si cada paso duplica una cantidad inicial de tres, ¿qué queda después de cero
 
 En un espacio finito distribuye masa no negativa de suma uno y suma los pesos de los resultados del evento.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad)
+Ficha · [[prob|Probabilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad)
 
-Base para este ejemplo · [[Atlas por capas#Conjunto|Conjunto]] · [[Atlas por capas#Fracción|Fracción]]
+Base para este ejemplo · [[conjunto|Conjunto]] · [[fraccion|Fracción]]
 
-Ayuda opcional · [[Atlas por capas#Modelo|Modelo]]
+Ayuda opcional · [[modelo|Modelo]]
 
-Explora por debajo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por capas#Conjunto|Conjunto]]
+Explora por debajo · [[fraccion|Fracción]] · [[conjunto|Conjunto]]
 
-Hacia arriba · [[Atlas por capas#Probabilidad condicional|Probabilidad condicional]] · [[Atlas por capas#Entropía de Shannon|Entropía de Shannon]]
+Hacia arriba · [[cond|Probabilidad condicional]] · [[entropia|Entropía de Shannon]]
 
 ¿Cuándo vale contar favorables entre posibles?
 
@@ -1590,13 +2094,13 @@ Hacia arriba · [[Atlas por capas#Probabilidad condicional|Probabilidad condicio
 
 Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional) · [[Def · Probabilidad condicional]]
+Ficha · [[cond|Probabilidad condicional]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional)
 
-Base para este ejemplo · [[Atlas por capas#Probabilidad|Probabilidad]]
+Base para este ejemplo · [[prob|Probabilidad]]
 
-Explora por debajo · [[Atlas por capas#Probabilidad|Probabilidad]]
+Explora por debajo · [[prob|Probabilidad]]
 
-Hacia arriba · [[Atlas por capas#Causalidad|Causalidad]]
+Hacia arriba · [[causalidad|Causalidad]]
 
 En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?
 
@@ -1609,20 +2113,49 @@ En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?
 
 En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Procesador)
+Ficha · [[cpu|Procesador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Procesador)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]] · [[Atlas por capas#Bit|Bit]]
+Base para este ejemplo · [[estado|Estado]] · [[bit|Bit]]
 
-Ayuda opcional · [[Atlas por capas#Algoritmo|Algoritmo]]
+Ayuda opcional · [[algoritmo|Algoritmo]]
 
-Explora por debajo · [[Atlas por capas#Registro|Registro]] · [[Atlas por capas#Puerta lógica|Puerta lógica]]
+Explora por debajo · [[registro|Registro]] · [[puerta|Puerta lógica]]
 
-Hacia arriba · [[Atlas por capas#Memoria virtual|Memoria virtual]] · [[Atlas por capas#Compilador|Compilador]] · [[Atlas por capas#Sistema operativo|Sistema operativo]]
+Hacia arriba · [[compilador|Compilador]] · [[so|Sistema operativo]] · [[virtual|Memoria virtual]]
 
 ¿Una suma del lenguaje equivale siempre a una instrucción?
 
 > [!tip]- Contraste después del intento
 > El compilador puede plegarla, eliminarla o traducirla en varias operaciones.
+
+## Proceso
+
+Ficha · [[proceso|Proceso]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proceso)
+
+Explica Proceso con un ejemplo propio y un caso límite.
+
+## Propiedad
+
+**¿Qué dato distingue dos ejemplares?**
+
+Una propiedad asigna a cada objeto un valor o una condición. Dos libros distintos pueden compartir título.
+
+Ficha · [[propiedad|Propiedad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Propiedad)
+
+Base para este ejemplo · [[objeto|Objeto]]
+
+¿Basta el color para identificar un coche?
+
+> [!tip]- Contraste después del intento
+> Dos coches rojos comparten color sin ser el mismo.
+
+## Proporciones
+
+Ficha · [[proporciones|Proporciones]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proporciones)
+
+Base para este ejemplo · [[fraccion|Fracción]]
+
+Explica Proporciones con un ejemplo propio y un caso límite.
 
 ## Proposición
 
@@ -1630,11 +2163,11 @@ Hacia arriba · [[Atlas por capas#Memoria virtual|Memoria virtual]] · [[Atlas p
 
 Fija una interpretación y las condiciones de verdad. En lógica clásica hay dos valores.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proposici%C3%B3n) · [[Def · Proposición]]
+Ficha · [[logica|Proposición]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proposici%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
+Base para este ejemplo · [[objeto|Objeto]]
 
-Hacia arriba · [[Atlas por capas#Implicación|Implicación]] · [[Atlas por capas#Puerta lógica|Puerta lógica]] · [[Atlas por capas#Algoritmo|Algoritmo]] · [[Atlas por capas#Axioma|Axioma]] · [[Atlas por capas#Cuantificador|Cuantificador]]
+Hacia arriba · [[algoritmo|Algoritmo]] · [[axioma|Axioma]] · [[cuantificador|Cuantificador]] · [[imp|Implicación]] · [[puerta|Puerta lógica]]
 
 ¿Es «abre la puerta» una proposición?
 
@@ -1647,15 +2180,15 @@ Hacia arriba · [[Atlas por capas#Implicación|Implicación]] · [[Atlas por cap
 
 Asigna intervalos de tensión a estados y diseña redes de transistores que implementen la tabla.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Puerta%20l%C3%B3gica)
+Ficha · [[puerta|Puerta lógica]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Puerta%20l%C3%B3gica)
 
-Base para este ejemplo · [[Atlas por capas#Proposición|Proposición]]
+Base para este ejemplo · [[logica|Proposición]]
 
-Ayuda opcional · [[Atlas por capas#Bit|Bit]]
+Ayuda opcional · [[bit|Bit]]
 
-Explora por debajo · [[Atlas por capas#Transistor|Transistor]] · [[Atlas por capas#Proposición|Proposición]]
+Explora por debajo · [[transistor|Transistor]] · [[logica|Proposición]]
 
-Hacia arriba · [[Atlas por capas#Bit|Bit]] · [[Atlas por capas#Procesador|Procesador]] · [[Atlas por capas#Registro|Registro]]
+Hacia arriba · [[bit|Bit]] · [[cpu|Procesador]] · [[registro|Registro]]
 
 ¿Qué entrada distingue OR de XOR con dos bits?
 
@@ -1668,15 +2201,15 @@ Hacia arriba · [[Atlas por capas#Bit|Bit]] · [[Atlas por capas#Procesador|Proc
 
 Un puntero a objeto en C puede designar un objeto mediante su dirección. Su validez depende del tipo, los límites y la vida del objeto.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Puntero) · [[Def · Puntero]]
+Ficha · [[puntero|Puntero]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Puntero)
 
-Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]] · [[Atlas por capas#Memoria|Memoria]]
+Base para este ejemplo · [[objeto|Objeto]] · [[direccion|Dirección de memoria]] · [[tipo|Tipo de dato]] · [[array|Array]]
 
-Ayuda opcional · [[Atlas por capas#Array|Array]]
+Ayuda opcional · [[array|Array]]
 
-Explora por debajo · [[Atlas por capas#Memoria|Memoria]] · [[Atlas por capas#Memoria virtual|Memoria virtual]]
+Explora por debajo · [[memoria|Memoria]] · [[virtual|Memoria virtual]]
 
-Hacia arriba · [[Atlas por capas#C|C]]
+Hacia arriba · [[c|C]]
 
 ¿Requiere necesariamente una MMU?
 
@@ -1689,13 +2222,13 @@ Hacia arriba · [[Atlas por capas#C|C]]
 
 Sobre los números no negativos, elevar al cuadrado conserva el orden y cada área no negativa tiene una única raíz no negativa. Una ecuación cuadrática puede admitir más soluciones.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ra%C3%ADz%20cuadrada)
+Ficha · [[raiz|Raíz cuadrada]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ra%C3%ADz%20cuadrada)
 
-Base para este ejemplo · [[Atlas por capas#Potencia|Potencia]] · [[Atlas por capas#Función|Función]]
+Base para este ejemplo · [[potencia|Potencia]] · [[funcion|Función]]
 
-Ayuda opcional · [[Atlas por capas#Ecuación|Ecuación]]
+Ayuda opcional · [[algebra|Ecuación]]
 
-Explora por debajo · [[Atlas por capas#Potencia|Potencia]]
+Explora por debajo · [[potencia|Potencia]]
 
 ¿Cuánto vale la raíz principal del cuadrado de −3?
 
@@ -1708,18 +2241,33 @@ Explora por debajo · [[Atlas por capas#Potencia|Potencia]]
 
 Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa) · [[Def · Recuperación activa]]
+Ficha · [[recuerdo|Recuperación activa]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa)
 
-Base para este ejemplo · [[Atlas por capas#Evidencia|Evidencia]]
+Base para este ejemplo · [[evidencia|Evidencia]]
 
-Ayuda opcional · [[Atlas por capas#Control experimental|Control experimental]]
+Ayuda opcional · [[experimento|Control experimental]]
 
-Explora por debajo · [[Atlas por capas#Control experimental|Control experimental]]
+Explora por debajo · [[experimento|Control experimental]]
 
 ¿Reconocer una solución demuestra que puedes producirla?
 
 > [!tip]- Contraste después del intento
 > Se requiere otra prueba sin verla.
+
+## Recursión
+
+**¿Cómo resolver un problema apoyándose en versiones más pequeñas de sí mismo?**
+
+Una definición recursiva tiene casos base y una regla que reduce el problema; la inducción demuestra que termina y es correcta.
+
+Ficha · [[recursion|Recursión]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Recursi%C3%B3n)
+
+Base para este ejemplo · [[funcion|Función]] · [[induccion|Inducción matemática]]
+
+¿Qué pasa con una función factorial que no tiene caso base para 0?
+
+> [!tip]- Contraste después del intento
+> Se llama a sí misma sin fin hasta agotar la pila: el caso base es parte de la corrección.
 
 ## Red de computadores
 
@@ -1727,15 +2275,15 @@ Explora por debajo · [[Atlas por capas#Control experimental|Control experimenta
 
 Los protocolos definen representación y entrega en cada tramo. Distingue la ruta lógica del medio físico.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Red%20de%20computadores)
+Ficha · [[red|Red de computadores]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Red%20de%20computadores)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]]
+Base para este ejemplo · [[estado|Estado]]
 
-Ayuda opcional · [[Atlas por capas#Onda|Onda]]
+Ayuda opcional · [[onda|Onda]]
 
-Explora por debajo · [[Atlas por capas#Bit|Bit]] · [[Atlas por capas#Onda|Onda]]
+Explora por debajo · [[bit|Bit]] · [[onda|Onda]]
 
-Hacia arriba · [[Atlas por capas#TCP|TCP]]
+Hacia arriba · [[tcp|TCP]]
 
 ¿Dos paquetes del mismo origen requieren la misma ruta?
 
@@ -1748,18 +2296,24 @@ Hacia arriba · [[Atlas por capas#TCP|TCP]]
 
 Un registro de datos mantiene bits que una instrucción puede consultar o cambiar. El diseño físico puede usar biestables.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Registro) · [[Def · Registro]]
+Ficha · [[registro|Registro]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Registro)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]] · [[Atlas por capas#Bit|Bit]]
+Base para este ejemplo · [[estado|Estado]] · [[bit|Bit]]
 
-Explora por debajo · [[Atlas por capas#Puerta lógica|Puerta lógica]]
+Explora por debajo · [[puerta|Puerta lógica]]
 
-Hacia arriba · [[Atlas por capas#Procesador|Procesador]]
+Hacia arriba · [[cpu|Procesador]]
 
 ¿Un registro de ocho bits distingue 300 estados a la vez?
 
 > [!tip]- Contraste después del intento
 > Puede codificar 256 patrones, insuficientes para identificar 300 valores distintos.
+
+## Regresión lineal
+
+Ficha · [[regresion-lineal|Regresión lineal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Regresi%C3%B3n%20lineal)
+
+Explica Regresión lineal con un ejemplo propio y un caso límite.
 
 ## Relación
 
@@ -1767,20 +2321,38 @@ Hacia arriba · [[Atlas por capas#Procesador|Procesador]]
 
 Selecciona pares de un producto cartesiano. Un elemento puede relacionarse con varios.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Relaci%C3%B3n) · [[Def · Relación]]
+Ficha · [[relacion|Relación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Relaci%C3%B3n)
 
-Base para este ejemplo · [[Atlas por capas#Conjunto|Conjunto]]
+Base para este ejemplo · [[conjunto|Conjunto]]
 
-Ayuda opcional · [[Atlas por capas#Proposición|Proposición]]
+Ayuda opcional · [[logica|Proposición]]
 
-Explora por debajo · [[Atlas por capas#Conjunto|Conjunto]]
+Explora por debajo · [[conjunto|Conjunto]]
 
-Hacia arriba · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Orden|Orden]] · [[Atlas por capas#SQL|SQL]] · [[Atlas por capas#Grafo|Grafo]]
+Hacia arriba · [[funcion|Función]] · [[grafo|Grafo]] · [[orden|Orden]] · [[sql|SQL]]
 
 ¿Puede Ana tener dos libros?
 
 > [!tip]- Contraste después del intento
 > Sí, dos pares con primera componente común son válidos.
+
+## Reproducibilidad
+
+Ficha · [[reproducibilidad|Reproducibilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Reproducibilidad)
+
+Explica Reproducibilidad con un ejemplo propio y un caso límite.
+
+## Restricción de diseño
+
+Ficha · [[restriccion-de-diseno|Restricción de diseño]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Restricci%C3%B3n%20de%20dise%C3%B1o)
+
+Explica Restricción de diseño con un ejemplo propio y un caso límite.
+
+## Revisión por pares
+
+Ficha · [[revision-por-pares|Revisión por pares]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20por%20pares)
+
+Explica Revisión por pares con un ejemplo propio y un caso límite.
 
 ## Seno
 
@@ -1788,18 +2360,39 @@ Hacia arriba · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Orden
 
 Mide desde el eje horizontal positivo en sentido antihorario. En el círculo unidad, seno es la coordenada vertical y coseno la horizontal. Para otro radio se escalan ambas.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Seno)
+Ficha · [[seno|Seno]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Seno)
 
-Base para este ejemplo · [[Atlas por capas#Ángulo|Ángulo]] · [[Atlas por capas#Función|Función]]
+Base para este ejemplo · [[angulo|Ángulo]] · [[funcion|Función]]
 
-Ayuda opcional · [[Atlas por capas#Pi|Pi]]
+Ayuda opcional · [[pi|Pi]]
 
-Explora por debajo · [[Atlas por capas#Ángulo|Ángulo]] · [[Atlas por capas#Función|Función]]
+Explora por debajo · [[angulo|Ángulo]] · [[funcion|Función]]
 
 ¿Qué cambia al pasar de un cuarto de vuelta a tres cuartos?
 
 > [!tip]- Contraste después del intento
 > La coordenada horizontal sigue siendo cero y la vertical pasa de 1 a −1.
+
+## Símbolo
+
+Ficha · [[simbolo|Símbolo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=S%C3%ADmbolo)
+
+Explica Símbolo con un ejemplo propio y un caso límite.
+
+## Simulación
+
+**¿Qué se pierde entre dos instantes del modelo?**
+
+Para una velocidad v avanza desde x hasta x+v·Δt. Con v(t)=2t y pasos de 1 s desde cero se estiman 2 m tras 2 s.
+
+Ficha · [[simulacion|Simulación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Simulaci%C3%B3n)
+
+Base para este ejemplo · [[movimiento|Movimiento]] · [[modelo|Modelo]] · [[algoritmo|Algoritmo]]
+
+¿Qué predice un paso de medio segundo?
+
+> [!tip]- Contraste después del intento
+> Se obtienen 3 m frente a los 4 m exactos. Comparar pasos permite estimar el sesgo.
 
 ## Sistema operativo
 
@@ -1807,15 +2400,15 @@ Explora por debajo · [[Atlas por capas#Ángulo|Ángulo]] · [[Atlas por capas#F
 
 El núcleo arbitra operaciones protegidas y aplica políticas de planificación y acceso a recursos.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Sistema%20operativo)
+Ficha · [[so|Sistema operativo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Sistema%20operativo)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]]
+Base para este ejemplo · [[estado|Estado]]
 
-Ayuda opcional · [[Atlas por capas#Procesador|Procesador]] · [[Atlas por capas#Memoria|Memoria]]
+Ayuda opcional · [[cpu|Procesador]] · [[memoria|Memoria]]
 
-Explora por debajo · [[Atlas por capas#Procesador|Procesador]] · [[Atlas por capas#Memoria|Memoria]]
+Explora por debajo · [[cpu|Procesador]] · [[memoria|Memoria]]
 
-Hacia arriba · [[Atlas por capas#Llamada al sistema|Llamada al sistema]] · [[Atlas por capas#Concurrencia|Concurrencia]]
+Hacia arriba · [[paralelo|Concurrencia]] · [[sys|Llamada al sistema]]
 
 ¿Cien procesos requieren cien núcleos físicos?
 
@@ -1828,15 +2421,15 @@ Hacia arriba · [[Atlas por capas#Llamada al sistema|Llamada al sistema]] · [[A
 
 Un socket representa un extremo de comunicación. En Unix se maneja con un descriptor y puede usar varios protocolos.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Socket)
+Ficha · [[socket|Socket]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Socket)
 
-Base para este ejemplo · [[Atlas por capas#Estado|Estado]]
+Base para este ejemplo · [[estado|Estado]]
 
-Ayuda opcional · [[Atlas por capas#TCP|TCP]]
+Ayuda opcional · [[tcp|TCP]]
 
-Explora por debajo · [[Atlas por capas#Descriptor de archivo|Descriptor de archivo]] · [[Atlas por capas#TCP|TCP]]
+Explora por debajo · [[fd|Descriptor de archivo]] · [[tcp|TCP]]
 
-Hacia arriba · [[Atlas por capas#HTTP|HTTP]]
+Hacia arriba · [[http|HTTP]]
 
 ¿Un socket siempre implica TCP?
 
@@ -1849,18 +2442,30 @@ Hacia arriba · [[Atlas por capas#HTTP|HTTP]]
 
 Una consulta declara columnas, fuentes y condiciones. En SQLite se traduce a un programa de máquina virtual que ejecuta el plan escogido.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=SQL)
+Ficha · [[sql|SQL]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=SQL)
 
-Base para este ejemplo · [[Atlas por capas#Relación|Relación]] · [[Atlas por capas#Proposición|Proposición]]
+Base para este ejemplo · [[relacion|Relación]] · [[logica|Proposición]]
 
-Ayuda opcional · [[Atlas por capas#Conjunto|Conjunto]]
+Ayuda opcional · [[conjunto|Conjunto]]
 
-Explora por debajo · [[Atlas por capas#Plan de consulta|Plan de consulta]] · [[Atlas por capas#Relación|Relación]]
+Explora por debajo · [[plan|Plan de consulta]] · [[relacion|Relación]]
 
 ¿Añadir un índice cambia el conjunto de identificadores en un filtro determinista sobre los mismos datos?
 
 > [!tip]- Contraste después del intento
 > Los identificadores deben coincidir. Sin ORDER BY puede cambiar el orden observado.
+
+## Stub
+
+Ficha · [[stub|Stub]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Stub)
+
+Explica Stub con un ejemplo propio y un caso límite.
+
+## Subsistema
+
+Ficha · [[subsistema|Subsistema]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Subsistema)
+
+Explica Subsistema con un ejemplo propio y un caso límite.
 
 ## Suma
 
@@ -1868,18 +2473,39 @@ Explora por debajo · [[Atlas por capas#Plan de consulta|Plan de consulta]] · [
 
 Para conjuntos disjuntos suma sus cantidades. Con solapamiento, descuenta lo contado dos veces.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Suma)
+Ficha · [[suma|Suma]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Suma)
 
-Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]]
+Base para este ejemplo · [[numero|Número natural]]
 
-Explora por debajo · [[Atlas por capas#Número natural|Número natural]]
+Explora por debajo · [[numero|Número natural]]
 
-Hacia arriba · [[Atlas por capas#Ecuación|Ecuación]] · [[Atlas por capas#Integral|Integral]] · [[Atlas por capas#Vector|Vector]] · [[Atlas por capas#Multiplicación|Multiplicación]] · [[Atlas por capas#Número entero|Número entero]] · [[Atlas por capas#Varianza|Varianza]]
+Hacia arriba · [[algebra|Ecuación]] · [[entero|Número entero]] · [[integral|Integral]] · [[producto|Multiplicación]] · [[varianza|Varianza]] · [[vector|Vector]]
 
 Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?
 
 > [!tip]- Contraste después del intento
 > Cinco. La suma directa cuenta seis participaciones.
+
+## Sumador completo
+
+Ficha · [[sumador-completo|Sumador completo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Sumador%20completo)
+
+Explica Sumador completo con un ejemplo propio y un caso límite.
+
+## Tabla hash
+
+**¿Cómo encontrar un valor por su clave sin recorrer todo?**
+
+Una función hash convierte la clave en un índice del array; las colisiones se resuelven con listas o sondeo.
+
+Ficha · [[tabla-hash|Tabla hash]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Tabla%20hash)
+
+Base para este ejemplo · [[array|Array]] · [[funcion|Función]]
+
+Si dos claves distintas dan el mismo índice, ¿se pierde una de ellas?
+
+> [!tip]- Contraste después del intento
+> No, si la tabla resuelve colisiones; sí se degrada el tiempo si hay demasiadas.
 
 ## TCP
 
@@ -1887,20 +2513,41 @@ Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?
 
 Usa números de secuencia, confirmaciones y retransmisiones, entre otros mecanismos. Puede informar un fallo si se pierde la conexión.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=TCP)
+Ficha · [[tcp|TCP]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=TCP)
 
-Base para este ejemplo · [[Atlas por capas#Red de computadores|Red de computadores]]
+Base para este ejemplo · [[red|Red de computadores]]
 
-Ayuda opcional · [[Atlas por capas#Estado|Estado]]
+Ayuda opcional · [[estado|Estado]]
 
-Explora por debajo · [[Atlas por capas#Red de computadores|Red de computadores]]
+Explora por debajo · [[red|Red de computadores]]
 
-Hacia arriba · [[Atlas por capas#Socket|Socket]] · [[Atlas por capas#HTTP|HTTP]]
+Hacia arriba · [[http|HTTP]] · [[socket|Socket]]
 
 ¿Cada envío coincide con una lectura?
 
 > [!tip]- Contraste después del intento
 > El receptor puede leer fragmentos o varios envíos juntos.
+
+## Tipo de dato
+
+**¿Cómo saber qué significan unos bytes?**
+
+Un tipo fija el conjunto de valores posibles, cuántos bytes ocupan y qué operaciones admiten.
+
+Ficha · [[tipo|Tipo de dato]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Tipo%20de%20dato)
+
+Base para este ejemplo · [[byte|Byte]] · [[conjunto|Conjunto]]
+
+Los mismos cuatro bytes, ¿pueden ser un int y un float con valores distintos?
+
+> [!tip]- Contraste después del intento
+> Sí: el patrón de bits es igual, pero cada tipo lo interpreta con una codificación diferente.
+
+## Trampa
+
+Ficha · [[trampa|Trampa]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Trampa)
+
+Explica Trampa con un ejemplo propio y un caso límite.
 
 ## Transformación lineal
 
@@ -1908,13 +2555,13 @@ Hacia arriba · [[Atlas por capas#Socket|Socket]] · [[Atlas por capas#HTTP|HTTP
 
 Conserva sumas y escalas. En bases fijas, cada columna de la matriz representa la imagen de un vector de la base de partida.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal) · [[Def · Transformación lineal]]
+Ficha · [[matriz|Transformación lineal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Transformaci%C3%B3n%20lineal)
 
-Base para este ejemplo · [[Atlas por capas#Vector|Vector]] · [[Atlas por capas#Función|Función]]
+Base para este ejemplo · [[vector|Vector]] · [[funcion|Función]]
 
-Ayuda opcional · [[Atlas por capas#Base vectorial|Base vectorial]]
+Ayuda opcional · [[base|Base vectorial]]
 
-Explora por debajo · [[Atlas por capas#Vector|Vector]] · [[Atlas por capas#Función|Función]]
+Explora por debajo · [[vector|Vector]] · [[funcion|Función]]
 
 ¿Sumar un desplazamiento fijo no nulo es lineal?
 
@@ -1927,20 +2574,38 @@ Explora por debajo · [[Atlas por capas#Vector|Vector]] · [[Atlas por capas#Fun
 
 En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Transistor)
+Ficha · [[transistor|Transistor]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Transistor)
 
-Base para este ejemplo · [[Atlas por capas#Circuito eléctrico|Circuito eléctrico]]
+Base para este ejemplo · [[circuito|Circuito eléctrico]]
 
-Ayuda opcional · [[Atlas por capas#Modelo|Modelo]]
+Ayuda opcional · [[modelo|Modelo]]
 
-Explora por debajo · [[Atlas por capas#Carga eléctrica|Carga eléctrica]]
+Explora por debajo · [[carga|Carga eléctrica]]
 
-Hacia arriba · [[Atlas por capas#Puerta lógica|Puerta lógica]] · [[Atlas por capas#Almacenamiento|Almacenamiento]]
+Hacia arriba · [[almacenamiento|Almacenamiento]] · [[puerta|Puerta lógica]]
 
 ¿Por qué un interruptor ideal oculta consumo real?
 
 > [!tip]- Contraste después del intento
 > Ignora fugas, capacitancias y transiciones finitas.
+
+## Transparencia referencial
+
+Ficha · [[transparencia-referencial|Transparencia referencial]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Transparencia%20referencial)
+
+Explica Transparencia referencial con un ejemplo propio y un caso límite.
+
+## Trazabilidad
+
+Ficha · [[trazabilidad|Trazabilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Trazabilidad)
+
+Explica Trazabilidad con un ejemplo propio y un caso límite.
+
+## Validación de entradas
+
+Ficha · [[validacion-de-entradas|Validación de entradas]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Validaci%C3%B3n%20de%20entradas)
+
+Explica Validación de entradas con un ejemplo propio y un caso límite.
 
 ## Varianza
 
@@ -1948,13 +2613,13 @@ Hacia arriba · [[Atlas por capas#Puerta lógica|Puerta lógica]] · [[Atlas por
 
 Para una población finita equiponderada calcula la media de los cuadrados de las distancias a la media. Al elevar al cuadrado evitas la cancelación de desviaciones opuestas.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Varianza)
+Ficha · [[varianza|Varianza]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Varianza)
 
-Base para este ejemplo · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Atlas por capas#Potencia|Potencia]]
+Base para este ejemplo · [[datos|Muestra estadística]] · [[potencia|Potencia]]
 
-Ayuda opcional · [[Atlas por capas#Probabilidad|Probabilidad]]
+Ayuda opcional · [[prob|Probabilidad]]
 
-Explora por debajo · [[Atlas por capas#Suma|Suma]] · [[Atlas por capas#Potencia|Potencia]]
+Explora por debajo · [[suma|Suma]] · [[potencia|Potencia]]
 
 Compara los pares (0, 4) y (2, 2) como dos poblaciones de dos valores.
 
@@ -1967,17 +2632,23 @@ Compara los pares (0, 4) y (2, 2) como dos poblaciones de dos valores.
 
 En el plano suma pares por componentes y escala ambas con el mismo número. Una base permite asignar coordenadas.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Vector)
+Ficha · [[vector|Vector]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Vector)
 
-Base para este ejemplo · [[Atlas por capas#Suma|Suma]]
+Base para este ejemplo · [[suma|Suma]]
 
-Ayuda opcional · [[Atlas por capas#Ecuación|Ecuación]]
+Ayuda opcional · [[algebra|Ecuación]]
 
-Explora por debajo · [[Atlas por capas#Suma|Suma]]
+Explora por debajo · [[suma|Suma]]
 
-Hacia arriba · [[Atlas por capas#Transformación lineal|Transformación lineal]] · [[Atlas por capas#Gradiente|Gradiente]] · [[Atlas por capas#Base vectorial|Base vectorial]]
+Hacia arriba · [[base|Base vectorial]] · [[grad|Gradiente]] · [[matriz|Transformación lineal]]
 
 ¿Cambiar la base cambia el desplazamiento físico?
 
 > [!tip]- Contraste después del intento
 > Cambia los números que lo representan, manteniendo el vector.
+
+## waitpid
+
+Ficha · [[waitpid|waitpid]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=waitpid)
+
+Explica waitpid con un ejemplo propio y un caso límite.

@@ -79,7 +79,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Fija una carga reproducible. Alterna el orden de las pruebas y explica qué efecto podría tener el calentamiento.
 
-**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-evaluation --niveles 1`.
+**Si te atascas** · [[experimento|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-sf-evaluation --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja productor, consumidor y recurso compartido. Sigue una petición completa. Estima demanda y capacidad antes de aumentar solo una de ellas. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SF-Evaluation.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -92,7 +92,7 @@ Fija una carga reproducible. Alterna el orden de las pruebas y explica qué efec
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-sf-evaluation --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Evaluación del rendimiento](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20del%20rendimiento) · Performance Evaluation · [[Def · Ley de Amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Evaluación del rendimiento](https://es.wikipedia.org/wiki/Special:Search?search=Evaluaci%C3%B3n%20del%20rendimiento) · Performance Evaluation · [[ley-de-amdahl|Ley de Amdahl]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Performance figures of merit» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

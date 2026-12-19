@@ -1,27 +1,26 @@
 ---
-id: "endianness"
-titulo: "Endianness"
-alias: ["orden de bytes"]
-unidad: "cs-ar-representation"
+id: endianness
+titulo: Endianness
+aliases:
+  - orden de bytes
+area: arquitectura-de-computadores
+temario:
+  - cs-ar-representation
 requiere: []
-relaciones: {}
+lecturas:
+  - "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+prueba: Explica Endianness con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
-prueba: "Explica Endianness con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-endianness"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Endianness
 
-Convención que asigna los [[Def · Byte|bytes]] de un valor a direcciones crecientes.
+Convención que asigna los [[byte|bytes]] de un valor a direcciones crecientes.
 
 **Ejemplo** · Para 0x0102 en dos octetos, little endian empieza por 02 y big endian por 01. ¿Por qué 0xABAB sería una mala prueba?
 
-**Conecta** · [[Def · Bit|Bit]] · [[Def · Byte|Byte]] · [[Def · Hexadecimal|Hexadecimal]]
+**Conecta** · [[bit|Bit]] · [[byte|Byte]] · [[hexadecimal|Hexadecimal]]
 
 **Practica** · [[03 · Bytes y representación]] · [[Glosario]]
 
@@ -37,4 +36,4 @@ Convención que asigna los [[Def · Byte|bytes]] de un valor a direcciones creci
 
 **Pista histórica** · En On Holy Wars and a Plea for Peace (1980), Danny Cohen popularizó la terminología de los órdenes de bytes.
 
-[Buscar Endianness en Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Endianness) · [[Seminarios por área]]
+[[Seminarios por área]]

@@ -47,7 +47,7 @@ titulo_original: Statistical Analysis
 
 Propón un ensayo con dos equipos y dos operadores. ¿Cómo separarías el efecto del equipo del efecto de quién lo usa?
 
-**Si te atascas** · [[Atlas por capas#Control experimental|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-5 --niveles 1`.
+**Si te atascas** · [[experimento|Control experimental]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-18-5 --niveles 1`.
 
 **Para estudiar un tema concreto** · Indica la población o el espacio de resultados. Construye una tabla pequeña y cambia el mecanismo de selección. ¿Qué frecuencia o estimación deja de ser comparable? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 18.5.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -60,7 +60,7 @@ Dos versiones se prueban en los mismos diez equipos. ¿Qué observación usaría
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-18-5 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Análisis estadístico en ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20estad%C3%ADstico%20en%20ingenier%C3%ADa) · Statistical Analysis · [[Def · Probabilidad condicional|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Análisis estadístico en ingeniería](https://es.wikipedia.org/wiki/Special:Search?search=An%C3%A1lisis%20estad%C3%ADstico%20en%20ingenier%C3%ADa) · Statistical Analysis · [[cond|Probabilidad condicional]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Unit of Analysis (Sampling Units), Population, and Sample» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

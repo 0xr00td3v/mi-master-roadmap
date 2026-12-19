@@ -48,7 +48,7 @@ titulo_original: Software Quality Fundamentals
 
 Identifica dos partes interesadas con nociones diferentes de calidad. Convierte cada expectativa en un criterio verificable.
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-1 --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-12-1 --niveles 1`.
 
 **Para estudiar un tema concreto** · Declara el resultado esperado y cómo lo conocerías de manera independiente. Prueba un caso ordinario y otro de frontera. ¿Qué error sobreviviría a ambos? Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 12.1.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -61,7 +61,7 @@ Un programa cumple todos los requisitos escritos y aun así resulta difícil de 
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-12-1 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Fundamentos de calidad del software](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20calidad%20del%20software) · Software Quality Fundamentals · [[Def · Cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Fundamentos de calidad del software](https://es.wikipedia.org/wiki/Special:Search?search=Fundamentos%20de%20calidad%20del%20software) · Software Quality Fundamentals · [[cobertura|Cobertura]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Software Engineering Culture and Ethics» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

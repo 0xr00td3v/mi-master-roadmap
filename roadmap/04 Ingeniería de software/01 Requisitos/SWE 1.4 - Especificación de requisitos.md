@@ -44,7 +44,7 @@ titulo_original: Requirements Specification
 
 Convierte «siempre disponible» en una ventana temporal y una medida. ¿Qué exclusiones cambiarían la conclusión?
 
-**Si te atascas** · [[Atlas por capas#Contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-4 --niveles 1`.
+**Si te atascas** · [[contrato|Contrato]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-4 --niveles 1`.
 
 **Para estudiar un tema concreto** · Transforma una frase ambigua en dos interpretaciones. Identifica quién decide y escribe una prueba de aceptación que produzca resultados distintos para cada una. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 1.4.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -57,7 +57,7 @@ Reescribe «la búsqueda es rápida» como requisito medible.
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-1-4 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Especificación de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Especificaci%C3%B3n%20de%20requisitos) · Requirements Specification · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Especificación de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Especificaci%C3%B3n%20de%20requisitos) · Requirements Specification · [[criterio-de-aceptacion|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Unstructured Natural Language Requirements Specification» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

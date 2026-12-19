@@ -73,28 +73,36 @@ Usa el cuaderno para predicciones y errores, las hojas sueltas para cálculos y 
 
 ## Consulta una palabra sin perder el hilo
 
-En Obsidian, coloca el cursor sobre [[Def · Puntero|puntero]]. En modo edición mantén Ctrl o Cmd si la vista previa lo requiere. Si no aparece, activa el complemento principal Vista previa de página. Un clic abre la ficha completa. Vuelve con el historial o usa el enlace de práctica de la ficha.
+En Obsidian, coloca el cursor sobre [[puntero|puntero]]. En modo edición mantén Ctrl o Cmd si la vista previa lo requiere. Si no aparece, activa el complemento principal Vista previa de página. Un clic abre la ficha completa. Vuelve con el historial o usa el enlace de práctica de la ficha.
 
 Abre [[Glosario]] para ver definiciones en orden alfabético. También puedes ejecutar `python3 estudio.py definir pointer` o `python3 estudio.py definir pagina`. La búsqueda reconoce alias, ignora acentos y prioriza coincidencias exactas. Si te faltan tres conceptos a la vez, consulta solo el que impide hacer la próxima prueba y anota los demás.
 
 ### Añade tus propias definiciones
 
-Crea una nota en aula/conceptos con el nombre Def · Línea de caché.md. Conserva el formato de este ejemplo, con una sola línea para la definición. Los alias son opcionales.
+Cada concepto es un archivo en `conceptos/` con el nombre de su id. Crea `conceptos/linea-de-cache.md` con este formato. Puedes editar las propiedades desde el panel de Obsidian: las listas en bloque son válidas.
 
 ```markdown
 ---
+id: linea-de-cache
+titulo: Línea de caché
 aliases:
-- cache line
+  - cache line
+area: arquitectura-de-computadores
+requiere:
+  - cache
+  - byte
+lecturas:
+  - https://pages.cs.wisc.edu/~remzi/OSTEP/ capítulo de cachés
+prueba: Al recorrer un array dos veces, ¿en qué condiciones es más rápida la segunda pasada?
+estado_redaccion: borrador
+autor_esqueleto: propio
 ---
-
 # Línea de caché
 
 Bloque de datos que se transfiere como unidad entre niveles de memoria.
-
-**Ejemplo** · Al recorrer un array dos veces, ¿en qué condiciones sería más rápida la segunda pasada?
 ```
 
-Añade una referencia y un enlace al reto relacionado. Escribe dos corchetes de apertura en tu nota de estudio, busca Def · Línea de caché y usa la barra vertical para mostrar la palabra en contexto. Enlaza la primera aparición útil. Ejecuta `python3 estudio.py hoy` para actualizar el índice. Las fichas se conservan y los enlaces en el texto se eligen a mano para evitar confundir términos con varios significados.
+Escribe tres o cuatro frases propias; lo largo va en las lecturas. Cuando hayas contrastado la ficha con su lectura, cambia `estado_redaccion` a `revisado`. Para enlazarla desde otra nota escribe `[[linea-de-cache|línea de caché]]`. Ejecuta `python3 estudio.py indices` para actualizar el glosario y `python3 estudio.py definir "cache line"` para comprobarla.
 
 ## Haz crecer la wiki
 

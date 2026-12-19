@@ -70,7 +70,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 Desordena cuatro segmentos en papel. ¿Qué información permite reordenar y cómo distinguirías un duplicado?
 
-**Si te atascas** · [[Atlas por capas#TCP|TCP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-reliability --niveles 1`.
+**Si te atascas** · [[tcp|TCP]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad cs-nc-reliability --niveles 1`.
 
 **Para estudiar un tema concreto** · Dibuja emisor y receptor con relojes separados. Traza una entrega, una demora y una pérdida. Distingue lo que sabe cada extremo de lo que observa un tercero. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "NC-Reliability.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -83,7 +83,7 @@ Si se pierde el acuse de un mensaje entregado, ¿por qué puede llegar un duplic
 
 Practica en la terminal con `python3 estudio.py examen --tema cs-nc-reliability --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Soporte de fiabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Soporte%20de%20fiabilidad) · Reliability Support · [[Def · Latencia|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Soporte de fiabilidad](https://es.wikipedia.org/wiki/Special:Search?search=Soporte%20de%20fiabilidad) · Reliability Support · [[tiempo|Latencia]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Unreliable delivery (e.g., UDP)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

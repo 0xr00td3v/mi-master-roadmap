@@ -52,7 +52,7 @@ titulo_original: Related Concepts
 
 Construye dos decisiones con igual valor esperado y pérdidas máximas distintas. ¿Por qué una restricción de caja importa?
 
-**Si te atascas** · [[Atlas por capas#Probabilidad|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-10 --niveles 1`.
+**Si te atascas** · [[prob|Probabilidad]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-15-10 --niveles 1`.
 
 **Para estudiar un tema concreto** · Formula dos alternativas con la misma unidad y horizonte. Incluye el coste de la alternativa descartada y localiza un supuesto que invierta la decisión. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 15.10.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -65,7 +65,7 @@ Ya se gastaron 100 horas irrecuperables. ¿Justifica eso invertir otras 40?
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-15-10 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Conceptos relacionados](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20relacionados) · Related Concepts · [[Def · Coste de oportunidad|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Conceptos relacionados](https://es.wikipedia.org/wiki/Special:Search?search=Conceptos%20relacionados) · Related Concepts · [[coste|Coste de oportunidad]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Accounting» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

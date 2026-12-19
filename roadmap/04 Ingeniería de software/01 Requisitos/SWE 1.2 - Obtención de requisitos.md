@@ -40,7 +40,7 @@ titulo_original: Requirements Elicitation
 
 Compara una entrevista y una observación directa de la misma tarea. ¿Qué supuesto revisarías si discrepan?
 
-**Si te atascas** · [[Atlas por capas#Evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-2 --niveles 1`.
+**Si te atascas** · [[evidencia|Evidencia]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad swe-1-2 --niveles 1`.
 
 **Para estudiar un tema concreto** · Transforma una frase ambigua en dos interpretaciones. Identifica quién decide y escribe una prueba de aceptación que produzca resultados distintos para cada una. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "SWE 1.2.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -53,7 +53,7 @@ Compara una entrevista y una observación directa de la misma tarea. ¿Qué supu
 
 Practica en la terminal con `python3 estudio.py examen --tema swe-1-2 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Obtención de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Obtenci%C3%B3n%20de%20requisitos) · Requirements Elicitation · [[Def · Criterio de aceptación|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Obtención de requisitos](https://es.wikipedia.org/wiki/Special:Search?search=Obtenci%C3%B3n%20de%20requisitos) · Requirements Elicitation · [[criterio-de-aceptacion|Criterio de aceptación]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Requirements Sources» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

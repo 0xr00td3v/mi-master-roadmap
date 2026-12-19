@@ -1,19 +1,15 @@
 ---
-id: "algebra-de-boole"
-titulo: "Álgebra de Boole"
-alias: []
-unidad: "cs-ar-logic"
-requiere: ["puerta"]
-relaciones: {}
+id: algebra-de-boole
+titulo: Álgebra de Boole
+area: diseno-digital
+temario:
+  - cs-ar-logic
+requiere:
+  - puerta
+prueba: Explica Álgebra de Boole con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=%C3%81lgebra%20de%20Boole"
-prueba: "Explica Álgebra de Boole con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-algebra-de-boole"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Álgebra de Boole
 

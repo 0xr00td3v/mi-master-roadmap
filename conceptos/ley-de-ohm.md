@@ -1,19 +1,15 @@
 ---
-id: "ley-de-ohm"
-titulo: "Ley de Ohm"
-alias: []
-unidad: "ce-cae3"
-requiere: ["circuito"]
-relaciones: {}
+id: ley-de-ohm
+titulo: Ley de Ohm
+area: circuitos-y-electronica
+temario:
+  - ce-cae3
+requiere:
+  - circuito
+prueba: Explica Ley de Ohm con un ejemplo propio y un caso límite.
 nucleo: false
-principal: "https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Ohm"
-prueba: "Explica Ley de Ohm con un ejemplo propio y un caso límite."
-contraste: ""
-problema: ""
-mecanismo: ""
-origen: "archivo"
-revision: "heredado"
-pagina: "nota-def-ley-de-ohm"
+estado_redaccion: sin-revisar
+autor_esqueleto: importado
 ---
 # Ley de Ohm
 

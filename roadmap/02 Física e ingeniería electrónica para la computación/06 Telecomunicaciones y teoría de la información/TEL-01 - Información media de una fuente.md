@@ -57,7 +57,7 @@ Registra tu predicción, una tabla o dibujo y una limitación en [[Bitácora de 
 
 Deduce por qué sumar sorpresas de sucesos independientes sugiere usar un logaritmo de su probabilidad conjunta. Compara bases dos y diez.
 
-**Si te atascas** · [[Atlas por capas#Entropía de Shannon|Entropía de Shannon]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-tel-01 --niveles 1`.
+**Si te atascas** · [[entropia|Entropía de Shannon]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-tel-01 --niveles 1`.
 
 **Para estudiar un tema concreto** · Construye un alfabeto pequeño y dos distribuciones de mensajes. Distingue símbolo, señal y canal. Compara redundancia, coste y recuperación ante un error. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "TEL-01.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -70,7 +70,7 @@ Deduce por qué sumar sorpresas de sucesos independientes sugiere usar un logari
 
 Practica en la terminal con `python3 estudio.py examen --tema own-tel-01 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Información media de una fuente](https://es.wikipedia.org/wiki/Special:Search?search=Informaci%C3%B3n%20media%20de%20una%20fuente) · [[Def · Bit|Bit]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Información media de una fuente](https://es.wikipedia.org/wiki/Special:Search?search=Informaci%C3%B3n%20media%20de%20una%20fuente) · [[bit|Bit]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Sorpresa de un símbolo» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 

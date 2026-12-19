@@ -69,7 +69,7 @@ estado: sin-empezar
 
 Registra confianza antes del intento y resultado después. Localiza errores de alta confianza en varias sesiones.
 
-**Si te atascas** · [[Atlas por capas#Muestra estadística|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-04 --niveles 1`.
+**Si te atascas** · [[datos|Muestra estadística]] · [[Estudiar por capas|Guardar el punto de retorno]]. Intenta reconstruir el paso y vuelve a esta unidad. En terminal usa `python3 estudio.py profundidad own-apr-04 --niveles 1`.
 
 **Para estudiar un tema concreto** · Predice cuánto recordarás mañana. Cierra las notas y reconstruye un ejemplo nuevo. Compara el recuerdo al día siguiente con tu confianza inicial. Por ejemplo, abre el primer tema con `python3 estudio.py explicar "APR-04.t01"`. Cambia el sufijo por la referencia del tema sin el signo ^.
 
@@ -82,7 +82,7 @@ Predijiste 90 % de acierto y lograste 6 de 10. ¿Qué diferencia hay y qué har�
 
 Practica en la terminal con `python3 estudio.py examen --tema own-apr-04 --cantidad 1`. [[Práctica por unidad|Ver cómo se puntúa]].
 
-**Vocabulario** · [Metacognición y práctica deliberada](https://es.wikipedia.org/wiki/Special:Search?search=Metacognici%C3%B3n%20y%20pr%C3%A1ctica%20deliberada) · [[Def · Recuperación activa|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
+**Vocabulario** · [Metacognición y práctica deliberada](https://es.wikipedia.org/wiki/Special:Search?search=Metacognici%C3%B3n%20y%20pr%C3%A1ctica%20deliberada) · [[recuerdo|Recuperación activa]]. Abre la búsqueda solo si necesitas precisar el término.
 
 **Meta** · explica con un ejemplo «Calibration and illusions of competence» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
