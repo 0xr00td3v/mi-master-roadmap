@@ -50,6 +50,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[compilador|Compilador]]** (compiladores, compilación) — Un compilador traduce código fuente de un lenguaje de alto nivel a uno de más bajo nivel, como ensamblador o código máquina.
 - **[[complejidad|Complejidad asintótica]]** (notación O, big O, complejidad) — Se cuenta cuántas operaciones crecen con el tamaño de la entrada y se ignoran constantes y términos menores.
 - **[[comportamiento-indefinido|Comportamiento indefinido]]** (undefined behavior) — 
+- **[[compresion-sin-perdidas|Compresión sin pérdidas]]** — La compresión sin pérdidas permite recuperar la secuencia original de bits.
 - **[[paralelo|Concurrencia]]** (paralelismo) — Traza intercalados y recursos compartidos.
 - **[[condicional|Condicional]]** — En Python, la instrucción `if` ejecuta un bloque según una condición.
 - **[[conjunto|Conjunto]]** (conjuntos) — La pertenencia determina la igualdad de conjuntos.
@@ -149,6 +150,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[movimiento|Movimiento]]** — Describe la posición en un marco de referencia como función del tiempo.
 - **[[datos|Muestra estadística]]** (estadística, datos, muestra) — Identifica población, regla de selección, unidad observada y valores ausentes antes de agregar.
 - **[[muestreo|Muestreo]]** (sampling) — Una señal continua produce una sucesión.
+- **[[muestreo-de-audio|Muestreo de audio]]** — El audio digital representa una señal con medidas espaciadas regularmente.
 - **[[producto|Multiplicación]]** (producto, productos) — Multiplicar por un número entero es sumar repetidamente: 4 × 3 son tres cuatros sumados.
 - **[[mutex|Mutex]]** — 
 ## N
@@ -196,6 +198,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[regresion-lineal|Regresión lineal]]** (linear regression) — 
 - **[[relacion|Relación]]** (relaciones, relación binaria) — Selecciona pares de un producto cartesiano.
 - **[[reproducibilidad|Reproducibilidad]]** — 
+- **[[resolucion-de-imagen|Resolución de imagen]]** — El formato PNG declara por separado ancho y alto en píxeles, ambos positivos.
 - **[[restriccion-de-diseno|Restricción de diseño]]** — 
 - **[[revision-por-pares|Revisión por pares]]** — 
 ## S
@@ -220,6 +223,8 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[transistor|Transistor]]** (MOSFET) — En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.
 - **[[transparencia-referencial|Transparencia referencial]]** — 
 - **[[trazabilidad|Trazabilidad]]** — 
+## U
+- **[[utf-8|UTF-8]]** — UTF-8 usa unidades de ocho bits y una longitud variable.
 ## V
 - **[[validacion-de-entradas|Validación de entradas]]** — 
 - **[[valor-posicional|Valor posicional]]** — En la notación posicional, lo que vale cada cifra depende de su posición, y cada posición representa una potencia de la base.

@@ -584,6 +584,16 @@ Base para este ejemplo · [[c|C]] · [[tipo|Tipo de dato]]
 
 Explica Comportamiento indefinido con un ejemplo propio y un caso límite.
 
+## Compresión sin pérdidas
+
+**¿Cómo dicto una pulsera con menos palabras sin cambiar ninguna cuenta?**
+
+Ficha · [[compresion-sin-perdidas|Compresión sin pérdidas]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Compresi%C3%B3n%20sin%20p%C3%A9rdidas)
+
+Base para este ejemplo · [[bit|Bit]]
+
+Abrevia AAAABBBA, recupérala y encuentra un caso en que tu regla alargue el mensaje.
+
 ## Concurrencia
 
 **¿Cómo coordinar operaciones que se solapan?**
@@ -1907,6 +1917,16 @@ Explora por debajo · [[onda|Onda]]
 > [!tip]- Contraste después del intento
 > Solo ceros. Las muestras también serían compatibles con silencio.
 
+## Muestreo de audio
+
+**¿Cómo guardo un sonido que cambia entre una medida y la siguiente?**
+
+Ficha · [[muestreo-de-audio|Muestreo de audio]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Muestreo%20de%20audio)
+
+Base para este ejemplo · [[bit|Bit]]
+
+Dibuja los instantes de medida de dos segundos a cuatro lecturas por segundo y calcula cuánto ocupan.
+
 ## Multiplicación
 
 **¿Qué cuenta el producto de dos naturales?**
@@ -2528,6 +2548,16 @@ Base para este ejemplo · [[revision-de-codigo|Revisión de código]] · [[regis
 
 Explica Reproducibilidad con un ejemplo propio y un caso límite.
 
+## Resolución de imagen
+
+**¿Cuántos cuadritos necesito si duplico los dos lados de un dibujo?**
+
+Ficha · [[resolucion-de-imagen|Resolución de imagen]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Resoluci%C3%B3n%20de%20imagen)
+
+Base para este ejemplo · [[pixel|Píxel]]
+
+Dibuja una cuadrícula de cuatro por tres, dobla ambos lados y explica cuánto crece el total.
+
 ## Restricción de diseño
 
 Ficha · [[restriccion-de-diseno|Restricción de diseño]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Restricci%C3%B3n%20de%20dise%C3%B1o)
@@ -2812,6 +2842,16 @@ Explica Transparencia referencial con un ejemplo propio y un caso límite.
 Ficha · [[trazabilidad|Trazabilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Trazabilidad)
 
 Explica Trazabilidad con un ejemplo propio y un caso límite.
+
+## UTF-8
+
+**¿Por qué cabe ABC en tres bytes y año se queda fuera?**
+
+Ficha · [[utf-8|UTF-8]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=UTF-8)
+
+Base para este ejemplo · [[punto-de-codigo|Punto de código]] · [[byte|Byte]]
+
+Calcula el tamaño de año, reconstruye la palabra y explica qué falla si cortas la ñ.
 
 ## Validación de entradas
 
