@@ -78,7 +78,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-cal-02 --canti
 **Meta** · explica con un ejemplo «Partial derivatives and gradients» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Derivada
-> {'id': 'grad', 'nombre': 'Gradiente', 'alias': ['gradient', 'optimización'], 'base': ['derivada', 'vector'], 'ayuda': ['matriz'], 'debajo': ['derivada', 'vector'], 'problema': '¿Cómo describir variación local en varias direcciones?', 'mecanismo': 'En espacio euclídeo reúne las derivadas parciales de una función diferenciable. Su producto escalar con un paso aproxima el cambio.', 'prueba': '¿Restar el gradiente siempre reduce la función?', 'contraste': 'Un paso demasiado grande puede sobrepasar el mínimo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Gradiente'}
+> {'id': 'grad', 'nombre': 'Gradiente', 'alias': ['gradient', 'optimización'], 'base': ['derivada', 'vector'], 'ayuda': ['matriz'], 'debajo': ['derivada', 'vector'], 'problema': '¿Cómo describir variación local en varias direcciones?', 'mecanismo': 'En espacio euclídeo reúne las derivadas parciales de una función diferenciable. Su producto escalar con un paso aproxima el cambio.', 'prueba': '¿Restar el gradiente siempre reduce la función?', 'contraste': 'Un paso demasiado grande puede sobrepasar el mínimo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Gradiente', 'pendiente': False}
 >
 > Para f(x)=x² en 3, la pendiente es 6. Con paso 0,1 predice 0,6 frente al cambio real 0,61.
 >

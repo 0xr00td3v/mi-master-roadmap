@@ -90,7 +90,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-msf-probability
 **Meta** · explica con un ejemplo «Basic notions: sample spaces, events, probability, conditional probability, Bayes rule» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Probabilidad condicional
-> {'id': 'cond', 'nombre': 'Probabilidad condicional', 'alias': ['bayes', 'probabilidad condicionada'], 'base': ['prob'], 'ayuda': [], 'debajo': ['prob'], 'problema': '¿Qué cambia al saber que ocurrió B?', 'mecanismo': 'Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.', 'prueba': 'En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?', 'contraste': 'Un tercio. Los resultados restantes son 2, 4 y 6.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional'}
+> {'id': 'cond', 'nombre': 'Probabilidad condicional', 'alias': ['bayes', 'probabilidad condicionada'], 'base': ['prob'], 'ayuda': [], 'debajo': ['prob'], 'problema': '¿Qué cambia al saber que ocurrió B?', 'mecanismo': 'Si B tiene probabilidad positiva, divide el peso de la intersección entre el de B.', 'prueba': 'En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?', 'contraste': 'Un tercio. Los resultados restantes son 2, 4 y 6.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad%20condicional', 'pendiente': False}
 >
 > Entre los resultados pares de un dado justo, solo 6 supera 4. La probabilidad condicionada es 1/3.
 >

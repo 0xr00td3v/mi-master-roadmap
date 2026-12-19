@@ -65,7 +65,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-17-8 --cantida
 **Meta** · explica con un ejemplo «Principios de suma y producto con conjuntos disjuntos» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Conteo
-> {'id': 'producto', 'nombre': 'Multiplicación', 'alias': ['producto', 'productos', 'producto cartesiano'], 'base': ['suma', 'numero'], 'ayuda': ['conjunto'], 'debajo': ['suma'], 'problema': '¿Qué cuenta el producto de dos naturales?', 'mecanismo': 'Forma pares eligiendo una fila y una columna. Cada una de m filas aporta n posiciones. Intercambiar las coordenadas empareja las posiciones de ambos rectángulos.', 'prueba': '¿Cuántos pares puedes formar con tres filas y cero columnas?', 'contraste': 'Ninguno. Falta una segunda coordenada para cada posible par.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Multiplicaci%C3%B3n'}
+> {'id': 'producto', 'nombre': 'Multiplicación', 'alias': ['producto', 'productos', 'producto cartesiano'], 'base': ['suma', 'numero'], 'ayuda': ['conjunto'], 'debajo': ['suma'], 'problema': '¿Qué cuenta el producto de dos naturales?', 'mecanismo': 'Forma pares eligiendo una fila y una columna. Cada una de m filas aporta n posiciones. Intercambiar las coordenadas empareja las posiciones de ambos rectángulos.', 'prueba': '¿Cuántos pares puedes formar con tres filas y cero columnas?', 'contraste': 'Ninguno. Falta una segunda coordenada para cada posible par.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Multiplicaci%C3%B3n', 'pendiente': False}
 >
 > Dos camisas y tres pantalones producen seis pares. Si se prohíbe un par quedan cinco.
 >

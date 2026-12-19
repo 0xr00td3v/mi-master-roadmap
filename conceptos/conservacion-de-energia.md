@@ -2,9 +2,11 @@
 id: conservacion-de-energia
 titulo: Conservación de energía
 area: fisica-para-computacion
-requiere: []
+requiere:
+  - energia
 prueba: Explica Conservación de energía con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "17"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

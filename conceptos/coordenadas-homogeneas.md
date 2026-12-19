@@ -4,9 +4,11 @@ titulo: Coordenadas homogéneas
 area: graficos-y-tecnicas-interactivas
 temario:
   - cs-git-fundamentals
-requiere: []
+requiere:
+  - matriz
 prueba: Explica Coordenadas homogéneas con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 2E
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

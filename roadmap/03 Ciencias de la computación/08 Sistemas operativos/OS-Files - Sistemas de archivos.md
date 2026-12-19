@@ -91,7 +91,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-os-files --cant
 **Meta** · explica con un ejemplo «Concept of a file including data, metadata, operations, and access-mode» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Paginación
-> {'id': 'archivo', 'nombre': 'Archivo', 'alias': ['sistema de archivos', 'disco'], 'base': ['byte'], 'ayuda': ['fd'], 'debajo': ['sys', 'almacenamiento'], 'problema': '¿Cómo conservar una secuencia de datos identificable?', 'mecanismo': 'Un sistema de archivos asocia nombres con objetos y organiza bloques. Una lectura puede satisfacerse en memoria.', 'prueba': '¿Cada lectura del programa es una lectura del disco?', 'contraste': 'La caché del sistema puede contener ya los bytes pedidos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Archivo'}
+> {'id': 'archivo', 'nombre': 'Archivo', 'alias': ['sistema de archivos', 'disco'], 'base': ['byte'], 'ayuda': ['fd'], 'debajo': ['sys', 'almacenamiento'], 'problema': '¿Cómo conservar una secuencia de datos identificable?', 'mecanismo': 'Un sistema de archivos asocia nombres con objetos y organiza bloques. Una lectura puede satisfacerse en memoria.', 'prueba': '¿Cada lectura del programa es una lectura del disco?', 'contraste': 'La caché del sistema puede contener ya los bytes pedidos.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Archivo', 'pendiente': False}
 >
 > Con páginas de 16, 35=2×16+3. Si la página 2 usa el marco 5, resulta 83.
 >

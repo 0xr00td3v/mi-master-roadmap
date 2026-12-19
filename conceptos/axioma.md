@@ -19,6 +19,9 @@ mecanismo: Un sistema toma ciertos enunciados como punto de partida. Un modelo i
 prueba: "Si supones que toda pareja de puntos distintos determina una recta única, ¿qué pasa si encuentras dos rectas distintas que contienen ambos?"
 contraste: Esa interpretación incumple el supuesto. Por sí sola la observación tampoco demuestra la inconsistencia del sistema formal.
 nucleo: false
+modulo: "11"
+bases_propuestas:
+  - logica
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -19,6 +19,9 @@ mecanismo: La cardinalidad finita se conserva con un emparejamiento uno a uno y 
 prueba: ¿Por qué empezar en cero?
 contraste: Es la cantidad de miembros del conjunto vacío en esta convención.
 nucleo: true
+modulo: "12"
+bases_propuestas:
+  - correspondencia-uno-a-uno
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -20,6 +20,9 @@ mecanismo: "Representa un saldo con dos conteos de ingresos y gastos. Añadir la
 prueba: "¿Por qué (2,5) y (0,3) representan el mismo entero?"
 contraste: Ambos dejan una deuda de tres y cumplen 2+3=5+0. Sus historiales pueden ser distintos.
 nucleo: false
+modulo: "12"
+bases_propuestas:
+  - resta
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -18,6 +18,10 @@ mecanismo: En la recta real usa el valor absoluto de la diferencia. La distancia
 prueba: ¿Cuánto separa −2 de 3?
 contraste: Cinco unidades en ambas direcciones.
 nucleo: false
+modulo: "13"
+bases_propuestas:
+  - teorema-de-pitagoras
+  - coordenadas
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

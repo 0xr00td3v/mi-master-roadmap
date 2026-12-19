@@ -20,6 +20,9 @@ mecanismo: "Sobre los números no negativos, elevar al cuadrado conserva el orde
 prueba: ¿Cuánto vale la raíz principal del cuadrado de −3?
 contraste: Tres. La ecuación x²=9 tiene dos soluciones reales y la raíz principal elige la no negativa.
 nucleo: false
+modulo: "12"
+bases_propuestas:
+  - potencia
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

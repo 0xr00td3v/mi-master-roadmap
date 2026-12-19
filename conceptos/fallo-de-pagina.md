@@ -6,9 +6,11 @@ aliases:
 area: sistemas-operativos
 temario:
   - cs-os-memory
-requiere: []
+requiere:
+  - paginacion
 prueba: Explica Fallo de página con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "27"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

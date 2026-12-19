@@ -111,7 +111,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-01 --canti
 **Meta** · explica con un ejemplo «Introduction to Whole Numbers (Prealgebra §1.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> {'id': 'numero', 'nombre': 'Número natural', 'alias': ['números', 'número', 'aritmética'], 'base': ['conjunto'], 'ayuda': [], 'debajo': ['conjunto'], 'problema': '¿Qué permanece al cambiar cinco piedras por cinco fichas?', 'mecanismo': 'La cardinalidad finita se conserva con un emparejamiento uno a uno y exhaustivo.', 'prueba': '¿Por qué empezar en cero?', 'contraste': 'Es la cantidad de miembros del conjunto vacío en esta convención.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20natural'}
+> {'id': 'numero', 'nombre': 'Número natural', 'alias': ['números', 'número', 'aritmética'], 'base': ['conjunto'], 'ayuda': [], 'debajo': ['conjunto'], 'problema': '¿Qué permanece al cambiar cinco piedras por cinco fichas?', 'mecanismo': 'La cardinalidad finita se conserva con un emparejamiento uno a uno y exhaustivo.', 'prueba': '¿Por qué empezar en cero?', 'contraste': 'Es la cantidad de miembros del conjunto vacío en esta convención.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20natural', 'pendiente': False}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

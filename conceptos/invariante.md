@@ -16,6 +16,10 @@ mecanismo: Establece la propiedad inicial y comprueba su conservación. Añade u
 prueba: ¿Mantener x positivo demuestra que el bucle terminará?
 contraste: No. Repetir x=1 lo conserva indefinidamente.
 nucleo: false
+modulo: 1B
+bases_propuestas:
+  - bucle
+  - logica
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -18,6 +18,10 @@ mecanismo: Un socket representa un extremo de comunicación. En Unix se maneja c
 prueba: ¿Un socket siempre implica TCP?
 contraste: También existen sockets de datagramas y de dominio local.
 nucleo: false
+modulo: 1D
+bases_propuestas:
+  - red
+  - sys
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

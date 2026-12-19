@@ -20,6 +20,10 @@ mecanismo: "Conserva sumas y escalas. En bases fijas, cada columna de la matriz 
 prueba: ¿Sumar un desplazamiento fijo no nulo es lineal?
 contraste: No. La imagen del cero dejaría de ser cero.
 nucleo: false
+modulo: "21"
+bases_propuestas:
+  - vector
+  - producto
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -58,7 +58,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-15-6 --cantida
 **Meta** · explica con un ejemplo «Compensatory Techniques» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coste de oportunidad
-> {'id': 'suma', 'nombre': 'Suma', 'alias': ['adición'], 'base': ['numero'], 'ayuda': [], 'debajo': ['numero'], 'problema': '¿Cuándo podemos juntar dos conteos?', 'mecanismo': 'Para conjuntos disjuntos suma sus cantidades. Con solapamiento, descuenta lo contado dos veces.', 'prueba': 'Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?', 'contraste': 'Cinco. La suma directa cuenta seis participaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Suma'}
+> {'id': 'suma', 'nombre': 'Suma', 'alias': ['adición'], 'base': ['numero'], 'ayuda': [], 'debajo': ['numero'], 'problema': '¿Cuándo podemos juntar dos conteos?', 'mecanismo': 'Para conjuntos disjuntos suma sus cantidades. Con solapamiento, descuenta lo contado dos veces.', 'prueba': 'Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?', 'contraste': 'Cinco. La suma directa cuenta seis participaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Suma', 'pendiente': False}
 >
 > Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
 >

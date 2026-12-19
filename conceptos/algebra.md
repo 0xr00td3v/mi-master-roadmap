@@ -18,6 +18,10 @@ mecanismo: Busca el conjunto de soluciones. Aplicar una transformación reversib
 prueba: ¿Por qué al elevar al cuadrado aparecen soluciones extra?
 contraste: 1 y −1 tienen el mismo cuadrado. La operación pierde el signo.
 nucleo: true
+modulo: "12"
+bases_propuestas:
+  - variable
+  - producto
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -18,6 +18,9 @@ mecanismo: Un registro de datos mantiene bits que una instrucción puede consult
 prueba: ¿Un registro de ocho bits distingue 300 estados a la vez?
 contraste: "Puede codificar 256 patrones, insuficientes para identificar 300 valores distintos."
 nucleo: false
+modulo: "18"
+bases_propuestas:
+  - biestable
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

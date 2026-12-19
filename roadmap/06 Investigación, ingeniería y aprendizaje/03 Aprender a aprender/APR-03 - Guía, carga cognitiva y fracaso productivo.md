@@ -84,7 +84,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-apr-03 --canti
 **Meta** · explica con un ejemplo «Worked examples and cognitive load» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Recuperación activa
-> {'id': 'recuerdo', 'nombre': 'Recuperación activa', 'alias': ['aprendizaje', 'memoria humana'], 'base': ['evidencia'], 'ayuda': ['experimento'], 'debajo': ['experimento'], 'problema': '¿Cómo distinguir familiaridad de recuerdo independiente?', 'mecanismo': 'Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento.', 'prueba': '¿Reconocer una solución demuestra que puedes producirla?', 'contraste': 'Se requiere otra prueba sin verla.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa'}
+> {'id': 'recuerdo', 'nombre': 'Recuperación activa', 'alias': ['aprendizaje', 'memoria humana'], 'base': ['evidencia'], 'ayuda': ['experimento'], 'debajo': ['experimento'], 'problema': '¿Cómo distinguir familiaridad de recuerdo independiente?', 'mecanismo': 'Intenta producir la respuesta antes de mirar, contrasta el error y cambia el contexto en otro momento.', 'prueba': '¿Reconocer una solución demuestra que puedes producirla?', 'contraste': 'Se requiere otra prueba sin verla.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Recuperaci%C3%B3n%20activa', 'pendiente': False}
 >
 > Reconocer un diagrama de compilación deja sin probar si puedes dibujarlo desde cero.
 >

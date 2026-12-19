@@ -18,6 +18,9 @@ mecanismo: "En «para cada x existe un y» el testigo puede depender de x. Si el
 prueba: "Para enteros, ¿hay un y mayor que cada x? ¿Y un y para cada x?"
 contraste: Un único y fallaría al elegir x=y. Para cada x sí sirve y=x+1.
 nucleo: false
+modulo: "11"
+bases_propuestas:
+  - predicado
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

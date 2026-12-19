@@ -8,17 +8,23 @@ Elige una pregunta. Baja un paso, comprueba una predicción y vuelve con Atrás.
 
 Ficha · [[acarreo|Acarreo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acarreo)
 
+Base para este ejemplo · [[sistema-binario|Sistema binario]]
+
 Explica Acarreo con un ejemplo propio y un caso límite.
 
 ## Accesibilidad
 
 Ficha · [[accesibilidad|Accesibilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Accesibilidad)
 
+Base para este ejemplo · [[investigacion-con-usuarios|Investigación con usuarios]]
+
 Explica Accesibilidad con un ejemplo propio y un caso límite.
 
 ## Acoplamiento
 
 Ficha · [[acoplamiento|Acoplamiento]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Acoplamiento)
+
+Base para este ejemplo · [[modularidad|Modularidad]]
 
 Explica Acoplamiento con un ejemplo propio y un caso límite.
 
@@ -299,6 +305,8 @@ Hacia arriba · [[byte|Byte]] · [[estado|Estado]] · [[memoria|Memoria]] · [[r
 
 Ficha · [[bucle|Bucle]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Bucle)
 
+Base para este ejemplo · [[algoritmo|Algoritmo]]
+
 Explica Bucle con un ejemplo propio y un caso límite.
 
 ## Búfer
@@ -310,6 +318,8 @@ Explica Búfer con un ejemplo propio y un caso límite.
 ## Búsqueda binaria
 
 Ficha · [[busqueda-binaria|Búsqueda binaria]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=B%C3%BAsqueda%20binaria)
+
+Base para este ejemplo · [[secuencia-indexada|Secuencia indexada]] · [[bucle|Bucle]]
 
 Explica Búsqueda binaria con un ejemplo propio y un caso límite.
 
@@ -374,6 +384,8 @@ Hacia arriba · [[pagina|Página de SQLite]]
 
 Ficha · [[cadena-de-c|Cadena de C]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cadena%20de%20C)
 
+Base para este ejemplo · [[array|Array]] · [[terminador-nulo|Terminador nulo]]
+
 Explica Cadena de C con un ejemplo propio y un caso límite.
 
 ## Camino crítico
@@ -385,6 +397,8 @@ Explica Camino crítico con un ejemplo propio y un caso límite.
 ## Cancelación
 
 Ficha · [[cancelacion|Cancelación]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cancelaci%C3%B3n)
+
+Base para este ejemplo · [[punto-flotante|Punto flotante]] · [[redondeo|Redondeo]]
 
 Explica Cancelación con un ejemplo propio y un caso límite.
 
@@ -522,6 +536,8 @@ Un algoritmo hace 3n² + 100n pasos. ¿Cuál es su orden y por qué domina?
 
 Ficha · [[comportamiento-indefinido|Comportamiento indefinido]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Comportamiento%20indefinido)
 
+Base para este ejemplo · [[c|C]] · [[tipo|Tipo de dato]]
+
 Explica Comportamiento indefinido con un ejemplo propio y un caso límite.
 
 ## Concurrencia
@@ -568,11 +584,15 @@ Hacia arriba · [[cero|Cero]] · [[datos|Muestra estadística]] · [[numero|Núm
 
 Ficha · [[conservacion-de-energia|Conservación de energía]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conservaci%C3%B3n%20de%20energ%C3%ADa)
 
+Base para este ejemplo · [[energia|Energía]]
+
 Explica Conservación de energía con un ejemplo propio y un caso límite.
 
 ## Contador de programa
 
 Ficha · [[contador-de-programa|Contador de programa]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Contador%20de%20programa)
+
+Base para este ejemplo · [[registro|Registro]] · [[instruccion-de-maquina|Instrucción de máquina]]
 
 Explica Contador de programa con un ejemplo propio y un caso límite.
 
@@ -665,6 +685,8 @@ Hacia arriba · [[causalidad|Causalidad]] · [[recuerdo|Recuperación activa]]
 ## Coordenadas homogéneas
 
 Ficha · [[coordenadas-homogeneas|Coordenadas homogéneas]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Coordenadas%20homog%C3%A9neas)
+
+Base para este ejemplo · [[matriz|Transformación lineal]]
 
 Explica Coordenadas homogéneas con un ejemplo propio y un caso límite.
 
@@ -961,6 +983,8 @@ Hacia arriba · [[circuito|Circuito eléctrico]]
 
 Ficha · [[enlazador|Enlazador]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Enlazador)
 
+Base para este ejemplo · [[compilador|Compilador]]
+
 Explica Enlazador con un ejemplo propio y un caso límite.
 
 ## Entropía de Shannon
@@ -1076,17 +1100,23 @@ Explica Exclusión mutua con un ejemplo propio y un caso límite.
 
 Ficha · [[exec|exec]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=exec)
 
+Base para este ejemplo · [[proceso|Proceso]] · [[sys|Llamada al sistema]]
+
 Explica exec con un ejemplo propio y un caso límite.
 
 ## Fallo de página
 
 Ficha · [[fallo-de-pagina|Fallo de página]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fallo%20de%20p%C3%A1gina)
 
+Base para este ejemplo · [[paginacion|Paginación]]
+
 Explica Fallo de página con un ejemplo propio y un caso límite.
 
 ## fork
 
 Ficha · [[fork|fork]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=fork)
+
+Base para este ejemplo · [[proceso|Proceso]] · [[sys|Llamada al sistema]]
 
 Explica fork con un ejemplo propio y un caso límite.
 
@@ -1204,6 +1234,8 @@ Explica HDL con un ejemplo propio y un caso límite.
 ## Hexadecimal
 
 Ficha · [[hexadecimal|Hexadecimal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hexadecimal)
+
+Base para este ejemplo · [[conversion-entre-bases|Conversión entre bases]]
 
 Explica Hexadecimal con un ejemplo propio y un caso límite.
 
@@ -1499,6 +1531,8 @@ Explora por debajo · [[medida|Medición]]
 
 Ficha · [[ley-de-amdahl|Ley de Amdahl]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Ley%20de%20Amdahl)
 
+Base para este ejemplo · [[aceleracion-paralela|Aceleración paralela]] · [[proporciones|Proporciones]]
+
 Explica Ley de Amdahl con un ejemplo propio y un caso límite.
 
 ## Ley de Ohm
@@ -1668,11 +1702,15 @@ Con páginas de 16 bytes, ¿qué representa 35?
 
 Ficha · [[metodo-de-euler|Método de Euler]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=M%C3%A9todo%20de%20Euler)
 
+Base para este ejemplo · [[interpolacion|Interpolación]] · [[ecuacion-diferencial-ordinaria|Ecuación diferencial ordinaria]]
+
 Explica Método de Euler con un ejemplo propio y un caso límite.
 
 ## Minimización de datos
 
 Ficha · [[minimizacion-de-datos|Minimización de datos]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Minimizaci%C3%B3n%20de%20datos)
+
+Base para este ejemplo · [[privacidad-por-defecto|Privacidad por defecto]]
 
 Explica Minimización de datos con un ejemplo propio y un caso límite.
 
@@ -2132,6 +2170,8 @@ Hacia arriba · [[compilador|Compilador]] · [[so|Sistema operativo]] · [[virtu
 
 Ficha · [[proceso|Proceso]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proceso)
 
+Base para este ejemplo · [[so|Sistema operativo]]
+
 Explica Proceso con un ejemplo propio y un caso límite.
 
 ## Propiedad
@@ -2313,6 +2353,8 @@ Hacia arriba · [[cpu|Procesador]]
 
 Ficha · [[regresion-lineal|Regresión lineal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Regresi%C3%B3n%20lineal)
 
+Base para este ejemplo · [[covarianza|Covarianza]] · [[media|Media]]
+
 Explica Regresión lineal con un ejemplo propio y un caso límite.
 
 ## Relación
@@ -2340,17 +2382,23 @@ Hacia arriba · [[funcion|Función]] · [[grafo|Grafo]] · [[orden|Orden]] · [[
 
 Ficha · [[reproducibilidad|Reproducibilidad]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Reproducibilidad)
 
+Base para este ejemplo · [[revision-de-codigo|Revisión de código]] · [[registro-de-observaciones|Registro de observaciones]]
+
 Explica Reproducibilidad con un ejemplo propio y un caso límite.
 
 ## Restricción de diseño
 
 Ficha · [[restriccion-de-diseno|Restricción de diseño]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Restricci%C3%B3n%20de%20dise%C3%B1o)
 
+Base para este ejemplo · [[necesidad|Necesidad]]
+
 Explica Restricción de diseño con un ejemplo propio y un caso límite.
 
 ## Revisión por pares
 
 Ficha · [[revision-por-pares|Revisión por pares]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Revisi%C3%B3n%20por%20pares)
+
+Base para este ejemplo · [[etica-de-publicacion|Ética de publicación]] · [[revision-independiente|Revisión independiente]]
 
 Explica Revisión por pares con un ejemplo propio y un caso límite.
 
@@ -2490,6 +2538,8 @@ Dos grupos de tres comparten una persona. ¿Cuántas personas distintas hay?
 
 Ficha · [[sumador-completo|Sumador completo]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Sumador%20completo)
 
+Base para este ejemplo · [[puerta|Puerta lógica]] · [[acarreo|Acarreo]]
+
 Explica Sumador completo con un ejemplo propio y un caso límite.
 
 ## Tabla hash
@@ -2604,6 +2654,8 @@ Explica Trazabilidad con un ejemplo propio y un caso límite.
 ## Validación de entradas
 
 Ficha · [[validacion-de-entradas|Validación de entradas]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Validaci%C3%B3n%20de%20entradas)
+
+Base para este ejemplo · [[contrato|Contrato]] · [[entrada-de-usuario|Entrada de usuario]]
 
 Explica Validación de entradas con un ejemplo propio y un caso límite.
 

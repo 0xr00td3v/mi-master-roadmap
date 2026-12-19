@@ -8,6 +8,10 @@ requiere:
   - numero
 prueba: Explica Conteo con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "14"
+bases_propuestas:
+  - conjunto
+  - producto
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

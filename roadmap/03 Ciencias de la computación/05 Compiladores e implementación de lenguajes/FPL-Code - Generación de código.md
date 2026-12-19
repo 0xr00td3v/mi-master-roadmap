@@ -97,7 +97,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-code --cant
 **Meta** · explica con un ejemplo «Instruction sets» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Árbol sintáctico
-> {'id': 'cpu', 'nombre': 'Procesador', 'alias': ['CPU', 'arquitectura de computadores', 'ensamblador'], 'base': ['estado', 'bit'], 'ayuda': ['algoritmo'], 'debajo': ['registro', 'puerta'], 'problema': '¿Cómo hace una máquina varios cálculos sin recablearse?', 'mecanismo': 'En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.', 'prueba': '¿Una suma del lenguaje equivale siempre a una instrucción?', 'contraste': 'El compilador puede plegarla, eliminarla o traducirla en varias operaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Procesador'}
+> {'id': 'cpu', 'nombre': 'Procesador', 'alias': ['CPU', 'arquitectura de computadores', 'ensamblador'], 'base': ['estado', 'bit'], 'ayuda': ['algoritmo'], 'debajo': ['registro', 'puerta'], 'problema': '¿Cómo hace una máquina varios cálculos sin recablearse?', 'mecanismo': 'En un modelo sencillo obtiene una instrucción, la interpreta y modifica registros o memoria según su arquitectura.', 'prueba': '¿Una suma del lenguaje equivale siempre a una instrucción?', 'contraste': 'El compilador puede plegarla, eliminarla o traducirla en varias operaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Procesador', 'pendiente': False}
 >
 > 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
 >

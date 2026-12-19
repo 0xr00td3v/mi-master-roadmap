@@ -12,6 +12,9 @@ problema: ¿Cómo saber qué significan unos bytes?
 mecanismo: "Un tipo fija el conjunto de valores posibles, cuántos bytes ocupan y qué operaciones admiten."
 prueba: "Los mismos cuatro bytes, ¿pueden ser un int y un float con valores distintos?"
 contraste: "Sí: el patrón de bits es igual, pero cada tipo lo interpreta con una codificación diferente."
+modulo: "19"
+bases_propuestas:
+  - expresion
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

@@ -139,6 +139,8 @@ def conceptos():
         errors = ficha.validate(fields, body, path.stem)
         if errors:
             raise SystemExit(f"Revisa {path} · " + "; ".join(errors))
+        if fields.get("desarrollo") == "pendiente":
+            continue  # solo título: el glosario recoge lo que ya tiene explicación
         text = ficha.summary(body) or fields.get("mecanismo") or fields.get("problema") or ""
         plain = re.split(r"(?<=[.!?])\s", text.strip(), maxsplit=1)[0]
         plain = re.sub(r"\*\*([^*]+)\*\*", r"\1", plain)

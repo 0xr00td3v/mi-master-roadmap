@@ -6,9 +6,12 @@ aliases:
 area: fundamentos-de-programacion
 temario:
   - cs-sdf-fundamentals
-requiere: []
+requiere:
+  - array
+  - terminador-nulo
 prueba: Explica Cadena de C con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1A
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -97,7 +97,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-quantum --ca
 **Meta** · explica con un ejemplo «Principles» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> {'id': 'vector', 'nombre': 'Vector', 'alias': ['vectores', 'álgebra lineal'], 'base': ['suma'], 'ayuda': ['algebra'], 'debajo': ['suma'], 'problema': '¿Cómo reunir cantidades que se combinan linealmente?', 'mecanismo': 'En el plano suma pares por componentes y escala ambas con el mismo número. Una base permite asignar coordenadas.', 'prueba': '¿Cambiar la base cambia el desplazamiento físico?', 'contraste': 'Cambia los números que lo representan, manteniendo el vector.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Vector'}
+> {'id': 'vector', 'nombre': 'Vector', 'alias': ['vectores', 'álgebra lineal'], 'base': ['suma'], 'ayuda': ['algebra'], 'debajo': ['suma'], 'problema': '¿Cómo reunir cantidades que se combinan linealmente?', 'mecanismo': 'En el plano suma pares por componentes y escala ambas con el mismo número. Una base permite asignar coordenadas.', 'prueba': '¿Cambiar la base cambia el desplazamiento físico?', 'contraste': 'Cambia los números que lo representan, manteniendo el vector.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Vector', 'pendiente': False}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >

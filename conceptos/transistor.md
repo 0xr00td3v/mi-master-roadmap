@@ -16,6 +16,10 @@ mecanismo: En un MOSFET la tensión de puerta modifica mediante un campo eléctr
 prueba: ¿Por qué un interruptor ideal oculta consumo real?
 contraste: "Ignora fugas, capacitancias y transiciones finitas."
 nucleo: false
+modulo: "17"
+bases_propuestas:
+  - semiconductor
+  - circuito
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

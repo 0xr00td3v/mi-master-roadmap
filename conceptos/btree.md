@@ -22,6 +22,9 @@ mecanismo: Cada nodo ordena claves y separa varios subárboles. Los árboles B m
 prueba: ¿Un nodo interno con tres claves separadoras puede tener cuatro hijos?
 contraste: "Sí, separa cuatro intervalos. La política para claves iguales depende del diseño."
 nucleo: false
+modulo: 1B
+bases_propuestas:
+  - arbol
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

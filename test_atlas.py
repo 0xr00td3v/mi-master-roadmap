@@ -29,9 +29,13 @@ class Programa(unittest.TestCase):
         self.assertEqual(len(steps),len(set(steps)))
         self.assertEqual(len(self.data["piloto"]),15)
         verify = {k for stage in self.data["etapas"] for k in stage["verificar"]}
+        research = {k for stage in self.data["etapas"] for k in stage["investigar"]}
+        self.assertTrue(all(self.cards[k]["desarrollo"] == "pendiente" for k in research))
+        self.assertFalse(research & set(steps))
         for i,k in enumerate(steps):
             self.assertEqual(self.cards[k]["revision"]=="borrador", k in verify, k)
-            self.assertTrue(set(self.cards[k]["requiere"]) <= set(steps[:i]))
+            # Una base sin lección no bloquea: queda como tarea de investigación.
+            self.assertTrue(set(self.cards[k]["requiere"]) <= set(steps[:i]) | research, k)
         for stage in self.data["etapas"]:
             self.assertEqual(stage["pendientes"], [], stage["etapa"])
         with self.assertRaises(ValueError):

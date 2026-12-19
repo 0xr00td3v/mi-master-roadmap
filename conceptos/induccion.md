@@ -20,6 +20,11 @@ mecanismo: "Fija un caso inicial. Demuestra para cualquier n en el rango que, su
 prueba: ¿Qué falta si solo pruebas que n par implica n+2 par empezando en cero?
 contraste: Solo se recorren los pares. El salto de dos no cubre los impares desde esa base.
 nucleo: false
+modulo: "14"
+bases_propuestas:
+  - prueba
+  - numero
+  - cuantificador
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

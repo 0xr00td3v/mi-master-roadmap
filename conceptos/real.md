@@ -21,6 +21,11 @@ mecanismo: "En los reales, todo conjunto no vacío acotado superiormente tiene u
 prueba: ¿Puede una fracción reducida a/b tener cuadrado 2?
 contraste: De a²=2b² resulta a par. Sustituir a=2k fuerza b par. Eso contradice la reducción. Justifica aparte que el cuadrado de un impar es impar.
 nucleo: false
+modulo: "12"
+bases_propuestas:
+  - entero
+  - fraccion
+  - raiz
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

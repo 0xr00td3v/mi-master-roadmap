@@ -18,6 +18,9 @@ mecanismo: "Especifica entrada, pasos y salida. En un cálculo total demuestra q
 prueba: ¿Por qué restar dos hasta llegar exactamente a cero puede fallar?
 contraste: Desde un entero positivo impar nunca se alcanza cero.
 nucleo: false
+modulo: "19"
+bases_propuestas:
+  - descomposicion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

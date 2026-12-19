@@ -16,6 +16,9 @@ mecanismo: "Selecciona variables, relaciones y un dominio de validez."
 prueba: ¿Puede un mapa del metro predecir distancias a pie?
 contraste: Puede conservar conexiones perdiendo escala y posición.
 nucleo: false
+modulo: "11"
+bases_propuestas:
+  - evidencia
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

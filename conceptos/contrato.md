@@ -18,6 +18,11 @@ mecanismo: Fija precondiciones y obligaciones observables. Las pruebas deben dis
 prueba: ¿Qué falta en «procesar rápido»?
 contraste: "Carga, entorno, métrica, umbral y forma de comprobarlos."
 nucleo: false
+modulo: 2A
+bases_propuestas:
+  - especificacion
+  - precondicion
+  - postcondicion
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

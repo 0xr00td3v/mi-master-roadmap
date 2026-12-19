@@ -19,6 +19,9 @@ mecanismo: "En una integral de Riemann suma altura por ancho y exige un límite 
 prueba: ¿Qué acumula integrar velocidad con signo?
 contraste: Desplazamiento. Para distancia recorrida se integra la rapidez.
 nucleo: false
+modulo: "15"
+bases_propuestas:
+  - limite
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

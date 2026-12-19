@@ -1,0 +1,1109 @@
+{
+ "alcance": "Lote parcial. Las referencias externas se resuelven con ATLAS.json. Conservar todo identificador existente.",
+ "orden": [
+  "3B",
+  "41",
+  "42",
+  "43"
+ ],
+ "modulos": {
+  "3B": {
+   "id": "3B",
+   "nivel": 3,
+   "titulo": "Tesis de maestría",
+   "bases": [
+    "31"
+   ],
+   "fuentes": [
+    "ccf",
+    "read",
+    "art",
+    "tt",
+    "zen2",
+    "lang"
+   ],
+   "conceptos": [
+    {
+     "id": "revision-de-literatura-primaria",
+     "titulo": "Revisión de literatura primaria",
+     "original": false,
+     "bases_directas": [
+      "revision-bibliografica"
+     ]
+    },
+    {
+     "id": "propuesta",
+     "titulo": "Propuesta",
+     "original": false,
+     "bases_directas": [
+      "revision-de-literatura-primaria"
+     ]
+    },
+    {
+     "id": "estado-del-arte",
+     "titulo": "Estado del arte",
+     "original": false,
+     "bases_directas": [
+      "revision-de-literatura-primaria"
+     ]
+    },
+    {
+     "id": "metodo-de-referencia",
+     "titulo": "Método de referencia",
+     "original": false,
+     "bases_directas": [
+      "hipotesis-falsable"
+     ]
+    },
+    {
+     "id": "protocolo-de-evaluacion",
+     "titulo": "Protocolo de evaluación",
+     "original": false,
+     "bases_directas": [
+      "metodo-de-referencia",
+      "plan-de-analisis"
+     ]
+    },
+    {
+     "id": "analisis-de-resultados",
+     "titulo": "Análisis de resultados",
+     "original": false,
+     "bases_directas": [
+      "protocolo-de-evaluacion"
+     ]
+    },
+    {
+     "id": "limitaciones",
+     "titulo": "Limitaciones",
+     "original": false,
+     "bases_directas": [
+      "analisis-de-resultados"
+     ]
+    },
+    {
+     "id": "conclusion-acotada",
+     "titulo": "Conclusión acotada",
+     "original": false,
+     "bases_directas": [
+      "limitaciones"
+     ]
+    },
+    {
+     "id": "prueba-de-robustez",
+     "titulo": "Prueba de robustez",
+     "original": false,
+     "bases_directas": [
+      "analisis-de-resultados",
+      "incertidumbre-de-estimacion"
+     ]
+    },
+    {
+     "id": "memoria-de-tesis",
+     "titulo": "Memoria de tesis",
+     "original": false,
+     "bases_directas": [
+      "conclusion-acotada",
+      "estado-del-arte",
+      "prueba-de-robustez"
+     ]
+    },
+    {
+     "id": "defensa-oral",
+     "titulo": "Defensa oral",
+     "original": false,
+     "bases_directas": [
+      "memoria-de-tesis"
+     ]
+    },
+    {
+     "id": "conjunto-de-referencia",
+     "titulo": "Conjunto de referencia",
+     "original": false,
+     "bases_directas": [
+      "protocolo-de-evaluacion"
+     ]
+    }
+   ],
+   "evidencia": "Completa además una especialización marcada en el mapa. Defiende ante un revisor una tesis con pregunta, alternativa de referencia, método, resultados, limitaciones y artefacto.",
+   "al_menos_una": [
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "3A",
+    "3C",
+    "3D",
+    "3E",
+    "3F",
+    "3G",
+    "3H",
+    "3I",
+    "3J",
+    "3K",
+    "3L",
+    "3M",
+    "3N",
+    "3O"
+   ],
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "ccf",
+   "puentes": [
+    "pregunta-cientifica",
+    "magnitud",
+    "unidad",
+    "medida",
+    "registro-de-observaciones"
+   ]
+  },
+  "41": {
+   "id": "41",
+   "nivel": 4,
+   "titulo": "Frontera del conocimiento",
+   "bases": [
+    "3B"
+   ],
+   "fuentes": [
+    "read",
+    "op",
+    "bib",
+    "prisma",
+    "taxa",
+    "arga",
+    "verst",
+    "moda",
+    "api",
+    "p31",
+    "p29",
+    "p35",
+    "p34",
+    "p32",
+    "p37",
+    "review"
+   ],
+   "conceptos": [
+    {
+     "id": "estrategia-de-busqueda",
+     "titulo": "Estrategia de búsqueda",
+     "original": false,
+     "bases_directas": [
+      "pregunta-investigable"
+     ]
+    },
+    {
+     "id": "criterio-de-inclusion",
+     "titulo": "Criterio de inclusión",
+     "original": false,
+     "bases_directas": [
+      "estrategia-de-busqueda"
+     ]
+    },
+    {
+     "id": "rastreo-de-citas",
+     "titulo": "Rastreo de citas",
+     "original": false,
+     "bases_directas": [
+      "estrategia-de-busqueda",
+      "cita-verificable"
+     ]
+    },
+    {
+     "id": "deduplicacion-de-versiones",
+     "titulo": "Deduplicación de versiones",
+     "original": false,
+     "bases_directas": [
+      "rastreo-de-citas"
+     ]
+    },
+    {
+     "id": "juicio-de-calidad-metodologica",
+     "titulo": "Juicio de calidad metodológica",
+     "original": false,
+     "bases_directas": [
+      "limitaciones",
+      "deduplicacion-de-versiones"
+     ]
+    },
+    {
+     "id": "matriz-de-evidencia",
+     "titulo": "Matriz de evidencia",
+     "original": false,
+     "bases_directas": [
+      "criterio-de-inclusion",
+      "juicio-de-calidad-metodologica"
+     ]
+    },
+    {
+     "id": "trabajo-concurrente",
+     "titulo": "Trabajo concurrente",
+     "original": false,
+     "bases_directas": [
+      "estrategia-de-busqueda"
+     ]
+    },
+    {
+     "id": "mapa-de-controversias",
+     "titulo": "Mapa de controversias",
+     "original": false,
+     "bases_directas": [
+      "matriz-de-evidencia"
+     ]
+    },
+    {
+     "id": "pregunta-abierta",
+     "titulo": "Pregunta abierta",
+     "original": false,
+     "bases_directas": [
+      "mapa-de-controversias",
+      "trabajo-concurrente"
+     ]
+    },
+    {
+     "id": "busqueda-hacia-atras",
+     "titulo": "Búsqueda hacia atrás",
+     "original": false,
+     "bases_directas": [
+      "rastreo-de-citas"
+     ]
+    },
+    {
+     "id": "busqueda-hacia-delante",
+     "titulo": "Búsqueda hacia delante",
+     "original": false,
+     "bases_directas": [
+      "rastreo-de-citas"
+     ]
+    }
+   ],
+   "evidencia": "Documenta una búsqueda reproducible, contrasta resultados incompatibles y justifica una laguna.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "read",
+   "puentes": [
+    "pregunta-cientifica",
+    "magnitud",
+    "unidad",
+    "medida",
+    "registro-de-observaciones"
+   ]
+  },
+  "42": {
+   "id": "42",
+   "nivel": 4,
+   "titulo": "Contribución original",
+   "bases": [
+    "41"
+   ],
+   "fuentes": [
+    "exp",
+    "ret",
+    "ae",
+    "fair",
+    "mlrep",
+    "art",
+    "tt"
+   ],
+   "conceptos": [
+    {
+     "id": "tesis-central",
+     "titulo": "Tesis central",
+     "original": false,
+     "bases_directas": [
+      "pregunta-abierta"
+     ]
+    },
+    {
+     "id": "comparacion-con-trabajo-contemporaneo",
+     "titulo": "Comparación con trabajo contemporáneo",
+     "original": false,
+     "bases_directas": [
+      "matriz-de-evidencia",
+      "trabajo-concurrente"
+     ]
+    },
+    {
+     "id": "novedad",
+     "titulo": "Novedad",
+     "original": false,
+     "bases_directas": [
+      "comparacion-con-trabajo-contemporaneo"
+     ]
+    },
+    {
+     "id": "hipotesis-rival",
+     "titulo": "Hipótesis rival",
+     "original": false,
+     "bases_directas": [
+      "tesis-central"
+     ]
+    },
+    {
+     "id": "diseno-de-validacion",
+     "titulo": "Diseño de validación",
+     "original": false,
+     "bases_directas": [
+      "hipotesis-rival"
+     ]
+    },
+    {
+     "id": "resultado-negativo",
+     "titulo": "Resultado negativo",
+     "original": false,
+     "bases_directas": [
+      "diseno-de-validacion"
+     ]
+    },
+    {
+     "id": "condicion-de-fracaso",
+     "titulo": "Condición de fracaso",
+     "original": false,
+     "bases_directas": [
+      "hipotesis-rival"
+     ]
+    },
+    {
+     "id": "prueba-de-falsacion",
+     "titulo": "Prueba de falsación",
+     "original": false,
+     "bases_directas": [
+      "condicion-de-fracaso"
+     ]
+    },
+    {
+     "id": "robustez",
+     "titulo": "Robustez",
+     "original": false,
+     "bases_directas": [
+      "prueba-de-falsacion"
+     ]
+    },
+    {
+     "id": "validez-externa",
+     "titulo": "Validez externa",
+     "original": false,
+     "bases_directas": [
+      "diseno-de-validacion",
+      "amenaza-a-la-validez"
+     ]
+    },
+    {
+     "id": "revision-adversarial",
+     "titulo": "Revisión adversarial",
+     "original": false,
+     "bases_directas": [
+      "tesis-central"
+     ]
+    },
+    {
+     "id": "revision-independiente",
+     "titulo": "Revisión independiente",
+     "original": false,
+     "bases_directas": [
+      "diseno-de-validacion"
+     ]
+    }
+   ],
+   "evidencia": "Produce evidencia o una prueba nueva y sométela a crítica especializada.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "exp",
+   "puentes": [
+    "pregunta-cientifica",
+    "magnitud",
+    "unidad",
+    "medida",
+    "registro-de-observaciones"
+   ]
+  },
+  "43": {
+   "id": "43",
+   "nivel": 4,
+   "titulo": "Comunicación y defensa doctoral",
+   "bases": [
+    "42"
+   ],
+   "fuentes": [
+    "lang",
+    "review",
+    "zen2",
+    "ccby",
+    "art",
+    "nspe"
+   ],
+   "conceptos": [
+    {
+     "id": "autoria",
+     "titulo": "Autoría",
+     "original": false,
+     "bases_directas": [
+      "cita-verificable"
+     ]
+    },
+    {
+     "id": "etica-de-publicacion",
+     "titulo": "Ética de publicación",
+     "original": false,
+     "bases_directas": [
+      "derecho-de-autor"
+     ]
+    },
+    {
+     "id": "licencia-de-datos",
+     "titulo": "Licencia de datos",
+     "original": false,
+     "bases_directas": [
+      "licencia-de-contenido"
+     ]
+    },
+    {
+     "id": "datos-y-licencias",
+     "titulo": "Datos y licencias",
+     "original": false,
+     "bases_directas": [
+      "etica-de-publicacion",
+      "licencia-de-datos"
+     ]
+    },
+    {
+     "id": "revision-por-pares",
+     "titulo": "Revisión por pares",
+     "original": false,
+     "bases_directas": [
+      "etica-de-publicacion",
+      "revision-independiente"
+     ]
+    },
+    {
+     "id": "replica-a-revisores",
+     "titulo": "Réplica a revisores",
+     "original": false,
+     "bases_directas": [
+      "revision-por-pares"
+     ]
+    },
+    {
+     "id": "sintesis-de-contribuciones",
+     "titulo": "Síntesis de contribuciones",
+     "original": false,
+     "bases_directas": [
+      "tesis-central",
+      "novedad"
+     ]
+    },
+    {
+     "id": "defensa-doctoral",
+     "titulo": "Defensa doctoral",
+     "original": false,
+     "bases_directas": [
+      "sintesis-de-contribuciones",
+      "replica-a-revisores"
+     ]
+    },
+    {
+     "id": "declaracion-de-contribuciones",
+     "titulo": "Declaración de contribuciones",
+     "original": false,
+     "bases_directas": [
+      "autoria"
+     ]
+    },
+    {
+     "id": "disponibilidad-de-materiales",
+     "titulo": "Disponibilidad de materiales",
+     "original": false,
+     "bases_directas": [
+      "datos-y-licencias",
+      "reproducibilidad"
+     ]
+    },
+    {
+     "id": "correccion-posterior-a-publicacion",
+     "titulo": "Corrección posterior a publicación",
+     "original": false,
+     "bases_directas": [
+      "revision-por-pares"
+     ]
+    },
+    {
+     "id": "plan-de-continuidad",
+     "titulo": "Plan de continuidad",
+     "original": false,
+     "bases_directas": [
+      "validez-externa"
+     ]
+    }
+   ],
+   "evidencia": "Defiende la novedad ante especialistas. Presenta resultados negativos, objeciones y respuestas y un paquete preparado para depósito con permisos revisados.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "lang",
+   "puentes": [
+    "pregunta-cientifica",
+    "magnitud",
+    "unidad",
+    "medida",
+    "registro-de-observaciones"
+   ]
+  }
+ },
+ "fuentes": {
+  "ccf": {
+   "id": "ccf",
+   "area": "Diseño del currículo",
+   "tipo": "Marco o programa",
+   "idioma": "EN",
+   "nombre": "CS2023 · Competency Framework Examples",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.2-Competency-Framework-Examples.pdf",
+   "orientacion": "Extrae el patrón tarea, actividad y restricción. Pide una revisión de código, no solo recordar sintaxis.",
+   "buscar": "Perform code review",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "2F",
+    "3B"
+   ]
+  },
+  "exp": {
+   "id": "exp",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NIST/SEMATECH · Design of Experiments",
+   "url": "https://www.itl.nist.gov/div898/handbook/pri/pri.htm",
+   "orientacion": "Capítulo 5, apartados 2–4. Selecciona factores, diseño aleatorio o por bloques y análisis de residuos.",
+   "buscar": "Randomized block designs",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "22",
+    "31",
+    "39",
+    "3K",
+    "42"
+   ]
+  },
+  "nspe": {
+   "id": "nspe",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NSPE · Código de ética para ingeniería",
+   "url": "https://www.nspe.org/resources/ethics/code-ethics",
+   "orientacion": "Consulta los cánones y elige un conflicto de interés. Comprueba la jurisdicción antes de aplicar una norma.",
+   "buscar": "Code of Ethics for Engineers",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://www.nspe.org/career-growth/ethics/nspe-code-ethics-engineers",
+   "atajos": [],
+   "modulos": [
+    "2J",
+    "43"
+   ]
+  },
+  "ccby": {
+   "id": "ccby",
+   "area": "Sistemas, profesión y protección",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Creative Commons · Tipos de licencia",
+   "url": "https://creativecommons.org/share-your-work/cclicenses/",
+   "orientacion": "Distingue atribución, uso comercial, obras derivadas y obligación de compartir con igual licencia.",
+   "buscar": "BY-NC",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://creativecommons.org/cc-licenses/",
+   "atajos": [],
+   "modulos": [
+    "1K",
+    "T6",
+    "43"
+   ]
+  },
+  "read": {
+   "id": "read",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Keshav · How to Read a Paper",
+   "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+   "orientacion": "Tres pasadas. Separa el filtro rápido, la revisión de pruebas y la reconstrucción de supuestos.",
+   "buscar": "first pass",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "31",
+    "3B",
+    "41"
+   ]
+  },
+  "lang": {
+   "id": "lang",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "Google · Technical Writing One",
+   "url": "https://developers.google.com/tech-writing/one",
+   "orientacion": "Reescribe una explicación para dos audiencias. Exige términos consistentes y un verbo por objetivo.",
+   "buscar": "audience",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1K",
+    "3B",
+    "43"
+   ]
+  },
+  "bib": {
+   "id": "bib",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Zotero · The Basics",
+   "url": "https://www.zotero.org/support/quick_start_guide",
+   "orientacion": "Crea una colección, revisa metadatos y exporta citas. Conserva la relación entre preprint y publicación.",
+   "buscar": "collections",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "31",
+    "41"
+   ]
+  },
+  "op": {
+   "id": "op",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "OpenAlex · Guía de uso",
+   "url": "https://docs.openalex.org/",
+   "orientacion": "Usa búsqueda y filtros para seguir referencias, autores y trabajos relacionados. Comprueba cada coincidencia en el editor.",
+   "buscar": "Quickstart",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://help.openalex.org/",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "prisma": {
+   "id": "prisma",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "PRISMA 2020 · Checklist",
+   "url": "https://www.prisma-statement.org/prisma-2020-checklist",
+   "orientacion": "Adapta el registro de inclusión y exclusión cuando hagas una revisión sistemática. No reemplaza la valoración metodológica.",
+   "buscar": "expanded checklist",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "31",
+    "41"
+   ]
+  },
+  "ret": {
+   "id": "ret",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Center for Open Science · Prerregistro",
+   "url": "https://www.cos.io/initiatives/prereg",
+   "orientacion": "Distingue exploración y confirmación. Fija de antemano hipótesis, métricas y regla de exclusión si corresponde.",
+   "buscar": "preregister",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "31",
+    "39",
+    "42"
+   ]
+  },
+  "ae": {
+   "id": "ae",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "National Academies · Reproducibility and Replicability",
+   "url": "https://www.nationalacademies.org/read/25303/chapter/2",
+   "orientacion": "Del resumen toma la distinción entre volver a analizar los mismos datos y contrastar una conclusión con datos nuevos.",
+   "buscar": "replicability",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "31",
+    "42"
+   ]
+  },
+  "tt": {
+   "id": "tt",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "The Turing Way · Reproducible Research",
+   "url": "https://book.the-turing-way.org/reproducible-research/reproducible-research/",
+   "orientacion": "Combina control de versiones, entornos, documentación, revisión y pruebas para entregar un artefacto reconstruible.",
+   "buscar": "Reproducible Research with Make",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "Open Research",
+     "url": "https://book.the-turing-way.org/reproducible-research/open"
+    },
+    {
+     "seccion": "Version Control",
+     "url": "https://book.the-turing-way.org/reproducible-research/vcs"
+    },
+    {
+     "seccion": "Code Testing",
+     "url": "https://book.the-turing-way.org/reproducible-research/testing"
+    }
+   ],
+   "modulos": [
+    "31",
+    "3B",
+    "42"
+   ]
+  },
+  "fair": {
+   "id": "fair",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "GO FAIR · FAIR Principles",
+   "url": "https://www.go-fair.org/fair-principles/",
+   "orientacion": "Evalúa si datos y metadatos son localizables, accesibles bajo condiciones claras, interoperables y reutilizables.",
+   "buscar": "Findable",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "destino_consultado": "https://www.gofair.foundation/fair-principles",
+   "atajos": [],
+   "modulos": [
+    "31",
+    "42"
+   ]
+  },
+  "art": {
+   "id": "art",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "USENIX OSDI 2024 · Artifact Evaluation",
+   "url": "https://www.usenix.org/conference/osdi24/call-for-artifacts",
+   "orientacion": "Ejemplo histórico de requisitos de artefactos. Ensaya la instalación en un entorno limpio y registra divergencias.",
+   "buscar": "artifacts",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "31",
+    "3B",
+    "42",
+    "43"
+   ]
+  },
+  "mlrep": {
+   "id": "mlrep",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NeurIPS · Paper Checklist",
+   "url": "https://neurips.cc/public/guides/PaperChecklist",
+   "orientacion": "Pasa de afirmaciones y límites a incertidumbre, cómputo, licencias y efectos sociales.",
+   "buscar": "limitations",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "42"
+   ]
+  },
+  "zen2": {
+   "id": "zen2",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Zenodo · Create new upload",
+   "url": "https://help.zenodo.org/docs/deposit/create-new-upload/",
+   "orientacion": "Prepara una simulación de depósito con versión, autores y permisos. No publiques automáticamente.",
+   "buscar": "Fill in metadata",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "3B",
+    "43"
+   ]
+  },
+  "taxa": {
+   "id": "taxa",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "arXiv · Taxonomía oficial",
+   "url": "https://arxiv.org/category_taxonomy",
+   "orientacion": "Selecciona una categoría primaria y áreas vecinas. Usa el índice local para descubrir temas y la lista reciente para actualizar.",
+   "buscar": "Hardware Architecture",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "moda": {
+   "id": "moda",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "arXiv · Moderación",
+   "url": "https://info.arxiv.org/help/moderation/index.html",
+   "orientacion": "Diferencia criterios de admisión y revisión por pares antes de presentar un artículo como evidencia.",
+   "buscar": "peer-review process",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "arga": {
+   "id": "arga",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "arXiv · Identificadores",
+   "url": "https://info.arxiv.org/help/arxiv_identifier.html",
+   "orientacion": "Guarda el identificador base para deduplicar y el sufijo de versión para atribuir una afirmación.",
+   "buscar": "version",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "verst": {
+   "id": "verst",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "arXiv · Version Availability",
+   "url": "https://info.arxiv.org/help/versions.html",
+   "orientacion": "Revisa cambios y disponibilidad antes de comparar citas entre versiones.",
+   "buscar": "versions",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "api": {
+   "id": "api",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "arXiv · API User’s Manual",
+   "url": "https://info.arxiv.org/help/api/user-manual.html",
+   "orientacion": "Consulta reglas de búsqueda por categoría, título o autor. Respeta los límites y condiciones actuales del servicio.",
+   "buscar": "search_query",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "p29": {
+   "id": "p29",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "PMLR · Actas de aprendizaje automático",
+   "url": "https://proceedings.mlr.press/",
+   "orientacion": "Localiza el volumen de una conferencia y comprueba título, autores, año y material suplementario.",
+   "buscar": "Proceedings",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "p31": {
+   "id": "p31",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "Schloss Dagstuhl · DROPS",
+   "url": "https://drops.dagstuhl.de/",
+   "orientacion": "Investiga algoritmos, programación y métodos formales. Abre la ficha del volumen y sus identificadores.",
+   "buscar": "LIPIcs",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "p32": {
+   "id": "p32",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "Proceedings of the VLDB Endowment",
+   "url": "https://www.vldb.org/pvldb/",
+   "orientacion": "Estudia líneas de investigación de bases de datos y sistemas distribuidos. Filtra por volumen y tipo de contribución.",
+   "buscar": "VLDB",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "33",
+    "3O",
+    "41"
+   ]
+  },
+  "p34": {
+   "id": "p34",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "CVF · Actas abiertas de visión",
+   "url": "https://openaccess.thecvf.com/menu",
+   "orientacion": "Contrasta la ficha de arXiv con la edición del evento, año y material adicional.",
+   "buscar": "CVPR",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "p35": {
+   "id": "p35",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "USENIX · Publicaciones",
+   "url": "https://www.usenix.org/publications/proceedings",
+   "orientacion": "Compara OSDI, NSDI y ATC. Verifica cuál es ponencia, artículo o material de taller.",
+   "buscar": "USENIX",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41"
+   ]
+  },
+  "p37": {
+   "id": "p37",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "Theory of Computing · Revista abierta",
+   "url": "https://theoryofcomputing.org/",
+   "orientacion": "Busca demostraciones y artículos expositivos. Comprueba la sección de definiciones y los supuestos.",
+   "buscar": "journal",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "3A",
+    "41"
+   ]
+  },
+  "review": {
+   "id": "review",
+   "area": "Investigación, escritura y trazabilidad",
+   "tipo": "Índice de investigación",
+   "idioma": "EN",
+   "nombre": "OpenReview · Foros y sedes",
+   "url": "https://openreview.net/",
+   "orientacion": "Comprueba decisión explícita y revisiones públicas si existen. Una entrada en el foro no acredita aceptación.",
+   "buscar": "Venues",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "41",
+    "43"
+   ]
+  }
+ },
+ "cs2023": [],
+ "version": "3.0",
+ "puentes": [
+  "correspondencia-uno-a-uno",
+  "lectura-de-tablas",
+  "objeto",
+  "propiedad",
+  "definicion",
+  "logica",
+  "evidencia",
+  "refutabilidad",
+  "texto-plano",
+  "historial-de-cambios",
+  "git",
+  "fuente-primaria",
+  "cita-verificable",
+  "derecho-de-autor",
+  "licencia-de-contenido",
+  "numero",
+  "suma",
+  "producto",
+  "division",
+  "fraccion",
+  "potencia",
+  "raiz",
+  "variable",
+  "funcion",
+  "pregunta-cientifica",
+  "magnitud",
+  "unidad",
+  "medida",
+  "registro-de-observaciones",
+  "conjunto",
+  "poblacion",
+  "datos",
+  "espacio-muestral",
+  "evento",
+  "prob",
+  "variable-aleatoria",
+  "distribucion-discreta",
+  "esperanza",
+  "varianza",
+  "desviacion-estandar",
+  "estimador",
+  "error-estandar",
+  "intervalo-de-confianza",
+  "contraste-de-hipotesis",
+  "practica-de-revision-entre-pares",
+  "revision-de-codigo",
+  "pregunta-investigable",
+  "revision-bibliografica",
+  "hipotesis-falsable",
+  "variable-de-respuesta",
+  "variable-de-confusion",
+  "control-experimental",
+  "tamano-del-efecto",
+  "amenaza-a-la-validez",
+  "reproducibilidad",
+  "plan-de-analisis",
+  "incertidumbre-de-estimacion"
+ ]
+}

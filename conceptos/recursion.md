@@ -12,6 +12,10 @@ problema: ¿Cómo resolver un problema apoyándose en versiones más pequeñas d
 mecanismo: Una definición recursiva tiene casos base y una regla que reduce el problema; la inducción demuestra que termina y es correcta.
 prueba: ¿Qué pasa con una función factorial que no tiene caso base para 0?
 contraste: "Se llama a sí misma sin fin hasta agotar la pila: el caso base es parte de la corrección."
+modulo: 1B
+bases_propuestas:
+  - funcion-de-programa
+  - condicional
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

@@ -4,9 +4,11 @@ titulo: Accesibilidad
 area: interaccion-persona-computador
 temario:
   - cs-hci-accessibility
-requiere: []
+requiere:
+  - investigacion-con-usuarios
 prueba: Explica Accesibilidad con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 2B
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

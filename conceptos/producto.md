@@ -20,6 +20,9 @@ mecanismo: Forma pares eligiendo una fila y una columna. Cada una de m filas apo
 prueba: ¿Cuántos pares puedes formar con tres filas y cero columnas?
 contraste: Ninguno. Falta una segunda coordenada para cada posible par.
 nucleo: false
+modulo: "12"
+bases_propuestas:
+  - suma
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

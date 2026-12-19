@@ -19,6 +19,11 @@ mecanismo: "En un modelo sencillo obtiene una instrucción, la interpreta y modi
 prueba: ¿Una suma del lenguaje equivale siempre a una instrucción?
 contraste: "El compilador puede plegarla, eliminarla o traducirla en varias operaciones."
 nucleo: false
+modulo: "18"
+bases_propuestas:
+  - unidad-aritmetico-logica
+  - memoria
+  - contador-de-programa
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

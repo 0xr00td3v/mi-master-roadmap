@@ -75,7 +75,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-bio-01 --canti
 **Meta** · explica con un ejemplo «Semejanza geométrica» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> {'id': 'escala', 'nombre': 'Escala', 'alias': ['semejanza geométrica', 'escalado'], 'base': ['producto', 'medida'], 'ayuda': ['potencia'], 'debajo': ['producto', 'medida'], 'problema': '¿Qué cambia al multiplicar todas las longitudes por el mismo factor?', 'mecanismo': 'Para un cubo de lado L compara 6L² con L³. Aplica el factor a cada dimensión. El cociente superficie entre volumen cambia en proporción inversa al lado.', 'prueba': 'Si se duplica el lado, ¿qué ocurre con el cociente?', 'contraste': 'La superficie se cuadruplica y el volumen se multiplica por ocho. El cociente se reduce a la mitad.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Escala'}
+> {'id': 'escala', 'nombre': 'Escala', 'alias': ['semejanza geométrica', 'escalado'], 'base': ['producto', 'medida'], 'ayuda': ['potencia'], 'debajo': ['producto', 'medida'], 'problema': '¿Qué cambia al multiplicar todas las longitudes por el mismo factor?', 'mecanismo': 'Para un cubo de lado L compara 6L² con L³. Aplica el factor a cada dimensión. El cociente superficie entre volumen cambia en proporción inversa al lado.', 'prueba': 'Si se duplica el lado, ¿qué ocurre con el cociente?', 'contraste': 'La superficie se cuadruplica y el volumen se multiplica por ocho. El cociente se reduce a la mitad.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Escala', 'pendiente': False}
 >
 > Un cubo de lado dos tiene superficie 24 y volumen 8, así que su cociente es 3 en unidades inversas.
 >

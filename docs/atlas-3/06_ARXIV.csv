@@ -1,0 +1,156 @@
+﻿codigo,grupo,nombre,url,puente,consulta,tema
+cs.AI,Computer Science,Artificial Intelligence,https://arxiv.org/list/cs.AI/recent,2D · T2,"cat:cs.AI AND abs:""symbolic planning""",Planificación simbólica
+cs.AR,Computer Science,Hardware Architecture,https://arxiv.org/list/cs.AR/recent,26 · 34,"cat:cs.AR AND abs:""memory hierarchy""",Cachés y aceleradores
+cs.CC,Computer Science,Computational Complexity,https://arxiv.org/list/cs.CC/recent,25 · 3A,"cat:cs.CC AND abs:""space complexity""",Recursos de cómputo
+cs.CE,Computer Science,"Computational Engineering, Finance, and Science",https://arxiv.org/list/cs.CE/recent,23 · 2S,"cat:cs.CE AND abs:""numerical simulation""",Simulación científica
+cs.CG,Computer Science,Computational Geometry,https://arxiv.org/list/cs.CG/recent,24 · 2E,"cat:cs.CG AND abs:""convex hull""",Geometría computacional
+cs.CL,Computer Science,Computation and Language,https://arxiv.org/list/cs.CL/recent,36,"cat:cs.CL AND abs:""language modeling""",Procesamiento del lenguaje
+cs.CR,Computer Science,Cryptography and Security,https://arxiv.org/list/cs.CR/recent,2C · 2P,"cat:cs.CR AND abs:""secure software development""",Seguridad defensiva y privacidad
+cs.CV,Computer Science,Computer Vision and Pattern Recognition,https://arxiv.org/list/cs.CV/recent,37,"cat:cs.CV AND abs:""camera calibration""",Visión
+cs.CY,Computer Science,Computers and Society,https://arxiv.org/list/cs.CY/recent,2J · T6,"cat:cs.CY AND abs:""digital inclusion""",Computación y sociedad
+cs.DB,Computer Science,Databases,https://arxiv.org/list/cs.DB/recent,29 · 33,"cat:cs.DB AND abs:""query optimization""",Motores de datos
+cs.DC,Computer Science,"Distributed, Parallel, and Cluster Computing",https://arxiv.org/list/cs.DC/recent,2K · 32,"cat:cs.DC AND abs:""replicated state machine""",Computación distribuida
+cs.DL,Computer Science,Digital Libraries,https://arxiv.org/list/cs.DL/recent,3I · 41,"cat:cs.DL AND abs:""citation networks""",Bibliotecas digitales
+cs.DM,Computer Science,Discrete Mathematics,https://arxiv.org/list/cs.DM/recent,14 · 24,"cat:cs.DM AND abs:""graph coloring""",Matemática discreta
+cs.DS,Computer Science,Data Structures and Algorithms,https://arxiv.org/list/cs.DS/recent,1B · 24,"cat:cs.DS AND abs:""dynamic graph algorithms""",Estructuras y algoritmos
+cs.ET,Computer Science,Emerging Technologies,https://arxiv.org/list/cs.ET/recent,2X · 3G,"cat:cs.ET AND abs:""neuromorphic hardware""",Nuevos dispositivos
+cs.FL,Computer Science,Formal Languages and Automata Theory,https://arxiv.org/list/cs.FL/recent,25,"cat:cs.FL AND abs:""finite automata""",Lenguajes formales
+cs.GL,Computer Science,General Literature,https://arxiv.org/list/cs.GL/recent,10 · 1K,"cat:cs.GL AND abs:""history of computing""",Panorama de computación
+cs.GR,Computer Science,Graphics,https://arxiv.org/list/cs.GR/recent,2E · 37,"cat:cs.GR AND abs:""physically based rendering""",Gráficos
+cs.GT,Computer Science,Computer Science and Game Theory,https://arxiv.org/list/cs.GT/recent,2U · 2J,"cat:cs.GT AND abs:""mechanism design""",Juegos e incentivos
+cs.HC,Computer Science,Human-Computer Interaction,https://arxiv.org/list/cs.HC/recent,2B · 3K,"cat:cs.HC AND abs:""accessible interfaces""",Interacción y accesibilidad
+cs.IR,Computer Science,Information Retrieval,https://arxiv.org/list/cs.IR/recent,3I,"cat:cs.IR AND abs:""retrieval evaluation""",Recuperación de información
+cs.IT,Computer Science,Information Theory,https://arxiv.org/list/cs.IT/recent,2T · 3F,"cat:cs.IT AND abs:""channel capacity""",Información y comunicación
+cs.LG,Computer Science,Machine Learning,https://arxiv.org/list/cs.LG/recent,2D · 35,"cat:cs.LG AND abs:""generalization error""",Aprendizaje automático
+cs.LO,Computer Science,Logic in Computer Science,https://arxiv.org/list/cs.LO/recent,14 · 25 · 38,"cat:cs.LO AND abs:""formal semantics""",Lógica computacional
+cs.MA,Computer Science,Multiagent Systems,https://arxiv.org/list/cs.MA/recent,T2 · 3N,"cat:cs.MA AND abs:""multi agent planning""",Coordinación multiagente
+cs.MM,Computer Science,Multimedia,https://arxiv.org/list/cs.MM/recent,2Y · 37,"cat:cs.MM AND abs:""multimodal retrieval""",Multimedia
+cs.MS,Computer Science,Mathematical Software,https://arxiv.org/list/cs.MS/recent,23 · 3M,"cat:cs.MS AND abs:""scientific computing libraries""",Software matemático
+cs.NA,Computer Science,Numerical Analysis,https://arxiv.org/list/cs.NA/recent,23 · 3M,"cat:cs.NA AND abs:""numerical stability""",Análisis numérico
+cs.NE,Computer Science,Neural and Evolutionary Computing,https://arxiv.org/list/cs.NE/recent,2D · 35,"cat:cs.NE AND abs:""evolutionary computation""",Neurocomputación
+cs.NI,Computer Science,Networking and Internet Architecture,https://arxiv.org/list/cs.NI/recent,1D · T5,"cat:cs.NI AND abs:""congestion control""",Arquitectura de redes
+cs.OH,Computer Science,Other Computer Science,https://arxiv.org/list/cs.OH/recent,1K · 41,"cat:cs.OH AND abs:""interdisciplinary computing""",Líneas transversales
+cs.OS,Computer Science,Operating Systems,https://arxiv.org/list/cs.OS/recent,1C · 27,"cat:cs.OS AND abs:""virtual memory""",Sistemas operativos
+cs.PF,Computer Science,Performance,https://arxiv.org/list/cs.PF/recent,34 · 2O,"cat:cs.PF AND abs:""tail latency""",Rendimiento
+cs.PL,Computer Science,Programming Languages,https://arxiv.org/list/cs.PL/recent,28 · 38,"cat:cs.PL AND abs:""type inference""",Lenguajes
+cs.RO,Computer Science,Robotics,https://arxiv.org/list/cs.RO/recent,3E,"cat:cs.RO AND abs:""motion planning""",Robótica
+cs.SC,Computer Science,Symbolic Computation,https://arxiv.org/list/cs.SC/recent,14 · 2R,"cat:cs.SC AND abs:""symbolic integration""",Cálculo simbólico
+cs.SD,Computer Science,Sound,https://arxiv.org/list/cs.SD/recent,2Y,"cat:cs.SD AND abs:""speech enhancement""",Audio y voz
+cs.SE,Computer Science,Software Engineering,https://arxiv.org/list/cs.SE/recent,2A · 2N,"cat:cs.SE AND abs:""software testing""",Ingeniería del software
+cs.SI,Computer Science,Social and Information Networks,https://arxiv.org/list/cs.SI/recent,24 · 2I,"cat:cs.SI AND abs:""community detection""",Redes sociales
+cs.SY,Computer Science,Systems and Control,https://arxiv.org/list/cs.SY/recent,2S · 3C,"cat:cs.SY AND abs:""model predictive control""",Control y optimización
+econ.EM,Economics,Econometrics,https://arxiv.org/list/econ.EM/recent,22 · 39,"cat:econ.EM AND abs:""causal inference""",Econometría
+econ.GN,Economics,General Economics,https://arxiv.org/list/econ.GN/recent,2J · 2U,"cat:econ.GN AND abs:""incentive design""",Economía y decisión
+econ.TH,Economics,Theoretical Economics,https://arxiv.org/list/econ.TH/recent,2J · 2U,"cat:econ.TH AND abs:""incentive design""",Economía y decisión
+eess.AS,Electrical Engineering and Systems Science,Audio and Speech Processing,https://arxiv.org/list/eess.AS/recent,2Y,"cat:eess.AS AND abs:""speech enhancement""",Audio y voz
+eess.IV,Electrical Engineering and Systems Science,Image and Video Processing,https://arxiv.org/list/eess.IV/recent,2Y · 37,"cat:eess.IV AND abs:""image reconstruction""",Señales visuales
+eess.SP,Electrical Engineering and Systems Science,Signal Processing,https://arxiv.org/list/eess.SP/recent,2Y,"cat:eess.SP AND abs:""adaptive filtering""",Procesamiento de señales
+eess.SY,Electrical Engineering and Systems Science,Systems and Control,https://arxiv.org/list/eess.SY/recent,2S · 3C,"cat:eess.SY AND abs:""model predictive control""",Control y optimización
+math.AC,Mathematics,Commutative Algebra,https://arxiv.org/list/math.AC/recent,,,Exploración externa
+math.AG,Mathematics,Algebraic Geometry,https://arxiv.org/list/math.AG/recent,,,Exploración externa
+math.AP,Mathematics,Analysis of PDEs,https://arxiv.org/list/math.AP/recent,,,Exploración externa
+math.AT,Mathematics,Algebraic Topology,https://arxiv.org/list/math.AT/recent,,,Exploración externa
+math.CA,Mathematics,Classical Analysis and ODEs,https://arxiv.org/list/math.CA/recent,2R · 2S,"cat:math.CA AND abs:""functional analysis""","Análisis real, complejo y funcional"
+math.CO,Mathematics,Combinatorics,https://arxiv.org/list/math.CO/recent,14 · 24,"cat:math.CO AND abs:""graph enumeration""",Combinatoria
+math.CT,Mathematics,Category Theory,https://arxiv.org/list/math.CT/recent,,,Exploración externa
+math.CV,Mathematics,Complex Variables,https://arxiv.org/list/math.CV/recent,2R · 2S,"cat:math.CV AND abs:""functional analysis""","Análisis real, complejo y funcional"
+math.DG,Mathematics,Differential Geometry,https://arxiv.org/list/math.DG/recent,2E · 2R,"cat:math.DG AND abs:""manifold geometry""",Geometría avanzada
+math.DS,Mathematics,Dynamical Systems,https://arxiv.org/list/math.DS/recent,2S · 3C,"cat:math.DS AND abs:""dynamical systems""",Dinámica no lineal
+math.FA,Mathematics,Functional Analysis,https://arxiv.org/list/math.FA/recent,2R · 2S,"cat:math.FA AND abs:""functional analysis""","Análisis real, complejo y funcional"
+math.GM,Mathematics,General Mathematics,https://arxiv.org/list/math.GM/recent,,,Exploración externa
+math.GN,Mathematics,General Topology,https://arxiv.org/list/math.GN/recent,,,Exploración externa
+math.GR,Mathematics,Group Theory,https://arxiv.org/list/math.GR/recent,,,Exploración externa
+math.GT,Mathematics,Geometric Topology,https://arxiv.org/list/math.GT/recent,,,Exploración externa
+math.HO,Mathematics,History and Overview,https://arxiv.org/list/math.HO/recent,1K · 31,"cat:math.HO AND abs:""education research""",Historia y aprendizaje de ciencias
+math.IT,Mathematics,Information Theory,https://arxiv.org/list/math.IT/recent,2T · 3F,"cat:math.IT AND abs:""channel capacity""",Información y comunicación
+math.KT,Mathematics,K-Theory and Homology,https://arxiv.org/list/math.KT/recent,,,Exploración externa
+math.LO,Mathematics,Logic,https://arxiv.org/list/math.LO/recent,14 · 25 · 38,"cat:math.LO AND abs:""formal semantics""",Lógica computacional
+math.MG,Mathematics,Metric Geometry,https://arxiv.org/list/math.MG/recent,2E · 2R,"cat:math.MG AND abs:""manifold geometry""",Geometría avanzada
+math.MP,Mathematics,Mathematical Physics,https://arxiv.org/list/math.MP/recent,,,Exploración externa
+math.NA,Mathematics,Numerical Analysis,https://arxiv.org/list/math.NA/recent,23 · 3M,"cat:math.NA AND abs:""numerical stability""",Análisis numérico
+math.NT,Mathematics,Number Theory,https://arxiv.org/list/math.NT/recent,,,Exploración externa
+math.OA,Mathematics,Operator Algebras,https://arxiv.org/list/math.OA/recent,,,Exploración externa
+math.OC,Mathematics,Optimization and Control,https://arxiv.org/list/math.OC/recent,2S · 3C,"cat:math.OC AND abs:""model predictive control""",Control y optimización
+math.PR,Mathematics,Probability,https://arxiv.org/list/math.PR/recent,16 · 3N,"cat:math.PR AND abs:""stochastic processes""",Probabilidad
+math.QA,Mathematics,Quantum Algebra,https://arxiv.org/list/math.QA/recent,,,Exploración externa
+math.RA,Mathematics,Rings and Algebras,https://arxiv.org/list/math.RA/recent,,,Exploración externa
+math.RT,Mathematics,Representation Theory,https://arxiv.org/list/math.RT/recent,,,Exploración externa
+math.SG,Mathematics,Symplectic Geometry,https://arxiv.org/list/math.SG/recent,,,Exploración externa
+math.SP,Mathematics,Spectral Theory,https://arxiv.org/list/math.SP/recent,,,Exploración externa
+math.ST,Mathematics,Statistics Theory,https://arxiv.org/list/math.ST/recent,22 · 31,"cat:math.ST AND abs:""asymptotic inference""",Estadística matemática
+astro-ph.CO,Physics,Cosmology and Nongalactic Astrophysics,https://arxiv.org/list/astro-ph.CO/recent,,,Exploración externa
+astro-ph.EP,Physics,Earth and Planetary Astrophysics,https://arxiv.org/list/astro-ph.EP/recent,,,Exploración externa
+astro-ph.GA,Physics,Astrophysics of Galaxies,https://arxiv.org/list/astro-ph.GA/recent,,,Exploración externa
+astro-ph.HE,Physics,High Energy Astrophysical Phenomena,https://arxiv.org/list/astro-ph.HE/recent,2Y · 22,"cat:astro-ph.HE AND abs:""gravitational waves""",Señales gravitacionales y astrofísica
+astro-ph.IM,Physics,Instrumentation and Methods for Astrophysics,https://arxiv.org/list/astro-ph.IM/recent,,,Exploración externa
+astro-ph.SR,Physics,Solar and Stellar Astrophysics,https://arxiv.org/list/astro-ph.SR/recent,,,Exploración externa
+cond-mat.dis-nn,Physics,Disordered Systems and Neural Networks,https://arxiv.org/list/cond-mat.dis-nn/recent,,,Exploración externa
+cond-mat.mes-hall,Physics,Mesoscale and Nanoscale Physics,https://arxiv.org/list/cond-mat.mes-hall/recent,2V · 2X,"cat:cond-mat.mes-hall AND abs:""electronic transport""",Materiales y dispositivos
+cond-mat.mtrl-sci,Physics,Materials Science,https://arxiv.org/list/cond-mat.mtrl-sci/recent,2V · 2X,"cat:cond-mat.mtrl-sci AND abs:""electronic transport""",Materiales y dispositivos
+cond-mat.other,Physics,Other Condensed Matter,https://arxiv.org/list/cond-mat.other/recent,,,Exploración externa
+cond-mat.quant-gas,Physics,Quantum Gases,https://arxiv.org/list/cond-mat.quant-gas/recent,,,Exploración externa
+cond-mat.soft,Physics,Soft Condensed Matter,https://arxiv.org/list/cond-mat.soft/recent,,,Exploración externa
+cond-mat.stat-mech,Physics,Statistical Mechanics,https://arxiv.org/list/cond-mat.stat-mech/recent,,,Exploración externa
+cond-mat.str-el,Physics,Strongly Correlated Electrons,https://arxiv.org/list/cond-mat.str-el/recent,,,Exploración externa
+cond-mat.supr-con,Physics,Superconductivity,https://arxiv.org/list/cond-mat.supr-con/recent,,,Exploración externa
+gr-qc,Physics,General Relativity and Quantum Cosmology,https://arxiv.org/list/gr-qc/recent,2Y · 22,"cat:gr-qc AND abs:""gravitational waves""",Señales gravitacionales y astrofísica
+hep-ex,Physics,High Energy Physics - Experiment,https://arxiv.org/list/hep-ex/recent,,,Exploración externa
+hep-lat,Physics,High Energy Physics - Lattice,https://arxiv.org/list/hep-lat/recent,,,Exploración externa
+hep-ph,Physics,High Energy Physics - Phenomenology,https://arxiv.org/list/hep-ph/recent,,,Exploración externa
+hep-th,Physics,High Energy Physics - Theory,https://arxiv.org/list/hep-th/recent,,,Exploración externa
+math-ph,Physics,Mathematical Physics,https://arxiv.org/list/math-ph/recent,,,Exploración externa
+nlin.AO,Physics,Adaptation and Self-Organizing Systems,https://arxiv.org/list/nlin.AO/recent,2S · 3C,"cat:nlin.AO AND abs:""dynamical systems""",Dinámica no lineal
+nlin.CD,Physics,Chaotic Dynamics,https://arxiv.org/list/nlin.CD/recent,2S · 3C,"cat:nlin.CD AND abs:""dynamical systems""",Dinámica no lineal
+nlin.CG,Physics,Cellular Automata and Lattice Gases,https://arxiv.org/list/nlin.CG/recent,,,Exploración externa
+nlin.PS,Physics,Pattern Formation and Solitons,https://arxiv.org/list/nlin.PS/recent,,,Exploración externa
+nlin.SI,Physics,Exactly Solvable and Integrable Systems,https://arxiv.org/list/nlin.SI/recent,,,Exploración externa
+nucl-ex,Physics,Nuclear Experiment,https://arxiv.org/list/nucl-ex/recent,,,Exploración externa
+nucl-th,Physics,Nuclear Theory,https://arxiv.org/list/nucl-th/recent,,,Exploración externa
+physics.acc-ph,Physics,Accelerator Physics,https://arxiv.org/list/physics.acc-ph/recent,,,Exploración externa
+physics.ao-ph,Physics,Atmospheric and Oceanic Physics,https://arxiv.org/list/physics.ao-ph/recent,,,Exploración externa
+physics.app-ph,Physics,Applied Physics,https://arxiv.org/list/physics.app-ph/recent,2W · 2Y,"cat:physics.app-ph AND abs:""optical sensors""",Ondas y sensores
+physics.atm-clus,Physics,Atomic and Molecular Clusters,https://arxiv.org/list/physics.atm-clus/recent,,,Exploración externa
+physics.atom-ph,Physics,Atomic Physics,https://arxiv.org/list/physics.atom-ph/recent,,,Exploración externa
+physics.bio-ph,Physics,Biological Physics,https://arxiv.org/list/physics.bio-ph/recent,,,Exploración externa
+physics.chem-ph,Physics,Chemical Physics,https://arxiv.org/list/physics.chem-ph/recent,,,Exploración externa
+physics.class-ph,Physics,Classical Physics,https://arxiv.org/list/physics.class-ph/recent,,,Exploración externa
+physics.comp-ph,Physics,Computational Physics,https://arxiv.org/list/physics.comp-ph/recent,2S · 23,"cat:physics.comp-ph AND abs:""numerical simulation""",Física computacional
+physics.data-an,Physics,"Data Analysis, Statistics and Probability",https://arxiv.org/list/physics.data-an/recent,1E · 2Y,"cat:physics.data-an AND abs:""measurement uncertainty""",Instrumentación
+physics.ed-ph,Physics,Physics Education,https://arxiv.org/list/physics.ed-ph/recent,1K · 31,"cat:physics.ed-ph AND abs:""education research""",Historia y aprendizaje de ciencias
+physics.flu-dyn,Physics,Fluid Dynamics,https://arxiv.org/list/physics.flu-dyn/recent,2S · 23,"cat:physics.flu-dyn AND abs:""numerical simulation""",Física computacional
+physics.gen-ph,Physics,General Physics,https://arxiv.org/list/physics.gen-ph/recent,,,Exploración externa
+physics.geo-ph,Physics,Geophysics,https://arxiv.org/list/physics.geo-ph/recent,,,Exploración externa
+physics.hist-ph,Physics,History and Philosophy of Physics,https://arxiv.org/list/physics.hist-ph/recent,,,Exploración externa
+physics.ins-det,Physics,Instrumentation and Detectors,https://arxiv.org/list/physics.ins-det/recent,1E · 2Y,"cat:physics.ins-det AND abs:""measurement uncertainty""",Instrumentación
+physics.med-ph,Physics,Medical Physics,https://arxiv.org/list/physics.med-ph/recent,,,Exploración externa
+physics.optics,Physics,Optics,https://arxiv.org/list/physics.optics/recent,2W · 2Y,"cat:physics.optics AND abs:""optical sensors""",Ondas y sensores
+physics.plasm-ph,Physics,Plasma Physics,https://arxiv.org/list/physics.plasm-ph/recent,,,Exploración externa
+physics.pop-ph,Physics,Popular Physics,https://arxiv.org/list/physics.pop-ph/recent,,,Exploración externa
+physics.soc-ph,Physics,Physics and Society,https://arxiv.org/list/physics.soc-ph/recent,,,Exploración externa
+physics.space-ph,Physics,Space Physics,https://arxiv.org/list/physics.space-ph/recent,,,Exploración externa
+quant-ph,Physics,Quantum Physics,https://arxiv.org/list/quant-ph/recent,3H,"cat:quant-ph AND abs:""quantum measurement""",Información cuántica
+q-bio.BM,Quantitative Biology,Biomolecules,https://arxiv.org/list/q-bio.BM/recent,,,Exploración externa
+q-bio.CB,Quantitative Biology,Cell Behavior,https://arxiv.org/list/q-bio.CB/recent,,,Exploración externa
+q-bio.GN,Quantitative Biology,Genomics,https://arxiv.org/list/q-bio.GN/recent,,,Exploración externa
+q-bio.MN,Quantitative Biology,Molecular Networks,https://arxiv.org/list/q-bio.MN/recent,,,Exploración externa
+q-bio.NC,Quantitative Biology,Neurons and Cognition,https://arxiv.org/list/q-bio.NC/recent,,,Exploración externa
+q-bio.OT,Quantitative Biology,Other Quantitative Biology,https://arxiv.org/list/q-bio.OT/recent,,,Exploración externa
+q-bio.PE,Quantitative Biology,Populations and Evolution,https://arxiv.org/list/q-bio.PE/recent,,,Exploración externa
+q-bio.QM,Quantitative Biology,Quantitative Methods,https://arxiv.org/list/q-bio.QM/recent,,,Exploración externa
+q-bio.SC,Quantitative Biology,Subcellular Processes,https://arxiv.org/list/q-bio.SC/recent,,,Exploración externa
+q-bio.TO,Quantitative Biology,Tissues and Organs,https://arxiv.org/list/q-bio.TO/recent,,,Exploración externa
+q-fin.CP,Quantitative Finance,Computational Finance,https://arxiv.org/list/q-fin.CP/recent,22 · 3N · 23,"cat:q-fin.CP AND abs:""time series""",Modelos de riesgo y series temporales
+q-fin.EC,Quantitative Finance,Economics,https://arxiv.org/list/q-fin.EC/recent,,,Exploración externa
+q-fin.GN,Quantitative Finance,General Finance,https://arxiv.org/list/q-fin.GN/recent,,,Exploración externa
+q-fin.MF,Quantitative Finance,Mathematical Finance,https://arxiv.org/list/q-fin.MF/recent,22 · 3N · 23,"cat:q-fin.MF AND abs:""time series""",Modelos de riesgo y series temporales
+q-fin.PM,Quantitative Finance,Portfolio Management,https://arxiv.org/list/q-fin.PM/recent,,,Exploración externa
+q-fin.PR,Quantitative Finance,Pricing of Securities,https://arxiv.org/list/q-fin.PR/recent,,,Exploración externa
+q-fin.RM,Quantitative Finance,Risk Management,https://arxiv.org/list/q-fin.RM/recent,,,Exploración externa
+q-fin.ST,Quantitative Finance,Statistical Finance,https://arxiv.org/list/q-fin.ST/recent,22 · 3N · 23,"cat:q-fin.ST AND abs:""time series""",Modelos de riesgo y series temporales
+q-fin.TR,Quantitative Finance,Trading and Market Microstructure,https://arxiv.org/list/q-fin.TR/recent,,,Exploración externa
+stat.AP,Statistics,Applications,https://arxiv.org/list/stat.AP/recent,22 · 31,"cat:stat.AP AND abs:""experimental design""",Métodos y aplicaciones
+stat.CO,Statistics,Computation,https://arxiv.org/list/stat.CO/recent,22 · 23,"cat:stat.CO AND abs:""monte carlo methods""",Computación estadística
+stat.ME,Statistics,Methodology,https://arxiv.org/list/stat.ME/recent,22 · 31,"cat:stat.ME AND abs:""experimental design""",Métodos y aplicaciones
+stat.ML,Statistics,Machine Learning,https://arxiv.org/list/stat.ML/recent,2D · 35,"cat:stat.ML AND abs:""generalization error""",Aprendizaje automático
+stat.OT,Statistics,Other Statistics,https://arxiv.org/list/stat.OT/recent,22 · 31,"cat:stat.OT AND abs:""experimental design""",Métodos y aplicaciones
+stat.TH,Statistics,Statistics Theory,https://arxiv.org/list/stat.TH/recent,22 · 31,"cat:stat.TH AND abs:""asymptotic inference""",Estadística matemática

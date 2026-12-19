@@ -76,7 +76,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-his-01 --canti
 **Meta** · explica con un ejemplo «Computability and the universal machine» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Fuente primaria
-> {'id': 'algoritmo', 'nombre': 'Algoritmo', 'alias': ['algoritmos', 'procedimiento'], 'base': ['estado', 'logica'], 'ayuda': ['prueba'], 'debajo': ['estado', 'logica'], 'problema': '¿Cómo ejecutar una regla sin decisiones implícitas?', 'mecanismo': 'Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.', 'prueba': '¿Por qué restar dos hasta llegar exactamente a cero puede fallar?', 'contraste': 'Desde un entero positivo impar nunca se alcanza cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo'}
+> {'id': 'algoritmo', 'nombre': 'Algoritmo', 'alias': ['algoritmos', 'procedimiento'], 'base': ['estado', 'logica'], 'ayuda': ['prueba'], 'debajo': ['estado', 'logica'], 'problema': '¿Cómo ejecutar una regla sin decisiones implícitas?', 'mecanismo': 'Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.', 'prueba': '¿Por qué restar dos hasta llegar exactamente a cero puede fallar?', 'contraste': 'Desde un entero positivo impar nunca se alcanza cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo', 'pendiente': False}
 >
 > El artículo de UNIX de 1974 describe decisiones de su época. No documenta por sí solo el Linux actual.
 >

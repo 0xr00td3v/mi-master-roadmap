@@ -6,9 +6,12 @@ aliases:
 area: sistemas-operativos
 temario:
   - cs-os-process
-requiere: []
+requiere:
+  - proceso
+  - sys
 prueba: Explica exec con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 1C
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

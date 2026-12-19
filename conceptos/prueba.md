@@ -21,6 +21,9 @@ mecanismo: "Separa definiciones, axiomas y pasos permitidos. Una deducción pres
 prueba: ¿Bastan cien ejemplos para todo natural?
 contraste: Faltan los demás casos o un argumento que los cubra.
 nucleo: false
+modulo: "11"
+bases_propuestas:
+  - imp
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

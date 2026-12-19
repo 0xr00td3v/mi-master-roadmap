@@ -18,6 +18,9 @@ mecanismo: "Declara la resolución del instrumento, la variación entre réplica
 prueba: ¿Diez lecturas idénticas garantizan que una balanza está bien calibrada?
 contraste: Un desplazamiento constante puede afectar a todas. Hace falta una referencia independiente.
 nucleo: false
+modulo: 1E
+bases_propuestas:
+  - resolucion-instrumental
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

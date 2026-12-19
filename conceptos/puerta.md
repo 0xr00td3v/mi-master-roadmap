@@ -19,6 +19,10 @@ mecanismo: Asigna intervalos de tensión a estados y diseña redes de transistor
 prueba: ¿Qué entrada distingue OR de XOR con dos bits?
 contraste: "Cuando ambos son uno, OR da uno y XOR cero."
 nucleo: false
+modulo: "18"
+bases_propuestas:
+  - algebra-de-boole
+  - bit
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

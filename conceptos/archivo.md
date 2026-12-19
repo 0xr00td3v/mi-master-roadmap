@@ -19,6 +19,9 @@ mecanismo: Un sistema de archivos asocia nombres con objetos y organiza bloques.
 prueba: ¿Cada lectura del programa es una lectura del disco?
 contraste: La caché del sistema puede contener ya los bytes pedidos.
 nucleo: false
+modulo: 1C
+bases_propuestas:
+  - so
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

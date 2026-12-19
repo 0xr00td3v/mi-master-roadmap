@@ -17,6 +17,9 @@ mecanismo: El denominador positivo fija partes iguales de la unidad y el numerad
 prueba: ¿Es un medio siempre mayor que un tercio en cantidad física?
 contraste: Solo si comparas partes de la misma unidad o conoces sus tamaños.
 nucleo: false
+modulo: "12"
+bases_propuestas:
+  - division
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

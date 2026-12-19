@@ -6,9 +6,11 @@ aliases:
 area: diseno-digital
 temario:
   - cs-ar-logic
-requiere: []
+requiere:
+  - sistema-binario
 prueba: Explica Acarreo con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "18"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

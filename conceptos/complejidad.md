@@ -13,6 +13,10 @@ problema: ¿Cómo comparar algoritmos sin depender de la máquina?
 mecanismo: Se cuenta cuántas operaciones crecen con el tamaño de la entrada y se ignoran constantes y términos menores.
 prueba: Un algoritmo hace 3n² + 100n pasos. ¿Cuál es su orden y por qué domina?
 contraste: "O(n²): para n grande, n² crece más rápido que n y las constantes no cambian el orden."
+modulo: 1B
+bases_propuestas:
+  - coste-temporal
+  - funcion
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

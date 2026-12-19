@@ -64,7 +64,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-ele-05 --canti
 **Meta** · explica con un ejemplo «Diodes» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Ley de Ohm
-> {'id': 'transistor', 'nombre': 'Transistor', 'alias': ['MOSFET', 'semiconductor'], 'base': ['circuito'], 'ayuda': ['modelo'], 'debajo': ['carga'], 'problema': '¿Cómo controlar una corriente con otra señal?', 'mecanismo': 'En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.', 'prueba': '¿Por qué un interruptor ideal oculta consumo real?', 'contraste': 'Ignora fugas, capacitancias y transiciones finitas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transistor'}
+> {'id': 'transistor', 'nombre': 'Transistor', 'alias': ['MOSFET', 'semiconductor'], 'base': ['circuito'], 'ayuda': ['modelo'], 'debajo': ['carga'], 'problema': '¿Cómo controlar una corriente con otra señal?', 'mecanismo': 'En un MOSFET la tensión de puerta modifica mediante un campo eléctrico la conducción del canal.', 'prueba': '¿Por qué un interruptor ideal oculta consumo real?', 'contraste': 'Ignora fugas, capacitancias y transiciones finitas.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Transistor', 'pendiente': False}
 >
 > En simulación, 3 V sobre 1 kΩ producen 3 mA y disipan 9 mW.
 >

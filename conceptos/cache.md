@@ -17,6 +17,10 @@ mecanismo: Retén copias por bloques y comprueba si el solicitado está presente
 prueba: ¿Repetir una lectura garantiza un acierto?
 contraste: El bloque puede haber sido expulsado o invalidado.
 nucleo: false
+modulo: "26"
+bases_propuestas:
+  - localidad
+  - memoria-principal
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

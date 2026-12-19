@@ -15,6 +15,7 @@ mecanismo: P implica Q descarta el caso P verdadera y Q falsa.
 prueba: ¿Q verdadera obliga a P?
 contraste: No. Un número puede ser par sin ser múltiplo de cuatro.
 nucleo: false
+modulo: "11"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

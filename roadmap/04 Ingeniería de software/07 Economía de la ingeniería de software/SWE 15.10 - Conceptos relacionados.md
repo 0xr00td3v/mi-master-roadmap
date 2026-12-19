@@ -70,7 +70,7 @@ Practica en la terminal con `python3 estudio.py examen --tema swe-15-10 --cantid
 **Meta** · explica con un ejemplo «Accounting» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Coste de oportunidad
-> {'id': 'prob', 'nombre': 'Probabilidad', 'alias': ['probabilidades', 'azar'], 'base': ['conjunto', 'fraccion'], 'ayuda': ['modelo'], 'debajo': ['fraccion', 'conjunto'], 'problema': '¿Cómo asignar peso a eventos inciertos?', 'mecanismo': 'En un espacio finito distribuye masa no negativa de suma uno y suma los pesos de los resultados del evento.', 'prueba': '¿Cuándo vale contar favorables entre posibles?', 'contraste': 'Cuando todos los resultados elementales son equiprobables.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad'}
+> {'id': 'prob', 'nombre': 'Probabilidad', 'alias': ['probabilidades', 'azar'], 'base': ['conjunto', 'fraccion'], 'ayuda': ['modelo'], 'debajo': ['fraccion', 'conjunto'], 'problema': '¿Cómo asignar peso a eventos inciertos?', 'mecanismo': 'En un espacio finito distribuye masa no negativa de suma uno y suma los pesos de los resultados del evento.', 'prueba': '¿Cuándo vale contar favorables entre posibles?', 'contraste': 'Cuando todos los resultados elementales son equiprobables.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Probabilidad', 'pendiente': False}
 >
 > Automatizar cuesta 4 h y ahorra 15 min por uso. Sin mantenimiento se igualan costes a los 16 usos.
 >

@@ -13,6 +13,7 @@ mecanismo: Fija qué propiedades importan para la pregunta y qué cambios conser
 prueba: ¿Dos copias de una foto son una o dos?
 contraste: Pueden ser dos archivos con el mismo contenido. Explicita el criterio.
 nucleo: true
+modulo: "11"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

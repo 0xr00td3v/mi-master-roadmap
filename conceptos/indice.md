@@ -19,6 +19,10 @@ mecanismo: Una estructura auxiliar traduce claves en accesos a filas o datos. Se
 prueba: ¿Un índice siempre reduce el coste?
 contraste: Leer casi todas las filas puede hacer preferible recorrer la tabla.
 nucleo: false
+modulo: "29"
+bases_propuestas:
+  - modelo-relacional
+  - arbol
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

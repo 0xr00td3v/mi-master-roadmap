@@ -10,6 +10,9 @@ mecanismo: "Describe la posición en un marco de referencia como función del ti
 prueba: ¿Es la velocidad media de ese tramo la velocidad inicial?
 contraste: "La media es 4 m/s, la velocidad en t=1 es 2 m/s."
 nucleo: true
+modulo: "17"
+bases_propuestas:
+  - medida
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

@@ -19,6 +19,10 @@ mecanismo: "En paginación, traduce página virtual a marco físico, conserva el
 prueba: "Con páginas de 16 bytes, ¿qué representa 35?"
 contraste: Página 2 y desplazamiento 3. Aún falta la traducción para saber la dirección física.
 nucleo: false
+modulo: 1C
+bases_propuestas:
+  - direccion
+  - proceso
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

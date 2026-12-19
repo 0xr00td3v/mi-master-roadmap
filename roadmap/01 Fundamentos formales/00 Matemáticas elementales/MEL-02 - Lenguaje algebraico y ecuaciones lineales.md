@@ -97,7 +97,7 @@ Practica en la terminal con `python3 estudio.py examen --tema own-mel-02 --canti
 **Meta** · explica con un ejemplo «Use the Language of Algebra (Prealgebra §2.1)» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Proporciones
-> {'id': 'algebra', 'nombre': 'Ecuación', 'alias': ['álgebra', 'ecuaciones'], 'base': ['suma'], 'ayuda': ['prueba'], 'debajo': ['suma'], 'problema': '¿Qué valor hace verdadera una igualdad?', 'mecanismo': 'Busca el conjunto de soluciones. Aplicar una transformación reversible a ambos lados lo conserva.', 'prueba': '¿Por qué al elevar al cuadrado aparecen soluciones extra?', 'contraste': '1 y −1 tienen el mismo cuadrado. La operación pierde el signo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Ecuaci%C3%B3n'}
+> {'id': 'algebra', 'nombre': 'Ecuación', 'alias': ['álgebra', 'ecuaciones'], 'base': ['suma'], 'ayuda': ['prueba'], 'debajo': ['suma'], 'problema': '¿Qué valor hace verdadera una igualdad?', 'mecanismo': 'Busca el conjunto de soluciones. Aplicar una transformación reversible a ambos lados lo conserva.', 'prueba': '¿Por qué al elevar al cuadrado aparecen soluciones extra?', 'contraste': '1 y −1 tienen el mismo cuadrado. La operación pierde el signo.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Ecuaci%C3%B3n', 'pendiente': False}
 >
 > 100 aumenta 20 % y luego baja 20 %. Quedan 96 porque la segunda base es 120.
 >

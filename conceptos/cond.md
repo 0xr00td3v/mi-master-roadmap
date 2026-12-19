@@ -16,6 +16,7 @@ mecanismo: "Si B tiene probabilidad positiva, divide el peso de la intersección
 prueba: "En un dado justo, sabiendo que salió par, ¿qué probabilidad tiene el seis?"
 contraste: "Un tercio. Los resultados restantes son 2, 4 y 6."
 nucleo: false
+modulo: "16"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

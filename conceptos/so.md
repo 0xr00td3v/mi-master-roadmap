@@ -20,6 +20,9 @@ mecanismo: El núcleo arbitra operaciones protegidas y aplica políticas de plan
 prueba: ¿Cien procesos requieren cien núcleos físicos?
 contraste: Pueden alternarse en el tiempo sobre menos núcleos.
 nucleo: false
+modulo: 1C
+bases_propuestas:
+  - cpu
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

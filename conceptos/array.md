@@ -17,6 +17,10 @@ mecanismo: Un array en C tiene elementos consecutivos de un tipo. El desplazamie
 prueba: ¿A cuántos bytes del inicio queda el tercer entero si ocupa cuatro bytes?
 contraste: Ocho. Los índices comienzan en cero.
 nucleo: false
+modulo: 1A
+bases_propuestas:
+  - c
+  - tipo
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

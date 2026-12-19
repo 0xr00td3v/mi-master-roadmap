@@ -7,9 +7,12 @@ aliases:
 area: analisis-numerico
 temario:
   - own-num-02
-requiere: []
+requiere:
+  - interpolacion
+  - ecuacion-diferencial-ordinaria
 prueba: Explica Método de Euler con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "23"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

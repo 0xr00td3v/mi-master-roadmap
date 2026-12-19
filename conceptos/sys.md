@@ -18,6 +18,7 @@ mecanismo: En Linux una interfaz definida permite pasar de código de usuario al
 prueba: ¿Toda función de biblioteca entra en el núcleo?
 contraste: Una suma local o un cálculo de longitud pueden completarse en modo usuario.
 nucleo: false
+modulo: 1C
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

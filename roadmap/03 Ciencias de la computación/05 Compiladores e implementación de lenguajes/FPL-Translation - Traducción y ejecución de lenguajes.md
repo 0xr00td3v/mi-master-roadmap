@@ -93,7 +93,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-fpl-translation
 **Meta** · explica con un ejemplo «Execution models for JIT (Just-In-Time), compiler, interpreter» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Árbol sintáctico
-> {'id': 'compilador', 'nombre': 'Compilador', 'alias': ['compiladores', 'compilación'], 'base': ['algoritmo'], 'ayuda': ['arbol'], 'debajo': ['cpu', 'arbol'], 'problema': '¿Cómo pasar de expresiones a operaciones ejecutables?', 'mecanismo': 'Un compilador analiza la estructura, comprueba reglas y genera otra representación. Un destino posible es código de máquina.', 'prueba': '¿Qué debe agruparse antes en 2+3×4?', 'contraste': 'El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Compilador'}
+> {'id': 'compilador', 'nombre': 'Compilador', 'alias': ['compiladores', 'compilación'], 'base': ['algoritmo'], 'ayuda': ['arbol'], 'debajo': ['cpu', 'arbol'], 'problema': '¿Cómo pasar de expresiones a operaciones ejecutables?', 'mecanismo': 'Un compilador analiza la estructura, comprueba reglas y genera otra representación. Un destino posible es código de máquina.', 'prueba': '¿Qué debe agruparse antes en 2+3×4?', 'contraste': 'El producto. Un árbol que agrupe primero la suma produciría 20 en lugar de 14.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Compilador', 'pendiente': False}
 >
 > 2+3×4 produce 14 si la raíz es suma. El árbol con producto en la raíz puede producir 20.
 >

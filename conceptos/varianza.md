@@ -20,6 +20,10 @@ mecanismo: Para una población finita equiponderada calcula la media de los cuad
 prueba: "Compara los pares (0, 4) y (2, 2) como dos poblaciones de dos valores."
 contraste: "Ambas medias valen 2. Las varianzas poblacionales son 4 y 0, respectivamente."
 nucleo: false
+modulo: "16"
+bases_propuestas:
+  - esperanza
+  - potencia
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

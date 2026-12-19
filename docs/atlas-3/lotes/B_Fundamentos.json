@@ -1,0 +1,2567 @@
+{
+ "alcance": "Lote parcial. Las referencias externas se resuelven con ATLAS.json. Conservar todo identificador existente.",
+ "orden": [
+  "12",
+  "13",
+  "1E",
+  "1G",
+  "14",
+  "16",
+  "15",
+  "17"
+ ],
+ "modulos": {
+  "12": {
+   "id": "12",
+   "nivel": 1,
+   "titulo": "Números y álgebra",
+   "bases": [
+    "1F"
+   ],
+   "fuentes": [
+    "arithes",
+    "arith",
+    "alges",
+    "bas",
+    "esc",
+    "maths"
+   ],
+   "conceptos": [
+    {
+     "id": "numero",
+     "titulo": "Número natural",
+     "original": true,
+     "bases_directas": [
+      "correspondencia-uno-a-uno"
+     ],
+     "fuente": "arithes",
+     "localizador": "Los números naturales",
+     "demostracion": "Cuenta un conjunto vacío y declara si tu convención incluye el cero."
+    },
+    {
+     "id": "cero",
+     "titulo": "Cero",
+     "original": false,
+     "bases_directas": [
+      "numero"
+     ]
+    },
+    {
+     "id": "valor-posicional",
+     "titulo": "Valor posicional",
+     "original": false,
+     "bases_directas": [
+      "agrupacion-decimal",
+      "numero"
+     ]
+    },
+    {
+     "id": "suma",
+     "titulo": "Suma",
+     "original": true,
+     "bases_directas": [
+      "numero"
+     ],
+     "fuente": "arith",
+     "localizador": "Cap. 1, números naturales",
+     "demostracion": "Suma 28 y 15 reagrupando unidades y explica el acarreo."
+    },
+    {
+     "id": "resta",
+     "titulo": "Resta",
+     "original": false,
+     "bases_directas": [
+      "suma"
+     ]
+    },
+    {
+     "id": "producto",
+     "titulo": "Multiplicación",
+     "original": true,
+     "bases_directas": [
+      "suma"
+     ],
+     "fuente": "arith",
+     "localizador": "Cap. 1, números naturales",
+     "demostracion": "Representa 4 por 6 con un rectángulo y reordena los factores."
+    },
+    {
+     "id": "division",
+     "titulo": "División",
+     "original": true,
+     "bases_directas": [
+      "producto"
+     ],
+     "fuente": "arith",
+     "localizador": "Cap. 1, números naturales",
+     "demostracion": "Reparte 23 objetos en cinco grupos y comprueba cociente y resto."
+    },
+    {
+     "id": "resto",
+     "titulo": "Resto",
+     "original": false,
+     "bases_directas": [
+      "division"
+     ]
+    },
+    {
+     "id": "entero",
+     "titulo": "Número entero",
+     "original": true,
+     "bases_directas": [
+      "resta"
+     ],
+     "fuente": "arithes",
+     "localizador": "Los números enteros",
+     "demostracion": "Sitúa −3 y −5 en la recta y ordena ambos."
+    },
+    {
+     "id": "divisibilidad",
+     "titulo": "Divisibilidad",
+     "original": false,
+     "bases_directas": [
+      "resto"
+     ]
+    },
+    {
+     "id": "numero-primo",
+     "titulo": "Número primo",
+     "original": false,
+     "bases_directas": [
+      "divisibilidad"
+     ]
+    },
+    {
+     "id": "fraccion",
+     "titulo": "Fracción",
+     "original": true,
+     "bases_directas": [
+      "division"
+     ],
+     "fuente": "arith",
+     "localizador": "Cap. 4, fracciones",
+     "demostracion": "Justifica 3/4 = 6/8 mediante un dibujo."
+    },
+    {
+     "id": "decimal",
+     "titulo": "Decimal",
+     "original": false,
+     "bases_directas": [
+      "fraccion",
+      "valor-posicional"
+     ]
+    },
+    {
+     "id": "proporciones",
+     "titulo": "Proporciones",
+     "original": true,
+     "bases_directas": [
+      "fraccion"
+     ],
+     "fuente": "arithes",
+     "localizador": "Proporcionalidad",
+     "demostracion": "Distingue un coste proporcional de otro con cuota fija."
+    },
+    {
+     "id": "porcentaje",
+     "titulo": "Porcentaje",
+     "original": false,
+     "bases_directas": [
+      "proporciones"
+     ]
+    },
+    {
+     "id": "potencia",
+     "titulo": "Potencia",
+     "original": true,
+     "bases_directas": [
+      "producto"
+     ],
+     "fuente": "bas",
+     "localizador": "Potencias y bases",
+     "demostracion": "Escribe 2⁵ como producto y contrástalo con 2 × 5."
+    },
+    {
+     "id": "raiz",
+     "titulo": "Raíz cuadrada",
+     "original": true,
+     "bases_directas": [
+      "potencia"
+     ],
+     "fuente": "bas",
+     "localizador": "Raíces y cuadrados",
+     "demostracion": "Acota la raíz de 30 entre enteros y justifica ambos límites."
+    },
+    {
+     "id": "real",
+     "titulo": "Número real",
+     "original": true,
+     "bases_directas": [
+      "entero",
+      "fraccion",
+      "raiz"
+     ],
+     "fuente": "arith",
+     "localizador": "Cap. 7, propiedades de los reales",
+     "demostracion": "Clasifica −2, 1/3 y √2 e indica cuáles son racionales."
+    },
+    {
+     "id": "valor-absoluto",
+     "titulo": "Valor absoluto",
+     "original": false,
+     "bases_directas": [
+      "real"
+     ]
+    },
+    {
+     "id": "variable",
+     "titulo": "Variable",
+     "original": false,
+     "bases_directas": [
+      "numero"
+     ]
+    },
+    {
+     "id": "algebra",
+     "titulo": "Ecuación",
+     "original": true,
+     "bases_directas": [
+      "variable",
+      "producto"
+     ],
+     "fuente": "alges",
+     "localizador": "Ecuaciones",
+     "demostracion": "Resuelve 3x + 5 = 20 y verifica sustituyendo."
+    },
+    {
+     "id": "desigualdad",
+     "titulo": "Desigualdad",
+     "original": false,
+     "bases_directas": [
+      "variable"
+     ]
+    },
+    {
+     "id": "recta-numerica",
+     "titulo": "Recta numérica",
+     "original": false,
+     "bases_directas": [
+      "entero"
+     ]
+    },
+    {
+     "id": "coordenadas",
+     "titulo": "Coordenadas",
+     "original": false,
+     "bases_directas": [
+      "recta-numerica"
+     ]
+    },
+    {
+     "id": "funcion",
+     "titulo": "Función",
+     "original": true,
+     "bases_directas": [
+      "variable"
+     ],
+     "fuente": "esc",
+     "localizador": "§1.1",
+     "demostracion": "Dibuja una correspondencia que falle por tener dos salidas para una entrada."
+    },
+    {
+     "id": "dominio-e-imagen",
+     "titulo": "Dominio e imagen",
+     "original": false,
+     "bases_directas": [
+      "funcion"
+     ]
+    },
+    {
+     "id": "composicion",
+     "titulo": "Composición",
+     "original": false,
+     "bases_directas": [
+      "funcion"
+     ]
+    },
+    {
+     "id": "funcion-inversa",
+     "titulo": "Función inversa",
+     "original": false,
+     "bases_directas": [
+      "funcion"
+     ]
+    },
+    {
+     "id": "polinomio",
+     "titulo": "Polinomio",
+     "original": false,
+     "bases_directas": [
+      "potencia",
+      "variable"
+     ]
+    },
+    {
+     "id": "exponencial",
+     "titulo": "Exponencial",
+     "original": false,
+     "bases_directas": [
+      "potencia",
+      "funcion"
+     ]
+    },
+    {
+     "id": "logaritmo",
+     "titulo": "Logaritmo",
+     "original": true,
+     "bases_directas": [
+      "exponencial",
+      "funcion-inversa"
+     ],
+     "fuente": "maths",
+     "localizador": "Potencia inversa",
+     "demostracion": "Resuelve log₂(32) y explica por qué la base no puede ser uno."
+    },
+    {
+     "id": "prioridad-de-operaciones",
+     "titulo": "Prioridad de operaciones",
+     "original": false,
+     "bases_directas": [
+      "producto"
+     ]
+    },
+    {
+     "id": "notacion-cientifica",
+     "titulo": "Notación científica",
+     "original": false,
+     "bases_directas": [
+      "decimal",
+      "potencia"
+     ]
+    },
+    {
+     "id": "factorizacion-algebraica",
+     "titulo": "Factorización algebraica",
+     "original": false,
+     "bases_directas": [
+      "polinomio"
+     ]
+    },
+    {
+     "id": "intervalo",
+     "titulo": "Intervalo",
+     "original": false,
+     "bases_directas": [
+      "real"
+     ]
+    },
+    {
+     "id": "sistema-de-ecuaciones",
+     "titulo": "Sistema de ecuaciones",
+     "original": false,
+     "bases_directas": [
+      "algebra"
+     ]
+    }
+   ],
+   "evidencia": "Resuelve un problema de crecimiento compuesto y despeja el tiempo.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "arithes",
+   "puentes": []
+  },
+  "13": {
+   "id": "13",
+   "nivel": 1,
+   "titulo": "Geometría y trigonometría",
+   "bases": [
+    "12"
+   ],
+   "fuentes": [
+    "geo",
+    "arithes",
+    "prealg",
+    "mathat",
+    "esc",
+    "laes"
+   ],
+   "conceptos": [
+    {
+     "id": "punto-y-recta",
+     "titulo": "Punto y recta",
+     "original": false,
+     "bases_directas": []
+    },
+    {
+     "id": "angulo",
+     "titulo": "Ángulo",
+     "original": true,
+     "bases_directas": [
+      "punto-y-recta"
+     ],
+     "fuente": "geo",
+     "localizador": "Ángulos",
+     "demostracion": "Dibuja un giro de 90° y otro de 270° con el mismo origen."
+    },
+    {
+     "id": "triangulo",
+     "titulo": "Triángulo",
+     "original": false,
+     "bases_directas": [
+      "punto-y-recta"
+     ]
+    },
+    {
+     "id": "semejanza",
+     "titulo": "Semejanza",
+     "original": false,
+     "bases_directas": [
+      "triangulo",
+      "angulo"
+     ]
+    },
+    {
+     "id": "teorema-de-pitagoras",
+     "titulo": "Teorema de Pitágoras",
+     "original": false,
+     "bases_directas": [
+      "triangulo",
+      "potencia"
+     ]
+    },
+    {
+     "id": "distancia",
+     "titulo": "Distancia",
+     "original": true,
+     "bases_directas": [
+      "teorema-de-pitagoras",
+      "coordenadas"
+     ],
+     "fuente": "geo",
+     "localizador": "Pitágoras",
+     "demostracion": "Calcula la separación entre (−1,2) y (2,6) y comprueba simetría."
+    },
+    {
+     "id": "area",
+     "titulo": "Área",
+     "original": false,
+     "bases_directas": [
+      "producto"
+     ]
+    },
+    {
+     "id": "circunferencia",
+     "titulo": "Circunferencia",
+     "original": false,
+     "bases_directas": [
+      "punto-y-recta"
+     ]
+    },
+    {
+     "id": "pi",
+     "titulo": "Pi",
+     "original": true,
+     "bases_directas": [
+      "circunferencia",
+      "division"
+     ],
+     "fuente": "geo",
+     "localizador": "Circunferencia y diámetro",
+     "demostracion": "Estima π midiendo tres círculos e indica una fuente de error."
+    },
+    {
+     "id": "radian",
+     "titulo": "Radián",
+     "original": false,
+     "bases_directas": [
+      "angulo",
+      "pi"
+     ]
+    },
+    {
+     "id": "seno",
+     "titulo": "Seno",
+     "original": true,
+     "bases_directas": [
+      "angulo",
+      "triangulo",
+      "fraccion"
+     ],
+     "fuente": "prealg",
+     "localizador": "Razones trigonométricas",
+     "demostracion": "Calcula el seno de un ángulo agudo de un triángulo 3–4–5."
+    },
+    {
+     "id": "coseno",
+     "titulo": "Coseno",
+     "original": false,
+     "bases_directas": [
+      "angulo",
+      "triangulo",
+      "fraccion"
+     ]
+    },
+    {
+     "id": "tangente",
+     "titulo": "Tangente",
+     "original": false,
+     "bases_directas": [
+      "seno",
+      "coseno"
+     ]
+    },
+    {
+     "id": "vector",
+     "titulo": "Vector",
+     "original": true,
+     "bases_directas": [
+      "coordenadas"
+     ],
+     "fuente": "laes",
+     "localizador": "Vectores, distancias y proyecciones",
+     "demostracion": "Describe un desplazamiento con dos componentes y calcula el opuesto."
+    },
+    {
+     "id": "producto-escalar",
+     "titulo": "Producto escalar",
+     "original": false,
+     "bases_directas": [
+      "vector",
+      "producto"
+     ]
+    }
+   ],
+   "evidencia": "Calcula la distancia entre dos puntos y proyecta un vector.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "geo",
+   "puentes": []
+  },
+  "1E": {
+   "id": "1E",
+   "nivel": 1,
+   "titulo": "Cómo se hace una medición",
+   "bases": [
+    "1F"
+   ],
+   "fuentes": [
+    "scient",
+    "met2",
+    "mes",
+    "met",
+    "data"
+   ],
+   "conceptos": [
+    {
+     "id": "pregunta-cientifica",
+     "titulo": "Pregunta científica",
+     "original": false,
+     "bases_directas": []
+    },
+    {
+     "id": "magnitud",
+     "titulo": "Magnitud",
+     "original": false,
+     "bases_directas": []
+    },
+    {
+     "id": "patron-de-medida",
+     "titulo": "Patrón de medida",
+     "original": false,
+     "bases_directas": [
+      "magnitud"
+     ]
+    },
+    {
+     "id": "dimension-fisica",
+     "titulo": "Dimensión física",
+     "original": false,
+     "bases_directas": [
+      "magnitud"
+     ]
+    },
+    {
+     "id": "unidad",
+     "titulo": "Unidad",
+     "original": false,
+     "bases_directas": [
+      "magnitud"
+     ]
+    },
+    {
+     "id": "medida",
+     "titulo": "Medición",
+     "original": true,
+     "bases_directas": [
+      "unidad"
+     ],
+     "fuente": "met2",
+     "localizador": "Magnitudes y unidades",
+     "demostracion": "Registra longitud como cantidad y unidad y conviértela a milímetros."
+    },
+    {
+     "id": "resolucion-instrumental",
+     "titulo": "Resolución instrumental",
+     "original": false,
+     "bases_directas": [
+      "medida"
+     ]
+    },
+    {
+     "id": "repetibilidad",
+     "titulo": "Repetibilidad",
+     "original": false,
+     "bases_directas": [
+      "magnitud"
+     ]
+    },
+    {
+     "id": "precision-y-exactitud",
+     "titulo": "Precisión y exactitud",
+     "original": false,
+     "bases_directas": [
+      "repetibilidad",
+      "patron-de-medida"
+     ]
+    },
+    {
+     "id": "error-sistematico",
+     "titulo": "Error sistemático",
+     "original": false,
+     "bases_directas": [
+      "patron-de-medida"
+     ]
+    },
+    {
+     "id": "conversion-de-unidades",
+     "titulo": "Conversión de unidades",
+     "original": false,
+     "bases_directas": [
+      "unidad",
+      "proporciones"
+     ]
+    },
+    {
+     "id": "registro-de-observaciones",
+     "titulo": "Registro de observaciones",
+     "original": false,
+     "bases_directas": [
+      "medida",
+      "lectura-de-tablas"
+     ]
+    },
+    {
+     "id": "incertidumbre",
+     "titulo": "Incertidumbre de medida",
+     "original": true,
+     "bases_directas": [
+      "resolucion-instrumental"
+     ],
+     "fuente": "met",
+     "localizador": "Evaluating uncertainty components",
+     "demostracion": "Distingue la variación entre lecturas de la incertidumbre por resolución."
+    }
+   ],
+   "evidencia": "Mide la misma distancia cinco veces. Declara unidad, resolución, dispersión y un posible sesgo.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "scient",
+   "puentes": [
+    "numero",
+    "suma",
+    "producto",
+    "division",
+    "fraccion",
+    "proporciones"
+   ]
+  },
+  "1G": {
+   "id": "1G",
+   "nivel": 1,
+   "titulo": "Representación de la información",
+   "bases": [
+    "1F"
+   ],
+   "fuentes": [
+    "su",
+    "cput",
+    "csf",
+    "uc"
+   ],
+   "conceptos": [
+    {
+     "id": "dos-estados-distinguibles",
+     "titulo": "Dos estados distinguibles",
+     "original": false,
+     "bases_directas": []
+    },
+    {
+     "id": "bit",
+     "titulo": "Bit",
+     "original": true,
+     "bases_directas": [
+      "dos-estados-distinguibles"
+     ],
+     "fuente": "cput",
+     "localizador": "Información y representación",
+     "demostracion": "Da dos interpretaciones diferentes del mismo bit."
+    },
+    {
+     "id": "sistema-binario",
+     "titulo": "Sistema binario",
+     "original": false,
+     "bases_directas": [
+      "bit",
+      "valor-posicional"
+     ]
+    },
+    {
+     "id": "conversion-entre-bases",
+     "titulo": "Conversión entre bases",
+     "original": false,
+     "bases_directas": [
+      "sistema-binario"
+     ]
+    },
+    {
+     "id": "codificacion-de-texto",
+     "titulo": "Codificación de texto",
+     "original": false,
+     "bases_directas": [
+      "bit"
+     ]
+    },
+    {
+     "id": "punto-de-codigo",
+     "titulo": "Punto de código",
+     "original": false,
+     "bases_directas": [
+      "codificacion-de-texto"
+     ]
+    },
+    {
+     "id": "byte",
+     "titulo": "Byte",
+     "original": true,
+     "bases_directas": [
+      "bit"
+     ],
+     "fuente": "cput",
+     "localizador": "Bits y codificación",
+     "demostracion": "Enumera cuántos patrones tiene un octeto y distingue esa convención del byte de C."
+    },
+    {
+     "id": "utf-8",
+     "titulo": "UTF-8",
+     "original": false,
+     "bases_directas": [
+      "punto-de-codigo",
+      "byte"
+     ]
+    },
+    {
+     "id": "pixel",
+     "titulo": "Píxel",
+     "original": false,
+     "bases_directas": [
+      "representacion"
+     ]
+    },
+    {
+     "id": "resolucion-de-imagen",
+     "titulo": "Resolución de imagen",
+     "original": false,
+     "bases_directas": [
+      "pixel"
+     ]
+    },
+    {
+     "id": "muestreo-de-audio",
+     "titulo": "Muestreo de audio",
+     "original": false,
+     "bases_directas": [
+      "bit"
+     ]
+    },
+    {
+     "id": "compresion-sin-perdidas",
+     "titulo": "Compresión sin pérdidas",
+     "original": false,
+     "bases_directas": [
+      "bit"
+     ]
+    },
+    {
+     "id": "hexadecimal",
+     "titulo": "Hexadecimal",
+     "original": true,
+     "bases_directas": [
+      "conversion-entre-bases"
+     ],
+     "fuente": "csf",
+     "localizador": "Data Representation",
+     "demostracion": "Convierte 1010 1111 a hexadecimal y recupera los bits."
+    }
+   ],
+   "evidencia": "Codifica números de 0 a 15 en tarjetas y compara bytes de tres textos Unicode. Recupera el original.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "su",
+   "puentes": [
+    "dato-e-informacion",
+    "representacion",
+    "numero",
+    "valor-posicional"
+   ]
+  },
+  "14": {
+   "id": "14",
+   "nivel": 1,
+   "titulo": "Matemáticas discretas",
+   "bases": [
+    "11",
+    "12"
+   ],
+   "fuentes": [
+    "mcs",
+    "dmread",
+    "proof"
+   ],
+   "conceptos": [
+    {
+     "id": "conjunto",
+     "titulo": "Conjunto",
+     "original": true,
+     "bases_directas": [
+      "objeto"
+     ],
+     "fuente": "mcs",
+     "localizador": "§4.1 Sets",
+     "demostracion": "Distingue ∅ de {∅} y da su cardinalidad."
+    },
+    {
+     "id": "operaciones-de-conjuntos",
+     "titulo": "Operaciones de conjuntos",
+     "original": false,
+     "bases_directas": [
+      "conjunto"
+     ]
+    },
+    {
+     "id": "producto-cartesiano",
+     "titulo": "Producto cartesiano",
+     "original": false,
+     "bases_directas": [
+      "conjunto"
+     ]
+    },
+    {
+     "id": "relacion",
+     "titulo": "Relación",
+     "original": true,
+     "bases_directas": [
+      "producto-cartesiano"
+     ],
+     "fuente": "mcs",
+     "localizador": "§4.4 Binary Relations",
+     "demostracion": "Representa la relación menor que sobre tres elementos con pares ordenados."
+    },
+    {
+     "id": "relacion-de-equivalencia",
+     "titulo": "Relación de equivalencia",
+     "original": false,
+     "bases_directas": [
+      "relacion"
+     ]
+    },
+    {
+     "id": "orden-parcial",
+     "titulo": "Orden parcial",
+     "original": false,
+     "bases_directas": [
+      "relacion"
+     ]
+    },
+    {
+     "id": "inyeccion",
+     "titulo": "Inyección",
+     "original": false,
+     "bases_directas": [
+      "funcion",
+      "conjunto"
+     ]
+    },
+    {
+     "id": "sobreyectividad",
+     "titulo": "Sobreyectividad",
+     "original": false,
+     "bases_directas": [
+      "funcion",
+      "conjunto"
+     ]
+    },
+    {
+     "id": "biyectividad",
+     "titulo": "Biyectividad",
+     "original": false,
+     "bases_directas": [
+      "inyeccion",
+      "sobreyectividad"
+     ]
+    },
+    {
+     "id": "conteo",
+     "titulo": "Conteo",
+     "original": true,
+     "bases_directas": [
+      "conjunto",
+      "producto"
+     ],
+     "fuente": "dmread",
+     "localizador": "Conteo",
+     "demostracion": "Resuelve un problema con alternativas y etapas. Justifica cuándo sumar y cuándo multiplicar."
+    },
+    {
+     "id": "permutacion",
+     "titulo": "Permutación",
+     "original": false,
+     "bases_directas": [
+      "conteo"
+     ]
+    },
+    {
+     "id": "combinacion",
+     "titulo": "Combinación",
+     "original": false,
+     "bases_directas": [
+      "conteo"
+     ]
+    },
+    {
+     "id": "principio-del-palomar",
+     "titulo": "Principio del palomar",
+     "original": false,
+     "bases_directas": [
+      "conteo"
+     ]
+    },
+    {
+     "id": "induccion",
+     "titulo": "Inducción matemática",
+     "original": true,
+     "bases_directas": [
+      "prueba",
+      "numero",
+      "cuantificador"
+     ],
+     "fuente": "mcs",
+     "localizador": "§§5.1–5.2",
+     "demostracion": "Demuestra una fórmula de suma finita separando base e hipótesis."
+    },
+    {
+     "id": "recurrencia",
+     "titulo": "Recurrencia",
+     "original": false,
+     "bases_directas": [
+      "funcion"
+     ]
+    },
+    {
+     "id": "aritmetica-modular",
+     "titulo": "Aritmética modular",
+     "original": false,
+     "bases_directas": [
+      "resto"
+     ]
+    },
+    {
+     "id": "grafo",
+     "titulo": "Grafo",
+     "original": true,
+     "bases_directas": [
+      "conjunto"
+     ],
+     "fuente": "dmread",
+     "localizador": "Graph Theory",
+     "demostracion": "Modela tres cursos con sus requisitos y distingue flechas de nodos."
+    },
+    {
+     "id": "camino",
+     "titulo": "Camino",
+     "original": false,
+     "bases_directas": [
+      "grafo"
+     ]
+    },
+    {
+     "id": "ciclo",
+     "titulo": "Ciclo",
+     "original": false,
+     "bases_directas": [
+      "camino"
+     ]
+    },
+    {
+     "id": "arbol",
+     "titulo": "Árbol",
+     "original": true,
+     "bases_directas": [
+      "ciclo"
+     ],
+     "fuente": "dmread",
+     "localizador": "Árboles en teoría de grafos",
+     "demostracion": "Muestra que al retirar una arista de un árbol se pierde conectividad."
+    },
+    {
+     "id": "cardinalidad",
+     "titulo": "Cardinalidad",
+     "original": false,
+     "bases_directas": [
+      "conjunto",
+      "numero"
+     ]
+    },
+    {
+     "id": "invariante-inductivo",
+     "titulo": "Invariante inductivo",
+     "original": false,
+     "bases_directas": [
+      "induccion"
+     ]
+    },
+    {
+     "id": "induccion-fuerte",
+     "titulo": "Inducción fuerte",
+     "original": false,
+     "bases_directas": [
+      "induccion"
+     ]
+    },
+    {
+     "id": "maquina-de-estados",
+     "titulo": "Máquina de estados",
+     "original": false,
+     "bases_directas": [
+      "relacion"
+     ]
+    }
+   ],
+   "evidencia": "Prueba por inducción cuántas aristas tiene un árbol finito.",
+   "cs2023": [
+    "MSF-Discrete"
+   ],
+   "referencias_arxiv": [
+    "1703.06114v3"
+   ],
+   "principal": "mcs",
+   "puentes": []
+  },
+  "16": {
+   "id": "16",
+   "nivel": 1,
+   "titulo": "Probabilidad y datos",
+   "bases": [
+    "14"
+   ],
+   "fuentes": [
+    "ss",
+    "stat",
+    "prob",
+    "prob2"
+   ],
+   "conceptos": [
+    {
+     "id": "poblacion",
+     "titulo": "Población",
+     "original": false,
+     "bases_directas": []
+    },
+    {
+     "id": "datos",
+     "titulo": "Muestra estadística",
+     "original": true,
+     "bases_directas": [
+      "poblacion"
+     ],
+     "fuente": "stat",
+     "localizador": "Recolección de datos",
+     "demostracion": "Propón dos muestras con igual tamaño y diferente riesgo de sesgo."
+    },
+    {
+     "id": "sesgo-de-seleccion",
+     "titulo": "Sesgo de selección",
+     "original": false,
+     "bases_directas": [
+      "datos"
+     ]
+    },
+    {
+     "id": "media",
+     "titulo": "Media",
+     "original": false,
+     "bases_directas": [
+      "division"
+     ]
+    },
+    {
+     "id": "mediana",
+     "titulo": "Mediana",
+     "original": false,
+     "bases_directas": [
+      "comparacion-de-cantidades"
+     ]
+    },
+    {
+     "id": "espacio-muestral",
+     "titulo": "Espacio muestral",
+     "original": false,
+     "bases_directas": [
+      "conjunto"
+     ]
+    },
+    {
+     "id": "evento",
+     "titulo": "Evento",
+     "original": false,
+     "bases_directas": [
+      "espacio-muestral"
+     ]
+    },
+    {
+     "id": "prob",
+     "titulo": "Probabilidad",
+     "original": true,
+     "bases_directas": [
+      "evento",
+      "fraccion"
+     ],
+     "fuente": "ss",
+     "localizador": "Cap. 1",
+     "demostracion": "Enumera resultados equiprobables y calcula una probabilidad con dos dados."
+    },
+    {
+     "id": "cond",
+     "titulo": "Probabilidad condicional",
+     "original": true,
+     "bases_directas": [
+      "prob"
+     ],
+     "fuente": "ss",
+     "localizador": "Cap. 2",
+     "demostracion": "Calcula P(A dado B) y el sentido inverso con la misma tabla."
+    },
+    {
+     "id": "independencia",
+     "titulo": "Independencia",
+     "original": false,
+     "bases_directas": [
+      "prob"
+     ]
+    },
+    {
+     "id": "teorema-de-bayes",
+     "titulo": "Teorema de Bayes",
+     "original": false,
+     "bases_directas": [
+      "cond"
+     ]
+    },
+    {
+     "id": "variable-aleatoria",
+     "titulo": "Variable aleatoria",
+     "original": false,
+     "bases_directas": [
+      "espacio-muestral",
+      "funcion"
+     ]
+    },
+    {
+     "id": "distribucion-discreta",
+     "titulo": "Distribución discreta",
+     "original": false,
+     "bases_directas": [
+      "variable-aleatoria",
+      "prob"
+     ]
+    },
+    {
+     "id": "esperanza",
+     "titulo": "Esperanza",
+     "original": false,
+     "bases_directas": [
+      "distribucion-discreta"
+     ]
+    },
+    {
+     "id": "varianza",
+     "titulo": "Varianza",
+     "original": true,
+     "bases_directas": [
+      "esperanza",
+      "potencia"
+     ],
+     "fuente": "ss",
+     "localizador": "Cap. 1 y distribuciones",
+     "demostracion": "Compara dos distribuciones de igual media y distinta dispersión."
+    },
+    {
+     "id": "desviacion-estandar",
+     "titulo": "Desviación estándar",
+     "original": false,
+     "bases_directas": [
+      "varianza",
+      "raiz"
+     ]
+    },
+    {
+     "id": "frecuencia-relativa",
+     "titulo": "Frecuencia relativa",
+     "original": false,
+     "bases_directas": [
+      "proporciones"
+     ]
+    },
+    {
+     "id": "muestreo-aleatorio",
+     "titulo": "Muestreo aleatorio",
+     "original": false,
+     "bases_directas": [
+      "datos",
+      "prob"
+     ]
+    },
+    {
+     "id": "mediana-ponderada",
+     "titulo": "Mediana ponderada",
+     "original": false,
+     "bases_directas": [
+      "mediana"
+     ]
+    },
+    {
+     "id": "bernoulli",
+     "titulo": "Bernoulli",
+     "original": false,
+     "bases_directas": [
+      "distribucion-discreta"
+     ]
+    },
+    {
+     "id": "binomial",
+     "titulo": "Binomial",
+     "original": false,
+     "bases_directas": [
+      "bernoulli",
+      "independencia"
+     ]
+    },
+    {
+     "id": "cuantil",
+     "titulo": "Cuantil",
+     "original": false,
+     "bases_directas": [
+      "mediana"
+     ]
+    }
+   ],
+   "evidencia": "Interpreta un positivo con una tabla de frecuencias y tasas base.",
+   "cs2023": [
+    "MSF-Probability"
+   ],
+   "referencias_arxiv": [],
+   "principal": "ss",
+   "puentes": []
+  },
+  "15": {
+   "id": "15",
+   "nivel": 1,
+   "titulo": "Cálculo diferencial e integral",
+   "bases": [
+    "13"
+   ],
+   "fuentes": [
+    "calx",
+    "cal3",
+    "cal4",
+    "cal5",
+    "calc",
+    "numer",
+    "esc"
+   ],
+   "conceptos": [
+    {
+     "id": "sucesion",
+     "titulo": "Sucesión",
+     "original": false,
+     "bases_directas": [
+      "funcion"
+     ]
+    },
+    {
+     "id": "limite",
+     "titulo": "Límite",
+     "original": true,
+     "bases_directas": [
+      "funcion",
+      "real"
+     ],
+     "fuente": "cal3",
+     "localizador": "Límite de una función",
+     "demostracion": "Compara el valor en un punto con el límite de una función con un hueco."
+    },
+    {
+     "id": "continuidad",
+     "titulo": "Continuidad",
+     "original": true,
+     "bases_directas": [
+      "limite"
+     ],
+     "fuente": "cal3",
+     "localizador": "Continuidad",
+     "demostracion": "Construye un salto y comprueba ambos límites laterales."
+    },
+    {
+     "id": "derivada",
+     "titulo": "Derivada",
+     "original": true,
+     "bases_directas": [
+      "limite"
+     ],
+     "fuente": "cal4",
+     "localizador": "Definir la derivada",
+     "demostracion": "Calcula la derivada de x² desde el cociente incremental."
+    },
+    {
+     "id": "regla-de-la-cadena",
+     "titulo": "Regla de la cadena",
+     "original": false,
+     "bases_directas": [
+      "derivada",
+      "composicion"
+     ]
+    },
+    {
+     "id": "extremo-local",
+     "titulo": "Extremo local",
+     "original": false,
+     "bases_directas": [
+      "funcion"
+     ]
+    },
+    {
+     "id": "integral",
+     "titulo": "Integral",
+     "original": true,
+     "bases_directas": [
+      "limite"
+     ],
+     "fuente": "cal5",
+     "localizador": "Integral definida",
+     "demostracion": "Aproxima el área bajo y=x entre cero y uno con rectángulos."
+    },
+    {
+     "id": "teorema-fundamental-del-calculo",
+     "titulo": "Teorema fundamental del cálculo",
+     "original": false,
+     "bases_directas": [
+      "integral",
+      "derivada"
+     ]
+    },
+    {
+     "id": "serie",
+     "titulo": "Serie",
+     "original": false,
+     "bases_directas": [
+      "sucesion",
+      "suma"
+     ]
+    },
+    {
+     "id": "polinomio-de-taylor",
+     "titulo": "Polinomio de Taylor",
+     "original": false,
+     "bases_directas": [
+      "derivada"
+     ]
+    },
+    {
+     "id": "diferenciacion-numerica",
+     "titulo": "Diferenciación numérica",
+     "original": true,
+     "bases_directas": [
+      "derivada"
+     ],
+     "fuente": "numer",
+     "localizador": "Convergence of finite differences",
+     "demostracion": "Tabula el error al reducir el paso y explica por qué deja de mejorar."
+    },
+    {
+     "id": "valor-medio",
+     "titulo": "Valor medio",
+     "original": false,
+     "bases_directas": [
+      "integral"
+     ]
+    },
+    {
+     "id": "suma-de-riemann",
+     "titulo": "Suma de Riemann",
+     "original": false,
+     "bases_directas": [
+      "funcion",
+      "suma"
+     ]
+    },
+    {
+     "id": "convergencia-de-series",
+     "titulo": "Convergencia de series",
+     "original": false,
+     "bases_directas": [
+      "serie",
+      "limite"
+     ]
+    },
+    {
+     "id": "error-de-truncamiento",
+     "titulo": "Error de truncamiento",
+     "original": false,
+     "bases_directas": [
+      "diferenciacion-numerica"
+     ]
+    }
+   ],
+   "evidencia": "Aproxima una derivada a varios pasos y explica el error observado.",
+   "cs2023": [
+    "MSF-Calculus"
+   ],
+   "referencias_arxiv": [],
+   "principal": "calx",
+   "puentes": []
+  },
+  "17": {
+   "id": "17",
+   "nivel": 1,
+   "titulo": "Física y electrónica",
+   "bases": [
+    "13",
+    "1E"
+   ],
+   "fuentes": [
+    "fq",
+    "ph1",
+    "phys3",
+    "elect",
+    "met",
+    "spice",
+    "analog",
+    "met2",
+    "cmos"
+   ],
+   "conceptos": [
+    {
+     "id": "movimiento",
+     "titulo": "Movimiento",
+     "original": true,
+     "bases_directas": [
+      "medida"
+     ],
+     "fuente": "fq",
+     "localizador": "Movimiento rectilíneo",
+     "demostracion": "Dibuja posición en el tiempo para un objeto que va y regresa."
+    },
+    {
+     "id": "velocidad",
+     "titulo": "Velocidad",
+     "original": false,
+     "bases_directas": [
+      "movimiento",
+      "division"
+     ]
+    },
+    {
+     "id": "aceleracion",
+     "titulo": "Aceleración",
+     "original": false,
+     "bases_directas": [
+      "velocidad"
+     ]
+    },
+    {
+     "id": "masa",
+     "titulo": "Masa",
+     "original": false,
+     "bases_directas": [
+      "medida"
+     ]
+    },
+    {
+     "id": "fuerza",
+     "titulo": "Fuerza",
+     "original": false,
+     "bases_directas": [
+      "masa",
+      "aceleracion"
+     ]
+    },
+    {
+     "id": "trabajo",
+     "titulo": "Trabajo",
+     "original": false,
+     "bases_directas": [
+      "fuerza",
+      "distancia"
+     ]
+    },
+    {
+     "id": "energia",
+     "titulo": "Energía",
+     "original": true,
+     "bases_directas": [
+      "trabajo"
+     ],
+     "fuente": "ph1",
+     "localizador": "Trabajo y energía",
+     "demostracion": "Compara lo que cambia al duplicar masa y al duplicar velocidad."
+    },
+    {
+     "id": "conservacion-de-energia",
+     "titulo": "Conservación de energía",
+     "original": true,
+     "bases_directas": [
+      "energia"
+     ],
+     "fuente": "ph1",
+     "localizador": "Energía potencial y conservación",
+     "demostracion": "Haz un balance de energía que incluya el rozamiento."
+    },
+    {
+     "id": "onda",
+     "titulo": "Onda",
+     "original": true,
+     "bases_directas": [
+      "movimiento"
+     ],
+     "fuente": "fq",
+     "localizador": "Las ondas",
+     "demostracion": "Distingue el movimiento de una partícula y la propagación de la perturbación."
+    },
+    {
+     "id": "periodo",
+     "titulo": "Periodo",
+     "original": false,
+     "bases_directas": [
+      "movimiento"
+     ]
+    },
+    {
+     "id": "frecuencia",
+     "titulo": "Frecuencia",
+     "original": false,
+     "bases_directas": [
+      "periodo"
+     ]
+    },
+    {
+     "id": "carga",
+     "titulo": "Carga eléctrica",
+     "original": true,
+     "bases_directas": [
+      "medida"
+     ],
+     "fuente": "phys3",
+     "localizador": "Cargas y campos eléctricos",
+     "demostracion": "Calcula la carga neta de un conjunto con dos signos."
+    },
+    {
+     "id": "campo-electrico",
+     "titulo": "Campo eléctrico",
+     "original": false,
+     "bases_directas": [
+      "fuerza",
+      "carga"
+     ]
+    },
+    {
+     "id": "voltaje",
+     "titulo": "Voltaje",
+     "original": false,
+     "bases_directas": [
+      "energia",
+      "carga"
+     ]
+    },
+    {
+     "id": "corriente",
+     "titulo": "Corriente",
+     "original": false,
+     "bases_directas": [
+      "carga"
+     ]
+    },
+    {
+     "id": "resistencia",
+     "titulo": "Resistencia",
+     "original": false,
+     "bases_directas": [
+      "corriente",
+      "voltaje"
+     ]
+    },
+    {
+     "id": "circuito",
+     "titulo": "Circuito eléctrico",
+     "original": true,
+     "bases_directas": [
+      "corriente",
+      "voltaje"
+     ],
+     "fuente": "elect",
+     "localizador": "Circuitos y magnitudes básicas",
+     "demostracion": "Explica qué cambia al abrir un interruptor en un circuito de pila y resistencia."
+    },
+    {
+     "id": "ley-de-ohm",
+     "titulo": "Ley de Ohm",
+     "original": true,
+     "bases_directas": [
+      "circuito",
+      "resistencia"
+     ],
+     "fuente": "elect",
+     "localizador": "Ohm’s Law",
+     "demostracion": "Calcula la corriente para 5 V y 1 kΩ. Declara el supuesto óhmico."
+    },
+    {
+     "id": "potencia-electrica",
+     "titulo": "Potencia eléctrica",
+     "original": false,
+     "bases_directas": [
+      "corriente",
+      "voltaje"
+     ]
+    },
+    {
+     "id": "leyes-de-kirchhoff",
+     "titulo": "Leyes de Kirchhoff",
+     "original": false,
+     "bases_directas": [
+      "circuito"
+     ]
+    },
+    {
+     "id": "capacitor",
+     "titulo": "Capacitor",
+     "original": false,
+     "bases_directas": [
+      "voltaje"
+     ]
+    },
+    {
+     "id": "semiconductor",
+     "titulo": "Semiconductor",
+     "original": false,
+     "bases_directas": [
+      "carga"
+     ]
+    },
+    {
+     "id": "transistor",
+     "titulo": "Transistor",
+     "original": true,
+     "bases_directas": [
+      "semiconductor",
+      "circuito"
+     ],
+     "fuente": "cmos",
+     "localizador": "§6, red de transistores",
+     "demostracion": "Explica en qué condiciones conduce el transistor de un inversor digital idealizado."
+    },
+    {
+     "id": "diagrama-de-cuerpo-libre",
+     "titulo": "Diagrama de cuerpo libre",
+     "original": false,
+     "bases_directas": [
+      "fuerza"
+     ]
+    },
+    {
+     "id": "energia-potencial",
+     "titulo": "Energía potencial",
+     "original": false,
+     "bases_directas": [
+      "energia"
+     ]
+    },
+    {
+     "id": "energia-cinetica",
+     "titulo": "Energía cinética",
+     "original": false,
+     "bases_directas": [
+      "energia"
+     ]
+    },
+    {
+     "id": "referencia-de-tension",
+     "titulo": "Referencia de tensión",
+     "original": false,
+     "bases_directas": [
+      "voltaje"
+     ]
+    },
+    {
+     "id": "conexion-en-serie",
+     "titulo": "Conexión en serie",
+     "original": false,
+     "bases_directas": [
+      "circuito"
+     ]
+    },
+    {
+     "id": "conexion-en-paralelo",
+     "titulo": "Conexión en paralelo",
+     "original": false,
+     "bases_directas": [
+      "circuito"
+     ]
+    },
+    {
+     "id": "diodo",
+     "titulo": "Diodo",
+     "original": false,
+     "bases_directas": [
+      "semiconductor"
+     ]
+    }
+   ],
+   "evidencia": "Simula un divisor resistivo y compara cálculo y medición. Usa los textos universitarios para profundizar después de 15.",
+   "cs2023": [],
+   "referencias_arxiv": [],
+   "principal": "fq",
+   "puentes": []
+  }
+ },
+ "fuentes": {
+  "scient": {
+   "id": "scient",
+   "area": "Pensamiento y ciencias formales",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Berkeley · Understanding Science 101",
+   "url": "https://undsci.berkeley.edu/understanding-science-101/",
+   "orientacion": "Recorre una investigación desde la pregunta hasta la revisión comunitaria y las iteraciones.",
+   "buscar": "how science works",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1E"
+   ]
+  },
+  "proof": {
+   "id": "proof",
+   "area": "Pensamiento y ciencias formales",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Hammack · Book of Proof, 3.ª ed.",
+   "url": "https://richardhammack.github.io/BookOfProof/",
+   "orientacion": "Capítulos 1–2, 4–6 y 9–10. Alterna prueba directa, contradicción, refutación e inducción.",
+   "buscar": "Direct Proof",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "11",
+    "14",
+    "2R"
+   ]
+  },
+  "mcs": {
+   "id": "mcs",
+   "area": "Pensamiento y ciencias formales",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "MIT · Mathematics for Computer Science, 2018",
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "orientacion": "§§1.1–1.9, 3.1–3.6, 4.1–4.5 y 5–6. Conecta pruebas e invariantes con programas.",
+   "buscar": "The Invariant Principle",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "11",
+    "14",
+    "18",
+    "25"
+   ]
+  },
+  "dmread": {
+   "id": "dmread",
+   "area": "Pensamiento y ciencias formales",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Levin · Discrete Mathematics, 4.ª ed.",
+   "url": "https://discrete.openmathbooks.org/dmoi4/frontmatter.html",
+   "orientacion": "Contrasta conteo, sucesiones y grafos con ejercicios exploratorios y estrategias de prueba.",
+   "buscar": "Graph Theory",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "Sets",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_intro-structures.html"
+    },
+    {
+     "seccion": "Proofs about Sets",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_logic-structures.html"
+    },
+    {
+     "seccion": "2.2 Trees",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_trees.html"
+    },
+    {
+     "seccion": "Counting Sets",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html"
+    },
+    {
+     "seccion": "3.5 Counting Multisets",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html"
+    },
+    {
+     "seccion": "PIE for Multisets",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_advPIE.html"
+    },
+    {
+     "seccion": "4.5 Proof by Induction",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html"
+    },
+    {
+     "seccion": "4.6 Strong Induction",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html"
+    },
+    {
+     "seccion": "5.1 Sets",
+     "url": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html"
+    }
+   ],
+   "modulos": [
+    "14",
+    "2R"
+   ]
+  },
+  "arithes": {
+   "id": "arithes",
+   "area": "De la aritmética al análisis",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "Descartes EDAD · Matemáticas 1.º",
+   "url": "https://proyectodescartes.org/EDAD/mat_1eso_cast-LOMLOE.htm",
+   "orientacion": "Del valor posicional a fracciones, proporciones, áreas y gráficas. Empieza aquí si falta base.",
+   "buscar": "Los números naturales",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1F",
+    "12",
+    "13"
+   ]
+  },
+  "arith": {
+   "id": "arith",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "OpenStax en LibreTexts · Prealgebra 2e",
+   "url": "https://math.libretexts.org/Bookshelves/PreAlgebra/Prealgebra_2e_(OpenStax)",
+   "orientacion": "Capítulos 1–9. Usa ejercicios de enteros, números reales y ecuaciones lineales como diagnóstico.",
+   "buscar": "Whole Numbers",
+   "fecha": "2026-12-19",
+   "acceso": "Enlace bibliográfico. Reservar para lectura humana y comprobar condiciones de uso de la edición. Evitar ingestión en IA.",
+   "atajos": [],
+   "modulos": [
+    "1F",
+    "12"
+   ]
+  },
+  "bas": {
+   "id": "bas",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Math Is Fun · Numbers",
+   "url": "https://www.mathsisfun.com/numbers/index.html",
+   "orientacion": "Apoyo visual para factores, potencias, raíces y bases de numeración. Comprueba con problemas escritos.",
+   "buscar": "Numbers",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1F",
+    "12"
+   ]
+  },
+  "alges": {
+   "id": "alges",
+   "area": "De la aritmética al análisis",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "Descartes EDAD · Matemáticas 3.º",
+   "url": "https://proyectodescartes.org/EDAD/mat_3eso_cast_LOMLOE.htm",
+   "orientacion": "Resuelve sistemas y ecuaciones de segundo grado. Pasa de la tabla al gráfico y a la función.",
+   "buscar": "Funciones y gráficas",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "12"
+   ]
+  },
+  "geo": {
+   "id": "geo",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Math Is Fun · Geometry",
+   "url": "https://www.mathsisfun.com/geometry/index.html",
+   "orientacion": "Explora ángulos, semejanza y distancia. Dibuja un caso y deduce qué se conserva.",
+   "buscar": "Angles",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "13"
+   ]
+  },
+  "prealg": {
+   "id": "prealg",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Math Is Fun · Trigonometry",
+   "url": "https://www.mathsisfun.com/algebra/trigonometry.html",
+   "orientacion": "Construye las tres razones de un triángulo y predice el efecto de cambiar la escala.",
+   "buscar": "Sine",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "13"
+   ]
+  },
+  "maths": {
+   "id": "maths",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Math Is Fun · Logarithms",
+   "url": "https://www.mathsisfun.com/algebra/logarithms.html",
+   "orientacion": "Traduce una potencia a un logaritmo. Cuenta cuántas veces se puede dividir un intervalo por dos.",
+   "buscar": "logarithm",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "12"
+   ]
+  },
+  "esc": {
+   "id": "esc",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "OpenStax · Cálculo 1 en español",
+   "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-introduccion",
+   "orientacion": "§§1.1–1.5. Repaso de funciones, trigonometría, inversas, exponenciales y logaritmos. Solo enlace de lectura.",
+   "buscar": "Clases básicas de funciones",
+   "fecha": "2026-12-19",
+   "acceso": "Enlace bibliográfico. Reservar para lectura humana y comprobar condiciones de uso de la edición. Evitar ingestión en IA.",
+   "atajos": [
+    {
+     "seccion": "1.1 Repaso de las funciones",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-1-repaso-de-las-funciones"
+    },
+    {
+     "seccion": "1.3 Funciones trigonométricas",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-3-funciones-trigonometricas"
+    },
+    {
+     "seccion": "1.4 Funciones inversas",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-4-funciones-inversas"
+    },
+    {
+     "seccion": "1.5 Funciones exponenciales y logarítmicas",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-5-funciones-exponenciales-y-logaritmicas"
+    }
+   ],
+   "modulos": [
+    "12",
+    "13",
+    "15"
+   ]
+  },
+  "calx": {
+   "id": "calx",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Active Calculus · Una variable",
+   "url": "https://activecalculus.org/single/frontmatter.html",
+   "orientacion": "Sigue las preguntas sobre razón de cambio y área. Explica derivada e integral con unidades.",
+   "buscar": "Derivative",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "15"
+   ]
+  },
+  "calc": {
+   "id": "calc",
+   "area": "De la aritmética al análisis",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "MIT 18.01SC · Single Variable Calculus",
+   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+   "orientacion": "Practica diferenciación e integración con exámenes y contrasta con sus soluciones.",
+   "buscar": "Differentiation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "15"
+   ]
+  },
+  "laes": {
+   "id": "laes",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "UTN Buenos Aires · Álgebra y Geometría Analítica",
+   "url": "https://aga.frba.utn.edu.ar/",
+   "orientacion": "Vectores, sistemas y transformaciones. Calcula núcleo e imagen de una matriz sencilla.",
+   "buscar": "Núcleo e imagen",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "13",
+    "21"
+   ]
+  },
+  "numer": {
+   "id": "numer",
+   "area": "De la aritmética al análisis",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "FNC · Convergence of finite differences",
+   "url": "https://fncbook.com/fd-converge/",
+   "orientacion": "Confronta el error de truncamiento con el redondeo. Repite en distintas precisiones.",
+   "buscar": "roundoff",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "15",
+    "23"
+   ]
+  },
+  "ss": {
+   "id": "ss",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "Brown · Viendo la teoría",
+   "url": "https://seeing-theory.brown.edu/es.html",
+   "orientacion": "Capítulos 1–6. Predice una distribución y contrástala variando la muestra.",
+   "buscar": "Inferencia Bayesiana",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "16",
+    "22",
+    "2D"
+   ]
+  },
+  "stat": {
+   "id": "stat",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "OpenIntro Statistics",
+   "url": "https://www.openintro.org/book/os/",
+   "orientacion": "Selecciona recolección de datos, inferencia y regresión con ejercicios. Distingue material docente restringido.",
+   "buscar": "regression",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "16",
+    "22"
+   ]
+  },
+  "prob": {
+   "id": "prob",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Curso",
+   "idioma": "EN",
+   "nombre": "Harvard · Statistics 110",
+   "url": "https://stat110.hsites.harvard.edu/",
+   "orientacion": "Usa el itinerario de probabilidad para condicionales, esperanza y variables aleatorias.",
+   "buscar": "probability",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "16"
+   ]
+  },
+  "prob2": {
+   "id": "prob2",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Pishro-Nik · Probability, Statistics and Random Processes",
+   "url": "https://www.probabilitycourse.com/",
+   "orientacion": "Contrasta aleatoriedad discreta y continua con problemas resueltos y simulación.",
+   "buscar": "sample problems",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "16",
+    "22",
+    "2T",
+    "3N"
+   ]
+  },
+  "data": {
+   "id": "data",
+   "area": "Probabilidad, datos y método experimental",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Data Carpentry · Spreadsheets",
+   "url": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/",
+   "orientacion": "Organiza observaciones, tipos, valores ausentes y exportación. Conserva los datos sin procesar.",
+   "buscar": "Formatting",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1E",
+    "2I"
+   ]
+  },
+  "met2": {
+   "id": "met2",
+   "area": "Ciencias físicas, materiales y medición",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "BIPM · Folleto del SI",
+   "url": "https://www.bipm.org/en/publications/si-brochure",
+   "orientacion": "Consulta magnitudes, símbolos y unidades. Exige coherencia dimensional en cada modelo.",
+   "buscar": "SI Brochure",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1E",
+    "17"
+   ]
+  },
+  "mes": {
+   "id": "mes",
+   "area": "Ciencias físicas, materiales y medición",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "JCGM · GUM y VIM",
+   "url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+   "orientacion": "Distingue vocabulario de medición de métodos para evaluar incertidumbre. Identifica la edición consultada.",
+   "buscar": "uncertainty",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1E"
+   ]
+  },
+  "met": {
+   "id": "met",
+   "area": "Ciencias físicas, materiales y medición",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "NIST · Uncertainty of Measurement",
+   "url": "https://physics.nist.gov/cuu/Uncertainty/",
+   "orientacion": "Compara componentes de tipo A y B, incertidumbre combinada y expandida.",
+   "buscar": "Expanded uncertainty",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1E",
+    "17"
+   ]
+  },
+  "fq": {
+   "id": "fq",
+   "area": "Ciencias físicas, materiales y medición",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "Descartes EDAD · Física y Química 4.º",
+   "url": "https://proyectodescartes.org/EDAD/fyq_4eso.htm",
+   "orientacion": "Explora movimiento, fuerzas, trabajo, energía y ondas antes del tratamiento con cálculo.",
+   "buscar": "Trabajo y energía",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "17"
+   ]
+  },
+  "ph1": {
+   "id": "ph1",
+   "area": "Ciencias físicas, materiales y medición",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "OpenStax en LibreTexts · University Physics I",
+   "url": "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)",
+   "orientacion": "Capítulos de unidades, movimiento, leyes de Newton, energía y ondas. Contrasta gráficos y ecuaciones.",
+   "buscar": "Waves",
+   "fecha": "2026-12-19",
+   "acceso": "Enlace bibliográfico. Reservar para lectura humana y comprobar condiciones de uso de la edición. Evitar ingestión en IA.",
+   "atajos": [],
+   "modulos": [
+    "17"
+   ]
+  },
+  "phys3": {
+   "id": "phys3",
+   "area": "Ciencias físicas, materiales y medición",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "OpenStax en LibreTexts · University Physics II",
+   "url": "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)",
+   "orientacion": "Cruza termodinámica con carga, campo, potencial y circuitos de corriente continua.",
+   "buscar": "Electric Potential",
+   "fecha": "2026-12-19",
+   "acceso": "Enlace bibliográfico. Reservar para lectura humana y comprobar condiciones de uso de la edición. Evitar ingestión en IA.",
+   "destino_consultado": "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)",
+   "atajos": [],
+   "modulos": [
+    "17",
+    "2V"
+   ]
+  },
+  "elect": {
+   "id": "elect",
+   "area": "Electrónica y diseño digital",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "All About Circuits · Direct Current",
+   "url": "https://www.allaboutcircuits.com/textbook/direct-current/",
+   "orientacion": "Estudia tensión, corriente, resistencia, ley de Ohm y redes serie-paralelo. Calcula antes de simular.",
+   "buscar": "Ohm",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "17",
+    "2W"
+   ]
+  },
+  "analog": {
+   "id": "analog",
+   "area": "Electrónica y diseño digital",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "All About Circuits · Textbook",
+   "url": "https://www.allaboutcircuits.com/textbook/",
+   "orientacion": "Amplía con CA, semiconductores, amplificadores y circuitos digitales.",
+   "buscar": "Semiconductors",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "17",
+    "2W",
+    "2X"
+   ]
+  },
+  "spice": {
+   "id": "spice",
+   "area": "Electrónica y diseño digital",
+   "tipo": "Práctica",
+   "idioma": "EN",
+   "nombre": "Falstad · Circuit Simulator",
+   "url": "https://www.falstad.com/circuit/",
+   "orientacion": "Simula un divisor y una red RC, varía un elemento y describe la respuesta temporal. Requiere navegador.",
+   "buscar": "voltage",
+   "fecha": "2026-12-19",
+   "acceso": "Página de entrada comprobada. El laboratorio, la corrección o partes del curso pueden requerir cuenta, entorno o equipamiento.",
+   "atajos": [],
+   "modulos": [
+    "17",
+    "2W"
+   ]
+  },
+  "cmos": {
+   "id": "cmos",
+   "area": "Electrónica y diseño digital",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Computation Structures · §6 CMOS",
+   "url": "https://computationstructures.org/notes/cmos/notes.html",
+   "orientacion": "Explica redes de transistores y verifica la tabla de un inversor y una NAND.",
+   "buscar": "MOSFET",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "18",
+    "17",
+    "2X"
+   ]
+  },
+  "su": {
+   "id": "su",
+   "area": "Primeros programas y herramientas",
+   "tipo": "Práctica",
+   "idioma": "ES",
+   "nombre": "Canterbury · CS Unplugged",
+   "url": "https://www.csunplugged.org/es/topics/",
+   "orientacion": "Empieza con tarjetas binarias. Filtra las actividades marcadas como disponibles en español.",
+   "buscar": "Números binarios",
+   "fecha": "2026-12-19",
+   "acceso": "Traducción o materiales de apoyo con posibles secciones en otro idioma.",
+   "atajos": [],
+   "modulos": [
+    "10",
+    "1G"
+   ]
+  },
+  "csf": {
+   "id": "csf",
+   "area": "Primeros programas y herramientas",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Canterbury · Computer Science Field Guide",
+   "url": "https://www.csfieldguide.org.nz/en/chapters/",
+   "orientacion": "Algoritmos, representación, compresión y control de errores. Abre un interactivo y explica una predicción.",
+   "buscar": "Data Representation",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "10",
+    "19",
+    "1I",
+    "1G",
+    "18",
+    "2T"
+   ]
+  },
+  "uc": {
+   "id": "uc",
+   "area": "C, arquitectura y memoria",
+   "tipo": "Referencia",
+   "idioma": "EN",
+   "nombre": "Unicode 16 · Core Specification",
+   "url": "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-2/",
+   "orientacion": "Capítulo 2. Distingue carácter, punto de código y unidad de codificación y cuenta bytes de un texto.",
+   "buscar": "Encoding Forms",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "1G"
+   ]
+  },
+  "cput": {
+   "id": "cput",
+   "area": "C, arquitectura y memoria",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Computation Structures · Information",
+   "url": "https://computationstructures.org/notes/information/notes.html",
+   "orientacion": "Comienza por información, bits y codificación. El índice conduce a abstracción digital y arquitectura.",
+   "buscar": "Digital Abstraction",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [
+    {
+     "seccion": "4. Circuits",
+     "url": "https://computationstructures.org/notes/circuits/notes.html"
+    },
+    {
+     "seccion": "5. The Digital Abstraction",
+     "url": "https://computationstructures.org/notes/digitalabstraction/notes.html"
+    },
+    {
+     "seccion": "9. Finite State Machines",
+     "url": "https://computationstructures.org/notes/fsms/notes.html"
+    },
+    {
+     "seccion": "11. Performance Measures",
+     "url": "https://computationstructures.org/notes/performance/notes.html"
+    },
+    {
+     "seccion": "14. Instruction Set Architectures",
+     "url": "https://computationstructures.org/notes/isas/notes.html"
+    }
+   ],
+   "modulos": [
+    "1G",
+    "18"
+   ]
+  },
+  "cal3": {
+   "id": "cal3",
+   "area": "Talleres de profundización",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "OpenStax · Cálculo 1, capítulo 2",
+   "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-introduccion",
+   "orientacion": "Busca el límite y su definición precisa. Construye una función con discontinuidad evitable. Solo enlace.",
+   "buscar": "El límite de una función",
+   "fecha": "2026-12-19",
+   "acceso": "Enlace bibliográfico. Reservar para lectura humana y comprobar condiciones de uso de la edición. Evitar ingestión en IA.",
+   "atajos": [
+    {
+     "seccion": "2.2 El límite de una función",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-2-el-limite-de-una-funcion"
+    },
+    {
+     "seccion": "2.3 Las leyes de los límites",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-3-las-leyes-de-los-limites"
+    },
+    {
+     "seccion": "2.5 La definición precisa de un límite",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-5-la-definicion-precisa-de-un-limite"
+    }
+   ],
+   "modulos": [
+    "15"
+   ]
+  },
+  "cal4": {
+   "id": "cal4",
+   "area": "Talleres de profundización",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "OpenStax · Cálculo 1, capítulo 3",
+   "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-introduccion",
+   "orientacion": "Conecta tasa de cambio, tangente y regla de la cadena. Solo enlace.",
+   "buscar": "Definir la derivada",
+   "fecha": "2026-12-19",
+   "acceso": "Enlace bibliográfico. Reservar para lectura humana y comprobar condiciones de uso de la edición. Evitar ingestión en IA.",
+   "atajos": [
+    {
+     "seccion": "3.1 Definir la derivada",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-1-definir-la-derivada"
+    },
+    {
+     "seccion": "3.6 La regla de la cadena",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-6-la-regla-de-la-cadena"
+    }
+   ],
+   "modulos": [
+    "15"
+   ]
+  },
+  "cal5": {
+   "id": "cal5",
+   "area": "Talleres de profundización",
+   "tipo": "Libro o lectura",
+   "idioma": "ES",
+   "nombre": "OpenStax · Cálculo 1, capítulo 5",
+   "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-introduccion",
+   "orientacion": "Relaciona integral definida y teorema fundamental. Solo enlace.",
+   "buscar": "La integral definida",
+   "fecha": "2026-12-19",
+   "acceso": "Enlace bibliográfico. Reservar para lectura humana y comprobar condiciones de uso de la edición. Evitar ingestión en IA.",
+   "atajos": [
+    {
+     "seccion": "5.2 La integral definida",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-2-la-integral-definida"
+    },
+    {
+     "seccion": "5.3 El teorema fundamental del cálculo",
+     "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-3-el-teorema-fundamental-del-calculo"
+    }
+   ],
+   "modulos": [
+    "15"
+   ]
+  },
+  "mathat": {
+   "id": "mathat",
+   "area": "Talleres de profundización",
+   "tipo": "Libro o lectura",
+   "idioma": "EN",
+   "nombre": "Math Is Fun · Círculo unitario",
+   "url": "https://www.mathsisfun.com/geometry/unit-circle.html",
+   "orientacion": "Lee el seno y el coseno como coordenadas y analiza los signos por cuadrante.",
+   "buscar": "radians",
+   "fecha": "2026-12-19",
+   "acceso": "Índice, ficha o texto consultable. Comprobar disponibilidad del recurso enlazado.",
+   "atajos": [],
+   "modulos": [
+    "13"
+   ]
+  }
+ },
+ "cs2023": [
+  {
+   "unidad": "MSF-Discrete",
+   "area": "MSF",
+   "tema": "Discrete Mathematics",
+   "pagina": 125,
+   "modulo": "14",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=125",
+   "fuente_apoyo": "mcs"
+  },
+  {
+   "unidad": "MSF-Probability",
+   "area": "MSF",
+   "tema": "Probability",
+   "pagina": 126,
+   "modulo": "16",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=126",
+   "fuente_apoyo": "ss"
+  },
+  {
+   "unidad": "MSF-Calculus",
+   "area": "MSF",
+   "tema": "Calculus",
+   "pagina": 130,
+   "modulo": "15",
+   "estado": "Vínculo propuesto",
+   "pendiente": "",
+   "url": "https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf#page=130",
+   "fuente_apoyo": "calx"
+  }
+ ],
+ "version": "3.0",
+ "puentes": [
+  "dato-e-informacion",
+  "representacion",
+  "correspondencia-uno-a-uno",
+  "magnitud-y-orden",
+  "comparacion-de-cantidades",
+  "agrupacion-decimal",
+  "lectura-de-tablas",
+  "objeto",
+  "propiedad",
+  "definicion",
+  "logica",
+  "imp",
+  "predicado",
+  "cuantificador",
+  "prueba"
+ ]
+}

@@ -8,6 +8,10 @@ requiere:
   - circuito
 prueba: Explica Ley de Ohm con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "17"
+bases_propuestas:
+  - circuito
+  - resistencia
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

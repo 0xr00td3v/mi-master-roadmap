@@ -2,9 +2,12 @@
 id: revision-por-pares
 titulo: Revisión por pares
 area: metodo-cientifico-y-empirico
-requiere: []
+requiere:
+  - etica-de-publicacion
+  - revision-independiente
 prueba: Explica Revisión por pares con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "43"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -17,6 +17,7 @@ mecanismo: La pertenencia determina la igualdad de conjuntos. Enumerar dos veces
 prueba: ¿Qué se pierde al convertir una lista en conjunto?
 contraste: Multiplicidades y orden de aparición.
 nucleo: true
+modulo: "14"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

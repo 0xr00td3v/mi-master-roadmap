@@ -4,9 +4,11 @@ titulo: Restricción de diseño
 area: fundamentos-de-programacion
 temario:
   - cs-sdf-practices
-requiere: []
+requiere:
+  - necesidad
 prueba: Explica Restricción de diseño con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 2H
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -2,9 +2,12 @@
 id: reproducibilidad
 titulo: Reproducibilidad
 area: metodo-cientifico-y-empirico
-requiere: []
+requiere:
+  - revision-de-codigo
+  - registro-de-observaciones
 prueba: Explica Reproducibilidad con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: "31"
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -4,9 +4,12 @@ titulo: Validación de entradas
 area: seguridad
 temario:
   - cs-sec-coding
-requiere: []
+requiere:
+  - contrato
+  - entrada-de-usuario
 prueba: Explica Validación de entradas con un ejemplo propio y un caso límite.
 nucleo: false
+modulo: 2C
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

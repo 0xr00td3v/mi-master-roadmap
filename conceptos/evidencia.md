@@ -11,6 +11,9 @@ mecanismo: "Conserva procedencia, observación y paso inferencial por separado."
 prueba: ¿Dos artículos que citan el mismo ensayo son dos ensayos?
 contraste: Ambos dependen de una misma medición.
 nucleo: false
+modulo: "11"
+bases_propuestas:
+  - logica
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

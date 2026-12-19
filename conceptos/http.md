@@ -20,6 +20,9 @@ mecanismo: "Métodos, recursos, cabeceras y estados dan semántica. Aquí seguim
 prueba: ¿Un código 404 prueba que falló la conexión TCP?
 contraste: "Es una respuesta HTTP recibida, incluso si procede de un intermediario."
 nucleo: false
+modulo: 1D
+bases_propuestas:
+  - modelo-cliente-servidor
 leido: false
 estado_redaccion: sin-revisar
 autor_esqueleto: importado

@@ -11,6 +11,7 @@ mecanismo: Una propiedad asigna a cada objeto un valor o una condición. Dos lib
 prueba: ¿Basta el color para identificar un coche?
 contraste: Dos coches rojos comparten color sin ser el mismo.
 nucleo: true
+modulo: "11"
 leido: false
 estado_redaccion: borrador
 autor_esqueleto: ia

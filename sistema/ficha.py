@@ -10,9 +10,15 @@ import re
 
 ORDER = ("id", "titulo", "aliases", "area", "temario", "requiere", "recomienda", "mecanismos",
          "se_aplica_en", "contrasta_con", "parte_de", "lecturas", "problema", "mecanismo",
-         "prueba", "contraste", "nucleo", "nivel", "leido", "estado_redaccion", "autor_esqueleto")
+         "prueba", "contraste", "nucleo", "nivel", "modulo", "desarrollo", "bases_propuestas",
+         "leido", "estado_redaccion", "autor_esqueleto")
 LISTS = {"aliases", "temario", "requiere", "recomienda", "mecanismos", "se_aplica_en",
-         "contrasta_con", "parte_de", "lecturas"}
+         "contrasta_con", "parte_de", "lecturas", "bases_propuestas"}
+# Grado de desarrollo editorial (distinto del progreso de aprendizaje ○ ✓ ●):
+#   pendiente  solo título, módulo y bases: falta investigar y escribir
+#   ficha      ficha de referencia: resumen, fuentes, prueba
+#   leccion    lección completa: entender, hacer, profundizar, evaluación y fuentes
+DEVELOPMENT = ("pendiente", "ficha", "leccion")
 RELATIONS = ("recomienda", "mecanismos", "se_aplica_en", "contrasta_con", "parte_de")
 STATES = ("borrador", "sin-revisar", "revisado")
 AUTHORS = ("propio", "ia", "importado")
@@ -140,9 +146,15 @@ def validate(fields, body, key):
     errors = []
     if fields.get("id") != key or not re.fullmatch("[a-z][a-z0-9-]*", key or ""):
         errors.append("id distinto del nombre de archivo")
-    for name in ("titulo", "area", "prueba"):
+    stage = fields.get("desarrollo", "ficha")
+    if stage not in DEVELOPMENT:
+        errors.append("desarrollo debe ser " + " | ".join(DEVELOPMENT))
+    required = ("titulo",) if stage == "pendiente" else ("titulo", "prueba")
+    for name in required:
         if not isinstance(fields.get(name), str) or not fields[name].strip():
             errors.append(f"falta {name}")
+    if not fields.get("area") and not fields.get("modulo"):
+        errors.append("falta area o modulo")
     if fields.get("estado_redaccion") not in STATES:
         errors.append("estado_redaccion debe ser " + " | ".join(STATES))
     if fields.get("autor_esqueleto") not in AUTHORS:
