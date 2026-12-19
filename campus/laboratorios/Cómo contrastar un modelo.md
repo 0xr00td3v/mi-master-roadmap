@@ -17,6 +17,8 @@ $$
 > [!tip]- Predicción antes de medir
 > En esta aproximación ω²=g/L y T=2π√(L/g). El cociente L/g tiene unidades de segundos cuadrados. Cuadruplicar L duplica el periodo. El periodo del modelo lineal es independiente de la amplitud. El péndulo ideal sin linealizar sí depende de ella.
 
+%% web:grafica pendulo %%
+
 **Experimento**. En [PhET, laboratorio de péndulo](https://phet.colorado.edu/es/simulations/pendulum-lab) conserva gravedad y rozamiento, elige una amplitud pequeña y dos longitudes con razón cuatro. Cronometra diez ciclos y divide por diez. Repite partiendo de una amplitud grande. Anota la configuración, el criterio para un ciclo completo y el error frente al modelo lineal. Una simulación contrasta dos modelos. Para contrastar con el mundo hacen falta datos físicos.
 
 ## Señales · ¿Qué destruye una medición?

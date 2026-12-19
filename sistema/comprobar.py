@@ -12,7 +12,7 @@ def check():
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)/"boveda"
         shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns(
-            ".git", ".obsidian", "__pycache__", "privado", "avance.json", ".venv"))
+            ".git", ".obsidian", "__pycache__", "privado", "avance.json", ".venv", "node_modules", "dist", ".build-*"))
 
         def run(*args):
             print("→", *args, flush=True)

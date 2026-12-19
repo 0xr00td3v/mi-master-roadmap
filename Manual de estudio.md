@@ -1,5 +1,7 @@
 # Manual de estudio
 
+**[[13 · Atlas web|Leer, escribir y explorar en la web]]** · Desde la raíz ejecuta `python3 estudio.py web`.
+
 **[[Campus|Campus y herramientas]]** · [[Cuaderno.pdf|Plantillas en PDF]] · [[Evaluación y calendario|Organizar mi semana]]
 
 **[[00 · Guía completa|Guía completa por capítulos]]** · [[01 · Primer día|Primera sesión]]

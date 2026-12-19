@@ -404,7 +404,7 @@ Explora por debajo · [[Atlas por capas#Sistema operativo|Sistema operativo]] ·
 
 La pertenencia determina la igualdad de conjuntos. Enumerar dos veces un miembro no cambia el conjunto.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conjunto)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Conjunto) · [[Def · Conjunto]]
 
 Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
 
@@ -425,7 +425,7 @@ Hacia arriba · [[Atlas por capas#Número natural|Número natural]] · [[Atlas p
 
 En un punto del dominio que también es de acumulación, la continuidad exige que el límite coincida con el valor de la función. Hay que comprobar las dos cosas.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Continuidad)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Continuidad) · [[Def · Continuidad]]
 
 Base para este ejemplo · [[Atlas por capas#Límite|Límite]] · [[Atlas por capas#Función|Función]]
 
@@ -522,7 +522,7 @@ Explora por debajo · [[Atlas por capas#Juicio de valor|Juicio de valor]]
 
 En «para cada x existe un y» el testigo puede depender de x. Si el mismo y debe servir a todos, la exigencia cambia.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cuantificador)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Cuantificador) · [[Def · Cuantificador]]
 
 Base para este ejemplo · [[Atlas por capas#Proposición|Proposición]] · [[Atlas por capas#Conjunto|Conjunto]]
 
@@ -642,7 +642,7 @@ Explora por debajo · [[Atlas por capas#Contrato|Contrato]] · [[Atlas por capas
 
 En la recta real usa el valor absoluto de la diferencia. La distancia no es negativa y respeta la desigualdad triangular.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Distancia)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Distancia) · [[Def · Distancia]]
 
 Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]]
 
@@ -819,7 +819,7 @@ Hacia arriba · [[Atlas por capas#Muestra estadística|Muestra estadística]] ·
 
 El denominador positivo fija partes iguales de la unidad y el numerador cuántas tomas. Multiplicar ambos por el mismo entero positivo preserva la razón.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Fracci%C3%B3n) · [[Def · Fracción]]
 
 Base para este ejemplo · [[Atlas por capas#Número natural|Número natural]] · [[Atlas por capas#División|División]]
 
@@ -857,7 +857,7 @@ Explora por debajo · [[Atlas por capas#Evidencia|Evidencia]]
 
 Exige una salida para cada entrada del dominio y que sea única.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Funci%C3%B3n) · [[Def · Función]]
 
 Base para este ejemplo · [[Atlas por capas#Relación|Relación]]
 
@@ -1148,7 +1148,7 @@ Explora por debajo · [[Atlas por capas#Medición|Medición]]
 
 Para toda tolerancia positiva de salida debe existir un radio positivo de entrada que funcione en todo el entorno perforado del dominio. El punto debe ser de acumulación.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%ADmite)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=L%C3%ADmite) · [[Def · Límite]]
 
 Base para este ejemplo · [[Atlas por capas#Función|Función]] · [[Atlas por capas#Distancia|Distancia]] · [[Atlas por capas#Cuantificador|Cuantificador]]
 
@@ -1394,7 +1394,7 @@ Explora por debajo · [[Atlas por capas#Suma|Suma]]
 
 La cardinalidad finita se conserva con un emparejamiento uno a uno y exhaustivo.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20natural)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=N%C3%BAmero%20natural) · [[Def · Número natural]]
 
 Base para este ejemplo · [[Atlas por capas#Conjunto|Conjunto]]
 
@@ -1432,7 +1432,7 @@ Explora por debajo · [[Atlas por capas#Fracción|Fracción]] · [[Atlas por cap
 
 Fija qué propiedades importan para la pregunta y qué cambios conservan la identidad.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Objeto)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Objeto) · [[Def · Objeto]]
 
 Hacia arriba · [[Atlas por capas#Modelo|Modelo]] · [[Atlas por capas#Juicio de valor|Juicio de valor]] · [[Atlas por capas#Conjunto|Conjunto]] · [[Atlas por capas#Definición|Definición]] · [[Atlas por capas#Igualdad|Igualdad]]
 
@@ -1630,7 +1630,7 @@ Hacia arriba · [[Atlas por capas#Memoria virtual|Memoria virtual]] · [[Atlas p
 
 Fija una interpretación y las condiciones de verdad. En lógica clásica hay dos valores.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proposici%C3%B3n)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Proposici%C3%B3n) · [[Def · Proposición]]
 
 Base para este ejemplo · [[Atlas por capas#Objeto|Objeto]]
 
@@ -1767,7 +1767,7 @@ Hacia arriba · [[Atlas por capas#Procesador|Procesador]]
 
 Selecciona pares de un producto cartesiano. Un elemento puede relacionarse con varios.
 
-[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Relaci%C3%B3n)
+[Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Relaci%C3%B3n) · [[Def · Relación]]
 
 Base para este ejemplo · [[Atlas por capas#Conjunto|Conjunto]]
 

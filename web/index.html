@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; object-src blob:; frame-src blob:; base-uri 'none'; form-action 'none'">
+<title>Atlas · Master Roadmap</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%230554bd'/%3E%3Cpath d='M7 24L16 6 25 24M10 18H22' stroke='white' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<style>/*ESTILOS*/</style>
+</head>
+<body>
+<a href="#main" class="skip">Ir al artículo</a>
+<header><div class="bar">
+<button class="menu icon" data-action="menu" aria-label="Navegación" data-icon="Menu"></button>
+<a href="#/idea-derivada" class="brand" aria-label="Atlas, inicio">
+<svg width="45" height="45" viewBox="0 0 48 48" stroke="currentColor" stroke-width="1.35" fill="none" aria-hidden="true">
+<g transform="rotate(-21 24 24)"><circle cx="24" cy="24" r="19.7" stroke-width="1.8"/>
+<ellipse cx="24" cy="24" rx="9.7" ry="19.7"/><path d="M24 4v40M4 24h40M7 14q17 8 34 0M7 34q17-8 34 0"/>
+</g><path d="M9 24C-9 47 12 41 26 32S55 5 38 11" stroke="var(--bg)" stroke-width="4"/>
+<path d="M9 24C-9 47 12 41 26 32S55 5 38 11" stroke-width="1.9"/><circle cx="41" cy="20" r="2.5" fill="currentColor"/>
+</svg>
+<span>Atlas<small>MASTER ROADMAP</small></span></a>
+<nav id="primary" aria-label="Principal">
+<a href="#/conceptos">Enciclopedia</a><a href="#/rutas">Rutas</a>
+<a href="#/biblioteca">Biblioteca</a><a href="#/grafo/derivada">Grafo</a>
+</nav>
+<div class="find">
+<button id="open-search" data-action="buscar" aria-label="Buscar en el atlas"><i data-icon="Search"></i><span>Buscar en el atlas</span><kbd>/</kbd></button>
+</div>
+<button id="theme" class="icon" data-action="theme" title="Cambiar tema" aria-label="Cambiar tema"></button>
+<button class="btn notebook" data-action="notebook" aria-label="Cuaderno"><i data-icon="NotebookPen"></i><span>Cuaderno</span></button>
+</div></header>
+<main id="main" tabindex="-1"><noscript>Activa JavaScript para leer las notas y recorrer el atlas.</noscript></main>
+<aside id="pad" hidden aria-label="Cuaderno de estudio"></aside>
+<dialog id="searchbox" aria-label="Buscador">
+<div class="searchrow"><i data-icon="Search"></i><input type="search" id="q" placeholder="Buscar conceptos, temas y lecturas…" aria-label="Consulta" autocomplete="off"><button data-action="close" class="icon" aria-label="Cerrar" data-icon="X"></button></div>
+<div id="results"></div>
+</dialog>
+<dialog id="popup" aria-label="Herramientas"></dialog>
+<div id="peek" hidden></div><div id="toast" hidden role="status"></div>
+<script id="data" type="application/json">/*DATOS*/</script>
+<script>/*APLICACION*/</script>
+</body></html>

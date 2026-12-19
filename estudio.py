@@ -225,6 +225,9 @@ def main():
     panel = commands.add_parser("hoy").add_mutually_exclusive_group()
     panel.add_argument("--privado", action="store_true", help="Usar Mi día.md en aula/privado")
     panel.add_argument("--compartido", action="store_true", help="Volver a escribir en Hoy.md")
+    web = commands.add_parser("web", help="Campus local y publicación estática")
+    web.add_argument("accion", choices=["servir", "construir", "indexar", "validar"], nargs="?", default="servir")
+    web.add_argument("--puerto", type=int, default=4321)
     arxiv.register(commands)
     pausas.register(commands)
     capas.register(commands)
@@ -244,6 +247,9 @@ def main():
     for name in ("titulo", "url", "tema"):
         sub.add_argument(name)
     a = parser.parse_args()
+    if a.cmd == "web":
+        from sistema import sitio
+        return sitio.run(a)
     if a.cmd in capas.COMMANDS:
         return capas.run(a, conceptos)
     if a.cmd in pausas.COMANDOS:
