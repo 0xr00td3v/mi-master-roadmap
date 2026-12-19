@@ -3,19 +3,22 @@
 // conexión); el HTML suelto lo descarga de jsDelivr la primera vez.
 const VERSION = '0.27.7'
 const CDN = `https://cdn.jsdelivr.net/pyodide/v${VERSION}/full/`
-const base = () => (location.protocol.startsWith('http') ? location.origin + '/pyodide/' : CDN)
+// Primero los archivos servidos por estudio.py web (sin conexión); si no están, la copia pública.
+const bases = () => (location.protocol.startsWith('http') ? [location.origin + '/pyodide/', CDN] : [CDN])
 
 const WORKER = `
 let py = null
 self.onmessage = async (e) => {
-  const { base, codigo, pruebas } = e.data
-  try {
-    if (!py) {
+  const { bases, codigo, pruebas } = e.data
+  for (const base of py ? [] : bases) {
+    try {
       importScripts(base + 'pyodide.js')
       py = await loadPyodide({ indexURL: base })
-    }
-  } catch (err) {
-    postMessage({ estado: 'sin-python', error: String(err && err.message || err) })
+      break
+    } catch (err) {}
+  }
+  if (!py) {
+    postMessage({ estado: 'sin-python' })
     return
   }
   let salida = ''
@@ -73,7 +76,7 @@ export function ejecutar(codigo, pruebas = '') {
       if (e.data.estado !== 'sin-python') cargado = true
       resolve(e.data)
     }
-    worker.postMessage({ base: base(), codigo, pruebas })
+    worker.postMessage({ bases: bases(), codigo, pruebas })
   })
 }
 

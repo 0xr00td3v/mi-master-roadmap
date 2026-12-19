@@ -353,7 +353,10 @@ function despues() {
   articulo.innerHTML = `<h1>Después de las doce</h1>
     <p>Ya comparaste, contaste, escribiste pasos, decidiste, repetiste, recordaste, codificaste en binario y probaste un programa. Elige la siguiente pregunta: cada una retoma algo que acabas de hacer.</p>
     <div class="puertas ancho">${opciones.map(([q, d, k]) => `<a class="puerta" href="${url(k)}"><strong>${esc(q)}</strong><span>${esc(d)}</span><small>${etiqueta(k)} ${esc(C[k]?.t || '')}</small></a>`).join('')}</div>
-    <p>El destino del ciclo básico es un proyecto: un contador que expresas en papel, en una tabla y en un programa. Mira el <a href="#/-/roadmap">roadmap</a> o la ruta «Inicio por la práctica» en <a href="#/-/rutas">rutas</a>.</p>`
+    <h2>Lecciones para el camino</h2>
+    <p>${['valor-posicional', 'sistema-binario', 'asignacion', 'condicional', 'bucle', 'caso-de-prueba'].map((k) => `${marca(k)} ${enlace(k)}`).join(' · ')}</p>
+    <h2>La meta del ciclo básico</h2>
+    <p>${enlace('proyecto-contador', 'Proyecto: un contador')}, el mismo comportamiento en papel, en una tabla y en un programa con pruebas. Cuando lo defiendas, habrás cerrado el ciclo básico. Para lo demás: <a href="#/-/hoy">Hoy</a>, el <a href="#/-/roadmap">roadmap</a> o las <a href="#/-/rutas">rutas</a>.</p>`
 }
 
 /* ---------- Ya sé algo: diagnóstico ---------- */
