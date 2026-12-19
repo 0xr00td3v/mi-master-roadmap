@@ -70,7 +70,7 @@ Ver también (relación citada por CS2023 en los temas de esta unidad):
 
 **Pregunta del área** · ¿Qué hace posible cambiar de tarea conservando el circuito y cambiando solo la información almacenada? [[von-neumann-1945|Lectura de contexto]]
 
-**Idea de base** · ¿Cómo codificar una elección entre dos alternativas?
+**Idea de base** · ¿Cuántas cosas distintas puedo distinguir con marcas de sí o no?
 
 Interpreta el patrón 11111111 con y sin signo en complemento a dos. Señala qué dato falta para elegir la lectura.
 
@@ -92,7 +92,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-ar-representati
 **Meta** · explica con un ejemplo «Overview and history of computer architecture» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Localidad espacial
-> {'id': 'bit', 'nombre': 'Bit', 'alias': ['binario', 'bits', 'información'], 'base': ['numero'], 'ayuda': ['logica'], 'debajo': ['puerta'], 'problema': '¿Cómo codificar una elección entre dos alternativas?', 'mecanismo': 'Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.', 'prueba': '¿Cuántas palabras distintas producen tres posiciones binarias libres?', 'contraste': 'Ocho. Cada posición duplica las combinaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Bit', 'pendiente': False}
+> {'id': 'bit', 'nombre': 'Bit', 'alias': ['binario', 'bits', 'información'], 'base': ['numero'], 'ayuda': ['logica'], 'debajo': ['puerta'], 'problema': '¿Cuántas cosas distintas puedo distinguir con marcas de sí o no?', 'mecanismo': 'Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.', 'prueba': '¿Cuántos bits hacen falta para dar 100 códigos distintos y por qué?', 'contraste': 'Ocho. Cada posición duplica las combinaciones.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Bit', 'pendiente': False}
 >
 > Una línea de 64 bytes contiene 16 enteros de 4 bytes si el primero está alineado al inicio.
 >
