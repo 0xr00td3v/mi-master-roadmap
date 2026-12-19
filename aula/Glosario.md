@@ -108,7 +108,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[grafo|Grafo]]** (grafos, teoría de grafos) — Conserva vértices y aristas.
 ## H
 - **[[hdl|HDL]]** (hardware description language) — 
-- **[[hexadecimal|Hexadecimal]]** (hex, hexadecimales) — 
+- **[[hexadecimal|Hexadecimal]]** (hex, hexadecimales) — La base dieciséis usa las cifras del 0 al 9 y de la A a la F.
 - **[[hilo|Hilo]]** (hilos, thread) — 
 - **[[hiperparametro|Hiperparámetro]]** (hiperparámetros, hyperparameter) — 
 - **[[hipotesis|Hipótesis]]** (hipótesis científica) — Deriva una predicción para una situación nueva bajo cada explicación.
@@ -122,6 +122,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[indice|Índice]]** (índices, índice de base de datos, index) — Una estructura auxiliar traduce claves en accesos a filas o datos.
 - **[[induccion|Inducción matemática]]** (inducción, principio de inducción) — Fija un caso inicial.
 - **[[inferencia|Inferencia]]** (razonamiento, deducción, argumentación) — Separa validez deductiva, apoyo empírico y premisas de valor.
+- **[[instruccion-de-maquina|Instrucción de máquina]]** — En Beta las instrucciones se dividen en campos.
 - **[[integral|Integral]]** (integración) — En una integral de Riemann suma altura por ancho y exige un límite común cuando el mayor ancho tiende a cero, independientemente de las muestras.
 - **[[interprete-de-ordenes|Intérprete de órdenes]]** (shell) — 
 - **[[intervalo-semiabierto|Intervalo semiabierto]]** (half-open interval) — 
@@ -197,6 +198,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[registro|Registro]]** (registro de procesador) — Un registro de datos mantiene bits que una instrucción puede consultar o cambiar.
 - **[[regresion-lineal|Regresión lineal]]** (linear regression) — 
 - **[[relacion|Relación]]** (relaciones, relación binaria) — Selecciona pares de un producto cartesiano.
+- **[[reloj-digital|Reloj digital]]** — En un sistema con un reloj compartido, los flancos activos coordinan la actualización de los elementos que guardan datos.
 - **[[reproducibilidad|Reproducibilidad]]** — 
 - **[[resolucion-de-imagen|Resolución de imagen]]** — El formato PNG declara por separado ancho y alto en píxeles, ambos positivos.
 - **[[restriccion-de-diseno|Restricción de diseño]]** — 

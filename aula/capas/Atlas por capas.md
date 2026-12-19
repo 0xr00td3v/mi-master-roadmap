@@ -1335,11 +1335,13 @@ Explica HDL con un ejemplo propio y un caso límite.
 
 ## Hexadecimal
 
+**¿Cómo copio ocho luces encendidas o apagadas usando solo dos signos?**
+
 Ficha · [[hexadecimal|Hexadecimal]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Hexadecimal)
 
 Base para este ejemplo · [[conversion-entre-bases|Conversión entre bases]]
 
-Explica Hexadecimal con un ejemplo propio y un caso límite.
+Traduce 10100101 a dos cifras, recupera las luces y justifica por qué cada cifra representa cuatro posiciones.
 
 ## Hilo
 
@@ -1540,6 +1542,16 @@ Si llueve se moja el patio y el patio está mojado, ¿se sigue que llovió?
 
 > [!tip]- Contraste después del intento
 > Un riego sin lluvia satisface las dos premisas y hace falsa la conclusión. Eso basta para invalidar la deducción.
+
+## Instrucción de máquina
+
+**¿Cómo distingue una máquina qué debe hacer y con qué cantidad?**
+
+Ficha · [[instruccion-de-maquina|Instrucción de máquina]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Instrucci%C3%B3n%20de%20m%C3%A1quina)
+
+Base para este ejemplo · [[bit|Bit]]
+
+Interpreta 0011, 0110 y 1001 con la tabla de la lección. Anota el resultado de cada paso.
 
 ## Integral
 
@@ -2539,6 +2551,16 @@ Hacia arriba · [[funcion|Función]] · [[grafo|Grafo]] · [[orden|Orden]] · [[
 
 > [!tip]- Contraste después del intento
 > Sí, dos pares con primera componente común son válidos.
+
+## Reloj digital
+
+**¿Cómo hago que un contador avance al encender una luz, sin repetir mientras sigue encendida?**
+
+Ficha · [[reloj-digital|Reloj digital]] · [Wikipedia](https://es.wikipedia.org/wiki/Special:Search?search=Reloj%20digital)
+
+Base para este ejemplo · [[bit|Bit]]
+
+Marca las subidas en 01100110 y explica qué pasaría si contaras todos los unos.
 
 ## Reproducibilidad
 

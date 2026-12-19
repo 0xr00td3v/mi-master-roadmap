@@ -14,16 +14,16 @@ Registro persistente del encargo [01_CLAUDE.md](01_CLAUDE.md). Si se corta el tr
 | 6 · Vista Hoy e inicio simplificado | hecho | `navegador.py`; `Inicio.md` con una sola entrada; Obsidian oculta el temario anterior |
 | 7 · Lecciones del camino principal y proyecto de salida | 9 nuevas | `test_atlas3`: secciones, citas, bloques de Python que compilan |
 
-Último identificador trabajado: `compresion-sin-perdidas` (1G, borrador).
+Último identificador trabajado: `instruccion-de-maquina` (18, borrador).
 
 ## Qué hay, con honestidad
 
 | Tipo | Cantidad | Qué significa |
 | --- | --- | --- |
 | Actividades listas | 12 | Entrada desde cero, con pista, ayuda por error, segundo intento, caso nuevo y solución separada |
-| Lecciones | 26 | Entender, hacer, profundizar, errores, ejercicios con solución (varios ejecutables en la web), evaluación y fuentes consultadas |
-| Fichas de referencia | 183 | Las fichas anteriores: problema, prueba, a veces resumen citado; 13 son borradores |
-| Pendientes | 1 024 | Título, módulo, bases propuestas y fuentes del módulo. **No** son lecciones y la web lo dice |
+| Lecciones | 29 | Entender, hacer, profundizar, errores, ejercicios con solución (varios ejecutables en la web), evaluación y fuentes consultadas |
+| Fichas de referencia | 182 | Las fichas anteriores: problema, prueba, a veces resumen citado; 13 son borradores |
+| Pendientes | 1 022 | Título, módulo, bases propuestas y fuentes del módulo. **No** son lecciones y la web lo dice |
 | Módulos / áreas / ramas / rutas | 89 / 9 / 60 / 27 | Navegables; sus preguntas, retos y fuentes vienen del paquete |
 | Ítems de diagnóstico | 9 | Dos casos distintos cada uno; un fallo remite a un concepto concreto |
 | Metas («quiero aprender…») | 6 | Transformer (4 modos), foto, CPU, web, buscador, primer programa |
@@ -42,6 +42,13 @@ Lecciones: `funcion-con-parametros`, `acarreo`, `demostracion-por-casos` (las tr
 - Cuatro pendientes de 1G pasan a lecciones en borrador. En orden, `utf-8`, `resolucion-de-imagen`, `muestreo-de-audio` y `compresion-sin-perdidas`. La lección de píxel ya estaba escrita.
 - Fuentes abiertas y leídas en los apartados usados: Unicode 16 §2.5, Python Unicode guide (Encodings, The String Type y Converting to Bytes), W3C PNG tercera edición (Reference image, §11.2.1), Audacity Manual (Digital Audio Fundamentals) y Steve Ward, Information §3.3.
 - Cálculos y vuelta de texto a bytes comprobados con Python. Cuatro soluciones con 31 pruebas, incluidos casos vacíos, entradas inválidas y límites exactos. Talleres e índices regenerados, 58 pruebas OK, errores=0, avisos=0 y web 7/7.
+
+## 2026-12-19 · Bloque 03 · De las luces a las instrucciones
+
+- `hexadecimal` completa las 13 lecciones de 1G. En 18 se desarrollaron `reloj-digital` e `instruccion-de-maquina`, las dos pendientes con las bases directas ya en lección. Las tres nuevas son borradores. Se conserva el texto anterior.
+- Leí Computation Structures, Information §3.2.1.1, Sequential Logic §§8.3.3 y 8.3.5, Instruction Set Architectures §§14.3, 14.8 y 14.8.1 y la guía de Unicode de Python, Encodings. Verifiqué la separación de campos en Beta. El juego con órdenes de cuatro bits es un modelo didáctico propio.
+- Talleres e índices regenerados, 58 pruebas OK, errores=0, avisos=0 y web 7/7. Ejecuté en Python los ejemplos, los cálculos y 23 comprobaciones de las soluciones. Repetí las 90 comprobaciones de los tres bloques y contrasté además todos los octetos, las señales de una a nueve marcas y las dieciséis tarjetas con totales iniciales de −9 a 9.
+- La comparación con el inicio del bloque 01 conserva identificadores, bases, notas y texto anterior de las doce lecciones. No se editaron los módulos 11, 14 ni 1A.
 
 ## Decisiones (reversibles)
 
@@ -96,7 +103,7 @@ No se reprodujo ningún entrenamiento ni resultado experimental.
 
 ## Pendiente
 
-1. Revisar a mano las 26 lecciones. Si están bien, pasarlas de `borrador` a `revisado`.
+1. Revisar a mano las 29 lecciones. Si están bien, pasarlas de `borrador` a `revisado`.
 2. Escribir lecciones para el resto del ciclo básico, en orden de bases. Las ideas de las actividades (correspondencia uno a uno, pseudocódigo, expresión, depuración…) ya se enseñan en la propia actividad; lo siguiente es `estado`, `variable` en C y los módulos activos (Números y álgebra, Pensar con precisión, Programación en C).
 3. Las 28 unidades CS2023 marcadas «Parcial». Para cada una hay que fijar la competencia que falta, una fuente, el módulo receptor, una actividad y un criterio de aceptación. No se ha empezado.
 4. Revisar las 86 `bases_propuestas` con la pregunta: «¿qué paso concreto no podría hacer el estudiante sin esta base?».
@@ -109,6 +116,6 @@ Claude y Codex escriben lecciones siguiendo [ESCRIBIR_LECCIONES.md](ESCRIBIR_LEC
 
 ## Siguiente acción
 
-Para 1G, continuar en `hexadecimal`. Después, en 18, abordar las dos lecciones con bases ya escritas, `reloj-digital` e `instruccion-de-maquina`. En paralelo, conservar el plan anterior para los demás módulos.
+Para los módulos 12 y 18, comprobar en la rama principal si `conjunto` y `relacion` (14) o `logica` (11) ya tienen lección. En 12 comenzar con `numero` al estar lista su base `conjunto`. Después seguir con `cero`, `suma` y `resta`. La rama de funciones necesita `relacion`. En 18 retomar `complemento-a-dos` al completar `entero` o desarrollar `puerta` antes de `algebra-de-boole` cuando esté lista `logica`. Para `registro`, `memoria` y `cpu` hace falta `estado` (10), que requiere `modelo` (11).
 
-Escribir la lección `estado` y después las primeras fichas de los módulos activos (Pensar con precisión: `objeto`, `identidad`, `propiedad`). Al terminar cada una, actualizar este registro.
+En paralelo queda el plan anterior de `estado` y de las primeras fichas de Pensar con precisión (`objeto`, `identidad`, `propiedad`). Revisar las bases antes de desarrollar cada una.
