@@ -150,7 +150,12 @@ def build(check=False, local=False):
         raise SystemExit("Instala Node.js 22+ con npm para construir la web. El HTML ya generado se abre sin Node.")
     with tempfile.TemporaryDirectory(dir=WEB, prefix=".build-") as tmp:
         folder = Path(tmp)
-        if not (WEB / "node_modules/esbuild").exists():
+        installed = WEB/"node_modules/.package-lock.json"
+        if (not installed.exists()
+                or installed.stat().st_mtime_ns < (WEB/"package-lock.json").stat().st_mtime_ns
+                or not {k for k in json.loads((WEB/"package-lock.json").read_text(encoding="utf8"))["packages"] if k}
+                       <= json.loads(installed.read_text(encoding="utf8")).get("packages", {}).keys()):
+            print("Instalando las dependencias de la web (npm ci)…", flush=True)
             env = os.environ.copy()
             env.setdefault("npm_config_cache", str(folder/"cache"))
             subprocess.run([shutil.which("npm"), "ci", "--ignore-scripts", "--no-fund", "--no-audit"],
