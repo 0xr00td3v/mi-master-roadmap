@@ -205,7 +205,15 @@ def serve(port):
         def log_message(self, *args):
             pass
 
-    with HTTPServer(("127.0.0.1", port), Atlas) as server:
+    try:
+        server = HTTPServer(("127.0.0.1", port), Atlas)
+    except OSError as exc:
+        if exc.errno == 98 or "in use" in str(exc):
+            raise SystemExit(f"El puerto {port} ya está en uso (¿otro «estudio.py web» abierto?).\n"
+                             f"Ciérralo con: fuser -k {port}/tcp\n"
+                             f"o usa otro: python3 estudio.py web servir --puerto {port + 1}")
+        raise
+    with server:
         print(f"Atlas local · http://127.0.0.1:{port}/ · escribe en Obsidian y recarga · Ctrl+C para salir", flush=True)
         try:
             server.serve_forever()
