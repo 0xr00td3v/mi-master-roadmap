@@ -252,7 +252,7 @@ def main():
     a = parser.parse_args()
     if (AULA == ROOT/"aula" and (ROOT/"rutas/principal.yml").exists()
             and a.cmd in ("proponer","hoy","listo","reintentar","repasar","progreso","programa","obsidian",
-                          "importar-eventos","exportar-eventos","wikipedia","wikidata","openalex",
+                          "importar-eventos","exportar-eventos","importar-apuntes","respaldo","wikipedia","wikidata","openalex",
                           "indexar","consultar","semana","estadisticas","sesion")):
         from sistema import sitio
         try:

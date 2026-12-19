@@ -83,6 +83,18 @@ class Programa(unittest.TestCase):
         with self.assertRaises(ValueError):
             sitio.save_notes(["no es un perfil"])
 
+    def test_cuaderno_obsidian(self):
+        source = self.path/"apuntes.json"
+        source.write_text(json.dumps({"notes": {"idea-puntero": "p+3 se forma, *(p+3) no", "vacia": " "}}))
+        self.assertEqual(atlas.import_notes(source, self.data), 1)
+        self.assertEqual(atlas.import_notes(source, self.data), 0)
+        note = (self.path/"cuaderno/notas/puntero.md").read_text(encoding="utf8")
+        self.assertIn('conceptos: ["[[puntero]]"]', note)
+        self.assertTrue((self.path/"cuaderno/plantillas/experimento.md").exists())
+        import tarfile
+        with tarfile.open(atlas.backup()) as tar:
+            self.assertIn("cuaderno/notas/puntero.md", tar.getnames())
+
     def test_wikipedia_local(self):
         fixture = {"query":{"pages":[dict(title="Derivada",extract="Cambio instantáneo",
                                           lastrevid=33,pageprops={"wikibase_item":"Q1"},

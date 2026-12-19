@@ -87,6 +87,9 @@ def register(commands):
     commands.add_parser("exportar-eventos")
     commands.add_parser("programa")
     commands.add_parser("obsidian")
+    sub = commands.add_parser("importar-apuntes", help="Pasar los apuntes del navegador al cuaderno de Obsidian")
+    sub.add_argument("archivo", type=Path, nargs="?", help="JSON exportado; por defecto ATLAS_HOME/apuntes-web.json")
+    commands.add_parser("respaldo", help="Copia comprimida de ATLAS_HOME (cuaderno, eventos, apuntes)")
 
 
 def run(a,data):

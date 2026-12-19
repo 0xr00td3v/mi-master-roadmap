@@ -234,6 +234,75 @@ def panel(data, events):
 
 
 
+NOTE_TYPES = {
+    "nota": "## Qué entendí\n\n## Qué no entiendo todavía\n\n## Fuente (obra, sección, página)\n",
+    "pregunta": "## Pregunta\n\n## Por qué importa\n\n## Qué probaría para responderla\n",
+    "experimento": "## Hipótesis\n\n## Predicción\n\n## Montaje\n\n## Resultado\n\n## Límite de la conclusión\n",
+    "error": "## Qué esperaba\n\n## Qué ocurrió\n\n## Causa\n\n## Cómo lo detecto la próxima vez\n",
+    "lectura": "## Obra y sección\n\n## Idea central en mis palabras\n\n## Una objeción\n",
+    "demostracion": "## Enunciado\n\n## Prueba\n\n## Paso más delicado\n",
+}
+
+
+def notebook_folder():
+    """Bóveda personal de Obsidian en ATLAS_HOME, con carpetas y plantillas."""
+    folder = home()/"cuaderno"
+    for sub in ("notas", "preguntas", "experimentos", "errores", "lecturas", "proyectos", "adjuntos", "plantillas"):
+        (folder/sub).mkdir(parents=True, exist_ok=True)
+    for name, body in NOTE_TYPES.items():
+        template = folder/"plantillas"/f"{name}.md"
+        if not template.exists():
+            template.write_text(f"---\ntipo: {name}\nconceptos: []\nsoporte: \nfecha: {{{{date}}}}\n---\n{body}",
+                                encoding="utf8")
+    return folder
+
+
+def import_notes(path, data):
+    """Convierte el perfil del navegador en notas Markdown. Nunca sobrescribe una nota distinta."""
+    from sistema.sitio import slug
+    raw = read(path)
+    notes = raw.get("notes", {}) if isinstance(raw, dict) else {}
+    if not isinstance(notes, dict):
+        raise ValueError("El archivo no contiene apuntes")
+    folder = notebook_folder()/"notas"
+    created = same = 0
+    for key, text in notes.items():
+        if not isinstance(text, str) or not text.strip():
+            continue
+        page = data["pages"].get(key, {})
+        title = page.get("title") or key
+        card = page.get("ficha")
+        concept = f'"[[{card}]]"' if card in data["fichas"] and not card.startswith(("reto-", "proyecto-")) else ""
+        content = (f"---\ntipo: nota\nconceptos: [{concept}]\norigen: apuntes-web\n---\n"
+                   f"# {title}\n\n{text.strip()}\n")
+        target = folder/(slug(title) or "nota")
+        candidate, n = target.with_suffix(".md"), 1
+        while candidate.exists() and candidate.read_text(encoding="utf8") != content:
+            n += 1
+            candidate = target.with_name(f"{target.name}-{n}.md")
+        if candidate.exists():
+            same += 1
+            continue
+        candidate.write_text(content, encoding="utf8")
+        created += 1
+    print(f"{created} notas nuevas · {same} ya estaban · {folder}")
+    return created
+
+
+def backup():
+    import tarfile
+    from datetime import datetime
+    base = home()
+    target = base/"respaldos"/f"atlas-{datetime.now():%Y%m%d-%H%M%S}.tar.gz"
+    target.parent.mkdir(exist_ok=True)
+    with tarfile.open(target, "w:gz") as tar:
+        for name in ("cuaderno", "progreso.db", "apuntes-web.json", "apuntes-web", "bandeja", "documentos"):
+            if (base/name).exists():
+                tar.add(base/name, arcname=name)
+    print(target)
+    return target
+
+
 def execute(args, data):
     from sistema import recursos
     cards = data["fichas"]
@@ -258,6 +327,10 @@ def execute(args, data):
         with path.open("x",encoding="utf8") as out:
             out.write(ficha.dump(draft, "# "+args.titulo+"\n\nDos a cuatro frases propias. Lo largo va en las lecturas.\n"))
         return print(path)
+    if args.cmd == "importar-apuntes":
+        return import_notes(args.archivo or home()/"apuntes-web.json", data)
+    if args.cmd == "respaldo":
+        return backup()
     if args.cmd == "programa":
         for stage in data["etapas"]:
             print(stage["etapa"], "→", stage["salida"])
@@ -279,8 +352,7 @@ def execute(args, data):
         if k not in cards:
             k="reto-"+k
         batch.append(event(k,args.evidencia,args.cmd=="listo"))
-    notebook=home()/"cuaderno"
-    notebook.mkdir(exist_ok=True)
+    notebook=notebook_folder()
     if args.cmd=="obsidian":
         inbox=notebook/"Entradas.md"
         if not inbox.exists():
