@@ -46,7 +46,7 @@ Explica Álgebra de Boole con un ejemplo propio y un caso límite.
 
 ## Algoritmo
 
-**¿Cómo ejecutar una regla sin decisiones implícitas?**
+**¿Cómo escribo pasos que cualquiera siga sin dudar y que terminen?**
 
 Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.
 
@@ -58,7 +58,7 @@ Ayuda opcional · [[prueba|Demostración]]
 
 Explora por debajo · [[estado|Estado]] · [[logica|Proposición]]
 
-¿Por qué restar dos hasta llegar exactamente a cero puede fallar?
+Traza el algoritmo de Euclides para (21, 14) y explica por qué termina.
 
 > [!tip]- Contraste después del intento
 > Desde un entero positivo impar nunca se alcanza cero.
@@ -304,7 +304,7 @@ Explora por debajo · [[vector|Vector]]
 
 ## Bit
 
-**¿Cómo codificar una elección entre dos alternativas?**
+**¿Cuántas cosas distintas puedo distinguir con marcas de sí o no?**
 
 Un dígito binario distingue dos valores. Puede realizarse mediante estados físicos distinguibles.
 
@@ -318,7 +318,7 @@ Explora por debajo · [[puerta|Puerta lógica]]
 
 Hacia arriba · [[byte|Byte]] · [[estado|Estado]] · [[memoria|Memoria]] · [[red|Red de computadores]]
 
-¿Cuántas palabras distintas producen tres posiciones binarias libres?
+¿Cuántos bits hacen falta para dar 100 códigos distintos y por qué?
 
 > [!tip]- Contraste después del intento
 > Ocho. Cada posición duplica las combinaciones.

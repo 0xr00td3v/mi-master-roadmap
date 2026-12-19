@@ -8,7 +8,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[acoplamiento|Acoplamiento]]** — 
 - **[[acumulador|Acumulador]]** (accumulator) — 
 - **[[algebra-de-boole|Álgebra de Boole]]** — 
-- **[[algoritmo|Algoritmo]]** (algoritmos, procedimiento) — Especifica entrada, pasos y salida.
+- **[[algoritmo|Algoritmo]]** (algoritmos, procedimiento) — Un algoritmo es un conjunto de instrucciones definidas, no ambiguas, ordenadas y finitas para resolver un problema o realizar un cálculo.
 - **[[alias|Alias]]** — 
 - **[[alineacion|Alineación]]** (alignment) — 
 - **[[almacenamiento|Almacenamiento]]** (SSD, memoria flash) — En un SSD de memoria flash, celdas con distintos umbrales codifican datos y el controlador traduce direcciones lógicas.
@@ -27,7 +27,7 @@ Busca en español o inglés con Ctrl+F. Abre el término para ver su ejemplo y p
 - **[[axioma|Axioma]]** (postulado, axiomas) — Un sistema toma ciertos enunciados como punto de partida.
 ## B
 - **[[base|Base vectorial]]** (base de un espacio vectorial) — Los vectores de una base generan el espacio y son linealmente independientes.
-- **[[bit|Bit]]** (binario, bits, información) — Un dígito binario distingue dos valores.
+- **[[bit|Bit]]** (binario, bits, información) — Un bit es un dígito binario, la unidad mínima de información, que toma uno de dos valores, 0 o 1.
 - **[[bucle|Bucle]]** (loop) — Un bucle `while` se ejecuta mientras su condición siga siendo verdadera; en Python el cuerpo se agrupa por sangría.
 - **[[bufer|Búfer]]** (buffer) — 
 - **[[busqueda-binaria|Búsqueda binaria]]** (binary search) — 

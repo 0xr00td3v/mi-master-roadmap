@@ -72,7 +72,7 @@ titulo_original: Complexity
 
 **Pregunta del área** · ¿Existe una receta mecánica para cada problema que se pueda formular con precisión? [[turing-1936|Lectura de contexto]]
 
-**Idea de base** · ¿Cómo ejecutar una regla sin decisiones implícitas?
+**Idea de base** · ¿Cómo escribo pasos que cualquiera siga sin dudar y que terminen?
 
 Define el tamaño de entrada y la operación contada. ¿Cómo cambia la interpretación si mides un entero por valor o por número de dígitos?
 
@@ -94,7 +94,7 @@ Practica en la terminal con `python3 estudio.py examen --tema cs-al-complexity -
 **Meta** · explica con un ejemplo «Complexity Analysis Framework» y distingue qué se puede comprobar en esta unidad de lo que pertenece al caso general del área.
 
 > [!example]- Caso transversal del área · Autómata finito
-> {'id': 'algoritmo', 'nombre': 'Algoritmo', 'alias': ['algoritmos', 'procedimiento'], 'base': ['estado', 'logica'], 'ayuda': ['prueba'], 'debajo': ['estado', 'logica'], 'problema': '¿Cómo ejecutar una regla sin decisiones implícitas?', 'mecanismo': 'Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.', 'prueba': '¿Por qué restar dos hasta llegar exactamente a cero puede fallar?', 'contraste': 'Desde un entero positivo impar nunca se alcanza cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo', 'pendiente': False}
+> {'id': 'algoritmo', 'nombre': 'Algoritmo', 'alias': ['algoritmos', 'procedimiento'], 'base': ['estado', 'logica'], 'ayuda': ['prueba'], 'debajo': ['estado', 'logica'], 'problema': '¿Cómo escribo pasos que cualquiera siga sin dudar y que terminen?', 'mecanismo': 'Especifica entrada, pasos y salida. En un cálculo total demuestra que siempre termina en su dominio.', 'prueba': 'Traza el algoritmo de Euclides para (21, 14) y explica por qué termina.', 'contraste': 'Desde un entero positivo impar nunca se alcanza cero.', 'wiki': 'https://es.wikipedia.org/wiki/Special:Search?search=Algoritmo', 'pendiente': False}
 >
 > Dos estados bastan para la paridad de unos. 101 termina en par.
 >
