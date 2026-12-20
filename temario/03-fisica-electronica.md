@@ -1,0 +1,49 @@
+# Física y electrónica | Electronics
+- Mecánica y unidades | Classical mechanics
+  - Sistema Internacional de Unidades | International System of Units
+  - Energía | Energy
+  - Potencia | Power (physics)
+- Electricidad | Electricity
+  - Carga eléctrica | Electric charge
+  - Campo eléctrico | Electric field
+  - Tensión eléctrica | Voltage
+  - Corriente eléctrica | Electric current
+  - Resistencia eléctrica | Electrical resistance and conductance
+  - Ley de Ohm | Ohm's law
+  - Leyes de Kirchhoff | Kirchhoff's circuit laws
+  - Capacitor | Capacitor
+  - Inductor | Inductor
+  - Circuito RC | RC circuit
+  - Corriente alterna | Alternating current
+- Electromagnetismo | Electromagnetism
+  - Campo magnético | Magnetic field
+  - Ecuaciones de Maxwell | Maxwell's equations
+  - Onda electromagnética | Electromagnetic radiation
+  - Línea de transmisión | Transmission line
+- Física de semiconductores | Semiconductor
+  - Banda de energía | Electronic band structure
+  - Dopaje | Doping (semiconductor)
+  - Unión PN | P–n junction
+  - Diodo | Diode
+  - Transistor bipolar | Bipolar junction transistor
+  - Transistor de efecto de campo | Field-effect transistor
+    - MOSFET {mosfet-fisica}
+    - Tensión umbral | Threshold voltage
+  - Tecnología CMOS | CMOS {cmos-fisica}
+  - Escalado de transistores | Semiconductor device fabrication
+- Electrónica analógica | Analogue electronics
+  - Amplificador operacional | Operational amplifier
+  - Filtro electrónico | Electronic filter
+- Señales | Signal
+  - Señal analógica | Analog signal
+  - Señal digital | Digital signal
+  - Muestreo | Sampling (signal processing) {muestreo-de-senales}
+  - Teorema de Nyquist-Shannon | Nyquist–Shannon sampling theorem
+  - Cuantización | Quantization (signal processing)
+  - Conversión analógico-digital | Analog-to-digital converter
+  - Transformada de Fourier | Fourier transform
+  - Ruido | Noise (electronics)
+- Física moderna | Modern physics
+  - Mecánica cuántica | Quantum mechanics
+  - Efecto túnel | Quantum tunnelling
+  - Límite de Landauer | Landauer's principle

@@ -3,37 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' 'self' blob: https://cdn.jsdelivr.net; worker-src blob:; connect-src 'self' https://cdn.jsdelivr.net; style-src 'unsafe-inline'; font-src data:; img-src data: https:; base-uri 'none'; form-action 'none'">
-<title>Atlas</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23222'/%3E%3Ctext x='5' y='23' font-family='monospace' font-size='20' fill='%23fff'%3Ea%3C/text%3E%3C/svg%3E">
-<script>try{if(localStorage.getItem('atlas-tema')==='oscuro'||(!localStorage.getItem('atlas-tema')&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('oscuro')}catch{}</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; script-src-attr 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://upload.wikimedia.org data:; base-uri 'none'; form-action 'none'">
+<title>Atlas · Ciencias de la computación</title>
 <style>/*ESTILOS*/</style>
 </head>
 <body>
-<button type="button" class="saltar" onclick="document.getElementById('articulo').focus()">Ir al contenido</button>
-<header class="barra">
-  <button id="ver-arbol" type="button" aria-expanded="false" aria-controls="arbol">☰</button>
-  <a href="#/" class="marca">atlas<span>/roadmap</span></a>
-  <nav aria-label="Principal">
-    <a href="#/" data-nav="inicio">Inicio</a>
-    <a href="#/-/hoy" data-nav="hoy">Hoy</a>
-    <a href="#/-/roadmap" data-nav="roadmap">Roadmap</a>
-    <a href="#/-/areas" data-nav="areas">Áreas</a>
-    <a href="#/-/grafo" data-nav="grafo">Grafo</a>
-    <a href="#/-/indice" data-nav="indice">Índice</a>
+<button type="button" id="ver-arbol" aria-controls="lateral" aria-expanded="false">☰ Temario</button>
+<div class="documento">
+  <nav id="lateral" aria-label="Temario">
+    <a href="#/" class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" alt="" width="96" height="114" onerror="this.remove()">
+      <span class="nombre">Atlas</span>
+    </a>
+    <p class="lema">Biblioteca de investigación de Ciencias de la Computación</p>
+    <form id="buscar" role="search"><input id="q" type="search" placeholder="Buscar tema…" aria-label="Buscar tema" autocomplete="off"></form>
+    <div id="resultados" hidden></div>
+    <div id="arbol"></div>
   </nav>
-  <form id="buscar" role="search"><input id="q" type="search" placeholder="Buscar concepto…  /" aria-label="Buscar concepto" autocomplete="off"></form>
-  <button id="tema" type="button" aria-label="Cambiar tema">◐</button>
-</header>
-<div id="resultados" role="listbox" hidden></div>
-<div class="cuerpo">
-  <aside id="arbol" aria-label="Roadmap"></aside>
-  <main id="articulo" tabindex="-1"></main>
-  <aside id="margen" aria-label="Relaciones"></aside>
+  <main id="pagina" tabindex="-1"></main>
+  <aside id="relaciones" aria-label="Relaciones"></aside>
 </div>
-<div id="popover" role="tooltip" hidden></div>
+<footer class="pie">Tux, el pingüino, es obra de Larry Ewing, creado con The GIMP. · Fuentes enlazadas: Wikipedia (CC BY-SA), arXiv y sitios de cada enlace.</footer>
 <script id="datos" type="application/json">/*DATOS*/</script>
 <script>/*APLICACION*/</script>
 </body>

@@ -1,0 +1,33 @@
+# Ingeniería de software | Software engineering
+- Requisitos | Requirements engineering
+  - Requisito funcional | Functional requirement
+  - Requisito no funcional | Non-functional requirement
+  - Caso de uso | Use case
+- Diseño | Software design
+  - Abstracción | Abstraction (computer science)
+  - Modularidad | Modular programming
+  - Acoplamiento y cohesión | Coupling (computer programming)
+  - Patrones de diseño | Software design pattern
+  - Arquitectura de software | Software architecture
+  - UML | Unified Modeling Language
+  - Diseño por contrato | Design by contract
+- Construcción | Software construction
+  - Código limpio | Code review
+  - Refactorización | Code refactoring
+  - Deuda técnica | Technical debt
+- Verificación y validación | Software verification and validation
+  - Prueba unitaria | Unit testing
+  - Prueba de integración | Integration testing
+  - Desarrollo guiado por pruebas | Test-driven development
+  - Cobertura de código | Code coverage
+  - Análisis estático | Static program analysis
+  - Verificación formal | Formal verification
+- Procesos | Software development process
+  - Modelo en cascada | Waterfall model
+  - Desarrollo ágil | Agile software development
+  - Integración continua | Continuous integration
+  - DevOps
+- Mantenimiento y operación | Software maintenance
+  - Control de configuración | Software configuration management
+  - Observabilidad | Observability (software)
+  - Fiabilidad | Software reliability testing

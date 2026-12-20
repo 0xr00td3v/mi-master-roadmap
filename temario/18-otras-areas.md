@@ -1,0 +1,40 @@
+# Otras áreas | Outline of computer science
+- Interacción humano-computador | Human–computer interaction
+  - Usabilidad | Usability
+  - Accesibilidad | Computer accessibility
+  - Diseño centrado en el usuario | User-centered design
+- Computación científica | Computational science
+  - Análisis numérico | Numerical analysis
+  - Estabilidad numérica | Numerical stability
+  - Método de Newton | Newton's method
+  - Integración numérica | Numerical integration
+  - Método de Montecarlo | Monte Carlo method
+  - Álgebra lineal numérica | Numerical linear algebra
+- Ciencia de datos | Data science
+  - Limpieza de datos | Data cleansing
+  - Visualización de datos | Data and information visualization
+  - Análisis exploratorio | Exploratory data analysis
+- Sistemas embebidos | Embedded system
+  - Microcontrolador | Microcontroller
+  - Sistema operativo de tiempo real | Real-time operating system
+  - Firmware
+  - Sensores y actuadores | Sensor
+- Computación cuántica | Quantum computing
+  - Cúbit | Qubit
+  - Superposición | Quantum superposition
+  - Entrelazamiento | Quantum entanglement
+  - Puerta cuántica | Quantum logic gate
+  - Algoritmo de Shor | Shor's algorithm
+  - Algoritmo de Grover | Grover's algorithm
+- Historia y sociedad | History of computing
+  - Historia de la computación | History of computing hardware
+  - Alan Turing
+  - Ética informática | Computer ethics
+  - Software libre | Free software
+  - Licencias de software | Software license
+- Investigación en computación | Research
+  - Revisión de literatura | Literature review
+  - Revisión por pares | Peer review
+  - arXiv | ArXiv
+  - Método experimental en computación | Experiment
+  - Escritura científica | Scientific writing

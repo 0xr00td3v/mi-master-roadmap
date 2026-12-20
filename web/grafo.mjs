@@ -100,7 +100,7 @@ export function grafo(canvas, { nodos, enlaces, centro = null, alAbrir, etiqueta
     }
     ctx.globalAlpha = 1
     const tam = 12 / vista.k
-    ctx.font = `${tam}px ui-monospace, monospace`
+    ctx.font = `${tam}px Georgia, serif`
     ctx.textAlign = 'center'
     for (const n of nodos) {
       const ver = etiquetas === 'todas' || n.id === centro || n === encima || (cerca && cerca.has(n.id)) || vista.k > 1.6 || n.grande

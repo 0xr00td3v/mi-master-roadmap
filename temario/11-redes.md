@@ -1,0 +1,45 @@
+# Redes de computadores | Computer network
+- Modelos de capas | OSI model
+  - Modelo OSI | OSI model {modelo-osi}
+  - Modelo TCP/IP | Internet protocol suite
+  - Encapsulación | Encapsulation (networking)
+- Capa física y enlace | Physical layer
+  - Medios de transmisión | Transmission medium
+  - Codificación de línea | Line code
+  - Ethernet
+  - Dirección MAC | MAC address
+  - Wi-Fi
+  - Conmutador de red | Network switch
+- Capa de red | Network layer
+  - Protocolo IP | Internet Protocol
+  - IPv4
+  - IPv6
+  - Subred | Subnet
+  - Enrutamiento | Routing
+    - Vector de distancias | Distance-vector routing protocol
+    - Estado de enlace | Link-state routing protocol
+    - BGP | Border Gateway Protocol
+  - NAT | Network address translation
+  - ICMP | Internet Control Message Protocol
+- Capa de transporte | Transport layer
+  - UDP | User Datagram Protocol
+  - TCP | Transmission Control Protocol
+    - Acuerdo en tres pasos | Handshake (computing)
+    - Control de flujo | Flow control (data)
+    - Control de congestión | TCP congestion control
+  - Puerto de red | Port (computer networking)
+  - Socket de red | Network socket
+- Capa de aplicación | Application layer
+  - DNS | Domain Name System
+  - HTTP
+  - TLS | Transport Layer Security
+  - Correo electrónico | Email
+  - Arquitectura cliente-servidor | Client–server model
+  - Red entre pares | Peer-to-peer
+- Rendimiento de red | Network performance
+  - Latencia | Latency (engineering)
+  - Ancho de banda | Bandwidth (computing)
+  - Pérdida de paquetes | Packet loss
+- Redes modernas | Software-defined networking
+  - Redes definidas por software | Software-defined networking {sdn}
+  - Red de distribución de contenidos | Content delivery network
