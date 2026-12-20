@@ -219,7 +219,7 @@ function tema(k) {
       ${p === 'Investigar' && materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul><p class="sub">Buscar este tema</p>` : ''}
       ${p === 'Investigar' ? `<ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}
       ${notas[p] ? `<div class="nota">${esc(notas[p])}</div>` : `<p class="vacio">${GUIA[p]}</p>`}`).join('')}
-    <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre Atlas con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>`
+    <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre la biblioteca con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>`
   relacionesDe(k)
 }
 
@@ -384,7 +384,7 @@ function mostrar() {
   const fija = location.hash.match(/^#\/-\/(.+)$/)
   if (fija) {
     paginaFija(decodeURIComponent(fija[1]))
-    document.title = 'Atlas'
+    document.title = 'Biblioteca de investigación de Ciencias de la Computación'
     pintarArbol(D.raiz)
     window.scrollTo(0, 0)
     return
@@ -393,7 +393,7 @@ function mostrar() {
   vistaMapa?.destruir(); vistaMapa = null
   const k = actualId()
   k === D.raiz ? portada() : tema(k)
-  document.title = (k === D.raiz ? '' : T[k].t + ' · ') + 'Atlas'
+  document.title = k === D.raiz ? 'Biblioteca de investigación de Ciencias de la Computación' : T[k].t + ' · Biblioteca de investigación'
   pintarArbol(k)
   window.scrollTo(0, 0)
   pagina.focus({ preventScroll: true })
