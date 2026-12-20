@@ -9,13 +9,13 @@ materiales: 86, 100, 101, 397
 - Mecánica y unidades | Mechanics and units
   - 1 · Sistema internacional | International System of Units {sistema-internacional}
     - Unidades básicas | SI base units
-      - kg | kg
-      - m | m
-      - s | s {s-a16}
-      - A | A {a-a16}
-      - K | K
-      - mol | mol
-      - cd | cd {cd-a16}
+      - Kilogramo (kg) | Kilogram {kg}
+      - Metro (m) | Metre {m}
+      - Segundo (s) | Second {s-a16}
+      - Amperio (A) | Ampere {a-a16}
+      - Kelvin (K) | Kelvin {k}
+      - Mol (mol) | Mole (unit) {mol}
+      - Candela (cd) | Candela {cd-a16}
     - Prefijos SI | SI prefixes
       - nano | nano
       - micro | micro
@@ -24,11 +24,11 @@ materiales: 86, 100, 101, 397
       - mega | mega
       - giga | giga
     - Unidades derivadas | Derived units
-      - Hz | Hz
-      - N | N
-      - Pa | Pa
-      - J | J
-      - W | W
+      - Hercio (Hz) | Hertz {hz}
+      - Newton (N) | Newton (unit) {n}
+      - Pascal (Pa) | Pascal (unit) {pa}
+      - Julio (J) | Joule {j}
+      - Vatio (W) | Watt {w}
     - Sistema Internacional de Unidades | International System of Units
   - 2 · Fuerza y movimiento | Force and motion {fuerza-y-movimiento}
     - Cinemática | Kinematics {cinematica-a16}

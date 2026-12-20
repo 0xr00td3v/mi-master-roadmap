@@ -115,12 +115,12 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
         - nonvoluntary_ctxt_switches | nonvoluntary_ctxt_switches
     - PID namespace | PID namespace
     - Estado de proceso | Process states {estado-de-proceso-a20}
-      - R | R {r-a20}
-      - S | S {s-a20}
-      - D | D {d-a20}
-      - T | T {t-a20}
-      - Z | Z
-      - I | I {i-a20}
+      - R · En ejecución o listo | Running or runnable {r-a20}
+      - S · Espera interrumpible | Interruptible sleep {s-a20}
+      - D · Espera no interrumpible | Uninterruptible sleep {d-a20}
+      - T · Detenido | Stopped process {t-a20}
+      - Z · Zombi | Zombie process {z}
+      - I · Hilo inactivo del núcleo | Idle kernel thread {i-a20}
     - Bloque de control de proceso | Process control block
     - Estados de un proceso | Process state
     - Cambio de contexto | Context switch

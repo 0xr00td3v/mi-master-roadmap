@@ -87,7 +87,7 @@ materiales: 225, 226, 285, 289
       - PAP | Policy administration point
       - PIP | Policy information point
       - PDP | Policy decision point
-      - PEP | Policy enforcement point
+      - Punto de aplicación de políticas | Policy enforcement point {pep}
   - 5 · Verificar separación de funciones | Separation of duties {verificar-separacion-de-funciones}
     - Separación estática | Static separation of duty
     - Separación dinámica | Dynamic separation of duty

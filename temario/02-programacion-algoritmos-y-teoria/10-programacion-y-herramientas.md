@@ -81,8 +81,8 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
   - 1 · Valores y tipos | Values and types {valores-y-tipos}
     - Tipo dinámico | Dynamic type
     - Escalares de Python | Python scalar types
-      - int | int
-      - float | float
+      - int de Python | Python int {int}
+      - float de Python | Python float {float}
       - bool | bool
       - complex | complex
     - numbers | numbers
@@ -219,11 +219,17 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
       - resource.RUSAGE_SELF | resource.RUSAGE_SELF
 - Depuración | Debugging
   - 1 · Prueba de escritorio | Desk checking {prueba-de-escritorio}
+    - Punto de entrada | Entry point
+    - Traza de iteraciones | Loop trace
+    - Condición de salida | Exit condition {condicion-de-salida-ref-1}
     - Tabla de traza | Trace table
     - Estado de variables | Variable state
     - Predicción de salida | Output prediction
     - Pruebas | Software testing
   - 2 · Puntos de ruptura | Breakpoints {puntos-de-ruptura}
+    - Punto de parada temporal | Temporary breakpoint
+    - Conteo de impactos | Breakpoint hit count
+    - Punto de captura de excepciones | Exception catchpoint
     - Punto condicional | Conditional breakpoint
     - Punto de observación | Watchpoint
     - Comandos de parada de GDB | GDB breakpoints
@@ -237,6 +243,9 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Punto de interrupción | Breakpoint
     - Búsqueda binaria de fallos | Git bisect
   - 3 · Pila y depurador | Call stack and debugger {pila-y-depurador}
+    - Marco activo | Selected stack frame
+    - Ámbito de inspección | Debugger scope
+    - Traza inversa de llamadas | Backtrace
     - Marcos en GDB | GDB frames
       - backtrace | backtrace
       - frame | frame
@@ -255,11 +264,15 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Depurador | Debugger
     - Depuración con patito de goma | Rubber duck debugging
   - 4 · Reducción de casos fallidos | Test case reduction {reduccion-de-casos-fallidos}
+    - Reducción de entradas | Input minimization
+    - Preservación del fallo | Failure preservation
     - Delta debugging | Delta debugging
     - ddmin | ddmin
     - Ejemplo mínimo reproducible | Minimal reproducible example
     - Registro de eventos | Logging (computing)
   - 5 · Comparar estrategias de localización | Fault localization strategies {comparar-estrategias-de-localizacion}
+    - Localización estadística | Statistical fault localization
+    - Tiempo hasta localizar el defecto | Time to locate a fault
     - git bisect | git bisect
     - Espectro de cobertura | Coverage spectrum
     - Ochiai | Ochiai

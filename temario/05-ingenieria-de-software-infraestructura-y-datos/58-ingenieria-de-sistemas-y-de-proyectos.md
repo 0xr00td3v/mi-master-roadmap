@@ -73,7 +73,7 @@ materiales: 3, 4, 238, 264, 284
       - PAR | PAR
     - Diagramas de comportamiento SysML | SysML behavior diagrams
       - ACT | ACT
-      - SD | SD {sd-a58}
+      - Diagrama de secuencia SysML | SysML sequence diagram {sd-a58}
       - STM | STM
       - UC | UC
     - Diagrama de requisitos | Requirement diagram

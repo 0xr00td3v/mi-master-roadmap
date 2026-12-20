@@ -167,7 +167,7 @@ materiales: 4, 47, 133, 125, 17
     - SemVer | SemVer
       - MAJOR | MAJOR
       - MINOR | MINOR
-      - PATCH | PATCH {patch-a25}
+      - Revisión PATCH de SemVer | Semantic versioning patch number {patch-a25}
     - Dependencia transitiva | Transitive dependency {dependencia-transitiva-a25}
     - Archivo de bloqueo | Lockfile
     - Resolución de versiones | Dependency resolution

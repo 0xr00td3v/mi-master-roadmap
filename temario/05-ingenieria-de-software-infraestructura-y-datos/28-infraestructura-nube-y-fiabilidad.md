@@ -31,7 +31,7 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - Cron | Cron
   - 3 · Discos, volúmenes y copias | Disks, volumes and backups {discos-volumenes-y-copias}
     - Volúmenes LVM | LVM volumes
-      - PV | PV
+      - Volumen físico LVM | LVM physical volume {pv}
       - VG | VG
       - LV | LV
     - RAID | RAID
@@ -175,7 +175,7 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - NixOS | NixOS
   - 5 · Ensayar recuperación completa | Full recovery drill {ensayar-recuperacion-completa}
     - RPO | RPO
-    - RTO | RTO {rto-a28}
+    - RTO de recuperación | Recovery time objective {rto-a28}
     - Restauración puntual | Point-in-time recovery
     - Bare-metal recovery | Bare-metal recovery
 - Contenedores | Containers {contenedores-infraestructura-nube-y-fiabilidad}
@@ -205,12 +205,12 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - Dockerfile | Dockerfile
   - 3 · Espacios de nombres y cgroups | Namespaces and cgroups {espacios-de-nombres-y-cgroups}
     - Namespaces Linux | Linux namespaces
-      - pid | pid {pid-a28}
+      - Espacio de nombres de procesos | PID namespace {pid-a28}
       - net | net
       - mnt | mnt
       - ipc | ipc {ipc-a28}
       - uts | uts
-      - user | user {user-a28}
+      - Espacio de nombres de usuarios | User namespace {user-a28}
       - cgroup | cgroup
       - time | time
     - cgroups v2 | cgroups v2
@@ -528,6 +528,6 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - Emisiones incorporadas | Embodied carbon
     - Huella de carbono del software | Carbon footprint
   - 5 · Comparar impacto por tarea útil | Impact per unit of useful work {comparar-impacto-por-tarea-util}
-    - SCI | SCI {sci-a28}
+    - Intensidad de carbono del software | Software carbon intensity {sci-a28}
     - Carbon-aware scheduling | Carbon-aware scheduling
     - CO2e por transacción | CO2e per transaction

@@ -205,7 +205,7 @@ materiales: 177, 178, 179, 504, 505
         - pennylane.CRZ | pennylane.CRZ
         - pennylane.CRot | pennylane.CRot
         - pennylane.ControlledQubitUnitary | pennylane.ControlledQubitUnitary
-    - Control positivo | Positive control qubit {control-positivo-a46}
+    - Control cuántico en uno | Positive quantum control {control-positivo-a46}
     - Registro objetivo | Target register
     - Puerta lógica cuántica | Quantum logic gate
       - Puertas de Pauli | Pauli matrices

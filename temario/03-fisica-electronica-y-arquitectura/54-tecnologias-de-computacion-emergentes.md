@@ -173,7 +173,7 @@ materiales: 3, 223, 271
   - 2 · Magnetorresistencia | Magnetoresistance {magnetorresistencia}
     - AMR | AMR
     - GMR | GMR
-    - TMR | TMR
+    - Magnetorresistencia de túnel | Tunnel magnetoresistance {tmr}
     - Válvula de espín | Spin valve
   - 3 · Unión túnel magnética | Magnetic tunnel junction {union-tunel-magnetica}
     - Capa libre | Free layer

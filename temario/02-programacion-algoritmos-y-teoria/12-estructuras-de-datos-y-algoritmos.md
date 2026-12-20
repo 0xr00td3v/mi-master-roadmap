@@ -15,7 +15,7 @@ materiales: 81, 58, 82, 83, 394, 301, 304, 311
     - Análisis de algoritmos | Analysis of algorithms
   - 2 · O, Ω y Θ | Big O, Omega and Theta notation {o-y}
     - Órdenes de crecimiento | Orders of growth
-      - Constante | Constant time {constante-a12}
+      - Complejidad constante | Constant time {constante-a12}
       - Logarítmico | Logarithmic time
       - Cuasilineal | Quasilinear time
       - Cuadrático | Quadratic time

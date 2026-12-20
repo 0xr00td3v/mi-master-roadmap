@@ -52,7 +52,7 @@ materiales: 225, 236, 287
     - Impacto empresarial | Business impact
     - Prioridad de incidente | Incident priority
   - 4 · Automatización supervisada | Security orchestration {automatizacion-supervisada}
-    - SOAR | Security orchestration automation and response {soar-a73}
+    - Orquestación y automatización de la respuesta | Security orchestration, automation and response {soar-a73}
     - Aprobación humana | Human approval
     - Registro de decisiones | Decision log
   - 5 · Estimar carga de analistas | Analyst workload {estimar-carga-de-analistas}

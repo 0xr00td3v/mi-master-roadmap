@@ -3,7 +3,7 @@ area: 51
 base: 10, 11, 14
 nota: Empieza por Programación y herramientas, C y programación de sistemas, Paradigmas y semántica de lenguajes.
 prueba: Implementa un contador de frecuencias en tres familias y contrasta representación, tipos, concurrencia, biblioteca y herramientas.
-materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316, 318
+materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316, 318, 550
 ---
 # Lenguajes de programación | Programming languages
 
@@ -19,7 +19,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
       - Direccionamiento de RISC-V · lw / sw | RISC-V addressing · lw / sw
       - Sincronización de RISC-V · AMO | RISC-V synchronization · AMO
       - Interfaz de sistema de RISC-V · ecall | RISC-V system interface · ecall
-      - Ensamblador de RISC-V · Spike | RISC-V assembler · Spike
+      - Simulador de RISC-V · Spike | RISC-V ISA simulator · Spike {ensamblador-de-risc-v-spike}
       - Modismos de RISC-V · li / mv | RISC-V idioms · li / mv
       - Evolución de RISC-V · RV32I → RV64I | RISC-V evolution · RV32I → RV64I
     - ABI ILP32 | ABI ILP32
@@ -31,7 +31,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
       - Direccionamiento de ARM · STP / LDP | ARM addressing · STP / LDP
       - Sincronización de ARM · LDAR / STLR | ARM synchronization · LDAR / STLR
       - Interfaz de sistema de ARM · SVC | ARM system interface · SVC
-      - Ensamblador de ARM · armclang | ARM assembler · armclang
+      - Compilador para ARM · armclang | Arm compiler · armclang {ensamblador-de-arm-armclang}
       - Modismos de ARM · ADRP + ADD | ARM idioms · ADRP + ADD
       - Evolución de ARM · A32 → A64 | ARM evolution · A32 → A64
     - AArch32 | AArch32
@@ -222,7 +222,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
       - Bibliotecas y ecosistema de TypeScript · lib.es5.d.ts · tsc | TypeScript libraries and ecosystem · lib.es5.d.ts · tsc
       - Modismos de TypeScript · satisfies | TypeScript idioms · satisfies
       - Evolución de TypeScript · TypeScript 5 | TypeScript evolution · TypeScript 5
-    - JavaScript | JavaScript {javascript-a51}
+    - Lenguaje JavaScript y ECMAScript | JavaScript language and ECMAScript {javascript-a51}
       - Sintaxis de JavaScript · let / const | JavaScript syntax · let / const
       - Tipos de JavaScript · typeof | JavaScript types · typeof
       - Memoria de JavaScript · WeakMap | JavaScript memory · WeakMap
@@ -372,7 +372,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
       - Modismos de R · apply | R idioms · apply
       - Evolución de R · R 4 | R evolution · R 4
     - S3 | S3
-    - S4 | S4 {s4-a51}
+    - Clases S4 de R | R S4 classes {s4-a51}
   - 2 · MATLAB y Octave | MATLAB and Octave {matlab-y-octave}
     - GNU Octave | GNU Octave
       - Sintaxis de GNU Octave · endfunction | GNU Octave syntax · endfunction
@@ -510,7 +510,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
     - Quartus | Quartus
 - Marcado y configuración | Markup and configuration languages
   - 1 · Markdown y HTML | Markdown and HTML {markdown-y-html}
-    - HTML | HTML {html-a51}
+    - Lenguaje de marcado HTML | HTML markup language {html-a51}
       - Sintaxis de HTML · DOCTYPE | HTML syntax · DOCTYPE
       - Elementos de HTML · input type | HTML constructs · input type
       - Representación de HTML · DOM | HTML representation · DOM
@@ -595,7 +595,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
     - WG21 | WG21
     - TC39 | TC39
     - Java Community Process | Java Community Process
-    - PEP | PEP {pep-a51}
+    - Propuestas de mejora de Python | Python Enhancement Proposal {pep-a51}
   - 5 · Rastrear préstamos entre lenguajes | Language feature genealogy {rastrear-prestamos-entre-lenguajes}
     - BCPL → B → C | BCPL → B → C
     - ML → Caml → OCaml | ML → Caml → OCaml

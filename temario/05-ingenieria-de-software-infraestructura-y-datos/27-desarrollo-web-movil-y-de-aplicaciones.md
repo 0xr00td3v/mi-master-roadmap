@@ -59,7 +59,7 @@ materiales: 120, 119, 48, 147, 422, 423
         - flex-line-count | flex-line-count
         - flex-shrink | flex-shrink
         - flex-wrap | flex-wrap
-        - float | float {float-a27}
+        - Propiedad float de CSS | CSS float {float-a27}
         - gap | gap {gap-a27}
         - grid | grid
         - grid-area | grid-area
@@ -366,7 +366,7 @@ materiales: 120, 119, 48, 147, 422, 423
         - ResizeObserverSize | ResizeObserverSize
     - LCP | LCP
     - INP | INP
-    - CLS | CLS
+    - Desplazamiento acumulado del diseño | Cumulative Layout Shift {cls}
     - Service workers | Service worker
 - Frontend | Frontend development
   - 1 · Estado de pantalla | Screen state {estado-de-pantalla}

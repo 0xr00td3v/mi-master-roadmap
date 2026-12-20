@@ -2,7 +2,7 @@
 area: 37
 base: 35, 36
 prueba: Traza un ejemplo de cuatro tokens. Anota las formas de Q, K, V, la máscara, la salida y los logits. Comprueba que un token futuro no cambie una salida anterior.
-materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479, 480, 482, 483, 485
+materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479, 480, 482, 483, 485, 548, 549
 ---
 # Transformers y funcionamiento interno de los LLM | Transformers and the internals of large language models
 
@@ -29,7 +29,7 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
       - UNK | UNK
       - MASK | MASK {mask-a37}
       - SEP | SEP
-      - CLS | CLS {cls-a37}
+      - Token de clasificación | Classification token {cls-a37}
     - Diccionario inverso | Inverse vocabulary
     - Plantilla de conversación | Chat template
     - Tokens especiales | Special tokens
@@ -154,6 +154,10 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
     - Sumideros de atención | Attention sink
 - Causalidad | Causal language modeling {causalidad-transformers-y-funcionamiento-interno-de-los-llm}
   - 1 · Predicción del siguiente token | Next-token prediction {prediccion-del-siguiente-token}
+    - Regla de la cadena para secuencias | Chain rule for sequences
+    - Contexto izquierdo | Left context
+    - Probabilidad de fin de secuencia | End-of-sequence probability
+    - Logaritmo de verosimilitud de secuencia | Sequence log-likelihood
     - Factorización causal | Causal factorization
     - Prefijo de entrada | Input prefix
     - Distribución condicional del token | Next-token distribution
@@ -161,12 +165,22 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
     - Modelado causal del lenguaje | Causal language modeling
     - Modelado de lenguaje enmascarado | Masked language modeling
   - 2 · Desplazamiento de objetivos | Target shifting {desplazamiento-de-objetivos}
+    - Alineación de logits y etiquetas | Logit–label alignment
+    - Objetivos de conversación | Chat training targets
+      - Enmascaramiento del turno del usuario | User-turn masking
+      - Pérdida en turnos del asistente | Assistant-only loss
+    - Normalización por tokens válidos | Valid token loss normalization
     - Etiquetas desplazadas | Shifted labels
     - Posición final sin objetivo | Unlabeled final position
     - Índice ignorado | Ignore index
     - Máscara de pérdida | Loss mask
     - Forzado del profesor | Teacher forcing
   - 3 · Máscara triangular | Causal mask {mascara-triangular}
+    - Triángulo inferior permitido | Lower triangular attention pattern
+    - Combinación de máscaras | Attention mask composition
+    - Máscara por documento | Document attention mask
+    - Bloques diagonales | Block diagonal masking
+    - Posición de consulta con caché | Cached query position
     - Diagonal causal | Causal diagonal
     - Posición futura | Future position
     - Máscara aditiva | Additive mask
@@ -174,6 +188,10 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
     - Máscara causal | Causal attention mask
     - Ventana de contexto | Context window
   - 4 · Atención local y dispersa | Local and sparse attention {atencion-local-y-dispersa}
+    - Campo receptivo efectivo | Effective receptive field
+    - Atención por desplazamiento | Strided attention
+    - Atención aleatoria dispersa | Random sparse attention
+    - Patrón de conectividad | Attention connectivity pattern
     - Atención por bloques | Block-sparse attention
     - Atención dilatada | Dilated attention
     - Tokens globales | Global tokens
@@ -182,6 +200,12 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
     - Atención de ventana deslizante | Sliding window attention
     - Atención dispersa | Sparse attention
   - 5 · Medir uso efectivo de contexto distante | Effective use of long context {medir-uso-efectivo-de-contexto-distante}
+    - Posición de inserción | Needle depth
+    - Longitud efectiva del contexto | Effective context length
+    - Recuperación de múltiples claves | Multi-key retrieval
+    - Seguimiento de variables | Variable tracking task
+    - Agregación de información distante | Long-context aggregation
+    - Precisión por longitud de contexto | Accuracy by context length
     - Recuperación multipasaje | Multi-document retrieval
     - LongBench | LongBench
     - RULER | RULER
@@ -494,7 +518,7 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
     - Diversidad léxica | Lexical diversity
     - Distinct-n | Distinct-n
     - Self-BLEU | Self-BLEU
-    - ECE | ECE {ece-a37}
+    - Error esperado de calibración | Expected calibration error {ece-a37}
     - Brier score | Brier score
     - Calibración del modelo | Model calibration
     - Lente de logits | Logit lens

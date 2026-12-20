@@ -13,7 +13,7 @@ materiales: 222, 229, 253, 416, 421
     - Llegadas por unidad de tiempo | Arrival rate
     - Tasa de servicio | Service rate
     - Disciplina de cola | Queue discipline
-      - FIFO | FIFO {fifo-a55}
+      - Cola de servicio FIFO | First-in first-out queue {fifo-a55}
       - LIFO | LIFO
       - SIRO | SIRO
       - PS | PS
@@ -77,7 +77,7 @@ materiales: 222, 229, 253, 416, 421
     - Evento simultáneo | Simultaneous event
     - SimPy | SimPy
       - Environment | Environment
-      - Event | Event
+      - Evento de SimPy | SimPy event {event}
       - Process | Process
       - Timeout | Timeout
       - Resource | Resource {resource-a55}

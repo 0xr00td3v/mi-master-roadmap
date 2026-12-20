@@ -31,7 +31,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
       - %x | %x {x-a11}
     - Tipos de C | C data types
     - Estructuras | Struct (C programming language)
-    - Make | Make (software)
     - Tipos enteros de C | C data types
       - stdint.h | C data types
       - size_t | C data types
@@ -51,22 +50,23 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
       - Block scope | Block scope
       - Function scope | Function scope
       - Function prototype scope | Function prototype scope
-    - Compilación y enlazado | Compiler
-      - Preprocesador | C preprocessor
-      - Archivo objeto | Object file
-      - Enlazador | Linker (computing)
     - C | C (programming language)
     - Estándares de C | ANSI C
       - C99 | C99
       - C11 | C11 (C standard revision)
       - C23 | C23 (C standard revision)
+    - Puntero a función | Function pointer
+    - Funciones variádicas | Variadic function
+  - 3 · Cabeceras y unidades de traducción | Headers and translation units {cabeceras-y-unidades-de-traduccion}
+    - Make | Make (software)
+    - Compilación y enlazado | Compiler
+      - Preprocesador | C preprocessor
+      - Archivo objeto | Object file
+      - Enlazador | Linker (computing)
     - Preprocesador de C | C preprocessor
       - #include | Include directive
       - Macros del preprocesador | C preprocessor
       - Guardas de inclusión | Include guard
-    - Puntero a función | Function pointer
-    - Funciones variádicas | Variadic function
-  - 3 · Cabeceras y unidades de traducción | Headers and translation units {cabeceras-y-unidades-de-traduccion}
     - Directivas del preprocesador | Preprocessor directives
       - #include | #include {include-a11}
       - #define | #define
@@ -118,11 +118,17 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Interfaz binaria de aplicación | Application binary interface
 - Memoria | Memory in C
   - 1 · Dirección y objeto | Address and object {direccion-y-objeto}
+    - Representación de objeto | Object representation
+    - Representación de valor | Value representation
+    - Objeto incompleto | Incomplete object type
     - lvalue | lvalue
     - Operador de dirección | Address-of operator
     - Indirección | Indirection
     - Arreglos | Array (data type)
   - 2 · Punteros y arreglos | Pointers and arrays {punteros-y-arreglos}
+    - Puntero a arreglo | Pointer to array
+    - Arreglo de punteros | Array of pointers
+    - Diferencia entre punteros | Pointer difference
     - Aritmética de punteros | Pointer arithmetic {aritmetica-de-punteros-memoria}
     - Puntero al último límite | One-past pointer
     - Puntero a función | Function pointer {puntero-a-funcion-a11}
@@ -134,6 +140,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Puntero nulo | Null pointer {puntero-nulo-memoria}
     - Arreglos multidimensionales | Array (data type)
   - 3 · Duración de almacenamiento | Storage duration {duracion-de-almacenamiento}
+    - Inicio de vida del objeto | Object lifetime start
+    - Fin de vida del objeto | Object lifetime end
     - Duraciones de C | C storage durations
       - Automática | Automatic storage
       - Estática | Static storage
@@ -144,6 +152,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - _Thread_local | _Thread_local
     - Decaimiento de arreglos | Array-to-pointer decay
   - 4 · Alineación y aliasing | Alignment and strict aliasing {alineacion-y-aliasing}
+    - Relleno de estructura | Structure padding
+    - Miembro de arreglo flexible | Flexible array member
     - Tipo efectivo | Effective type
     - restrict | Restrict
     - Herramientas de alineación | Alignment facilities
@@ -155,6 +165,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Relleno de estructuras | Data structure alignment
     - Regla de alias estricto | Aliasing (computing)
   - 5 · Medir coste de distintas disposiciones | Cost of data layouts {medir-coste-de-distintas-disposiciones}
+    - Tamaño de paso entre elementos | Array stride
+    - Localidad por campos | Field locality
     - offsetof | offsetof
     - Relleno estructural | Structure padding
     - Bit-field | Bit-field
@@ -246,6 +258,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Locale | Locale (computer software)
 - Memoria dinámica | Dynamic memory
   - 1 · Pila y almacenamiento dinámico | Stack and heap {pila-y-almacenamiento-dinamico}
+    - Límite de la pila | Stack limit
+    - Memoria automática de longitud variable | Variable-length automatic storage
     - Marco de pila | Stack frame
     - Tamaño de objeto | Object size
     - Segmento de datos | Data segment
@@ -259,6 +273,9 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
       - free | C dynamic memory allocation
     - Puntero colgante | Dangling pointer
   - 2 · Reserva y liberación | Allocation and deallocation {reserva-y-liberacion}
+    - Fallo de asignación | Allocation failure
+    - Realocación sin pérdida del original | Safe reallocation
+    - Tamaño cero de solicitud | Zero-size allocation
     - Reserva en C | C allocation
       - malloc | malloc {malloc-a11}
       - calloc | calloc
@@ -275,10 +292,15 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Fuga de memoria | Memory leak {fuga-de-memoria-memoria-dinamica}
     - Doble liberación | Double free
   - 3 · Propiedad y rutas de error | Ownership and error paths {propiedad-y-rutas-de-error}
+    - Referencia prestada | Borrowed reference
+    - Propietario único | Unique ownership
+    - Limpieza de inicialización parcial | Partial initialization cleanup
     - Transferencia de propiedad | Ownership transfer
     - Liberación en orden inverso | Reverse-order cleanup
     - Salida única de limpieza | Single cleanup path
   - 4 · Arenas y fragmentación | Arena allocation and fragmentation {arenas-y-fragmentacion}
+    - Etiquetas de frontera | Boundary tags
+    - División de bloques | Block splitting
     - Lista libre segregada | Segregated free list
     - Coalescencia de bloques | Block coalescing
     - Algoritmo de compañeros | Buddy memory allocation
@@ -286,6 +308,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Grupo de memoria | Memory pool
     - Fragmentación de memoria | Fragmentation (computing)
   - 5 · Comparar asignadores con trazas | Comparing allocators with traces {comparar-asignadores-con-trazas}
+    - Máximo de bytes vivos | Peak live bytes
+    - Sobrecoste de metadatos del asignador | Allocator metadata overhead
     - jemalloc | jemalloc
     - mimalloc | mimalloc
     - TCMalloc | TCMalloc
@@ -375,6 +399,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - gettimeofday | gettimeofday
 - Calidad en C | Code quality in C
   - 1 · Avisos del compilador | Compiler warnings {avisos-del-compilador}
+    - Diagnóstico de truncamiento | Truncation diagnostic
+    - Diagnóstico de prototipo ausente | Missing prototype warning
     - Avisos de conversión | Conversion warnings
       - -Wconversion | -Wconversion
       - -Wsign-conversion | -Wsign-conversion
@@ -391,6 +417,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Opciones de aviso del compilador | GNU Compiler Collection
     - GDB | GNU Debugger
   - 2 · Aserciones y pruebas | Assertions and tests {aserciones-y-pruebas}
+    - Aserción de precondición | Precondition assertion
+    - Compilación con NDEBUG | NDEBUG builds
     - assert.h | assert.h
       - assert | assert
       - NDEBUG | NDEBUG
@@ -407,12 +435,16 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - ThreadSanitizer | ThreadSanitizer {threadsanitizer-a11}
     - Valgrind Memcheck | Valgrind Memcheck
   - 4 · Comportamiento indefinido | Undefined behavior {comportamiento-indefinido}
+    - Modificaciones sin secuenciar | Unsequenced modifications
+    - Desplazamiento de bits fuera de rango | Out-of-range bit shift
     - Lectura indeterminada | Indeterminate read
     - Desbordamiento con signo | Signed overflow
     - Modificaciones no secuenciadas | Unsequenced modifications
     - clang-tidy | Clang
     - MISRA C | MISRA C
   - 5 · Reproducir fallos entre compiladores | Reproducing bugs across compilers {reproducir-fallos-entre-compiladores}
+    - Matriz de compiladores | Compiler test matrix
+    - Consistencia entre niveles de optimización | Optimization level consistency
     - GCC | GCC {gcc-a11}
     - Clang | Clang {clang-a11}
     - TinyCC | TinyCC
