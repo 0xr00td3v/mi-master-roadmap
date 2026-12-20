@@ -33,14 +33,18 @@ const marca = (k) => (N[k] ? (N[k].estado === 'comprendido' ? ' <span class="mar
 
 /* ---------- Árbol lateral ---------- */
 const abiertos = new Set()
+let enCamino = new Set()
 function fila(k) {
   const t = T[k]
   const abierto = abiertos.has(k)
   const hijos = abierto && t.h.length ? `<ul>${t.h.map(fila).join('')}</ul>` : ''
-  return `<li class="${t.d === 1 ? 'rama-raiz' : ''}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${abierto ? '▾' : '▸'}</button>${enlace(k)}${marca(k)}</div>${hijos}</li>`
+  const clase = [t.d === 1 ? 'rama-raiz' : '', enCamino.has(k) ? 'camino' : ''].filter(Boolean).join(' ')
+  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${abierto ? '▾' : '▸'}</button>${enlace(k)}${marca(k)}</div>${hijos}</li>`
 }
 function pintarArbol(actual) {
-  for (const k of camino(actual).slice(0, -1)) abiertos.add(k)
+  const ruta = camino(actual)
+  for (const k of ruta.slice(0, -1)) abiertos.add(k)
+  enCamino = new Set(ruta)
   arbol.innerHTML = `<h3>Temario</h3><ul>${T[D.raiz].h.map(fila).join('')}</ul>`
   const a = arbol.querySelector(`a[data-k="${CSS.escape(actual)}"]`)
   a?.classList.add('actual')
