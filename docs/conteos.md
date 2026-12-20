@@ -258,66 +258,66 @@
 | 56 | Seguridad funcional | — | 35 |
 | 56 | Análisis de peligros | — | 30 |
 | 56 | Certificación | — | 35 |
-| Grupo | **Ingeniería de software, infraestructura y datos** | 706 | 672 |
-| 25 | **Ingeniería y arquitectura de software** | 136 | 136 |
-| 25 | Requisitos | 14 | 14 |
-| 25 | Diseño modular | 21 | 21 |
-| 25 | Arquitectura | 17 | 17 |
-| 25 | Construcción | 19 | 19 |
-| 25 | Pruebas | 19 | 19 |
-| 25 | Procesos | 17 | 17 |
-| 25 | Mantenimiento | 16 | 16 |
-| 25 | Sistemas de información | 12 | 12 |
-| 26 | **Métodos formales y verificación** | 78 | 78 |
-| 26 | Especificación | 14 | 14 |
-| 26 | Prueba de programas | 15 | 15 |
-| 26 | Verificación de modelos | 16 | 16 |
-| 26 | Análisis estático | 15 | 15 |
-| 26 | Demostración asistida | 17 | 17 |
-| 27 | **Desarrollo web, móvil y de aplicaciones** | 123 | 123 |
-| 27 | Web | 29 | 29 |
-| 27 | Frontend | 19 | 19 |
-| 27 | Backend | 21 | 21 |
-| 27 | API | 19 | 19 |
-| 27 | Móvil | 19 | 19 |
-| 27 | Escritorio | 15 | 15 |
-| 28 | **Infraestructura, nube y fiabilidad** | 119 | 119 |
-| 28 | Administración | 22 | 22 |
-| 28 | Contenedores | 15 | 15 |
-| 28 | Nube | 21 | 21 |
-| 28 | Orquestación | 15 | 15 |
-| 28 | Entrega | 14 | 14 |
-| 28 | SRE | 19 | 19 |
-| 28 | Sostenibilidad | 12 | 12 |
-| 30 | **Ingeniería y ciencia de datos** | 104 | 104 |
-| 30 | Adquisición | 14 | 14 |
-| 30 | Ingeniería de datos | 17 | 17 |
-| 30 | Analítica | 17 | 17 |
-| 30 | Flujos | 14 | 14 |
-| 30 | Exploración | 14 | 14 |
-| 30 | Series temporales | 15 | 15 |
-| 30 | Gobierno de datos | 12 | 12 |
-| 57 | **Gestión, calidad y economía del software** | — | 37 |
-| 57 | Configuración del software | — | 6 |
-| 57 | Dirección de proyectos | — | 6 |
-| 57 | Calidad del producto | — | 6 |
-| 57 | Métricas del software | — | 6 |
-| 57 | Economía del software | — | 6 |
-| 57 | Madurez del proceso | — | 6 |
-| 58 | **Ingeniería de sistemas y de proyectos** | — | 37 |
-| 58 | Ciclo de vida de sistemas | — | 6 |
-| 58 | Requisitos de sistema | — | 6 |
-| 58 | Ingeniería basada en modelos | — | 6 |
-| 58 | Integración de sistemas | — | 6 |
-| 58 | Verificación y validación de sistemas | — | 6 |
-| 58 | Decisiones de ingeniería | — | 6 |
-| 59 | **Sistemas y tecnologías de la información** | — | 37 |
-| 59 | Servicios de TI | — | 6 |
-| 59 | Gobierno de TI | — | 6 |
-| 59 | Sistemas empresariales | — | 6 |
-| 59 | Procesos de negocio | — | 6 |
-| 59 | Comercio electrónico | — | 6 |
-| 59 | Gestión del conocimiento | — | 6 |
+| Grupo | **Ingeniería de software, infraestructura y datos** | 706 | 2850 |
+| 25 | **Ingeniería y arquitectura de software** | 136 | 340 |
+| 25 | Requisitos | 14 | 43 |
+| 25 | Diseño modular | 21 | 47 |
+| 25 | Arquitectura | 17 | 46 |
+| 25 | Construcción | 19 | 47 |
+| 25 | Pruebas | 19 | 50 |
+| 25 | Procesos | 17 | 37 |
+| 25 | Mantenimiento | 16 | 37 |
+| 25 | Sistemas de información | 12 | 32 |
+| 26 | **Métodos formales y verificación** | 78 | 190 |
+| 26 | Especificación | 14 | 35 |
+| 26 | Prueba de programas | 15 | 30 |
+| 26 | Verificación de modelos | 16 | 39 |
+| 26 | Análisis estático | 15 | 33 |
+| 26 | Demostración asistida | 17 | 52 |
+| 27 | **Desarrollo web, móvil y de aplicaciones** | 123 | 576 |
+| 27 | Web | 29 | 361 |
+| 27 | Frontend | 19 | 69 |
+| 27 | Backend | 21 | 36 |
+| 27 | API | 19 | 34 |
+| 27 | Móvil | 19 | 41 |
+| 27 | Escritorio | 15 | 34 |
+| 28 | **Infraestructura, nube y fiabilidad** | 119 | 526 |
+| 28 | Administración | 22 | 172 |
+| 28 | Contenedores | 15 | 56 |
+| 28 | Nube | 21 | 35 |
+| 28 | Orquestación | 15 | 116 |
+| 28 | Entrega | 14 | 77 |
+| 28 | SRE | 19 | 43 |
+| 28 | Sostenibilidad | 12 | 26 |
+| 30 | **Ingeniería y ciencia de datos** | 104 | 540 |
+| 30 | Adquisición | 14 | 123 |
+| 30 | Ingeniería de datos | 17 | 97 |
+| 30 | Analítica | 17 | 131 |
+| 30 | Flujos | 14 | 40 |
+| 30 | Exploración | 14 | 68 |
+| 30 | Series temporales | 15 | 51 |
+| 30 | Gobierno de datos | 12 | 29 |
+| 57 | **Gestión, calidad y economía del software** | — | 164 |
+| 57 | Configuración del software | — | 26 |
+| 57 | Dirección de proyectos | — | 31 |
+| 57 | Calidad del producto | — | 27 |
+| 57 | Métricas del software | — | 26 |
+| 57 | Economía del software | — | 26 |
+| 57 | Madurez del proceso | — | 27 |
+| 58 | **Ingeniería de sistemas y de proyectos** | — | 171 |
+| 58 | Ciclo de vida de sistemas | — | 26 |
+| 58 | Requisitos de sistema | — | 26 |
+| 58 | Ingeniería basada en modelos | — | 35 |
+| 58 | Integración de sistemas | — | 27 |
+| 58 | Verificación y validación de sistemas | — | 30 |
+| 58 | Decisiones de ingeniería | — | 26 |
+| 59 | **Sistemas y tecnologías de la información** | — | 342 |
+| 59 | Servicios de TI | — | 26 |
+| 59 | Gobierno de TI | — | 31 |
+| 59 | Sistemas empresariales | — | 32 |
+| 59 | Procesos de negocio | — | 30 |
+| 59 | Comercio electrónico | — | 196 |
+| 59 | Gestión del conocimiento | — | 26 |
 | Grupo | **Interacción, gráficos y medios** | 205 | 279 |
 | 31 | **Interacción humano-computador y visualización** | 95 | 95 |
 | 31 | Investigación de usuarios | 14 | 14 |

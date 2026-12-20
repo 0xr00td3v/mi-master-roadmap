@@ -2,110 +2,546 @@
 area: 30
 base: 07, 23
 prueba: Construye una serie histórica de CPU y RAM con unidades explícitas. Detecta duplicados y valida una predicción con separación temporal.
-materiales: 89, 87, 74, 212, 21, 128
+materiales: 89, 87, 74, 212, 21, 128, 427, 428, 429
 ---
 # Ingeniería y ciencia de datos | Data engineering and data science
 
 - Adquisición | Data acquisition
-  - 1 · CSV y JSON | CSV and JSON
-  - 2 · Esquemas y tipos | Schemas and types
-  - 3 · Ausencias y duplicados | Missing values and duplicates
-  - 4 · Linaje y contratos de datos | Data lineage and data contracts
-  - 5 · Medir deriva de calidad | Data quality drift
-  - Valores separados por comas | Comma-separated values
-  - Esquema JSON | JSON Schema
-  - Limpieza de datos | Data cleansing
-  - Datos faltantes | Missing data
-  - Datos ordenados | Tidy data
-  - Extracción web | Web scraping
-  - Calidad de datos | Data quality
-  - Linaje de datos | Data lineage
+  - 1 · CSV y JSON | CSV and JSON {csv-y-json}
+    - PySpark · CSV Functions | PySpark · CSV Functions
+      - F.from_csv | F.from_csv
+      - F.schema_of_csv | F.schema_of_csv
+      - F.to_csv | F.to_csv
+    - PySpark · JSON Functions | PySpark · JSON Functions
+      - F.from_json | F.from_json
+      - F.get_json_object | F.get_json_object
+      - F.json_array_length | F.json_array_length
+      - F.json_object_keys | F.json_object_keys
+      - F.json_tuple | F.json_tuple
+      - F.schema_of_json | F.schema_of_json
+      - F.to_json | F.to_json
+    - Delimitador | Delimiter
+    - Escape de comillas | Quote escaping
+    - Esquema JSON | JSON Schema
+  - 2 · Esquemas y tipos | Schemas and types {esquemas-y-tipos}
+    - Apache Arrow · Data types | Apache Arrow · Data types
+      - pyarrow.null … pyarrow.float16 | pyarrow.null … pyarrow.float16
+        - pyarrow.null | pyarrow.null
+        - pyarrow.bool_ | pyarrow.bool_
+        - pyarrow.int8 | pyarrow.int8
+        - pyarrow.int16 | pyarrow.int16
+        - pyarrow.int32 | pyarrow.int32
+        - pyarrow.int64 | pyarrow.int64
+        - pyarrow.uint8 | pyarrow.uint8
+        - pyarrow.uint16 | pyarrow.uint16
+        - pyarrow.uint32 | pyarrow.uint32
+        - pyarrow.uint64 | pyarrow.uint64
+        - pyarrow.float16 | pyarrow.float16
+      - pyarrow.float32 … pyarrow.string | pyarrow.float32 … pyarrow.string
+        - pyarrow.float32 | pyarrow.float32
+        - pyarrow.float64 | pyarrow.float64
+        - pyarrow.time32 | pyarrow.time32
+        - pyarrow.time64 | pyarrow.time64
+        - pyarrow.timestamp | pyarrow.timestamp
+        - pyarrow.date32 | pyarrow.date32
+        - pyarrow.date64 | pyarrow.date64
+        - pyarrow.duration | pyarrow.duration
+        - pyarrow.month_day_nano_interval | pyarrow.month_day_nano_interval
+        - pyarrow.binary | pyarrow.binary
+        - pyarrow.string | pyarrow.string
+      - pyarrow.utf8 … pyarrow.list_view | pyarrow.utf8 … pyarrow.list_view
+        - pyarrow.utf8 | pyarrow.utf8
+        - pyarrow.large_binary | pyarrow.large_binary
+        - pyarrow.large_string | pyarrow.large_string
+        - pyarrow.large_utf8 | pyarrow.large_utf8
+        - pyarrow.binary_view | pyarrow.binary_view
+        - pyarrow.string_view | pyarrow.string_view
+        - pyarrow.decimal128 | pyarrow.decimal128
+        - pyarrow.decimal256 | pyarrow.decimal256
+        - pyarrow.list_ | pyarrow.list_
+        - pyarrow.large_list | pyarrow.large_list
+        - pyarrow.list_view | pyarrow.list_view
+      - pyarrow.large_list_view … pyarrow.bool8 | pyarrow.large_list_view … pyarrow.bool8
+        - pyarrow.large_list_view | pyarrow.large_list_view
+        - pyarrow.map_ | pyarrow.map_
+        - pyarrow.struct | pyarrow.struct
+        - pyarrow.dictionary | pyarrow.dictionary
+        - pyarrow.run_end_encoded | pyarrow.run_end_encoded
+        - pyarrow.fixed_shape_tensor | pyarrow.fixed_shape_tensor
+        - pyarrow.union | pyarrow.union
+        - pyarrow.dense_union | pyarrow.dense_union
+        - pyarrow.sparse_union | pyarrow.sparse_union
+        - pyarrow.opaque | pyarrow.opaque
+        - pyarrow.bool8 | pyarrow.bool8
+      - pyarrow.uuid … pyarrow.types.TypesEnum | pyarrow.uuid … pyarrow.types.TypesEnum
+        - pyarrow.uuid | pyarrow.uuid
+        - pyarrow.json_ | pyarrow.json_
+        - pyarrow.field | pyarrow.field
+        - pyarrow.schema | pyarrow.schema
+        - pyarrow.from_numpy_dtype | pyarrow.from_numpy_dtype
+        - pyarrow.unify_schemas | pyarrow.unify_schemas
+        - pyarrow.register_extension_type | pyarrow.register_extension_type
+        - pyarrow.unregister_extension_type | pyarrow.unregister_extension_type
+        - pyarrow.types.TypesEnum | pyarrow.types.TypesEnum
+    - Esquema inferido | Inferred schema
+    - Esquema explícito | Explicit schema
+  - 3 · Ausencias y duplicados | Missing values and duplicates {ausencias-y-duplicados}
+    - pandas · Data cleaning | pandas · Data cleaning
+      - pandas.DataFrame.astype … pandas.DataFrame.ffill | pandas.DataFrame.astype … pandas.DataFrame.ffill
+        - pandas.DataFrame.astype | pandas.DataFrame.astype
+        - pandas.DataFrame.bfill | pandas.DataFrame.bfill
+        - pandas.DataFrame.clip | pandas.DataFrame.clip
+        - pandas.DataFrame.convert_dtypes | pandas.DataFrame.convert_dtypes
+        - pandas.DataFrame.drop | pandas.DataFrame.drop
+        - pandas.DataFrame.drop_duplicates | pandas.DataFrame.drop_duplicates
+        - pandas.DataFrame.droplevel | pandas.DataFrame.droplevel
+        - pandas.DataFrame.dropna | pandas.DataFrame.dropna
+        - pandas.DataFrame.duplicated | pandas.DataFrame.duplicated
+        - pandas.DataFrame.ffill | pandas.DataFrame.ffill
+      - pandas.DataFrame.fillna … pandas.DataFrame.where | pandas.DataFrame.fillna … pandas.DataFrame.where
+        - pandas.DataFrame.fillna | pandas.DataFrame.fillna
+        - pandas.DataFrame.infer_objects | pandas.DataFrame.infer_objects
+        - pandas.DataFrame.isna | pandas.DataFrame.isna
+        - pandas.DataFrame.isnull | pandas.DataFrame.isnull
+        - pandas.DataFrame.mask | pandas.DataFrame.mask
+        - pandas.DataFrame.notna | pandas.DataFrame.notna
+        - pandas.DataFrame.notnull | pandas.DataFrame.notnull
+        - pandas.DataFrame.replace | pandas.DataFrame.replace
+        - pandas.DataFrame.where | pandas.DataFrame.where
+    - Patrones de ausencia | Missingness patterns
+      - MCAR | MCAR
+      - MAR | MAR
+      - MNAR | MNAR
+    - Clave de deduplicación | Deduplication key
+    - Valores separados por comas | Comma-separated values
+    - Datos faltantes | Missing data
+  - 4 · Linaje y contratos de datos | Data lineage and data contracts {linaje-y-contratos-de-datos}
+    - OpenLineage | OpenLineage
+    - DataHub | DataHub
+    - Contrato de columna | Column contract
+    - Limpieza de datos | Data cleansing
+    - Datos ordenados | Tidy data
+    - Extracción web | Web scraping
+    - Linaje de datos | Data lineage
+  - 5 · Medir deriva de calidad | Data quality drift {medir-deriva-de-calidad}
+    - Completitud | Completeness {completitud-a30}
+    - Unicidad | Uniqueness
+    - Validez de dato | Data validity
+    - Actualidad | Timeliness
+    - Calidad de datos | Data quality
 - Ingeniería de datos | Data engineering
-  - 1 · Extracción y carga | Extraction and loading
-  - 2 · ETL y ELT | ETL and ELT
-  - 3 · Particiones y formatos columnares | Partitioning and columnar formats
-  - 4 · Procesamiento incremental | Incremental processing
-  - 5 · Medir coste de reprocesar | Reprocessing cost
-  - Extraer, transformar y cargar | Extract, transform, load
-  - Canalización de datos | Data pipeline
-  - Apache Airflow
-  - Formato columnar | Column-oriented DBMS
-    - Apache Parquet
-    - Apache Arrow
-  - Apache Spark
-  - dbt | Dbt (software)
-  - DuckDB
-  - pandas | Pandas (software)
-  - Polars | Polars (software)
+  - 1 · Extracción y carga | Extraction and loading {extraccion-y-carga}
+    - pandas · IO | pandas · IO
+      - pandas.DataFrame.from_arrow … pandas.DataFrame.to_hdf | pandas.DataFrame.from_arrow … pandas.DataFrame.to_hdf
+        - pandas.DataFrame.from_arrow | pandas.DataFrame.from_arrow
+        - pandas.DataFrame.from_dict | pandas.DataFrame.from_dict
+        - pandas.DataFrame.from_records | pandas.DataFrame.from_records
+        - pandas.DataFrame.to_clipboard | pandas.DataFrame.to_clipboard
+        - pandas.DataFrame.to_csv | pandas.DataFrame.to_csv
+        - pandas.DataFrame.to_dict | pandas.DataFrame.to_dict
+        - pandas.DataFrame.to_excel | pandas.DataFrame.to_excel
+        - pandas.DataFrame.to_feather | pandas.DataFrame.to_feather
+        - pandas.DataFrame.to_hdf | pandas.DataFrame.to_hdf
+      - pandas.DataFrame.to_html … pandas.DataFrame.to_period | pandas.DataFrame.to_html … pandas.DataFrame.to_period
+        - pandas.DataFrame.to_html | pandas.DataFrame.to_html
+        - pandas.DataFrame.to_iceberg | pandas.DataFrame.to_iceberg
+        - pandas.DataFrame.to_json | pandas.DataFrame.to_json
+        - pandas.DataFrame.to_latex | pandas.DataFrame.to_latex
+        - pandas.DataFrame.to_markdown | pandas.DataFrame.to_markdown
+        - pandas.DataFrame.to_numpy | pandas.DataFrame.to_numpy
+        - pandas.DataFrame.to_orc | pandas.DataFrame.to_orc
+        - pandas.DataFrame.to_parquet | pandas.DataFrame.to_parquet
+        - pandas.DataFrame.to_period | pandas.DataFrame.to_period
+      - pandas.DataFrame.to_pickle … pandas.DataFrame.to_xml | pandas.DataFrame.to_pickle … pandas.DataFrame.to_xml
+        - pandas.DataFrame.to_pickle | pandas.DataFrame.to_pickle
+        - pandas.DataFrame.to_records | pandas.DataFrame.to_records
+        - pandas.DataFrame.to_sql | pandas.DataFrame.to_sql
+        - pandas.DataFrame.to_stata | pandas.DataFrame.to_stata
+        - pandas.DataFrame.to_string | pandas.DataFrame.to_string
+        - pandas.DataFrame.to_timestamp | pandas.DataFrame.to_timestamp
+        - pandas.DataFrame.to_xarray | pandas.DataFrame.to_xarray
+        - pandas.DataFrame.to_xml | pandas.DataFrame.to_xml
+    - Ingesta por lotes | Batch ingestion
+    - CDC | CDC
+    - Extraer, transformar y cargar | Extract, transform, load
+    - Canalización de datos | Data pipeline
+    - Apache Airflow | Apache Airflow
+  - 2 · ETL y ELT | ETL and ELT {etl-y-elt}
+    - pandas · Reshaping | pandas · Reshaping
+      - pandas.DataFrame.explode … pandas.DataFrame.rename_axis | pandas.DataFrame.explode … pandas.DataFrame.rename_axis
+        - pandas.DataFrame.explode | pandas.DataFrame.explode
+        - pandas.DataFrame.filter | pandas.DataFrame.filter
+        - pandas.DataFrame.join | pandas.DataFrame.join
+        - pandas.DataFrame.melt | pandas.DataFrame.melt
+        - pandas.DataFrame.merge | pandas.DataFrame.merge
+        - pandas.DataFrame.pivot | pandas.DataFrame.pivot
+        - pandas.DataFrame.pivot_table | pandas.DataFrame.pivot_table
+        - pandas.DataFrame.query | pandas.DataFrame.query
+        - pandas.DataFrame.reindex | pandas.DataFrame.reindex
+        - pandas.DataFrame.reindex_like | pandas.DataFrame.reindex_like
+        - pandas.DataFrame.rename | pandas.DataFrame.rename
+        - pandas.DataFrame.rename_axis | pandas.DataFrame.rename_axis
+      - pandas.DataFrame.reorder_levels … pandas.DataFrame.xs | pandas.DataFrame.reorder_levels … pandas.DataFrame.xs
+        - pandas.DataFrame.reorder_levels | pandas.DataFrame.reorder_levels
+        - pandas.DataFrame.reset_index | pandas.DataFrame.reset_index
+        - pandas.DataFrame.select_dtypes | pandas.DataFrame.select_dtypes
+        - pandas.DataFrame.set_index | pandas.DataFrame.set_index
+        - pandas.DataFrame.sort_index | pandas.DataFrame.sort_index
+        - pandas.DataFrame.sort_values | pandas.DataFrame.sort_values
+        - pandas.DataFrame.stack | pandas.DataFrame.stack
+        - pandas.DataFrame.swaplevel | pandas.DataFrame.swaplevel
+        - pandas.DataFrame.transpose | pandas.DataFrame.transpose
+        - pandas.DataFrame.unstack | pandas.DataFrame.unstack
+        - pandas.DataFrame.xs | pandas.DataFrame.xs
+    - Pipeline idempotente | Idempotent pipeline
+    - Transformación declarativa | Declarative transformation
+    - Apache Spark | Apache Spark
+    - dbt | Dbt (software)
+  - 3 · Particiones y formatos columnares | Partitioning and columnar formats {particiones-y-formatos-columnares}
+    - PySpark · Partition Transformation Functions | PySpark · Partition Transformation Functions
+      - F.partitioning.years | F.partitioning.years
+      - F.partitioning.months | F.partitioning.months
+      - F.partitioning.days | F.partitioning.days
+      - F.partitioning.hours | F.partitioning.hours
+      - F.partitioning.bucket | F.partitioning.bucket
+    - Formatos analíticos | Analytical formats
+      - Parquet | Parquet
+      - ORC | ORC
+      - Feather | Feather
+      - Avro | Avro {avro-a30}
+    - Particionado por tiempo | Time partitioning
+    - Predicate pushdown | Predicate pushdown
+    - Formato columnar | Column-oriented DBMS
+      - Apache Parquet | Apache Parquet
+      - Apache Arrow | Apache Arrow
+    - Polars | Polars (software)
+  - 4 · Procesamiento incremental | Incremental processing {procesamiento-incremental}
+    - Marca de agua alta | High-water mark
+    - MERGE | MERGE
+    - UPSERT | UPSERT
+    - Registro de cambios | Change log {registro-de-cambios-a30}
+    - DuckDB | DuckDB
+  - 5 · Medir coste de reprocesar | Reprocessing cost {medir-coste-de-reprocesar}
+    - Backfill | Backfill
+    - Coste de recomputación | Recomputation cost
+    - Granularidad de partición | Partition granularity
+    - pandas | Pandas (software)
 - Analítica | Analytics
-  - 1 · Indicadores y dimensiones | Metrics and dimensions
-  - 2 · Modelos en estrella | Star schema
-  - 3 · Almacenes y lagos de datos | Data warehouses and data lakes
-  - 4 · Cubos y vistas materializadas | OLAP cubes and materialized views
-  - 5 · Comparar tiempos de consulta | Query time comparison
-  - Limpieza de datos | Data cleansing
-  - Visualización de datos | Data and information visualization
-  - Análisis exploratorio | Exploratory data analysis
-  - Inteligencia de negocios | Business intelligence
-  - Almacén de datos | Data warehouse
-  - Lago de datos | Data lake
-  - Lakehouse | Data lakehouse
-  - Esquema en estrella | Star schema
-  - Procesamiento analítico en línea | Online analytical processing
-  - Vista materializada | Materialized view
-  - Indicador clave de rendimiento | Performance indicator
+  - 1 · Indicadores y dimensiones | Metrics and dimensions {indicadores-y-dimensiones}
+    - Medida aditiva | Additive measure
+    - Medida semiaditiva | Semi-additive measure
+    - Granularidad del hecho | Fact grain
+    - Análisis exploratorio | Exploratory data analysis
+  - 2 · Modelos en estrella | Star schema {modelos-en-estrella}
+    - Tabla de hechos | Fact table
+    - Tabla de dimensión | Dimension table
+    - Dimensiones lentas | Slowly changing dimensions
+      - SCD1 | SCD1
+      - SCD2 | SCD2
+      - SCD3 | SCD3
+    - Inteligencia de negocios | Business intelligence
+    - Esquema en estrella | Star schema
+  - 3 · Almacenes y lagos de datos | Data warehouses and data lakes {almacenes-y-lagos-de-datos}
+    - Lakehouse | Data lakehouse
+    - Delta Lake | Delta Lake
+    - Apache Iceberg | Apache Iceberg
+    - Apache Hudi | Apache Hudi
+    - Limpieza de datos | Data cleansing {limpieza-de-datos-analitica}
+    - Visualización de datos | Data and information visualization
+    - Almacén de datos | Data warehouse
+    - Lago de datos | Data lake
+  - 4 · Cubos y vistas materializadas | OLAP cubes and materialized views {cubos-y-vistas-materializadas}
+    - PySpark · Aggregate Functions | PySpark · Aggregate Functions
+      - F.any_value … F.bool_or | F.any_value … F.bool_or
+        - F.any_value | F.any_value
+        - F.approx_count_distinct | F.approx_count_distinct
+        - F.approx_percentile | F.approx_percentile
+        - F.array_agg | F.array_agg
+        - F.avg | F.avg
+        - F.bit_and | F.bit_and
+        - F.bit_or | F.bit_or
+        - F.bit_xor | F.bit_xor
+        - F.bitmap_construct_agg | F.bitmap_construct_agg
+        - F.bitmap_or_agg | F.bitmap_or_agg
+        - F.bool_and | F.bool_and
+        - F.bool_or | F.bool_or
+      - F.collect_list … F.first | F.collect_list … F.first
+        - F.collect_list | F.collect_list
+        - F.collect_set | F.collect_set
+        - F.collect_union | F.collect_union
+        - F.corr | F.corr
+        - F.count | F.count
+        - F.count_distinct | F.count_distinct
+        - F.count_if | F.count_if
+        - F.count_min_sketch | F.count_min_sketch
+        - F.covar_pop | F.covar_pop
+        - F.covar_samp | F.covar_samp
+        - F.every | F.every
+        - F.first | F.first
+      - F.first_value … F.kll_merge_agg_double | F.first_value … F.kll_merge_agg_double
+        - F.first_value | F.first_value
+        - F.grouping | F.grouping
+        - F.grouping_id | F.grouping_id
+        - F.histogram_numeric | F.histogram_numeric
+        - F.hll_sketch_agg | F.hll_sketch_agg
+        - F.hll_union_agg | F.hll_union_agg
+        - F.kll_sketch_agg_bigint | F.kll_sketch_agg_bigint
+        - F.kll_sketch_agg_double | F.kll_sketch_agg_double
+        - F.kll_sketch_agg_float | F.kll_sketch_agg_float
+        - F.kll_merge_agg_bigint | F.kll_merge_agg_bigint
+        - F.kll_merge_agg_float | F.kll_merge_agg_float
+        - F.kll_merge_agg_double | F.kll_merge_agg_double
+      - F.kurtosis … F.mode | F.kurtosis … F.mode
+        - F.kurtosis | F.kurtosis
+        - F.last | F.last
+        - F.last_value | F.last_value
+        - F.listagg | F.listagg
+        - F.listagg_distinct | F.listagg_distinct
+        - F.max | F.max
+        - F.max_by | F.max_by
+        - F.mean | F.mean
+        - F.median | F.median
+        - F.min | F.min
+        - F.min_by | F.min_by
+        - F.mode | F.mode
+      - F.percentile … F.regr_syy | F.percentile … F.regr_syy
+        - F.percentile | F.percentile
+        - F.percentile_approx | F.percentile_approx
+        - F.product | F.product
+        - F.regr_avgx | F.regr_avgx
+        - F.regr_avgy | F.regr_avgy
+        - F.regr_count | F.regr_count
+        - F.regr_intercept | F.regr_intercept
+        - F.regr_r2 | F.regr_r2
+        - F.regr_slope | F.regr_slope
+        - F.regr_sxx | F.regr_sxx
+        - F.regr_sxy | F.regr_sxy
+        - F.regr_syy | F.regr_syy
+      - F.skewness … F.theta_sketch_agg | F.skewness … F.theta_sketch_agg
+        - F.skewness | F.skewness
+        - F.some | F.some
+        - F.std | F.std
+        - F.stddev | F.stddev
+        - F.stddev_pop | F.stddev_pop
+        - F.stddev_samp | F.stddev_samp
+        - F.string_agg | F.string_agg
+        - F.string_agg_distinct | F.string_agg_distinct
+        - F.sum | F.sum
+        - F.sum_distinct | F.sum_distinct
+        - F.theta_intersection_agg | F.theta_intersection_agg
+        - F.theta_sketch_agg | F.theta_sketch_agg
+      - F.theta_union_agg … F.variance | F.theta_union_agg … F.variance
+        - F.theta_union_agg | F.theta_union_agg
+        - F.tuple_intersection_agg_double | F.tuple_intersection_agg_double
+        - F.tuple_intersection_agg_integer | F.tuple_intersection_agg_integer
+        - F.tuple_sketch_agg_double | F.tuple_sketch_agg_double
+        - F.tuple_sketch_agg_integer | F.tuple_sketch_agg_integer
+        - F.tuple_union_agg_double | F.tuple_union_agg_double
+        - F.tuple_union_agg_integer | F.tuple_union_agg_integer
+        - F.try_avg | F.try_avg
+        - F.try_sum | F.try_sum
+        - F.var_pop | F.var_pop
+        - F.var_samp | F.var_samp
+        - F.variance | F.variance
+    - Operaciones OLAP | OLAP operations
+      - Roll-up | Roll-up
+      - Drill-down | Drill-down
+      - Slice | Slice
+      - Dice | Dice
+      - Pivot | Pivot
+    - Vista incremental | Incremental view
+    - Procesamiento analítico en línea | Online analytical processing
+    - Vista materializada | Materialized view
+  - 5 · Comparar tiempos de consulta | Query time comparison {comparar-tiempos-de-consulta}
+    - TPC-H | TPC-H
+    - TPC-DS | TPC-DS
+    - Consulta fría | Cold query
+    - Indicador clave de rendimiento | Performance indicator
 - Flujos | Stream processing
-  - 1 · Evento y marca temporal | Event and timestamp
-  - 2 · Ventanas | Windowing
-  - 3 · Eventos tardíos | Late events
-  - 4 · Estado y puntos de control | State and checkpoints
-  - 5 · Validar exactitud con desorden temporal | Correctness under out-of-order events
-  - Procesamiento de flujos | Stream processing
-  - Apache Kafka
-  - Apache Flink
-  - Marca de agua de eventos | Watermark (data processing)
-  - Semántica exactamente una vez | Exactly-once semantics
-  - Arquitectura lambda | Lambda architecture
-  - Arquitectura kappa | Kappa architecture
-  - Captura de datos de cambios | Change data capture
+  - 1 · Evento y marca temporal | Event and timestamp {evento-y-marca-temporal}
+    - Tiempo de evento | Event time
+    - Tiempo de proceso | Processing time {tiempo-de-proceso-a30}
+    - Tiempo de ingesta | Ingestion time
+    - Procesamiento de flujos | Stream processing
+    - Marca de agua de eventos | Watermark (data processing)
+  - 2 · Ventanas | Windowing {ventanas}
+    - PySpark · Window Functions | PySpark · Window Functions
+      - F.counter_diff | F.counter_diff
+      - F.cume_dist | F.cume_dist
+      - F.dense_rank | F.dense_rank
+      - F.lag | F.lag
+      - F.lead | F.lead
+      - F.nth_value | F.nth_value
+      - F.ntile | F.ntile
+      - F.percent_rank | F.percent_rank
+      - F.rank | F.rank
+      - F.row_number | F.row_number
+    - Ventana deslizante | Sliding window {ventana-deslizante-a30}
+    - Ventana de sesión | Session window
+    - Ventana fija | Tumbling window
+    - Arquitectura lambda | Lambda architecture
+  - 3 · Eventos tardíos | Late events {eventos-tardios}
+    - Watermark | Watermark
+    - Retraso permitido | Allowed lateness
+    - Salida lateral | Side output
+    - Apache Kafka | Apache Kafka
+    - Semántica exactamente una vez | Exactly-once semantics
+  - 4 · Estado y puntos de control | State and checkpoints {estado-y-puntos-de-control}
+    - Estado por clave | Keyed state
+    - Instantánea asíncrona | Asynchronous snapshot
+    - Barrera de checkpoint | Checkpoint barrier
+    - Arquitectura kappa | Kappa architecture
+  - 5 · Validar exactitud con desorden temporal | Correctness under out-of-order events {validar-exactitud-con-desorden-temporal}
+    - Apache Flink | Apache Flink
+    - Apache Beam | Apache Beam
+    - Spark Structured Streaming | Spark Structured Streaming
+    - ksqlDB | ksqlDB
+    - Captura de datos de cambios | Change data capture
 - Exploración | Exploratory data analysis
-  - 1 · Descripción de variables | Variable description
-  - 2 · Cruces y anomalías | Cross-tabulation and anomalies
-  - 3 · Transformaciones | Data transformations
-  - 4 · Sesgos de selección | Selection bias
-  - 5 · Replicar un análisis con otra muestra | Replication on another sample
-  - Análisis exploratorio de datos | Exploratory data analysis
-  - Estadística descriptiva | Descriptive statistics
-  - Valor atípico | Outlier
-  - Diagrama de caja | Box plot
-  - Correlación espuria | Spurious relationship
-  - Paradoja de Simpson | Simpson's paradox
-  - Sesgo de selección | Selection bias
-  - Dragado de datos | Data dredging
+  - 1 · Descripción de variables | Variable description {descripcion-de-variables}
+    - pandas · Statistics | pandas · Statistics
+      - pandas.DataFrame.agg … pandas.DataFrame.idxmin | pandas.DataFrame.agg … pandas.DataFrame.idxmin
+        - pandas.DataFrame.agg | pandas.DataFrame.agg
+        - pandas.DataFrame.aggregate | pandas.DataFrame.aggregate
+        - pandas.DataFrame.corr | pandas.DataFrame.corr
+        - pandas.DataFrame.corrwith | pandas.DataFrame.corrwith
+        - pandas.DataFrame.count | pandas.DataFrame.count
+        - pandas.DataFrame.cov | pandas.DataFrame.cov
+        - pandas.DataFrame.describe | pandas.DataFrame.describe
+        - pandas.DataFrame.groupby | pandas.DataFrame.groupby
+        - pandas.DataFrame.idxmax | pandas.DataFrame.idxmax
+        - pandas.DataFrame.idxmin | pandas.DataFrame.idxmin
+      - pandas.DataFrame.kurt … pandas.DataFrame.quantile | pandas.DataFrame.kurt … pandas.DataFrame.quantile
+        - pandas.DataFrame.kurt | pandas.DataFrame.kurt
+        - pandas.DataFrame.kurtosis | pandas.DataFrame.kurtosis
+        - pandas.DataFrame.max | pandas.DataFrame.max
+        - pandas.DataFrame.mean | pandas.DataFrame.mean
+        - pandas.DataFrame.median | pandas.DataFrame.median
+        - pandas.DataFrame.min | pandas.DataFrame.min
+        - pandas.DataFrame.mode | pandas.DataFrame.mode
+        - pandas.DataFrame.nunique | pandas.DataFrame.nunique
+        - pandas.DataFrame.product | pandas.DataFrame.product
+        - pandas.DataFrame.quantile | pandas.DataFrame.quantile
+      - pandas.DataFrame.rank … pandas.DataFrame.var | pandas.DataFrame.rank … pandas.DataFrame.var
+        - pandas.DataFrame.rank | pandas.DataFrame.rank
+        - pandas.DataFrame.sample | pandas.DataFrame.sample
+        - pandas.DataFrame.sem | pandas.DataFrame.sem
+        - pandas.DataFrame.skew | pandas.DataFrame.skew
+        - pandas.DataFrame.std | pandas.DataFrame.std
+        - pandas.DataFrame.sum | pandas.DataFrame.sum
+        - pandas.DataFrame.value_counts | pandas.DataFrame.value_counts
+        - pandas.DataFrame.var | pandas.DataFrame.var
+    - Variable nominal | Nominal variable
+    - Variable ordinal | Ordinal variable
+    - Análisis exploratorio de datos | Exploratory data analysis
+    - Estadística descriptiva | Descriptive statistics {estadistica-descriptiva-exploracion}
+  - 2 · Cruces y anomalías | Cross-tabulation and anomalies {cruces-y-anomalias}
+    - Tabla de contingencia | Contingency table
+    - Valor atípico | Outlier
+    - Diagrama de caja | Box plot
+    - Correlación espuria | Spurious relationship
+    - Paradoja de Simpson | Simpson's paradox
+  - 3 · Transformaciones | Data transformations {transformaciones}
+    - PySpark · Predicate Functions | PySpark · Predicate Functions
+      - F.equal_null | F.equal_null
+      - F.ilike | F.ilike
+      - F.isnan | F.isnan
+      - F.isnotnull | F.isnotnull
+      - F.isnull | F.isnull
+      - F.like | F.like
+      - F.regexp | F.regexp
+      - F.regexp_like | F.regexp_like
+      - F.rlike | F.rlike
+    - Box-Cox | Box-Cox
+    - Yeo-Johnson | Yeo-Johnson
+    - Normalización robusta | Robust scaling
+  - 4 · Sesgos de selección | Selection bias {sesgos-de-seleccion}
+    - Sesgo de supervivencia | Survivorship bias
+    - Sesgo de no respuesta | Nonresponse bias
+    - Sesgo de cobertura | Coverage bias
+    - Sesgo de selección | Selection bias
+  - 5 · Replicar un análisis con otra muestra | Replication on another sample {replicar-un-analisis-con-otra-muestra}
+    - Análisis de sensibilidad | Sensitivity analysis {analisis-de-sensibilidad-a30}
+    - Submuestra de validación | Validation subsample
+    - Informe reproducible | Reproducible report
+    - Dragado de datos | Data dredging
 - Series temporales | Time series analysis
-  - 1 · Tendencia y estacionalidad | Trend and seasonality
-  - 2 · Promedios móviles | Moving averages
-  - 3 · Autocorrelación y ARIMA | Autocorrelation and ARIMA
-  - 4 · Modelos de espacio de estados | State-space models
-  - 5 · Evaluar pronósticos por ventanas | Rolling-origin forecast evaluation
-  - Serie temporal | Time series
-  - Descomposición de series temporales | Decomposition of time series
-  - Estacionariedad | Stationary process
-  - Autocorrelación | Autocorrelation
-  - ARIMA | Autoregressive integrated moving average
-  - Suavizado exponencial | Exponential smoothing
-  - Modelo de espacio de estados | State-space representation
-  - Prophet | Prophet (software)
-  - Validación por origen móvil | Time series cross-validation
+  - 1 · Tendencia y estacionalidad | Trend and seasonality {tendencia-y-estacionalidad}
+    - Descomposición aditiva | Additive decomposition
+    - Descomposición multiplicativa | Multiplicative decomposition
+    - STL | STL
+    - Serie temporal | Time series
+    - Descomposición de series temporales | Decomposition of time series
+    - Estacionariedad | Stationary process
+  - 2 · Promedios móviles | Moving averages {promedios-moviles}
+    - pandas · Time series | pandas · Time series
+      - pandas.DataFrame.asfreq … pandas.DataFrame.first_valid_index | pandas.DataFrame.asfreq … pandas.DataFrame.first_valid_index
+        - pandas.DataFrame.asfreq | pandas.DataFrame.asfreq
+        - pandas.DataFrame.asof | pandas.DataFrame.asof
+        - pandas.DataFrame.at_time | pandas.DataFrame.at_time
+        - pandas.DataFrame.between_time | pandas.DataFrame.between_time
+        - pandas.DataFrame.diff | pandas.DataFrame.diff
+        - pandas.DataFrame.ewm | pandas.DataFrame.ewm
+        - pandas.DataFrame.expanding | pandas.DataFrame.expanding
+        - pandas.DataFrame.first_valid_index | pandas.DataFrame.first_valid_index
+      - pandas.DataFrame.interpolate … pandas.DataFrame.tz_localize | pandas.DataFrame.interpolate … pandas.DataFrame.tz_localize
+        - pandas.DataFrame.interpolate | pandas.DataFrame.interpolate
+        - pandas.DataFrame.last_valid_index | pandas.DataFrame.last_valid_index
+        - pandas.DataFrame.pct_change | pandas.DataFrame.pct_change
+        - pandas.DataFrame.resample | pandas.DataFrame.resample
+        - pandas.DataFrame.rolling | pandas.DataFrame.rolling
+        - pandas.DataFrame.shift | pandas.DataFrame.shift
+        - pandas.DataFrame.tz_convert | pandas.DataFrame.tz_convert
+        - pandas.DataFrame.tz_localize | pandas.DataFrame.tz_localize
+    - Suavización exponencial | Exponential smoothing
+    - Holt-Winters | Holt-Winters
+    - Suavizado exponencial | Exponential smoothing
+  - 3 · Autocorrelación y ARIMA | Autocorrelation and ARIMA {autocorrelacion-y-arima}
+    - ACF | ACF
+    - PACF | PACF
+    - ARIMA | Autoregressive integrated moving average
+    - SARIMA | SARIMA
+    - ADF | ADF
+    - KPSS | KPSS
+    - Autocorrelación | Autocorrelation
+  - 4 · Modelos de espacio de estados | State-space models {modelos-de-espacio-de-estados}
+    - Kalman smoother | Kalman smoother
+    - Nivel local | Local level model
+    - Tendencia local lineal | Local linear trend
+    - Modelo de espacio de estados | State-space representation
+    - Prophet | Prophet (software)
+  - 5 · Evaluar pronósticos por ventanas | Rolling-origin forecast evaluation {evaluar-pronosticos-por-ventanas}
+    - MAE | MAE
+    - MASE | MASE
+    - sMAPE | sMAPE
+    - Validación temporal | Rolling origin evaluation
+    - Validación por origen móvil | Time series cross-validation
 - Gobierno de datos | Data governance
-  - 1 · Diccionario | Data dictionary
-  - 2 · Metadatos y licencias | Metadata and licenses
-  - 3 · Catálogo y versiones | Data catalog and versioning
-  - 4 · Trazabilidad de transformaciones | Transformation traceability
-  - 5 · Auditar la reproducibilidad de un dato | Data reproducibility audit
-  - Diccionario de datos | Data dictionary
-  - Metadatos | Metadata
-  - Catálogo de datos | Data catalog
-  - Gestión de datos maestros | Master data management
-  - Control de versiones de datos | Data version control
-  - Malla de datos | Data mesh
+  - 1 · Diccionario | Data dictionary {diccionario}
+    - Entrada de catálogo | Catalog entry
+    - Propietario de dato | Data owner
+    - Definición operativa | Operational definition
+    - Diccionario de datos | Data dictionary
+    - Metadatos | Metadata
+  - 2 · Metadatos y licencias | Metadata and licenses {metadatos-y-licencias}
+    - DCAT | DCAT
+    - Dublin Core | Dublin Core {dublin-core-a30}
+    - ODbL | ODbL
+    - CC0 | CC0
+  - 3 · Catálogo y versiones | Data catalog and versioning {catalogo-y-versiones}
+    - DVC | DVC
+    - lakeFS | lakeFS
+    - Apache Atlas | Apache Atlas
+    - Amundsen | Amundsen
+    - Catálogo de datos | Data catalog
+    - Control de versiones de datos | Data version control
+  - 4 · Trazabilidad de transformaciones | Transformation traceability {trazabilidad-de-transformaciones}
+    - PROV-O | PROV-O
+    - Linaje de columna | Column lineage
+    - Grafo de transformaciones | Transformation graph
+  - 5 · Auditar la reproducibilidad de un dato | Data reproducibility audit {auditar-la-reproducibilidad-de-un-dato}
+    - Versión de datos | Dataset version
+    - Entorno fijado | Pinned environment
+    - Registro de ejecución | Run manifest
+    - Gestión de datos maestros | Master data management
+    - Malla de datos | Data mesh

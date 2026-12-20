@@ -1,6 +1,6 @@
 # Atlas · Ciencias de la Computación
 
-Una biblioteca de investigación: el temario completo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 13.572 temas en total, con 421 fuentes. Atlas no explica nada. Ordena el campo, te dice dónde investigar cada tema y guarda lo que tú descubres.
+Una biblioteca de investigación: el temario completo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 15.750 temas en total, con 434 fuentes. Atlas no explica nada. Ordena el campo, te dice dónde investigar cada tema y guarda lo que tú descubres.
 
 ## Cómo se estudia
 
@@ -35,7 +35,7 @@ Consulta la [matriz de cobertura](docs/cobertura.md), el [índice de lenguajes y
 |---|---|
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
-| `temario/_fuentes.md` | Las 421 fuentes numeradas que citan las áreas |
+| `temario/_fuentes.md` | Las 434 fuentes numeradas que citan las áreas |
 | `notas/<id>.md` | Tus notas, una por tema, con las cinco secciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |
