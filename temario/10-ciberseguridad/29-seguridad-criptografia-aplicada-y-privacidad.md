@@ -8,146 +8,189 @@ materiales: 7, 143, 145, 144, 146
 # Seguridad, criptografía aplicada y privacidad | Security, applied cryptography and privacy
 
 - Principios | Security principles
-  - 1 · Confidencialidad, integridad y disponibilidad | Confidentiality, integrity and availability
-  - 2 · Activos y amenazas | Assets and threats
-  - 3 · Límites de confianza | Trust boundaries
-  - 4 · Defensa en profundidad | Defense in depth
-  - 5 · Evaluar riesgo residual | Residual risk
-  - Modelo de amenazas | Threat model
-  - Mínimo privilegio | Principle of least privilege
-  - Seguridad informática | Computer security
-  - Tríada CIA | Information security
-  - Modelado de amenazas | Threat model
-    - STRIDE | STRIDE model
-  - Superficie de ataque | Attack surface
-  - Principio de mínimo privilegio | Principle of least privilege
-  - Seguridad por oscuridad | Security through obscurity
-  - Confianza cero | Zero trust security model
-  - Gestión de riesgos | IT risk management
+  - 1 · Confidencialidad, integridad y disponibilidad | Confidentiality, integrity and availability {confidencialidad-integridad-y-disponibilidad}
+    - Seguridad informática | Computer security
+    - Tríada CIA | Information security
+    - Propiedades de protección | Protection properties
+      - Disponibilidad de servicio | Service availability
+      - Integridad de registros | Record integrity
+  - 2 · Activos y amenazas | Assets and threats {activos-y-amenazas}
+    - Modelo de amenazas | Threat model
+    - Modelado de amenazas | Threat model
+      - STRIDE | STRIDE model
+    - Superficie de ataque | Attack surface
+    - Inventario de amenazas | Threat inventory
+  - 3 · Límites de confianza | Trust boundaries {limites-de-confianza}
+    - Mínimo privilegio | Principle of least privilege
+    - Principio de mínimo privilegio | Principle of least privilege
+    - Confianza cero | Zero trust security model
+    - Diagrama de flujo de datos | Data-flow diagram
+  - 4 · Defensa en profundidad | Defense in depth {defensa-en-profundidad}
+    - Seguridad por oscuridad | Security through obscurity
+    - Capas preventivas | Preventive controls
+    - Capas de detección | Detective controls
+    - Controles de recuperación | Recovery controls
+  - 5 · Evaluar riesgo residual | Residual risk {evaluar-riesgo-residual}
+    - Gestión de riesgos | IT risk management {gestion-de-riesgos-principios}
+    - Riesgo inherente | Inherent risk
+    - Eficacia del control | Control effectiveness
+    - Incertidumbre de impacto | Impact uncertainty
 - Criptografía aplicada | Applied cryptography
-  - 1 · Funciones hash y cifrado | Hash functions and encryption
-  - 2 · Claves simétricas y públicas | Symmetric and public keys
-  - 3 · Firmas y cifrado autenticado | Digital signatures and authenticated encryption
-  - 4 · Protocolos estándar y bibliotecas | Standard protocols and libraries
-  - 5 · Verificar interoperabilidad con vectores oficiales | Interoperability with official test vectors
-  - Cifrado simétrico | Symmetric-key algorithm
-    - AES | Advanced Encryption Standard
-    - Modos de operación | Block cipher mode of operation
-  - Criptografía de clave pública | Public-key cryptography
-    - RSA | RSA (cryptosystem)
-    - Intercambio de claves Diffie-Hellman | Diffie–Hellman key exchange
-    - Criptografía de curva elíptica | Elliptic-curve cryptography
-  - Función hash criptográfica | Cryptographic hash function
-  - Firma digital | Digital signature
-  - Infraestructura de clave pública | Public key infrastructure
-  - Criptografía poscuántica | Post-quantum cryptography
-    - ML-KEM | Kyber
-  - Criptografía | Cryptography
-  - AES | Advanced Encryption Standard
-  - Modos de operación | Block cipher mode of operation
-    - GCM | Galois/Counter Mode
-  - ChaCha20-Poly1305
-  - RSA | RSA cryptosystem
-  - Criptografía de curva elíptica | Elliptic-curve cryptography
-    - Curve25519
-    - Ed25519 | EdDSA
-  - Intercambio de claves Diffie-Hellman | Diffie–Hellman key exchange
-  - SHA-2
-  - SHA-3
-  - HMAC
-  - Función de derivación de claves | Key derivation function
-    - Argon2
-  - Generador de números aleatorios criptográfico | Cryptographically secure pseudorandom number generator
-  - libsodium | Libsodium
-  - Ataque de canal lateral | Side-channel attack
+  - 1 · Funciones hash y cifrado | Hash functions and encryption {funciones-hash-y-cifrado}
+    - Función hash criptográfica | Cryptographic hash function
+    - Criptografía | Cryptography
+    - SHA-2 | SHA-2
+    - SHA-3 | SHA-3
+  - 2 · Claves simétricas y públicas | Symmetric and public keys {claves-simetricas-y-publicas}
+    - Cifrado simétrico | Symmetric-key algorithm
+      - AES | Advanced Encryption Standard
+      - Modos de operación | Block cipher mode of operation
+    - Criptografía de clave pública | Public-key cryptography
+      - RSA | RSA (cryptosystem)
+      - Intercambio de claves Diffie-Hellman | Diffie–Hellman key exchange
+      - Criptografía de curva elíptica | Elliptic-curve cryptography
+    - AES | Advanced Encryption Standard {aes-criptografia-aplicada}
+    - RSA | RSA cryptosystem {rsa-criptografia-aplicada}
+    - Intercambio de claves Diffie-Hellman | Diffie–Hellman key exchange {intercambio-de-claves-diffie-hellman-criptografia-aplicada}
+    - Generador de números aleatorios criptográfico | Cryptographically secure pseudorandom number generator
+  - 3 · Firmas y cifrado autenticado | Digital signatures and authenticated encryption {firmas-y-cifrado-autenticado}
+    - Firma digital | Digital signature
+    - Modos de operación | Block cipher mode of operation {modos-de-operacion-criptografia-aplicada}
+      - GCM | Galois/Counter Mode
+    - ChaCha20-Poly1305 | ChaCha20-Poly1305
+    - HMAC | HMAC
+    - Función de derivación de claves | Key derivation function
+      - Argon2 | Argon2
+  - 4 · Protocolos estándar y bibliotecas | Standard protocols and libraries {protocolos-estandar-y-bibliotecas}
+    - Infraestructura de clave pública | Public key infrastructure
+    - Criptografía poscuántica | Post-quantum cryptography
+      - ML-KEM | Kyber
+    - Criptografía de curva elíptica | Elliptic-curve cryptography {criptografia-de-curva-eliptica-criptografia-aplicada}
+      - Curve25519 | Curve25519
+      - Ed25519 | EdDSA
+    - libsodium | Libsodium
+    - Ataque de canal lateral | Side-channel attack {ataque-de-canal-lateral-criptografia-aplicada}
+  - 5 · Verificar interoperabilidad con vectores oficiales | Interoperability with official test vectors {verificar-interoperabilidad-con-vectores-oficiales}
+    - Pruebas de respuesta conocida | Known-answer test
+    - Vectores de interoperabilidad | Interoperability test vectors
+    - Serialización canónica | Canonical encoding
+    - Compatibilidad entre bibliotecas | Cross-library compatibility
 - Identidad | Identity and access management
-  - 1 · Autenticación y autorización | Authentication and authorization
-  - 2 · Sesiones y MFA | Sessions and multi-factor authentication
-  - 3 · Roles y atributos | Role-based and attribute-based access control
-  - 4 · Federación y ciclo de credenciales | Federation and credential lifecycle
-  - 5 · Comprobar políticas de acceso | Access policy verification
-  - Autenticación | Authentication
-  - Autorización | Authorization
-  - Autenticación multifactor | Multi-factor authentication
-  - Contraseña de un solo uso | One-time password
-  - WebAuthn
-  - Passkeys | Passkey (authentication)
-  - Control de acceso basado en roles | Role-based access control
-  - Control de acceso basado en atributos | Attribute-based access control
-  - OAuth 2.0 | OAuth
-  - OpenID Connect | OpenID
-  - SAML | Security Assertion Markup Language
-  - Kerberos | Kerberos (protocol)
-  - Inicio de sesión único | Single sign-on
+  - 1 · Autenticación y autorización | Authentication and authorization {autenticacion-y-autorizacion}
+    - Autenticación | Authentication
+    - Autorización | Authorization
+    - Identificación de sujeto | Subject identification
+  - 2 · Sesiones y MFA | Sessions and multi-factor authentication {sesiones-y-mfa}
+    - Autenticación multifactor | Multi-factor authentication
+    - Contraseña de un solo uso | One-time password
+    - WebAuthn | WebAuthn
+    - Passkeys | Passkey (authentication)
+  - 3 · Roles y atributos | Role-based and attribute-based access control {roles-y-atributos}
+    - Control de acceso basado en roles | Role-based access control
+    - Control de acceso basado en atributos | Attribute-based access control
+    - Permiso efectivo | Effective permission
+  - 4 · Federación y ciclo de credenciales | Federation and credential lifecycle {federacion-y-ciclo-de-credenciales}
+    - OAuth 2.0 | OAuth
+    - OpenID Connect | OpenID
+    - SAML | Security Assertion Markup Language
+    - Kerberos | Kerberos (protocol)
+    - Inicio de sesión único | Single sign-on
+  - 5 · Comprobar políticas de acceso | Access policy verification {comprobar-politicas-de-acceso}
+    - Decisión esperada | Expected decision
+    - Denegación por defecto | Default deny
+    - Revisión periódica | Access recertification
 - Seguridad de software | Software security
-  - 1 · Validación de entradas | Input validation
-  - 2 · Errores y secretos | Error handling and secrets
-  - 3 · Dependencias y procedencia | Dependencies and supply-chain provenance
-  - 4 · Diseño seguro y revisión | Secure design and security review
-  - 5 · Evaluar cobertura de requisitos ASVS | OWASP ASVS coverage
-  - Vulnerabilidad | Vulnerability (computer security)
-  - Inyección SQL | SQL injection
-  - Cross-site scripting
-  - Corrupción de memoria | Memory corruption
-  - Fuzzing
-  - CVE | Common Vulnerabilities and Exposures
-  - CWE | Common Weakness Enumeration
-  - OWASP Top 10 | OWASP
-  - Falsificación de petición en sitios cruzados | Cross-site request forgery
-  - Desbordamiento de búfer | Buffer overflow
-  - Uso tras liberación | Dangling pointer
-  - Programación orientada al retorno | Return-oriented programming
-  - Seguridad de la cadena de suministro | Software supply chain security
-    - SBOM | Software bill of materials
-  - Análisis estático de seguridad | Static application security testing
+  - 1 · Validación de entradas | Input validation {validacion-de-entradas}
+    - Vulnerabilidad | Vulnerability (computer security)
+    - Inyección SQL | SQL injection
+    - Cross-site scripting | Cross-site scripting
+    - Corrupción de memoria | Memory corruption
+    - Falsificación de petición en sitios cruzados | Cross-site request forgery
+    - Desbordamiento de búfer | Buffer overflow {desbordamiento-de-bufer-seguridad-de-software}
+  - 2 · Errores y secretos | Error handling and secrets {errores-y-secretos}
+    - Uso tras liberación | Dangling pointer
+    - Gestión de secretos | Secrets management
+    - Expurgo de registros | Log redaction
+  - 3 · Dependencias y procedencia | Dependencies and supply-chain provenance {dependencias-y-procedencia}
+    - CVE | Common Vulnerabilities and Exposures
+    - CWE | Common Weakness Enumeration
+    - Seguridad de la cadena de suministro | Software supply chain security
+      - SBOM | Software bill of materials
+  - 4 · Diseño seguro y revisión | Secure design and security review {diseno-seguro-y-revision}
+    - Fuzzing | Fuzzing {fuzzing-seguridad-de-software}
+    - OWASP Top 10 | OWASP
+    - Programación orientada al retorno | Return-oriented programming
+    - Análisis estático de seguridad | Static application security testing
+  - 5 · Evaluar cobertura de requisitos ASVS | OWASP ASVS coverage {evaluar-cobertura-de-requisitos-asvs}
+    - Requisitos aplicables | Applicable requirements
+    - Evidencia verificable | Verification evidence
+    - Desviaciones aceptadas | Accepted exceptions
 - Sistemas y redes | Systems and network security
-  - 1 · Permisos mínimos | Least privilege
-  - 2 · Segmentación y actualizaciones | Network segmentation and patching
-  - 3 · Certificados y TLS | Certificates and TLS
-  - 4 · Aislamiento y supervisión | Isolation and monitoring
-  - 5 · Validar una configuración de referencia | Security configuration baseline
-  - Control de acceso | Access control
-  - Autenticación | Authentication
-  - Cortafuegos | Firewall (computing)
-  - Detección de intrusos | Intrusion detection system
-  - iptables y nftables | Nftables
-  - Sistema de detección de intrusos | Intrusion detection system
-  - TLS | Transport Layer Security
-  - Certificado X.509 | X.509
-  - Autoridad de certificación | Certificate authority
-  - Let's Encrypt
-  - SELinux | Security-Enhanced Linux
-  - AppArmor
-  - seccomp | Seccomp
-  - Endurecimiento de sistemas | Hardening (computing)
-  - Pruebas de penetración | Penetration test
+  - 1 · Permisos mínimos | Least privilege {permisos-minimos}
+    - Control de acceso | Access control
+    - Autenticación | Authentication {autenticacion-sistemas-y-redes}
+    - Endurecimiento de sistemas | Hardening (computing)
+  - 2 · Segmentación y actualizaciones | Network segmentation and patching {segmentacion-y-actualizaciones}
+    - Cortafuegos | Firewall (computing)
+    - iptables y nftables | Nftables
+    - Ciclo de parches | Patch management
+  - 3 · Certificados y TLS | Certificates and TLS {certificados-y-tls}
+    - TLS | Transport Layer Security {tls-sistemas-y-redes}
+    - Certificado X.509 | X.509
+    - Autoridad de certificación | Certificate authority
+    - Let's Encrypt | Let's Encrypt
+  - 4 · Aislamiento y supervisión | Isolation and monitoring {aislamiento-y-supervision}
+    - Detección de intrusos | Intrusion detection system
+    - Sistema de detección de intrusos | Intrusion detection system
+    - SELinux | Security-Enhanced Linux
+    - AppArmor | AppArmor
+    - seccomp | Seccomp
+  - 5 · Validar una configuración de referencia | Security configuration baseline {validar-una-configuracion-de-referencia}
+    - Pruebas de penetración | Penetration test
+    - Deriva de configuración | Configuration drift
+    - Umbral de cumplimiento | Compliance threshold
 - Privacidad | Privacy
-  - 1 · Datos personales | Personal data
-  - 2 · Minimización y retención | Data minimization and retention
-  - 3 · Seudonimización | Pseudonymization
-  - 4 · Privacidad diferencial | Differential privacy
-  - 5 · Medir utilidad frente a privacidad | Privacy-utility trade-off
-  - Anonimización | Data anonymization
-  - Privacidad de la información | Information privacy
-  - Reglamento General de Protección de Datos | General Data Protection Regulation
-  - Ley de protección de datos en Colombia | Data protection in Colombia
-  - Privacidad desde el diseño | Privacy by design
-  - k-anonimato | K-anonymity
-  - Cifrado homomórfico | Homomorphic encryption
-  - Computación multipartita segura | Secure multi-party computation
-  - Prueba de conocimiento cero | Zero-knowledge proof
-  - Aprendizaje federado | Federated learning
+  - 1 · Datos personales | Personal data {datos-personales}
+    - Privacidad de la información | Information privacy
+    - Reglamento General de Protección de Datos | General Data Protection Regulation
+    - Ley de protección de datos en Colombia | Data protection in Colombia
+    - Identificador directo | Direct identifier
+  - 2 · Minimización y retención | Data minimization and retention {minimizacion-y-retencion}
+    - Privacidad desde el diseño | Privacy by design
+    - Plazo de conservación | Retention period
+    - Borrado programado | Scheduled deletion
+  - 3 · Seudonimización | Pseudonymization {seudonimizacion}
+    - Anonimización | Data anonymization
+    - k-anonimato | K-anonymity
+    - Identificador indirecto | Quasi-identifier
+  - 4 · Privacidad diferencial | Differential privacy {privacidad-diferencial}
+    - Cifrado homomórfico | Homomorphic encryption
+    - Computación multipartita segura | Secure multi-party computation
+    - Prueba de conocimiento cero | Zero-knowledge proof
+    - Aprendizaje federado | Federated learning
+    - Presupuesto de privacidad | Privacy budget
+  - 5 · Medir utilidad frente a privacidad | Privacy-utility trade-off {medir-utilidad-frente-a-privacidad}
+    - Pérdida de utilidad | Utility loss
+    - Error de agregación | Aggregation error
+    - Distorsión estadística | Statistical distortion
 - Gobierno y respuesta | Security governance and incident response
-  - 1 · Inventario | Asset inventory
-  - 2 · Registro de eventos | Security event logging
-  - 3 · Clasificación de incidentes | Incident classification
-  - 4 · Continuidad y recuperación | Business continuity and disaster recovery
-  - 5 · Evaluar un simulacro documentado | Tabletop exercise
-  - Gestión de la seguridad de la información | Information security management
-  - ISO/IEC 27001
-  - Marco de ciberseguridad del NIST | NIST Cybersecurity Framework
-  - Respuesta a incidentes | Computer security incident management
-  - SIEM | Security information and event management
-  - Informática forense | Computer forensics
-  - MITRE ATT&CK | ATT&CK
-  - Plan de recuperación ante desastres | Disaster recovery
+  - 1 · Inventario | Asset inventory {inventario}
+    - Gestión de la seguridad de la información | Information security management
+    - ISO/IEC 27001 | ISO/IEC 27001
+    - Marco de ciberseguridad del NIST | NIST Cybersecurity Framework
+  - 2 · Registro de eventos | Security event logging {registro-de-eventos-gobierno-y-respuesta}
+    - SIEM | Security information and event management
+    - Marca temporal de evento | Event timestamp
+    - Origen del registro | Log origin
+  - 3 · Clasificación de incidentes | Incident classification {clasificacion-de-incidentes}
+    - Respuesta a incidentes | Computer security incident management
+    - Informática forense | Computer forensics
+    - MITRE ATT&CK | ATT&CK
+  - 4 · Continuidad y recuperación | Business continuity and disaster recovery {continuidad-y-recuperacion}
+    - Plan de recuperación ante desastres | Disaster recovery
+    - Tiempo objetivo de recuperación | Recovery time objective
+    - Punto objetivo de recuperación | Recovery point objective
+  - 5 · Evaluar un simulacro documentado | Tabletop exercise {evaluar-un-simulacro-documentado}
+    - Ejercicio de mesa | Tabletop exercise
+    - Acción correctiva | Corrective action
+    - Evaluación posterior | After-action review

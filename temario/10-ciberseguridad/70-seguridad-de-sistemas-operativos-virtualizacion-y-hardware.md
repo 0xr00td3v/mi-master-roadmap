@@ -9,37 +9,157 @@ materiales: 225, 259, 260, 288
 
 - Seguridad del núcleo | Kernel security
   - 1 · Anillos de protección | Protection ring {anillos-de-proteccion-a70}
-  - 2 · Control obligatorio | Mandatory access control
-  - 3 · Capacidades del sistema | Capability-based security
-  - 4 · Monitor de referencia | Reference monitor
-  - 5 · Validar políticas de aislamiento | Isolation policy
+    - Modo privilegiado | Privileged mode
+    - Modo no privilegiado | Unprivileged mode
+    - Transición de privilegio | Privilege transition
+  - 2 · Control obligatorio | Mandatory access control {control-obligatorio}
+    - Etiqueta de seguridad | Security label
+    - Política multinivel | Multilevel security
+    - Dominio de protección | Protection domain
+    - Modelos de política obligatoria | Mandatory policy models
+      - Bell–LaPadula | Bell–LaPadula model
+      - Biba | Biba model
+      - Integridad Clark–Wilson | Clark–Wilson model
+      - Muro chino | Brewer and Nash model
+  - 3 · Capacidades del sistema | Capability-based security {capacidades-del-sistema}
+    - Capacidades de proceso | Process capabilities
+    - Conjunto permitido | Permitted set
+    - Conjunto efectivo | Effective set
+  - 4 · Monitor de referencia | Reference monitor {monitor-de-referencia}
+    - Mediación completa | Complete mediation
+    - Verificabilidad | Verifiability
+    - Protección del monitor | Tamper resistance
+  - 5 · Validar políticas de aislamiento | Isolation policy {validar-politicas-de-aislamiento}
+    - Invariante de acceso | Access invariant
+    - Reglas de aislamiento | Isolation rules
+    - Conformidad de política | Policy compliance
 - Virtualización segura | Virtualization security
-  - 1 · Frontera huésped-anfitrión | Guest isolation
-  - 2 · Privilegios del hipervisor | Hypervisor privilege
-  - 3 · Aislamiento de dispositivos | Device isolation
-  - 4 · Máquinas confidenciales | Confidential computing
-  - 5 · Comparar superficies de confianza | Trusted computing base
+  - 1 · Frontera huésped-anfitrión | Guest isolation {frontera-huesped-anfitrion}
+    - Máquina virtual invitada | Guest virtual machine
+    - Sistema anfitrión | Host operating system
+    - Recursos virtuales | Virtual resources
+  - 2 · Privilegios del hipervisor | Hypervisor privilege {privilegios-del-hipervisor}
+    - Hipervisor nativo | Type 1 hypervisor
+    - Hipervisor alojado | Type 2 hypervisor
+    - Plano de gestión | Management plane
+    - Dominios de virtualización | Virtualization domains
+      - Dominio de administración | Management domain
+      - Dominio de control | Control domain
+      - Dominio de E/S | I/O domain
+      - Dominio invitado | Guest domain
+  - 3 · Aislamiento de dispositivos | Device isolation {aislamiento-de-dispositivos}
+    - Asignación de dispositivos | Device assignment
+    - Remapeo de DMA | DMA remapping
+    - Grupos IOMMU | IOMMU groups
+  - 4 · Máquinas confidenciales | Confidential computing {maquinas-confidenciales}
+    - Memoria privada | Private memory
+    - Protección de ejecución | Execution protection
+    - Atestación de huésped | Guest attestation
+  - 5 · Comparar superficies de confianza | Trusted computing base {comparar-superficies-de-confianza}
+    - Tamaño de la base confiable | Trusted code size
+    - Dependencias privilegiadas | Privileged dependencies
+    - Canales compartidos | Shared channels
 - Raíces de confianza | Hardware root of trust
-  - 1 · Identidad del dispositivo | Device identity
-  - 2 · Firmware firmado | Signed firmware
-  - 3 · Arranque medido | Measured boot
-  - 4 · Atestación remota | Remote attestation
-  - 5 · Verificar cadenas de confianza | Chain of trust
+  - 1 · Identidad del dispositivo | Device identity {identidad-del-dispositivo}
+    - Identificador del hardware | Hardware identifier
+    - Certificado de dispositivo | Device certificate
+    - Identidad de fabricante | Manufacturer identity
+  - 2 · Firmware firmado | Signed firmware {firmware-firmado}
+    - Autenticidad de actualización | Update authenticity
+    - Control de versiones de firmware | Firmware version control
+    - Protección de retroceso | Rollback protection
+  - 3 · Arranque medido | Measured boot {arranque-medido}
+    - TPM | Trusted Platform Module
+    - Registro PCR | Platform configuration register
+    - Bitácora de mediciones | Measurement log
+    - Componentes del TPM | TPM components
+      - Clave de respaldo | Endorsement key
+      - Clave de atestación | Attestation key
+      - Índice de memoria no volátil | Nonvolatile index
+      - Jerarquía de almacenamiento | Storage hierarchy
+  - 4 · Atestación remota | Remote attestation {atestacion-remota}
+    - Verificador de evidencia | Attestation verifier
+    - Valores de referencia | Reference values
+    - Resultado de atestación | Attestation result
+  - 5 · Verificar cadenas de confianza | Chain of trust {verificar-cadenas-de-confianza}
+    - Ancla de confianza | Trust anchor
+    - Medición inicial | Initial measurement
+    - Continuidad de cadena | Chain continuity
 - Seguridad ciberfísica | Cyber-physical security
-  - 1 · Límite físico | Physical boundary
-  - 2 · Control industrial | Industrial control system
-  - 3 · Interbloqueo de seguridad | Safety interlock
-  - 4 · Supervisión de procesos | Process monitoring
-  - 5 · Contrastar estados seguros | Safe states
+  - 1 · Límite físico | Physical boundary {limite-fisico}
+    - Sensor de planta | Plant sensor
+    - Actuador industrial | Industrial actuator
+    - Entorno de operación | Operating environment
+  - 2 · Control industrial | Industrial control system {control-industrial}
+    - PLC | Programmable logic controller
+    - SCADA | SCADA
+    - Sistema de control distribuido | Distributed control system
+    - Arquitectura industrial | Industrial architecture
+      - Estación de ingeniería | Engineering workstation
+      - Interfaz hombre-máquina | Human–machine interface
+      - Unidad terminal remota | Remote terminal unit
+      - Controlador de campo | Field controller
+  - 3 · Interbloqueo de seguridad | Safety interlock {interbloqueo-de-seguridad}
+    - Límite de operación | Operating limit
+    - Parada segura | Safe shutdown
+    - Redundancia de sensor | Sensor redundancy
+  - 4 · Supervisión de procesos | Process monitoring {supervision-de-procesos}
+    - Estación de operador | Operator station
+    - Historiador industrial | Process historian
+    - Alarmas de planta | Process alarms
+  - 5 · Contrastar estados seguros | Safe states {contrastar-estados-seguros}
+    - Modo degradado | Degraded mode
+    - Recuperación manual | Manual recovery
+    - Tiempo de parada | Shutdown time
 - Métodos formales de seguridad | Formal security methods
-  - 1 · Propiedad de seguridad | Security property
-  - 2 · Flujo de información | Information flow
-  - 3 · No interferencia | Noninterference
-  - 4 · Refinamiento de políticas | Policy refinement
-  - 5 · Demostrar aislamiento lógico | Isolation proof
+  - 1 · Propiedad de seguridad | Security property {propiedad-de-seguridad}
+    - Confidencialidad formal | Formal confidentiality
+    - Integridad formal | Formal integrity
+    - Política observable | Observable policy
+  - 2 · Flujo de información | Information flow {flujo-de-informacion}
+    - Etiquetado de información | Information labeling
+    - Flujo explícito | Explicit flow
+    - Flujo implícito | Implicit flow
+    - Retículo de seguridad | Security lattice
+      - Clase de seguridad | Security class
+      - Relación de dominancia | Dominance relation
+      - Cota superior mínima | Least upper bound
+      - Cota inferior máxima | Greatest lower bound
+  - 3 · No interferencia | Noninterference {no-interferencia}
+    - Equivalencia de bajo nivel | Low equivalence
+    - No interferencia sensible a terminación | Termination-sensitive noninterference
+    - Hiperpropiedades | Hyperproperties
+  - 4 · Refinamiento de políticas | Policy refinement {refinamiento-de-politicas}
+    - Especificación abstracta | Abstract specification
+    - Relación de simulación | Simulation relation
+    - Preservación de propiedad | Property preservation
+  - 5 · Demostrar aislamiento lógico | Isolation proof {demostrar-aislamiento-logico}
+    - Obligación de aislamiento | Isolation obligation
+    - Estado inicial seguro | Secure initial state
+    - Invariancia inductiva | Inductive invariant
 - Seguridad distribuida | Distributed systems security
-  - 1 · Identidad de nodo | Node identity
-  - 2 · Confianza entre servicios | Service trust
-  - 3 · Autorización distribuida | Distributed authorization
-  - 4 · Tolerancia bizantina | Byzantine fault tolerance
-  - 5 · Contrastar modelos de confianza | Trust model
+  - 1 · Identidad de nodo | Node identity {identidad-de-nodo}
+    - Miembro del clúster | Cluster member
+    - Identidad de servicio | Service identity
+    - Directorio de confianza | Trust directory
+  - 2 · Confianza entre servicios | Service trust {confianza-entre-servicios}
+    - Dominio de confianza | Trust domain
+    - Autenticación entre servicios | Service-to-service authentication
+    - Autoridad delegada | Delegated authority
+  - 3 · Autorización distribuida | Distributed authorization {autorizacion-distribuida}
+    - Punto de decisión | Policy decision point
+    - Caché de autorización | Authorization cache
+    - Consistencia de permisos | Permission consistency
+  - 4 · Tolerancia bizantina | Byzantine fault tolerance {tolerancia-bizantina}
+    - Fallo bizantino | Byzantine fault
+    - Quórum bizantino | Byzantine quorum
+    - Replicación de máquina de estados | State machine replication
+    - Propiedades de acuerdo | Agreement properties
+      - Validez de consenso | Consensus validity
+      - Acuerdo uniforme | Uniform agreement
+      - Terminación de consenso | Consensus termination
+      - Integridad de decisión | Decision integrity
+  - 5 · Contrastar modelos de confianza | Trust model {contrastar-modelos-de-confianza}
+    - Supuestos de sincronía | Synchrony assumptions
+    - Independencia de fallos | Failure independence
+    - Límite de tolerancia | Fault tolerance bound

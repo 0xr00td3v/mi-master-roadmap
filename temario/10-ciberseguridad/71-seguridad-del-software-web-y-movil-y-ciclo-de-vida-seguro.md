@@ -8,38 +8,160 @@ materiales: 145, 225, 235, 256, 286
 # Seguridad del software, web y móvil, y ciclo de vida seguro | Software, web and mobile security and secure lifecycle
 
 - Desarrollo seguro | Secure software development
-  - 1 · Requisito de seguridad | Security requirement
+  - 1 · Requisito de seguridad | Security requirement {requisito-de-seguridad}
+    - Condición de protección | Protection requirement
+    - Historia de seguridad | Security user story
+    - Objetivo de aseguramiento | Assurance objective
   - 2 · Modelado de amenazas | Threat modeling {modelado-de-amenazas-a71}
-  - 3 · Revisión de diseño | Design review
-  - 4 · Marco SSDF | Secure Software Development Framework
-  - 5 · Medir trazabilidad de controles | Control traceability
+    - Frontera del sistema | System boundary
+    - Flujo sensible | Sensitive data flow
+    - Registro de amenazas | Threat register
+  - 3 · Revisión de diseño | Design review {revision-de-diseno}
+    - Patrón seguro | Secure design pattern
+    - Valor predeterminado seguro | Secure default
+    - Revisión de arquitectura | Architecture review
+  - 4 · Marco SSDF | Secure Software Development Framework {marco-ssdf}
+    - Preparación organizativa | Prepare the organization
+    - Protección del software | Protect the software
+    - Producción segura | Produce well-secured software
+    - Respuesta a fallos | Respond to vulnerabilities
+    - Artefactos del SSDF | SSDF artifacts
+      - Requisitos documentados | Documented requirements
+      - Inventario de herramientas | Tool inventory
+      - Registro de revisión | Review record
+      - Evidencia de entrega | Release evidence
+  - 5 · Medir trazabilidad de controles | Control traceability {medir-trazabilidad-de-controles}
+    - Matriz requisito-control | Control mapping
+    - Prueba asociada | Linked test
+    - Estado de verificación | Verification status
 - Seguridad de memoria | Memory safety
-  - 1 · Límites de objetos | Object bounds
-  - 2 · Inicialización segura | Safe initialization
-  - 3 · Seguridad temporal | Temporal memory safety
-  - 4 · Garantías de propiedad | Ownership guarantees
-  - 5 · Comparar garantías de lenguajes | Language safety
+  - 1 · Límites de objetos | Object bounds {limites-de-objetos}
+    - Extensión de objeto | Object extent
+    - Comprobación de límites | Bounds checking
+    - Índice válido | Valid index
+  - 2 · Inicialización segura | Safe initialization {inicializacion-segura}
+    - Inicialización definida | Definite assignment
+    - Constructor seguro | Safe initialization pattern
+    - Estado nulo | Null state
+    - Estados de objeto | Object states
+      - Construcción parcial | Partial construction
+      - Objeto inicializado | Initialized object
+      - Objeto movido | Moved-from object
+      - Objeto destruido | Destroyed object
+  - 3 · Seguridad temporal | Temporal memory safety {seguridad-temporal}
+    - Vida útil de referencia | Reference lifetime
+    - Validez de puntero | Pointer validity
+    - Liberación única | Single deallocation
+  - 4 · Garantías de propiedad | Ownership guarantees {garantias-de-propiedad}
+    - Préstamo compartido | Shared borrow
+    - Préstamo exclusivo | Exclusive borrow
+    - Análisis de vida | Lifetime analysis
+  - 5 · Comparar garantías de lenguajes | Language safety {comparar-garantias-de-lenguajes}
+    - Garantías estáticas | Static guarantees
+    - Comprobaciones dinámicas | Runtime checks
+    - Regiones seguras | Safe regions
 - Seguridad web | Web security
-  - 1 · Origen web | Web origin
-  - 2 · Cookies protegidas | Secure cookie
+  - 1 · Origen web | Web origin {origen-web}
+    - Esquema URL | URL scheme
+    - Nombre de host | Hostname
+    - Puerto efectivo | Effective port
+  - 2 · Cookies protegidas | Secure cookie {cookies-protegidas}
+    - Atributo Secure | Secure cookie attribute
+    - Atributo HttpOnly | HttpOnly
+    - Atributo SameSite | SameSite
   - 3 · Política del mismo origen | Same-origin policy {politica-del-mismo-origen-a71}
-  - 4 · Política de contenido | Content Security Policy
-  - 5 · Evaluar aislamiento de origen | Origin isolation
+    - Lectura entre orígenes | Cross-origin reads
+    - CORS | Cross-origin resource sharing {cors-a71}
+    - Origen opaco | Opaque origin
+  - 4 · Política de contenido | Content Security Policy {politica-de-contenido}
+    - Fuentes permitidas | Source allowlist
+    - Política de marcos | Frame ancestors
+    - Modo de informe | Report-only mode
+    - Directivas CSP | CSP directives
+      - default-src | default-src
+      - script-src | script-src
+      - connect-src | connect-src
+      - frame-ancestors | frame-ancestors
+  - 5 · Evaluar aislamiento de origen | Origin isolation {evaluar-aislamiento-de-origen}
+    - Separación de sitios | Site isolation
+    - Contexto seguro | Secure context
+    - Aislamiento entre orígenes | Cross-origin isolation
 - Seguridad móvil | Mobile application security
-  - 1 · Permisos móviles | Mobile permissions
-  - 2 · Almacenamiento protegido | Secure storage
-  - 3 · Aislamiento de aplicaciones | Application sandboxing
-  - 4 · Requisitos MASVS | Mobile Application Security Verification Standard
-  - 5 · Evaluar privacidad móvil | Mobile privacy
+  - 1 · Permisos móviles | Mobile permissions {permisos-moviles}
+    - Permiso declarado | Declared permission
+    - Permiso en ejecución | Runtime permission
+    - Permiso temporal | One-time permission
+  - 2 · Almacenamiento protegido | Secure storage {almacenamiento-protegido}
+    - Almacén de claves | Keystore
+    - Datos locales privados | Private app data
+    - Copia protegida | Protected backup
+    - Protección de datos móviles | Mobile data protection
+      - Directorio privado | Private directory
+      - Almacén seguro | Secure enclave
+      - Caché protegida | Protected cache
+      - Política de copia | Backup policy
+  - 3 · Aislamiento de aplicaciones | Application sandboxing {aislamiento-de-aplicaciones}
+    - Contenedor de aplicación | Application container
+    - Identidad de aplicación | Application identity
+    - Comunicación entre aplicaciones | Inter-app communication
+  - 4 · Requisitos MASVS | Mobile Application Security Verification Standard {requisitos-masvs}
+    - MASVS-STORAGE | MASVS-STORAGE
+    - MASVS-AUTH | MASVS-AUTH
+    - MASVS-PLATFORM | MASVS-PLATFORM
+    - MASVS-PRIVACY | MASVS-PRIVACY
+  - 5 · Evaluar privacidad móvil | Mobile privacy {evaluar-privacidad-movil}
+    - Acceso a ubicación | Location access
+    - Identificadores publicitarios | Advertising identifier
+    - Divulgación de uso de datos | Data use disclosure
 - Cadena de suministro de software | Software supply chain
-  - 1 · Inventario de componentes | Component inventory
+  - 1 · Inventario de componentes | Component inventory {inventario-de-componentes}
+    - Dependencia directa | Direct dependency
+    - Dependencia transitiva | Transitive dependency
+    - Versión de componente | Component version
   - 2 · SBOM | Software bill of materials {sbom-a71}
-  - 3 · Procedencia de compilación | Build provenance
-  - 4 · Entrega verificable | Verifiable builds
-  - 5 · Comprobar procedencia de versiones | Release provenance
+    - SPDX | SPDX
+    - CycloneDX | CycloneDX
+    - Identificador purl | Package URL
+    - Identificadores de componente | Component identifiers
+      - Nombre de paquete | Package name
+      - Versión declarada | Declared version
+      - Identificador de licencia | License identifier
+      - Proveedor declarado | Declared supplier
+  - 3 · Procedencia de compilación | Build provenance {procedencia-de-compilacion}
+    - Identidad del constructor | Builder identity
+    - Declaración de procedencia | Provenance statement
+    - Entrada de compilación | Build input
+  - 4 · Entrega verificable | Verifiable builds {entrega-verificable}
+    - Artefacto firmado | Signed artifact
+    - Registro de transparencia | Transparency log
+    - Compilación hermética | Hermetic build
+  - 5 · Comprobar procedencia de versiones | Release provenance {comprobar-procedencia-de-versiones}
+    - Correspondencia fuente-artefacto | Source-to-binary correspondence
+    - Versión reproducible | Reproducible release
+    - Integridad de distribución | Distribution integrity
 - Garantía de software | Software assurance
-  - 1 · Criterio verificable | Verification criterion
-  - 2 · Revisión de código seguro | Secure code review
+  - 1 · Criterio verificable | Verification criterion {criterio-verificable}
+    - Criterio de salida | Exit criterion
+    - Requisito comprobable | Testable requirement
+    - Plan de aseguramiento | Assurance plan
+  - 2 · Revisión de código seguro | Secure code review {revision-de-codigo-seguro}
+    - Revisión por pares | Peer review {revision-por-pares-a71}
+    - Lista de comprobación | Checklist
+    - Seguimiento de hallazgos | Finding tracking
   - 3 · Análisis de dependencias | Dependency analysis {analisis-de-dependencias-a71}
-  - 4 · Verificación ASVS | Application Security Verification Standard
-  - 5 · Estimar cobertura de requisitos | Requirements coverage analysis
+    - Alcance del componente | Component scope
+    - Dependencia obsoleta | Outdated dependency
+    - Soporte del proveedor | Vendor support
+  - 4 · Verificación ASVS | Application Security Verification Standard {verificacion-asvs}
+    - Nivel ASVS 1 | ASVS Level 1
+    - Nivel ASVS 2 | ASVS Level 2
+    - Nivel ASVS 3 | ASVS Level 3
+    - Estados de cumplimiento | Compliance states
+      - Conforme | Compliant
+      - No conforme | Non-compliant
+      - No aplicable | Not applicable
+      - Sin comprobar | Not tested
+  - 5 · Estimar cobertura de requisitos | Requirements coverage analysis {estimar-cobertura-de-requisitos}
+    - Casos cubiertos | Covered cases
+    - Exclusiones justificadas | Justified exclusions
+    - Evidencias vencidas | Expired evidence

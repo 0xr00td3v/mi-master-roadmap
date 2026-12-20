@@ -508,71 +508,71 @@
 | 66 | Gobierno electrónico | — | 6 |
 | 66 | Tecnología para el desarrollo | — | 6 |
 | 66 | Servicios de interés público | — | 6 |
-| Grupo | **Ciberseguridad** | — | 442 |
-| 29 | **Seguridad, criptografía aplicada y privacidad** | 145 | 145 |
-| 29 | Principios | 17 | 17 |
-| 29 | Criptografía aplicada | 36 | 36 |
-| 29 | Identidad | 19 | 19 |
-| 29 | Seguridad de software | 21 | 21 |
-| 29 | Sistemas y redes | 21 | 21 |
-| 29 | Privacidad | 16 | 16 |
-| 29 | Gobierno y respuesta | 14 | 14 |
-| 67 | **Criptografía teórica** | — | 37 |
-| 67 | Definiciones de seguridad | — | 6 |
-| 67 | Secreto de la información | — | 6 |
-| 67 | Cifrado autenticado | — | 6 |
-| 67 | Autenticidad criptográfica | — | 6 |
-| 67 | Protocolos criptográficos | — | 6 |
-| 67 | Pruebas y composición | — | 6 |
-| 68 | **Autenticación, autorización y rendición de cuentas** | — | 37 |
-| 68 | Identidad digital | — | 6 |
-| 68 | Autenticadores | — | 6 |
-| 68 | Control de acceso | — | 6 |
-| 68 | Federación de identidad | — | 6 |
-| 68 | Sesiones y delegación | — | 6 |
-| 68 | Responsabilidad y auditoría | — | 6 |
-| 69 | **Seguridad de redes y telecomunicaciones** | — | 37 |
-| 69 | Arquitectura defensiva | — | 6 |
-| 69 | Seguridad de protocolos | — | 6 |
-| 69 | Infraestructura de Internet | — | 6 |
-| 69 | Redes inalámbricas | — | 6 |
-| 69 | Telecomunicaciones | — | 6 |
-| 69 | Protección de la capa física | — | 6 |
-| 70 | **Seguridad de sistemas operativos, virtualización y hardware** | — | 37 |
-| 70 | Seguridad del núcleo | — | 6 |
-| 70 | Virtualización segura | — | 6 |
-| 70 | Raíces de confianza | — | 6 |
-| 70 | Seguridad ciberfísica | — | 6 |
-| 70 | Métodos formales de seguridad | — | 6 |
-| 70 | Seguridad distribuida | — | 6 |
-| 71 | **Seguridad del software, web y móvil, y ciclo de vida seguro** | — | 37 |
-| 71 | Desarrollo seguro | — | 6 |
-| 71 | Seguridad de memoria | — | 6 |
-| 71 | Seguridad web | — | 6 |
-| 71 | Seguridad móvil | — | 6 |
-| 71 | Cadena de suministro de software | — | 6 |
-| 71 | Garantía de software | — | 6 |
-| 72 | **Malware, comportamientos adversarios y seguridad ofensiva** | — | 37 |
-| 72 | Taxonomía de software malicioso | — | 6 |
-| 72 | Comportamiento adversario | — | 6 |
-| 72 | Inteligencia de amenazas | — | 6 |
-| 72 | Análisis defensivo | — | 6 |
-| 72 | Evaluación autorizada | — | 6 |
-| 72 | Mitigación y detección | — | 6 |
-| 73 | **Operaciones de seguridad, respuesta a incidentes y forense** | — | 37 |
-| 73 | Centro de operaciones | — | 6 |
-| 73 | Gestión de alertas | — | 6 |
-| 73 | Respuesta a incidentes | — | 6 |
-| 73 | Evidencia digital | — | 6 |
-| 73 | Informática forense | — | 6 |
-| 73 | Continuidad operativa | — | 6 |
-| 74 | **Riesgo, gobierno, derecho, privacidad y factores humanos** | — | 37 |
-| 74 | Riesgo de seguridad | — | 6 |
-| 74 | Gobierno de seguridad | — | 6 |
-| 74 | Derecho digital | — | 6 |
-| 74 | Privacidad y derechos en línea | — | 6 |
-| 74 | Factores humanos en seguridad | — | 6 |
-| 74 | Cultura de seguridad | — | 6 |
+| Grupo | **Ciberseguridad** | — | 1456 |
+| 29 | **Seguridad, criptografía aplicada y privacidad** | 145 | 188 |
+| 29 | Principios | 17 | 28 |
+| 29 | Criptografía aplicada | 36 | 40 |
+| 29 | Identidad | 19 | 24 |
+| 29 | Seguridad de software | 21 | 26 |
+| 29 | Sistemas y redes | 21 | 24 |
+| 29 | Privacidad | 16 | 24 |
+| 29 | Gobierno y respuesta | 14 | 21 |
+| 67 | **Criptografía teórica** | — | 158 |
+| 67 | Definiciones de seguridad | — | 27 |
+| 67 | Secreto de la información | — | 26 |
+| 67 | Cifrado autenticado | — | 26 |
+| 67 | Autenticidad criptográfica | — | 26 |
+| 67 | Protocolos criptográficos | — | 26 |
+| 67 | Pruebas y composición | — | 26 |
+| 68 | **Autenticación, autorización y rendición de cuentas** | — | 165 |
+| 68 | Identidad digital | — | 29 |
+| 68 | Autenticadores | — | 29 |
+| 68 | Control de acceso | — | 27 |
+| 68 | Federación de identidad | — | 26 |
+| 68 | Sesiones y delegación | — | 27 |
+| 68 | Responsabilidad y auditoría | — | 26 |
+| 69 | **Seguridad de redes y telecomunicaciones** | — | 157 |
+| 69 | Arquitectura defensiva | — | 26 |
+| 69 | Seguridad de protocolos | — | 26 |
+| 69 | Infraestructura de Internet | — | 26 |
+| 69 | Redes inalámbricas | — | 26 |
+| 69 | Telecomunicaciones | — | 26 |
+| 69 | Protección de la capa física | — | 26 |
+| 70 | **Seguridad de sistemas operativos, virtualización y hardware** | — | 157 |
+| 70 | Seguridad del núcleo | — | 26 |
+| 70 | Virtualización segura | — | 26 |
+| 70 | Raíces de confianza | — | 26 |
+| 70 | Seguridad ciberfísica | — | 26 |
+| 70 | Métodos formales de seguridad | — | 26 |
+| 70 | Seguridad distribuida | — | 26 |
+| 71 | **Seguridad del software, web y móvil, y ciclo de vida seguro** | — | 159 |
+| 71 | Desarrollo seguro | — | 27 |
+| 71 | Seguridad de memoria | — | 26 |
+| 71 | Seguridad web | — | 26 |
+| 71 | Seguridad móvil | — | 27 |
+| 71 | Cadena de suministro de software | — | 26 |
+| 71 | Garantía de software | — | 26 |
+| 72 | **Malware, comportamientos adversarios y seguridad ofensiva** | — | 157 |
+| 72 | Taxonomía de software malicioso | — | 26 |
+| 72 | Comportamiento adversario | — | 26 |
+| 72 | Inteligencia de amenazas | — | 26 |
+| 72 | Análisis defensivo | — | 26 |
+| 72 | Evaluación autorizada | — | 26 |
+| 72 | Mitigación y detección | — | 26 |
+| 73 | **Operaciones de seguridad, respuesta a incidentes y forense** | — | 157 |
+| 73 | Centro de operaciones | — | 26 |
+| 73 | Gestión de alertas | — | 26 |
+| 73 | Respuesta a incidentes | — | 26 |
+| 73 | Evidencia digital | — | 26 |
+| 73 | Informática forense | — | 26 |
+| 73 | Continuidad operativa | — | 26 |
+| 74 | **Riesgo, gobierno, derecho, privacidad y factores humanos** | — | 157 |
+| 74 | Riesgo de seguridad | — | 26 |
+| 74 | Gobierno de seguridad | — | 26 |
+| 74 | Derecho digital | — | 26 |
+| 74 | Privacidad y derechos en línea | — | 26 |
+| 74 | Factores humanos en seguridad | — | 26 |
+| 74 | Cultura de seguridad | — | 26 |
 | Grupo | **Tecnología y personas** | — | 38 |
 | 75 | **Personas, organizaciones y tecnologías** | — | 37 |
 | 75 | Pioneros de la computación | — | 6 |
