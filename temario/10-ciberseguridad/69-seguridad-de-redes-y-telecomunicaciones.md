@@ -8,38 +8,158 @@ materiales: 225, 226, 259, 289
 # Seguridad de redes y telecomunicaciones | Network and telecommunications security
 
 - Arquitectura defensiva | Defensive network architecture
-  - 1 · Zonas de confianza | Trust zones
-  - 2 · Segmentación de red | Network segmentation
-  - 3 · Filtrado con estado | Stateful firewall
+  - 1 · Zonas de confianza | Trust zones {zonas-de-confianza}
+    - Zona interna | Internal zone
+    - Zona perimetral | Perimeter network
+    - Zona de gestión | Management zone
+  - 2 · Segmentación de red | Network segmentation {segmentacion-de-red}
+    - Segmentación lógica | Logical segmentation
+    - Segmentación física | Physical segmentation
+    - Microsegmentación | Microsegmentation
+  - 3 · Filtrado con estado | Stateful firewall {filtrado-con-estado}
+    - Tabla de estados | State table
+    - Política de entrada | Inbound policy
+    - Política de salida | Outbound policy
+    - Tipos de cortafuegos | Firewall types
+      - Cortafuegos de host | Host-based firewall
+      - Cortafuegos de red | Network firewall
+      - Proxy de aplicación | Application proxy
+      - Pasarela de circuito | Circuit-level gateway
   - 4 · Confianza cero | Zero trust architecture {confianza-cero-a69}
-  - 5 · Comprobar aislamiento entre zonas | Segmentation validation
+    - Motor de políticas | Policy engine
+    - Administrador de políticas | Policy administrator
+    - Punto de aplicación de políticas | Policy enforcement point
+  - 5 · Comprobar aislamiento entre zonas | Segmentation validation {comprobar-aislamiento-entre-zonas}
+    - Matriz de flujos | Flow matrix
+    - Conectividad permitida | Permitted connectivity
+    - Excepciones de red | Network exceptions
 - Seguridad de protocolos | Protocol security
-  - 1 · Canal protegido | Secure channel
-  - 2 · Certificados de servidor | Server certificate
+  - 1 · Canal protegido | Secure channel {canal-protegido}
+    - Canal confidencial | Confidential channel
+    - Autenticidad de extremo | Endpoint authenticity
+    - Integridad en tránsito | Data integrity in transit
+  - 2 · Certificados de servidor | Server certificate {certificados-de-servidor}
+    - Nombre alternativo de sujeto | Subject Alternative Name
+    - Periodo de vigencia | Certificate validity period
+    - Uso extendido de clave | Extended key usage
+    - Cadena de certificados | Certificate chain
+      - Certificado raíz | Root certificate
+      - Certificado intermedio | Intermediate certificate
+      - Certificado final | End-entity certificate
+      - Estado de revocación | Revocation status
   - 3 · TLS | Transport Layer Security {tls-a69}
-  - 4 · Autenticación de servicios | Service authentication
-  - 5 · Verificar políticas de transporte | Transport policy validation
+    - Negociación TLS | TLS handshake
+    - Capa de registros TLS | TLS record protocol
+    - Reanudación TLS | TLS session resumption
+  - 4 · Autenticación de servicios | Service authentication {autenticacion-de-servicios}
+    - TLS mutuo | Mutual TLS
+    - Identidad de carga | Workload identity
+    - Rotación de certificados | Certificate rotation
+  - 5 · Verificar políticas de transporte | Transport policy validation {verificar-politicas-de-transporte}
+    - Compatibilidad de versiones | Version compatibility
+    - Cobertura de cifrado | Encryption coverage
+    - Alertas de expiración | Expiration alerts
 - Infraestructura de Internet | Internet infrastructure security
   - 1 · Resolución de nombres | Name resolution {resolucion-de-nombres-a69}
+    - Resolutor recursivo | Recursive resolver {resolutor-recursivo-a69}
+    - Servidor autoritativo | Authoritative name server
+    - Zona DNS | DNS zone
   - 2 · DNSSEC | DNSSEC {dnssec-a69}
-  - 3 · Origen de rutas | Route origin
-  - 4 · RPKI | Resource Public Key Infrastructure
-  - 5 · Comparar cobertura de validación | Route validation coverage
+    - Registro DNSKEY | DNSKEY record
+    - Registro DS | DS record
+    - Registro RRSIG | RRSIG record
+    - Elementos de zona firmada | Signed zone elements
+      - Cadena de delegación | Delegation chain
+      - Conjunto de registros | Resource record set
+      - Negación autenticada | Authenticated denial of existence
+      - Firma de zona | Zone signature
+  - 3 · Origen de rutas | Route origin {origen-de-rutas}
+    - Sistema autónomo | Autonomous system {sistema-autonomo-a69}
+    - Prefijo anunciado | Announced prefix
+    - Política de rutas | Routing policy
+  - 4 · RPKI | Resource Public Key Infrastructure {rpki}
+    - Autorización de origen | Route origin authorization
+    - Validador RPKI | RPKI validator
+    - Validación de origen | Route origin validation
+  - 5 · Comparar cobertura de validación | Route validation coverage {comparar-cobertura-de-validacion}
+    - Prefijos válidos | Valid prefixes
+    - Prefijos inválidos | Invalid prefixes
+    - Prefijos sin registro | Not found prefixes
 - Redes inalámbricas | Wireless security
-  - 1 · Radio y alcance | Radio coverage
-  - 2 · Identidad de red | Network identifier
-  - 3 · WPA3 | WPA3
-  - 4 · Acceso empresarial | IEEE 802.1X
-  - 5 · Evaluar separación inalámbrica | Wireless isolation
+  - 1 · Radio y alcance | Radio coverage {radio-y-alcance}
+    - Banda radioeléctrica | Radio band
+    - Potencia recibida | Received signal strength
+    - Área de cobertura | Coverage area
+  - 2 · Identidad de red | Network identifier {identidad-de-red}
+    - SSID | SSID
+    - BSSID | BSSID
+    - Conjunto de servicio extendido | Extended service set
+  - 3 · WPA3 | WPA3 {wpa3}
+    - Protección de tramas de gestión | Protected management frames
+    - WPA3-Personal | WPA3-Personal
+    - WPA3-Enterprise | WPA3-Enterprise
+  - 4 · Acceso empresarial | IEEE 802.1X {acceso-empresarial}
+    - Suplicante | Supplicant
+    - Autenticador de red | Network authenticator
+    - Servidor RADIUS | RADIUS server
+    - Métodos EAP | Extensible Authentication Protocol
+      - EAP-TLS | EAP-TLS
+      - EAP-TTLS | EAP-TTLS
+      - PEAP | PEAP
+      - TEAP | TEAP
+  - 5 · Evaluar separación inalámbrica | Wireless isolation {evaluar-separacion-inalambrica}
+    - Aislamiento de clientes | Client isolation
+    - Red de invitados | Guest network
+    - Separación de dominios | Domain isolation
 - Telecomunicaciones | Telecommunications security
-  - 1 · Abonado y operador | Subscriber identity
-  - 2 · Red de acceso | Access network
-  - 3 · Plano de señalización | Signaling plane
-  - 4 · Aislamiento de segmentos 5G | 5G network slicing
-  - 5 · Revisar garantías de itinerancia | Roaming assurance
+  - 1 · Abonado y operador | Subscriber identity {abonado-y-operador}
+    - SIM | Subscriber identity module
+    - Identidad de abonado | Subscriber identity
+    - Red de origen | Home network
+    - Identificadores celulares | Cellular identifiers
+      - IMSI | IMSI
+      - IMEI | IMEI
+      - SUPI | SUPI
+      - SUCI | SUCI
+  - 2 · Red de acceso | Access network {red-de-acceso}
+    - Estación base | Base station
+    - Red de acceso radio | Radio access network
+    - Núcleo móvil | Mobile core
+  - 3 · Plano de señalización | Signaling plane {plano-de-senalizacion}
+    - Plano de control | Control plane
+    - Plano de usuario | User plane
+    - Gestión de movilidad | Mobility management
+  - 4 · Aislamiento de segmentos 5G | 5G network slicing {aislamiento-de-segmentos-5g}
+    - Segmento de red | Network slice
+    - Aislamiento de tráfico | Traffic isolation
+    - Recursos compartidos | Shared resources
+  - 5 · Revisar garantías de itinerancia | Roaming assurance {revisar-garantias-de-itinerancia}
+    - Operador visitado | Visited network
+    - Acuerdo de itinerancia | Roaming agreement
+    - Continuidad de servicio | Service continuity
 - Protección de la capa física | Physical layer security
-  - 1 · Señal útil | Desired signal
+  - 1 · Señal útil | Desired signal {senal-util}
+    - Señal portadora | Carrier signal
+    - Piso de ruido | Noise floor
+    - Relación señal a ruido | Signal-to-noise ratio
   - 2 · Interferencia electromagnética | Electromagnetic interference {interferencia-electromagnetica-a69}
-  - 3 · Disponibilidad del enlace | Link availability
-  - 4 · Diversidad de canal | Channel diversity
-  - 5 · Estimar resiliencia de enlace | Link resilience
+    - Acoplamiento electromagnético | Electromagnetic coupling
+    - Apantallamiento | Electromagnetic shielding
+    - Compatibilidad electromagnética | Electromagnetic compatibility
+  - 3 · Disponibilidad del enlace | Link availability {disponibilidad-del-enlace}
+    - Margen de enlace | Link margin
+    - Desvanecimiento | Fading
+    - Interrupción de enlace | Link outage
+    - Presupuesto de enlace | Link budget
+      - Potencia transmitida | Transmit power
+      - Ganancia de antena | Antenna gain
+      - Pérdidas de trayecto | Path loss
+      - Sensibilidad de receptor | Receiver sensitivity
+  - 4 · Diversidad de canal | Channel diversity {diversidad-de-canal}
+    - Diversidad espacial | Space diversity
+    - Diversidad temporal | Time diversity
+    - Diversidad de frecuencia | Frequency diversity
+  - 5 · Estimar resiliencia de enlace | Link resilience {estimar-resiliencia-de-enlace}
+    - Probabilidad de interrupción | Outage probability
+    - Tiempo de restablecimiento | Restoration time
+    - Redundancia de enlace | Link redundancy

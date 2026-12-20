@@ -8,38 +8,158 @@ materiales: 225, 236, 287
 # Operaciones de seguridad, respuesta a incidentes y forense | Security operations, incident response and forensics
 
 - Centro de operaciones | Security operations center
-  - 1 · Activo supervisado | Monitored asset
-  - 2 · Fuente de registro | Log source
-  - 3 · Correlación de eventos | Event correlation
+  - 1 · Activo supervisado | Monitored asset {activo-supervisado}
+    - Activo tecnológico | Technology asset
+    - Propietario de servicio | Service owner
+    - Criticidad operativa | Operational criticality
+  - 2 · Fuente de registro | Log source {fuente-de-registro}
+    - Registro de host | Host log
+    - Registro de red | Network log
+    - Registro de aplicación | Application log
+    - Familias de registros | Log categories
+      - Registro de seguridad | Security log
+      - Registro de aplicación web | Web application log
+      - Registro de servicio | Service log
+      - Registro de cambios | Change log
+  - 3 · Correlación de eventos | Event correlation {correlacion-de-eventos}
+    - Normalización de eventos | Event normalization
+    - Ventana de correlación | Correlation window
+    - Desduplicación de eventos | Event deduplication
   - 4 · SIEM | Security information and event management {siem-a73}
-  - 5 · Medir latencia de detección | Detection latency
+    - Colector de registros | Log collector
+    - Índice de eventos | Event index
+    - Retención de telemetría | Telemetry retention
+  - 5 · Medir latencia de detección | Detection latency {medir-latencia-de-deteccion}
+    - Tiempo medio de detección | Mean time to detect
+    - Retardo de ingestión | Ingestion lag
+    - Retardo de notificación | Notification latency
 - Gestión de alertas | Alert management
-  - 1 · Evento y alerta | Event and alert
-  - 2 · Triaje de alertas | Alert triage
-  - 3 · Priorización por impacto | Impact prioritization
-  - 4 · Automatización supervisada | Security orchestration
-  - 5 · Estimar carga de analistas | Analyst workload
+  - 1 · Evento y alerta | Event and alert {evento-y-alerta}
+    - Observación registrada | Recorded observation
+    - Condición de alerta | Alert condition
+    - Notificación | Notification
+  - 2 · Triaje de alertas | Alert triage {triaje-de-alertas}
+    - Clasificación inicial | Initial classification
+    - Enriquecimiento de contexto | Context enrichment
+    - Cola de análisis | Analysis queue
+    - Estados de alerta | Alert states
+      - Alerta nueva | New alert
+      - Alerta asignada | Assigned alert
+      - Alerta escalada | Escalated alert
+      - Alerta cerrada | Closed alert
+  - 3 · Priorización por impacto | Impact prioritization {priorizacion-por-impacto}
+    - Urgencia | Urgency
+    - Impacto empresarial | Business impact
+    - Prioridad de incidente | Incident priority
+  - 4 · Automatización supervisada | Security orchestration {automatizacion-supervisada}
+    - SOAR | Security orchestration automation and response {soar-a73}
+    - Aprobación humana | Human approval
+    - Registro de decisiones | Decision log
+  - 5 · Estimar carga de analistas | Analyst workload {estimar-carga-de-analistas}
+    - Tiempo de triaje | Triage time
+    - Alertas pendientes | Alert backlog
+    - Tasa de escalamiento | Escalation rate
 - Respuesta a incidentes | Incident response {respuesta-a-incidentes-a73}
-  - 1 · Preparación operativa | Incident preparedness
-  - 2 · Declaración de incidente | Incident declaration
-  - 3 · Contención y coordinación | Incident containment
-  - 4 · Recuperación verificada | Verified recovery
-  - 5 · Evaluar lecciones aprendidas | Post-incident review
+  - 1 · Preparación operativa | Incident preparedness {preparacion-operativa}
+    - Plan de respuesta | Incident response plan
+    - Equipo CSIRT | Computer security incident response team
+    - Directorio de contactos | Contact directory
+    - Funciones de respuesta | Response roles
+      - Responsable técnico | Technical lead
+      - Coordinación jurídica | Legal liaison
+      - Portavoz | Spokesperson
+      - Responsable de continuidad | Continuity manager
+  - 2 · Declaración de incidente | Incident declaration {declaracion-de-incidente}
+    - Umbral de declaración | Declaration threshold
+    - Responsable del incidente | Incident commander
+    - Categoría de incidente | Incident category
+  - 3 · Contención y coordinación | Incident containment {contencion-y-coordinacion}
+    - Aislamiento preventivo | Precautionary isolation
+    - Comunicación de crisis | Crisis communication
+    - Escalamiento operativo | Operational escalation
+  - 4 · Recuperación verificada | Verified recovery {recuperacion-verificada}
+    - Restablecimiento del servicio | Service restoration
+    - Verificación de integridad | Integrity verification
+    - Observación posterior | Post-recovery monitoring
+  - 5 · Evaluar lecciones aprendidas | Post-incident review {evaluar-lecciones-aprendidas}
+    - Análisis de causa raíz | Root cause analysis
+    - Asignación de acciones | Action ownership
+    - Seguimiento de correcciones | Remediation tracking
 - Evidencia digital | Digital evidence
-  - 1 · Origen de evidencia | Evidence provenance
-  - 2 · Cadena de custodia | Chain of custody
-  - 3 · Integridad de copias | Copy integrity
-  - 4 · Preservación probatoria | Evidence preservation
-  - 5 · Auditar trazabilidad forense | Forensic audit
+  - 1 · Origen de evidencia | Evidence provenance {origen-de-evidencia}
+    - Fuente primaria | Primary evidence
+    - Fuente secundaria | Secondary evidence
+    - Contexto de adquisición | Acquisition context
+  - 2 · Cadena de custodia | Chain of custody {cadena-de-custodia}
+    - Registro de transferencia | Transfer record
+    - Identificación del custodio | Custodian identification
+    - Sello temporal | Trusted timestamp
+    - Campos de custodia | Chain of custody fields
+      - Identificador de elemento | Item identifier
+      - Origen de transferencia | Transfer origin
+      - Destino de transferencia | Transfer destination
+      - Hora de entrega | Handover time
+  - 3 · Integridad de copias | Copy integrity {integridad-de-copias}
+    - Imagen forense | Forensic image
+    - Copia maestra | Master copy
+    - Copia de trabajo | Working copy
+  - 4 · Preservación probatoria | Evidence preservation {preservacion-probatoria}
+    - Almacén de evidencia | Evidence repository
+    - Control de manipulación | Tamper evidence
+    - Conservación legal | Legal hold
+  - 5 · Auditar trazabilidad forense | Forensic audit {auditar-trazabilidad-forense}
+    - Continuidad de custodia | Custody continuity
+    - Registro de acceso | Evidence access log
+    - Informe de integridad | Integrity report
 - Informática forense | Digital forensics {informatica-forense-a73}
-  - 1 · Artefactos digitales | Digital artifacts
-  - 2 · Línea temporal | Timeline analysis
-  - 3 · Forense de archivos | File system forensics
-  - 4 · Forense de memoria | Memory forensics
-  - 5 · Contrastar hipótesis forenses | Forensic hypotheses
+  - 1 · Artefactos digitales | Digital artifacts {artefactos-digitales}
+    - Artefacto persistente | Persistent artifact
+    - Artefacto volátil | Volatile artifact
+    - Metadato temporal | Temporal metadata
+  - 2 · Línea temporal | Timeline analysis {linea-temporal}
+    - Zona horaria | Time zone
+    - Desfase de reloj | Clock offset
+    - Ordenación de eventos | Event ordering
+  - 3 · Forense de archivos | File system forensics {forense-de-archivos}
+    - Metadatos de sistema de archivos | File system metadata
+    - Diario de archivos | File system journal
+    - Marcas temporales de archivo | File timestamps
+    - Tiempos de archivo | File system timestamps
+      - Creación de archivo | File creation time
+      - Modificación de contenido | Modification time
+      - Acceso al archivo | Access time
+      - Cambio de metadatos | Status change time
+  - 4 · Forense de memoria | Memory forensics {forense-de-memoria}
+    - Estado de proceso | Process state
+    - Mapa de memoria | Memory map
+    - Instantánea de memoria | Memory snapshot
+  - 5 · Contrastar hipótesis forenses | Forensic hypotheses {contrastar-hipotesis-forenses}
+    - Evidencia corroborante | Corroborating evidence
+    - Explicación alternativa | Alternative explanation
+    - Confianza de conclusión | Conclusion confidence
 - Continuidad operativa | Business continuity
-  - 1 · Servicio crítico | Critical service
-  - 2 · Objetivos de recuperación | Recovery objectives
-  - 3 · Respaldo inmutable | Immutable backup
-  - 4 · Recuperación ante desastres | Disaster recovery
-  - 5 · Comprobar tiempos de restauración | Restore time
+  - 1 · Servicio crítico | Critical service {servicio-critico}
+    - Dependencia de negocio | Business dependency
+    - Prioridad de servicio | Service priority
+    - Análisis de impacto empresarial | Business impact analysis
+  - 2 · Objetivos de recuperación | Recovery objectives {objetivos-de-recuperacion}
+    - Pérdida admisible de datos | Acceptable data loss
+    - Tiempo máximo tolerable | Maximum tolerable downtime
+    - Nivel mínimo de servicio | Minimum service level
+  - 3 · Respaldo inmutable | Immutable backup {respaldo-inmutable}
+    - Retención protegida | Retention lock
+    - Almacenamiento WORM | Write once read many
+    - Copia desconectada | Offline backup
+    - Tipos de respaldo | Backup types
+      - Copia completa | Full backup
+      - Copia diferencial | Differential backup
+      - Copia incremental | Incremental backup
+      - Instantánea de volumen | Volume snapshot
+  - 4 · Recuperación ante desastres | Disaster recovery {recuperacion-ante-desastres}
+    - Centro alternativo | Alternate site
+    - Conmutación por fallo | Failover
+    - Retorno al servicio principal | Failback
+  - 5 · Comprobar tiempos de restauración | Restore time {comprobar-tiempos-de-restauracion}
+    - Ensayo de restauración | Restore test
+    - Consistencia restaurada | Restored consistency
+    - Tiempo real de recuperación | Actual recovery time

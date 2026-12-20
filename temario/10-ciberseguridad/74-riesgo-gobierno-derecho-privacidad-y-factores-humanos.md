@@ -8,38 +8,158 @@ materiales: 144, 225, 226, 288
 # Riesgo, gobierno, derecho, privacidad y factores humanos | Risk, governance, law, privacy and human factors
 
 - Riesgo de seguridad | Information security risk
-  - 1 · Activo y valor | Asset value
-  - 2 · Probabilidad e impacto | Likelihood and impact
-  - 3 · Tratamiento del riesgo | Risk treatment
-  - 4 · Riesgo residual | Residual risk
-  - 5 · Estimar incertidumbre de pérdidas | Loss uncertainty
+  - 1 · Activo y valor | Asset value {activo-y-valor}
+    - Valor de reposición | Replacement cost
+    - Valor de información | Information value
+    - Activo intangible | Intangible asset
+  - 2 · Probabilidad e impacto | Likelihood and impact {probabilidad-e-impacto}
+    - Escala ordinal | Ordinal scale
+    - Matriz de riesgo | Risk matrix
+    - Escenario de pérdida | Loss scenario
+  - 3 · Tratamiento del riesgo | Risk treatment {tratamiento-del-riesgo}
+    - Aceptación de riesgo | Risk acceptance
+    - Transferencia de riesgo | Risk transfer
+    - Reducción de riesgo | Risk reduction
+    - Opciones de tratamiento | Risk treatment options
+      - Evitación del riesgo | Risk avoidance
+      - Reducción de exposición | Exposure reduction
+      - Distribución de riesgo | Risk sharing
+      - Retención de riesgo | Risk retention
+  - 4 · Riesgo residual | Residual risk {riesgo-residual}
+    - Riesgo remanente | Remaining risk
+    - Apetito de riesgo | Risk appetite
+    - Tolerancia de riesgo | Risk tolerance
+  - 5 · Estimar incertidumbre de pérdidas | Loss uncertainty {estimar-incertidumbre-de-perdidas}
+    - Pérdida anual esperada | Annualized loss expectancy
+    - Distribución de pérdidas | Loss distribution
+    - Intervalo de incertidumbre | Uncertainty interval
 - Gobierno de seguridad | Security governance
-  - 1 · Propietario de control | Control owner
-  - 2 · Política organizativa | Organizational policy
-  - 3 · Programa de seguridad | Security program
-  - 4 · Gestión de terceros | Third-party risk management
-  - 5 · Evaluar eficacia de controles | Control effectiveness
+  - 1 · Propietario de control | Control owner {propietario-de-control}
+    - Propietario del riesgo | Risk owner
+    - Custodio de datos | Data custodian
+    - Responsable de seguridad | Chief information security officer
+  - 2 · Política organizativa | Organizational policy {politica-organizativa}
+    - Política de uso aceptable | Acceptable use policy
+    - Ámbito organizativo | Organizational scope
+    - Excepción aprobada | Approved exception
+    - Jerarquía normativa interna | Internal policy hierarchy
+      - Política corporativa | Corporate policy
+      - Estándar interno | Internal standard
+      - Procedimiento operativo | Operating procedure
+      - Guía de buenas prácticas | Guideline
+  - 3 · Programa de seguridad | Security program {programa-de-seguridad}
+    - Marco de control | Control framework
+    - Declaración de aplicabilidad | Statement of applicability
+    - Programa de auditoría | Audit program
+  - 4 · Gestión de terceros | Third-party risk management {gestion-de-terceros}
+    - Inventario de proveedores | Supplier inventory
+    - Evaluación de proveedores | Supplier assessment
+    - Dependencia crítica | Critical dependency
+  - 5 · Evaluar eficacia de controles | Control effectiveness {evaluar-eficacia-de-controles}
+    - Diseño de control | Control design
+    - Eficacia operativa | Operating effectiveness
+    - Indicador de riesgo | Key risk indicator
 - Derecho digital | Digital law
-  - 1 · Jurisdicción | Jurisdiction
-  - 2 · Responsabilidad digital | Digital liability
-  - 3 · Obligaciones de notificación | Notification duties
-  - 4 · Transferencias internacionales | Cross-border data flows
-  - 5 · Contrastar marcos normativos | Comparative regulation
+  - 1 · Jurisdicción | Jurisdiction {jurisdiccion}
+    - Ámbito territorial | Territorial scope
+    - Ámbito material | Material scope
+    - Conflicto de leyes | Conflict of laws
+  - 2 · Responsabilidad digital | Digital liability {responsabilidad-digital}
+    - Deber de diligencia | Duty of care
+    - Responsabilidad contractual | Contractual liability
+    - Responsabilidad institucional | Institutional accountability
+  - 3 · Obligaciones de notificación | Notification duties {obligaciones-de-notificacion}
+    - Autoridad competente | Competent authority
+    - Comunicación al interesado | Data subject notification
+    - Registro de notificaciones | Notification register
+    - Contenido de notificación | Notification content
+      - Categorías de afectados | Affected categories
+      - Medidas adoptadas | Measures taken
+      - Consecuencias previstas | Expected consequences
+      - Punto de contacto | Contact point
+  - 4 · Transferencias internacionales | Cross-border data flows {transferencias-internacionales}
+    - Jurisdicción de origen | Origin jurisdiction
+    - Jurisdicción de destino | Destination jurisdiction
+    - Garantías contractuales | Contractual safeguards
+  - 5 · Contrastar marcos normativos | Comparative regulation {contrastar-marcos-normativos}
+    - Criterio de aplicación | Applicability criterion
+    - Equivalencia de controles | Control equivalence
+    - Fuentes normativas primarias | Primary legal sources
 - Privacidad y derechos en línea | Privacy and online rights
-  - 1 · Autodeterminación informativa | Informational self-determination
-  - 2 · Consentimiento informado | Informed consent
+  - 1 · Autodeterminación informativa | Informational self-determination {autodeterminacion-informativa}
+    - Derecho de acceso | Right of access
+    - Derecho de rectificación | Right to rectification
+    - Derecho de supresión | Right to erasure
+  - 2 · Consentimiento informado | Informed consent {consentimiento-informado}
+    - Información previa | Prior notice
+    - Finalidad específica | Purpose limitation
+    - Retirada del consentimiento | Withdrawal of consent
   - 3 · Privacidad desde el diseño | Privacy by design {privacidad-desde-el-diseno-a74}
-  - 4 · Evaluación de impacto de privacidad | Privacy impact assessment
-  - 5 · Medir comprensión del consentimiento | Consent comprehension
+    - Privacidad predeterminada | Privacy by default
+    - Separación de finalidades | Purpose separation
+    - Limitación de recogida | Collection limitation
+    - Ciclo de datos personales | Personal data life cycle
+      - Recogida de datos | Data collection
+      - Uso autorizado | Authorized use
+      - Comunicación a terceros | Third-party disclosure
+      - Supresión de datos | Data erasure
+  - 4 · Evaluación de impacto de privacidad | Privacy impact assessment {evaluacion-de-impacto-de-privacidad}
+    - Mapa de tratamientos | Processing inventory
+    - Impacto en derechos | Impact on rights
+    - Mitigación de privacidad | Privacy mitigation
+  - 5 · Medir comprensión del consentimiento | Consent comprehension {medir-comprension-del-consentimiento}
+    - Legibilidad del aviso | Notice readability
+    - Recuerdo de finalidad | Purpose recall
+    - Sesgo de elección | Choice bias
 - Factores humanos en seguridad | Human factors in security
-  - 1 · Error humano | Human error
-  - 2 · Percepción de riesgo | Risk perception
-  - 3 · Fatiga de alertas | Alarm fatigue
-  - 4 · Seguridad usable | Usable security
-  - 5 · Evaluar fricción de autenticación | Authentication usability
+  - 1 · Error humano | Human error {error-humano}
+    - Desliz operativo | Slip
+    - Olvido de tarea | Lapse
+    - Error de decisión | Decision error
+  - 2 · Percepción de riesgo | Risk perception {percepcion-de-riesgo}
+    - Riesgo percibido | Perceived risk
+    - Modelo mental de amenaza | Mental model of threats
+    - Sesgo de optimismo | Optimism bias
+  - 3 · Fatiga de alertas | Alarm fatigue {fatiga-de-alertas}
+    - Habituación | Habituation
+    - Sobrecarga cognitiva | Cognitive overload
+    - Señales redundantes | Redundant warnings
+    - Dimensiones de carga | Workload dimensions
+      - Exigencia mental | Mental demand
+      - Exigencia temporal | Temporal demand
+      - Esfuerzo percibido | Perceived effort
+      - Frustración | Frustration
+  - 4 · Seguridad usable | Usable security {seguridad-usable}
+    - Accesibilidad del control | Control accessibility
+    - Valores seguros por defecto | Secure defaults
+    - Interacción de confianza | Trusted path
+  - 5 · Evaluar fricción de autenticación | Authentication usability {evaluar-friccion-de-autenticacion}
+    - Tiempo de autenticación | Authentication time
+    - Abandono de sesión | Session abandonment
+    - Éxito de recuperación | Recovery success
 - Cultura de seguridad | Security culture
-  - 1 · Normas sociales | Social norms
-  - 2 · Responsabilidad compartida | Shared responsibility
-  - 3 · Formación por escenarios | Scenario-based training
-  - 4 · Cultura de reporte | Reporting culture
-  - 5 · Estudiar retención de aprendizaje | Learning retention
+  - 1 · Normas sociales | Social norms {normas-sociales}
+    - Normas descriptivas | Descriptive norms
+    - Normas prescriptivas | Injunctive norms
+    - Influencia del grupo | Peer influence
+  - 2 · Responsabilidad compartida | Shared responsibility {responsabilidad-compartida}
+    - Responsabilidad individual | Individual responsibility
+    - Responsabilidad del equipo | Team responsibility
+    - Responsabilidad directiva | Management responsibility
+  - 3 · Formación por escenarios | Scenario-based training {formacion-por-escenarios}
+    - Simulación de decisiones | Decision simulation
+    - Retroalimentación inmediata | Immediate feedback
+    - Evaluación formativa | Formative assessment
+  - 4 · Cultura de reporte | Reporting culture {cultura-de-reporte}
+    - Reporte sin represalias | Non-punitive reporting
+    - Canal confidencial | Confidential reporting
+    - Respuesta organizativa | Organizational response
+    - Medidas de cultura | Security culture metrics
+      - Frecuencia de reporte | Reporting frequency
+      - Confianza institucional | Institutional trust
+      - Percepción de apoyo | Perceived support
+      - Participación formativa | Training participation
+  - 5 · Estudiar retención de aprendizaje | Learning retention {estudiar-retencion-de-aprendizaje}
+    - Retención diferida | Delayed retention
+    - Transferencia al puesto | Workplace transfer
+    - Frecuencia de refuerzo | Reinforcement frequency

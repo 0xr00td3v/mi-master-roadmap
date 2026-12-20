@@ -8,38 +8,166 @@ materiales: 225, 226, 285, 289
 # Autenticación, autorización y rendición de cuentas | Authentication, authorization and accountability
 
 - Identidad digital | Digital identity
-  - 1 · Sujeto e identificador | Subject identifier
-  - 2 · Registro de identidad | Identity enrollment
-  - 3 · Prueba de identidad | Identity proofing
-  - 4 · Garantía de identidad | Identity assurance
-  - 5 · Medir errores de vinculación | Identity binding errors
+  - 1 · Sujeto e identificador | Subject identifier {sujeto-e-identificador}
+    - Identidad declarada | Claimed identity
+    - Identificador local | Local identifier
+    - Identificador por pares | Pairwise identifier
+  - 2 · Registro de identidad | Identity enrollment {registro-de-identidad}
+    - Alta de usuario | User registration
+    - Cuenta de suscriptor | Subscriber account
+    - Vinculación de cuenta | Account linking
+  - 3 · Prueba de identidad | Identity proofing {prueba-de-identidad}
+    - Resolución de identidad | Identity resolution
+    - Validación de evidencia | Evidence validation
+    - Verificación del titular | Identity verification
+    - Evidencia de identidad | Identity evidence
+      - Evidencia documental | Documentary evidence
+      - Vigencia documental | Document validity
+      - Fuente autorizada | Authoritative source
+      - Atributo verificado | Verified attribute
+  - 4 · Garantía de identidad | Identity assurance {garantia-de-identidad}
+    - Niveles IAL | Identity assurance levels
+      - IAL1 | IAL1
+      - IAL2 | IAL2
+      - IAL3 | IAL3
+    - Prueba presencial | In-person proofing
+    - Prueba remota | Remote proofing
+  - 5 · Medir errores de vinculación | Identity binding errors {medir-errores-de-vinculacion}
+    - Falsa aceptación | False acceptance
+    - Falso rechazo | False rejection
+    - Identidad duplicada | Duplicate identity
 - Autenticadores | Authenticator
-  - 1 · Factores de autenticación | Authentication factors
+  - 1 · Factores de autenticación | Authentication factors {factores-de-autenticacion}
+    - Factor de posesión | Possession factor
+    - Factor de conocimiento | Knowledge factor
+    - Factor inherente | Inherence factor
   - 2 · Autenticación multifactor | Multi-factor authentication {autenticacion-multifactor-a68}
-  - 3 · Claves de acceso | Passkey (authentication)
-  - 4 · Garantías de autenticación | Authentication assurance
-  - 5 · Comparar recuperación de cuentas | Account recovery
+    - Independencia de factores | Factor independence
+    - Autenticador multifactor | Multi-factor authenticator
+    - Autenticación escalonada | Step-up authentication
+    - Clases de autenticadores | Authenticator types
+      - Secreto memorizado | Memorized secret
+      - Dispositivo de un solo uso | One-time password device
+      - Autenticador criptográfico | Cryptographic authenticator
+      - Autenticador sincronizable | Syncable authenticator
+  - 3 · Claves de acceso | Passkey (authentication) {claves-de-acceso}
+    - Credencial WebAuthn | WebAuthn credential
+    - Autenticador de plataforma | Platform authenticator
+    - Autenticador itinerante | Roaming authenticator
+  - 4 · Garantías de autenticación | Authentication assurance {garantias-de-autenticacion}
+    - Niveles AAL | Authentication assurance levels
+      - AAL1 | AAL1
+      - AAL2 | AAL2
+      - AAL3 | AAL3
+    - Presencia de usuario | User presence
+    - Verificación de usuario | User verification
+  - 5 · Comparar recuperación de cuentas | Account recovery {comparar-recuperacion-de-cuentas}
+    - Método de recuperación | Recovery method
+    - Notificación de recuperación | Recovery notification
+    - Código de recuperación | Recovery code
 - Control de acceso | Access control {control-de-acceso-a68}
-  - 1 · Sujeto y recurso | Subject and object
-  - 2 · Listas de control de acceso | Access-control list
-  - 3 · Control por roles | Role-based access control
-  - 4 · Control por atributos | Attribute-based access control
-  - 5 · Verificar separación de funciones | Separation of duties
+  - 1 · Sujeto y recurso | Subject and object {sujeto-y-recurso}
+    - Principal de seguridad | Security principal
+    - Objeto protegido | Protected object
+    - Operación solicitada | Requested operation
+  - 2 · Listas de control de acceso | Access-control list {listas-de-control-de-acceso}
+    - Entrada de autorización | Access control entry
+    - Herencia de permisos | Permission inheritance
+    - Permiso explícito | Explicit permission
+  - 3 · Control por roles | Role-based access control {control-por-roles}
+    - Jerarquía de roles | Role hierarchy
+    - Asignación de roles | Role assignment
+    - Activación de roles | Role activation
+  - 4 · Control por atributos | Attribute-based access control {control-por-atributos}
+    - Atributo de sujeto | Subject attribute
+    - Atributo de objeto | Object attribute
+    - Atributo de entorno | Environment attribute
+    - Regla de decisión | Decision rule
+    - Arquitectura XACML | XACML
+      - PAP | Policy administration point
+      - PIP | Policy information point
+      - PDP | Policy decision point
+      - PEP | Policy enforcement point
+  - 5 · Verificar separación de funciones | Separation of duties {verificar-separacion-de-funciones}
+    - Separación estática | Static separation of duty
+    - Separación dinámica | Dynamic separation of duty
+    - Roles incompatibles | Conflicting roles
 - Federación de identidad | Federated identity
-  - 1 · Proveedor de identidad | Identity provider
+  - 1 · Proveedor de identidad | Identity provider {proveedor-de-identidad}
+    - Parte confiante | Relying party
+    - Proveedor de servicio | Service provider
+    - Emisor de identidad | Identity issuer
   - 2 · Inicio de sesión único | Single sign-on {inicio-de-sesion-unico-a68}
+    - Sesión local | Local session
+    - Sesión federada | Federated session
+    - Cierre de sesión único | Single logout
   - 3 · OpenID Connect | OpenID Connect {openid-connect-a68}
-  - 4 · Federación de confianza | Identity federation
-  - 5 · Comprobar límites de confianza | Trust boundary verification
+    - Token de identidad | ID token
+    - Identificador de audiencia | Audience identifier
+    - Declaraciones de identidad | Identity claims
+    - Declaraciones OIDC | OpenID Connect claims
+      - Emisor del token | Issuer claim
+      - Sujeto del token | Subject claim
+      - Audiencia del token | Audience claim
+      - Hora de emisión | Issued-at claim
+  - 4 · Federación de confianza | Identity federation {federacion-de-confianza}
+    - Metadatos de federación | Federation metadata
+    - Niveles FAL | Federation assurance levels
+    - Acuerdo de confianza | Trust agreement
+  - 5 · Comprobar límites de confianza | Trust boundary verification {comprobar-limites-de-confianza}
+    - Validación de audiencia | Audience validation
+    - Validez temporal | Temporal validity
+    - Consistencia de emisor | Issuer consistency
 - Sesiones y delegación | Session management
-  - 1 · Estado de sesión | Session state
-  - 2 · Caducidad de sesión | Session expiration
-  - 3 · Delegación OAuth | OAuth
-  - 4 · Consentimiento granular | Granular consent
-  - 5 · Verificar revocación de permisos | Permission revocation
+  - 1 · Estado de sesión | Session state {estado-de-sesion}
+    - Identificador de sesión | Session identifier
+    - Cookie de sesión | Session cookie
+    - Contexto de autenticación | Authentication context
+  - 2 · Caducidad de sesión | Session expiration {caducidad-de-sesion}
+    - Tiempo de inactividad | Inactivity timeout
+    - Tiempo absoluto de sesión | Absolute timeout
+    - Reautenticación | Reauthentication
+  - 3 · Delegación OAuth | OAuth {delegacion-oauth}
+    - Cliente autorizado | OAuth client
+    - Servidor de autorización | Authorization server
+    - Servidor de recursos | Resource server
+    - Propietario de recurso | Resource owner
+    - Artefactos OAuth | OAuth artifacts
+      - Código de autorización | Authorization code
+      - Token de acceso | Access token
+      - Token de actualización | Refresh token
+      - URI de redirección | Redirect URI
+  - 4 · Consentimiento granular | Granular consent {consentimiento-granular}
+    - Alcance de acceso | Access scope
+    - Autorización incremental | Incremental authorization
+    - Consentimiento explícito | Explicit consent
+  - 5 · Verificar revocación de permisos | Permission revocation {verificar-revocacion-de-permisos}
+    - Revocación de token | Token revocation
+    - Propagación de bajas | Deprovisioning delay
+    - Permisos obsoletos | Stale permissions
 - Responsabilidad y auditoría | Accountability
-  - 1 · Acción atribuible | Attributable action
-  - 2 · Registro de auditoría | Audit trail
-  - 3 · Revisión de privilegios | Access review
-  - 4 · Acceso privilegiado | Privileged access management
-  - 5 · Evaluar integridad de registros | Log integrity
+  - 1 · Acción atribuible | Attributable action {accion-atribuible}
+    - Actor registrado | Recorded actor
+    - Recurso afectado | Affected resource
+    - Resultado de acción | Action outcome
+  - 2 · Registro de auditoría | Audit trail {registro-de-auditoria}
+    - Evento de autenticación | Authentication event
+    - Evento de autorización | Authorization event
+    - Evento administrativo | Administrative event
+  - 3 · Revisión de privilegios | Access review {revision-de-privilegios}
+    - Recertificación de acceso | Access certification
+    - Permisos acumulados | Privilege creep
+    - Cuenta inactiva | Dormant account
+    - Ciclo de derechos | Entitlement lifecycle
+      - Solicitud de permiso | Access request
+      - Aprobación de permiso | Access approval
+      - Aprovisionamiento | Provisioning
+      - Retirada de acceso | Deprovisioning
+  - 4 · Acceso privilegiado | Privileged access management {acceso-privilegiado}
+    - Acceso temporal | Just-in-time access
+    - Acceso de emergencia | Emergency access
+    - Custodia de credenciales | Credential custody
+  - 5 · Evaluar integridad de registros | Log integrity {evaluar-integridad-de-registros}
+    - Cobertura de auditoría | Audit coverage
+    - Inmutabilidad de eventos | Event immutability
+    - Completitud de trazas | Trace completeness

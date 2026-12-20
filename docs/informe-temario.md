@@ -1,4 +1,4 @@
-# Informe del temario · Estructura
+# Informe del temario · Ciberseguridad
 
 Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluyen su nodo de cabecera. Las fuentes se cuentan por separado. El punto de partida es el commit `baddd98`.
 
@@ -8,24 +8,24 @@ Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluye
 | Áreas | 48 | 77 |
 | Subtemas | 309 | 491 |
 | Niveles | 1545 | 2455 |
-| Conceptos | 3589 | 3589 |
-| Temas | 5501 | 6624 |
+| Conceptos | 3589 | 4603 |
+| Temas | 5501 | 7638 |
 | Profundidad desde la raíz | 10 | 10 |
-| Niveles sin hijos | 1537 | 2447 |
-| Niveles con menos de tres hijos | 1542 | 2452 |
-| Subtemas con menos de 25 temas | 283 | 465 |
-| Nodos con más de doce hijos | 231 | 231 |
-| Conceptos directamente bajo subtema | 3038 | 3038 |
-| Títulos de concepto en varias áreas | 79 | 79 |
+| Niveles sin hijos | 1537 | 2172 |
+| Niveles con menos de tres hijos | 1542 | 2177 |
+| Subtemas con menos de 25 temas | 283 | 415 |
+| Nodos con más de doce hijos | 231 | 224 |
+| Conceptos directamente bajo subtema | 3038 | 2948 |
+| Títulos de concepto en varias áreas | 79 | 88 |
 | Fuentes | 221 | 294 |
 
 ## Distribución por unidad
 
 | Unidad | Mínimo anterior / actual | Mediana anterior / actual | Máximo anterior / actual |
 | --- | --- | --- | --- |
-| grupo | 183 / 38 | 648 / 633 | 1118 / 1155 |
-| area | 52 / 37 | 111.0 / 91 | 212 / 212 |
-| subtema | 8 / 6 | 17 / 14 | 41 / 41 |
+| grupo | 183 / 38 | 648 / 672 | 1118 / 1456 |
+| area | 52 / 37 | 111.0 / 100 | 212 / 212 |
+| subtema | 8 / 6 | 17 / 15 | 41 / 41 |
 
 [Desglose completo por grupo, área y subtema](conteos.md) · [Matriz de cobertura y criterios de asignación](cobertura.md) · [Lenguajes y formatos](lenguajes.md).
 
@@ -61,7 +61,10 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Base de datos vectorial | 23, 38 | Hoja en contextos distintos, revisar sinonimia |
 | Bash | 10, 20 | Hoja en contextos distintos, revisar sinonimia |
 | Bit | 09, 18 | Hoja en contextos distintos, revisar sinonimia |
+| CORS | 27, 71 | Hoja en contextos distintos, revisar sinonimia |
 | CUDA | 19, 21 | Hoja en contextos distintos, revisar sinonimia |
+| Canal confidencial | 69, 74 | Hoja en contextos distintos, revisar sinonimia |
+| Canal de comunicación | 09, 67, 72 | Hoja en contextos distintos, revisar sinonimia |
 | Circuito integrado | 01, 18 | Desarrollo en 18 y referencias locales |
 | Coloreado de grafos | 13, 15 | Hoja en contextos distintos, revisar sinonimia |
 | Comparar e intercambiar | 19, 21 | Hoja en contextos distintos, revisar sinonimia |
@@ -76,7 +79,9 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Desbordamiento de búfer | 11, 29 | Hoja en contextos distintos, revisar sinonimia |
 | DevOps | 25, 28 | Hoja en contextos distintos, revisar sinonimia |
 | Diseño de experimentos | 08, 48 | Hoja en contextos distintos, revisar sinonimia |
+| Distribución uniforme | 07, 67 | Hoja en contextos distintos, revisar sinonimia |
 | Enlazador | 11, 15 | Hoja en contextos distintos, revisar sinonimia |
+| Entropía conjunta | 09, 67 | Hoja en contextos distintos, revisar sinonimia |
 | Entropía cruzada | 09, 37 | Hoja en contextos distintos, revisar sinonimia |
 | Estadística descriptiva | 07, 30 | Hoja en contextos distintos, revisar sinonimia |
 | FPGA | 18, 19 | Hoja en contextos distintos, revisar sinonimia |
@@ -107,14 +112,18 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Puerta NAND | 18, 19 | Desarrollo en 19 y referencias locales |
 | Python | 10, 14 | Hoja en contextos distintos, revisar sinonimia |
 | Red de distribución de contenidos | 22, 28 | Hoja en contextos distintos, revisar sinonimia |
-| Regla de la cadena | 05, 35 | Hoja en contextos distintos, revisar sinonimia |
+| Regla de la cadena | 05, 35, 67 | Hoja en contextos distintos, revisar sinonimia |
+| Resolutor recursivo | 22, 69 | Hoja en contextos distintos, revisar sinonimia |
 | Retículo | 04, 26 | Hoja en contextos distintos, revisar sinonimia |
+| SOAR | 33, 73 | Hoja en contextos distintos, revisar sinonimia |
 | SQLite | 23, 27 | Hoja en contextos distintos, revisar sinonimia |
+| Separación de dominios | 67, 69 | Hoja en contextos distintos, revisar sinonimia |
 | Serie de Fourier | 05, 17 | Hoja en contextos distintos, revisar sinonimia |
 | Sesgo algorítmico | 39, 47 | Hoja en contextos distintos, revisar sinonimia |
 | Sesgo cognitivo | 03, 44 | Hoja en contextos distintos, revisar sinonimia |
 | Shell de Unix | 10, 20 | Desarrollo en 20 y referencias locales |
 | Sintaxis | 01, 14 | Hoja en contextos distintos, revisar sinonimia |
+| Sistema autónomo | 22, 69 | Hoja en contextos distintos, revisar sinonimia |
 | Superposición | 39, 46 | Hoja en contextos distintos, revisar sinonimia |
 | TLS | 22, 29 | Hoja en contextos distintos, revisar sinonimia |
 | Tabla de páginas | 19, 20 | Hoja en contextos distintos, revisar sinonimia |

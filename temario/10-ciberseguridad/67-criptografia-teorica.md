@@ -8,38 +8,159 @@ materiales: 225, 226, 283
 # Criptografía teórica | Theoretical cryptography
 
 - Definiciones de seguridad | Security definitions
-  - 1 · Principales y mensajes | Principals and messages
-  - 2 · Objetivos de seguridad | Security goals
-  - 3 · Indistinguibilidad | Indistinguishability
-  - 4 · Seguridad por simulación | Simulation-based security
-  - 5 · Comparar garantías formales | Security guarantees
+  - 1 · Principales y mensajes | Principals and messages {principales-y-mensajes}
+    - Emisor | Sender
+    - Receptor | Receiver
+    - Tercero de confianza | Trusted third party
+    - Canal de comunicación | Communication channel {canal-de-comunicacion-a67}
+  - 2 · Objetivos de seguridad | Security goals {objetivos-de-seguridad}
+    - Secreto de mensajes | Message secrecy
+    - Autenticidad de origen | Data origin authentication
+    - Integridad de secuencia | Sequence integrity
+  - 3 · Indistinguibilidad | Indistinguishability {indistinguibilidad}
+    - Experimentos de seguridad | Security experiments
+    - Distribuciones indistinguibles | Indistinguishable distributions
+    - Indistinguibilidad estadística | Statistical indistinguishability
+    - Distribuciones de probabilidad | Probability distributions
+      - Distribución uniforme | Discrete uniform distribution {distribucion-uniforme-a67}
+      - Distribución conjunta | Joint probability distribution
+      - Distribución marginal | Marginal distribution
+      - Distancia de variación total | Total variation distance of probability measures
+  - 4 · Seguridad por simulación | Simulation-based security {seguridad-por-simulacion}
+    - Ejecución ideal | Ideal execution
+    - Ejecución real | Real execution
+    - Simulador de protocolo | Protocol simulator
+  - 5 · Comparar garantías formales | Security guarantees {comparar-garantias-formales}
+    - Alcance de la definición | Definition scope
+    - Información revelada | Information leakage
+    - Equivalencia observacional de protocolos | Protocol observational equivalence
 - Secreto de la información | Information-theoretic security
-  - 1 · Espacio de mensajes | Message space
-  - 2 · Distribución de claves | Key distribution
-  - 3 · Secreto perfecto | Perfect secrecy
-  - 4 · Entropía condicional del mensaje | Message equivocation
-  - 5 · Revisar condiciones de secreto | Secrecy conditions
+  - 1 · Espacio de mensajes | Message space {espacio-de-mensajes}
+    - Alfabeto de mensajes | Message alphabet
+    - Variable de mensaje | Message random variable
+    - Soporte de la distribución | Support of a distribution
+  - 2 · Distribución de claves | Key distribution {distribucion-de-claves}
+    - Espacio de claves | Key space
+    - Uniformidad de claves | Key uniformity
+    - Independencia de mensajes y claves | Key-message independence
+  - 3 · Secreto perfecto | Perfect secrecy {secreto-perfecto}
+    - Criterio de Shannon | Shannon secrecy criterion
+    - Distribución a priori | Prior distribution
+    - Distribución a posteriori | Posterior distribution
+  - 4 · Entropía condicional del mensaje | Message equivocation {entropia-condicional-del-mensaje}
+    - Entropía del mensaje | Message entropy
+    - Equivocación de clave | Key equivocation
+    - Independencia estadística | Statistical independence
+    - Identidades de información | Information identities
+      - Regla de la cadena | Chain rule for entropy {regla-de-la-cadena-a67}
+      - Entropía conjunta | Joint entropy {entropia-conjunta-a67}
+      - Información condicional | Conditional mutual information
+      - Independencia condicional | Conditional independence
+  - 5 · Revisar condiciones de secreto | Secrecy conditions {revisar-condiciones-de-secreto}
+    - Condición de independencia | Independence condition
+    - Igualdad de distribuciones | Equality in distribution
+    - Restricciones del modelo | Model constraints
 - Cifrado autenticado | Authenticated encryption
-  - 1 · Confidencialidad del mensaje | Message confidentiality
-  - 2 · Integridad del mensaje | Message integrity
-  - 3 · Datos asociados | Associated data
-  - 4 · Composición autenticada | Authenticated composition
-  - 5 · Verificar contratos de interfaz | Interface contracts
+  - 1 · Confidencialidad del mensaje | Message confidentiality {confidencialidad-del-mensaje}
+    - Texto claro | Plaintext
+    - Texto cifrado | Ciphertext
+    - Secreto del contenido | Payload confidentiality
+  - 2 · Integridad del mensaje | Message integrity {integridad-del-mensaje}
+    - Etiqueta de integridad | Integrity tag
+    - Resultado de verificación | Verification result
+    - Rechazo autenticado | Authentication failure
+  - 3 · Datos asociados | Associated data {datos-asociados}
+    - Cabecera autenticada | Authenticated header
+    - Contexto de protocolo | Protocol context
+    - Identificador de algoritmo | Algorithm identifier
+    - Campos de mensaje | Message fields
+      - Versión de protocolo | Protocol version
+      - Tipo de contenido | Content type
+      - Número de secuencia | Sequence number
+      - Longitud declarada | Declared length
+  - 4 · Composición autenticada | Authenticated composition {composicion-autenticada}
+    - Interfaz AEAD | Authenticated encryption with associated data
+    - Contrato de nonce | Nonce uniqueness
+    - Separación de dominios | Domain separation
+  - 5 · Verificar contratos de interfaz | Interface contracts {verificar-contratos-de-interfaz}
+    - Precondiciones de la API | API preconditions
+    - Semántica de rechazo | Rejection semantics
+    - Compatibilidad de formatos | Format compatibility
 - Autenticidad criptográfica | Cryptographic authenticity
-  - 1 · Etiquetas de autenticación | Authentication tags
-  - 2 · Códigos de autenticación | Message authentication code
+  - 1 · Etiquetas de autenticación | Authentication tags {etiquetas-de-autenticacion}
+    - Etiqueta adjunta | Attached tag
+    - Etiqueta separada | Detached tag
+    - Longitud de etiqueta | Tag length
+  - 2 · Códigos de autenticación | Message authentication code {codigos-de-autenticacion}
+    - Secreto compartido | Shared secret
+    - Identidad del emisor | Sender identity
+    - Verificación de mensaje | Message verification
   - 3 · Firma digital | Digital signature {firma-digital-a67}
-  - 4 · Vinculación de contexto | Context binding
-  - 5 · Comparar propiedades de autenticidad | Authenticity guarantees
+    - Clave de firma | Signing key
+    - Clave de verificación | Verification key
+    - Representación firmada | Signed representation
+    - Formatos de firma | Signature formats
+      - CMS | Cryptographic Message Syntax
+      - JWS | JSON Web Signature
+      - COSE | CBOR Object Signing and Encryption
+      - Firma separada | Detached signature
+  - 4 · Vinculación de contexto | Context binding {vinculacion-de-contexto}
+    - Identidad de protocolo | Protocol identifier
+    - Rol del participante | Participant role
+    - Vinculación de canal | Channel binding
+  - 5 · Comparar propiedades de autenticidad | Authenticity guarantees {comparar-propiedades-de-autenticidad}
+    - Garantías de origen | Origin assurances
+    - Verificabilidad pública | Public verifiability
+    - No repudio | Non-repudiation
 - Protocolos criptográficos | Cryptographic protocols
-  - 1 · Participantes del protocolo | Protocol participants
-  - 2 · Acuerdo de claves | Key agreement
-  - 3 · Autenticación mutua | Mutual authentication
-  - 4 · Secreto hacia adelante | Forward secrecy
-  - 5 · Demostrar correspondencia de sesiones | Session correspondence
+  - 1 · Participantes del protocolo | Protocol participants {participantes-del-protocolo}
+    - Iniciador | Initiator
+    - Respondedor | Responder
+    - Autoridad de confianza | Trust authority
+  - 2 · Acuerdo de claves | Key agreement {acuerdo-de-claves}
+    - Sesión criptográfica | Cryptographic session
+    - Clave de sesión | Session key
+    - Confirmación de clave | Key confirmation
+    - Metadatos de sesión | Session metadata
+      - Identificador de sesión criptográfica | Cryptographic session identifier
+      - Identidad local | Local identity
+      - Identidad remota | Peer identity
+      - Propósito de clave | Key purpose
+  - 3 · Autenticación mutua | Mutual authentication {autenticacion-mutua}
+    - Autenticación del cliente | Client authentication
+    - Autenticación del servidor | Server authentication
+    - Frescura de sesión | Session freshness
+  - 4 · Secreto hacia adelante | Forward secrecy {secreto-hacia-adelante}
+    - Claves efímeras | Ephemeral keys
+    - Duración del secreto | Secret lifetime
+    - Eliminación de material de sesión | Session key erasure
+  - 5 · Demostrar correspondencia de sesiones | Session correspondence {demostrar-correspondencia-de-sesiones}
+    - Eventos de inicio | Begin events
+    - Eventos de aceptación | Accept events
+    - Correspondencia inyectiva | Injective agreement
 - Pruebas y composición | Security proofs
-  - 1 · Supuestos de confianza | Trust assumptions
-  - 2 · Modelo ideal | Ideal functionality
-  - 3 · Invariantes de protocolo | Protocol invariants
-  - 4 · Composición universal | Universal composability
-  - 5 · Revisar hipótesis de una prueba | Proof assumptions
+  - 1 · Supuestos de confianza | Trust assumptions {supuestos-de-confianza}
+    - Componentes confiables | Trusted components
+    - Canal ideal | Ideal channel
+    - Base de confianza | Trust base
+  - 2 · Modelo ideal | Ideal functionality {modelo-ideal}
+    - Interfaces ideales | Ideal interfaces
+    - Funcionalidad de canal seguro | Secure channel functionality
+    - Modelo de comunicación | Communication model
+  - 3 · Invariantes de protocolo | Protocol invariants {invariantes-de-protocolo}
+    - Estados alcanzables del protocolo | Reachable protocol states
+    - Invariante de autenticidad | Authenticity invariant
+    - Invariante de secreto | Secrecy invariant
+    - Correspondencias de trazas | Trace correspondence
+      - Traza de eventos | Event trace
+      - Prefijo de traza | Trace prefix
+      - Evento testigo | Witness event
+      - Evento de compromiso | Commit event
+  - 4 · Composición universal | Universal composability {composicion-universal}
+    - Composición secuencial | Sequential composition
+    - Composición concurrente | Concurrent composition
+    - Teorema de composición | Composition theorem
+  - 5 · Revisar hipótesis de una prueba | Proof assumptions {revisar-hipotesis-de-una-prueba}
+    - Hipótesis ambientales | Environmental assumptions
+    - Independencia de sesiones | Session independence
+    - Obligaciones de prueba | Proof obligations
