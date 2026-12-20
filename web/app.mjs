@@ -34,31 +34,72 @@ const marca = (k) => (N[k] ? (N[k].estado === 'comprendido' ? ' <span class="mar
 /* ---------- Árbol lateral ---------- */
 const abiertos = new Set()
 let enCamino = new Set()
+const lateral = $('#lateral')
+const suave = !matchMedia('(prefers-reduced-motion: reduce)').matches
+const lineaDe = (k) => arbol.querySelector(`a[data-k="${CSS.escape(k)}"]`)?.closest('li')
 function fila(k) {
   const t = T[k]
   const abierto = abiertos.has(k)
   const hijos = abierto && t.h.length ? `<ul>${t.h.map(fila).join('')}</ul>` : ''
   const clase = [t.d === 1 ? 'rama-raiz' : '', enCamino.has(k) ? 'camino' : ''].filter(Boolean).join(' ')
-  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${abierto ? '▾' : '▸'}</button>${enlace(k)}${marca(k)}</div>${hijos}</li>`
+  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">▸</button>${enlace(k)}${marca(k)}</div>${hijos}</li>`
 }
+
+/* Pinta el árbol sin mover la barra: solo se reconstruye si hay que abrir ramas nuevas,
+   y solo se desplaza si el tema actual queda fuera de la vista. */
 function pintarArbol(actual) {
   const ruta = camino(actual)
+  const nuevas = ruta.slice(0, -1).some((k) => !abiertos.has(k))
   for (const k of ruta.slice(0, -1)) abiertos.add(k)
   enCamino = new Set(ruta)
-  arbol.innerHTML = `<h3>Temario</h3><ul>${T[D.raiz].h.map(fila).join('')}</ul>`
+  const y = lateral.scrollTop
+  if (nuevas || !arbol.querySelector('ul')) {
+    arbol.innerHTML = `<h3>Temario</h3><ul>${T[D.raiz].h.map(fila).join('')}</ul>`
+  } else {
+    arbol.querySelectorAll('li.camino').forEach((li) => li.classList.remove('camino'))
+    arbol.querySelectorAll('a.actual').forEach((a) => a.classList.remove('actual'))
+    for (const k of ruta) lineaDe(k)?.classList.add('camino')
+  }
+  lateral.scrollTop = y
   const a = arbol.querySelector(`a[data-k="${CSS.escape(actual)}"]`)
-  a?.classList.add('actual')
-  a?.scrollIntoView({ block: 'nearest' })
+  if (!a) return
+  a.classList.add('actual')
+  const r = a.getBoundingClientRect(), v = lateral.getBoundingClientRect()
+  if (lateral.scrollHeight > lateral.clientHeight && (r.top < v.top + 8 || r.bottom > v.bottom - 8)) {
+    a.scrollIntoView({ block: 'center', behavior: suave ? 'smooth' : 'auto' })
+  }
+}
+
+/* Abrir y cerrar una rama sin repintar el resto: la altura se anima y nada salta. */
+const duracion = (h) => Math.min(380, 200 + h / 4)
+function abrir(li, k) {
+  li.querySelector(':scope > ul')?.remove()
+  li.insertAdjacentHTML('beforeend', `<ul>${T[k].h.map(fila).join('')}</ul>`)
+  const ul = li.lastElementChild
+  if (!suave) return
+  const h = ul.scrollHeight
+  ul.style.overflow = 'hidden'
+  ul.animate([{ height: '0px', opacity: 0 }, { height: `${h}px`, opacity: 1 }],
+    { duration: duracion(h), easing: 'cubic-bezier(.25,.8,.25,1)' }).onfinish = () => { ul.style.overflow = '' }
+}
+function cerrar(li, k) {
+  const ul = li.querySelector(':scope > ul')
+  if (!ul) return
+  if (!suave) return ul.remove()
+  const h = ul.offsetHeight
+  ul.style.overflow = 'hidden'
+  ul.animate([{ height: `${h}px`, opacity: 1 }, { height: '0px', opacity: 0 }],
+    { duration: duracion(h) * 0.8, easing: 'cubic-bezier(.4,0,.6,1)' }).onfinish = () => { if (!abiertos.has(k)) ul.remove() }
 }
 arbol.addEventListener('click', (ev) => {
   const b = ev.target.closest('button[data-k]')
   if (!b) return
-  const k = b.dataset.k
-  abiertos.has(k) ? abiertos.delete(k) : abiertos.add(k)
-  const y = arbol.scrollTop
-  pintarArbol(actualId())
-  arbol.scrollTop = y
-  arbol.querySelector(`button[data-k="${CSS.escape(k)}"]`)?.focus()
+  const k = b.dataset.k, li = b.closest('li')
+  const abrirla = !abiertos.has(k)
+  abrirla ? abiertos.add(k) : abiertos.delete(k)
+  b.setAttribute('aria-expanded', abrirla)
+  b.setAttribute('aria-label', `${abrirla ? 'Cerrar' : 'Abrir'} ${T[k].t}`)
+  abrirla ? abrir(li, k) : cerrar(li, k)
 })
 
 /* ---------- Página de un tema ---------- */

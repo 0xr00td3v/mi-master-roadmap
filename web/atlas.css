@@ -51,6 +51,10 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 #arbol .fila { display: flex; gap: 3px; align-items: baseline; }
 #arbol button { flex: none; width: 14px; border: 0; background: none; color: var(--tenue); cursor: pointer; padding: 0; font: 12px var(--serif); }
 #arbol button:disabled { visibility: hidden; }
+#arbol button { transition: transform .2s cubic-bezier(.25,.8,.25,1); }
+#arbol button[aria-expanded="true"] { transform: rotate(90deg); }
+#lateral { overflow-anchor: none; }
+@media (prefers-reduced-motion: reduce) { #arbol button { transition: none; } }
 #arbol a { text-decoration: none; color: var(--texto); }
 #arbol a:hover { color: var(--enlace-hover); }
 #arbol a.actual { font-weight: bold; color: #000; }
