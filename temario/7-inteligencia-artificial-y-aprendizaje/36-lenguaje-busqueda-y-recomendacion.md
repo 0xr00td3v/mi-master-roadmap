@@ -5,42 +5,105 @@ nota: Para modelos neuronales de lenguaje, añade 35.
 prueba: Construye un buscador de tus apuntes. Prepara consultas con respuestas relevantes y mide si una búsqueda semántica mejora a BM25.
 materiales: 159, 155, 161, 191, 129
 ---
-# Lenguaje, búsqueda y recomendación
+# Lenguaje, búsqueda y recomendación | Language, search and recommendation
 
-- Lingüística computacional
-  - 1 · Palabras y morfología
-  - 2 · Sintaxis y dependencias
-  - 3 · Semántica y ambigüedad
-  - 4 · Discurso y pragmática
-  - 5 · Contrastar errores entre lenguas
-- Texto
-  - 1 · Unicode y normalización
-  - 2 · Tokens y vocabulario
-  - 3 · N-gramas y suavizado
-  - 4 · Representaciones contextuales
-  - 5 · Medir sensibilidad a variantes dialectales
+- Lingüística computacional | Computational linguistics
+  - 1 · Palabras y morfología | Words and morphology
+  - 2 · Sintaxis y dependencias | Syntax and dependency parsing
+  - 3 · Semántica y ambigüedad | Semantics and ambiguity
+  - 4 · Discurso y pragmática | Discourse and pragmatics
+  - 5 · Contrastar errores entre lenguas | Cross-lingual error analysis
+  - Morfología | Morphology (linguistics)
+    - Lematización | Lemmatisation
+    - Derivación de raíces | Stemming
+  - Etiquetado gramatical | Part-of-speech tagging
+  - Análisis sintáctico de constituyentes | Constituency parsing
+  - Análisis de dependencias | Dependency grammar
+  - Universal Dependencies
+  - Semántica léxica | Lexical semantics
+    - WordNet
+    - Desambiguación del sentido | Word-sense disambiguation
+  - Etiquetado de roles semánticos | Semantic role labeling
+  - Resolución de correferencias | Coreference
+  - Hipótesis distribucional | Distributional semantics
+- Texto | Text processing
+  - 1 · Unicode y normalización | Unicode and normalization
+  - 2 · Tokens y vocabulario | Tokens and vocabulary
+  - 3 · N-gramas y suavizado | N-grams and smoothing
+  - 4 · Representaciones contextuales | Contextual representations
+  - 5 · Medir sensibilidad a variantes dialectales | Sensitivity to dialectal variation
   - Tokenización | Lexical analysis
-- Tareas lingüísticas
-  - 1 · Clasificación
-  - 2 · Entidades y etiquetado
-  - 3 · Traducción y resumen
-  - 4 · Extracción de relaciones
-  - 5 · Comparar familias de errores
-- Recuperación
-  - 1 · Documentos y consultas
-  - 2 · Índice invertido y TF-IDF
-  - 3 · BM25 y ranking
-  - 4 · Recuperación densa e híbrida
-  - 5 · Medir MRR y nDCG por consulta
-- Recomendación
-  - 1 · Popularidad
-  - 2 · Filtrado colaborativo
-  - 3 · Factorización matricial
-  - 4 · Ranking personalizado
-  - 5 · Evaluar diversidad y sesgo de exposición
-- Web semántica
-  - 1 · Entidades y enlaces
-  - 2 · Tripletas RDF
-  - 3 · Consultas SPARQL
-  - 4 · Alineación de ontologías
-  - 5 · Medir calidad de enlaces entre entidades
+  - Procesamiento del lenguaje natural | Natural language processing
+  - Segmentación de oraciones | Sentence boundary disambiguation
+  - Bolsa de palabras | Bag-of-words model
+  - Modelo de n-gramas | Word n-gram language model
+  - Suavizado de Kneser-Ney | Kneser–Ney smoothing
+  - Ley de Zipf | Zipf's law
+  - Embeddings contextuales | Contextual embedding
+  - ELMo
+- Tareas lingüísticas | NLP tasks
+  - 1 · Clasificación | Text classification
+  - 2 · Entidades y etiquetado | Named entities and sequence labeling
+  - 3 · Traducción y resumen | Machine translation and summarization
+  - 4 · Extracción de relaciones | Relation extraction
+  - 5 · Comparar familias de errores | Error taxonomies
+  - Análisis de sentimiento | Sentiment analysis
+  - Reconocimiento de entidades nombradas | Named-entity recognition
+  - Campo aleatorio condicional | Conditional random field
+  - Traducción automática | Machine translation
+    - Traducción automática neuronal | Neural machine translation
+    - BLEU
+  - Resumen automático | Automatic summarization
+    - ROUGE | ROUGE (metric)
+  - Respuesta a preguntas | Question answering
+  - Extracción de información | Information extraction
+  - Inferencia en lenguaje natural | Textual entailment
+  - Reconocimiento automático del habla | Speech recognition
+- Recuperación | Information retrieval
+  - 1 · Documentos y consultas | Documents and queries
+  - 2 · Índice invertido y TF-IDF | Inverted index and TF-IDF
+  - 3 · BM25 y ranking | BM25 and ranking
+  - 4 · Recuperación densa e híbrida | Dense and hybrid retrieval
+  - 5 · Medir MRR y nDCG por consulta | MRR and nDCG
+  - Recuperación de información | Information retrieval
+  - Índice invertido | Inverted index
+  - TF-IDF | Tf–idf
+  - Okapi BM25
+  - Modelo de espacio vectorial | Vector space model
+  - PageRank
+  - Aprendizaje de ranking | Learning to rank
+  - Recuperación densa | Dense retrieval
+  - ColBERT
+  - Métricas de recuperación | Evaluation measures (information retrieval)
+    - Precisión en k | Precision at k
+    - Rango recíproco medio | Mean reciprocal rank
+    - nDCG | Discounted cumulative gain
+  - Lucene | Apache Lucene
+- Recomendación | Recommender systems
+  - 1 · Popularidad | Popularity baseline
+  - 2 · Filtrado colaborativo | Collaborative filtering
+  - 3 · Factorización matricial | Matrix factorization
+  - 4 · Ranking personalizado | Personalized ranking
+  - 5 · Evaluar diversidad y sesgo de exposición | Diversity and exposure bias
+  - Sistema de recomendación | Recommender system
+  - Filtrado basado en contenido | Content-based filtering
+  - Factorización de matrices | Matrix factorization (recommender systems)
+  - Mínimos cuadrados alternos | Alternating least squares
+  - Problema del arranque en frío | Cold start (recommender systems)
+  - Retroalimentación implícita | Implicit feedback
+  - Modelos de dos torres | Two-tower model
+  - Burbuja de filtros | Filter bubble
+- Web semántica | Semantic web
+  - 1 · Entidades y enlaces | Entities and links
+  - 2 · Tripletas RDF | RDF triples
+  - 3 · Consultas SPARQL | SPARQL queries
+  - 4 · Alineación de ontologías | Ontology alignment
+  - 5 · Medir calidad de enlaces entre entidades | Entity linking quality
+  - RDF | Resource Description Framework
+  - SPARQL
+  - Datos enlazados | Linked data
+  - Wikidata
+  - DBpedia
+  - Grafo de conocimiento | Knowledge graph
+  - Embeddings de grafos de conocimiento | Knowledge graph embedding
+  - Enlazado de entidades | Entity linking

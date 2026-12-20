@@ -5,25 +5,34 @@ nota: Para comprender la traducción de direcciones en hardware, añade 19.
 prueba: Escribe una shell con tuberías, redirecciones y espera de hijos. Comprueba que no queden descriptores abiertos ni procesos zombis.
 materiales: 90, 91, 95, 96, 112
 ---
-# Sistemas operativos y Linux
+# Sistemas operativos y Linux | Operating systems and Linux
 
-- Fundamentos
-  - 1 · Usuario y núcleo
-  - 2 · Llamadas al sistema
-  - 3 · Trampas y cambio de contexto
-  - 4 · Micronúcleo y núcleo monolítico
-  - 5 · Medir costes de aislamiento
+- Fundamentos | Operating system fundamentals
+  - 1 · Usuario y núcleo | User mode and kernel mode
+  - 2 · Llamadas al sistema | System calls
+  - 3 · Trampas y cambio de contexto | Traps and context switch
+  - 4 · Micronúcleo y núcleo monolítico | Microkernel and monolithic kernel
+  - 5 · Medir costes de aislamiento | Cost of isolation
   - Núcleo | Kernel (operating system)
   - Modo usuario y modo núcleo | User space and kernel space
   - Llamada al sistema | System call
   - Arranque | Booting
   - Núcleo monolítico y micronúcleo | Microkernel
-- Procesos
-  - 1 · PID y estados
-  - 2 · Creación, ejecución y espera
-  - 3 · Señales y tuberías
-  - 4 · Sesiones y control de trabajos
-  - 5 · Reconstruir el ciclo de un proceso
+  - Sistema operativo | Operating system
+  - Anillos de protección | Protection ring
+  - Interrupción por software | Interrupt
+  - Vector de interrupciones | Interrupt vector table
+  - Llamadas al sistema de Linux | Linux kernel interfaces
+  - vDSO | VDSO
+  - Exokernel
+  - Unikernel
+  - POSIX
+- Procesos | Processes
+  - 1 · PID y estados | Process ID and process states
+  - 2 · Creación, ejecución y espera | Process creation, exec and wait
+  - 3 · Señales y tuberías | Signals and pipes
+  - 4 · Sesiones y control de trabajos | Sessions and job control
+  - 5 · Reconstruir el ciclo de un proceso | Process lifecycle reconstruction
   - Bloque de control de proceso | Process control block
   - Estados de un proceso | Process state
   - Cambio de contexto | Context switch
@@ -31,59 +40,133 @@ materiales: 90, 91, 95, 96, 112
   - fork y exec | Fork (system call)
   - Señales de Unix | Signal (IPC)
   - Comunicación entre procesos | Inter-process communication
-- Planificación
-  - 1 · Colas de listos
-  - 2 · Turnos y prioridades
-  - 3 · Colas multinivel
-  - 4 · Planificación multinúcleo
-  - 5 · Comparar equidad y latencia
+  - Proceso | Process (computing)
+  - Árbol de procesos | Process tree
+  - Proceso zombi | Zombie process
+  - Proceso huérfano | Orphan process
+  - Demonio | Daemon (computing)
+  - Tubería | Pipeline (Unix)
+  - Tubería con nombre | Named pipe
+  - Memoria compartida entre procesos | Shared memory
+  - Cola de mensajes | Message queue
+  - Socket de dominio Unix | Unix domain socket
+  - Variables de entorno | Environment variable
+- Planificación | CPU scheduling
+  - 1 · Colas de listos | Ready queue
+  - 2 · Turnos y prioridades | Round-robin and priority scheduling
+  - 3 · Colas multinivel | Multilevel feedback queue
+  - 4 · Planificación multinúcleo | Multicore scheduling
+  - 5 · Comparar equidad y latencia | Fairness versus latency
   - Planificación por turnos | Round-robin scheduling
   - Planificación por prioridades | Fixed-priority pre-emptive scheduling
   - Completely Fair Scheduler
   - Planificación en tiempo real | Real-time computing
-- Memoria virtual
-  - 1 · Espacio de direcciones
-  - 2 · Páginas y marcos
-  - 3 · Tablas multinivel y fallos
-  - 4 · Copia en escritura y reemplazo
-  - 5 · Medir presión de memoria
+  - Planificación de procesos | Scheduling (computing)
+  - FCFS | First come, first served
+  - SJF | Shortest job next
+  - Round-robin | Round-robin scheduling
+  - Cola multinivel con retroalimentación | Multilevel feedback queue
+  - EEVDF | Earliest eligible virtual deadline first scheduling
+  - Afinidad de procesador | Processor affinity
+  - Valor nice | Nice (Unix)
+  - Desalojo | Preemption (computing)
+- Memoria virtual | Virtual memory
+  - 1 · Espacio de direcciones | Address space
+  - 2 · Páginas y marcos | Pages and frames
+  - 3 · Tablas multinivel y fallos | Multilevel page tables and page faults
+  - 4 · Copia en escritura y reemplazo | Copy-on-write and page replacement
+  - 5 · Medir presión de memoria | Memory pressure
   - Paginación por demanda | Demand paging
   - Algoritmos de reemplazo de páginas | Page replacement algorithm
   - Fragmentación | Fragmentation (computing)
   - Asignador de memoria | Memory management
-- Archivos
-  - 1 · Rutas y permisos
-  - 2 · Inodos y enlaces
-  - 3 · Bloques y caché de página
-  - 4 · Diario y consistencia
-  - 5 · Verificar recuperación en imágenes de prueba
+  - Paginación | Memory paging
+  - Tabla de páginas | Page table
+  - Fallo de página | Page fault
+  - Copia en escritura | Copy-on-write
+  - Archivo mapeado en memoria | Memory-mapped file
+  - Espacio de intercambio | Paging
+  - Hiperpaginación | Thrashing (computer science)
+  - Páginas enormes | Huge pages
+  - Asignador de bloques | Slab allocation
+  - Sistema buddy | Buddy memory allocation
+  - OOM killer | Out of memory
+  - ASLR | Address space layout randomization
+- Archivos | File systems
+  - 1 · Rutas y permisos | Paths and permissions
+  - 2 · Inodos y enlaces | Inodes and links
+  - 3 · Bloques y caché de página | Blocks and page cache
+  - 4 · Diario y consistencia | Journaling and consistency
+  - 5 · Verificar recuperación en imágenes de prueba | Crash recovery testing
   - Inodo | Inode
   - Directorio | Directory (computing)
   - Journaling | Journaling file system
   - ext4
   - Sistema de archivos virtual | Virtual file system
-- Entrada y salida
-  - 1 · Dispositivo y controlador
-  - 2 · Bloqueo y sondeo
-  - 3 · Eventos y multiplexación
-  - 4 · E/S asíncrona y colas
-  - 5 · Medir latencias extremas
+  - Sistema de archivos | File system
+  - Descriptor de archivo | File descriptor
+  - Permisos de archivos | File-system permissions
+  - Enlace simbólico | Symbolic link
+  - Enlace duro | Hard link
+  - FAT | File Allocation Table
+  - Btrfs
+  - Sistema de archivos con registro | Journaling file system
+  - Caché de páginas | Page cache
+  - FUSE | Filesystem in Userspace
+  - fsync | Sync (Unix)
+- Entrada y salida | Operating system I/O
+  - 1 · Dispositivo y controlador | Device and driver
+  - 2 · Bloqueo y sondeo | Blocking I/O and polling
+  - 3 · Eventos y multiplexación | Events and multiplexing
+  - 4 · E/S asíncrona y colas | Asynchronous I/O and io_uring
+  - 5 · Medir latencias extremas | Tail latency
   - Controlador de dispositivo | Device driver
   - Planificación de disco | I/O scheduling
+  - Archivo de dispositivo | Device file
+  - E/S asíncrona | Asynchronous I/O
+  - select y poll | Select (Unix)
+  - epoll | Epoll
+  - io_uring | Io_uring
+  - Planificador de E/S | I/O scheduling
+  - Búfer de anillo | Circular buffer
 - Linux
-  - 1 · Jerarquía y shell
-  - 2 · procfs y sysfs
-  - 3 · Arranque y servicios
-  - 4 · Módulos y trazas del núcleo
-  - 5 · Reproducir una regresión de rendimiento
+  - 1 · Jerarquía y shell | Filesystem hierarchy and shell
+  - 2 · procfs y sysfs | procfs and sysfs
+  - 3 · Arranque y servicios | Boot process and services
+  - 4 · Módulos y trazas del núcleo | Kernel modules and tracing
+  - 5 · Reproducir una regresión de rendimiento | Performance regression reproduction
   - Proceso de desarrollo del kernel | Linux kernel
   - Módulos del kernel | Loadable kernel module
   - cgroups
   - Espacios de nombres | Linux namespaces
-- Virtualización
-  - 1 · Máquina huésped
-  - 2 · Hipervisor
-  - 3 · Traducción de direcciones anidada
-  - 4 · Paravirtualización
-  - 5 · Comparar sobrecostes de E/S
+  - Núcleo Linux | Linux kernel
+  - Jerarquía estándar de archivos | Filesystem Hierarchy Standard
+  - Shell de Unix | Unix shell
+    - Bash | Bash (Unix shell)
+  - procfs | Procfs
+  - sysfs | Sysfs
+  - Proceso de arranque de Linux | Linux startup process
+    - UEFI
+    - GRUB | GNU GRUB
+    - initramfs | Initial ramdisk
+  - Módulo del núcleo | Loadable kernel module
+  - strace | Strace
+  - perf | Perf (Linux)
+  - eBPF | EBPF
+  - ftrace | Ftrace
+  - Distribución Linux | Linux distribution
+    - Arch Linux
+- Virtualización | Virtualization
+  - 1 · Máquina huésped | Guest virtual machine
+  - 2 · Hipervisor | Hypervisor
+  - 3 · Traducción de direcciones anidada | Nested paging
+  - 4 · Paravirtualización | Paravirtualization
+  - 5 · Comparar sobrecostes de E/S | I/O virtualization overhead
   - Contenedores | Containerization (computing)
+  - KVM | Kernel-based Virtual Machine
+  - QEMU
+  - Virtualización asistida por hardware | Hardware-assisted virtualization
+  - Tablas de páginas extendidas | Second Level Address Translation
+  - Virtio
+  - Máquina virtual ligera | Firecracker (software)
+  - Emulador | Emulator

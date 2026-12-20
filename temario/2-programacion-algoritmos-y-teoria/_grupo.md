@@ -1,1 +1,1 @@
-# Programación, algoritmos y teoría
+# Programación, algoritmos y teoría | Programming, algorithms and theory

@@ -1,1 +1,1 @@
-# Física, electrónica y arquitectura
+# Física, electrónica y arquitectura | Physics, electronics and architecture

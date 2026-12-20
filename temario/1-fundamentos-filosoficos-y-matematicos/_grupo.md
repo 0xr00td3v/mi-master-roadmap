@@ -1,1 +1,1 @@
-# Fundamentos filosóficos y matemáticos
+# Fundamentos filosóficos y matemáticos | Philosophical and mathematical foundations

@@ -4,57 +4,175 @@ base: 35, 36
 prueba: Traza un ejemplo de cuatro tokens. Anota las formas de Q, K, V, la máscara, la salida y los logits. Comprueba que un token futuro no cambie una salida anterior.
 materiales: 156, 215, 166, 161, 160
 ---
-# Transformers y funcionamiento interno de los LLM
+# Transformers y funcionamiento interno de los LLM | Transformers and the internals of large language models
 
-- Tokenización
-  - 1 · Texto y bytes
-  - 2 · Vocabulario y tokens especiales
-  - 3 · BPE y unigramas
-  - 4 · Normalización y segmentación multilingüe
-  - 5 · Comparar tokens por palabra en español e inglés
-- Representación
-  - 1 · Índices de tokens
-  - 2 · Matriz de embeddings
-  - 3 · Posiciones sinusoidales
-  - 4 · RoPE y posiciones relativas
-  - 5 · Probar extrapolación de contexto
-- Atención
-  - 1 · Similitud entre vectores
-  - 2 · Consultas, claves y valores
-  - 3 · Producto escalado y softmax
-  - 4 · Múltiples cabezas, GQA y MQA
-  - 5 · Medir especialización de cabezas
-- Causalidad
-  - 1 · Predicción del siguiente token
-  - 2 · Desplazamiento de objetivos
-  - 3 · Máscara triangular
-  - 4 · Atención local y dispersa
-  - 5 · Medir uso efectivo de contexto distante
-- Bloque Transformer
-  - 1 · Entrada y salida
-  - 2 · Conexiones residuales
-  - 3 · LayerNorm y RMSNorm
-  - 4 · MLP, SwiGLU y expertos dispersos
-  - 5 · Aislar el aporte de una subcapa
+- Tokenización | Tokenization
+  - 1 · Texto y bytes | Text and bytes
+  - 2 · Vocabulario y tokens especiales | Vocabulary and special tokens
+  - 3 · BPE y unigramas | Byte-pair encoding and unigram language model
+  - 4 · Normalización y segmentación multilingüe | Multilingual normalization and segmentation
+  - 5 · Comparar tokens por palabra en español e inglés | Tokens per word in Spanish and English
+  - Unicode
+    - Punto de código | Code point
+    - UTF-8
+    - Normalización Unicode | Unicode equivalence
+    - Grafema | Grapheme
+  - Tokenización por bytes | Byte-level tokenization
+  - Codificación por pares de bytes | Byte pair encoding
+    - Fusiones | BPE merges
+    - BPE a nivel de byte | Byte-level BPE
+  - WordPiece
+  - Modelo de lenguaje unigrama | Unigram language model tokenization
+  - SentencePiece
+  - Tokens especiales | Special tokens
+    - Inicio y fin de secuencia | Beginning and end of sequence tokens
+    - Relleno | Padding token
+    - Plantilla de chat | Chat template
+  - Tamaño del vocabulario | Vocabulary size
+  - Fertilidad del tokenizador | Tokenizer fertility
+  - Tokens fuera de vocabulario | Out-of-vocabulary words
+- Representación | Token representation
+  - 1 · Índices de tokens | Token indices
+  - 2 · Matriz de embeddings | Embedding matrix
+  - 3 · Posiciones sinusoidales | Sinusoidal positional encoding
+  - 4 · RoPE y posiciones relativas | Rotary position embedding and relative positions
+  - 5 · Probar extrapolación de contexto | Context length extrapolation
+  - Embedding de palabras | Word embedding
+    - Word2vec
+    - GloVe
+  - Tabla de embeddings | Embedding lookup table
+  - Pesos atados | Weight tying
+  - Codificación posicional | Positional encoding
+    - Posiciones absolutas aprendidas | Learned absolute positional embedding
+    - Codificación sinusoidal | Sinusoidal positional encoding
+    - RoPE | Rotary positional embedding
+    - ALiBi | Attention with linear biases
+    - Escalado de RoPE | RoPE scaling
+  - Espacio de embeddings | Embedding space
+    - Similitud del coseno | Cosine similarity
+    - Anisotropía | Embedding anisotropy
+- Atención | Attention mechanism
+  - 1 · Similitud entre vectores | Vector similarity
+  - 2 · Consultas, claves y valores | Queries, keys and values
+  - 3 · Producto escalado y softmax | Scaled dot-product attention and softmax
+  - 4 · Múltiples cabezas, GQA y MQA | Multi-head, grouped-query and multi-query attention
+  - 5 · Medir especialización de cabezas | Attention head specialization
+  - Mecanismo de atención | Attention mechanism
+    - Atención aditiva | Additive attention
+    - Atención por producto escalar | Dot-product attention
+  - Autoatención | Self-attention
+  - Softmax | Softmax function
+    - Estabilidad numérica del softmax | Log-sum-exp trick
+  - Matrices de proyección | Query key value projections
+  - Patrón de atención | Attention pattern
+  - Atención multicabeza | Multi-head attention
+  - Atención de consulta múltiple | Multi-query attention
+  - Atención de consultas agrupadas | Grouped-query attention
+  - Atención latente multicabeza | Multi-head latent attention
+  - Complejidad cuadrática de la atención | Quadratic complexity of attention
+  - Atención lineal | Linear attention
+  - FlashAttention
+  - Sumideros de atención | Attention sink
+- Causalidad | Causal language modeling
+  - 1 · Predicción del siguiente token | Next-token prediction
+  - 2 · Desplazamiento de objetivos | Target shifting
+  - 3 · Máscara triangular | Causal mask
+  - 4 · Atención local y dispersa | Local and sparse attention
+  - 5 · Medir uso efectivo de contexto distante | Effective use of long context
+  - Modelo de lenguaje | Language model
+  - Modelado causal del lenguaje | Causal language modeling
+  - Modelado de lenguaje enmascarado | Masked language modeling
+  - Forzado del profesor | Teacher forcing
+  - Máscara causal | Causal attention mask
+  - Ventana de contexto | Context window
+  - Atención de ventana deslizante | Sliding window attention
+  - Atención dispersa | Sparse attention
+  - Aguja en un pajar | Needle in a haystack test
+  - Perdido en el medio | Lost in the middle
+- Bloque Transformer | Transformer block
+  - 1 · Entrada y salida | Input and output
+  - 2 · Conexiones residuales | Residual stream
+  - 3 · LayerNorm y RMSNorm | LayerNorm and RMSNorm
+  - 4 · MLP, SwiGLU y expertos dispersos | MLP, SwiGLU and mixture of experts
+  - 5 · Aislar el aporte de una subcapa | Isolating a sublayer contribution
   - Transformer | Transformer (deep learning architecture)
     - Mecanismo de atención | Attention (machine learning)
     - Softmax | Softmax function
     - Incrustación de palabras | Word embedding
-- Variantes
-  - 1 · Codificador y decodificador
-  - 2 · Atención cruzada
-  - 3 · BERT y GPT
-  - 4 · Arquitecturas híbridas y de estado
-  - 5 · Comparar coste con secuencias largas
-- Salida
+    - Attention Is All You Need
+  - Flujo residual | Residual stream
+  - Prenormalización y posnormalización | Pre-LN and Post-LN transformer
+  - Normalización por capa | Layer normalization
+  - RMSNorm | Root mean square layer normalization
+  - Red prealimentada del bloque | Position-wise feed-forward network
+  - Funciones de activación del MLP | Activation functions in transformers
+    - GELU | Gaussian error linear unit
+    - SiLU | Sigmoid linear unit
+    - SwiGLU | Gated linear unit
+  - Mezcla de expertos | Mixture of experts
+    - Enrutador | Gating network
+    - Top-k de expertos | Top-k routing
+    - Pérdida de balance de carga | Load balancing loss
+    - Expertos compartidos | Shared experts
+  - Recuento de parámetros | Parameter count of transformers
+- Variantes | Transformer variants
+  - 1 · Codificador y decodificador | Encoder and decoder
+  - 2 · Atención cruzada | Cross-attention
+  - 3 · BERT y GPT | BERT and GPT
+  - 4 · Arquitecturas híbridas y de estado | Hybrid and state-space architectures
+  - 5 · Comparar coste con secuencias largas | Cost on long sequences
+  - Arquitectura codificador-decodificador | Encoder-decoder architecture
+  - Solo codificador | Encoder-only transformer
+  - Solo decodificador | Decoder-only transformer
+  - BERT | BERT (language model)
+  - GPT | Generative pre-trained transformer
+  - T5 | T5 (language model)
+  - Llama | Llama (language model)
+  - Modelos de espacio de estados | State space model
+    - Mamba | Mamba (deep learning architecture)
+    - S4 | Structured state space sequence model
+  - RWKV
+  - Arquitectura híbrida | Hybrid transformer architecture
+  - Transformer de visión | Vision transformer
+- Salida | Output layer
   - 1 · Logits
-  - 2 · Distribución de probabilidad
-  - 3 · Entropía cruzada y perplejidad
-  - 4 · Temperatura, top-k y top-p
-  - 5 · Medir calibración y diversidad
-- Inferencia
-  - 1 · Autoregresión
-  - 2 · Prefill y decodificación
-  - 3 · Caché KV
-  - 4 · Decodificación especulativa
-  - 5 · Comparar latencia por token y memoria
+  - 2 · Distribución de probabilidad | Probability distribution
+  - 3 · Entropía cruzada y perplejidad | Cross-entropy and perplexity
+  - 4 · Temperatura, top-k y top-p | Temperature, top-k and top-p sampling
+  - 5 · Medir calibración y diversidad | Calibration and diversity
+  - Capa de desembedding | Unembedding matrix
+  - Logit
+  - Entropía cruzada | Cross-entropy
+  - Perplejidad | Perplexity
+  - Bits por byte | Bits per byte
+  - Estrategias de decodificación | Decoding methods
+    - Decodificación voraz | Greedy decoding
+    - Búsqueda en haz | Beam search
+    - Muestreo con temperatura | Temperature sampling
+    - Muestreo top-k | Top-k sampling
+    - Muestreo de núcleo | Top-p sampling
+    - Min-p | Min-p sampling
+    - Penalización por repetición | Repetition penalty
+  - Generación restringida | Constrained decoding
+  - Calibración del modelo | Model calibration
+  - Lente de logits | Logit lens
+- Inferencia | LLM inference
+  - 1 · Autoregresión | Autoregressive generation
+  - 2 · Prefill y decodificación | Prefill and decode
+  - 3 · Caché KV | KV cache
+  - 4 · Decodificación especulativa | Speculative decoding
+    - Modelo borrador | Draft model
+    - Medusa | Medusa decoding
+  - 5 · Comparar latencia por token y memoria | Latency per token and memory
+  - Generación autorregresiva | Autoregressive generation
+  - Fase de prellenado | Prefill phase
+  - Fase de decodificación | Decode phase
+  - Caché de claves y valores | KV cache
+    - Tamaño de la caché KV | KV cache size
+    - Cuantización de la caché KV | KV cache quantization
+  - Atención paginada | PagedAttention
+  - Tiempo hasta el primer token | Time to first token
+  - Tokens por segundo | Tokens per second
+  - Intensidad aritmética de la decodificación | Memory-bound inference
+  - llama.cpp
+  - GGUF

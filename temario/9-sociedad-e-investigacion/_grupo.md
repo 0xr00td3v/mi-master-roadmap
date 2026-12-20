@@ -1,1 +1,1 @@
-# Sociedad e investigación
+# Sociedad e investigación | Society and research

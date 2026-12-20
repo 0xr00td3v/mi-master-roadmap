@@ -4,34 +4,52 @@ base: 10
 prueba: Implementa un servidor HTTP local con respuestas, errores y lectura parcial. Verifica el intercambio con un cliente independiente.
 materiales: 104, 105, 106, 108
 ---
-# Redes e Internet
+# Redes e Internet | Computer networks and the Internet
 
-- Capas
-  - 1 · Cliente y servidor
-  - 2 · Encapsulación
-  - 3 · Modelos TCP/IP y OSI
-  - 4 · Diseño extremo a extremo
-  - 5 · Seguir una petición entre capas
+- Capas | Network layers
+  - 1 · Cliente y servidor | Client and server
+  - 2 · Encapsulación | Encapsulation
+  - 3 · Modelos TCP/IP y OSI | TCP/IP and OSI models
+  - 4 · Diseño extremo a extremo | End-to-end principle
+  - 5 · Seguir una petición entre capas | Tracing a request across layers
   - Modelo OSI | OSI model
   - Modelo TCP/IP | Internet protocol suite
-- Física y enlace
-  - 1 · Medios y tramas
-  - 2 · Ethernet y MAC
-  - 3 · Conmutación, VLAN y Wi-Fi
-  - 4 · Acceso compartido y movilidad
-  - 5 · Simular contención del medio
+  - Red de computadoras | Computer network
+  - Internet
+  - Conmutación de paquetes | Packet switching
+  - Familia de protocolos de Internet | Internet protocol suite
+  - RFC | Request for Comments
+  - Principio extremo a extremo | End-to-end principle
+  - Wireshark
+- Física y enlace | Physical and link layers
+  - 1 · Medios y tramas | Media and frames
+  - 2 · Ethernet y MAC | Ethernet and MAC address
+  - 3 · Conmutación, VLAN y Wi-Fi | Switching, VLAN and Wi-Fi
+  - 4 · Acceso compartido y movilidad | Shared medium access and mobility
+  - 5 · Simular contención del medio | Medium contention simulation
   - Medios de transmisión | Transmission medium
   - Codificación de línea | Line code
   - Ethernet
   - Dirección MAC | MAC address
   - Wi-Fi
   - Conmutador de red | Network switch
-- Red
-  - 1 · Dirección IP
-  - 2 · Subredes y CIDR
-  - 3 · Enrutamiento, ICMP e IPv6
-  - 4 · OSPF y BGP
-  - 5 · Simular convergencia de rutas
+  - Par trenzado | Twisted pair
+  - Fibra óptica | Optical fiber
+  - Trama Ethernet | Ethernet frame
+  - CSMA/CD | Carrier-sense multiple access with collision detection
+  - CSMA/CA | Carrier-sense multiple access with collision avoidance
+  - ARP | Address Resolution Protocol
+  - VLAN
+  - Protocolo de árbol de expansión | Spanning Tree Protocol
+  - IEEE 802.11
+  - Redes celulares | Cellular network
+    - 5G
+- Red | Network layer
+  - 1 · Dirección IP | IP address
+  - 2 · Subredes y CIDR | Subnets and CIDR
+  - 3 · Enrutamiento, ICMP e IPv6 | Routing, ICMP and IPv6
+  - 4 · OSPF y BGP | OSPF and BGP
+  - 5 · Simular convergencia de rutas | Route convergence simulation
   - Protocolo IP | Internet Protocol
   - IPv4
   - IPv6
@@ -42,12 +60,23 @@ materiales: 104, 105, 106, 108
     - BGP | Border Gateway Protocol
   - NAT | Network address translation
   - ICMP | Internet Control Message Protocol
-- Transporte
-  - 1 · Puertos y sockets
-  - 2 · TCP y UDP
-  - 3 · Ventanas y retransmisión
-  - 4 · Congestión y QUIC
-  - 5 · Comparar flujos con pérdida simulada
+  - CIDR | Classless Inter-Domain Routing
+  - DHCP | Dynamic Host Configuration Protocol
+  - Tabla de enrutamiento | Routing table
+  - Encaminamiento por vector de distancias | Distance-vector routing protocol
+  - Encaminamiento por estado de enlace | Link-state routing protocol
+  - OSPF | Open Shortest Path First
+  - BGP | Border Gateway Protocol
+  - Sistema autónomo | Autonomous system (Internet)
+  - traceroute | Traceroute
+  - MTU | Maximum transmission unit
+  - Multidifusión | Multicast
+- Transporte | Transport layer
+  - 1 · Puertos y sockets | Ports and sockets
+  - 2 · TCP y UDP | TCP and UDP
+  - 3 · Ventanas y retransmisión | Sliding window and retransmission
+  - 4 · Congestión y QUIC | Congestion control and QUIC
+  - 5 · Comparar flujos con pérdida simulada | Flows under simulated packet loss
   - UDP | User Datagram Protocol
   - TCP | Transmission Control Protocol
     - Acuerdo en tres pasos | Handshake (computing)
@@ -55,32 +84,73 @@ materiales: 104, 105, 106, 108
     - Control de congestión | TCP congestion control
   - Puerto de red | Port (computer networking)
   - Socket de red | Network socket
-- Aplicación
-  - 1 · URL y DNS
-  - 2 · HTTP, SMTP e IMAP
-  - 3 · Caché y negociación
-  - 4 · HTTP/2, HTTP/3 y CDN
-  - 5 · Medir coste de resolución y conexión
+  - Protocolo de control de transmisión | Transmission Control Protocol
+    - Apretón de manos en tres pasos | Handshake (computing)
+    - Ventana deslizante | Sliding window protocol
+    - Control de congestión | TCP congestion control
+    - CUBIC | CUBIC TCP
+    - BBR | TCP congestion control
+  - QUIC
+  - API de sockets de Berkeley | Berkeley sockets
+  - Bloqueo de cabeza de línea | Head-of-line blocking
+  - Algoritmo de Nagle | Nagle's algorithm
+- Aplicación | Application layer
+  - 1 · URL y DNS | URL and DNS
+  - 2 · HTTP, SMTP e IMAP | HTTP, SMTP and IMAP
+  - 3 · Caché y negociación | HTTP caching and content negotiation
+  - 4 · HTTP/2, HTTP/3 y CDN | HTTP/2, HTTP/3 and CDN
+  - 5 · Medir coste de resolución y conexión | Cost of name resolution and connection setup
   - DNS | Domain Name System
   - HTTP
+    - Métodos HTTP | HTTP method
+    - Códigos de estado HTTP | List of HTTP status codes
+    - HTTP/2
+    - HTTP/3
   - TLS | Transport Layer Security
   - Correo electrónico | Email
   - Arquitectura cliente-servidor | Client–server model
   - Red entre pares | Peer-to-peer
-- Rendimiento
-  - 1 · Ancho de banda y latencia
-  - 2 · RTT y caudal
-  - 3 · Producto ancho de banda por retardo
-  - 4 · Colas y variación del retardo
-  - 5 · Evaluar percentiles extremo a extremo
+  - Sistema de nombres de dominio | Domain Name System
+    - Resolutor recursivo | Domain Name System resolver
+    - DNSSEC | Domain Name System Security Extensions
+  - URL
+  - Caché HTTP | HTTP caching
+  - Proxy inverso | Reverse proxy
+  - SMTP | Simple Mail Transfer Protocol
+  - IMAP | Internet Message Access Protocol
+  - NTP | Network Time Protocol
+  - WebRTC
+- Rendimiento | Network performance
+  - 1 · Ancho de banda y latencia | Bandwidth and latency
+  - 2 · RTT y caudal | Round-trip time and throughput
+  - 3 · Producto ancho de banda por retardo | Bandwidth-delay product
+  - 4 · Colas y variación del retardo | Queueing and jitter
+  - 5 · Evaluar percentiles extremo a extremo | End-to-end latency percentiles
   - Latencia | Latency (engineering)
   - Ancho de banda | Bandwidth (computing)
   - Pérdida de paquetes | Packet loss
-- Redes modernas
-  - 1 · Planos de control y datos
-  - 2 · Redes superpuestas
-  - 3 · SDN y virtualización
-  - 4 · Redes programables
-  - 5 · Comparar topologías de centros de datos
+  - Latencia de red | Network delay
+  - Tiempo de ida y vuelta | Round-trip delay
+  - Bufferbloat
+  - Calidad de servicio | Quality of service
+  - iperf | Iperf
+  - Teoría de colas | Queueing theory
+  - Ley de Little | Little's law
+- Redes modernas | Modern networks
+  - 1 · Planos de control y datos | Control plane and data plane
+  - 2 · Redes superpuestas | Overlay networks
+  - 3 · SDN y virtualización | Software-defined networking and network virtualization
+  - 4 · Redes programables | Programmable networks
+  - 5 · Comparar topologías de centros de datos | Data center network topologies
   - Redes definidas por software | Software-defined networking
   - Red de distribución de contenidos | Content delivery network
+  - OpenFlow
+  - P4 | P4 (programming language)
+  - Virtualización de funciones de red | Network function virtualization
+  - VXLAN | Virtual Extensible LAN
+  - Red privada virtual | Virtual private network
+    - WireGuard
+  - Topología Clos | Clos network
+  - Red de centro de datos | Data center network architectures
+  - XDP | Express Data Path
+  - DPDK | Data Plane Development Kit

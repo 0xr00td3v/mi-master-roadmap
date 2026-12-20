@@ -5,41 +5,127 @@ nota: Para persistencia y experiencia de usuario, añade 23 y 31.
 prueba: Crea una interfaz adaptable para consultar métricas guardadas. Pruébala con teclado, pantalla estrecha y pérdida de conexión.
 materiales: 120, 119, 48, 147
 ---
-# Desarrollo web, móvil y de aplicaciones
+# Desarrollo web, móvil y de aplicaciones | Web, mobile and application development
 
-- Web
-  - 1 · HTML semántico
-  - 2 · CSS adaptable
-  - 3 · DOM y eventos
-  - 4 · Renderizado y rendimiento
-  - 5 · Medir interacción en equipos modestos
-- Frontend
-  - 1 · Estado de pantalla
-  - 2 · Componentes
-  - 3 · Flujos asíncronos
-  - 4 · Hidratación y gestión de estado
-  - 5 · Comparar estrategias de renderizado
-- Backend
-  - 1 · Petición y respuesta
-  - 2 · Rutas y validación
-  - 3 · Sesiones y permisos
-  - 4 · Trabajos en segundo plano
-  - 5 · Medir saturación del servicio
-- API
-  - 1 · Recursos y JSON
-  - 2 · Errores y paginación
-  - 3 · Versionado e idempotencia
-  - 4 · Evolución de esquemas
-  - 5 · Comprobar compatibilidad entre clientes
-- Móvil
-  - 1 · Pantallas y navegación
-  - 2 · Ciclo de vida
-  - 3 · Almacenamiento local
-  - 4 · Sincronización sin conexión
-  - 5 · Medir coste energético de sincronizar
-- Escritorio
-  - 1 · Ventana y controles
-  - 2 · Bucle de eventos
-  - 3 · Separación de vista y modelo
-  - 4 · Extensiones y aislamiento
-  - 5 · Comparar latencia de interfaces
+- Web | Web development
+  - 1 · HTML semántico | Semantic HTML
+  - 2 · CSS adaptable | Responsive CSS
+  - 3 · DOM y eventos | DOM and events
+  - 4 · Renderizado y rendimiento | Browser rendering and performance
+  - 5 · Medir interacción en equipos modestos | Interaction performance on low-end devices
+  - World Wide Web
+  - HTML
+    - Elementos semánticos | HTML element
+    - Formularios | HTML form
+  - CSS
+    - Modelo de caja | CSS box model
+    - Flexbox | CSS flex-box layout
+    - CSS Grid | CSS grid layout
+    - Diseño adaptable | Responsive web design
+  - JavaScript
+    - Bucle de eventos | Event loop
+    - Promesas | Futures and promises
+    - Async y await | Async/await
+  - DOM | Document Object Model
+  - TypeScript
+  - WebAssembly
+  - Ruta crítica de renderizado | Critical rendering path
+  - Core Web Vitals | Web Vitals
+  - Política del mismo origen | Same-origin policy
+  - CORS | Cross-origin resource sharing
+  - Almacenamiento web | Web storage
+  - Service workers | Service worker
+  - Aplicación web progresiva | Progressive web app
+- Frontend | Frontend development
+  - 1 · Estado de pantalla | Screen state
+  - 2 · Componentes | Components
+  - 3 · Flujos asíncronos | Asynchronous flows
+  - 4 · Hidratación y gestión de estado | Hydration and state management
+  - 5 · Comparar estrategias de renderizado | Rendering strategies
+  - Aplicación de una sola página | Single-page application
+  - Arquitectura basada en componentes | Component-based software engineering
+  - DOM virtual | Virtual DOM
+  - React | React (software)
+  - Vue.js
+  - Svelte
+  - Gestión de estado | State management
+  - Renderizado del lado del servidor | Server-side rendering
+  - Generación de sitios estáticos | Static site generator
+  - Hidratación | Hydration (web development)
+  - Empaquetadores | Module bundler
+    - esbuild
+    - Vite | Vite (software)
+- Backend | Backend development
+  - 1 · Petición y respuesta | Request and response
+  - 2 · Rutas y validación | Routing and validation
+  - 3 · Sesiones y permisos | Sessions and permissions
+  - 4 · Trabajos en segundo plano | Background jobs
+  - 5 · Medir saturación del servicio | Service saturation
+  - Servidor web | Web server
+  - Servidor de aplicaciones | Application server
+  - Modelo-vista-controlador | Model–view–controller
+  - Middleware
+  - Mapeo objeto-relacional | Object–relational mapping
+  - Cookies HTTP | HTTP cookie
+  - Gestión de sesiones | Session (computer science)
+  - Colas de trabajos | Job queue
+  - Node.js
+  - Django | Django (web framework)
+  - FastAPI
+  - Go en servidores | Go (programming language)
+  - Límite de tasa | Rate limiting
+  - Caché de aplicación | Cache (computing)
+    - Redis
+- API | Web API design
+  - 1 · Recursos y JSON | Resources and JSON
+  - 2 · Errores y paginación | Errors and pagination
+  - 3 · Versionado e idempotencia | Versioning and idempotency
+  - 4 · Evolución de esquemas | Schema evolution
+  - 5 · Comprobar compatibilidad entre clientes | Client compatibility
+  - API web | Web API
+  - REST
+  - JSON
+  - OpenAPI | OpenAPI Specification
+  - GraphQL
+  - gRPC
+  - Protocol Buffers
+  - Webhook
+  - WebSocket
+  - Idempotencia | Idempotence
+  - Versionado de API | API versioning
+  - OAuth
+  - JSON Web Token
+- Móvil | Mobile development
+  - 1 · Pantallas y navegación | Screens and navigation
+  - 2 · Ciclo de vida | Application lifecycle
+  - 3 · Almacenamiento local | Local storage
+  - 4 · Sincronización sin conexión | Offline synchronization
+  - 5 · Medir coste energético de sincronizar | Energy cost of synchronization
+  - Desarrollo de aplicaciones móviles | Mobile app development
+  - Android | Android (operating system)
+    - Kotlin | Kotlin (programming language)
+    - Jetpack Compose
+  - iOS | IOS
+    - Swift | Swift (programming language)
+    - SwiftUI
+  - Desarrollo multiplataforma | Cross-platform software
+    - Flutter | Flutter (software)
+    - React Native
+  - Notificaciones push | Push technology
+  - Aplicación offline-first | Offline-first
+  - SQLite
+- Escritorio | Desktop applications
+  - 1 · Ventana y controles | Windows and widgets
+  - 2 · Bucle de eventos | Event loop
+  - 3 · Separación de vista y modelo | Model-view separation
+  - 4 · Extensiones y aislamiento | Extensions and sandboxing
+  - 5 · Comparar latencia de interfaces | Interface latency
+  - Interfaz gráfica de usuario | Graphical user interface
+  - Toolkit de widgets | Widget toolkit
+    - GTK
+    - Qt | Qt (software)
+  - Electron | Electron (software framework)
+  - Tauri | Tauri (software framework)
+  - Modo inmediato | Immediate mode GUI
+  - Wayland | Wayland (protocol)
+  - Programación orientada a eventos | Event-driven programming

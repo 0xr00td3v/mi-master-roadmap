@@ -5,64 +5,116 @@ nota: Para generar código nativo, añade la sección ISA de 19.
 prueba: Crea un intérprete con variables, funciones y errores con posición. Ejecuta los mismos programas en un intérprete de árbol y una máquina de pila.
 materiales: 138, 140, 139, 118
 ---
-# Compiladores, intérpretes y entornos de ejecución
+# Compiladores, intérpretes y entornos de ejecución | Compilers, interpreters and runtime systems
 
-- Análisis léxico
-  - 1 · Caracteres y tokens
-  - 2 · Escáner por estados
-  - 3 · Reglas y prioridades
-  - 4 · Unicode y análisis incremental
-  - 5 · Medir recuperación de texto incompleto
+- Análisis léxico | Lexical analysis
+  - 1 · Caracteres y tokens | Characters and tokens
+  - 2 · Escáner por estados | State-machine scanner
+  - 3 · Reglas y prioridades | Lexer rules and priorities
+  - 4 · Unicode y análisis incremental | Unicode and incremental lexing
+  - 5 · Medir recuperación de texto incompleto | Error recovery on incomplete input
   - Token | Lexical analysis
   - Autómata del analizador léxico | Lexical analysis
-- Sintaxis
-  - 1 · Expresiones y árboles
-  - 2 · Descenso recursivo
-  - 3 · Precedencia y asociatividad
-  - 4 · LR y recuperación de errores
-  - 5 · Comparar análisis incremental y completo
+  - Generador de analizadores léxicos | Lexical analyzer generator
+    - Lex y Flex | Flex (lexical analyser generator)
+  - Construcción de Thompson | Thompson's construction
+  - Coincidencia más larga | Maximal munch
+- Sintaxis | Syntax analysis
+  - 1 · Expresiones y árboles | Expressions and syntax trees
+  - 2 · Descenso recursivo | Recursive descent parser
+  - 3 · Precedencia y asociatividad | Operator precedence and associativity
+  - 4 · LR y recuperación de errores | LR parsing and error recovery
+  - 5 · Comparar análisis incremental y completo | Incremental versus full parsing
   - Árbol de sintaxis abstracta | Abstract syntax tree
   - Analizador descendente recursivo | Recursive descent parser
   - Analizador LL | LL parser
   - Analizador LR | LR parser
-- Análisis semántico
-  - 1 · Tabla de símbolos
-  - 2 · Resolución de nombres
-  - 3 · Comprobación de tipos
-  - 4 · Análisis de flujo de datos
-  - 5 · Evaluar precisión de diagnósticos
-- Representación intermedia
-  - 1 · Árbol abstracto
-  - 2 · Código de tres direcciones
-  - 3 · Grafo de control
-  - 4 · SSA y dominadores
-  - 5 · Comparar representaciones en una optimización
+  - Análisis sintáctico | Parsing
+  - Árbol de análisis | Parse tree
+  - LALR | LALR parser
+  - Yacc y Bison | GNU Bison
+  - Análisis de precedencia de operadores | Operator-precedence parser
+  - Analizador de Pratt | Pratt parser
+  - Gramática de expresiones de análisis | Parsing expression grammar
+  - Combinadores de analizadores | Parser combinator
+  - Tree-sitter | Tree-sitter (parser generator)
+- Análisis semántico | Semantic analysis
+  - 1 · Tabla de símbolos | Symbol table
+  - 2 · Resolución de nombres | Name resolution
+  - 3 · Comprobación de tipos | Type checking
+  - 4 · Análisis de flujo de datos | Data-flow analysis
+  - 5 · Evaluar precisión de diagnósticos | Precision of compiler diagnostics
+  - Ámbito | Scope (computer science)
+  - Gramática de atributos | Attribute grammar
+  - Inferencia de tipos de Hindley-Milner | Hindley–Milner type system
+- Representación intermedia | Intermediate representation
+  - 1 · Árbol abstracto | Abstract syntax tree
+  - 2 · Código de tres direcciones | Three-address code
+  - 3 · Grafo de control | Control-flow graph
+  - 4 · SSA y dominadores | Static single assignment and dominators
+  - 5 · Comparar representaciones en una optimización | Intermediate representations for optimization
   - Forma SSA | Static single-assignment form
+    - Función phi | Static single-assignment form
   - LLVM
-- Optimización
-  - 1 · Plegado de constantes
-  - 2 · Código muerto
-  - 3 · Optimización de bucles
-  - 4 · Vectorización y aliasing
-  - 5 · Comprobar preservación semántica
+  - Grafo de flujo de control | Control-flow graph
+  - Bloque básico | Basic block
+  - Árbol de dominadores | Dominator (graph theory)
+  - LLVM IR | LLVM
+  - MLIR | MLIR (software)
+- Optimización | Compiler optimization
+  - 1 · Plegado de constantes | Constant folding
+  - 2 · Código muerto | Dead code elimination
+  - 3 · Optimización de bucles | Loop optimization
+  - 4 · Vectorización y aliasing | Vectorization and aliasing
+  - 5 · Comprobar preservación semántica | Semantics preservation
   - Propagación de constantes | Constant folding
   - Eliminación de código muerto | Dead-code elimination
   - Asignación de registros | Register allocation
-- Generación
-  - 1 · Máquina de pila
+  - Optimización de compiladores | Optimizing compiler
+  - Eliminación de subexpresiones comunes | Common subexpression elimination
+  - Expansión en línea | Inline expansion
+  - Desenrollado de bucles | Loop unrolling
+  - Movimiento de código invariante | Loop-invariant code motion
+  - Optimización por mirilla | Peephole optimization
+  - Análisis de vida de variables | Live-variable analysis
+  - Optimización en tiempo de enlace | Interprocedural optimization
+  - Optimización guiada por perfiles | Profile-guided optimization
+- Generación | Code generation
+  - 1 · Máquina de pila | Stack machine
   - 2 · Bytecode
-  - 3 · Selección de instrucciones
-  - 4 · Asignación de registros y ABI
-  - 5 · Medir calidad del código emitido
+  - 3 · Selección de instrucciones | Instruction selection
+  - 4 · Asignación de registros y ABI | Register allocation and ABI
+  - 5 · Medir calidad del código emitido | Quality of generated code
   - Compilación justo a tiempo | Just-in-time compilation
-- Ejecución
-  - 1 · Marcos de llamada
-  - 2 · Clausuras
-  - 3 · Recolección de basura
-  - 4 · JIT y desoptimización
-  - 5 · Comparar pausas y rendimiento
+  - Generación de código | Code generation (compiler)
+  - Asignación de registros | Register allocation
+    - Coloreado de grafos | Graph coloring
+    - Escaneo lineal | Linear scan register allocation
+  - Planificación de instrucciones | Instruction scheduling
+  - Ensamblador | Assembly language
+  - Enlazador | Linker (computing)
+  - Formato ELF | Executable and Linkable Format
+  - Compilación cruzada | Cross compiler
+  - GCC | GNU Compiler Collection
+  - Clang
+- Ejecución | Runtime systems
+  - 1 · Marcos de llamada | Call frames
+  - 2 · Clausuras | Closures
+  - 3 · Recolección de basura | Garbage collection
+    - Marcar y barrer | Tracing garbage collection
+    - Conteo de referencias | Reference counting
+    - Recolector generacional | Tracing garbage collection
+  - 4 · JIT y desoptimización | Just-in-time compilation and deoptimization
+  - 5 · Comparar pausas y rendimiento | Pause time versus throughput
   - Intérprete | Interpreter (computing)
   - Máquina virtual | Virtual machine
   - Registro de activación | Call stack
   - Formato ELF | Executable and Linkable Format
   - Carga dinámica | Dynamic linker
+  - Entorno de ejecución | Runtime system
+  - Máquina virtual de Java | Java virtual machine
+  - Compilación en tiempo de ejecución | Just-in-time compilation
+  - Intérprete de bytecode | Bytecode
+  - Caché en línea | Inline caching
+  - V8 | V8 (JavaScript engine)
+  - CPython

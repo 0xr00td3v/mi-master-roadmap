@@ -4,14 +4,14 @@ base: 03, 10
 prueba: Implementa el mismo evaluador con objetos y con funciones puras. Documenta mutabilidad, errores y facilidad de extensión.
 materiales: 116, 117, 141, 138
 ---
-# Paradigmas y semántica de lenguajes
+# Paradigmas y semántica de lenguajes | Programming paradigms and semantics
 
-- Paradigmas
-  - 1 · Procedimientos
-  - 2 · Objetos y composición
-  - 3 · Funciones de orden superior
-  - 4 · Programación lógica y declarativa
-  - 5 · Comparar expresividad con un caso común
+- Paradigmas | Programming paradigms
+  - 1 · Procedimientos | Procedures
+  - 2 · Objetos y composición | Objects and composition
+  - 3 · Funciones de orden superior | Higher-order functions
+  - 4 · Programación lógica y declarativa | Logic and declarative programming
+  - 5 · Comparar expresividad con un caso común | Expressiveness comparison
   - Programación imperativa | Imperative programming
   - Programación estructurada | Structured programming
   - Programación orientada a objetos | Object-oriented programming
@@ -31,33 +31,71 @@ materiales: 116, 117, 141, 138
   - Go | Go (programming language)
   - Haskell
   - JavaScript
-- Tipos
-  - 1 · Tipos básicos
-  - 2 · Suma y producto
-  - 3 · Polimorfismo e inferencia
-  - 4 · Tipos dependientes y lineales
-  - 5 · Probar preservación de tipos
+  - Paradigma de programación | Programming paradigm
+  - Programación declarativa | Declarative programming
+  - Programación reactiva | Reactive programming
+  - Programación orientada a datos | Data-oriented design
+  - Metaprogramación | Metaprogramming
+  - Macros | Macro (computer science)
+  - Lisp | Lisp (programming language)
+  - Scheme | Scheme (programming language)
+  - OCaml
+  - Erlang | Erlang (programming language)
+  - Zig | Zig (programming language)
+- Tipos | Type systems
+  - 1 · Tipos básicos | Basic types
+  - 2 · Suma y producto | Sum and product types
+  - 3 · Polimorfismo e inferencia | Polymorphism and type inference
+  - 4 · Tipos dependientes y lineales | Dependent and linear types
+  - 5 · Probar preservación de tipos | Type preservation proof
   - Sistema de tipos | Type system
     - Tipado estático | Type system
     - Inferencia de tipos | Type inference
     - Tipos genéricos | Generic programming
-- Semántica
-  - 1 · Expresión y valor
-  - 2 · Alcance y clausuras
-  - 3 · Semántica operacional
-  - 4 · Semántica denotacional
-  - 5 · Probar equivalencia observacional
+  - Tipado estático y dinámico | Type system
+  - Tipado fuerte y débil | Strong and weak typing
+  - Tipo de dato algebraico | Algebraic data type
+  - Coincidencia de patrones | Pattern matching
+  - Polimorfismo paramétrico | Parametric polymorphism
+  - Subtipado | Subtyping
+  - Clases de tipos | Type class
+  - Tipos dependientes | Dependent type
+  - Tipos lineales y afines | Substructural type system
+  - Tipado gradual | Gradual typing
+- Semántica | Programming language semantics
+  - 1 · Expresión y valor | Expression and value
+  - 2 · Alcance y clausuras | Scope and closures
+  - 3 · Semántica operacional | Operational semantics
+  - 4 · Semántica denotacional | Denotational semantics
+  - 5 · Probar equivalencia observacional | Observational equivalence
   - Sintaxis | Syntax (programming languages)
-- Efectos
-  - 1 · Estado mutable
-  - 2 · Excepciones y resultados
-  - 3 · Evaluación perezosa
-  - 4 · Continuaciones y efectos algebraicos
-  - 5 · Comparar manejadores de efectos
-- Gestión de recursos
-  - 1 · Referencias
-  - 2 · Copia y movimiento
-  - 3 · Préstamos y tiempos de vida
-  - 4 · Tipos de sesión
-  - 5 · Modelar propiedad de recursos compartidos
+  - Semántica axiomática | Axiomatic semantics
+  - Cálculo lambda | Lambda calculus
+  - Clausura | Closure (computer programming)
+  - Ámbito léxico | Scope (computer science)
+  - Evaluación estricta y perezosa | Evaluation strategy
+  - Transparencia referencial | Referential transparency
+- Efectos | Computational effects
+  - 1 · Estado mutable | Mutable state
+  - 2 · Excepciones y resultados | Exceptions and result types
+  - 3 · Evaluación perezosa | Lazy evaluation
+  - 4 · Continuaciones y efectos algebraicos | Continuations and algebraic effects
+  - 5 · Comparar manejadores de efectos | Effect handlers
+  - Efecto secundario | Side effect (computer science)
+  - Mónada | Monad (functional programming)
+  - Manejo de excepciones | Exception handling
+  - Tipo opción | Option type
+  - Estilo de paso de continuaciones | Continuation-passing style
+  - Efectos algebraicos | Effect system
+- Gestión de recursos | Resource management
+  - 1 · Referencias | References
+  - 2 · Copia y movimiento | Copy and move semantics
+  - 3 · Préstamos y tiempos de vida | Borrowing and lifetimes
+  - 4 · Tipos de sesión | Session types
+  - 5 · Modelar propiedad de recursos compartidos | Ownership of shared resources
   - Gestión automática de memoria | Garbage collection (computer science)
+  - RAII | Resource acquisition is initialization
+  - Puntero inteligente | Smart pointer
+  - Semántica de movimiento | C++11
+  - Sistema de préstamos de Rust | Rust (programming language)
+  - Inmutabilidad | Immutable object

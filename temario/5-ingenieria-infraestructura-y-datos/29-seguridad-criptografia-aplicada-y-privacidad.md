@@ -5,22 +5,31 @@ nota: Para el aislamiento de procesos, añade 20.
 prueba: Modela quién puede leer y cambiar métricas. Configura permisos mínimos y comprueba con datos sintéticos que los registros omitan identificadores.
 materiales: 7, 143, 145, 144, 146
 ---
-# Seguridad, criptografía aplicada y privacidad
+# Seguridad, criptografía aplicada y privacidad | Security, applied cryptography and privacy
 
-- Principios
-  - 1 · Confidencialidad, integridad y disponibilidad
-  - 2 · Activos y amenazas
-  - 3 · Límites de confianza
-  - 4 · Defensa en profundidad
-  - 5 · Evaluar riesgo residual
+- Principios | Security principles
+  - 1 · Confidencialidad, integridad y disponibilidad | Confidentiality, integrity and availability
+  - 2 · Activos y amenazas | Assets and threats
+  - 3 · Límites de confianza | Trust boundaries
+  - 4 · Defensa en profundidad | Defense in depth
+  - 5 · Evaluar riesgo residual | Residual risk
   - Modelo de amenazas | Threat model
   - Mínimo privilegio | Principle of least privilege
-- Criptografía aplicada
-  - 1 · Funciones hash y cifrado
-  - 2 · Claves simétricas y públicas
-  - 3 · Firmas y cifrado autenticado
-  - 4 · Protocolos estándar y bibliotecas
-  - 5 · Verificar interoperabilidad con vectores oficiales
+  - Seguridad informática | Computer security
+  - Tríada CIA | Information security
+  - Modelado de amenazas | Threat model
+    - STRIDE | STRIDE model
+  - Superficie de ataque | Attack surface
+  - Principio de mínimo privilegio | Principle of least privilege
+  - Seguridad por oscuridad | Security through obscurity
+  - Confianza cero | Zero trust security model
+  - Gestión de riesgos | IT risk management
+- Criptografía aplicada | Applied cryptography
+  - 1 · Funciones hash y cifrado | Hash functions and encryption
+  - 2 · Claves simétricas y públicas | Symmetric and public keys
+  - 3 · Firmas y cifrado autenticado | Digital signatures and authenticated encryption
+  - 4 · Protocolos estándar y bibliotecas | Standard protocols and libraries
+  - 5 · Verificar interoperabilidad con vectores oficiales | Interoperability with official test vectors
   - Cifrado simétrico | Symmetric-key algorithm
     - AES | Advanced Encryption Standard
     - Modos de operación | Block cipher mode of operation
@@ -32,43 +41,113 @@ materiales: 7, 143, 145, 144, 146
   - Firma digital | Digital signature
   - Infraestructura de clave pública | Public key infrastructure
   - Criptografía poscuántica | Post-quantum cryptography
-- Identidad
-  - 1 · Autenticación y autorización
-  - 2 · Sesiones y MFA
-  - 3 · Roles y atributos
-  - 4 · Federación y ciclo de credenciales
-  - 5 · Comprobar políticas de acceso
-- Seguridad de software
-  - 1 · Validación de entradas
-  - 2 · Errores y secretos
-  - 3 · Dependencias y procedencia
-  - 4 · Diseño seguro y revisión
-  - 5 · Evaluar cobertura de requisitos ASVS
+    - ML-KEM | Kyber
+  - Criptografía | Cryptography
+  - AES | Advanced Encryption Standard
+  - Modos de operación | Block cipher mode of operation
+    - GCM | Galois/Counter Mode
+  - ChaCha20-Poly1305
+  - RSA | RSA cryptosystem
+  - Criptografía de curva elíptica | Elliptic-curve cryptography
+    - Curve25519
+    - Ed25519 | EdDSA
+  - Intercambio de claves Diffie-Hellman | Diffie–Hellman key exchange
+  - SHA-2
+  - SHA-3
+  - HMAC
+  - Función de derivación de claves | Key derivation function
+    - Argon2
+  - Generador de números aleatorios criptográfico | Cryptographically secure pseudorandom number generator
+  - libsodium | Libsodium
+  - Ataque de canal lateral | Side-channel attack
+- Identidad | Identity and access management
+  - 1 · Autenticación y autorización | Authentication and authorization
+  - 2 · Sesiones y MFA | Sessions and multi-factor authentication
+  - 3 · Roles y atributos | Role-based and attribute-based access control
+  - 4 · Federación y ciclo de credenciales | Federation and credential lifecycle
+  - 5 · Comprobar políticas de acceso | Access policy verification
+  - Autenticación | Authentication
+  - Autorización | Authorization
+  - Autenticación multifactor | Multi-factor authentication
+  - Contraseña de un solo uso | One-time password
+  - WebAuthn
+  - Passkeys | Passkey (authentication)
+  - Control de acceso basado en roles | Role-based access control
+  - Control de acceso basado en atributos | Attribute-based access control
+  - OAuth 2.0 | OAuth
+  - OpenID Connect | OpenID
+  - SAML | Security Assertion Markup Language
+  - Kerberos | Kerberos (protocol)
+  - Inicio de sesión único | Single sign-on
+- Seguridad de software | Software security
+  - 1 · Validación de entradas | Input validation
+  - 2 · Errores y secretos | Error handling and secrets
+  - 3 · Dependencias y procedencia | Dependencies and supply-chain provenance
+  - 4 · Diseño seguro y revisión | Secure design and security review
+  - 5 · Evaluar cobertura de requisitos ASVS | OWASP ASVS coverage
   - Vulnerabilidad | Vulnerability (computer security)
   - Inyección SQL | SQL injection
   - Cross-site scripting
   - Corrupción de memoria | Memory corruption
   - Fuzzing
-- Sistemas y redes
-  - 1 · Permisos mínimos
-  - 2 · Segmentación y actualizaciones
-  - 3 · Certificados y TLS
-  - 4 · Aislamiento y supervisión
-  - 5 · Validar una configuración de referencia
+  - CVE | Common Vulnerabilities and Exposures
+  - CWE | Common Weakness Enumeration
+  - OWASP Top 10 | OWASP
+  - Falsificación de petición en sitios cruzados | Cross-site request forgery
+  - Desbordamiento de búfer | Buffer overflow
+  - Uso tras liberación | Dangling pointer
+  - Programación orientada al retorno | Return-oriented programming
+  - Seguridad de la cadena de suministro | Software supply chain security
+    - SBOM | Software bill of materials
+  - Análisis estático de seguridad | Static application security testing
+- Sistemas y redes | Systems and network security
+  - 1 · Permisos mínimos | Least privilege
+  - 2 · Segmentación y actualizaciones | Network segmentation and patching
+  - 3 · Certificados y TLS | Certificates and TLS
+  - 4 · Aislamiento y supervisión | Isolation and monitoring
+  - 5 · Validar una configuración de referencia | Security configuration baseline
   - Control de acceso | Access control
   - Autenticación | Authentication
   - Cortafuegos | Firewall (computing)
   - Detección de intrusos | Intrusion detection system
-- Privacidad
-  - 1 · Datos personales
-  - 2 · Minimización y retención
-  - 3 · Seudonimización
-  - 4 · Privacidad diferencial
-  - 5 · Medir utilidad frente a privacidad
+  - iptables y nftables | Nftables
+  - Sistema de detección de intrusos | Intrusion detection system
+  - TLS | Transport Layer Security
+  - Certificado X.509 | X.509
+  - Autoridad de certificación | Certificate authority
+  - Let's Encrypt
+  - SELinux | Security-Enhanced Linux
+  - AppArmor
+  - seccomp | Seccomp
+  - Endurecimiento de sistemas | Hardening (computing)
+  - Pruebas de penetración | Penetration test
+- Privacidad | Privacy
+  - 1 · Datos personales | Personal data
+  - 2 · Minimización y retención | Data minimization and retention
+  - 3 · Seudonimización | Pseudonymization
+  - 4 · Privacidad diferencial | Differential privacy
+  - 5 · Medir utilidad frente a privacidad | Privacy-utility trade-off
   - Anonimización | Data anonymization
-- Gobierno y respuesta
-  - 1 · Inventario
-  - 2 · Registro de eventos
-  - 3 · Clasificación de incidentes
-  - 4 · Continuidad y recuperación
-  - 5 · Evaluar un simulacro documentado
+  - Privacidad de la información | Information privacy
+  - Reglamento General de Protección de Datos | General Data Protection Regulation
+  - Ley de protección de datos en Colombia | Data protection in Colombia
+  - Privacidad desde el diseño | Privacy by design
+  - k-anonimato | K-anonymity
+  - Cifrado homomórfico | Homomorphic encryption
+  - Computación multipartita segura | Secure multi-party computation
+  - Prueba de conocimiento cero | Zero-knowledge proof
+  - Aprendizaje federado | Federated learning
+- Gobierno y respuesta | Security governance and incident response
+  - 1 · Inventario | Asset inventory
+  - 2 · Registro de eventos | Security event logging
+  - 3 · Clasificación de incidentes | Incident classification
+  - 4 · Continuidad y recuperación | Business continuity and disaster recovery
+  - 5 · Evaluar un simulacro documentado | Tabletop exercise
+  - Gestión de la seguridad de la información | Information security management
+  - ISO/IEC 27001
+  - Marco de ciberseguridad del NIST | NIST Cybersecurity Framework
+  - Respuesta a incidentes | Computer security incident management
+  - SIEM | Security information and event management
+  - Informática forense | Computer forensics
+  - MITRE ATT&CK | ATT&CK
+  - Plan de recuperación ante desastres | Disaster recovery

@@ -5,51 +5,100 @@ nota: Empieza con la lectura crítica. Para experimentos cuantitativos añade 07
 prueba: Replica una figura de un artículo abierto. Conserva datos, entorno y comandos. Informa tanto las discrepancias como los resultados favorables.
 materiales: 127, 190, 189, 196, 207, 24
 ---
-# Investigación y comunicación científica
+# Investigación y comunicación científica | Research and scientific communication
 
-- Búsqueda académica
-  - 1 · Pregunta y palabras clave
-  - 2 · Índices y citas
-  - 3 · Criterios de inclusión
-  - 4 · Revisión sistemática
-  - 5 · Replicar una búsqueda bibliográfica
+- Búsqueda académica | Academic search
+  - 1 · Pregunta y palabras clave | Research question and keywords
+  - 2 · Índices y citas | Indexes and citations
+  - 3 · Criterios de inclusión | Inclusion criteria
+  - 4 · Revisión sistemática | Systematic review
+  - 5 · Replicar una búsqueda bibliográfica | Replicating a literature search
   - Revisión de literatura | Literature review
   - arXiv | ArXiv
-- Lectura de artículos
-  - 1 · Pregunta y conclusión
-  - 2 · Método y supuestos
-  - 3 · Línea base y evidencia
-  - 4 · Amenazas a la validez
-  - 5 · Contrastar dos resultados incompatibles
-- Diseño experimental
-  - 1 · Variable y métrica
-  - 2 · Controles y repetición
-  - 3 · Potencia y tamaño muestral
-  - 4 · Ablaciones y análisis de sensibilidad
-  - 5 · Prerregistrar y ejecutar una réplica
+  - Literatura científica | Scientific literature
+  - Google Académico | Google Scholar
+  - Semantic Scholar
+  - dblp | DBLP
+  - Índice de citas | Citation index
+  - PRISMA | Preferred Reporting Items for Systematic Reviews and Meta-Analyses
+  - Metaanálisis | Meta-analysis
+  - Gestor de referencias | Reference management software
+    - Zotero
+- Lectura de artículos | Reading research papers
+  - 1 · Pregunta y conclusión | Question and conclusion
+  - 2 · Método y supuestos | Method and assumptions
+  - 3 · Línea base y evidencia | Baseline and evidence
+  - 4 · Amenazas a la validez | Threats to validity
+  - 5 · Contrastar dos resultados incompatibles | Conflicting results
+  - Artículo científico | Scientific paper
+  - Estructura IMRyD | IMRAD
+  - Método de las tres pasadas | How to read a paper
+  - Validez interna | Internal validity
+  - Validez externa | External validity
+  - Lectura crítica | Critical reading
+- Diseño experimental | Experimental design
+  - 1 · Variable y métrica | Variable and metric
+  - 2 · Controles y repetición | Controls and repetition
+  - 3 · Potencia y tamaño muestral | Statistical power and sample size
+  - 4 · Ablaciones y análisis de sensibilidad | Ablations and sensitivity analysis
+  - 5 · Prerregistrar y ejecutar una réplica | Preregistration and replication
   - Método experimental en computación | Experiment
-- Evaluación de sistemas
-  - 1 · Tiempo y memoria
-  - 2 · Calentamiento y repeticiones
-  - 3 · Percentiles y variabilidad
-  - 4 · Sesgos de entorno y carga
-  - 5 · Reproducir resultados en otra máquina
-- Trabajo teórico
-  - 1 · Definición y ejemplo
-  - 2 · Conjetura y contraejemplo
-  - 3 · Lema y demostración
-  - 4 · Generalización y límites
-  - 5 · Explorar una variante justificada
-- Ciencia abierta
-  - 1 · Cuaderno y referencias
-  - 2 · Versiones y semillas
-  - 3 · Artefacto ejecutable
-  - 4 · Evaluación independiente
-  - 5 · Documentar una réplica fallida
-- Comunicación
-  - 1 · Diagrama y explicación
-  - 2 · Informe técnico
-  - 3 · Artículo y presentación
-  - 4 · Revisión por pares
-  - 5 · Defender una contribución y sus límites
+  - Diseño de experimentos | Design of experiments
+  - Grupo de control | Scientific control
+  - Variable independiente y dependiente | Dependent and independent variables
+  - Prerregistro | Preregistration (science)
+  - Estudio de ablación | Ablation (artificial intelligence)
+  - Análisis de sensibilidad | Sensitivity analysis
+  - p-hacking | Data dredging
+- Evaluación de sistemas | Systems evaluation
+  - 1 · Tiempo y memoria | Time and memory measurement
+  - 2 · Calentamiento y repeticiones | Warmup and repetitions
+  - 3 · Percentiles y variabilidad | Percentiles and variability
+  - 4 · Sesgos de entorno y carga | Environment and load bias
+  - 5 · Reproducir resultados en otra máquina | Reproducing results on another machine
+  - Banco de pruebas de rendimiento | Benchmark (computing)
+  - Microbenchmark | Benchmark (computing)
+  - Perfilado | Profiling (computer programming)
+  - Gráfico de llama | Flame graph
+  - Percentil de latencia | Percentile
+  - Omisión coordinada | Coordinated omission
+  - Evaluación de artefactos | Artifact evaluation
+- Trabajo teórico | Theoretical work
+  - 1 · Definición y ejemplo | Definition and example
+  - 2 · Conjetura y contraejemplo | Conjecture and counterexample
+  - 3 · Lema y demostración | Lemma and proof
+  - 4 · Generalización y límites | Generalization and limits
+  - 5 · Explorar una variante justificada | Exploring a justified variant
+  - Demostración matemática | Mathematical proof
+  - Conjetura | Conjecture
+  - Lema | Lemma (mathematics)
+  - Contraejemplo | Counterexample
+  - Cómo resolverlo | How to Solve It
+  - Erdős y la colaboración | Erdős number
+- Ciencia abierta | Open science
+  - 1 · Cuaderno y referencias | Lab notebook and references
+  - 2 · Versiones y semillas | Versions and random seeds
+  - 3 · Artefacto ejecutable | Executable artifact
+  - 4 · Evaluación independiente | Independent evaluation
+  - 5 · Documentar una réplica fallida | Documenting a failed replication
+  - Acceso abierto | Open access
+  - Datos abiertos | Open data
+  - Software de investigación | Research software engineering
+  - Zenodo
+  - Software Heritage
+  - Reproducibilidad computacional | Reproducibility
+- Comunicación | Scientific communication
+  - 1 · Diagrama y explicación | Diagram and explanation
+  - 2 · Informe técnico | Technical report
+  - 3 · Artículo y presentación | Paper and presentation
+  - 4 · Revisión por pares | Peer review
+  - 5 · Defender una contribución y sus límites | Defending a contribution and its limits
   - Escritura científica | Scientific writing
+  - LaTeX
+  - Typst
+  - Revisión doble ciega | Scholarly peer review
+  - Conferencia académica | Academic conference
+  - Revista científica | Scientific journal
+  - Factor de impacto | Impact factor
+  - Póster científico | Poster session
+  - Tesis doctoral | Thesis

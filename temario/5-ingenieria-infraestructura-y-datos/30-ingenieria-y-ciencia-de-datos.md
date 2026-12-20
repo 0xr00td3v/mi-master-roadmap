@@ -4,50 +4,108 @@ base: 07, 23
 prueba: Construye una serie histórica de CPU y RAM con unidades explícitas. Detecta duplicados y valida una predicción con separación temporal.
 materiales: 89, 87, 74, 212, 21, 128
 ---
-# Ingeniería y ciencia de datos
+# Ingeniería y ciencia de datos | Data engineering and data science
 
-- Adquisición
-  - 1 · CSV y JSON
-  - 2 · Esquemas y tipos
-  - 3 · Ausencias y duplicados
-  - 4 · Linaje y contratos de datos
-  - 5 · Medir deriva de calidad
-- Ingeniería de datos
-  - 1 · Extracción y carga
-  - 2 · ETL y ELT
-  - 3 · Particiones y formatos columnares
-  - 4 · Procesamiento incremental
-  - 5 · Medir coste de reprocesar
-- Analítica
-  - 1 · Indicadores y dimensiones
-  - 2 · Modelos en estrella
-  - 3 · Almacenes y lagos de datos
-  - 4 · Cubos y vistas materializadas
-  - 5 · Comparar tiempos de consulta
+- Adquisición | Data acquisition
+  - 1 · CSV y JSON | CSV and JSON
+  - 2 · Esquemas y tipos | Schemas and types
+  - 3 · Ausencias y duplicados | Missing values and duplicates
+  - 4 · Linaje y contratos de datos | Data lineage and data contracts
+  - 5 · Medir deriva de calidad | Data quality drift
+  - Valores separados por comas | Comma-separated values
+  - Esquema JSON | JSON Schema
+  - Limpieza de datos | Data cleansing
+  - Datos faltantes | Missing data
+  - Datos ordenados | Tidy data
+  - Extracción web | Web scraping
+  - Calidad de datos | Data quality
+  - Linaje de datos | Data lineage
+- Ingeniería de datos | Data engineering
+  - 1 · Extracción y carga | Extraction and loading
+  - 2 · ETL y ELT | ETL and ELT
+  - 3 · Particiones y formatos columnares | Partitioning and columnar formats
+  - 4 · Procesamiento incremental | Incremental processing
+  - 5 · Medir coste de reprocesar | Reprocessing cost
+  - Extraer, transformar y cargar | Extract, transform, load
+  - Canalización de datos | Data pipeline
+  - Apache Airflow
+  - Formato columnar | Column-oriented DBMS
+    - Apache Parquet
+    - Apache Arrow
+  - Apache Spark
+  - dbt | Dbt (software)
+  - DuckDB
+  - pandas | Pandas (software)
+  - Polars | Polars (software)
+- Analítica | Analytics
+  - 1 · Indicadores y dimensiones | Metrics and dimensions
+  - 2 · Modelos en estrella | Star schema
+  - 3 · Almacenes y lagos de datos | Data warehouses and data lakes
+  - 4 · Cubos y vistas materializadas | OLAP cubes and materialized views
+  - 5 · Comparar tiempos de consulta | Query time comparison
   - Limpieza de datos | Data cleansing
   - Visualización de datos | Data and information visualization
   - Análisis exploratorio | Exploratory data analysis
-- Flujos
-  - 1 · Evento y marca temporal
-  - 2 · Ventanas
-  - 3 · Eventos tardíos
-  - 4 · Estado y puntos de control
-  - 5 · Validar exactitud con desorden temporal
-- Exploración
-  - 1 · Descripción de variables
-  - 2 · Cruces y anomalías
-  - 3 · Transformaciones
-  - 4 · Sesgos de selección
-  - 5 · Replicar un análisis con otra muestra
-- Series temporales
-  - 1 · Tendencia y estacionalidad
-  - 2 · Promedios móviles
-  - 3 · Autocorrelación y ARIMA
-  - 4 · Modelos de espacio de estados
-  - 5 · Evaluar pronósticos por ventanas
-- Gobierno de datos
-  - 1 · Diccionario
-  - 2 · Metadatos y licencias
-  - 3 · Catálogo y versiones
-  - 4 · Trazabilidad de transformaciones
-  - 5 · Auditar la reproducibilidad de un dato
+  - Inteligencia de negocios | Business intelligence
+  - Almacén de datos | Data warehouse
+  - Lago de datos | Data lake
+  - Lakehouse | Data lakehouse
+  - Esquema en estrella | Star schema
+  - Procesamiento analítico en línea | Online analytical processing
+  - Vista materializada | Materialized view
+  - Indicador clave de rendimiento | Performance indicator
+- Flujos | Stream processing
+  - 1 · Evento y marca temporal | Event and timestamp
+  - 2 · Ventanas | Windowing
+  - 3 · Eventos tardíos | Late events
+  - 4 · Estado y puntos de control | State and checkpoints
+  - 5 · Validar exactitud con desorden temporal | Correctness under out-of-order events
+  - Procesamiento de flujos | Stream processing
+  - Apache Kafka
+  - Apache Flink
+  - Marca de agua de eventos | Watermark (data processing)
+  - Semántica exactamente una vez | Exactly-once semantics
+  - Arquitectura lambda | Lambda architecture
+  - Arquitectura kappa | Kappa architecture
+  - Captura de datos de cambios | Change data capture
+- Exploración | Exploratory data analysis
+  - 1 · Descripción de variables | Variable description
+  - 2 · Cruces y anomalías | Cross-tabulation and anomalies
+  - 3 · Transformaciones | Data transformations
+  - 4 · Sesgos de selección | Selection bias
+  - 5 · Replicar un análisis con otra muestra | Replication on another sample
+  - Análisis exploratorio de datos | Exploratory data analysis
+  - Estadística descriptiva | Descriptive statistics
+  - Valor atípico | Outlier
+  - Diagrama de caja | Box plot
+  - Correlación espuria | Spurious relationship
+  - Paradoja de Simpson | Simpson's paradox
+  - Sesgo de selección | Selection bias
+  - Dragado de datos | Data dredging
+- Series temporales | Time series analysis
+  - 1 · Tendencia y estacionalidad | Trend and seasonality
+  - 2 · Promedios móviles | Moving averages
+  - 3 · Autocorrelación y ARIMA | Autocorrelation and ARIMA
+  - 4 · Modelos de espacio de estados | State-space models
+  - 5 · Evaluar pronósticos por ventanas | Rolling-origin forecast evaluation
+  - Serie temporal | Time series
+  - Descomposición de series temporales | Decomposition of time series
+  - Estacionariedad | Stationary process
+  - Autocorrelación | Autocorrelation
+  - ARIMA | Autoregressive integrated moving average
+  - Suavizado exponencial | Exponential smoothing
+  - Modelo de espacio de estados | State-space representation
+  - Prophet | Prophet (software)
+  - Validación por origen móvil | Time series cross-validation
+- Gobierno de datos | Data governance
+  - 1 · Diccionario | Data dictionary
+  - 2 · Metadatos y licencias | Metadata and licenses
+  - 3 · Catálogo y versiones | Data catalog and versioning
+  - 4 · Trazabilidad de transformaciones | Transformation traceability
+  - 5 · Auditar la reproducibilidad de un dato | Data reproducibility audit
+  - Diccionario de datos | Data dictionary
+  - Metadatos | Metadata
+  - Catálogo de datos | Data catalog
+  - Gestión de datos maestros | Master data management
+  - Control de versiones de datos | Data version control
+  - Malla de datos | Data mesh

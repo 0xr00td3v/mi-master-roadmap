@@ -3,43 +3,43 @@ area: 02
 prueba: Convierte unidades de memoria y calcula tasas y porcentajes a mano. Verifica el redondeo y el caso de denominador cero.
 materiales: 66, 62, 64, 59
 ---
-# Aritmética, álgebra y funciones
+# Aritmética, álgebra y funciones | Arithmetic, algebra and functions
 
-- Aritmética
-  - 1 · Enteros y signos
-  - 2 · Fracciones y decimales
-  - 3 · Razones y porcentajes
-  - 4 · Cotas de redondeo
-  - 5 · Medir sesgo acumulado al redondear
+- Aritmética | Arithmetic
+  - 1 · Enteros y signos | Integers and sign
+  - 2 · Fracciones y decimales | Fractions and decimals
+  - 3 · Razones y porcentajes | Ratios and percentages
+  - 4 · Cotas de redondeo | Rounding error bounds
+  - 5 · Medir sesgo acumulado al redondear | Accumulated rounding bias
   - Números naturales | Natural number
   - Números enteros | Integer
   - Números racionales | Rational number
   - Números reales | Real number
-- Magnitudes
-  - 1 · Unidades y escalas
-  - 2 · Potencias y raíces
-  - 3 · Logaritmos y cambios de base
-  - 4 · Crecimiento exponencial
-  - 5 · Ajustar y contrastar leyes de escala
+- Magnitudes | Magnitudes and scales
+  - 1 · Unidades y escalas | Units and scales
+  - 2 · Potencias y raíces | Powers and roots
+  - 3 · Logaritmos y cambios de base | Logarithms and change of base
+  - 4 · Crecimiento exponencial | Exponential growth
+  - 5 · Ajustar y contrastar leyes de escala | Scaling laws
   - Potenciación | Exponentiation
   - Logaritmo | Logarithm
-- Álgebra
-  - 1 · Variables y expresiones
-  - 2 · Ecuaciones lineales
-  - 3 · Polinomios y factorización
-  - 4 · Desigualdades y valores absolutos
-  - 5 · Comparar cotas algebraicas y numéricas
+- Álgebra | Elementary algebra
+  - 1 · Variables y expresiones | Variables and expressions
+  - 2 · Ecuaciones lineales | Linear equations
+  - 3 · Polinomios y factorización | Polynomials and factorization
+  - 4 · Desigualdades y valores absolutos | Inequalities and absolute value
+  - 5 · Comparar cotas algebraicas y numéricas | Algebraic and numerical bounds
   - Expresión algebraica | Algebraic expression
   - Ecuación | Equation
   - Inecuación | Inequality (mathematics)
   - Sistema de ecuaciones | System of equations
   - Polinomio | Polynomial
-- Funciones
-  - 1 · Dominio y rango
-  - 2 · Gráficas y composición
-  - 3 · Inversa y funciones por tramos
-  - 4 · Sucesiones y sumatorias
-  - 5 · Estimar una tasa de crecimiento
+- Funciones | Functions
+  - 1 · Dominio y rango | Domain and range
+  - 2 · Gráficas y composición | Function graphs and composition
+  - 3 · Inversa y funciones por tramos | Inverse and piecewise functions
+  - 4 · Sucesiones y sumatorias | Sequences and summations
+  - 5 · Estimar una tasa de crecimiento | Growth rate estimation
   - Función | Function (mathematics)
     - Dominio y codominio | Domain of a function
     - Función inyectiva | Injective function
@@ -48,11 +48,11 @@ materiales: 66, 62, 64, 59
     - Composición de funciones | Function composition
     - Función inversa | Inverse function
   - Función exponencial | Exponential function
-- Geometría
-  - 1 · Puntos y distancias
-  - 2 · Ángulos y trigonometría
-  - 3 · Coordenadas polares
-  - 4 · Números complejos y rotación
-  - 5 · Cuantificar error de transformaciones
+- Geometría | Geometry
+  - 1 · Puntos y distancias | Points and distances
+  - 2 · Ángulos y trigonometría | Angles and trigonometry
+  - 3 · Coordenadas polares | Polar coordinates
+  - 4 · Números complejos y rotación | Complex numbers and rotation
+  - 5 · Cuantificar error de transformaciones | Error of geometric transformations
   - Números complejos | Complex number
   - Trigonometría | Trigonometry

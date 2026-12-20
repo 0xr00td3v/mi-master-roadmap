@@ -5,53 +5,125 @@ nota: Para las pruebas sobre generalización, añade 04 y 12.
 prueba: Entrena una referencia simple y dos clasificadores sobre el mismo corte de datos. Informa resultados por clase y detecta posibles fugas.
 materiales: 157, 74, 76, 174
 ---
-# Aprendizaje automático
+# Aprendizaje automático | Machine learning
 
-- Fundamentos
-  - 1 · Ejemplos y etiquetas
-  - 2 · Entrenamiento y validación
-  - 3 · Sesgo, varianza y regularización
-  - 4 · Generalización y capacidad
-  - 5 · Estudiar curvas de aprendizaje
-- Supervisado
-  - 1 · Vecinos próximos
-  - 2 · Regresión lineal y logística
-  - 3 · Árboles y bosques
-  - 4 · Kernels y boosting
-  - 5 · Comparar familias con igual presupuesto
+- Fundamentos | Machine learning fundamentals
+  - 1 · Ejemplos y etiquetas | Examples and labels
+  - 2 · Entrenamiento y validación | Training and validation
+  - 3 · Sesgo, varianza y regularización | Bias, variance and regularization
+  - 4 · Generalización y capacidad | Generalization and model capacity
+  - 5 · Estudiar curvas de aprendizaje | Learning curves
+  - Aprendizaje automático | Machine learning
+  - Conjunto de entrenamiento, validación y prueba | Training, validation, and test data sets
+  - Sobreajuste | Overfitting
+  - Subajuste | Underfitting
+  - Compromiso sesgo-varianza | Bias–variance tradeoff
+  - Regularización | Regularization (mathematics)
+    - Regularización L2 | Ridge regression
+    - Regularización L1 | Lasso (statistics)
+    - Red elástica | Elastic net regularization
+    - Parada temprana | Early stopping
+  - Función de pérdida | Loss function
+  - Hiperparámetro | Hyperparameter (machine learning)
+  - Doble descenso | Double descent
+  - Teorema de no hay almuerzo gratis | No free lunch theorem
+- Supervisado | Supervised learning
+  - 1 · Vecinos próximos | k-nearest neighbors
+  - 2 · Regresión lineal y logística | Linear and logistic regression
+  - 3 · Árboles y bosques | Decision trees and random forests
+  - 4 · Kernels y boosting | Kernel methods and boosting
+  - 5 · Comparar familias con igual presupuesto | Model families under equal budget
   - Aprendizaje supervisado | Supervised learning
     - Regresión logística | Logistic regression
     - Árbol de decisión | Decision tree learning
     - Máquina de vectores de soporte | Support vector machine
     - k vecinos más cercanos | K-nearest neighbors algorithm
-- No supervisado
-  - 1 · Similitud
-  - 2 · K-medias
-  - 3 · PCA y mezclas gaussianas
-  - 4 · Métodos espectrales
-  - 5 · Evaluar estabilidad de grupos
+  - Clasificación | Statistical classification
+  - Regresión | Regression analysis
+  - k vecinos más próximos | K-nearest neighbors algorithm
+  - Clasificador bayesiano ingenuo | Naive Bayes classifier
+  - Regresión logística | Logistic regression
+  - Análisis discriminante lineal | Linear discriminant analysis
+  - Máquina de vectores de soporte | Support vector machine
+    - Truco del núcleo | Kernel method
+    - Margen máximo | Margin (machine learning)
+  - Árbol de decisión | Decision tree learning
+    - Ganancia de información | Information gain (decision tree)
+    - Impureza de Gini | Gini impurity
+  - Métodos de conjunto | Ensemble learning
+    - Bagging | Bootstrap aggregating
+    - Bosque aleatorio | Random forest
+    - Boosting | Boosting (machine learning)
+    - AdaBoost
+    - Gradient boosting
+    - XGBoost
+  - Procesos gaussianos | Gaussian process
+- No supervisado | Unsupervised learning
+  - 1 · Similitud | Similarity measures
+  - 2 · K-medias | k-means clustering
+  - 3 · PCA y mezclas gaussianas | PCA and Gaussian mixture models
+  - 4 · Métodos espectrales | Spectral methods
+  - 5 · Evaluar estabilidad de grupos | Cluster stability
   - Aprendizaje no supervisado | Unsupervised learning
     - Agrupamiento k-medias | K-means clustering
     - Análisis de componentes principales | Principal component analysis
-- Evaluación
-  - 1 · Aciertos y errores
-  - 2 · Precisión, exhaustividad y F1
-  - 3 · ROC, PR y calibración
-  - 4 · Validación cruzada anidada
-  - 5 · Cuantificar incertidumbre de una comparación
+  - Agrupamiento | Cluster analysis
+    - k-medias | K-means clustering
+    - Agrupamiento jerárquico | Hierarchical clustering
+    - DBSCAN
+  - Modelo de mezcla gaussiana | Mixture model
+  - Algoritmo EM | Expectation–maximization algorithm
+  - Reducción de dimensionalidad | Dimensionality reduction
+    - Análisis de componentes principales | Principal component analysis
+    - t-SNE | T-distributed stochastic neighbor embedding
+    - UMAP | Uniform manifold approximation and projection
+    - Análisis de componentes independientes | Independent component analysis
+  - Detección de anomalías | Anomaly detection
+  - Estimación de densidad por núcleos | Kernel density estimation
+  - Reglas de asociación | Association rule learning
+- Evaluación | Model evaluation
+  - 1 · Aciertos y errores | Correct and incorrect predictions
+  - 2 · Precisión, exhaustividad y F1 | Precision, recall and F1 score
+  - 3 · ROC, PR y calibración | ROC, PR curves and calibration
+  - 4 · Validación cruzada anidada | Nested cross-validation
+  - 5 · Cuantificar incertidumbre de una comparación | Uncertainty in model comparison
   - Generalización | Generalization error
     - Sobreajuste | Overfitting
     - Validación cruzada | Cross-validation (statistics)
     - Compromiso sesgo-varianza | Bias–variance tradeoff
-- Representación
-  - 1 · Variables categóricas
-  - 2 · Escalado e imputación
-  - 3 · Selección de características
-  - 4 · Aprendizaje de métricas
-  - 5 · Medir estabilidad ante cambio de dominio
-- Teoría del aprendizaje
-  - 1 · Pérdida y riesgo
-  - 2 · Riesgo empírico
-  - 3 · Aprendizaje PAC
-  - 4 · Dimensión VC y complejidad de Rademacher
-  - 5 · Contrastar cotas con error observado
+  - Matriz de confusión | Confusion matrix
+  - Exactitud | Accuracy and precision
+  - Precisión y exhaustividad | Precision and recall
+  - Puntuación F | F-score
+  - Curva ROC | Receiver operating characteristic
+  - Área bajo la curva | Area under the curve
+  - Validación cruzada | Cross-validation (statistics)
+  - Fuga de datos | Leakage (machine learning)
+  - Desbalance de clases | Imbalanced data
+  - Error cuadrático medio | Mean squared error
+  - Puntuación de Brier | Brier score
+- Representación | Feature representation
+  - 1 · Variables categóricas | Categorical variables
+  - 2 · Escalado e imputación | Scaling and imputation
+  - 3 · Selección de características | Feature selection
+  - 4 · Aprendizaje de métricas | Metric learning
+  - 5 · Medir estabilidad ante cambio de dominio | Robustness to domain shift
+  - Ingeniería de características | Feature engineering
+  - Codificación one-hot | One-hot
+  - Normalización de características | Feature scaling
+  - Imputación de datos | Imputation (statistics)
+  - Maldición de la dimensionalidad | Curse of dimensionality
+  - Cambio de dominio | Domain adaptation
+- Teoría del aprendizaje | Statistical learning theory
+  - 1 · Pérdida y riesgo | Loss and risk
+  - 2 · Riesgo empírico | Empirical risk minimization
+  - 3 · Aprendizaje PAC | PAC learning
+  - 4 · Dimensión VC y complejidad de Rademacher | VC dimension and Rademacher complexity
+  - 5 · Contrastar cotas con error observado | Generalization bounds versus observed error
+  - Teoría del aprendizaje estadístico | Statistical learning theory
+  - Minimización del riesgo empírico | Empirical risk minimization
+  - Dimensión VC | Vapnik–Chervonenkis dimension
+  - Complejidad de Rademacher | Rademacher complexity
+  - Teoría PAC-bayesiana | PAC-Bayesian theory
+  - Sesgo inductivo | Inductive bias
+  - Navaja de Occam | Occam's razor

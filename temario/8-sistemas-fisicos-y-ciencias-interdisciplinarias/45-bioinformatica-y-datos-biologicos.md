@@ -4,35 +4,88 @@ base: 07, 12
 prueba: Usa datos educativos ya publicados para comparar dos representaciones de una tabla de anotaciones. Documenta versiones, ausencias y límites de interpretación.
 materiales: 183, 184, 213
 ---
-# Bioinformática y datos biológicos
+# Bioinformática y datos biológicos | Bioinformatics and biological data
 
-- Datos biológicos
-  - 1 · Entidades y atributos
-  - 2 · Identificadores y formatos
-  - 3 · Anotación y metadatos
-  - 4 · Integración de catálogos
-  - 5 · Evaluar coherencia entre versiones
-- Informática biomédica
-  - 1 · Registro y variable
-  - 2 · Terminologías
-  - 3 · Interoperabilidad semántica
-  - 4 · Modelos de datos comunes
-  - 5 · Medir discrepancias de codificación
-- Análisis descriptivo
-  - 1 · Conteos y proporciones
-  - 2 · Distribuciones de medidas
-  - 3 · Visualización de matrices
-  - 4 · Efectos de lote
-  - 5 · Cuantificar sesgos en datos educativos
-- Redes y ontologías
-  - 1 · Relaciones anotadas
-  - 2 · Jerarquías
-  - 3 · Grafos de conocimiento
-  - 4 · Procedencia de afirmaciones
-  - 5 · Comparar cobertura de ontologías
-- Reproducibilidad
-  - 1 · Diccionario de variables
-  - 2 · Versiones de datos
-  - 3 · Cuadernos reproducibles
-  - 4 · Privacidad y gobernanza
-  - 5 · Auditar un análisis publicado
+- Datos biológicos | Biological data
+  - 1 · Entidades y atributos | Entities and attributes
+  - 2 · Identificadores y formatos | Identifiers and file formats
+  - 3 · Anotación y metadatos | Annotation and metadata
+  - 4 · Integración de catálogos | Biological database integration
+  - 5 · Evaluar coherencia entre versiones | Consistency across releases
+  - Bioinformática | Bioinformatics
+  - ADN | DNA
+  - Dogma central de la biología molecular | Central dogma of molecular biology
+  - Gen | Gene
+  - Genoma | Genome
+  - Proteína | Protein
+  - Secuenciación de ADN | DNA sequencing
+  - Formato FASTA | FASTA format
+  - Formato FASTQ | FASTQ format
+  - Formato SAM y BAM | SAM (file format)
+  - Formato VCF | Variant Call Format
+  - GenBank
+  - UniProt
+  - Protein Data Bank
+  - Ensembl | Ensembl genome database project
+- Informática biomédica | Biomedical informatics
+  - 1 · Registro y variable | Record and variable
+  - 2 · Terminologías | Controlled terminologies
+  - 3 · Interoperabilidad semántica | Semantic interoperability
+  - 4 · Modelos de datos comunes | Common data models
+  - 5 · Medir discrepancias de codificación | Coding discrepancies
+  - Informática médica | Health informatics
+  - Historia clínica electrónica | Electronic health record
+  - HL7 FHIR | Fast Healthcare Interoperability Resources
+  - SNOMED CT
+  - CIE | International Classification of Diseases
+  - LOINC
+  - OMOP | Observational Medical Outcomes Partnership
+  - DICOM
+- Análisis descriptivo | Descriptive analysis
+  - 1 · Conteos y proporciones | Counts and proportions
+  - 2 · Distribuciones de medidas | Distributions of measurements
+  - 3 · Visualización de matrices | Heatmaps and matrix visualization
+  - 4 · Efectos de lote | Batch effects
+  - 5 · Cuantificar sesgos en datos educativos | Sampling bias in datasets
+  - Alineamiento de secuencias | Sequence alignment
+    - Algoritmo de Needleman-Wunsch | Needleman–Wunsch algorithm
+    - Algoritmo de Smith-Waterman | Smith–Waterman algorithm
+    - BLAST | BLAST (biotechnology)
+    - Matriz de sustitución | Substitution matrix
+  - Alineamiento múltiple | Multiple sequence alignment
+  - Filogenética | Computational phylogenetics
+  - Ensamblaje de genomas | Sequence assembly
+    - Grafo de De Bruijn | De Bruijn graph
+  - Expresión génica | Gene expression
+  - RNA-seq | RNA-Seq
+  - Efecto de lote | Batch effect
+  - Mapa de calor | Heat map
+  - Predicción de estructura de proteínas | Protein structure prediction
+    - AlphaFold
+- Redes y ontologías | Biological networks and ontologies
+  - 1 · Relaciones anotadas | Annotated relations
+  - 2 · Jerarquías | Hierarchies
+  - 3 · Grafos de conocimiento | Knowledge graphs
+  - 4 · Procedencia de afirmaciones | Provenance of assertions
+  - 5 · Comparar cobertura de ontologías | Ontology coverage
+  - Biología de sistemas | Systems biology
+  - Red de interacción de proteínas | Protein–protein interaction
+  - Red de regulación génica | Gene regulatory network
+  - Ontología génica | Gene Ontology
+  - Ontología biomédica | Biomedical ontology
+  - Rutas metabólicas | Metabolic pathway
+  - KEGG
+- Reproducibilidad | Reproducible research
+  - 1 · Diccionario de variables | Variable dictionary
+  - 2 · Versiones de datos | Data versioning
+  - 3 · Cuadernos reproducibles | Reproducible notebooks
+  - 4 · Privacidad y gobernanza | Privacy and data governance
+  - 5 · Auditar un análisis publicado | Auditing a published analysis
+  - Investigación reproducible | Reproducibility
+  - Principios FAIR | FAIR data
+  - Cuaderno Jupyter | Project Jupyter
+  - Snakemake
+  - Nextflow
+  - Bioconductor
+  - Conda | Conda (package manager)
+  - Contenedores para ciencia | Containerization in science

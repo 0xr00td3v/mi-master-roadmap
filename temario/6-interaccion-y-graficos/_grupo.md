@@ -1,1 +1,1 @@
-# Interacción y gráficos
+# Interacción y gráficos | Interaction and graphics

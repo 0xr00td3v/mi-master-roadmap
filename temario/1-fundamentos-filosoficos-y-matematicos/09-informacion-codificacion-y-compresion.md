@@ -4,38 +4,72 @@ base: 04, 07
 prueba: Construye un códec sin pérdidas para texto. Verifica la reconstrucción exacta y cuenta también los bytes del diccionario.
 materiales: 75, 52, 59
 ---
-# Información, codificación y compresión
+# Información, codificación y compresión | Information, coding and compression
 
-- Información
-  - 1 · Bits y alternativas
-  - 2 · Sorpresa y entropía
-  - 3 · Entropía condicional
-  - 4 · Información mutua y divergencia KL
-  - 5 · Estimar sesgo en muestras pequeñas
+- Información | Information theory
+  - 1 · Bits y alternativas | Bits and alternatives
+  - 2 · Sorpresa y entropía | Self-information and entropy
+  - 3 · Entropía condicional | Conditional entropy
+  - 4 · Información mutua y divergencia KL | Mutual information and KL divergence
+  - 5 · Estimar sesgo en muestras pequeñas | Entropy estimation bias in small samples
   - Entropía | Entropy (information theory)
   - Información mutua | Mutual information
-- Codificación de fuente
-  - 1 · Códigos fijos
-  - 2 · Prefijos y Huffman
-  - 3 · Codificación aritmética
-  - 4 · Modelado de contexto
-  - 5 · Comparar redundancia frente a entropía
+  - Teoría de la información | Information theory
+  - Bit
+  - Entropía de Shannon | Entropy (information theory)
+  - Entropía conjunta | Joint entropy
+  - Entropía cruzada | Cross-entropy
+  - Divergencia de Kullback-Leibler | Kullback–Leibler divergence
+  - Desigualdad del procesamiento de datos | Data processing inequality
+  - Claude Shannon
+- Codificación de fuente | Source coding
+  - 1 · Códigos fijos | Fixed-length codes
+  - 2 · Prefijos y Huffman | Prefix codes and Huffman coding
+  - 3 · Codificación aritmética | Arithmetic coding
+  - 4 · Modelado de contexto | Context modeling
+  - 5 · Comparar redundancia frente a entropía | Redundancy versus entropy
   - Código de Huffman | Huffman coding
-- Compresión
-  - 1 · Longitud de rachas
-  - 2 · LZ y diccionarios
-  - 3 · Transformación y cuantización
-  - 4 · Tasa y distorsión
-  - 5 · Medir calidad perceptual
-- Canales
-  - 1 · Ruido y errores
-  - 2 · Paridad y distancia
-  - 3 · Códigos de Hamming
-  - 4 · Capacidad y códigos de canal
-  - 5 · Simular curvas de error
+  - Teorema de codificación de fuente | Shannon's source coding theorem
+  - Código prefijo | Prefix code
+  - Desigualdad de Kraft | Kraft–McMillan inequality
+  - Codificación Huffman | Huffman coding
+  - Sistemas numéricos asimétricos | Asymmetric numeral systems
+  - Codificación de Elias | Elias gamma coding
+- Compresión | Data compression
+  - 1 · Longitud de rachas | Run-length encoding
+  - 2 · LZ y diccionarios | LZ77 and dictionary coders
+  - 3 · Transformación y cuantización | Transform coding and quantization
+  - 4 · Tasa y distorsión | Rate-distortion theory
+  - 5 · Medir calidad perceptual | Perceptual quality metrics
+  - Compresión de datos | Data compression
+  - Compresión sin pérdida | Lossless compression
+  - Compresión con pérdida | Lossy compression
+  - LZ77 y LZ78 | LZ77 and LZ78
+  - DEFLATE | Deflate
+  - Zstandard | Zstd
+  - Transformada de Burrows-Wheeler | Burrows–Wheeler transform
+  - Transformada discreta del coseno | Discrete cosine transform
+  - JPEG
+  - Teoría de tasa-distorsión | Rate–distortion theory
+- Canales | Channel coding
+  - 1 · Ruido y errores | Noise and errors
+  - 2 · Paridad y distancia | Parity and Hamming distance
+  - 3 · Códigos de Hamming | Hamming codes
+  - 4 · Capacidad y códigos de canal | Channel capacity and channel codes
+  - 5 · Simular curvas de error | Bit error rate curves
   - Capacidad de canal | Channel capacity
   - Detección y corrección de errores | Error detection and correction
     - Bit de paridad | Parity bit
     - Código Hamming | Hamming code
     - Suma de verificación | Checksum
     - CRC | Cyclic redundancy check
+  - Canal de comunicación | Channel (communications)
+  - Teorema de codificación de canal | Noisy-channel coding theorem
+  - Distancia de Hamming | Hamming distance
+  - Bit de paridad | Parity bit
+  - Código de Hamming | Hamming code
+  - Comprobación de redundancia cíclica | Cyclic redundancy check
+  - Código Reed-Solomon | Reed–Solomon error correction
+  - Código convolucional | Convolutional code
+  - Código LDPC | Low-density parity-check code
+  - Turbo código | Turbo code

@@ -1,1 +1,1 @@
-# Sistemas, redes y almacenamiento
+# Sistemas, redes y almacenamiento | Systems, networks and storage

@@ -5,23 +5,28 @@ nota: Para densidades y esperanzas continuas, añade 05.
 prueba: Simula dos poblaciones, calcula intervalos de confianza y muestra un caso en que un factor de confusión invierte una asociación.
 materiales: 73, 77, 87, 74
 ---
-# Probabilidad, estadística y causalidad
+# Probabilidad, estadística y causalidad | Probability, statistics and causality
 
-- Probabilidad
-  - 1 · Espacio muestral
-  - 2 · Condicional e independencia
-  - 3 · Bayes y probabilidad total
-  - 4 · Esperanza condicional
-  - 5 · Comparar estimadores bayesianos
+- Probabilidad | Probability
+  - 1 · Espacio muestral | Sample space
+  - 2 · Condicional e independencia | Conditional probability and independence
+  - 3 · Bayes y probabilidad total | Bayes theorem and law of total probability
+  - 4 · Esperanza condicional | Conditional expectation
+  - 5 · Comparar estimadores bayesianos | Bayesian estimators
   - Probabilidad condicional | Conditional probability
   - Teorema de Bayes | Bayes' theorem
   - Independencia | Independence (probability theory)
-- Variables aleatorias
-  - 1 · Media y varianza
-  - 2 · Distribuciones discretas
-  - 3 · Densidades y distribuciones conjuntas
-  - 4 · Transformación de variables
-  - 5 · Ajustar colas de distribuciones
+  - Teoría de la probabilidad | Probability theory
+  - Axiomas de Kolmogórov | Probability axioms
+  - Ley de probabilidad total | Law of total probability
+  - Paradoja de Monty Hall | Monty Hall problem
+  - Probabilidad bayesiana | Bayesian probability
+- Variables aleatorias | Random variables
+  - 1 · Media y varianza | Mean and variance
+  - 2 · Distribuciones discretas | Discrete probability distributions
+  - 3 · Densidades y distribuciones conjuntas | Probability density and joint distributions
+  - 4 · Transformación de variables | Transformation of random variables
+  - 5 · Ajustar colas de distribuciones | Heavy-tailed distributions
   - Variable aleatoria | Random variable
   - Esperanza | Expected value
   - Varianza | Variance
@@ -32,39 +37,94 @@ materiales: 73, 77, 87, 74
     - Distribución exponencial | Exponential distribution
   - Ley de los grandes números | Law of large numbers
   - Teorema central del límite | Central limit theorem
-- Muestreo
-  - 1 · Población y muestra
-  - 2 · Sesgo y variabilidad
-  - 3 · Grandes números y límite central
-  - 4 · Bootstrap y remuestreo
-  - 5 · Medir cobertura empírica
+  - Función de distribución | Cumulative distribution function
+  - Distribución de Bernoulli | Bernoulli distribution
+  - Distribución binomial | Binomial distribution
+  - Distribución de Poisson | Poisson distribution
+  - Distribución geométrica | Geometric distribution
+  - Distribución uniforme | Continuous uniform distribution
+  - Distribución normal | Normal distribution
+  - Distribución exponencial | Exponential distribution
+  - Distribución multinomial | Multinomial distribution
+  - Covarianza | Covariance
+  - Desigualdad de Chebyshov | Chebyshev's inequality
+  - Desigualdades de concentración | Concentration inequality
+    - Desigualdad de Hoeffding | Hoeffding's inequality
+- Muestreo | Sampling
+  - 1 · Población y muestra | Population and sample
+  - 2 · Sesgo y variabilidad | Bias and variability
+  - 3 · Grandes números y límite central | Law of large numbers and central limit theorem
+  - 4 · Bootstrap y remuestreo | Bootstrap and resampling
+  - 5 · Medir cobertura empírica | Empirical coverage of intervals
   - Estadística descriptiva | Descriptive statistics
-- Inferencia
-  - 1 · Histogramas y cuantiles
-  - 2 · Intervalos de confianza
-  - 3 · Contrastes y potencia
-  - 4 · Comparaciones múltiples
-  - 5 · Evaluar falsos descubrimientos
+  - Muestreo estadístico | Sampling (statistics)
+  - Error estándar | Standard error
+  - Estimador | Estimator
+  - Sesgo de un estimador | Bias of an estimator
+  - Bootstrap | Bootstrapping (statistics)
+  - Muestreo estratificado | Stratified sampling
+- Inferencia | Statistical inference
+  - 1 · Histogramas y cuantiles | Histograms and quantiles
+  - 2 · Intervalos de confianza | Confidence intervals
+  - 3 · Contrastes y potencia | Hypothesis testing and statistical power
+  - 4 · Comparaciones múltiples | Multiple comparisons
+  - 5 · Evaluar falsos descubrimientos | False discovery rate
   - Estimación | Estimation theory
   - Intervalo de confianza | Confidence interval
   - Contraste de hipótesis | Statistical hypothesis testing
   - Inferencia bayesiana | Bayesian inference
-- Modelos
-  - 1 · Correlación
-  - 2 · Regresión lineal
-  - 3 · Máxima verosimilitud
-  - 4 · Modelos jerárquicos
-  - 5 · Contrastar supuestos con residuos
-- Procesos estocásticos
-  - 1 · Caminata aleatoria
-  - 2 · Cadenas de Markov
-  - 3 · Distribución estacionaria
-  - 4 · Procesos de Poisson y colas
-  - 5 · Estimar tiempos de mezcla
-- Causalidad
-  - 1 · Asociación y causa
-  - 2 · Aleatorización
-  - 3 · Grafos causales
-  - 4 · Intervenciones e identificación
-  - 5 · Evaluar sensibilidad a confusión oculta
+  - Inferencia estadística | Statistical inference
+  - Prueba de hipótesis | Statistical hypothesis testing
+  - Valor p | P-value
+  - Error de tipo I y II | Type I and type II errors
+  - Potencia estadística | Power (statistics)
+  - Prueba t de Student | Student's t-test
+  - Prueba chi-cuadrado | Chi-squared test
+  - Tamaño del efecto | Effect size
+  - Corrección de Bonferroni | Bonferroni correction
+  - Tasa de falsos descubrimientos | False discovery rate
+  - Crisis de replicación | Replication crisis
+- Modelos | Statistical models
+  - 1 · Correlación | Correlation
+  - 2 · Regresión lineal | Linear regression
+  - 3 · Máxima verosimilitud | Maximum likelihood estimation
+  - 4 · Modelos jerárquicos | Hierarchical models
+  - 5 · Contrastar supuestos con residuos | Regression diagnostics and residuals
+  - Coeficiente de correlación de Pearson | Pearson correlation coefficient
+  - Mínimos cuadrados ordinarios | Ordinary least squares
+  - Modelo lineal generalizado | Generalized linear model
+  - Estimación de máxima verosimilitud | Maximum likelihood estimation
+  - Estimación máxima a posteriori | Maximum a posteriori estimation
+  - Distribución a priori conjugada | Conjugate prior
+  - Modelo jerárquico | Multilevel model
+  - Criterio de información de Akaike | Akaike information criterion
+- Procesos estocásticos | Stochastic processes
+  - 1 · Caminata aleatoria | Random walk
+  - 2 · Cadenas de Markov | Markov chains
+  - 3 · Distribución estacionaria | Stationary distribution
+  - 4 · Procesos de Poisson y colas | Poisson processes and queueing theory
+  - 5 · Estimar tiempos de mezcla | Markov chain mixing time
+  - Proceso estocástico | Stochastic process
+  - Paseo aleatorio | Random walk
+  - Cadena de Markov | Markov chain
+  - Proceso de Poisson | Poisson point process
+  - Teoría de colas | Queueing theory
+  - Movimiento browniano | Brownian motion
+  - Martingala | Martingale (probability theory)
+- Causalidad | Causality
+  - 1 · Asociación y causa | Association and causation
+  - 2 · Aleatorización | Randomized controlled trial
+  - 3 · Grafos causales | Causal graphs
+  - 4 · Intervenciones e identificación | Interventions and causal identification
+  - 5 · Evaluar sensibilidad a confusión oculta | Sensitivity analysis for unmeasured confounding
   - Correlación y causalidad | Correlation does not imply causation
+  - Inferencia causal | Causal inference
+  - Correlación no implica causalidad | Correlation does not imply causation
+  - Variable de confusión | Confounding
+  - Ensayo controlado aleatorizado | Randomized controlled trial
+  - Grafo acíclico dirigido causal | Causal graph
+  - Cálculo do | Do-calculus
+  - Modelo de resultados potenciales | Rubin causal model
+  - Variables instrumentales | Instrumental variables estimation
+  - Diferencias en diferencias | Difference in differences
+  - Emparejamiento por puntuación de propensión | Propensity score matching

@@ -4,44 +4,99 @@ base: 10
 prueba: Diseña dos vistas de Syswatch y mide cuánto tarda una persona en identificar el recurso saturado. Comprueba teclado, contraste y lectura sin color.
 materiales: 149, 147, 148, 120
 ---
-# Interacción humano-computador y visualización
+# Interacción humano-computador y visualización | Human-computer interaction and visualization
 
-- Investigación de usuarios
-  - 1 · Tareas y contexto
-  - 2 · Entrevistas y observación
-  - 3 · Muestreo cualitativo
-  - 4 · Estudios longitudinales
-  - 5 · Contrastar intención y comportamiento
-- Interacción
-  - 1 · Acciones y respuesta
-  - 2 · Modelos mentales
-  - 3 · Carga cognitiva
-  - 4 · Leyes de Fitts y Hick
-  - 5 · Medir velocidad y errores
+- Investigación de usuarios | User research
+  - 1 · Tareas y contexto | Tasks and context
+  - 2 · Entrevistas y observación | Interviews and observation
+  - 3 · Muestreo cualitativo | Qualitative sampling
+  - 4 · Estudios longitudinales | Longitudinal studies
+  - 5 · Contrastar intención y comportamiento | Intention versus behavior
+  - Diseño centrado en el usuario | User-centered design
+  - Entrevista contextual | Contextual inquiry
+  - Persona | Persona (user experience)
+  - Mapa del recorrido del usuario | Customer journey map
+  - Análisis de tareas | Task analysis
+  - Estudio de diario | Diary study
+  - Etnografía digital | Digital ethnography
+  - Teoría fundamentada | Grounded theory
+- Interacción | Interaction
+  - 1 · Acciones y respuesta | Actions and feedback
+  - 2 · Modelos mentales | Mental models
+  - 3 · Carga cognitiva | Cognitive load
+  - 4 · Leyes de Fitts y Hick | Fitts law and Hick law
+  - 5 · Medir velocidad y errores | Speed and error measurement
   - Usabilidad | Usability
   - Accesibilidad | Computer accessibility
   - Diseño centrado en el usuario | User-centered design
-- Diseño
-  - 1 · Bocetos
-  - 2 · Prototipos navegables
-  - 3 · Patrones de interacción
-  - 4 · Sistemas de diseño
-  - 5 · Comparar variantes de navegación
-- Accesibilidad
-  - 1 · Contraste y foco
-  - 2 · Semántica y teclado
-  - 3 · Lectores de pantalla
-  - 4 · Evaluación WCAG
-  - 5 · Documentar barreras con usuarios
-- Visualización
-  - 1 · Marcas y escalas
-  - 2 · Distribuciones y tendencias
-  - 3 · Vistas coordinadas
-  - 4 · Visualización multivariable e incertidumbre
-  - 5 · Evaluar errores de interpretación
-- Usabilidad
-  - 1 · Recorrido de tareas
-  - 2 · Prueba moderada
-  - 3 · Métricas y cuestionarios
-  - 4 · Experimentos controlados
-  - 5 · Contrastar aprendizaje y retención
+  - Interacción persona-computadora | Human–computer interaction
+  - Golfos de ejecución y evaluación | Gulf of execution
+  - Affordance
+  - Ley de Fitts | Fitts's law
+  - Ley de Hick | Hick's law
+  - Modelo GOMS | GOMS
+  - Manipulación directa | Direct manipulation interface
+  - Interfaz de línea de comandos | Command-line interface
+  - Interfaz de voz | Voice user interface
+  - Pantalla táctil | Touchscreen
+- Diseño | Interaction design
+  - 1 · Bocetos | Sketching
+  - 2 · Prototipos navegables | Clickable prototypes
+  - 3 · Patrones de interacción | Interaction design patterns
+  - 4 · Sistemas de diseño | Design systems
+  - 5 · Comparar variantes de navegación | Navigation variant comparison
+  - Diseño de interacción | Interaction design
+  - Diseño de experiencia de usuario | User experience design
+  - Arquitectura de información | Information architecture
+  - Wireframe | Website wireframe
+  - Prototipado | Prototype
+  - Heurísticas de Nielsen | Heuristic evaluation
+  - Principios de Gestalt | Principles of grouping
+  - Sistema de diseño | Design system
+  - Diseño atómico | Atomic design
+  - Patrones oscuros | Dark pattern
+- Accesibilidad | Accessibility
+  - 1 · Contraste y foco | Contrast and focus
+  - 2 · Semántica y teclado | Semantics and keyboard navigation
+  - 3 · Lectores de pantalla | Screen readers
+  - 4 · Evaluación WCAG | WCAG evaluation
+  - 5 · Documentar barreras con usuarios | Documenting barriers with users
+  - Accesibilidad web | Web accessibility
+  - WCAG | Web Content Accessibility Guidelines
+  - WAI-ARIA
+  - Lector de pantalla | Screen reader
+  - Daltonismo | Color blindness
+  - Diseño universal | Universal design
+  - Tecnología de asistencia | Assistive technology
+- Visualización | Data visualization
+  - 1 · Marcas y escalas | Marks and scales
+  - 2 · Distribuciones y tendencias | Distributions and trends
+  - 3 · Vistas coordinadas | Coordinated views
+  - 4 · Visualización multivariable e incertidumbre | Multivariate and uncertainty visualization
+  - 5 · Evaluar errores de interpretación | Misinterpretation of charts
+  - Visualización de datos | Data and information visualization
+  - Gramática de gráficos | Grammar of graphics
+  - Codificación visual | Visual variable
+  - Atención preatentiva | Pre-attentive processing
+  - Paleta de colores | Color scheme
+  - Gráfico de dispersión | Scatter plot
+  - Histograma | Histogram
+  - Mapa de calor | Heat map
+  - Coordenadas paralelas | Parallel coordinates
+  - Pequeños múltiplos | Small multiple
+  - Barras de error | Error bar
+  - D3.js
+  - Vega-Lite | Vega (visualization)
+- Usabilidad | Usability
+  - 1 · Recorrido de tareas | Cognitive walkthrough
+  - 2 · Prueba moderada | Moderated usability testing
+  - 3 · Métricas y cuestionarios | Usability metrics and questionnaires
+  - 4 · Experimentos controlados | Controlled experiments
+  - 5 · Contrastar aprendizaje y retención | Learnability and retention
+  - Prueba de usabilidad | Usability testing
+  - Pensar en voz alta | Think aloud protocol
+  - Recorrido cognitivo | Cognitive walkthrough
+  - Escala de usabilidad del sistema | System usability scale
+  - NASA-TLX
+  - Pruebas A/B | A/B testing
+  - Seguimiento ocular | Eye tracking

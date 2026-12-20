@@ -1,1 +1,1 @@
-# Inteligencia artificial y aprendizaje
+# Inteligencia artificial y aprendizaje | Artificial intelligence and learning
