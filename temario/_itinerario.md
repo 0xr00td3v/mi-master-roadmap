@@ -1,6 +1,6 @@
 # Itinerario, proyectos y rutas
 
-**11 grupos · 77 áreas · 491 subtemas · 2.455 entradas de nivel · 8.167 temas · 77 proyectos integradores**
+**11 grupos · 77 áreas · 491 subtemas · 2.455 entradas de nivel · 9.271 temas · 77 proyectos integradores**
 
 Cada subtema contiene cinco niveles. Recorre los tres primeros para adquirir la base general y elige una especialización o pregunta de investigación en los dos últimos.
 

@@ -6,90 +6,151 @@ materiales: 78, 79, 53, 68
 # Lógica, demostración y razonamiento científico | Logic, proof and scientific reasoning
 
 - Lógica proposicional | Propositional logic
-  - 1 · Proposición y verdad | Proposition and truth value
-  - 2 · Tablas y equivalencias | Truth tables and logical equivalence
-  - 3 · Formas normales | Normal forms
-  - 4 · Satisfacibilidad y resolución | Satisfiability and resolution
-  - 5 · Comparar pruebas de insatisfacibilidad | Proofs of unsatisfiability
-  - Proposición | Proposition
-  - Conectivas lógicas | Logical connective
-  - Implicación material | Material conditional
-  - Equivalencia lógica | Logical equivalence
-  - Tautología | Tautology (logic)
-  - Satisfacibilidad | Boolean satisfiability problem
-  - Forma normal conjuntiva | Conjunctive normal form
-  - Deducción natural | Natural deduction
-  - Conectiva lógica | Logical connective
-  - Modus ponens
-  - Forma normal disyuntiva | Disjunctive normal form
-  - Resolución | Resolution (logic)
-  - Cláusula de Horn | Horn clause
+  - 1 · Proposición y verdad | Proposition and truth value {proposicion-y-verdad}
+    - Átomo proposicional | Atomic formula
+    - Valuación | Valuation
+    - Proposición | Proposition
+  - 2 · Tablas y equivalencias | Truth tables and logical equivalence {tablas-y-equivalencias}
+    - Leyes de De Morgan | De Morgan's laws {leyes-de-de-morgan-a03}
+    - Doble negación | Double negation
+    - Conectivas lógicas | Logical connective
+    - Implicación material | Material conditional
+    - Equivalencia lógica | Logical equivalence
+    - Tautología | Tautology (logic)
+    - Conectiva lógica | Logical connective
+  - 3 · Formas normales | Normal forms {formas-normales}
+    - Forma de Tseitin | Tseytin transformation
+    - Literal lógico | Literal
+    - Forma normal conjuntiva | Conjunctive normal form
+    - Deducción natural | Natural deduction
+    - Forma normal disyuntiva | Disjunctive normal form
+  - 4 · Satisfacibilidad y resolución | Satisfiability and resolution {satisfacibilidad-y-resolucion}
+    - DPLL | DPLL {dpll-a03}
+    - CDCL | CDCL {cdcl-a03}
+    - Satisfacibilidad | Boolean satisfiability problem
+    - Modus ponens | Modus ponens
+    - Resolución | Resolution (logic)
+  - 5 · Comparar pruebas de insatisfacibilidad | Proofs of unsatisfiability {comparar-pruebas-de-insatisfacibilidad}
+    - DRAT | DRAT
+    - LRAT | LRAT
+    - Núcleo insatisfacible mínimo | Minimal unsatisfiable core
+    - Cláusula de Horn | Horn clause
 - Primer orden | First-order logic
-  - 1 · Predicados | Predicates
-  - 2 · Cuantificadores y negación | Quantifiers and negation
-  - 3 · Estructuras y modelos | Structures and models
-  - 4 · Deducción natural | Natural deduction
-  - 5 · Estudiar límites de expresividad | Expressive power of logics
-  - Predicado | Predicate (mathematical logic)
-  - Cuantificadores | Quantifier (logic)
-  - Interpretación y modelos | Interpretation (logic)
-  - Teorema de completitud de Gödel | Gödel's completeness theorem
-  - Teoremas de incompletitud | Gödel's incompleteness theorems
-  - Lógica de primer orden | First-order logic
-  - Unificación | Unification (computer science)
-  - Skolemización | Skolem normal form
-  - Teorema de Löwenheim-Skolem | Löwenheim–Skolem theorem
-  - Lógica de segundo orden | Second-order logic
+  - 1 · Predicados | Predicates {predicados}
+    - Término cerrado | Ground term
+    - Aridad | Arity
+    - Predicado | Predicate (mathematical logic)
+    - Teorema de completitud de Gödel | Gödel's completeness theorem
+  - 2 · Cuantificadores y negación | Quantifiers and negation {cuantificadores-y-negacion}
+    - Variable ligada | Bound variable
+    - Variable libre | Free variable
+    - Alcance del cuantificador | Quantifier scope
+    - Cuantificadores | Quantifier (logic)
+    - Teoremas de incompletitud | Gödel's incompleteness theorems
+  - 3 · Estructuras y modelos | Structures and models {estructuras-y-modelos}
+    - Universo de discurso | Domain of discourse
+    - Signatura lógica | Signature
+    - Interpretación y modelos | Interpretation (logic)
+    - Lógica de primer orden | First-order logic
+    - Unificación | Unification (computer science)
+  - 4 · Deducción natural | Natural deduction {deduccion-natural-primer-orden}
+    - Introducción universal | Universal introduction
+    - Eliminación existencial | Existential elimination
+    - Sustitución sin captura | Capture-avoiding substitution
+  - 5 · Estudiar límites de expresividad | Expressive power of logics {estudiar-limites-de-expresividad}
+    - Juego de Ehrenfeucht-Fraïssé | Ehrenfeucht–Fraïssé game
+    - Compacidad lógica | Compactness theorem
+    - Skolemización | Skolem normal form
+    - Teorema de Löwenheim-Skolem | Löwenheim–Skolem theorem
+    - Lógica de segundo orden | Second-order logic
 - Demostración | Mathematical proof
-  - 1 · Hipótesis y conclusión | Hypothesis and conclusion
-  - 2 · Prueba directa y contrapositiva | Direct proof and contraposition
-  - 3 · Contradicción e inducción fuerte | Proof by contradiction and strong induction
-  - 4 · Inducción estructural y buena fundación | Structural induction and well-founded induction
-  - 5 · Mecanizar una prueba | Mechanized proof
-  - Demostración directa | Direct proof
-  - Demostración por contraposición | Contraposition
-  - Reducción al absurdo | Proof by contradiction
-  - Demostración por casos | Proof by exhaustion
-  - Contraejemplo | Counterexample
-  - Inducción matemática | Mathematical induction
-  - Inducción estructural | Structural induction
-  - Demostración constructiva | Constructive proof
-  - Demostración matemática | Mathematical proof
-  - Inducción fuerte | Mathematical induction
-  - Buen orden | Well-order
-  - Prueba por agotamiento | Proof by exhaustion
-  - Teoría de la demostración | Proof theory
-  - Cálculo de secuentes | Sequent calculus
+  - 1 · Hipótesis y conclusión | Hypothesis and conclusion {hipotesis-y-conclusion}
+    - Premisa | Premise
+    - Conclusión | Conclusion
+    - Lema | Lemma {lema-a03}
+  - 2 · Prueba directa y contrapositiva | Direct proof and contraposition {prueba-directa-y-contrapositiva}
+    - Implicación recíproca | Converse
+    - Prueba por equivalencias | Proof by equivalence
+    - Demostración directa | Direct proof
+    - Demostración por contraposición | Contraposition
+    - Demostración por casos | Proof by exhaustion
+    - Contraejemplo | Counterexample
+    - Demostración constructiva | Constructive proof
+  - 3 · Contradicción e inducción fuerte | Proof by contradiction and strong induction {contradiccion-e-induccion-fuerte}
+    - Caso base | Base case
+    - Paso inductivo | Inductive step
+    - Reducción al absurdo | Proof by contradiction
+    - Inducción matemática | Mathematical induction
+    - Demostración matemática | Mathematical proof
+  - 4 · Inducción estructural y buena fundación | Structural induction and well-founded induction {induccion-estructural-y-buena-fundacion}
+    - Relación bien fundada | Well-founded relation
+    - Función de rango | Ranking function
+    - Inducción estructural | Structural induction
+    - Inducción fuerte | Mathematical induction
+    - Buen orden | Well-order
+  - 5 · Mecanizar una prueba | Mechanized proof {mecanizar-una-prueba}
+    - Lean | Lean {lean-a03}
+    - Rocq | Rocq
+    - Isabelle | Isabelle {isabelle-a03}
+    - Prueba por agotamiento | Proof by exhaustion
+    - Teoría de la demostración | Proof theory
+    - Cálculo de secuentes | Sequent calculus
 - Lógica para computación | Logic in computer science
-  - 1 · Precondiciones | Preconditions
-  - 2 · Invariantes | Invariants
-  - 3 · Lógica de Hoare | Hoare logic
-  - 4 · Lógicas temporales y modales | Temporal and modal logics
-  - 5 · Verificar propiedades de vivacidad | Liveness properties
-  - Lógica temporal | Temporal logic
-  - Verificación de modelos | Model checking
-  - Asistentes de demostración | Proof assistant
-    - Lean | Lean (proof assistant)
-    - Coq | Rocq
-  - Correspondencia de Curry-Howard | Curry–Howard correspondence
-  - Lógica modal | Modal logic
-  - Lógica intuicionista | Intuitionistic logic
-  - Lógica dinámica | Dynamic logic (modal logic)
-  - Lógica de separación | Separation logic
-  - Teoría de modelos finitos | Finite model theory
+  - 1 · Precondiciones | Preconditions {precondiciones}
+    - Aserción | Assertion
+    - Postcondición | Postcondition
+    - Contrato de función | Function contract
+    - Asistentes de demostración | Proof assistant
+      - Lean | Lean (proof assistant)
+      - Coq | Rocq
+  - 2 · Invariantes | Invariants {invariantes}
+    - Invariante de bucle | Loop invariant {invariante-de-bucle-a03}
+    - Variante de bucle | Loop variant
+    - Preservación | Invariant preservation
+    - Verificación de modelos | Model checking
+  - 3 · Lógica de Hoare | Hoare logic {logica-de-hoare}
+    - Triple de Hoare | Hoare triple
+    - Corrección parcial | Partial correctness
+    - Corrección total | Total correctness
+    - Correspondencia de Curry-Howard | Curry–Howard correspondence
+    - Lógica modal | Modal logic
+    - Lógica intuicionista | Intuitionistic logic
+    - Lógica de separación | Separation logic
+  - 4 · Lógicas temporales y modales | Temporal and modal logics {logicas-temporales-y-modales}
+    - LTL | LTL
+    - CTL | CTL
+    - Lógica temporal | Temporal logic
+    - Lógica dinámica | Dynamic logic (modal logic)
+  - 5 · Verificar propiedades de vivacidad | Liveness properties {verificar-propiedades-de-vivacidad}
+    - Equidad fuerte | Strong fairness
+    - Equidad débil | Weak fairness
+    - Autómata de Büchi | Büchi automaton
+    - Teoría de modelos finitos | Finite model theory
 - Razonamiento científico | Scientific reasoning
-  - 1 · Pregunta y evidencia | Question and evidence
-  - 2 · Hipótesis refutable | Falsifiable hypothesis
-  - 3 · Controles y variables de confusión | Controls and confounding variables
-  - 4 · Validez interna y externa | Internal and external validity
-  - 5 · Replicar una afirmación publicada | Replication of published claims
-  - Hipótesis | Hypothesis
-  - Experimento controlado | Scientific control
-  - Falsabilidad | Falsifiability
-  - Reproducibilidad | Reproducibility
-  - Sesgo cognitivo | Cognitive bias
-  - Método hipotético-deductivo | Hypothetico-deductive model
-  - Navaja de Occam | Occam's razor
-  - Sesgo de confirmación | Confirmation bias
-  - Falacia lógica | Fallacy
-  - Razonamiento bayesiano | Bayesian inference
+  - 1 · Pregunta y evidencia | Question and evidence {pregunta-y-evidencia}
+    - Evidencia anecdótica | Anecdotal evidence
+    - Evidencia negativa | Negative evidence
+    - Navaja de Occam | Occam's razor
+  - 2 · Hipótesis refutable | Falsifiable hypothesis {hipotesis-refutable}
+    - Predicción arriesgada | Risky prediction
+    - Hipótesis auxiliar | Auxiliary hypothesis
+    - Hipótesis | Hypothesis
+    - Falsabilidad | Falsifiability
+    - Reproducibilidad | Reproducibility
+    - Método hipotético-deductivo | Hypothetico-deductive model
+  - 3 · Controles y variables de confusión | Controls and confounding variables {controles-y-variables-de-confusion}
+    - Control negativo | Negative control
+    - Control positivo | Positive control
+    - Enmascaramiento | Blinded experiment
+    - Experimento controlado | Scientific control
+  - 4 · Validez interna y externa | Internal and external validity {validez-interna-y-externa}
+    - Validez de constructo | Construct validity
+    - Validez ecológica | Ecological validity
+    - Sesgo cognitivo | Cognitive bias
+    - Sesgo de confirmación | Confirmation bias
+    - Falacia lógica | Fallacy
+    - Razonamiento bayesiano | Bayesian inference
+  - 5 · Replicar una afirmación publicada | Replication of published claims {replicar-una-afirmacion-publicada}
+    - Prerregistro | Preregistration {prerregistro-a03}
+    - Replicación directa | Direct replication
+    - Replicación conceptual | Conceptual replication

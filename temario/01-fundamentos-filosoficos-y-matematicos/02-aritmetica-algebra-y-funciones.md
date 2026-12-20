@@ -6,53 +6,154 @@ materiales: 66, 62, 64, 59
 # Aritmética, álgebra y funciones | Arithmetic, algebra and functions
 
 - Aritmética | Arithmetic
-  - 1 · Enteros y signos | Integers and sign
-  - 2 · Fracciones y decimales | Fractions and decimals
-  - 3 · Razones y porcentajes | Ratios and percentages
-  - 4 · Cotas de redondeo | Rounding error bounds
-  - 5 · Medir sesgo acumulado al redondear | Accumulated rounding bias
-  - Números naturales | Natural number
-  - Números enteros | Integer
-  - Números racionales | Rational number
-  - Números reales | Real number
+  - 1 · Enteros y signos | Integers and sign {enteros-y-signos}
+    - Recta numérica | Number line
+    - Opuesto aditivo | Additive inverse
+    - Valor absoluto | Absolute value
+    - Números naturales | Natural number
+    - Números enteros | Integer
+  - 2 · Fracciones y decimales | Fractions and decimals {fracciones-y-decimales}
+    - Numerador | Numerator
+    - Denominador | Denominator
+    - Decimal periódico | Repeating decimal
+    - Fracción irreducible | Irreducible fraction
+    - Conversión de fracciones | Fraction conversion
+      - Fracción aparente | Apparent fraction
+      - Fracción impropia | Improper fraction
+      - Número mixto | Mixed number
+      - Fracción generatriz | Generating fraction
+    - Números racionales | Rational number
+    - Números reales | Real number
+  - 3 · Razones y porcentajes | Ratios and percentages {razones-y-porcentajes}
+    - Proporcionalidad directa | Direct proportion
+    - Proporcionalidad inversa | Inverse proportion
+    - Punto porcentual | Percentage point
+  - 4 · Cotas de redondeo | Rounding error bounds {cotas-de-redondeo}
+    - Truncamiento decimal | Decimal truncation
+    - Redondeo al par | Round half to even
+    - Unidad de redondeo | Unit roundoff
+  - 5 · Medir sesgo acumulado al redondear | Accumulated rounding bias {medir-sesgo-acumulado-al-redondear}
+    - Redondeo estocástico | Stochastic rounding
+    - Suma de Kahan | Kahan summation algorithm
+    - Suma por pares | Pairwise summation
 - Magnitudes | Magnitudes and scales
-  - 1 · Unidades y escalas | Units and scales
-  - 2 · Potencias y raíces | Powers and roots
-  - 3 · Logaritmos y cambios de base | Logarithms and change of base
-  - 4 · Crecimiento exponencial | Exponential growth
-  - 5 · Ajustar y contrastar leyes de escala | Scaling laws
-  - Potenciación | Exponentiation
-  - Logaritmo | Logarithm
+  - 1 · Unidades y escalas | Units and scales {unidades-y-escalas}
+    - Sistema Internacional | International System of Units {sistema-internacional-a02}
+    - Prefijos binarios | Binary prefix
+    - Análisis dimensional | Dimensional analysis {analisis-dimensional-a02}
+    - Notación de magnitudes | Quantity notation
+      - Notación científica | Scientific notation
+      - Notación de ingeniería | Engineering notation
+      - Orden de magnitud | Order of magnitude
+      - Factor de conversión | Conversion factor
+    - Potenciación | Exponentiation
+  - 2 · Potencias y raíces | Powers and roots {potencias-y-raices}
+    - Exponente negativo | Negative exponent
+    - Raíz enésima | Nth root
+    - Exponente racional | Rational exponent
+  - 3 · Logaritmos y cambios de base | Logarithms and change of base {logaritmos-y-cambios-de-base}
+    - Logaritmo natural | Natural logarithm
+    - Logaritmo binario | Binary logarithm
+    - Logaritmo decimal | Common logarithm
+    - Logaritmo | Logarithm
+  - 4 · Crecimiento exponencial | Exponential growth {crecimiento-exponencial}
+    - Tiempo de duplicación | Doubling time
+    - Vida media | Half-life
+    - Interés compuesto | Compound interest
+  - 5 · Ajustar y contrastar leyes de escala | Scaling laws {ajustar-y-contrastar-leyes-de-escala}
+    - Gráfica log-log | Log–log plot
+    - Elasticidad | Elasticity {elasticidad-a02}
+    - Exponente de escala | Scaling exponent
 - Álgebra | Elementary algebra
-  - 1 · Variables y expresiones | Variables and expressions
-  - 2 · Ecuaciones lineales | Linear equations
-  - 3 · Polinomios y factorización | Polynomials and factorization
-  - 4 · Desigualdades y valores absolutos | Inequalities and absolute value
-  - 5 · Comparar cotas algebraicas y numéricas | Algebraic and numerical bounds
-  - Expresión algebraica | Algebraic expression
-  - Ecuación | Equation
-  - Inecuación | Inequality (mathematics)
-  - Sistema de ecuaciones | System of equations
-  - Polinomio | Polynomial
+  - 1 · Variables y expresiones | Variables and expressions {variables-y-expresiones}
+    - Variable independiente | Independent variable
+    - Constante | Constant
+    - Coeficiente | Coefficient
+    - Expresión algebraica | Algebraic expression
+  - 2 · Ecuaciones lineales | Linear equations {ecuaciones-lineales}
+    - Pendiente de recta | Slope
+    - Ordenada al origen | Y-intercept
+    - Despeje | Solving for a variable
+    - Ecuación | Equation
+    - Sistema de ecuaciones | System of equations
+  - 3 · Polinomios y factorización | Polynomials and factorization {polinomios-y-factorizacion}
+    - Raíz polinómica | Root of a polynomial
+    - División sintética | Synthetic division
+    - Diferencia de cuadrados | Difference of two squares
+    - Identidades polinómicas | Polynomial identities
+      - Cuadrado de un binomio | Square of a binomial
+      - Suma de cubos | Sum of cubes
+      - Diferencia de cubos | Difference of cubes
+      - Teorema del resto | Polynomial remainder theorem
+    - Polinomio | Polynomial
+  - 4 · Desigualdades y valores absolutos | Inequalities and absolute value {desigualdades-y-valores-absolutos}
+    - Desigualdad triangular | Triangle inequality
+    - Intervalo abierto | Open interval
+    - Desigualdad AM-GM | AM–GM inequality
+    - Inecuación | Inequality (mathematics)
+  - 5 · Comparar cotas algebraicas y numéricas | Algebraic and numerical bounds {comparar-cotas-algebraicas-y-numericas}
+    - Cota de Cauchy | Cauchy root bound
+    - Aritmética de cotas | Interval extension
+    - Residuo algebraico | Algebraic residual
 - Funciones | Functions
-  - 1 · Dominio y rango | Domain and range
-  - 2 · Gráficas y composición | Function graphs and composition
-  - 3 · Inversa y funciones por tramos | Inverse and piecewise functions
-  - 4 · Sucesiones y sumatorias | Sequences and summations
-  - 5 · Estimar una tasa de crecimiento | Growth rate estimation
-  - Función | Function (mathematics)
-    - Dominio y codominio | Domain of a function
-    - Función inyectiva | Injective function
-    - Función sobreyectiva | Surjective function
-    - Función biyectiva | Bijection
-    - Composición de funciones | Function composition
-    - Función inversa | Inverse function
-  - Función exponencial | Exponential function
+  - 1 · Dominio y rango | Domain and range {dominio-y-rango}
+    - Dominio de definición | Domain of a function
+    - Codominio | Codomain
+    - Imagen de una función | Image of a function
+  - 2 · Gráficas y composición | Function graphs and composition {graficas-y-composicion}
+    - Composición de funciones | Function composition {composicion-de-funciones-a02}
+    - Traslación de gráfica | Graph translation
+    - Paridad funcional | Even and odd functions
+    - Transformaciones gráficas | Graph transformations
+      - Reflexión axial | Reflection
+      - Dilatación vertical | Vertical stretch
+      - Compresión horizontal | Horizontal compression
+  - 3 · Inversa y funciones por tramos | Inverse and piecewise functions {inversa-y-funciones-por-tramos}
+    - Función escalonada | Step function
+    - Función inversa | Inverse function {funcion-inversa-a02}
+    - Función signo | Sign function
+    - Función | Function (mathematics)
+      - Dominio y codominio | Domain of a function
+      - Función inyectiva | Injective function
+      - Función sobreyectiva | Surjective function
+      - Función biyectiva | Bijection
+      - Composición de funciones | Function composition
+      - Función inversa | Inverse function
+    - Función exponencial | Exponential function
+  - 4 · Sucesiones y sumatorias | Sequences and summations {sucesiones-y-sumatorias}
+    - Progresión aritmética | Arithmetic progression
+    - Progresión geométrica | Geometric progression
+    - Suma telescópica | Telescoping series
+  - 5 · Estimar una tasa de crecimiento | Growth rate estimation {estimar-una-tasa-de-crecimiento}
+    - Tasa media de cambio | Average rate of change
+    - Cociente de términos | Successive ratio
+    - Equivalencia asintótica | Asymptotic equivalence
 - Geometría | Geometry
-  - 1 · Puntos y distancias | Points and distances
-  - 2 · Ángulos y trigonometría | Angles and trigonometry
-  - 3 · Coordenadas polares | Polar coordinates
-  - 4 · Números complejos y rotación | Complex numbers and rotation
-  - 5 · Cuantificar error de transformaciones | Error of geometric transformations
-  - Números complejos | Complex number
-  - Trigonometría | Trigonometry
+  - 1 · Puntos y distancias | Points and distances {puntos-y-distancias}
+    - Distancia euclídea | Euclidean distance {distancia-euclidea-a02}
+    - Punto medio | Midpoint
+    - Teorema de Pitágoras | Pythagorean theorem
+  - 2 · Ángulos y trigonometría | Angles and trigonometry {angulos-y-trigonometria}
+    - Radián | Radian
+    - Seno | Sine
+    - Coseno | Cosine
+    - Tangente | Tangent
+    - Identidades trigonométricas | Trigonometric identities
+      - Identidad pitagórica | Pythagorean trigonometric identity
+      - Ángulo doble | Double-angle formula
+      - Ángulo mitad | Half-angle formula
+      - Suma de ángulos | Angle addition formula
+    - Trigonometría | Trigonometry
+  - 3 · Coordenadas polares | Polar coordinates {coordenadas-polares}
+    - Radio polar | Polar radius
+    - Ángulo polar | Polar angle
+    - Función atan2 | Atan2
+  - 4 · Números complejos y rotación | Complex numbers and rotation {numeros-complejos-y-rotacion}
+    - Conjugado complejo | Complex conjugate
+    - Fórmula de Euler compleja | Euler's formula
+    - Teorema de De Moivre | De Moivre's formula
+    - Números complejos | Complex number
+  - 5 · Cuantificar error de transformaciones | Error of geometric transformations {cuantificar-error-de-transformaciones}
+    - Error angular | Angular error
+    - Deriva de orientación | Orientation drift
+    - Distorsión métrica | Metric distortion

@@ -2,88 +2,88 @@
 
 | Grupo o área | Unidad | Antes | Ahora |
 | --- | --- | ---: | ---: |
-| Grupo | **Fundamentos filosóficos y matemáticos** | 840 | 951 |
-| 01 | **Filosofía e historia de la computación** | 74 | 74 |
-| 01 | Objeto de estudio | 15 | 15 |
-| 01 | Historia | 28 | 28 |
-| 01 | Conocimiento | 15 | 15 |
-| 01 | Información y significado | 15 | 15 |
-| 02 | **Aritmética, álgebra y funciones** | 52 | 52 |
-| 02 | Aritmética | 10 | 10 |
-| 02 | Magnitudes | 8 | 8 |
-| 02 | Álgebra | 11 | 11 |
-| 02 | Funciones | 14 | 14 |
-| 02 | Geometría | 8 | 8 |
-| 03 | **Lógica, demostración y razonamiento científico** | 89 | 89 |
-| 03 | Lógica proposicional | 19 | 19 |
-| 03 | Primer orden | 16 | 16 |
-| 03 | Demostración | 20 | 20 |
-| 03 | Lógica para computación | 17 | 17 |
-| 03 | Razonamiento científico | 16 | 16 |
-| 04 | **Matemática discreta y álgebra abstracta** | 128 | 128 |
-| 04 | Conjuntos | 20 | 20 |
-| 04 | Aplicaciones | 15 | 15 |
-| 04 | Combinatoria | 18 | 18 |
-| 04 | Recurrencias | 10 | 10 |
-| 04 | Grafos | 26 | 26 |
-| 04 | Aritmética discreta | 19 | 19 |
-| 04 | Álgebra abstracta | 19 | 19 |
-| 05 | **Cálculo y análisis** | 100 | 100 |
-| 05 | Límites | 15 | 15 |
-| 05 | Derivación | 18 | 18 |
-| 05 | Integración | 18 | 18 |
-| 05 | Varias variables | 16 | 16 |
-| 05 | Ecuaciones diferenciales | 17 | 17 |
-| 05 | Series | 15 | 15 |
-| 06 | **Álgebra lineal y geometría** | 95 | 95 |
-| 06 | Vectores | 20 | 20 |
-| 06 | Matrices | 20 | 20 |
-| 06 | Sistemas lineales | 13 | 13 |
-| 06 | Ortogonalidad | 13 | 13 |
-| 06 | Espectro | 16 | 16 |
-| 06 | Tensores | 12 | 12 |
-| 07 | **Probabilidad, estadística y causalidad** | 122 | 122 |
-| 07 | Probabilidad | 14 | 14 |
-| 07 | Variables aleatorias | 29 | 29 |
-| 07 | Muestreo | 13 | 13 |
-| 07 | Inferencia | 21 | 21 |
-| 07 | Modelos | 14 | 14 |
-| 07 | Procesos estocásticos | 13 | 13 |
-| 07 | Causalidad | 17 | 17 |
-| 08 | **Optimización y computación científica** | 111 | 111 |
-| 08 | Optimización continua | 22 | 22 |
-| 08 | Optimización discreta | 13 | 13 |
-| 08 | Métodos numéricos | 18 | 18 |
-| 08 | Álgebra numérica | 14 | 14 |
-| 08 | Simulación | 16 | 16 |
-| 08 | Monte Carlo | 15 | 15 |
-| 08 | Optimización experimental | 12 | 12 |
-| 09 | **Información, codificación y compresión** | 68 | 68 |
-| 09 | Información | 16 | 16 |
-| 09 | Codificación de fuente | 13 | 13 |
-| 09 | Compresión | 16 | 16 |
-| 09 | Canales | 22 | 22 |
-| 49 | **Análisis y estructuras avanzadas** | — | 37 |
-| 49 | Análisis real | — | 6 |
-| 49 | Teoría de la medida | — | 6 |
-| 49 | Topología | — | 6 |
-| 49 | Análisis funcional | — | 6 |
-| 49 | Geometría diferencial | — | 6 |
-| 49 | Análisis complejo | — | 6 |
-| 50 | **Teoría de números y computación simbólica** | — | 37 |
-| 50 | Teoría de números | — | 6 |
-| 50 | Polinomios multivariantes | — | 6 |
-| 50 | Cálculo simbólico | — | 6 |
-| 50 | Álgebra computacional | — | 6 |
-| 50 | Aritmética multiprecisión | — | 6 |
-| 50 | Software matemático | — | 6 |
-| 77 | **Investigación de operaciones y planificación** | — | 37 |
-| 77 | Modelos de decisión | — | 6 |
-| 77 | Asignación de recursos | — | 6 |
-| 77 | Programación de tareas | — | 6 |
-| 77 | Rutas de vehículos | — | 6 |
-| 77 | Inventarios | — | 6 |
-| 77 | Optimización con restricciones | — | 6 |
+| Grupo | **Fundamentos filosóficos y matemáticos** | 840 | 2055 |
+| 01 | **Filosofía e historia de la computación** | 74 | 154 |
+| 01 | Objeto de estudio | 15 | 37 |
+| 01 | Historia | 28 | 49 |
+| 01 | Conocimiento | 15 | 33 |
+| 01 | Información y significado | 15 | 34 |
+| 02 | **Aritmética, álgebra y funciones** | 52 | 153 |
+| 02 | Aritmética | 10 | 31 |
+| 02 | Magnitudes | 8 | 28 |
+| 02 | Álgebra | 11 | 31 |
+| 02 | Funciones | 14 | 33 |
+| 02 | Geometría | 8 | 29 |
+| 03 | **Lógica, demostración y razonamiento científico** | 89 | 150 |
+| 03 | Lógica proposicional | 19 | 30 |
+| 03 | Primer orden | 16 | 28 |
+| 03 | Demostración | 20 | 32 |
+| 03 | Lógica para computación | 17 | 31 |
+| 03 | Razonamiento científico | 16 | 28 |
+| 04 | **Matemática discreta y álgebra abstracta** | 128 | 221 |
+| 04 | Conjuntos | 20 | 35 |
+| 04 | Aplicaciones | 15 | 27 |
+| 04 | Combinatoria | 18 | 30 |
+| 04 | Recurrencias | 10 | 25 |
+| 04 | Grafos | 26 | 39 |
+| 04 | Aritmética discreta | 19 | 32 |
+| 04 | Álgebra abstracta | 19 | 32 |
+| 05 | **Cálculo y análisis** | 100 | 171 |
+| 05 | Límites | 15 | 28 |
+| 05 | Derivación | 18 | 30 |
+| 05 | Integración | 18 | 28 |
+| 05 | Varias variables | 16 | 28 |
+| 05 | Ecuaciones diferenciales | 17 | 30 |
+| 05 | Series | 15 | 26 |
+| 06 | **Álgebra lineal y geometría** | 95 | 172 |
+| 06 | Vectores | 20 | 33 |
+| 06 | Matrices | 20 | 34 |
+| 06 | Sistemas lineales | 13 | 26 |
+| 06 | Ortogonalidad | 13 | 26 |
+| 06 | Espectro | 16 | 26 |
+| 06 | Tensores | 12 | 26 |
+| 07 | **Probabilidad, estadística y causalidad** | 122 | 211 |
+| 07 | Probabilidad | 14 | 26 |
+| 07 | Variables aleatorias | 29 | 44 |
+| 07 | Muestreo | 13 | 25 |
+| 07 | Inferencia | 21 | 33 |
+| 07 | Modelos | 14 | 26 |
+| 07 | Procesos estocásticos | 13 | 26 |
+| 07 | Causalidad | 17 | 30 |
+| 08 | **Optimización y computación científica** | 111 | 195 |
+| 08 | Optimización continua | 22 | 35 |
+| 08 | Optimización discreta | 13 | 26 |
+| 08 | Métodos numéricos | 18 | 27 |
+| 08 | Álgebra numérica | 14 | 26 |
+| 08 | Simulación | 16 | 27 |
+| 08 | Monte Carlo | 15 | 27 |
+| 08 | Optimización experimental | 12 | 26 |
+| 09 | **Información, codificación y compresión** | 68 | 156 |
+| 09 | Información | 16 | 35 |
+| 09 | Codificación de fuente | 13 | 38 |
+| 09 | Compresión | 16 | 38 |
+| 09 | Canales | 22 | 44 |
+| 49 | **Análisis y estructuras avanzadas** | — | 157 |
+| 49 | Análisis real | — | 26 |
+| 49 | Teoría de la medida | — | 26 |
+| 49 | Topología | — | 26 |
+| 49 | Análisis funcional | — | 26 |
+| 49 | Geometría diferencial | — | 26 |
+| 49 | Análisis complejo | — | 26 |
+| 50 | **Teoría de números y computación simbólica** | — | 157 |
+| 50 | Teoría de números | — | 26 |
+| 50 | Polinomios multivariantes | — | 26 |
+| 50 | Cálculo simbólico | — | 26 |
+| 50 | Álgebra computacional | — | 26 |
+| 50 | Aritmética multiprecisión | — | 26 |
+| 50 | Software matemático | — | 26 |
+| 77 | **Investigación de operaciones y planificación** | — | 157 |
+| 77 | Modelos de decisión | — | 26 |
+| 77 | Asignación de recursos | — | 26 |
+| 77 | Programación de tareas | — | 26 |
+| 77 | Rutas de vehículos | — | 26 |
+| 77 | Inventarios | — | 26 |
+| 77 | Optimización con restricciones | — | 26 |
 | Grupo | **Programación, algoritmos y teoría** | 785 | 1418 |
 | 10 | **Programación y herramientas** | 112 | 112 |
 | 10 | Control de flujo | 27 | 27 |

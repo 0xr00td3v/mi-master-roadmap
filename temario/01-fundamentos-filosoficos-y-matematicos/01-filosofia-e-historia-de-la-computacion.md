@@ -6,75 +6,155 @@ materiales: 49, 50, 52, 61, 55
 # Filosofía e historia de la computación | Philosophy and history of computing
 
 - Objeto de estudio | Subject matter of computing
-  - 1 · Dato e instrucción | Data and instruction
-  - 2 · Algoritmo y proceso | Algorithm and process
-  - 3 · Modelo y realización física | Model and physical realization
-  - 4 · Computación analógica y digital | Analog and digital computation
-  - 5 · Contrastar criterios de implementación | Implementation criteria for physical computation
-  - Ciencias de la computación | Computer science
-  - Computación | Computation
-  - Filosofía de las ciencias de la computación | Philosophy of computer science
-  - Algoritmo | Algorithm
-  - Pensamiento computacional | Computational thinking
-  - Abstracción | Abstraction (computer science)
-  - Computadora analógica | Analog computer
-  - Computación no convencional | Unconventional computing
-  - Hipótesis de Church-Turing física | Church–Turing–Deutsch principle
+  - 1 · Dato e instrucción | Data and instruction {dato-e-instruccion}
+    - Alfabeto | Alphabet {alfabeto-a01}
+    - Configuración | Configuration
+    - Estado interno | Internal state
+    - Máquina de estados abstracta | Abstract state machine
+      - Vocabulario dinámico | Dynamic vocabulary
+      - Actualización simultánea | Simultaneous update
+      - Estado inicial | Initial state
+    - Ciencias de la computación | Computer science {ciencias-de-la-computacion-objeto-de-estudio}
+    - Computación | Computation
+    - Abstracción | Abstraction (computer science)
+  - 2 · Algoritmo y proceso | Algorithm and process {algoritmo-y-proceso}
+    - Procedimiento efectivo | Effective method
+    - Traza de ejecución | Execution trace
+    - Transición de estado | State transition
+    - Filosofía de las ciencias de la computación | Philosophy of computer science
+    - Algoritmo | Algorithm
+    - Pensamiento computacional | Computational thinking
+  - 3 · Modelo y realización física | Model and physical realization {modelo-y-realizacion-fisica}
+    - Representación física | Physical representation
+    - Isomorfismo causal | Causal isomorphism
+    - Computación mecánica | Mechanical computation
+    - Computadora analógica | Analog computer
+  - 4 · Computación analógica y digital | Analog and digital computation {computacion-analogica-y-digital}
+    - Magnitud continua | Continuous quantity {magnitud-continua-a01}
+    - Discretización | Discretization
+    - Computación híbrida | Hybrid computer
+    - Analizador diferencial | Differential analyser
+      - Integrador de rueda y disco | Ball-and-disk integrator
+      - Amplificador de par | Torque amplifier
+    - Computación no convencional | Unconventional computing
+  - 5 · Contrastar criterios de implementación | Implementation criteria for physical computation {contrastar-criterios-de-implementacion}
+    - Pancomputacionalismo | Pancomputationalism
+    - Trivialización de Putnam | Putnam triviality argument
+    - Condicional contrafáctico | Counterfactual conditional
+    - Hipótesis de Church-Turing física | Church–Turing–Deutsch principle
 - Historia | History of computing
-  - 1 · Ábaco y cálculo manual | Abacus and manual calculation
-  - 2 · Tarjetas y máquinas programables | Punched cards and programmable machines
-  - 3 · Programa almacenado y tiempo compartido | Stored program and time-sharing
-  - 4 · Internet, software libre y nube | Internet, free software and cloud computing
-  - 5 · Contrastar dos historias con fuentes primarias | Primary sources in history of computing
-  - Historia de la computación | History of computing hardware
-  - Alan Turing
-  - Ábaco | Abacus
-  - Máquina analítica | Analytical Engine
-  - Ada Lovelace
-  - Charles Babbage
-  - Tarjeta perforada | Punched card
-  - ENIAC
-  - Arquitectura de von Neumann | Von Neumann architecture
-  - Grace Hopper
-  - Transistor
-  - Circuito integrado | Integrated circuit
-  - Tiempo compartido | Time-sharing
-  - Unix
-  - ARPANET
-  - Computadora personal | Personal computer
-  - Movimiento del software libre | Free software movement
-  - Proyecto GNU | GNU Project
-  - Linux
-  - World Wide Web
-  - Historia de la inteligencia artificial | History of artificial intelligence
-  - Premio Turing | Turing Award
+  - 1 · Ábaco y cálculo manual | Abacus and manual calculation {abaco-y-calculo-manual}
+    - Huesos de Napier | Napier's bones
+    - Regla de cálculo | Slide rule
+    - Pascalina | Pascal's calculator
+    - Historia de la computación | History of computing hardware
+    - Ábaco | Abacus
+  - 2 · Tarjetas y máquinas programables | Punched cards and programmable machines {tarjetas-y-maquinas-programables}
+    - Telar de Jacquard | Jacquard loom
+    - Tabuladora de Hollerith | Tabulating machine
+    - Máquina diferencial | Difference engine
+    - Telar de Bouchon | Basile Bouchon
+    - Motor de Scheutz | Scheutzian calculation engine
+    - Máquina analítica | Analytical Engine
+    - Ada Lovelace | Ada Lovelace
+    - Charles Babbage | Charles Babbage
+    - Tarjeta perforada | Punched card
+  - 3 · Programa almacenado y tiempo compartido | Stored program and time-sharing {programa-almacenado-y-tiempo-compartido}
+    - EDSAC | EDSAC
+    - Manchester Baby | Manchester Baby
+    - Alan Turing | Alan Turing
+    - ENIAC | ENIAC
+    - Arquitectura de von Neumann | Von Neumann architecture
+    - Grace Hopper | Grace Hopper
+    - Transistor | Transistor
+    - Circuito integrado | Integrated circuit
+    - Tiempo compartido | Time-sharing
+  - 4 · Internet, software libre y nube | Internet, free software and cloud computing {internet-software-libre-y-nube}
+    - CTSS | CTSS
+    - Multics | Multics
+    - Unix | Unix
+    - ARPANET | ARPANET
+    - Computadora personal | Personal computer
+    - Movimiento del software libre | Free software movement
+    - Proyecto GNU | GNU Project
+    - Linux | Linux
+    - World Wide Web | World Wide Web
+  - 5 · Contrastar dos historias con fuentes primarias | Primary sources in history of computing {contrastar-dos-historias-con-fuentes-primarias}
+    - Archivo oral | Oral history
+    - Prioridad científica | Priority dispute
+    - Crítica de fuentes | Source criticism
+    - Documentos fundacionales | Foundational documents
+      - Notes on the Analytical Engine | Notes on the Analytical Engine
+      - On Computable Numbers | On Computable Numbers
+      - First Draft of a Report on the EDVAC | First Draft of a Report on the EDVAC
+      - As We May Think | As We May Think
+      - A Mathematical Theory of Communication | A Mathematical Theory of Communication
+    - Historia de la inteligencia artificial | History of artificial intelligence
+    - Premio Turing | Turing Award
 - Conocimiento | Philosophy of science and knowledge
-  - 1 · Observación e inferencia | Observation and inference
-  - 2 · Explicación y predicción | Explanation and prediction
-  - 3 · Abstracción y niveles de descripción | Abstraction and levels of description
-  - 4 · Simulación como evidencia | Simulation as evidence
-  - 5 · Evaluar límites de una explicación computacional | Limits of computational explanation
-  - Epistemología | Epistemology
-  - Método científico | Scientific method
-  - Razonamiento inductivo | Inductive reasoning
-  - Inferencia abductiva | Abductive reasoning
-  - Falsacionismo | Falsifiability
-  - Paradigma científico | Paradigm shift
-  - Niveles de abstracción | Abstraction layer
-  - Modelo científico | Scientific modelling
-  - Explicación científica | Scientific explanation
+  - 1 · Observación e inferencia | Observation and inference {observacion-e-inferencia}
+    - Dato empírico | Empirical evidence
+    - Observación cargada de teoría | Theory-ladenness
+    - Regularidad empírica | Empirical regularity
+    - Epistemología | Epistemology
+    - Método científico | Scientific method
+  - 2 · Explicación y predicción | Explanation and prediction {explicacion-y-prediccion}
+    - Modelo deductivo-nomológico | Deductive-nomological model
+    - Predicción novedosa | Novel prediction
+    - Explicación mecanicista | Mechanistic explanation
+    - Razonamiento inductivo | Inductive reasoning
+    - Inferencia abductiva | Abductive reasoning
+    - Paradigma científico | Paradigm shift
+  - 3 · Abstracción y niveles de descripción | Abstraction and levels of description {abstraccion-y-niveles-de-descripcion}
+    - Nivel computacional de Marr | Marr computational level
+    - Nivel algorítmico de Marr | Marr algorithmic level
+    - Nivel de implementación de Marr | Marr implementation level
+    - Niveles de abstracción | Abstraction layer
+    - Modelo científico | Scientific modelling
+  - 4 · Simulación como evidencia | Simulation as evidence {simulacion-como-evidencia}
+    - Experimento numérico | Numerical experiment
+    - Calibración del simulador | Simulator calibration
+    - Validación de modelos | Model validation
+    - Explicación científica | Scientific explanation
+  - 5 · Evaluar límites de una explicación computacional | Limits of computational explanation {evaluar-limites-de-una-explicacion-computacional}
+    - Subdeterminación | Underdetermination
+    - Tesis de Duhem-Quine | Duhem–Quine thesis
+    - Emergencia | Emergence
+    - Realismo científico | Scientific realism
+    - Instrumentalismo | Instrumentalism
+    - Empirismo constructivo | Constructive empiricism
+    - Falsacionismo | Falsifiability
 - Información y significado | Information and meaning
-  - 1 · Símbolo y referente | Symbol and referent
-  - 2 · Sintaxis y semántica | Syntax and semantics
-  - 3 · Representación y contexto | Representation and context
-  - 4 · Fundamentación de símbolos | Symbol grounding problem
-  - 5 · Comparar teorías de representación | Theories of mental representation
-  - Información | Information
-  - Semiótica | Semiotics
-  - Sintaxis | Syntax
-  - Semántica | Semantics
-  - Problema del anclaje de símbolos | Symbol grounding problem
-  - Habitación china | Chinese room
-  - Prueba de Turing | Turing test
-  - Hipótesis del sistema de símbolos físicos | Physical symbol system
-  - Intencionalidad | Intentionality
+  - 1 · Símbolo y referente | Symbol and referent {simbolo-y-referente}
+    - Signo | Sign
+    - Objeto semiótico | Semiotic object
+    - Interpretante | Interpretant
+    - Tipos de signo | Types of signs
+      - Icono | Icon
+      - Índice semiótico | Indexical sign
+      - Símbolo convencional | Conventional symbol
+    - Información | Information
+    - Semiótica | Semiotics
+  - 2 · Sintaxis y semántica | Syntax and semantics {sintaxis-y-semantica}
+    - Denotación | Denotation
+    - Connotación | Connotation
+    - Composicionalidad | Principle of compositionality
+    - Sintaxis | Syntax
+    - Semántica | Semantics
+  - 3 · Representación y contexto | Representation and context {representacion-y-contexto}
+    - Pragmática | Pragmatics
+    - Deixis | Deixis
+    - Contextualismo | Contextualism
+  - 4 · Fundamentación de símbolos | Symbol grounding problem {fundamentacion-de-simbolos}
+    - Cognición situada | Situated cognition
+    - Enactivismo | Enactivism
+    - Representación subsimbólica | Subsymbolic representation
+    - Problema del anclaje de símbolos | Symbol grounding problem
+    - Hipótesis del sistema de símbolos físicos | Physical symbol system
+  - 5 · Comparar teorías de representación | Theories of mental representation {comparar-teorias-de-representacion}
+    - Teleosemántica | Teleosemantics
+    - Semántica inferencial | Inferential role semantics
+    - Externalismo semántico | Semantic externalism
+    - Habitación china | Chinese room
+    - Prueba de Turing | Turing test
+    - Intencionalidad | Intentionality

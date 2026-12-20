@@ -1,6 +1,6 @@
 # Atlas · Ciencias de la Computación
 
-Una biblioteca de investigación: el temario completo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 8.167 temas en total, con 387 fuentes. Atlas no explica nada. Ordena el campo, te dice dónde investigar cada tema y guarda lo que tú descubres.
+Una biblioteca de investigación: el temario completo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 9.271 temas en total, con 387 fuentes. Atlas no explica nada. Ordena el campo, te dice dónde investigar cada tema y guarda lo que tú descubres.
 
 ## Cómo se estudia
 

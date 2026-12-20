@@ -7,101 +7,172 @@ materiales: 63, 64, 65, 76
 # Cálculo y análisis | Calculus and analysis
 
 - Límites | Limits
-  - 1 · Aproximación gráfica | Graphical approximation of limits
-  - 2 · Continuidad | Continuity
-  - 3 · Definición épsilon-delta | Epsilon-delta definition
-  - 4 · Convergencia uniforme | Uniform convergence
-  - 5 · Justificar intercambio de límites | Interchange of limiting operations
-  - Límite | Limit (mathematics)
-  - Límite de una función | Limit of a function
-  - Límite de una sucesión | Limit of a sequence
-  - Límites laterales | One-sided limit
-  - Asíntota | Asymptote
-  - Teorema del valor intermedio | Intermediate value theorem
-  - Continuidad uniforme | Uniform continuity
-  - Números reales y completitud | Completeness of the real numbers
-  - Supremo e ínfimo | Infimum and supremum
+  - 1 · Aproximación gráfica | Graphical approximation of limits {aproximacion-grafica}
+    - Aproximación unilateral | One-sided approximation
+    - Punto de acumulación | Limit point
+    - Límite | Limit (mathematics)
+    - Límite de una función | Limit of a function
+    - Límites laterales | One-sided limit
+  - 2 · Continuidad | Continuity {continuidad}
+    - Discontinuidad evitable | Removable discontinuity
+    - Discontinuidad de salto | Jump discontinuity
+    - Límite de una sucesión | Limit of a sequence
+    - Continuidad uniforme | Uniform continuity
+  - 3 · Definición épsilon-delta | Epsilon-delta definition {definicion-epsilon-delta}
+    - Entorno perforado | Punctured neighborhood
+    - Criterio secuencial | Sequential criterion
+    - Lema del sándwich | Squeeze theorem
+    - Asíntota | Asymptote
+  - 4 · Convergencia uniforme | Uniform convergence {convergencia-uniforme}
+    - Convergencia puntual | Pointwise convergence
+    - Norma supremo | Uniform norm
+    - Criterio M de Weierstrass | Weierstrass M-test
+    - Números reales y completitud | Completeness of the real numbers
+  - 5 · Justificar intercambio de límites | Interchange of limiting operations {justificar-intercambio-de-limites}
+    - Teorema de Moore-Osgood | Moore–Osgood theorem
+    - Límite iterado | Iterated limit
+    - Límite conjunto | Joint limit
+    - Teorema del valor intermedio | Intermediate value theorem
+    - Supremo e ínfimo | Infimum and supremum
 - Derivación | Differentiation
-  - 1 · Pendiente | Slope and tangent line
-  - 2 · Reglas y cadena | Differentiation rules and chain rule
-  - 3 · Taylor y resto | Taylor series and remainder
-  - 4 · Diferenciación implícita | Implicit differentiation
-  - 5 · Acotar error de una aproximación | Approximation error bounds
-  - Derivada | Derivative
-    - Regla de la cadena | Chain rule
-    - Derivada parcial | Partial derivative
-    - Gradiente | Gradient
-  - Regla del producto | Product rule
-  - Regla del cociente | Quotient rule
-  - Regla de la cadena | Chain rule
-  - Teorema del valor medio | Mean value theorem
-  - Regla de L'Hôpital | L'Hôpital's rule
-  - Serie de Taylor | Taylor series
-  - Máximos y mínimos | Maxima and minima
-  - Diferencias finitas | Finite difference
+  - 1 · Pendiente | Slope and tangent line {pendiente}
+    - Recta tangente | Tangent line
+    - Cociente incremental | Difference quotient
+    - Derivada | Derivative
+      - Regla de la cadena | Chain rule
+      - Derivada parcial | Partial derivative
+      - Gradiente | Gradient
+  - 2 · Reglas y cadena | Differentiation rules and chain rule {reglas-y-cadena}
+    - Derivación logarítmica | Logarithmic differentiation
+    - Regla de la inversa | Inverse function rule
+    - Regla del producto | Product rule
+    - Regla del cociente | Quotient rule
+    - Regla de la cadena | Chain rule {regla-de-la-cadena-derivacion}
+    - Regla de L'Hôpital | L'Hôpital's rule
+  - 3 · Taylor y resto | Taylor series and remainder {taylor-y-resto}
+    - Resto de Lagrange | Lagrange remainder
+    - Resto de Peano | Peano remainder
+    - Serie de Taylor | Taylor series
+  - 4 · Diferenciación implícita | Implicit differentiation {diferenciacion-implicita}
+    - Curva implícita | Implicit curve
+    - Teorema de la función implícita | Implicit function theorem
+    - Derivación paramétrica | Parametric differentiation
+    - Máximos y mínimos | Maxima and minima
+    - Diferencias finitas | Finite difference
+  - 5 · Acotar error de una aproximación | Approximation error bounds {acotar-error-de-una-aproximacion}
+    - Error de linealización | Linearization error
+    - Cota de derivada segunda | Second derivative bound
+    - Resto integral | Integral remainder
+    - Teorema del valor medio | Mean value theorem
 - Integración | Integration
-  - 1 · Área y sumas | Area and Riemann sums
-  - 2 · Teorema fundamental | Fundamental theorem of calculus
-  - 3 · Cambios de variable | Change of variables
-  - 4 · Integrales múltiples | Multiple integrals
-  - 5 · Comparar métodos de cuadratura | Numerical quadrature methods
-  - Integral
-    - Teorema fundamental del cálculo | Fundamental theorem of calculus
-    - Integral múltiple | Multiple integral
-  - Suma de Riemann | Riemann sum
-  - Integral indefinida | Antiderivative
-  - Teorema fundamental del cálculo | Fundamental theorem of calculus
-  - Integración por partes | Integration by parts
-  - Integración por sustitución | Integration by substitution
-  - Integral impropia | Improper integral
-  - Integral de Lebesgue | Lebesgue integration
-  - Regla del trapecio | Trapezoidal rule
-  - Regla de Simpson | Simpson's rule
+  - 1 · Área y sumas | Area and Riemann sums {area-y-sumas}
+    - Partición de intervalo | Partition of an interval
+    - Suma de Darboux | Darboux sum
+    - Suma de Riemann | Riemann sum
+  - 2 · Teorema fundamental | Fundamental theorem of calculus {teorema-fundamental}
+    - Primitiva | Antiderivative
+    - Función de acumulación | Accumulation function
+    - Integral indefinida | Antiderivative
+    - Teorema fundamental del cálculo | Fundamental theorem of calculus {teorema-fundamental-del-calculo-integracion}
+  - 3 · Cambios de variable | Change of variables {cambios-de-variable}
+    - Sustitución trigonométrica | Trigonometric substitution
+    - Fracciones parciales | Partial fraction decomposition
+    - Integración por sustitución | Integration by substitution
+  - 4 · Integrales múltiples | Multiple integrals {integrales-multiples}
+    - Teorema de Fubini | Fubini's theorem
+    - Integral triple | Triple integral
+    - Integral iterada | Iterated integral
+    - Integral | Integral
+      - Teorema fundamental del cálculo | Fundamental theorem of calculus
+      - Integral múltiple | Multiple integral
+    - Integración por partes | Integration by parts
+    - Integral impropia | Improper integral
+    - Integral de Lebesgue | Lebesgue integration
+  - 5 · Comparar métodos de cuadratura | Numerical quadrature methods {comparar-metodos-de-cuadratura}
+    - Regla del trapecio | Trapezoidal rule
+    - Regla de Simpson | Simpson's rule
+    - Cuadratura gaussiana | Gaussian quadrature
 - Varias variables | Multivariable calculus
-  - 1 · Superficies | Surfaces
-  - 2 · Derivadas parciales | Partial derivatives
-  - 3 · Gradientes y jacobianos | Gradients and Jacobians
-  - 4 · Hessianos y curvatura | Hessians and curvature
-  - 5 · Estudiar sensibilidad local | Local sensitivity analysis
-  - Cálculo multivariable | Multivariable calculus
-  - Derivada parcial | Partial derivative
-  - Gradiente | Gradient
-  - Derivada direccional | Directional derivative
-  - Matriz jacobiana | Jacobian matrix and determinant
-  - Matriz hessiana | Hessian matrix
-  - Multiplicadores de Lagrange | Lagrange multiplier
-  - Integral de línea | Line integral
-  - Teorema de la divergencia | Divergence theorem
-  - Teorema de Stokes | Stokes' theorem
+  - 1 · Superficies | Surfaces {superficies}
+    - Curva de nivel | Level curve
+    - Gráfica de superficie | Surface plot
+    - Plano tangente | Tangent plane
+    - Cálculo multivariable | Multivariable calculus
+  - 2 · Derivadas parciales | Partial derivatives {derivadas-parciales}
+    - Derivada mixta | Mixed partial derivative
+    - Teorema de Schwarz | Symmetry of second derivatives
+    - Derivada parcial | Partial derivative {derivada-parcial-varias-variables}
+    - Gradiente | Gradient {gradiente-varias-variables}
+    - Derivada direccional | Directional derivative
+    - Integral de línea | Line integral
+  - 3 · Gradientes y jacobianos | Gradients and Jacobians {gradientes-y-jacobianos}
+    - Diferencial total | Total derivative
+    - Jacobiano de composición | Jacobian chain rule
+    - Matriz jacobiana | Jacobian matrix and determinant
+  - 4 · Hessianos y curvatura | Hessians and curvature {hessianos-y-curvatura}
+    - Punto de silla | Saddle point
+    - Criterio de la segunda derivada | Second derivative test
+    - Matriz hessiana | Hessian matrix
+    - Multiplicadores de Lagrange | Lagrange multiplier
+    - Teorema de la divergencia | Divergence theorem
+    - Teorema de Stokes | Stokes' theorem
+  - 5 · Estudiar sensibilidad local | Local sensitivity analysis {estudiar-sensibilidad-local}
+    - Elasticidad local | Local elasticity
+    - Derivada de Fréchet | Fréchet derivative
+    - Derivada de Gâteaux | Gateaux derivative
 - Ecuaciones diferenciales | Differential equations
-  - 1 · Tasa de cambio | Rate of change
-  - 2 · Variables separables | Separable equations
-  - 3 · Sistemas lineales | Linear systems of differential equations
-  - 4 · Estabilidad y rigidez | Stability and stiffness
-  - 5 · Comparar integradores en una dinámica | Numerical integrators for dynamics
-  - Ecuación diferencial ordinaria | Ordinary differential equation
-  - Problema de valor inicial | Initial value problem
-  - Ecuación lineal de primer orden | Linear differential equation
-  - Oscilador armónico | Harmonic oscillator
-  - Retrato de fase | Phase portrait
-  - Ecuación diferencial rígida | Stiff equation
-  - Ecuación diferencial parcial | Partial differential equation
-    - Ecuación del calor | Heat equation
-    - Ecuación de onda | Wave equation
-  - Sistema dinámico | Dynamical system
-  - Caos | Chaos theory
-- Series
-  - 1 · Sumas parciales | Partial sums
-  - 2 · Serie geométrica | Geometric series
-  - 3 · Criterios de convergencia | Convergence tests
-  - 4 · Series de potencias | Power series
-  - 5 · Medir efecto del truncamiento | Truncation error
-  - Sucesiones | Sequence
-  - Serie de Taylor | Taylor series
-  - Serie de Fourier | Fourier series
-  - Serie matemática | Series (mathematics)
-  - Serie armónica | Harmonic series (mathematics)
-  - Criterio del cociente | Ratio test
-  - Serie de potencias | Power series
-  - Radio de convergencia | Radius of convergence
-  - Notación asintótica | Asymptotic analysis
+  - 1 · Tasa de cambio | Rate of change {tasa-de-cambio}
+    - Campo de pendientes | Slope field
+    - Orden diferencial | Order of a differential equation
+    - Problema de valor inicial | Initial value problem
+  - 2 · Variables separables | Separable equations {variables-separables}
+    - Solución de equilibrio | Equilibrium solution
+    - Factor integrante | Integrating factor
+    - Modelo logístico | Logistic equation
+  - 3 · Sistemas lineales | Linear systems of differential equations {sistemas-lineales}
+    - Matriz fundamental | Fundamental matrix {matriz-fundamental-a05}
+    - Exponencial matricial | Matrix exponential
+    - Ecuación diferencial ordinaria | Ordinary differential equation
+    - Ecuación lineal de primer orden | Linear differential equation
+    - Retrato de fase | Phase portrait
+    - Ecuación diferencial parcial | Partial differential equation
+      - Ecuación del calor | Heat equation
+      - Ecuación de onda | Wave equation
+    - Sistema dinámico | Dynamical system
+  - 4 · Estabilidad y rigidez | Stability and stiffness {estabilidad-y-rigidez}
+    - Estabilidad de Lyapunov | Lyapunov stability {estabilidad-de-lyapunov-a05}
+    - Región de estabilidad | Stability region
+    - Problema rígido | Stiff equation
+    - Ecuación diferencial rígida | Stiff equation
+    - Caos | Chaos theory
+  - 5 · Comparar integradores en una dinámica | Numerical integrators for dynamics {comparar-integradores-en-una-dinamica}
+    - Euler implícito | Backward Euler method
+    - Verlet | Verlet integration
+    - Adams-Bashforth | Adams–Bashforth method
+    - Oscilador armónico | Harmonic oscillator
+- Series | Series
+  - 1 · Sumas parciales | Partial sums {sumas-parciales}
+    - Serie telescópica | Telescoping series
+    - Cola de serie | Series tail
+    - Sucesiones | Sequence
+  - 2 · Serie geométrica | Geometric series {serie-geometrica}
+    - Razón común | Common ratio
+    - Suma geométrica finita | Finite geometric sum
+    - Serie de Neumann | Neumann series
+    - Serie de Taylor | Taylor series {serie-de-taylor-series}
+    - Serie de Fourier | Fourier series
+    - Serie matemática | Series (mathematics)
+    - Serie armónica | Harmonic series (mathematics)
+  - 3 · Criterios de convergencia | Convergence tests {criterios-de-convergencia}
+    - Criterio de la raíz | Root test
+    - Criterio integral | Integral test
+    - Criterio del cociente | Ratio test
+  - 4 · Series de potencias | Power series {series-de-potencias}
+    - Radio de convergencia | Radius of convergence
+    - Intervalo de convergencia | Interval of convergence
+    - Serie de potencias | Power series
+  - 5 · Medir efecto del truncamiento | Truncation error {medir-efecto-del-truncamiento}
+    - Serie alternante | Alternating series
+    - Cota de Leibniz | Alternating series estimation theorem
+    - Fenómeno de Gibbs | Gibbs phenomenon
+    - Notación asintótica | Asymptotic analysis
