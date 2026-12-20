@@ -399,3 +399,23 @@
 399. [RISC-V International · Instruction encodings](https://github.com/riscv/riscv-opcodes) — repositorio · Inglés
 400. [Intel · Intrinsics Guide](https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html) — web · Inglés
 401. [SkyWater · SKY130 high density standard cells](https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/README.html) — web · Inglés
+402. [Linux man-pages · System calls](https://man7.org/linux/man-pages/man2/syscalls.2.html) — web · Inglés
+403. [Linux Kernel · The /proc filesystem](https://docs.kernel.org/filesystems/proc.html) — web · Inglés
+404. [Linux · socket(7)](https://man7.org/linux/man-pages/man7/socket.7.html) — web · Inglés
+405. [Linux · tcp(7)](https://man7.org/linux/man-pages/man7/tcp.7.html) — web · Inglés
+406. [Linux · ip(7)](https://man7.org/linux/man-pages/man7/ip.7.html) — web · Inglés
+407. [⭐ MPICH · MPI routines](https://www.mpich.org/static/docs/latest/) — web · Inglés
+408. [OpenMP API Specification 5.2](https://www.openmp.org/spec-html/5.2/openmp.html) — web · Inglés
+409. [PostgreSQL · SQL commands](https://www.postgresql.org/docs/current/sql-commands.html) — web · Inglés
+410. [PostgreSQL · Functions and operators](https://www.postgresql.org/docs/current/functions.html) — web · Inglés
+411. [IANA · HTTP Status Code Registry](https://www.iana.org/assignments/http-status-codes) — web · Inglés
+412. [IANA · Domain Name System Parameters](https://www.iana.org/assignments/dns-parameters) — web · Inglés
+413. [OASIS · MQTT 5.0](https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html) — web · Inglés
+414. [gRPC · Status codes](https://grpc.io/docs/guides/status-codes/) — web · Inglés
+415. [Redis · Commands](https://redis.io/docs/latest/commands/) — web · Inglés
+416. [Linux · perf(1)](https://man7.org/linux/man-pages/man1/perf.1.html) — web · Inglés
+417. [Slurm · Man pages](https://slurm.schedmd.com/man_index.html) — web · Inglés
+418. [etcd · API guide](https://etcd.io/docs/v3.5/learning/api/) — web · Inglés
+419. [libuv · API documentation](https://docs.libuv.org/en/v1.x/) — web · Inglés
+420. [NIST · Assessing Product Reliability](https://www.itl.nist.gov/div898/handbook/apr/apr.htm) — web · Inglés
+421. [SimPy · API reference](https://simpy.readthedocs.io/en/latest/api_reference/index.html) — web · Inglés

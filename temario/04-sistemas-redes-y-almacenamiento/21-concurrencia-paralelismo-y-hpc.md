@@ -3,112 +3,476 @@ area: 21
 base: 12, 20
 nota: Para el rendimiento de GPU y cachés, añade 19.
 prueba: Paraleliza un histograma. Comprueba igualdad con la salida secuencial y explica la aceleración con uno, dos y cuatro trabajadores.
-materiales: 90, 109, 110, 94
+materiales: 90, 109, 110, 94, 314, 407, 408, 417
 ---
 # Concurrencia, paralelismo y HPC | Concurrency, parallelism and high-performance computing
 
 - Concurrencia | Concurrency
-  - 1 · Procesos e hilos | Processes and threads
-  - 2 · Intercalado y carreras | Interleaving and race conditions
-  - 3 · Exclusión mutua | Mutual exclusion
-  - 4 · Interbloqueo e inanición | Deadlock and starvation
-  - 5 · Reproducir un intercalado fallido | Reproducing a failing interleaving
-  - Programación concurrente | Concurrent computing
-  - Hilo de ejecución | Thread (computing)
-  - POSIX threads | Pthreads
-  - Hilos verdes | Green thread
-  - Corrutina | Coroutine
-  - Async/await
-  - Condición de carrera | Race condition
-  - Carrera de datos | Data race
-  - ThreadSanitizer
-  - Bloqueo activo | Livelock
-  - Inanición | Starvation (computer science)
-  - Condiciones de Coffman | Deadlock (computer science)
+  - 1 · Procesos e hilos | Processes and threads {procesos-e-hilos}
+    - Hilos POSIX de ejecución | POSIX threads
+      - pthread_create | pthread_create
+      - pthread_join | pthread_join
+      - pthread_exit | pthread_exit
+      - pthread_detach | pthread_detach
+      - pthread_self | pthread_self
+      - pthread_equal | pthread_equal
+    - Memoria local de hilo | Thread-local storage
+    - Equipo OpenMP | OpenMP team
+    - Programación concurrente | Concurrent computing
+    - Hilo de ejecución | Thread (computing)
+    - POSIX threads | Pthreads
+    - Hilos verdes | Green thread
+    - ThreadSanitizer | ThreadSanitizer
+  - 2 · Intercalado y carreras | Interleaving and race conditions {intercalado-y-carreras}
+    - Acceso conflictivo | Conflicting access
+    - Atomicidad de operación | Operation atomicity
+    - Happens-before | Happens-before
+    - Condición de carrera | Race condition
+    - Carrera de datos | Data race
+  - 3 · Exclusión mutua | Mutual exclusion {exclusion-mutua}
+    - Dekker | Dekker
+    - Peterson | Peterson
+    - Panadería de Lamport | Lamport's bakery algorithm
+    - Corrutina | Coroutine
+  - 4 · Interbloqueo e inanición | Deadlock and starvation {interbloqueo-e-inanicion}
+    - Condiciones de Coffman | Deadlock (computer science)
+      - Exclusión de recurso | Mutual exclusion
+      - Retención y espera | Hold and wait
+      - Sin apropiación | No preemption
+      - Espera circular | Circular wait
+    - Livelock | Livelock
+    - Inversión de prioridad | Priority inversion
+    - Async/await | Async/await
+    - Bloqueo activo | Livelock
+    - Inanición | Starvation (computer science)
+  - 5 · Reproducir un intercalado fallido | Reproducing a failing interleaving {reproducir-un-intercalado-fallido}
+    - rr | rr {rr-a21}
+    - CHESS | CHESS
+    - Loom | Loom
+    - Helgrind | Helgrind
 - Sincronización | Synchronization
-  - 1 · Sección crítica | Critical section
-  - 2 · Mutex y semáforos | Mutexes and semaphores
-  - 3 · Barreras y monitores | Barriers and monitors
-  - 4 · Atómicos y orden de memoria | Atomics and memory ordering
-  - 5 · Comparar garantías de progreso | Progress guarantees
-  - Condición de carrera | Race condition
-  - Exclusión mutua | Mutual exclusion
-  - Semáforo | Semaphore (programming)
-  - Monitor | Monitor (synchronization)
-  - Interbloqueo | Deadlock
-  - Problema de los filósofos | Dining philosophers problem
-  - Estructuras sin bloqueo | Non-blocking algorithm
-  - Mutex | Lock (computer science)
-  - Cerrojo giratorio | Spinlock
-  - Variable de condición | Condition variable
-  - Barrera | Barrier (computer science)
-  - Cerrojo de lectura y escritura | Readers–writer lock
-  - Comparar e intercambiar | Compare-and-swap
-  - Problema ABA | ABA problem
-  - Algoritmos sin bloqueo | Non-blocking algorithm
-  - Modelo de memoria de C11 | Memory model (programming)
-  - Barrera de memoria | Memory barrier
-  - RCU | Read-copy-update
-  - Memoria transaccional | Transactional memory
-- Modelos | Concurrency models
-  - 1 · Tareas independientes | Independent tasks
-  - 2 · Productor y consumidor | Producer-consumer problem
-  - 3 · Actores y canales | Actors and channels
-  - 4 · Robo de trabajo | Work stealing
-  - 5 · Medir equilibrio de carga | Load balancing
-  - Taxonomía de Flynn | Flynn's taxonomy
-  - Ley de Gustafson | Gustafson's law
-  - Modelo de actores | Actor model
-  - Procesos secuenciales comunicantes | Communicating sequential processes
-  - Canales de Go | Go (programming language)
-  - Futuros y promesas | Futures and promises
-  - Grupo de hilos | Thread pool
-  - Fork-join | Fork–join model
-  - Modelo BSP | Bulk synchronous parallel
-  - Modelo PRAM | Parallel RAM
+  - 1 · Sección crítica | Critical section {seccion-critica}
+    - Región de entrada | Entry section
+    - Región de salida | Exit section
+    - Espera activa | Busy waiting
+    - Condición de carrera | Race condition {condicion-de-carrera-sincronizacion}
+    - Exclusión mutua | Mutual exclusion {exclusion-mutua-sincronizacion}
+    - Interbloqueo | Deadlock
+    - Problema de los filósofos | Dining philosophers problem
+    - Variable de condición | Condition variable
+  - 2 · Mutex y semáforos | Mutexes and semaphores {mutex-y-semaforos}
+    - Mutex POSIX | POSIX mutex
+      - pthread_mutex_init | pthread_mutex_init
+      - pthread_mutex_lock | pthread_mutex_lock
+      - pthread_mutex_trylock | pthread_mutex_trylock
+      - pthread_mutex_unlock | pthread_mutex_unlock
+      - pthread_mutex_destroy | pthread_mutex_destroy
+    - Semáforos POSIX | POSIX semaphores
+      - sem_init | sem_init
+      - sem_wait | sem_wait
+      - sem_post | sem_post
+      - sem_trywait | sem_trywait
+      - sem_destroy | sem_destroy
+    - futex | futex
+    - Semáforo | Semaphore (programming)
+    - Mutex | Lock (computer science)
+    - Cerrojo de lectura y escritura | Readers–writer lock
+  - 3 · Barreras y monitores | Barriers and monitors {barreras-y-monitores}
+    - Condiciones POSIX | POSIX conditions
+      - pthread_cond_wait | pthread_cond_wait
+      - pthread_cond_signal | pthread_cond_signal
+      - pthread_cond_broadcast | pthread_cond_broadcast
+    - Barrera cíclica | Cyclic barrier
+    - Despertar espurio | Spurious wakeup
+    - Monitor | Monitor (synchronization)
+    - Estructuras sin bloqueo | Non-blocking algorithm
+    - Cerrojo giratorio | Spinlock
+    - Barrera | Barrier (computer science)
+    - Algoritmos sin bloqueo | Non-blocking algorithm
+  - 4 · Atómicos y orden de memoria | Atomics and memory ordering {atomicos-y-orden-de-memoria}
+    - stdatomic.h | stdatomic.h
+      - atomic_load | atomic_load
+      - atomic_store | atomic_store
+      - atomic_exchange | atomic_exchange
+      - atomic_compare_exchange_strong | atomic_compare_exchange_strong
+      - atomic_fetch_add | atomic_fetch_add
+      - atomic_thread_fence | atomic_thread_fence
+    - Órdenes de C | C memory orders
+      - relaxed | relaxed
+      - acquire | acquire
+      - release | release
+      - acq_rel | acq_rel
+      - seq_cst | seq_cst
+    - Problema ABA | ABA problem
+    - Comparar e intercambiar | Compare-and-swap {comparar-e-intercambiar-sincronizacion}
+    - Modelo de memoria de C11 | Memory model (programming)
+    - Barrera de memoria | Memory barrier
+    - Memoria transaccional | Transactional memory
+  - 5 · Comparar garantías de progreso | Progress guarantees {comparar-garantias-de-progreso}
+    - Wait-free | Wait-free
+    - Lock-free | Lock-free
+    - Obstruction-free | Obstruction-free
+    - RCU | Read-copy-update
+- Modelos | Concurrency models {modelos-concurrencia-paralelismo-y-hpc}
+  - 1 · Tareas independientes | Independent tasks {tareas-independientes}
+    - Fork-join | Fork–join model
+    - Future | Future
+    - Promise | Promise
+    - Pool de hilos | Thread pool
+    - Taxonomía de Flynn | Flynn's taxonomy
+  - 2 · Productor y consumidor | Producer-consumer problem {productor-y-consumidor}
+    - Cola acotada | Bounded queue
+    - SPSC | SPSC
+    - MPSC | MPSC
+    - MPMC | MPMC
+    - Procesos secuenciales comunicantes | Communicating sequential processes
+  - 3 · Actores y canales | Actors and channels {actores-y-canales}
+    - Erlang OTP | Erlang OTP
+    - Akka | Akka
+    - CSP | CSP
+    - Canal sin búfer | Unbuffered channel
+    - Modelo de actores | Actor model
+    - Canales de Go | Go (programming language)
+    - Futuros y promesas | Futures and promises
+  - 4 · Robo de trabajo | Work stealing {robo-de-trabajo}
+    - Chase-Lev | Chase-Lev
+    - Cilk | Cilk
+    - oneTBB | oneTBB
+    - Ley de Gustafson | Gustafson's law
+  - 5 · Medir equilibrio de carga | Load balancing {medir-equilibrio-de-carga}
+    - OpenMP schedule | OpenMP schedule
+      - static | static {static-a21}
+      - dynamic | dynamic
+      - guided | guided
+      - runtime | runtime
+      - auto | auto
+    - Granularidad de tarea | Task granularity
+    - Tiempo de inactividad | Idle time {tiempo-de-inactividad-a21}
+    - Grupo de hilos | Thread pool
+    - Modelo BSP | Bulk synchronous parallel
+    - Modelo PRAM | Parallel RAM
 - Paralelismo de datos | Data parallelism
-  - 1 · Partición | Data partitioning
-  - 2 · Mapeo y reducción | Map and reduce
-  - 3 · Prefijos paralelos | Parallel prefix sum
-  - 4 · Algoritmos sensibles a caché | Cache-oblivious algorithms
-  - 5 · Contrastar tráfico de memoria | Memory traffic
-  - Paralelismo de tareas | Task parallelism
-  - MapReduce
-  - Vectorización SIMD | Automatic vectorization
-  - Suma de prefijos | Prefix sum
-  - Reducción paralela | Reduction operator
-  - Algoritmo vergonzosamente paralelo | Embarrassingly parallel
-  - Algoritmos ajenos a la caché | Cache-oblivious algorithm
-  - Multiplicación de matrices por bloques | Loop nest optimization
-- GPU | GPU programming
-  - 1 · Hilos y bloques | Threads and blocks
-  - 2 · Transferencias | Host-device transfers
-  - 3 · Acceso coalescente | Memory coalescing
-  - 4 · Fusión de núcleos y ocupación | Kernel fusion and occupancy
-  - 5 · Analizar trazas de ejecución | GPU execution traces
-  - GPGPU | General-purpose computing on graphics processing units
-  - CUDA
-  - OpenCL
-  - Warp | Single instruction, multiple threads
-  - Memoria compartida de GPU | GPU memory hierarchy
-  - Ocupación de la GPU | Occupancy (GPU)
-  - Divergencia de hilos | Thread divergence
-  - Tensor Cores | Tensor core
-  - ROCm
+  - 1 · Partición | Data partitioning {particion}
+    - Distribución por bloques | Block distribution
+    - Distribución cíclica | Cyclic distribution
+    - Bloque cíclico | Block-cyclic distribution
+  - 2 · Mapeo y reducción | Map and reduce {mapeo-y-reduccion}
+    - Reducción en árbol | Tree reduction
+    - Reducción segmentada | Segmented reduction
+    - Combinador local | Local combiner
+    - MapReduce | MapReduce
+    - Vectorización SIMD | Automatic vectorization
+    - Reducción paralela | Reduction operator
+  - 3 · Prefijos paralelos | Parallel prefix sum {prefijos-paralelos}
+    - Scan inclusivo | Inclusive scan
+    - Scan exclusivo | Exclusive scan
+    - Blelloch | Blelloch
+    - Hillis-Steele | Hillis-Steele
+    - Paralelismo de tareas | Task parallelism
+    - Suma de prefijos | Prefix sum
+    - Algoritmo vergonzosamente paralelo | Embarrassingly parallel
+  - 4 · Algoritmos sensibles a caché | Cache-oblivious algorithms {algoritmos-sensibles-a-cache}
+    - Cache-oblivious | Cache-oblivious
+    - Transposición bloqueada | Blocked transpose
+    - Multiplicación por teselas | Tiled multiplication
+    - Algoritmos ajenos a la caché | Cache-oblivious algorithm
+    - Multiplicación de matrices por bloques | Loop nest optimization
+  - 5 · Contrastar tráfico de memoria | Memory traffic {contrastar-trafico-de-memoria}
+    - MPI · Ventanas | MPI windows
+      - MPI_WIN_BASE … MPI_WIN_NULL_COPY_FN | MPI_WIN_BASE … MPI_WIN_NULL_COPY_FN
+        - MPI_WIN_BASE | MPI_WIN_BASE
+        - MPI_WIN_CREATE_FLAVOR | MPI_WIN_CREATE_FLAVOR
+        - MPI_WIN_DISP_UNIT | MPI_WIN_DISP_UNIT
+        - MPI_WIN_DUP_FN | MPI_WIN_DUP_FN
+        - MPI_WIN_FLAVOR_ALLOCATE | MPI_WIN_FLAVOR_ALLOCATE
+        - MPI_WIN_FLAVOR_CREATE | MPI_WIN_FLAVOR_CREATE
+        - MPI_WIN_FLAVOR_DYNAMIC | MPI_WIN_FLAVOR_DYNAMIC
+        - MPI_WIN_FLAVOR_SHARED | MPI_WIN_FLAVOR_SHARED
+        - MPI_WIN_MODEL | MPI_WIN_MODEL
+        - MPI_WIN_NULL | MPI_WIN_NULL
+        - MPI_WIN_NULL_COPY_FN | MPI_WIN_NULL_COPY_FN
+      - MPI_WIN_NULL_DELETE_FN … MPI_Win_create_dynamic | MPI_WIN_NULL_DELETE_FN … MPI_Win_create_dynamic
+        - MPI_WIN_NULL_DELETE_FN | MPI_WIN_NULL_DELETE_FN
+        - MPI_WIN_SEPARATE | MPI_WIN_SEPARATE
+        - MPI_WIN_SIZE | MPI_WIN_SIZE
+        - MPI_WIN_UNIFIED | MPI_WIN_UNIFIED
+        - MPI_Win_allocate | MPI_Win_allocate
+        - MPI_Win_allocate_shared | MPI_Win_allocate_shared
+        - MPI_Win_attach | MPI_Win_attach
+        - MPI_Win_call_errhandler | MPI_Win_call_errhandler
+        - MPI_Win_complete | MPI_Win_complete
+        - MPI_Win_create | MPI_Win_create
+        - MPI_Win_create_dynamic | MPI_Win_create_dynamic
+      - MPI_Win_create_errhandler … MPI_Win_free_keyval | MPI_Win_create_errhandler … MPI_Win_free_keyval
+        - MPI_Win_create_errhandler | MPI_Win_create_errhandler
+        - MPI_Win_create_keyval | MPI_Win_create_keyval
+        - MPI_Win_delete_attr | MPI_Win_delete_attr
+        - MPI_Win_detach | MPI_Win_detach
+        - MPI_Win_fence | MPI_Win_fence
+        - MPI_Win_flush | MPI_Win_flush
+        - MPI_Win_flush_all | MPI_Win_flush_all
+        - MPI_Win_flush_local | MPI_Win_flush_local
+        - MPI_Win_flush_local_all | MPI_Win_flush_local_all
+        - MPI_Win_free | MPI_Win_free
+        - MPI_Win_free_keyval | MPI_Win_free_keyval
+      - MPI_Win_fromint … MPI_Win_set_errhandler | MPI_Win_fromint … MPI_Win_set_errhandler
+        - MPI_Win_fromint | MPI_Win_fromint
+        - MPI_Win_get_attr | MPI_Win_get_attr
+        - MPI_Win_get_errhandler | MPI_Win_get_errhandler
+        - MPI_Win_get_group | MPI_Win_get_group
+        - MPI_Win_get_info | MPI_Win_get_info
+        - MPI_Win_get_name | MPI_Win_get_name
+        - MPI_Win_lock | MPI_Win_lock
+        - MPI_Win_lock_all | MPI_Win_lock_all
+        - MPI_Win_post | MPI_Win_post
+        - MPI_Win_set_attr | MPI_Win_set_attr
+        - MPI_Win_set_errhandler | MPI_Win_set_errhandler
+      - MPI_Win_set_info … MPI_Win_wait | MPI_Win_set_info … MPI_Win_wait
+        - MPI_Win_set_info | MPI_Win_set_info
+        - MPI_Win_set_name | MPI_Win_set_name
+        - MPI_Win_shared_query | MPI_Win_shared_query
+        - MPI_Win_start | MPI_Win_start
+        - MPI_Win_sync | MPI_Win_sync
+        - MPI_Win_test | MPI_Win_test
+        - MPI_Win_toint | MPI_Win_toint
+        - MPI_Win_unlock | MPI_Win_unlock
+        - MPI_Win_unlock_all | MPI_Win_unlock_all
+        - MPI_Win_wait | MPI_Win_wait
+    - Tráfico de lectura | Read traffic
+    - Tráfico de escritura | Write traffic
+- GPU | GPU programming {gpu-concurrencia-paralelismo-y-hpc}
+  - 1 · Hilos y bloques | Threads and blocks {hilos-y-bloques}
+    - Índices CUDA | CUDA indices
+      - threadIdx | threadIdx
+      - blockIdx | blockIdx
+      - blockDim | blockDim
+      - gridDim | gridDim
+    - SM | SM
+    - CTA | CTA
+    - Warp | Single instruction, multiple threads
+    - Divergencia de hilos | Thread divergence
+  - 2 · Transferencias | Host-device transfers {transferencias}
+    - CUDA Runtime | CUDA Runtime
+      - cudaMalloc | cudaMalloc
+      - cudaFree | cudaFree
+      - cudaMemcpy | cudaMemcpy
+      - cudaMemcpyAsync | cudaMemcpyAsync
+      - cudaHostAlloc | cudaHostAlloc
+      - cudaMemset | cudaMemset
+    - Memoria anclada | Pinned memory
+    - Memoria unificada | Unified memory {memoria-unificada-a21}
+  - 3 · Acceso coalescente | Memory coalescing {acceso-coalescente}
+    - Transacción de warp | Warp transaction
+    - Conflicto de bancos GPU | GPU bank conflict
+    - Acceso contiguo | Contiguous access
+    - CUDA | CUDA {cuda-gpu}
+    - OpenCL | OpenCL
+    - Memoria compartida de GPU | GPU memory hierarchy
+  - 4 · Fusión de núcleos y ocupación | Kernel fusion and occupancy {fusion-de-nucleos-y-ocupacion}
+    - Divergencia de warp | Warp divergence
+    - Fusión horizontal | Horizontal fusion
+    - Fusión vertical | Vertical fusion
+    - Tensor Cores | Tensor core
+  - 5 · Analizar trazas de ejecución | GPU execution traces {analizar-trazas-de-ejecucion}
+    - Nsight Systems | Nsight Systems
+    - Nsight Compute | Nsight Compute
+    - ROCm Profiler | ROCm Profiler
+    - GPGPU | General-purpose computing on graphics processing units
+    - Ocupación de la GPU | Occupancy (GPU)
+    - ROCm | ROCm
 - HPC | High-performance computing
-  - 1 · Nodo y clúster | Node and cluster
-  - 2 · Mensajes MPI | MPI message passing
-  - 3 · Colectivas y dominios | Collective operations and domain decomposition
-  - 4 · Escalado fuerte y débil | Strong and weak scaling
-  - 5 · Medir coste de comunicación | Communication cost
-  - OpenMP
-  - MPI | Message Passing Interface
-  - Computación de alto rendimiento | High-performance computing
-  - Supercomputadora | Supercomputer
-  - Red de interconexión | Interconnect (integrated circuits)
-    - InfiniBand
-  - Slurm | Slurm Workload Manager
-  - LINPACK | LINPACK benchmarks
-  - TOP500
-  - BLAS | Basic Linear Algebra Subprograms
-  - LAPACK
+  - 1 · Nodo y clúster | Node and cluster {nodo-y-cluster}
+    - Slurm | Slurm Workload Manager
+      - salloc | salloc
+      - sbatch | sbatch
+      - srun | srun
+      - squeue | squeue
+      - scontrol | scontrol
+      - sacct | sacct
+      - sinfo | sinfo
+      - scancel | scancel
+    - MPI · Grupos | MPI groups
+      - MPI_GROUP_EMPTY … MPI_Group_incl | MPI_GROUP_EMPTY … MPI_Group_incl
+        - MPI_GROUP_EMPTY | MPI_GROUP_EMPTY
+        - MPI_GROUP_NULL | MPI_GROUP_NULL
+        - MPI_Group_compare | MPI_Group_compare
+        - MPI_Group_difference | MPI_Group_difference
+        - MPI_Group_excl | MPI_Group_excl
+        - MPI_Group_free | MPI_Group_free
+        - MPI_Group_from_session_pset | MPI_Group_from_session_pset
+        - MPI_Group_fromint | MPI_Group_fromint
+        - MPI_Group_incl | MPI_Group_incl
+      - MPI_Group_intersection … MPI_Group_union | MPI_Group_intersection … MPI_Group_union
+        - MPI_Group_intersection | MPI_Group_intersection
+        - MPI_Group_range_excl | MPI_Group_range_excl
+        - MPI_Group_range_incl | MPI_Group_range_incl
+        - MPI_Group_rank | MPI_Group_rank
+        - MPI_Group_size | MPI_Group_size
+        - MPI_Group_toint | MPI_Group_toint
+        - MPI_Group_translate_ranks | MPI_Group_translate_ranks
+        - MPI_Group_union | MPI_Group_union
+    - MPI · Comunicadores | MPI communicators
+      - MPI_COMM_DUP_FN … MPI_Comm_call_errhandler | MPI_COMM_DUP_FN … MPI_Comm_call_errhandler
+        - MPI_COMM_DUP_FN | MPI_COMM_DUP_FN
+        - MPI_COMM_NULL | MPI_COMM_NULL
+        - MPI_COMM_NULL_COPY_FN | MPI_COMM_NULL_COPY_FN
+        - MPI_COMM_NULL_DELETE_FN | MPI_COMM_NULL_DELETE_FN
+        - MPI_COMM_SELF | MPI_COMM_SELF
+        - MPI_COMM_TYPE_SHARED | MPI_COMM_TYPE_SHARED
+        - MPI_COMM_WORLD | MPI_COMM_WORLD
+        - MPI_Comm_accept | MPI_Comm_accept
+        - MPI_Comm_attach_buffer | MPI_Comm_attach_buffer
+        - MPI_Comm_call_errhandler | MPI_Comm_call_errhandler
+      - MPI_Comm_compare … MPI_Comm_disconnect | MPI_Comm_compare … MPI_Comm_disconnect
+        - MPI_Comm_compare | MPI_Comm_compare
+        - MPI_Comm_connect | MPI_Comm_connect
+        - MPI_Comm_create | MPI_Comm_create
+        - MPI_Comm_create_errhandler | MPI_Comm_create_errhandler
+        - MPI_Comm_create_from_group | MPI_Comm_create_from_group
+        - MPI_Comm_create_group | MPI_Comm_create_group
+        - MPI_Comm_create_keyval | MPI_Comm_create_keyval
+        - MPI_Comm_delete_attr | MPI_Comm_delete_attr
+        - MPI_Comm_detach_buffer | MPI_Comm_detach_buffer
+        - MPI_Comm_disconnect | MPI_Comm_disconnect
+      - MPI_Comm_dup … MPI_Comm_get_name | MPI_Comm_dup … MPI_Comm_get_name
+        - MPI_Comm_dup | MPI_Comm_dup
+        - MPI_Comm_dup_with_info | MPI_Comm_dup_with_info
+        - MPI_Comm_flush_buffer | MPI_Comm_flush_buffer
+        - MPI_Comm_free | MPI_Comm_free
+        - MPI_Comm_free_keyval | MPI_Comm_free_keyval
+        - MPI_Comm_fromint | MPI_Comm_fromint
+        - MPI_Comm_get_attr | MPI_Comm_get_attr
+        - MPI_Comm_get_errhandler | MPI_Comm_get_errhandler
+        - MPI_Comm_get_info | MPI_Comm_get_info
+        - MPI_Comm_get_name | MPI_Comm_get_name
+      - MPI_Comm_get_parent … MPI_Comm_set_attr | MPI_Comm_get_parent … MPI_Comm_set_attr
+        - MPI_Comm_get_parent | MPI_Comm_get_parent
+        - MPI_Comm_group | MPI_Comm_group
+        - MPI_Comm_idup | MPI_Comm_idup
+        - MPI_Comm_idup_with_info | MPI_Comm_idup_with_info
+        - MPI_Comm_iflush_buffer | MPI_Comm_iflush_buffer
+        - MPI_Comm_join | MPI_Comm_join
+        - MPI_Comm_rank | MPI_Comm_rank
+        - MPI_Comm_remote_group | MPI_Comm_remote_group
+        - MPI_Comm_remote_size | MPI_Comm_remote_size
+        - MPI_Comm_set_attr | MPI_Comm_set_attr
+      - MPI_Comm_set_errhandler … MPI_Comm_toint | MPI_Comm_set_errhandler … MPI_Comm_toint
+        - MPI_Comm_set_errhandler | MPI_Comm_set_errhandler
+        - MPI_Comm_set_info | MPI_Comm_set_info
+        - MPI_Comm_set_name | MPI_Comm_set_name
+        - MPI_Comm_size | MPI_Comm_size
+        - MPI_Comm_spawn | MPI_Comm_spawn
+        - MPI_Comm_spawn_multiple | MPI_Comm_spawn_multiple
+        - MPI_Comm_split | MPI_Comm_split
+        - MPI_Comm_split_type | MPI_Comm_split_type
+        - MPI_Comm_test_inter | MPI_Comm_test_inter
+        - MPI_Comm_toint | MPI_Comm_toint
+    - LINPACK | LINPACK benchmarks
+  - 2 · Mensajes MPI | MPI message passing {mensajes-mpi}
+    - MPI · Envío | MPI send
+      - MPI_BSEND_OVERHEAD | MPI_BSEND_OVERHEAD
+      - MPI_Bsend | MPI_Bsend
+      - MPI_Isend | MPI_Isend
+      - MPI_Isendrecv | MPI_Isendrecv
+      - MPI_Isendrecv_replace | MPI_Isendrecv_replace
+      - MPI_Rsend | MPI_Rsend
+      - MPI_Send | MPI_Send
+      - MPI_Sendrecv | MPI_Sendrecv
+      - MPI_Sendrecv_replace | MPI_Sendrecv_replace
+      - MPI_Ssend | MPI_Ssend
+    - MPI · Recepción | MPI receive
+      - MPI_Improbe | MPI_Improbe
+      - MPI_Irecv | MPI_Irecv
+      - MPI_Mprobe | MPI_Mprobe
+      - MPI_Mrecv | MPI_Mrecv
+      - MPI_Probe | MPI_Probe
+      - MPI_Recv | MPI_Recv
+    - MPI · Progreso | MPI completion
+      - MPI_Cancel … MPI_Start | MPI_Cancel … MPI_Start
+        - MPI_Cancel | MPI_Cancel
+        - MPI_REQUEST_NULL | MPI_REQUEST_NULL
+        - MPI_Request_free | MPI_Request_free
+        - MPI_Request_fromint | MPI_Request_fromint
+        - MPI_Request_get_status | MPI_Request_get_status
+        - MPI_Request_get_status_all | MPI_Request_get_status_all
+        - MPI_Request_get_status_any | MPI_Request_get_status_any
+        - MPI_Request_get_status_some | MPI_Request_get_status_some
+        - MPI_Request_toint | MPI_Request_toint
+        - MPI_Start | MPI_Start
+      - MPI_Startall … MPI_Waitsome | MPI_Startall … MPI_Waitsome
+        - MPI_Startall | MPI_Startall
+        - MPI_Test | MPI_Test
+        - MPI_Test_cancelled | MPI_Test_cancelled
+        - MPI_Testall | MPI_Testall
+        - MPI_Testany | MPI_Testany
+        - MPI_Testsome | MPI_Testsome
+        - MPI_Wait | MPI_Wait
+        - MPI_Waitall | MPI_Waitall
+        - MPI_Waitany | MPI_Waitany
+        - MPI_Waitsome | MPI_Waitsome
+    - OpenMP | OpenMP
+    - MPI | Message Passing Interface
+  - 3 · Colectivas y dominios | Collective operations and domain decomposition {colectivas-y-dominios}
+    - MPI · Colectivas | MPI collectives
+      - MPI_Allgather … MPI_Exscan | MPI_Allgather … MPI_Exscan
+        - MPI_Allgather | MPI_Allgather
+        - MPI_Allgatherv | MPI_Allgatherv
+        - MPI_Alloc_mem | MPI_Alloc_mem
+        - MPI_Allreduce | MPI_Allreduce
+        - MPI_Alltoall | MPI_Alltoall
+        - MPI_Alltoallv | MPI_Alltoallv
+        - MPI_Alltoallw | MPI_Alltoallw
+        - MPI_Barrier | MPI_Barrier
+        - MPI_Bcast | MPI_Bcast
+        - MPI_Exscan | MPI_Exscan
+      - MPI_Gather … MPI_Scatterv | MPI_Gather … MPI_Scatterv
+        - MPI_Gather | MPI_Gather
+        - MPI_Gatherv | MPI_Gatherv
+        - MPI_Reduce | MPI_Reduce
+        - MPI_Reduce_local | MPI_Reduce_local
+        - MPI_Reduce_scatter | MPI_Reduce_scatter
+        - MPI_Reduce_scatter_block | MPI_Reduce_scatter_block
+        - MPI_Scan | MPI_Scan
+        - MPI_Scatter | MPI_Scatter
+        - MPI_Scatterv | MPI_Scatterv
+    - MPI · Topología | MPI topology
+      - MPI_CART … MPI_Dims_create | MPI_CART … MPI_Dims_create
+        - MPI_CART | MPI_CART
+        - MPI_Cart_coords | MPI_Cart_coords
+        - MPI_Cart_create | MPI_Cart_create
+        - MPI_Cart_get | MPI_Cart_get
+        - MPI_Cart_map | MPI_Cart_map
+        - MPI_Cart_rank | MPI_Cart_rank
+        - MPI_Cart_shift | MPI_Cart_shift
+        - MPI_Cart_sub | MPI_Cart_sub
+        - MPI_Cartdim_get | MPI_Cartdim_get
+        - MPI_DIST_GRAPH | MPI_DIST_GRAPH
+        - MPI_Dims_create | MPI_Dims_create
+      - MPI_Dist_graph_create … MPI_Graphdims_get | MPI_Dist_graph_create … MPI_Graphdims_get
+        - MPI_Dist_graph_create | MPI_Dist_graph_create
+        - MPI_Dist_graph_create_adjacent | MPI_Dist_graph_create_adjacent
+        - MPI_Dist_graph_neighbors | MPI_Dist_graph_neighbors
+        - MPI_Dist_graph_neighbors_count | MPI_Dist_graph_neighbors_count
+        - MPI_GRAPH | MPI_GRAPH
+        - MPI_Graph_create | MPI_Graph_create
+        - MPI_Graph_get | MPI_Graph_get
+        - MPI_Graph_map | MPI_Graph_map
+        - MPI_Graph_neighbors | MPI_Graph_neighbors
+        - MPI_Graph_neighbors_count | MPI_Graph_neighbors_count
+        - MPI_Graphdims_get | MPI_Graphdims_get
+    - Halo exchange | Halo exchange
+    - Supercomputadora | Supercomputer
+    - Red de interconexión | Interconnect (integrated circuits)
+      - InfiniBand | InfiniBand
+    - BLAS | Basic Linear Algebra Subprograms
+  - 4 · Escalado fuerte y débil | Strong and weak scaling {escalado-fuerte-y-debil}
+    - Eficiencia paralela | Parallel efficiency
+    - Curva de isoeficiencia | Isoefficiency function
+    - Ley de Gustafson-Barsis | Gustafson's law
+    - Computación de alto rendimiento | High-performance computing
+    - TOP500 | TOP500
+    - LAPACK | LAPACK
+  - 5 · Medir coste de comunicación | Communication cost {medir-coste-de-comunicacion}
+    - OSU Micro-Benchmarks | OSU Micro-Benchmarks
+    - Intel MPI Benchmarks | Intel MPI Benchmarks
+    - Modelo LogP | LogP model
