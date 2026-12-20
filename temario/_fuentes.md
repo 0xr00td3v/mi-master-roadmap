@@ -512,3 +512,26 @@
 512. [NetworkX · Graph generators](https://networkx.org/documentation/stable/reference/generators.html) — web · Inglés
 513. [PostGIS · Reference](https://postgis.net/docs/reference.html) — web · Inglés
 514. [GeoPandas · GeoSeries](https://geopandas.org/en/stable/docs/reference/geoseries.html) — web · Inglés
+515. [SPDX · License List](https://spdx.org/licenses/) — web · Inglés
+516. [Creative Commons · Licenses](https://creativecommons.org/cc-licenses/) — web · Inglés
+517. [W3C · ODRL Vocabulary and Expression 2.2](https://www.w3.org/TR/odrl-vocab/) — web · Inglés
+518. [PRISMA 2020 · Checklist](https://www.prisma-statement.org/prisma-2020-checklist) — web · Inglés
+519. [pyperf · API](https://pyperf.readthedocs.io/en/latest/api.html) — web · Inglés
+520. [SciPy · Statistical functions](https://docs.scipy.org/doc/scipy/reference/stats.html) — web · Inglés
+521. [Citation Style Language · Specification](https://docs.citationstyles.org/en/stable/specification.html) — web · Inglés
+522. [Citation File Format](https://citation-file-format.github.io/) — web · Inglés
+523. [Zotero · Item types and fields](https://www.zotero.org/support/kb/item_types_and_fields) — web · Inglés
+524. [Crossref · REST API](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) — web · Inglés
+525. [DataCite · Metadata Schema 4.6](https://datacite-metadata-schema.readthedocs.io/en/4.6/properties/) — web · Inglés
+526. [Library of Congress · MARC 21 physical description fields](https://www.loc.gov/marc/bibliographic/bd3xx.html) — web · Inglés
+527. [W3C · SKOS Reference](https://www.w3.org/TR/skos-reference/) — web · Inglés
+528. [TEI · Index of elements](https://tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html) — web · Inglés
+529. [Open Archives Initiative · Protocol for Metadata Harvesting](https://www.openarchives.org/OAI/openarchivesprotocol.html) — web · Inglés
+530. [W3C · Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) — web · Inglés
+531. [HL7 · FHIR R5 Resource List](https://www.hl7.org/fhir/resourcelist.html) — web · Inglés
+532. [NLM · Unified Medical Language System](https://www.nlm.nih.gov/research/umls/index.html) — web · Inglés
+533. [NLM · Medical Subject Headings](https://www.nlm.nih.gov/mesh/meshhome.html) — web · Inglés
+534. [1EdTech · Learning Tools Interoperability 1.3](https://www.imsglobal.org/spec/lti/v1p3/) — web · Inglés
+535. [DCMI · Learning Resource Metadata Initiative 1.1](https://www.dublincore.org/specifications/lrmi/1.1/) — web · Inglés
+536. [W3C · Data Catalog Vocabulary 3](https://www.w3.org/TR/vocab-dcat-3/) — web · Inglés
+537. [W3C · Organization Ontology](https://www.w3.org/TR/vocab-org/) — web · Inglés

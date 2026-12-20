@@ -3,43 +3,356 @@ area: 66
 base: 29, 31, 47
 nota: Empieza por Seguridad, criptografía aplicada y privacidad, Interacción humano-computador y visualización, Sociedad, ética y economía de la computación.
 prueba: Evalúa un servicio público ficticio con datos sintéticos y documenta accesibilidad, consentimiento, trazabilidad y vías de revisión.
-materiales: 144, 223, 254, 270
+materiales: 144, 223, 254, 270, 531, 532, 533, 534, 535, 536, 537
 ---
 # Computación y derecho, educación y salud | Computing in law, education and health
 
 - Informática jurídica | Legal informatics
-  - 1 · Fuentes jurídicas | Legal sources
-  - 2 · Índices de jurisprudencia | Case law index
-  - 3 · Recuperación jurídica | Legal information retrieval
-  - 4 · Modelos de argumentación jurídica | Legal argumentation
-  - 5 · Medir cobertura jurisprudencial | Legal corpus coverage
+  - 1 · Fuentes jurídicas | Legal sources {fuentes-juridicas}
+    - Legislación | Legislation
+    - Jurisprudencia | Case law
+    - Doctrina jurídica | Legal doctrine
+    - Boletín oficial | Government gazette
+  - 2 · Índices de jurisprudencia | Case law index {indices-de-jurisprudencia}
+    - Identificador ECLI | European Case Law Identifier
+    - Identificador ELI | European Legislation Identifier
+    - Red de citas jurídicas | Legal citation network
+    - Índice de materias legales | Legal subject index
+  - 3 · Recuperación jurídica | Legal information retrieval {recuperacion-juridica}
+    - Consolidación normativa | Consolidated legislation
+    - Búsqueda por jurisdicción | Jurisdictional search
+    - Búsqueda temporal de normas | Temporal legal retrieval
+    - Akoma Ntoso | Akoma Ntoso
+    - LegalDocML | LegalDocML
+  - 4 · Modelos de argumentación jurídica | Legal argumentation {modelos-de-argumentacion-juridica}
+    - Razonamiento derrotable | Defeasible reasoning
+    - Lógica deóntica | Deontic logic
+    - Esquema de Toulmin | Toulmin model
+    - LegalRuleML | LegalRuleML
+  - 5 · Medir cobertura jurisprudencial | Legal corpus coverage {medir-cobertura-jurisprudencial}
+    - Cobertura por tribunal | Court coverage
+    - Cobertura por período | Temporal coverage
+    - Sesgo de publicación judicial | Judicial publication bias
+    - Evaluación de relevancia jurídica | Legal relevance assessment
 - Tecnología educativa | Educational technology
-  - 1 · Objetos de aprendizaje | Learning object
-  - 2 · Plataformas educativas | Learning management system
-  - 3 · Tutores inteligentes | Intelligent tutoring system
-  - 4 · Analítica de aprendizaje | Learning analytics
-  - 5 · Evaluar transferencia educativa | Transfer of learning
+  - 1 · Objetos de aprendizaje | Learning object {objetos-de-aprendizaje}
+    - Recurso educativo abierto | Open educational resources
+    - Resultados de aprendizaje | Learning outcomes
+    - Metadatos educativos | Learning object metadata
+      - IEEE LOM | IEEE LOM
+      - LRMI | LRMI
+      - schema.org LearningResource | schema.org LearningResource
+    - Secuenciación didáctica | Instructional sequencing
+  - 2 · Plataformas educativas | Learning management system {plataformas-educativas}
+    - Sistema de gestión del aprendizaje | Learning management system
+    - Entornos de aprendizaje | Learning platforms
+      - Moodle | Moodle
+      - Open edX | Open edX
+      - Canvas LMS | Canvas LMS
+    - Paquetes educativos | Learning content packages
+      - SCORM | SCORM
+      - IMS Common Cartridge | IMS Common Cartridge
+    - Interoperabilidad educativa | Learning Tools Interoperability
+      - LTI Core | LTI Core
+      - LTI Deep Linking | LTI Deep Linking
+      - LTI Names and Role Provisioning Services | LTI Names and Role Provisioning Services
+      - LTI Assignment and Grade Services | LTI Assignment and Grade Services
+  - 3 · Tutores inteligentes | Intelligent tutoring system {tutores-inteligentes}
+    - Modelo del estudiante | Student model
+    - Modelo del dominio | Domain model
+    - Modelo pedagógico | Tutoring model
+    - Seguimiento de conocimientos | Knowledge tracing
+      - Bayesian knowledge tracing | Bayesian knowledge tracing
+      - Deep knowledge tracing | Deep knowledge tracing
+  - 4 · Analítica de aprendizaje | Learning analytics {analitica-de-aprendizaje}
+    - Registro de experiencias | Learning record store
+    - Experience API | Experience API
+    - Caliper Analytics | Caliper Analytics
+    - Minería de procesos educativos | Educational process mining
+  - 5 · Evaluar transferencia educativa | Transfer of learning {evaluar-transferencia-educativa}
+    - Prueba previa | Pretest
+    - Prueba posterior | Posttest
+    - Ganancia normalizada | Normalized gain
+    - Validez ecológica educativa | Ecological validity
 - Salud digital | Digital health
   - 1 · Historia clínica electrónica | Electronic health record {historia-clinica-electronica-a66}
-  - 2 · Terminologías clínicas | Clinical terminology
-  - 3 · Interoperabilidad HL7 FHIR | Fast Healthcare Interoperability Resources
-  - 4 · Gobierno de datos sanitarios | Health data governance
-  - 5 · Medir calidad de registros sintéticos | Synthetic health record quality
+    - Ficha demográfica | Patient demographics
+    - Episodio asistencial | Episode of care
+    - Evento de atención | Encounter record
+    - Resumen clínico electrónico | Electronic health summary
+  - 2 · Terminologías clínicas | Clinical terminology {terminologias-clinicas}
+    - UMLS | UMLS {umls-a66}
+    - SNOMED CT | SNOMED CT {snomed-ct-a66}
+    - LOINC | LOINC {loinc-a66}
+    - MeSH | MeSH {mesh-a66}
+    - ICD-11 | ICD-11
+    - RxNorm | RxNorm
+  - 3 · Interoperabilidad HL7 FHIR | Fast Healthcare Interoperability Resources {interoperabilidad-hl7-fhir}
+    - Recursos FHIR R5 | FHIR R5 resources
+      - FHIR · CapabilityStatement … FHIR · PractitionerRole | FHIR · CapabilityStatement … FHIR · PractitionerRole
+        - FHIR · CapabilityStatement | FHIR · CapabilityStatement
+        - FHIR · StructureDefinition | FHIR · StructureDefinition
+        - FHIR · ImplementationGuide | FHIR · ImplementationGuide
+        - FHIR · SearchParameter | FHIR · SearchParameter
+        - FHIR · MessageDefinition | FHIR · MessageDefinition
+        - FHIR · OperationDefinition | FHIR · OperationDefinition
+        - FHIR · CompartmentDefinition | FHIR · CompartmentDefinition
+        - FHIR · StructureMap | FHIR · StructureMap
+        - FHIR · GraphDefinition | FHIR · GraphDefinition
+        - FHIR · Patient | FHIR · Patient
+        - FHIR · Practitioner | FHIR · Practitioner
+        - FHIR · PractitionerRole | FHIR · PractitionerRole
+      - FHIR · RelatedPerson … FHIR · CoverageEligibilityRequest | FHIR · RelatedPerson … FHIR · CoverageEligibilityRequest
+        - FHIR · RelatedPerson | FHIR · RelatedPerson
+        - FHIR · Person | FHIR · Person
+        - FHIR · Group | FHIR · Group
+        - FHIR · AllergyIntolerance | FHIR · AllergyIntolerance
+        - FHIR · AdverseEvent | FHIR · AdverseEvent
+        - FHIR · Condition | FHIR · Condition
+        - FHIR · Procedure | FHIR · Procedure
+        - FHIR · FamilyMemberHistory | FHIR · FamilyMemberHistory
+        - FHIR · ClinicalImpression | FHIR · ClinicalImpression
+        - FHIR · DetectedIssue | FHIR · DetectedIssue
+        - FHIR · Coverage | FHIR · Coverage
+        - FHIR · CoverageEligibilityRequest | FHIR · CoverageEligibilityRequest
+      - FHIR · CoverageEligibilityResponse … FHIR · ArtifactAssessment | FHIR · CoverageEligibilityResponse … FHIR · ArtifactAssessment
+        - FHIR · CoverageEligibilityResponse | FHIR · CoverageEligibilityResponse
+        - FHIR · EnrollmentRequest | FHIR · EnrollmentRequest
+        - FHIR · EnrollmentResponse | FHIR · EnrollmentResponse
+        - FHIR · ResearchStudy | FHIR · ResearchStudy
+        - FHIR · ResearchSubject | FHIR · ResearchSubject
+        - FHIR · Account | FHIR · Account
+        - FHIR · ActivityDefinition | FHIR · ActivityDefinition
+        - FHIR · ActorDefinition | FHIR · ActorDefinition
+        - FHIR · AdministrableProductDefinition | FHIR · AdministrableProductDefinition
+        - FHIR · Appointment | FHIR · Appointment
+        - FHIR · AppointmentResponse | FHIR · AppointmentResponse
+        - FHIR · ArtifactAssessment | FHIR · ArtifactAssessment
+      - FHIR · AuditEvent … FHIR · Citation | FHIR · AuditEvent … FHIR · Citation
+        - FHIR · AuditEvent | FHIR · AuditEvent
+        - FHIR · Basic | FHIR · Basic
+        - FHIR · Binary | FHIR · Binary
+        - FHIR · BiologicallyDerivedProduct | FHIR · BiologicallyDerivedProduct
+        - FHIR · BiologicallyDerivedProductDispense | FHIR · BiologicallyDerivedProductDispense
+        - FHIR · BodyStructure | FHIR · BodyStructure
+        - FHIR · Bundle | FHIR · Bundle
+        - FHIR · CarePlan | FHIR · CarePlan
+        - FHIR · CareTeam | FHIR · CareTeam
+        - FHIR · ChargeItem | FHIR · ChargeItem
+        - FHIR · ChargeItemDefinition | FHIR · ChargeItemDefinition
+        - FHIR · Citation | FHIR · Citation
+      - FHIR · Claim … FHIR · RiskAssessment | FHIR · Claim … FHIR · RiskAssessment
+        - FHIR · Claim | FHIR · Claim
+        - FHIR · ClaimResponse | FHIR · ClaimResponse
+        - FHIR · ClinicalUseDefinition | FHIR · ClinicalUseDefinition
+        - FHIR · CodeSystem | FHIR · CodeSystem
+        - FHIR · Communication | FHIR · Communication
+        - FHIR · CommunicationRequest | FHIR · CommunicationRequest
+        - FHIR · Composition | FHIR · Composition
+        - FHIR · ConceptMap | FHIR · ConceptMap
+        - FHIR · ConditionDefinition | FHIR · ConditionDefinition
+        - FHIR · Consent | FHIR · Consent
+        - FHIR · Contract | FHIR · Contract
+        - FHIR · RiskAssessment | FHIR · RiskAssessment
+      - FHIR · Encounter … FHIR · NamingSystem | FHIR · Encounter … FHIR · NamingSystem
+        - FHIR · Encounter | FHIR · Encounter
+        - FHIR · EncounterHistory | FHIR · EncounterHistory
+        - FHIR · EpisodeOfCare | FHIR · EpisodeOfCare
+        - FHIR · Flag | FHIR · Flag
+        - FHIR · Questionnaire | FHIR · Questionnaire
+        - FHIR · QuestionnaireResponse | FHIR · QuestionnaireResponse
+        - FHIR · Provenance | FHIR · Provenance
+        - FHIR · Permission | FHIR · Permission
+        - FHIR · ValueSet | FHIR · ValueSet
+        - FHIR · NamingSystem | FHIR · NamingSystem
+    - Perfil de implementación FHIR | FHIR implementation profile
+    - Enlace terminológico | Terminology binding
+    - Intercambio de documentos clínicos | Clinical Document Architecture
+  - 4 · Gobierno de datos sanitarios | Health data governance {gobierno-de-datos-sanitarios}
+    - Consentimiento para uso secundario | Secondary use consent
+    - Acceso de emergencia | Break-glass access {acceso-de-emergencia-a66}
+    - Procedencia del registro clínico | Clinical data provenance
+    - Auditoría de acceso clínico | Health record access audit
+  - 5 · Medir calidad de registros sintéticos | Synthetic health record quality {medir-calidad-de-registros-sinteticos}
+    - Completitud de registros | Health record completeness
+    - Conformidad estructural | Structural conformance
+    - Coherencia temporal de eventos | Temporal consistency
+    - Datos sanitarios sintéticos | Synthetic health data
 - Gobierno electrónico | E-government
-  - 1 · Trámite digital | Digital public service
-  - 2 · Identidad ciudadana | Digital identity
-  - 3 · Interoperabilidad administrativa | Government interoperability
-  - 4 · Infraestructura pública digital | Digital public infrastructure
-  - 5 · Evaluar acceso a servicios | Service accessibility
+  - 1 · Trámite digital | Digital public service {tramite-digital}
+    - Ventanilla única | Single-window system
+    - Sede electrónica | Electronic office
+    - Expediente electrónico | Electronic case file
+    - Notificación electrónica | Electronic notification
+  - 2 · Identidad ciudadana | Digital identity {identidad-ciudadana}
+    - Registro civil digital | Digital civil registration
+    - Credencial verificable | Verifiable credentials
+    - Identidad delegada | Delegated identity
+    - Inclusión registral | Legal identity
+  - 3 · Interoperabilidad administrativa | Government interoperability {interoperabilidad-administrativa}
+    - Estructura institucional en RDF | Organization ontology
+      - org:ChangeEvent … org:changedBy | org:ChangeEvent … org:changedBy
+        - org:ChangeEvent | org:ChangeEvent
+        - org:FormalOrganization | org:FormalOrganization
+        - org:Membership | org:Membership
+        - org:Organization | org:Organization
+        - org:OrganizationalCollaboration | org:OrganizationalCollaboration
+        - org:OrganizationalUnit | org:OrganizationalUnit
+        - org:Post | org:Post
+        - org:Role | org:Role
+        - org:Site | org:Site
+        - org:basedAt | org:basedAt
+        - org:changedBy | org:changedBy
+      - org:classification … org:heldBy | org:classification … org:heldBy
+        - org:classification | org:classification
+        - org:hasMember | org:hasMember
+        - org:hasMembership | org:hasMembership
+        - org:hasPost | org:hasPost
+        - org:hasPrimarySite | org:hasPrimarySite
+        - org:hasRegisteredSite | org:hasRegisteredSite
+        - org:hasSite | org:hasSite
+        - org:hasSubOrganization | org:hasSubOrganization
+        - org:hasUnit | org:hasUnit
+        - org:headOf | org:headOf
+        - org:heldBy | org:heldBy
+      - org:holds … org:purpose | org:holds … org:purpose
+        - org:holds | org:holds
+        - org:identifier | org:identifier
+        - org:linkedTo | org:linkedTo
+        - org:location | org:location
+        - org:member | org:member
+        - org:memberDuring | org:memberDuring
+        - org:memberOf | org:memberOf
+        - org:organization | org:organization {org-organization-a66}
+        - org:originalOrganization | org:originalOrganization
+        - org:postIn | org:postIn
+        - org:purpose | org:purpose
+      - org:remuneration … org:unitOf | org:remuneration … org:unitOf
+        - org:remuneration | org:remuneration
+        - org:reportsTo | org:reportsTo
+        - org:resultedFrom | org:resultedFrom
+        - org:resultingOrganization | org:resultingOrganization
+        - org:role | org:role {org-role-a66}
+        - org:roleProperty | org:roleProperty
+        - org:siteAddress | org:siteAddress
+        - org:siteOf | org:siteOf
+        - org:subOrganizationOf | org:subOrganizationOf
+        - org:transitiveSubOrganizationOf | org:transitiveSubOrganizationOf
+        - org:unitOf | org:unitOf
+    - Catálogo de servicios públicos | Core Public Service Vocabulary
+    - Modelo de datos común | Common data model
+    - Intercambio interadministrativo | Government data exchange
+  - 4 · Infraestructura pública digital | Digital public infrastructure {infraestructura-publica-digital}
+    - Principio de una sola vez | Once-only principle
+    - Registros de referencia | Base registries
+    - X-Road | X-Road
+    - Infraestructura de pagos públicos | Public payment infrastructure
+  - 5 · Evaluar acceso a servicios | Service accessibility {evaluar-acceso-a-servicios}
+    - Tasa de finalización | Service completion rate
+    - Tiempo de tramitación | Processing time
+    - Coste administrativo | Administrative burden
+    - Abandono del trámite | Service abandonment
 - Tecnología para el desarrollo | ICT for development
-  - 1 · Acceso a conectividad | Internet access
-  - 2 · Servicios de bajo ancho de banda | Low-bandwidth systems
-  - 3 · Diseño participativo | Participatory design
-  - 4 · Sostenibilidad comunitaria | Community sustainability
-  - 5 · Medir brechas de adopción | Digital inclusion metrics
+  - 1 · Acceso a conectividad | Internet access {acceso-a-conectividad}
+    - Última milla rural | Rural last mile
+    - Red comunitaria | Community network
+    - Centro de acceso público | Telecentre
+    - Espectro compartido | Spectrum sharing
+  - 2 · Servicios de bajo ancho de banda | Low-bandwidth systems {servicios-de-bajo-ancho-de-banda}
+    - Modo desconectado | Offline mode
+    - Mensajería de texto | Short Message Service
+    - USSD | USSD
+    - Almacenamiento y reenvío | Store and forward {almacenamiento-y-reenvio-a66}
+    - Redes tolerantes a demoras | Delay-tolerant networking
+  - 3 · Diseño participativo | Participatory design {diseno-participativo}
+    - Taller de codiseño | Co-design workshop
+    - Cartografía participativa | Participatory mapping
+    - Investigación-acción participativa | Participatory action research
+    - Diseño situado | Situated design
+  - 4 · Sostenibilidad comunitaria | Community sustainability {sostenibilidad-comunitaria}
+    - Mantenimiento local | Local maintenance
+    - Reparabilidad | Repairability {reparabilidad-a66}
+    - Gobernanza de bienes comunes | Commons governance
+    - Coste total de propiedad | Total cost of ownership
+  - 5 · Medir brechas de adopción | Digital inclusion metrics {medir-brechas-de-adopcion}
+    - Difusión de innovaciones | Diffusion of innovations {difusion-de-innovaciones-a66}
+    - Modelo de aceptación tecnológica | Technology acceptance model
+    - Encuesta de hogares | Household survey
+    - Uso continuado | Technology continuance
 - Servicios de interés público | Public interest technology
   - 1 · Datos abiertos | Open data {datos-abiertos-a66}
-  - 2 · Diseño inclusivo | Inclusive design
-  - 3 · Auditoría de decisiones | Decision audit
-  - 4 · Supervisión institucional | Institutional oversight
-  - 5 · Evaluar mecanismos de reclamación | Redress mechanisms
+    - Catálogos públicos DCAT | DCAT vocabulary
+      - dcat:Catalog … dcat:bbox | dcat:Catalog … dcat:bbox
+        - dcat:Catalog | dcat:Catalog
+        - dcat:CatalogRecord | dcat:CatalogRecord
+        - dcat:DataService | dcat:DataService
+        - dcat:Dataset | dcat:Dataset
+        - dcat:DatasetSeries | dcat:DatasetSeries
+        - dcat:Distribution | dcat:Distribution
+        - dcat:Relationship | dcat:Relationship
+        - dcat:Resource | dcat:Resource
+        - dcat:Role | dcat:Role
+        - dcat:accessService | dcat:accessService
+        - dcat:accessURL | dcat:accessURL
+        - dcat:bbox | dcat:bbox
+      - dcat:byteSize … dcat:first | dcat:byteSize … dcat:first
+        - dcat:byteSize | dcat:byteSize
+        - dcat:catalog | dcat:catalog {dcat-catalog-a66}
+        - dcat:centroid | dcat:centroid
+        - dcat:compressFormat | dcat:compressFormat
+        - dcat:contactPoint | dcat:contactPoint
+        - dcat:dataset | dcat:dataset {dcat-dataset-a66}
+        - dcat:distribution | dcat:distribution {dcat-distribution-a66}
+        - dcat:downloadURL | dcat:downloadURL
+        - dcat:endDate | dcat:endDate
+        - dcat:endpointDescription | dcat:endpointDescription
+        - dcat:endpointURL | dcat:endpointURL
+        - dcat:first | dcat:first
+      - dcat:hadRole … dcat:previousVersion | dcat:hadRole … dcat:previousVersion
+        - dcat:hadRole | dcat:hadRole
+        - dcat:hasCurrentVersion | dcat:hasCurrentVersion
+        - dcat:hasVersion | dcat:hasVersion
+        - dcat:inSeries | dcat:inSeries
+        - dcat:isVersionOf | dcat:isVersionOf
+        - dcat:keyword | dcat:keyword
+        - dcat:landingPage | dcat:landingPage
+        - dcat:last | dcat:last
+        - dcat:mediaType | dcat:mediaType
+        - dcat:packageFormat | dcat:packageFormat
+        - dcat:prev | dcat:prev
+        - dcat:previousVersion | dcat:previousVersion
+      - dcat:qualifiedRelation … dcat:version | dcat:qualifiedRelation … dcat:version
+        - dcat:qualifiedRelation | dcat:qualifiedRelation
+        - dcat:record | dcat:record
+        - dcat:resource | dcat:resource {dcat-resource-a66}
+        - dcat:servesDataset | dcat:servesDataset
+        - dcat:service | dcat:service
+        - dcat:spatialResolutionInMeters | dcat:spatialResolutionInMeters
+        - dcat:startDate | dcat:startDate
+        - dcat:temporalResolution | dcat:temporalResolution
+        - dcat:theme | dcat:theme
+        - dcat:themeTaxonomy | dcat:themeTaxonomy
+        - dcat:version | dcat:version
+    - Licencia de datos abiertos | Open data license
+    - Portal de datos abiertos | Open data portal
+    - Reutilización de información pública | Public sector information reuse
+  - 2 · Diseño inclusivo | Inclusive design {diseno-inclusivo}
+    - Lectura fácil | Easy read
+    - Atención multicanal | Multichannel service delivery
+    - Asistencia digital | Assisted digital support
+    - Accesibilidad lingüística | Language access
+  - 3 · Auditoría de decisiones | Decision audit {auditoria-de-decisiones}
+    - Registro algorítmico público | Algorithm register
+    - Explicación de decisiones | Decision explanation
+    - Traza administrativa | Administrative audit trail
+    - Evaluación de impacto algorítmico | Algorithmic impact assessment
+  - 4 · Supervisión institucional | Institutional oversight {supervision-institucional}
+    - Defensoría del pueblo | Ombudsman
+    - Control parlamentario | Parliamentary oversight
+    - Control social | Social accountability
+    - Transparencia proactiva | Proactive disclosure
+  - 5 · Evaluar mecanismos de reclamación | Redress mechanisms {evaluar-mecanismos-de-reclamacion}
+    - Derecho de impugnación | Right to contest
+    - Revisión humana | Human review {revision-humana-a66}
+    - Tasa de revocación | Reversal rate
+    - Tiempo de resolución | Time to resolution {tiempo-de-resolucion-a66}

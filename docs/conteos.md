@@ -478,36 +478,36 @@
 | 76 | Análisis territorial | — | 96 |
 | 76 | Teledetección | — | 28 |
 | 76 | Infraestructuras geoespaciales | — | 85 |
-| Grupo | **Sociedad, información e investigación** | 183 | 257 |
-| 47 | **Sociedad, ética y economía de la computación** | 86 | 86 |
-| 47 | Ética profesional | 15 | 15 |
-| 47 | Derechos y licencias | 18 | 18 |
-| 47 | Equidad e inclusión | 12 | 12 |
-| 47 | Economía digital | 12 | 12 |
-| 47 | Computación social | 14 | 14 |
-| 47 | Educación informática | 14 | 14 |
-| 48 | **Investigación y comunicación científica** | 96 | 96 |
-| 48 | Búsqueda académica | 17 | 17 |
-| 48 | Lectura de artículos | 12 | 12 |
-| 48 | Diseño experimental | 14 | 14 |
-| 48 | Evaluación de sistemas | 13 | 13 |
-| 48 | Trabajo teórico | 12 | 12 |
-| 48 | Ciencia abierta | 12 | 12 |
-| 48 | Comunicación | 15 | 15 |
-| 65 | **Bibliotecas digitales y gestión documental** | — | 37 |
-| 65 | Descripción documental | — | 6 |
-| 65 | Organización del conocimiento | — | 6 |
-| 65 | Identificadores persistentes | — | 6 |
-| 65 | Preservación digital | — | 6 |
-| 65 | Procesamiento documental | — | 6 |
-| 65 | Humanidades digitales | — | 6 |
-| 66 | **Computación y derecho, educación y salud** | — | 37 |
-| 66 | Informática jurídica | — | 6 |
-| 66 | Tecnología educativa | — | 6 |
-| 66 | Salud digital | — | 6 |
-| 66 | Gobierno electrónico | — | 6 |
-| 66 | Tecnología para el desarrollo | — | 6 |
-| 66 | Servicios de interés público | — | 6 |
+| Grupo | **Sociedad, información e investigación** | 183 | 1669 |
+| 47 | **Sociedad, ética y economía de la computación** | 86 | 363 |
+| 47 | Ética profesional | 15 | 35 |
+| 47 | Derechos y licencias | 18 | 195 |
+| 47 | Equidad e inclusión | 12 | 32 |
+| 47 | Economía digital | 12 | 32 |
+| 47 | Computación social | 14 | 34 |
+| 47 | Educación informática | 14 | 34 |
+| 48 | **Investigación y comunicación científica** | 96 | 487 |
+| 48 | Búsqueda académica | 17 | 156 |
+| 48 | Lectura de artículos | 12 | 51 |
+| 48 | Diseño experimental | 14 | 85 |
+| 48 | Evaluación de sistemas | 13 | 65 |
+| 48 | Trabajo teórico | 12 | 32 |
+| 48 | Ciencia abierta | 12 | 62 |
+| 48 | Comunicación | 15 | 35 |
+| 65 | **Bibliotecas digitales y gestión documental** | — | 468 |
+| 65 | Descripción documental | — | 100 |
+| 65 | Organización del conocimiento | — | 61 |
+| 65 | Identificadores persistentes | — | 27 |
+| 65 | Preservación digital | — | 120 |
+| 65 | Procesamiento documental | — | 29 |
+| 65 | Humanidades digitales | — | 130 |
+| 66 | **Computación y derecho, educación y salud** | — | 350 |
+| 66 | Informática jurídica | — | 27 |
+| 66 | Tecnología educativa | — | 40 |
+| 66 | Salud digital | — | 104 |
+| 66 | Gobierno electrónico | — | 74 |
+| 66 | Tecnología para el desarrollo | — | 27 |
+| 66 | Servicios de interés público | — | 77 |
 | Grupo | **Ciberseguridad** | — | 1456 |
 | 29 | **Seguridad, criptografía aplicada y privacidad** | 145 | 188 |
 | 29 | Principios | 17 | 28 |

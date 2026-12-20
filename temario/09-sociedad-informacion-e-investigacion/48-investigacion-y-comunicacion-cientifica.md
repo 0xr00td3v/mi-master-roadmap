@@ -3,102 +3,493 @@ area: 48
 base: 03
 nota: Empieza con la lectura crítica. Para experimentos cuantitativos añade 07.
 prueba: Replica una figura de un artículo abierto. Conserva datos, entorno y comandos. Informa tanto las discrepancias como los resultados favorables.
-materiales: 127, 190, 189, 196, 207, 24
+materiales: 127, 190, 189, 196, 207, 24, 518, 519, 520, 521, 522, 523, 524, 525
 ---
 # Investigación y comunicación científica | Research and scientific communication
 
 - Búsqueda académica | Academic search
-  - 1 · Pregunta y palabras clave | Research question and keywords
-  - 2 · Índices y citas | Indexes and citations
-  - 3 · Criterios de inclusión | Inclusion criteria
-  - 4 · Revisión sistemática | Systematic review
-  - 5 · Replicar una búsqueda bibliográfica | Replicating a literature search
-  - Revisión de literatura | Literature review
-  - arXiv | ArXiv
-  - Literatura científica | Scientific literature
-  - Google Académico | Google Scholar
-  - Semantic Scholar
-  - dblp | DBLP
-  - Índice de citas | Citation index
-  - PRISMA | Preferred Reporting Items for Systematic Reviews and Meta-Analyses
-  - Metaanálisis | Meta-analysis
-  - Gestor de referencias | Reference management software
-    - Zotero
+  - 1 · Pregunta y palabras clave | Research question and keywords {pregunta-y-palabras-clave}
+    - Tesauro de búsqueda | Search thesaurus
+    - Sinónimos de consulta | Query synonyms
+    - Tipos de obra en CSL | CSL item types
+      - CSL · article … CSL · document | CSL · article … CSL · document
+        - CSL · article | CSL · article
+        - CSL · article-journal | CSL · article-journal
+        - CSL · article-magazine | CSL · article-magazine
+        - CSL · article-newspaper | CSL · article-newspaper
+        - CSL · bill | CSL · bill
+        - CSL · book | CSL · book
+        - CSL · broadcast | CSL · broadcast
+        - CSL · chapter | CSL · chapter
+        - CSL · classic | CSL · classic
+        - CSL · collection | CSL · collection
+        - CSL · dataset | CSL · dataset
+        - CSL · document | CSL · document
+      - CSL · entry … CSL · map | CSL · entry … CSL · map
+        - CSL · entry | CSL · entry
+        - CSL · entry-dictionary | CSL · entry-dictionary
+        - CSL · entry-encyclopedia | CSL · entry-encyclopedia
+        - CSL · event | CSL · event
+        - CSL · figure | CSL · figure
+        - CSL · graphic | CSL · graphic
+        - CSL · hearing | CSL · hearing
+        - CSL · interview | CSL · interview
+        - CSL · legal_case | CSL · legal_case
+        - CSL · legislation | CSL · legislation
+        - CSL · manuscript | CSL · manuscript
+        - CSL · map | CSL · map
+      - CSL · motion_picture … CSL · report | CSL · motion_picture … CSL · report
+        - CSL · motion_picture | CSL · motion_picture
+        - CSL · musical_score | CSL · musical_score
+        - CSL · pamphlet | CSL · pamphlet
+        - CSL · paper-conference | CSL · paper-conference
+        - CSL · patent | CSL · patent
+        - CSL · performance | CSL · performance
+        - CSL · periodical | CSL · periodical
+        - CSL · personal_communication | CSL · personal_communication
+        - CSL · post | CSL · post
+        - CSL · post-weblog | CSL · post-weblog
+        - CSL · regulation | CSL · regulation
+        - CSL · report | CSL · report
+      - CSL · review … CSL · webpage | CSL · review … CSL · webpage
+        - CSL · review | CSL · review
+        - CSL · review-book | CSL · review-book
+        - CSL · software | CSL · software
+        - CSL · song | CSL · song
+        - CSL · speech | CSL · speech
+        - CSL · standard | CSL · standard
+        - CSL · thesis | CSL · thesis
+        - CSL · treaty | CSL · treaty
+        - CSL · webpage | CSL · webpage
+    - Revisión de literatura | Literature review
+    - Literatura científica | Scientific literature
+    - Gestor de referencias | Reference management software
+      - Zotero | Zotero
+  - 2 · Índices y citas | Indexes and citations {indices-y-citas}
+    - OpenAlex | OpenAlex
+    - Crossref | Crossref
+    - Red de cocitación | Co-citation
+    - Acoplamiento bibliográfico | Bibliographic coupling {acoplamiento-bibliografico-a48}
+    - arXiv | ArXiv
+    - Google Académico | Google Scholar
+    - Semantic Scholar | Semantic Scholar
+    - dblp | DBLP
+    - Índice de citas | Citation index
+  - 3 · Criterios de inclusión | Inclusion criteria {criterios-de-inclusion}
+    - Cribado por título | Title screening
+    - Cribado a texto completo | Full-text screening
+    - Concordancia entre revisores | Inter-rater reliability
+    - Literatura gris | Grey literature
+  - 4 · Revisión sistemática | Systematic review {revision-sistematica}
+    - Diagrama PRISMA | PRISMA flow diagram
+    - Evaluación de sesgos | Risk of bias assessment
+    - Revisión de alcance | Scoping review
+    - Mapa de evidencia | Evidence map
+    - PRISMA | Preferred Reporting Items for Systematic Reviews and Meta-Analyses
+    - Metaanálisis | Meta-analysis
+  - 5 · Replicar una búsqueda bibliográfica | Replicating a literature search {replicar-una-busqueda-bibliografica}
+    - Bitácora de consultas | Search log
+    - Instantánea del índice | Index snapshot
+    - Eliminación de referencias duplicadas | Reference deduplication
+    - Variables bibliográficas CSL | CSL standard variables
+      - CSL · abstract … CSL · collection-title | CSL · abstract … CSL · collection-title
+        - CSL · abstract | CSL · abstract
+        - CSL · annote | CSL · annote
+        - CSL · archive | CSL · archive
+        - CSL · archive_collection | CSL · archive_collection
+        - CSL · archive_location | CSL · archive_location
+        - CSL · archive-place | CSL · archive-place
+        - CSL · authority | CSL · authority
+        - CSL · call-number | CSL · call-number
+        - CSL · citation-key | CSL · citation-key
+        - CSL · citation-label | CSL · citation-label
+        - CSL · collection-title | CSL · collection-title
+      - CSL · container-title … CSL · ISSN | CSL · container-title … CSL · ISSN
+        - CSL · container-title | CSL · container-title
+        - CSL · container-title-short | CSL · container-title-short
+        - CSL · dimensions | CSL · dimensions
+        - CSL · division | CSL · division
+        - CSL · DOI | CSL · DOI
+        - CSL · event | CSL · event {csl-event-a48}
+        - CSL · event-title | CSL · event-title
+        - CSL · event-place | CSL · event-place
+        - CSL · genre | CSL · genre
+        - CSL · ISBN | CSL · ISBN
+        - CSL · ISSN | CSL · ISSN
+      - CSL · jurisdiction … CSL · PMCID | CSL · jurisdiction … CSL · PMCID
+        - CSL · jurisdiction | CSL · jurisdiction
+        - CSL · keyword | CSL · keyword
+        - CSL · language | CSL · language
+        - CSL · license | CSL · license
+        - CSL · medium | CSL · medium
+        - CSL · note | CSL · note
+        - CSL · original-publisher | CSL · original-publisher
+        - CSL · original-publisher-place | CSL · original-publisher-place
+        - CSL · original-title | CSL · original-title
+        - CSL · part-title | CSL · part-title
+        - CSL · PMCID | CSL · PMCID
+      - CSL · PMID … CSL · title-short | CSL · PMID … CSL · title-short
+        - CSL · PMID | CSL · PMID
+        - CSL · publisher | CSL · publisher
+        - CSL · publisher-place | CSL · publisher-place
+        - CSL · references | CSL · references
+        - CSL · reviewed-genre | CSL · reviewed-genre
+        - CSL · reviewed-title | CSL · reviewed-title
+        - CSL · scale | CSL · scale
+        - CSL · source | CSL · source
+        - CSL · status | CSL · status
+        - CSL · title | CSL · title
+        - CSL · title-short | CSL · title-short
+      - CSL · URL … CSL · number | CSL · URL … CSL · number
+        - CSL · URL | CSL · URL
+        - CSL · volume-title | CSL · volume-title
+        - CSL · year-suffix | CSL · year-suffix
+        - CSL · chapter-number | CSL · chapter-number
+        - CSL · citation-number | CSL · citation-number
+        - CSL · collection-number | CSL · collection-number
+        - CSL · edition | CSL · edition
+        - CSL · first-reference-note-number | CSL · first-reference-note-number
+        - CSL · issue | CSL · issue
+        - CSL · locator | CSL · locator
+        - CSL · number | CSL · number
+      - CSL · number-of-pages … CSL · volume | CSL · number-of-pages … CSL · volume
+        - CSL · number-of-pages | CSL · number-of-pages
+        - CSL · number-of-volumes | CSL · number-of-volumes
+        - CSL · page | CSL · page
+        - CSL · page-first | CSL · page-first
+        - CSL · part-number | CSL · part-number
+        - CSL · printing-number | CSL · printing-number
+        - CSL · section | CSL · section
+        - CSL · supplement-number | CSL · supplement-number
+        - CSL · version | CSL · version
+        - CSL · volume | CSL · volume
 - Lectura de artículos | Reading research papers
-  - 1 · Pregunta y conclusión | Question and conclusion
-  - 2 · Método y supuestos | Method and assumptions
-  - 3 · Línea base y evidencia | Baseline and evidence
-  - 4 · Amenazas a la validez | Threats to validity
-  - 5 · Contrastar dos resultados incompatibles | Conflicting results
-  - Artículo científico | Scientific paper
-  - Estructura IMRyD | IMRAD
-  - Método de las tres pasadas | How to read a paper
-  - Validez interna | Internal validity
-  - Validez externa | External validity
-  - Lectura crítica | Critical reading
+  - 1 · Pregunta y conclusión | Question and conclusion {pregunta-y-conclusion}
+    - Objetivo primario | Primary objective
+    - Tesis central | Thesis statement
+    - Resumen estructurado | Structured abstract
+    - Contribución original | Original contribution
+    - Artículo científico | Scientific paper
+    - Estructura IMRyD | IMRAD
+    - Método de las tres pasadas | How to read a paper
+  - 2 · Método y supuestos | Method and assumptions {metodo-y-supuestos}
+    - Unidad de análisis | Unit of analysis
+    - Marco muestral | Sampling frame {marco-muestral-a48}
+    - Supuesto de independencia | Independence assumption
+    - Criterio de parada experimental | Stopping rule
+  - 3 · Línea base y evidencia | Baseline and evidence {linea-base-y-evidencia}
+    - Comparador activo | Active comparator
+    - Tamaño del efecto observado | Observed effect size
+    - Error de medición | Measurement error
+    - Evidencia negativa | Negative evidence {evidencia-negativa-a48}
+  - 4 · Amenazas a la validez | Threats to validity {amenazas-a-la-validez}
+    - Validez de constructo | Construct validity {validez-de-constructo-a48}
+    - Validez de conclusión estadística | Statistical conclusion validity
+    - Sesgo de publicación | Publication bias
+    - Confusión residual | Residual confounding
+    - Validez interna | Internal validity
+    - Validez externa | External validity
+  - 5 · Contrastar dos resultados incompatibles | Conflicting results {contrastar-dos-resultados-incompatibles}
+    - Heterogeneidad entre estudios | Study heterogeneity
+    - Moderador estadístico | Moderation (statistics)
+    - Sesgo de resultados selectivos | Outcome reporting bias
+    - Contrastes de asociación | Association tests
+      - scipy.stats.linregress … scipy.stats.siegelslopes | scipy.stats.linregress … scipy.stats.siegelslopes
+        - scipy.stats.linregress | scipy.stats.linregress
+        - scipy.stats.pearsonr | scipy.stats.pearsonr
+        - scipy.stats.spearmanrho | scipy.stats.spearmanrho
+        - scipy.stats.pointbiserialr | scipy.stats.pointbiserialr
+        - scipy.stats.kendalltau | scipy.stats.kendalltau
+        - scipy.stats.chatterjeexi | scipy.stats.chatterjeexi
+        - scipy.stats.weightedtau | scipy.stats.weightedtau
+        - scipy.stats.somersd | scipy.stats.somersd
+        - scipy.stats.siegelslopes | scipy.stats.siegelslopes
+      - scipy.stats.theilslopes … scipy.stats.boschloo_exact | scipy.stats.theilslopes … scipy.stats.boschloo_exact
+        - scipy.stats.theilslopes | scipy.stats.theilslopes
+        - scipy.stats.page_trend_test | scipy.stats.page_trend_test
+        - scipy.stats.multiscale_graphcorr | scipy.stats.multiscale_graphcorr
+        - scipy.stats.spearmanr | scipy.stats.spearmanr
+        - scipy.stats.chi2_contingency | scipy.stats.chi2_contingency
+        - scipy.stats.fisher_exact | scipy.stats.fisher_exact
+        - scipy.stats.barnard_exact | scipy.stats.barnard_exact
+        - scipy.stats.boschloo_exact | scipy.stats.boschloo_exact
+    - Lectura crítica | Critical reading
 - Diseño experimental | Experimental design
-  - 1 · Variable y métrica | Variable and metric
-  - 2 · Controles y repetición | Controls and repetition
-  - 3 · Potencia y tamaño muestral | Statistical power and sample size
-  - 4 · Ablaciones y análisis de sensibilidad | Ablations and sensitivity analysis
-  - 5 · Prerregistrar y ejecutar una réplica | Preregistration and replication
-  - Método experimental en computación | Experiment
-  - Diseño de experimentos | Design of experiments
-  - Grupo de control | Scientific control
-  - Variable independiente y dependiente | Dependent and independent variables
-  - Prerregistro | Preregistration (science)
-  - Estudio de ablación | Ablation (artificial intelligence)
-  - Análisis de sensibilidad | Sensitivity analysis
-  - p-hacking | Data dredging
+  - 1 · Variable y métrica | Variable and metric {variable-y-metrica}
+    - Unidad experimental | Experimental unit
+    - Variable de respuesta | Response variable
+    - Variable de control | Control variable
+    - Definición operacional | Operational definition
+    - Método experimental en computación | Experiment
+    - Variable independiente y dependiente | Dependent and independent variables
+  - 2 · Controles y repetición | Controls and repetition {controles-y-repeticion}
+    - Diseño por bloques | Randomized block design
+    - Diseño cruzado | Crossover study
+    - Repetición técnica | Technical replicate
+    - Asignación aleatoria | Random assignment {asignacion-aleatoria-a48}
+    - Diseño de experimentos | Design of experiments {diseno-de-experimentos-diseno-experimental}
+    - Grupo de control | Scientific control
+  - 3 · Potencia y tamaño muestral | Statistical power and sample size {potencia-y-tamano-muestral}
+    - Error de tipo II | Type II error
+    - Efecto mínimo detectable | Minimum detectable effect
+    - Contrastes para muestras independientes | Independent sample tests
+      - scipy.stats.ttest_ind_from_stats … scipy.stats.ks_2samp | scipy.stats.ttest_ind_from_stats … scipy.stats.ks_2samp
+        - scipy.stats.ttest_ind_from_stats | scipy.stats.ttest_ind_from_stats
+        - scipy.stats.poisson_means_test | scipy.stats.poisson_means_test
+        - scipy.stats.ttest_ind | scipy.stats.ttest_ind
+        - scipy.stats.mannwhitneyu | scipy.stats.mannwhitneyu
+        - scipy.stats.bws_test | scipy.stats.bws_test
+        - scipy.stats.ranksums | scipy.stats.ranksums
+        - scipy.stats.brunnermunzel | scipy.stats.brunnermunzel
+        - scipy.stats.mood | scipy.stats.mood
+        - scipy.stats.ansari | scipy.stats.ansari
+        - scipy.stats.cramervonmises_2samp | scipy.stats.cramervonmises_2samp
+        - scipy.stats.epps_singleton_2samp | scipy.stats.epps_singleton_2samp
+        - scipy.stats.ks_2samp | scipy.stats.ks_2samp
+      - scipy.stats.kstest … scipy.stats.anderson_ksamp | scipy.stats.kstest … scipy.stats.anderson_ksamp
+        - scipy.stats.kstest | scipy.stats.kstest
+        - scipy.stats.f_oneway | scipy.stats.f_oneway
+        - scipy.stats.tukey_hsd | scipy.stats.tukey_hsd
+        - scipy.stats.dunnett | scipy.stats.dunnett
+        - scipy.stats.kruskal | scipy.stats.kruskal
+        - scipy.stats.alexandergovern | scipy.stats.alexandergovern
+        - scipy.stats.fligner | scipy.stats.fligner
+        - scipy.stats.levene | scipy.stats.levene
+        - scipy.stats.bartlett | scipy.stats.bartlett
+        - scipy.stats.median_test | scipy.stats.median_test
+        - scipy.stats.friedmanchisquare | scipy.stats.friedmanchisquare
+        - scipy.stats.anderson_ksamp | scipy.stats.anderson_ksamp
+    - Contrastes para muestras pareadas o únicas | One-sample and paired tests
+      - scipy.stats.ttest_1samp … scipy.stats.shapiro | scipy.stats.ttest_1samp … scipy.stats.shapiro
+        - scipy.stats.ttest_1samp | scipy.stats.ttest_1samp
+        - scipy.stats.binomtest | scipy.stats.binomtest
+        - scipy.stats.quantile_test | scipy.stats.quantile_test
+        - scipy.stats.skewtest | scipy.stats.skewtest
+        - scipy.stats.kurtosistest | scipy.stats.kurtosistest
+        - scipy.stats.normaltest | scipy.stats.normaltest
+        - scipy.stats.jarque_bera | scipy.stats.jarque_bera
+        - scipy.stats.shapiro | scipy.stats.shapiro
+      - scipy.stats.anderson … scipy.stats.wilcoxon | scipy.stats.anderson … scipy.stats.wilcoxon
+        - scipy.stats.anderson | scipy.stats.anderson
+        - scipy.stats.cramervonmises | scipy.stats.cramervonmises
+        - scipy.stats.ks_1samp | scipy.stats.ks_1samp
+        - scipy.stats.goodness_of_fit | scipy.stats.goodness_of_fit
+        - scipy.stats.chisquare | scipy.stats.chisquare
+        - scipy.stats.power_divergence | scipy.stats.power_divergence
+        - scipy.stats.ttest_rel | scipy.stats.ttest_rel
+        - scipy.stats.wilcoxon | scipy.stats.wilcoxon
+  - 4 · Ablaciones y análisis de sensibilidad | Ablations and sensitivity analysis {ablaciones-y-analisis-de-sensibilidad}
+    - Diseño factorial | Factorial experiment {diseno-factorial-a48}
+    - Método de Morris | Morris method {metodo-de-morris-a48}
+    - Índices de Sobol | Sobol indices
+    - Análisis multiverso | Multiverse analysis
+    - Estudio de ablación | Ablation (artificial intelligence)
+    - Análisis de sensibilidad | Sensitivity analysis
+  - 5 · Prerregistrar y ejecutar una réplica | Preregistration and replication {prerregistrar-y-ejecutar-una-replica}
+    - Informe registrado | Registered report
+    - Protocolo experimental | Experimental protocol
+    - Desviación del protocolo | Protocol deviation
+    - Remuestreo experimental | Resampling methods
+      - scipy.stats.monte_carlo_test | scipy.stats.monte_carlo_test
+      - scipy.stats.permutation_test | scipy.stats.permutation_test
+      - scipy.stats.bootstrap | scipy.stats.bootstrap
+      - scipy.stats.power | scipy.stats.power
+      - scipy.stats.MonteCarloMethod | scipy.stats.MonteCarloMethod
+      - scipy.stats.PermutationMethod | scipy.stats.PermutationMethod
+      - scipy.stats.BootstrapMethod | scipy.stats.BootstrapMethod
+    - Prerregistro | Preregistration (science)
+    - p-hacking | Data dredging
 - Evaluación de sistemas | Systems evaluation
-  - 1 · Tiempo y memoria | Time and memory measurement
-  - 2 · Calentamiento y repeticiones | Warmup and repetitions
-  - 3 · Percentiles y variabilidad | Percentiles and variability
-  - 4 · Sesgos de entorno y carga | Environment and load bias
-  - 5 · Reproducir resultados en otra máquina | Reproducing results on another machine
-  - Banco de pruebas de rendimiento | Benchmark (computing)
-  - Microbenchmark | Benchmark (computing)
-  - Perfilado | Profiling (computer programming)
-  - Gráfico de llama | Flame graph
-  - Percentil de latencia | Percentile
-  - Omisión coordinada | Coordinated omission
-  - Evaluación de artefactos | Artifact evaluation
+  - 1 · Tiempo y memoria | Time and memory measurement {tiempo-y-memoria}
+    - Tiempo de pared | Elapsed real time {tiempo-de-pared-a48}
+    - Tiempo de procesador | CPU time
+    - Pico de memoria residente | Peak resident set size
+    - Resolución del reloj | Clock resolution
+    - Banco de pruebas de rendimiento | Benchmark (computing) {banco-de-pruebas-de-rendimiento-evaluacion-de-sistemas}
+    - Perfilado | Profiling (computer programming)
+  - 2 · Calentamiento y repeticiones | Warmup and repetitions {calentamiento-y-repeticiones}
+    - Estado estacionario | Steady state
+    - Arranque en frío | Cold start (computing) {arranque-en-frio-a48}
+    - Iteración de calentamiento | Warm-up iteration
+    - Calibración del bucle | Loop calibration
+    - Microbenchmark | Benchmark (computing)
+  - 3 · Percentiles y variabilidad | Percentiles and variability {percentiles-y-variabilidad}
+    - Latencia de cola extrema | Tail latency
+    - Intervalo de predicción | Prediction interval {intervalo-de-prediccion-a48}
+    - Coeficiente de variación temporal | Timing coefficient of variation
+    - Estadísticos descriptivos de mediciones | Measurement summary statistics
+      - scipy.stats.describe … scipy.stats.skew | scipy.stats.describe … scipy.stats.skew
+        - scipy.stats.describe | scipy.stats.describe
+        - scipy.stats.gmean | scipy.stats.gmean
+        - scipy.stats.hmean | scipy.stats.hmean
+        - scipy.stats.pmean | scipy.stats.pmean
+        - scipy.stats.kurtosis | scipy.stats.kurtosis
+        - scipy.stats.mode | scipy.stats.mode
+        - scipy.stats.moment | scipy.stats.moment
+        - scipy.stats.lmoment | scipy.stats.lmoment
+        - scipy.stats.expectile | scipy.stats.expectile
+        - scipy.stats.skew | scipy.stats.skew
+      - scipy.stats.kstat … scipy.stats.rankdata | scipy.stats.kstat … scipy.stats.rankdata
+        - scipy.stats.kstat | scipy.stats.kstat
+        - scipy.stats.kstatvar | scipy.stats.kstatvar
+        - scipy.stats.tmean | scipy.stats.tmean
+        - scipy.stats.tvar | scipy.stats.tvar
+        - scipy.stats.tmin | scipy.stats.tmin
+        - scipy.stats.tmax | scipy.stats.tmax
+        - scipy.stats.tstd | scipy.stats.tstd
+        - scipy.stats.tsem | scipy.stats.tsem
+        - scipy.stats.variation | scipy.stats.variation
+        - scipy.stats.rankdata | scipy.stats.rankdata
+      - scipy.stats.tiecorrect … scipy.stats.median_abs_deviation | scipy.stats.tiecorrect … scipy.stats.median_abs_deviation
+        - scipy.stats.tiecorrect | scipy.stats.tiecorrect
+        - scipy.stats.trim_mean | scipy.stats.trim_mean
+        - scipy.stats.gstd | scipy.stats.gstd
+        - scipy.stats.iqr | scipy.stats.iqr
+        - scipy.stats.sem | scipy.stats.sem
+        - scipy.stats.bayes_mvs | scipy.stats.bayes_mvs
+        - scipy.stats.mvsdist | scipy.stats.mvsdist
+        - scipy.stats.entropy | scipy.stats.entropy
+        - scipy.stats.differential_entropy | scipy.stats.differential_entropy
+        - scipy.stats.median_abs_deviation | scipy.stats.median_abs_deviation
+    - Percentil de latencia | Percentile
+  - 4 · Sesgos de entorno y carga | Environment and load bias {sesgos-de-entorno-y-carga}
+    - Afinidad del proceso | Processor affinity
+    - Escalado de frecuencia | Dynamic frequency scaling
+    - Interferencia entre cargas | Workload interference
+    - Omisión coordinada | Coordinated omission
+    - Gráfico de llama | Flame graph
+  - 5 · Reproducir resultados en otra máquina | Reproducing results on another machine {reproducir-resultados-en-otra-maquina}
+    - pyperf | pyperf {pyperf-a48}
+    - SPEC CPU | SPEC CPU {spec-cpu-a48}
+    - Comparación normalizada | Normalized comparison
+    - Registro del entorno de ejecución | Runtime environment capture
+    - Evaluación de artefactos | Artifact evaluation
 - Trabajo teórico | Theoretical work
-  - 1 · Definición y ejemplo | Definition and example
-  - 2 · Conjetura y contraejemplo | Conjecture and counterexample
-  - 3 · Lema y demostración | Lemma and proof
-  - 4 · Generalización y límites | Generalization and limits
-  - 5 · Explorar una variante justificada | Exploring a justified variant
-  - Demostración matemática | Mathematical proof
-  - Conjetura | Conjecture
-  - Lema | Lemma (mathematics)
-  - Contraejemplo | Counterexample
-  - Cómo resolverlo | How to Solve It
-  - Erdős y la colaboración | Erdős number
+  - 1 · Definición y ejemplo | Definition and example {definicion-y-ejemplo}
+    - Objeto matemático | Mathematical object
+    - Condición necesaria | Necessary condition
+    - Condición suficiente | Sufficient condition
+    - Caso límite | Edge case
+    - Cómo resolverlo | How to Solve It
+  - 2 · Conjetura y contraejemplo | Conjecture and counterexample {conjetura-y-contraejemplo}
+    - Ejemplo mínimo | Minimal example
+    - Contraejemplo mínimo | Minimal counterexample {contraejemplo-minimo-a48}
+    - Conjetura reforzada | Strengthened conjecture
+    - Búsqueda exhaustiva finita | Finite exhaustive search
+    - Conjetura | Conjecture
+    - Contraejemplo | Counterexample {contraejemplo-trabajo-teorico}
+  - 3 · Lema y demostración | Lemma and proof {lema-y-demostracion}
+    - Teorema auxiliar | Auxiliary theorem
+    - Corolario | Corollary
+    - Esquema de prueba | Proof sketch
+    - Obligación de prueba | Proof obligation
+    - Demostración matemática | Mathematical proof {demostracion-matematica-trabajo-teorico}
+    - Lema | Lemma (mathematics)
+  - 4 · Generalización y límites | Generalization and limits {generalizacion-y-limites}
+    - Cota ajustada | Tight bound
+    - Relajación de hipótesis | Relaxation of assumptions
+    - Resultado de imposibilidad | Impossibility result
+    - Caso degenerado | Degeneracy (mathematics)
+  - 5 · Explorar una variante justificada | Exploring a justified variant {explorar-una-variante-justificada}
+    - Problema abierto | Open problem
+    - Problema extremal | Extremal problem
+    - Transferencia de cotas | Bound transfer
+    - Certificado verificable | Proof certificate
+    - Erdős y la colaboración | Erdős number
 - Ciencia abierta | Open science
-  - 1 · Cuaderno y referencias | Lab notebook and references
-  - 2 · Versiones y semillas | Versions and random seeds
-  - 3 · Artefacto ejecutable | Executable artifact
-  - 4 · Evaluación independiente | Independent evaluation
-  - 5 · Documentar una réplica fallida | Documenting a failed replication
-  - Acceso abierto | Open access
-  - Datos abiertos | Open data
-  - Software de investigación | Research software engineering
-  - Zenodo
-  - Software Heritage
-  - Reproducibilidad computacional | Reproducibility
-- Comunicación | Scientific communication
-  - 1 · Diagrama y explicación | Diagram and explanation
-  - 2 · Informe técnico | Technical report
-  - 3 · Artículo y presentación | Paper and presentation
-  - 4 · Revisión por pares | Peer review
-  - 5 · Defender una contribución y sus límites | Defending a contribution and its limits
-  - Escritura científica | Scientific writing
-  - LaTeX
-  - Typst
-  - Revisión doble ciega | Scholarly peer review
-  - Conferencia académica | Academic conference
-  - Revista científica | Scientific journal
-  - Factor de impacto | Impact factor
-  - Póster científico | Poster session
-  - Tesis doctoral | Thesis
+  - 1 · Cuaderno y referencias | Lab notebook and references {cuaderno-y-referencias}
+    - Cuaderno electrónico de laboratorio | Electronic lab notebook
+    - Citation File Format | Citation File Format
+    - BibTeX | BibTeX
+    - Funciones de autoría CSL | CSL name variables
+      - CSL · author … CSL · director | CSL · author … CSL · director
+        - CSL · author | CSL · author
+        - CSL · chair | CSL · chair
+        - CSL · collection-editor | CSL · collection-editor
+        - CSL · compiler | CSL · compiler
+        - CSL · composer | CSL · composer
+        - CSL · container-author | CSL · container-author
+        - CSL · contributor | CSL · contributor
+        - CSL · curator | CSL · curator
+        - CSL · director | CSL · director
+      - CSL · editor … CSL · narrator | CSL · editor … CSL · narrator
+        - CSL · editor | CSL · editor
+        - CSL · editorial-director | CSL · editorial-director
+        - CSL · editor-translator | CSL · editor-translator
+        - CSL · executive-producer | CSL · executive-producer
+        - CSL · guest | CSL · guest
+        - CSL · host | CSL · host
+        - CSL · illustrator | CSL · illustrator
+        - CSL · interviewer | CSL · interviewer
+        - CSL · narrator | CSL · narrator
+      - CSL · organizer … CSL · translator | CSL · organizer … CSL · translator
+        - CSL · organizer | CSL · organizer
+        - CSL · original-author | CSL · original-author
+        - CSL · performer | CSL · performer
+        - CSL · producer | CSL · producer
+        - CSL · recipient | CSL · recipient
+        - CSL · reviewed-author | CSL · reviewed-author
+        - CSL · script-writer | CSL · script-writer
+        - CSL · series-creator | CSL · series-creator
+        - CSL · translator | CSL · translator
+    - Acceso abierto | Open access
+    - Datos abiertos | Open data
+  - 2 · Versiones y semillas | Versions and random seeds {versiones-y-semillas}
+    - Versión del conjunto de datos | Dataset versioning
+    - Semilla pseudoaleatoria | Random seed
+    - Archivo de bloqueo | Lock file {archivo-de-bloqueo-a48}
+    - Registro de dependencias | Dependency manifest
+    - Software de investigación | Research software engineering
+  - 3 · Artefacto ejecutable | Executable artifact {artefacto-ejecutable}
+    - Entorno reproducible | Reproducible environment
+    - Contenedor de investigación | Research container
+    - Cuaderno ejecutable | Computational notebook
+    - RO-Crate | RO-Crate
+    - Zenodo | Zenodo
+    - Software Heritage | Software Heritage
+  - 4 · Evaluación independiente | Independent evaluation {evaluacion-independiente}
+    - Insignias de artefactos ACM | ACM artifact badges
+    - Repetibilidad experimental | Repeatability
+    - Replicación independiente | Independent replication
+    - Reutilización de datos | Data reuse
+  - 5 · Documentar una réplica fallida | Documenting a failed replication {documentar-una-replica-fallida}
+    - Resultado nulo | Null result
+    - Registro de incidencias de replicación | Replication log
+    - Informe de discrepancias | Discrepancy report
+    - Corrección editorial | Erratum
+    - Reproducibilidad computacional | Reproducibility
+- Comunicación | Scientific communication {comunicacion-investigacion-y-comunicacion-cientifica}
+  - 1 · Diagrama y explicación | Diagram and explanation {diagrama-y-explicacion}
+    - Leyenda de figura | Figure caption
+    - Escala de ejes | Axis scaling
+    - Barras de error | Error bar {barras-de-error-a48}
+    - Claridad gráfica | Graphical integrity
+    - Escritura científica | Scientific writing
+  - 2 · Informe técnico | Technical report {informe-tecnico}
+    - Resumen ejecutivo | Executive summary
+    - Apéndice técnico | Technical appendix
+    - Informe de limitaciones | Limitations statement
+    - Declaración de disponibilidad | Data availability statement
+    - LaTeX | LaTeX
+    - Typst | Typst
+  - 3 · Artículo y presentación | Paper and presentation {articulo-y-presentacion}
+    - Resumen extendido | Extended abstract
+    - Charla relámpago | Lightning talk
+    - Actas de conferencia | Conference proceedings
+    - Prepublicación | Preprint
+    - Conferencia académica | Academic conference
+    - Revista científica | Scientific journal
+    - Póster científico | Poster session
+  - 4 · Revisión por pares | Peer review {revision-por-pares}
+    - Revisión abierta | Open peer review
+    - Metarrevisión | Meta-review
+    - Réplica de autores | Author rebuttal
+    - Conflicto de revisión | Reviewer conflict of interest
+    - Revisión doble ciega | Scholarly peer review
+    - Factor de impacto | Impact factor
+  - 5 · Defender una contribución y sus límites | Defending a contribution and its limits {defender-una-contribucion-y-sus-limites}
+    - Defensa oral | Oral examination
+    - Alcance de la afirmación | Scope of a claim
+    - Prioridad científica | Scientific priority {prioridad-cientifica-a48}
+    - Autoría contributiva | Contributor Roles Taxonomy
+    - Tesis doctoral | Thesis
