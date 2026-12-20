@@ -2,92 +2,369 @@
 area: 47
 base: 01
 prueba: Escribe una ficha de impacto para una aplicación doméstica. Identifica a quién afectan sus errores, qué datos conserva y cómo reclamar una corrección.
-materiales: 55, 5, 84, 126, 144
+materiales: 55, 5, 84, 126, 144, 515, 516, 517
 ---
 # Sociedad, ética y economía de la computación | Society, ethics and economics of computing
 
 - Ética profesional | Professional ethics
-  - 1 · Responsabilidad | Responsibility
-  - 2 · Conflictos de interés | Conflicts of interest
-  - 3 · Análisis de afectados | Stakeholder analysis
-  - 4 · Decisiones bajo incertidumbre | Decisions under uncertainty
-  - 5 · Comparar marcos éticos en un caso | Ethical frameworks in a case study
-  - Ética informática | Computer ethics
-  - Código de ética de la ACM | ACM Code of Ethics
-  - Responsabilidad algorítmica | Algorithmic accountability
-  - Denuncia de irregularidades | Whistleblower
-  - Consecuencialismo | Consequentialism
-  - Deontología | Deontology
-  - Ética de la virtud | Virtue ethics
-  - Therac-25
-  - Diseño sensible a valores | Value sensitive design
+  - 1 · Responsabilidad | Responsibility {responsabilidad-etica-profesional}
+    - Deber de cuidado | Duty of care
+    - Integridad profesional | Professional integrity
+    - Competencia profesional | Professional competence {competencia-profesional-a47}
+    - Interés público | Public interest
+    - Ética informática | Computer ethics
+    - Código de ética de la ACM | ACM Code of Ethics
+  - 2 · Conflictos de interés | Conflicts of interest {conflictos-de-interes}
+    - Interés financiero | Financial conflict of interest
+    - Recusación | Recusal
+    - Doble lealtad | Dual loyalty
+    - Declaración de intereses | Conflict of interest disclosure
+    - Denuncia de irregularidades | Whistleblower
+  - 3 · Análisis de afectados | Stakeholder analysis {analisis-de-afectados}
+    - Grupos de interés | Stakeholder
+    - Externalidad social | Externality
+    - Daño indirecto | Indirect harm
+    - Consulta pública | Public consultation
+    - Responsabilidad algorítmica | Algorithmic accountability
+    - Diseño sensible a valores | Value sensitive design
+  - 4 · Decisiones bajo incertidumbre | Decisions under uncertainty {decisiones-bajo-incertidumbre-etica-profesional}
+    - Principio de precaución | Precautionary principle
+    - Riesgo moral | Moral hazard
+    - Dilema del tranvía | Trolley problem
+    - Ética del cuidado | Ethics of care
+    - Deontología | Deontology
+  - 5 · Comparar marcos éticos en un caso | Ethical frameworks in a case study {comparar-marcos-eticos-en-un-caso}
+    - Experimento mental | Thought experiment
+    - Casuística | Casuistry
+    - Equilibrio reflexivo | Reflective equilibrium
+    - Auditoría ética | Ethics audit
+    - Consecuencialismo | Consequentialism
+    - Ética de la virtud | Virtue ethics
+    - Therac-25 | Therac-25
 - Derechos y licencias | Rights and licenses
-  - 1 · Autoría y atribución | Authorship and attribution
-  - 2 · Licencias de software y datos | Software and data licenses
-  - 3 · Compatibilidad y redistribución | License compatibility and redistribution
-  - 4 · Gobierno de comunidades | Open source community governance
-  - 5 · Reconstruir procedencia de dependencias | Dependency provenance
-  - Software libre | Free software
-  - Licencias de software | Software license
-  - Derecho de autor | Copyright
-  - Código abierto | Open source
-  - Licencia GPL | GNU General Public License
-  - Licencia MIT | MIT License
-  - Licencia Apache | Apache License
-  - Copyleft
-  - Licencias Creative Commons | Creative Commons license
-  - Patente de software | Software patent
-  - Dominio público | Public domain
-  - Gobernanza de proyectos de código abierto | Open-source governance
+  - 1 · Autoría y atribución | Authorship and attribution {autoria-y-atribucion}
+    - Derechos morales | Moral rights
+    - Obra derivada | Derivative work
+    - Uso legítimo | Fair use
+    - Derecho de autor | Copyright
+    - Patente de software | Software patent
+    - Dominio público | Public domain
+  - 2 · Licencias de software y datos | Software and data licenses {licencias-de-software-y-datos}
+    - Familias permisivas | Permissive software license
+      - SPDX · 0BSD … SPDX · BSD-2-Clause-Views | SPDX · 0BSD … SPDX · BSD-2-Clause-Views
+        - SPDX · 0BSD | SPDX · 0BSD
+        - SPDX · Apache-1.0 | SPDX · Apache-1.0
+        - SPDX · Apache-1.1 | SPDX · Apache-1.1
+        - SPDX · Apache-2.0 | SPDX · Apache-2.0
+        - SPDX · BSD-1-Clause | SPDX · BSD-1-Clause
+        - SPDX · BSD-2-Clause | SPDX · BSD-2-Clause
+        - SPDX · BSD-2-Clause-Darwin | SPDX · BSD-2-Clause-Darwin
+        - SPDX · BSD-2-Clause-first-lines | SPDX · BSD-2-Clause-first-lines
+        - SPDX · BSD-2-Clause-Patent | SPDX · BSD-2-Clause-Patent
+        - SPDX · BSD-2-Clause-pkgconf-disclaimer | SPDX · BSD-2-Clause-pkgconf-disclaimer
+        - SPDX · BSD-2-Clause-pos-unchanged | SPDX · BSD-2-Clause-pos-unchanged
+        - SPDX · BSD-2-Clause-Views | SPDX · BSD-2-Clause-Views
+      - SPDX · BSD-3-Clause … SPDX · BSD-3-Clause-No-Nuclear-Warranty | SPDX · BSD-3-Clause … SPDX · BSD-3-Clause-No-Nuclear-Warranty
+        - SPDX · BSD-3-Clause | SPDX · BSD-3-Clause
+        - SPDX · BSD-3-Clause-acpica | SPDX · BSD-3-Clause-acpica
+        - SPDX · BSD-3-Clause-Attribution | SPDX · BSD-3-Clause-Attribution
+        - SPDX · BSD-3-Clause-Clear | SPDX · BSD-3-Clause-Clear
+        - SPDX · BSD-3-Clause-flex | SPDX · BSD-3-Clause-flex
+        - SPDX · BSD-3-Clause-HP | SPDX · BSD-3-Clause-HP
+        - SPDX · BSD-3-Clause-LBNL | SPDX · BSD-3-Clause-LBNL
+        - SPDX · BSD-3-Clause-Modification | SPDX · BSD-3-Clause-Modification
+        - SPDX · BSD-3-Clause-No-Military-License | SPDX · BSD-3-Clause-No-Military-License
+        - SPDX · BSD-3-Clause-No-Nuclear-License | SPDX · BSD-3-Clause-No-Nuclear-License
+        - SPDX · BSD-3-Clause-No-Nuclear-License-2014 | SPDX · BSD-3-Clause-No-Nuclear-License-2014
+        - SPDX · BSD-3-Clause-No-Nuclear-Warranty | SPDX · BSD-3-Clause-No-Nuclear-Warranty
+      - SPDX · BSD-3-Clause-Open-MPI … SPDX · BSD-Attribution-HPND-disclaimer | SPDX · BSD-3-Clause-Open-MPI … SPDX · BSD-Attribution-HPND-disclaimer
+        - SPDX · BSD-3-Clause-Open-MPI | SPDX · BSD-3-Clause-Open-MPI
+        - SPDX · BSD-3-Clause-OpenWebUI | SPDX · BSD-3-Clause-OpenWebUI
+        - SPDX · BSD-3-Clause-Sun | SPDX · BSD-3-Clause-Sun
+        - SPDX · BSD-3-Clause-Tso | SPDX · BSD-3-Clause-Tso
+        - SPDX · BSD-4-Clause | SPDX · BSD-4-Clause
+        - SPDX · BSD-4-Clause-Shortened | SPDX · BSD-4-Clause-Shortened
+        - SPDX · BSD-4-Clause-UC | SPDX · BSD-4-Clause-UC
+        - SPDX · BSD-4.3RENO | SPDX · BSD-4.3RENO
+        - SPDX · BSD-4.3TAHOE | SPDX · BSD-4.3TAHOE
+        - SPDX · BSD-Advertising-Acknowledgement | SPDX · BSD-Advertising-Acknowledgement
+        - SPDX · BSD-ask-to-endorse | SPDX · BSD-ask-to-endorse
+        - SPDX · BSD-Attribution-HPND-disclaimer | SPDX · BSD-Attribution-HPND-disclaimer
+      - SPDX · BSD-Inferno-Nettverk … SPDX · MIT-0 | SPDX · BSD-Inferno-Nettverk … SPDX · MIT-0
+        - SPDX · BSD-Inferno-Nettverk | SPDX · BSD-Inferno-Nettverk
+        - SPDX · BSD-Mark-Modifications | SPDX · BSD-Mark-Modifications
+        - SPDX · BSD-Protection | SPDX · BSD-Protection
+        - SPDX · BSD-Source-alt-GPL | SPDX · BSD-Source-alt-GPL
+        - SPDX · BSD-Source-beginning-file | SPDX · BSD-Source-beginning-file
+        - SPDX · BSD-Source-Code | SPDX · BSD-Source-Code
+        - SPDX · BSD-Source-Code-no-disclaimer | SPDX · BSD-Source-Code-no-disclaimer
+        - SPDX · BSD-Systemics | SPDX · BSD-Systemics
+        - SPDX · BSD-Systemics-W3Works | SPDX · BSD-Systemics-W3Works
+        - SPDX · ISC | SPDX · ISC
+        - SPDX · MIT | SPDX · MIT
+        - SPDX · MIT-0 | SPDX · MIT-0
+      - SPDX · MIT-advertising … SPDX · MIT-Wu | SPDX · MIT-advertising … SPDX · MIT-Wu
+        - SPDX · MIT-advertising | SPDX · MIT-advertising
+        - SPDX · MIT-Click | SPDX · MIT-Click
+        - SPDX · MIT-CMU | SPDX · MIT-CMU
+        - SPDX · MIT-enna | SPDX · MIT-enna
+        - SPDX · MIT-feh | SPDX · MIT-feh
+        - SPDX · MIT-Festival | SPDX · MIT-Festival
+        - SPDX · MIT-Khronos-old | SPDX · MIT-Khronos-old
+        - SPDX · MIT-Modern-Variant | SPDX · MIT-Modern-Variant
+        - SPDX · MIT-open-group | SPDX · MIT-open-group
+        - SPDX · MIT-STK | SPDX · MIT-STK
+        - SPDX · MIT-testregex | SPDX · MIT-testregex
+        - SPDX · MIT-Wu | SPDX · MIT-Wu
+      - SPDX · NCSA … SPDX · BSD-2-Clause-NetBSD | SPDX · NCSA … SPDX · BSD-2-Clause-NetBSD
+        - SPDX · NCSA | SPDX · NCSA
+        - SPDX · PostgreSQL | SPDX · PostgreSQL
+        - SPDX · Python-2.0 | SPDX · Python-2.0
+        - SPDX · Python-2.0.1 | SPDX · Python-2.0.1
+        - SPDX · X11 | SPDX · X11
+        - SPDX · Zlib | SPDX · Zlib
+        - SPDX · BSD-2-Clause-FreeBSD | SPDX · BSD-2-Clause-FreeBSD
+        - SPDX · BSD-2-Clause-NetBSD | SPDX · BSD-2-Clause-NetBSD
+    - Familias de copyleft | Copyleft license families
+      - SPDX · AGPL-1.0-only … SPDX · CERN-OHL-W-2.0 | SPDX · AGPL-1.0-only … SPDX · CERN-OHL-W-2.0
+        - SPDX · AGPL-1.0-only | SPDX · AGPL-1.0-only
+        - SPDX · AGPL-1.0-or-later | SPDX · AGPL-1.0-or-later
+        - SPDX · AGPL-3.0-only | SPDX · AGPL-3.0-only
+        - SPDX · AGPL-3.0-or-later | SPDX · AGPL-3.0-or-later
+        - SPDX · CDDL-1.0 | SPDX · CDDL-1.0
+        - SPDX · CDDL-1.1 | SPDX · CDDL-1.1
+        - SPDX · CERN-OHL-1.1 | SPDX · CERN-OHL-1.1
+        - SPDX · CERN-OHL-1.2 | SPDX · CERN-OHL-1.2
+        - SPDX · CERN-OHL-P-2.0 | SPDX · CERN-OHL-P-2.0
+        - SPDX · CERN-OHL-S-2.0 | SPDX · CERN-OHL-S-2.0
+        - SPDX · CERN-OHL-W-2.0 | SPDX · CERN-OHL-W-2.0
+      - SPDX · EPL-1.0 … SPDX · GPL-3.0-or-later | SPDX · EPL-1.0 … SPDX · GPL-3.0-or-later
+        - SPDX · EPL-1.0 | SPDX · EPL-1.0
+        - SPDX · EPL-2.0 | SPDX · EPL-2.0
+        - SPDX · EUPL-1.0 | SPDX · EUPL-1.0
+        - SPDX · EUPL-1.1 | SPDX · EUPL-1.1
+        - SPDX · EUPL-1.2 | SPDX · EUPL-1.2
+        - SPDX · GPL-1.0-only | SPDX · GPL-1.0-only
+        - SPDX · GPL-1.0-or-later | SPDX · GPL-1.0-or-later
+        - SPDX · GPL-2.0-only | SPDX · GPL-2.0-only
+        - SPDX · GPL-2.0-or-later | SPDX · GPL-2.0-or-later
+        - SPDX · GPL-3.0-only | SPDX · GPL-3.0-only
+        - SPDX · GPL-3.0-or-later | SPDX · GPL-3.0-or-later
+      - SPDX · LGPL-2.0-only … SPDX · MPL-2.0-no-copyleft-exception | SPDX · LGPL-2.0-only … SPDX · MPL-2.0-no-copyleft-exception
+        - SPDX · LGPL-2.0-only | SPDX · LGPL-2.0-only
+        - SPDX · LGPL-2.0-or-later | SPDX · LGPL-2.0-or-later
+        - SPDX · LGPL-2.1-only | SPDX · LGPL-2.1-only
+        - SPDX · LGPL-2.1-or-later | SPDX · LGPL-2.1-or-later
+        - SPDX · LGPL-3.0-only | SPDX · LGPL-3.0-only
+        - SPDX · LGPL-3.0-or-later | SPDX · LGPL-3.0-or-later
+        - SPDX · MPL-1.0 | SPDX · MPL-1.0
+        - SPDX · MPL-1.1 | SPDX · MPL-1.1
+        - SPDX · MPL-2.0 | SPDX · MPL-2.0
+        - SPDX · MPL-2.0-no-copyleft-exception | SPDX · MPL-2.0-no-copyleft-exception
+    - Licencias de contenido y datos | Data and content licenses
+      - SPDX · CC-BY-1.0 … SPDX · CC-BY-NC-ND-2.0 | SPDX · CC-BY-1.0 … SPDX · CC-BY-NC-ND-2.0
+        - SPDX · CC-BY-1.0 | SPDX · CC-BY-1.0
+        - SPDX · CC-BY-2.0 | SPDX · CC-BY-2.0
+        - SPDX · CC-BY-2.5 | SPDX · CC-BY-2.5
+        - SPDX · CC-BY-3.0 | SPDX · CC-BY-3.0
+        - SPDX · CC-BY-4.0 | SPDX · CC-BY-4.0
+        - SPDX · CC-BY-NC-1.0 | SPDX · CC-BY-NC-1.0
+        - SPDX · CC-BY-NC-2.0 | SPDX · CC-BY-NC-2.0
+        - SPDX · CC-BY-NC-2.5 | SPDX · CC-BY-NC-2.5
+        - SPDX · CC-BY-NC-3.0 | SPDX · CC-BY-NC-3.0
+        - SPDX · CC-BY-NC-4.0 | SPDX · CC-BY-NC-4.0
+        - SPDX · CC-BY-NC-ND-1.0 | SPDX · CC-BY-NC-ND-1.0
+        - SPDX · CC-BY-NC-ND-2.0 | SPDX · CC-BY-NC-ND-2.0
+      - SPDX · CC-BY-NC-ND-2.5 … SPDX · CC-BY-ND-3.0 | SPDX · CC-BY-NC-ND-2.5 … SPDX · CC-BY-ND-3.0
+        - SPDX · CC-BY-NC-ND-2.5 | SPDX · CC-BY-NC-ND-2.5
+        - SPDX · CC-BY-NC-ND-3.0 | SPDX · CC-BY-NC-ND-3.0
+        - SPDX · CC-BY-NC-ND-4.0 | SPDX · CC-BY-NC-ND-4.0
+        - SPDX · CC-BY-NC-SA-1.0 | SPDX · CC-BY-NC-SA-1.0
+        - SPDX · CC-BY-NC-SA-2.0 | SPDX · CC-BY-NC-SA-2.0
+        - SPDX · CC-BY-NC-SA-2.5 | SPDX · CC-BY-NC-SA-2.5
+        - SPDX · CC-BY-NC-SA-3.0 | SPDX · CC-BY-NC-SA-3.0
+        - SPDX · CC-BY-NC-SA-4.0 | SPDX · CC-BY-NC-SA-4.0
+        - SPDX · CC-BY-ND-1.0 | SPDX · CC-BY-ND-1.0
+        - SPDX · CC-BY-ND-2.0 | SPDX · CC-BY-ND-2.0
+        - SPDX · CC-BY-ND-2.5 | SPDX · CC-BY-ND-2.5
+        - SPDX · CC-BY-ND-3.0 | SPDX · CC-BY-ND-3.0
+      - SPDX · CC-BY-ND-4.0 … SPDX · OFL-1.0 | SPDX · CC-BY-ND-4.0 … SPDX · OFL-1.0
+        - SPDX · CC-BY-ND-4.0 | SPDX · CC-BY-ND-4.0
+        - SPDX · CC-BY-SA-1.0 | SPDX · CC-BY-SA-1.0
+        - SPDX · CC-BY-SA-2.0 | SPDX · CC-BY-SA-2.0
+        - SPDX · CC-BY-SA-2.5 | SPDX · CC-BY-SA-2.5
+        - SPDX · CC-BY-SA-3.0 | SPDX · CC-BY-SA-3.0
+        - SPDX · CC-BY-SA-4.0 | SPDX · CC-BY-SA-4.0
+        - SPDX · CC0-1.0 | SPDX · CC0-1.0
+        - SPDX · CDLA-Permissive-1.0 | SPDX · CDLA-Permissive-1.0
+        - SPDX · CDLA-Permissive-2.0 | SPDX · CDLA-Permissive-2.0
+        - SPDX · CDLA-Sharing-1.0 | SPDX · CDLA-Sharing-1.0
+        - SPDX · ODbL-1.0 | SPDX · ODbL-1.0
+        - SPDX · OFL-1.0 | SPDX · OFL-1.0
+      - SPDX · OFL-1.0-no-RFN … SPDX · PDDL-1.0 | SPDX · OFL-1.0-no-RFN … SPDX · PDDL-1.0
+        - SPDX · OFL-1.0-no-RFN | SPDX · OFL-1.0-no-RFN
+        - SPDX · OFL-1.0-RFN | SPDX · OFL-1.0-RFN
+        - SPDX · OFL-1.1 | SPDX · OFL-1.1
+        - SPDX · OFL-1.1-no-RFN | SPDX · OFL-1.1-no-RFN
+        - SPDX · OFL-1.1-RFN | SPDX · OFL-1.1-RFN
+        - SPDX · OGL-Canada-2.0 | SPDX · OGL-Canada-2.0
+        - SPDX · OGL-UK-1.0 | SPDX · OGL-UK-1.0
+        - SPDX · OGL-UK-2.0 | SPDX · OGL-UK-2.0
+        - SPDX · OGL-UK-3.0 | SPDX · OGL-UK-3.0
+        - SPDX · PDDL-1.0 | SPDX · PDDL-1.0
+    - Software libre | Free software
+    - Licencias de software | Software license
+    - Código abierto | Open source
+    - Licencia GPL | GNU General Public License
+    - Licencia MIT | MIT License
+    - Licencia Apache | Apache License
+    - Licencias Creative Commons | Creative Commons license
+  - 3 · Compatibilidad y redistribución | License compatibility and redistribution {compatibilidad-y-redistribucion}
+    - Compatibilidad de licencias | License compatibility
+    - Doble licencia | Multi-licensing
+    - Aviso de atribución | Attribution notice
+    - Excepción de enlace | Linking exception
+    - Copyleft | Copyleft
+  - 4 · Gobierno de comunidades | Open source community governance {gobierno-de-comunidades}
+    - Acuerdo de colaboración | Contributor license agreement
+    - Certificado de origen del desarrollador | Developer Certificate of Origin
+    - Marca colectiva | Collective trade mark
+    - Fundación de software | Software foundation
+    - Gobernanza de proyectos de código abierto | Open-source governance
+  - 5 · Reconstruir procedencia de dependencias | Dependency provenance {reconstruir-procedencia-de-dependencias}
+    - Expresiones de licencia SPDX | SPDX license expressions
+    - REUSE Specification | REUSE Specification
+    - Open Digital Rights Language | Open Digital Rights Language
+    - Inventario de licencias | License inventory
 - Equidad e inclusión | Equity and inclusion
-  - 1 · Brecha digital | Digital divide
-  - 2 · Barreras de acceso | Access barriers
-  - 3 · Sesgos de representación | Representation bias
-  - 4 · Criterios de equidad en tensión | Conflicting fairness criteria
-  - 5 · Evaluar diferencias entre poblaciones | Disparities across populations
-  - Sesgo algorítmico | Algorithmic bias
-  - Equidad en aprendizaje automático | Fairness (machine learning)
-  - Paridad demográfica | Demographic parity
-  - Igualdad de oportunidades en modelos | Equalized odds
-  - Teorema de imposibilidad de equidad | Fairness (machine learning)
-  - Inclusión digital | Digital inclusion
+  - 1 · Brecha digital | Digital divide {brecha-digital}
+    - Acceso doméstico | Household Internet access
+    - Alfabetización digital | Digital literacy
+    - Asequibilidad de Internet | Internet affordability
+    - Brecha rural | Rural digital divide
+    - Inclusión digital | Digital inclusion
+  - 2 · Barreras de acceso | Access barriers {barreras-de-acceso}
+    - Pobreza de tiempo | Time poverty
+    - Exclusión lingüística | Language barrier
+    - Tecnología de asistencia | Assistive technology {tecnologia-de-asistencia-a47}
+    - Acceso compartido | Shared access
+  - 3 · Sesgos de representación | Representation bias {sesgos-de-representacion}
+    - Infrarrepresentación | Underrepresentation
+    - Sesgo de cobertura | Coverage bias {sesgo-de-cobertura-a47}
+    - Sesgo de anotación | Annotation bias
+    - Sesgo de supervivencia | Survivorship bias {sesgo-de-supervivencia-a47}
+    - Sesgo algorítmico | Algorithmic bias {sesgo-algoritmico-equidad-e-inclusion}
+    - Equidad en aprendizaje automático | Fairness (machine learning)
+  - 4 · Criterios de equidad en tensión | Conflicting fairness criteria {criterios-de-equidad-en-tension}
+    - Calibración por grupo | Groupwise calibration
+    - Paridad predictiva | Predictive parity
+    - Equidad contrafactual | Counterfactual fairness
+    - Equidad individual | Individual fairness
+    - Paridad demográfica | Demographic parity
+    - Igualdad de oportunidades en modelos | Equalized odds
+    - Teorema de imposibilidad de equidad | Fairness (machine learning)
+  - 5 · Evaluar diferencias entre poblaciones | Disparities across populations {evaluar-diferencias-entre-poblaciones}
+    - Auditoría interseccional | Intersectional audit
+    - Impacto dispar | Disparate impact
+    - Desagregación de métricas | Metric disaggregation
+    - Incertidumbre por subgrupo | Subgroup uncertainty
 - Economía digital | Digital economy
-  - 1 · Coste marginal | Marginal cost
-  - 2 · Efectos de red | Network effects
-  - 3 · Mercados de plataformas | Platform markets
-  - 4 · Diseño de mecanismos | Mechanism design
-  - 5 · Modelar incentivos de participación | Participation incentives
-  - Efecto de red | Network effect
-  - Mercado de dos lados | Two-sided market
-  - Economía de plataformas | Platform economy
-  - Bloqueo del proveedor | Vendor lock-in
-  - Economía de la atención | Attention economy
-  - Bienes públicos digitales | Digital public goods
+  - 1 · Coste marginal | Marginal cost {coste-marginal}
+    - Coste fijo | Fixed cost
+    - Bien no rival | Non-rivalrous good
+    - Economías de escala | Economies of scale
+    - Precio de reproducción | Reproduction cost
+    - Bienes públicos digitales | Digital public goods
+  - 2 · Efectos de red | Network effects {efectos-de-red}
+    - Masa crítica | Critical mass (sociodynamics) {masa-critica-a47}
+    - Externalidad cruzada | Cross-side network effect
+    - Coste de cambio | Switching barriers
+    - Dependencia de trayectoria | Path dependence
+    - Efecto de red | Network effect
+    - Bloqueo del proveedor | Vendor lock-in
+  - 3 · Mercados de plataformas | Platform markets {mercados-de-plataformas}
+    - Subsidio cruzado | Cross-subsidization
+    - Multihoming de plataformas | Platform multihoming
+    - Economía colaborativa | Sharing economy
+    - Desintermediación | Disintermediation
+    - Mercado de dos lados | Two-sided market
+    - Economía de plataformas | Platform economy
+    - Economía de la atención | Attention economy
+  - 4 · Diseño de mecanismos | Mechanism design {diseno-de-mecanismos}
+    - Subasta de Vickrey | Vickrey auction {subasta-de-vickrey-a47}
+    - Compatibilidad de incentivos | Incentive compatibility
+    - Principio de revelación | Revelation principle {principio-de-revelacion-a47}
+    - Precio de la anarquía | Price of anarchy
+  - 5 · Modelar incentivos de participación | Participation incentives {modelar-incentivos-de-participacion}
+    - Polizón | Free-rider problem
+    - Reciprocidad indirecta | Indirect reciprocity
+    - Cooperación condicional | Conditional cooperation
+    - Juego de bienes públicos | Public goods game
 - Computación social | Social computing
-  - 1 · Comunidades | Online communities
-  - 2 · Grafos sociales | Social graphs
-  - 3 · Difusión de información | Information diffusion
-  - 4 · Moderación y coordinación | Content moderation and coordination
-  - 5 · Estudiar sesgo de muestreo social | Sampling bias in social data
-  - Análisis de redes sociales | Social network analysis
-  - Ley de potencias | Power law
-  - Mundo pequeño | Small-world network
-  - Cascada de información | Information cascade
-  - Cámara de eco | Echo chamber (media)
-  - Moderación de contenidos | Content moderation
-  - Sabiduría de las multitudes | Wisdom of the crowd
-  - Wikipedia como comunidad | Wikipedia community
+  - 1 · Comunidades | Online communities {comunidades}
+    - Comunidad de práctica | Community of practice {comunidad-de-practica-a47}
+    - Capital social | Social capital
+    - Producción entre pares | Commons-based peer production {produccion-entre-pares-a47}
+    - Participación periférica legítima | Legitimate peripheral participation
+    - Sabiduría de las multitudes | Wisdom of the crowd
+    - Wikipedia como comunidad | Wikipedia community
+  - 2 · Grafos sociales | Social graphs {grafos-sociales}
+    - Homofilia | Homophily {homofilia-a47}
+    - Lazos débiles | Interpersonal ties
+    - Intermediación social | Social brokerage
+    - Hueco estructural | Structural holes
+    - Análisis de redes sociales | Social network analysis
+    - Ley de potencias | Power law
+  - 3 · Difusión de información | Information diffusion {difusion-de-informacion}
+    - Contagio complejo | Complex contagion
+    - Modelo de umbral lineal | Linear threshold model
+    - Contagio simple | Simple contagion
+    - Influencia social | Social influence {influencia-social-a47}
+    - Mundo pequeño | Small-world network
+    - Cascada de información | Information cascade
+    - Cámara de eco | Echo chamber (media)
+  - 4 · Moderación y coordinación | Content moderation and coordination {moderacion-y-coordinacion}
+    - Gobernanza comunitaria | Community governance
+    - Arbitraje comunitario | Community arbitration
+    - Norma social | Social norm
+    - Trabajo invisible | Invisible labor
+    - Moderación de contenidos | Content moderation
+  - 5 · Estudiar sesgo de muestreo social | Sampling bias in social data {estudiar-sesgo-de-muestreo-social}
+    - Muestreo en bola de nieve | Snowball sampling
+    - Muestreo dirigido por participantes | Respondent-driven sampling
+    - Sesgo de actividad | Activity bias
+    - Paradoja de la amistad | Friendship paradox
 - Educación informática | Computing education
-  - 1 · Modelos mentales | Mental models
-  - 2 · Errores conceptuales | Misconceptions
-  - 3 · Diseño de ejercicios | Exercise design
-  - 4 · Evaluación de transferencia | Transfer of learning
-  - 5 · Medir aprendizaje diferido | Delayed learning measurement
-  - Educación en ciencias de la computación | Computer science education
-  - Construccionismo | Constructionism (learning theory)
-  - Práctica de recuperación | Testing effect
-  - Repetición espaciada | Spaced repetition
-  - Práctica deliberada | Practice (learning method)
-  - Metacognición | Metacognition
-  - Concepto umbral | Threshold concept
-  - Taxonomía de Bloom | Bloom's taxonomy
+  - 1 · Modelos mentales | Mental models {modelos-mentales-educacion-informatica}
+    - Máquina nocional | Notional machine
+    - Carga cognitiva | Cognitive load {carga-cognitiva-a47}
+    - Esquema cognitivo | Schema (psychology)
+    - Autoeficacia | Self-efficacy
+    - Educación en ciencias de la computación | Computer science education
+    - Construccionismo | Constructionism (learning theory)
+    - Metacognición | Metacognition
+  - 2 · Errores conceptuales | Misconceptions {errores-conceptuales}
+    - Confusión entre asignación e igualdad | Assignment misconception
+    - Error de límite | Off-by-one error
+    - Rastreo de variables | Variable tracing
+    - Inventario conceptual | Concept inventory
+    - Concepto umbral | Threshold concept
+  - 3 · Diseño de ejercicios | Exercise design {diseno-de-ejercicios}
+    - Problemas de Parsons | Parsons problem
+    - Ejemplo resuelto | Worked-example effect
+    - Andamiaje educativo | Instructional scaffolding
+    - Programación por parejas en educación | Pair programming in education
+    - Práctica deliberada | Practice (learning method)
+    - Taxonomía de Bloom | Bloom's taxonomy
+  - 4 · Evaluación de transferencia | Transfer of learning {evaluacion-de-transferencia}
+    - Transferencia cercana | Near transfer
+    - Transferencia lejana | Far transfer
+    - Rúbrica analítica | Analytic rubric
+    - Evaluación auténtica | Authentic assessment
+  - 5 · Medir aprendizaje diferido | Delayed learning measurement {medir-aprendizaje-diferido}
+    - Prueba de retención | Retention test
+    - Curva del olvido | Forgetting curve
+    - Estudio longitudinal | Longitudinal study
+    - Contrabalanceo | Counterbalancing {contrabalanceo-a47}
+    - Práctica de recuperación | Testing effect
+    - Repetición espaciada | Spaced repetition

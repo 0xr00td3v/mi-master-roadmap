@@ -3,43 +3,474 @@ area: 65
 base: 23, 30, 36
 nota: Empieza por Bases de datos y motores de almacenamiento, Ingeniería y ciencia de datos, Lenguaje, búsqueda y recomendación.
 prueba: Cataloga una colección abierta, conserva sus identificadores al migrar formatos y verifica recuperación por autor y materia.
-materiales: 127, 128, 249, 250, 502
+materiales: 127, 128, 249, 250, 502, 523, 524, 525, 526, 527, 528, 529, 530
 ---
 # Bibliotecas digitales y gestión documental | Digital libraries and records management
 
 - Descripción documental | Bibliographic description
-  - 1 · Ficha bibliográfica | Bibliographic record
-  - 2 · Dublin Core | Dublin Core
-  - 3 · MARC 21 | MARC standards
-  - 4 · Control de autoridades | Authority control
-  - 5 · Contrastar calidad de metadatos | Metadata quality
+  - 1 · Ficha bibliográfica | Bibliographic record {ficha-bibliografica}
+    - Autor personal | Personal author
+    - Título uniforme | Uniform title
+    - Edición bibliográfica | Edition (book)
+    - Pie de imprenta | Imprint (trade name)
+    - Descripción física | Physical description
+  - 2 · Dublin Core | Dublin Core {dublin-core}
+    - Dublin Core básico | Simple Dublin Core
+    - Perfil de aplicación | Application profile
+    - Propiedades DCMI | DCMI properties
+      - dcterms:abstract … dcterms:coverage | dcterms:abstract … dcterms:coverage
+        - dcterms:abstract | dcterms:abstract
+        - dcterms:accessRights | dcterms:accessRights
+        - dcterms:accrualMethod | dcterms:accrualMethod
+        - dcterms:accrualPeriodicity | dcterms:accrualPeriodicity
+        - dcterms:accrualPolicy | dcterms:accrualPolicy
+        - dcterms:alternative | dcterms:alternative
+        - dcterms:audience | dcterms:audience
+        - dcterms:available | dcterms:available
+        - dcterms:bibliographicCitation | dcterms:bibliographicCitation
+        - dcterms:conformsTo | dcterms:conformsTo
+        - dcterms:contributor | dcterms:contributor
+        - dcterms:coverage | dcterms:coverage
+      - dcterms:created … dcterms:hasFormat | dcterms:created … dcterms:hasFormat
+        - dcterms:created | dcterms:created
+        - dcterms:creator | dcterms:creator
+        - dcterms:date | dcterms:date
+        - dcterms:dateAccepted | dcterms:dateAccepted
+        - dcterms:dateCopyrighted | dcterms:dateCopyrighted
+        - dcterms:dateSubmitted | dcterms:dateSubmitted
+        - dcterms:description | dcterms:description
+        - dcterms:domainIncludes | dcterms:domainIncludes
+        - dcterms:educationLevel | dcterms:educationLevel
+        - dcterms:extent | dcterms:extent
+        - dcterms:format | dcterms:format
+        - dcterms:hasFormat | dcterms:hasFormat
+      - dcterms:hasPart … dcterms:language | dcterms:hasPart … dcterms:language
+        - dcterms:hasPart | dcterms:hasPart
+        - dcterms:hasVersion | dcterms:hasVersion
+        - dcterms:identifier | dcterms:identifier
+        - dcterms:instructionalMethod | dcterms:instructionalMethod
+        - dcterms:isFormatOf | dcterms:isFormatOf
+        - dcterms:isPartOf | dcterms:isPartOf
+        - dcterms:isReferencedBy | dcterms:isReferencedBy
+        - dcterms:isReplacedBy | dcterms:isReplacedBy
+        - dcterms:isRequiredBy | dcterms:isRequiredBy
+        - dcterms:isVersionOf | dcterms:isVersionOf
+        - dcterms:issued | dcterms:issued
+        - dcterms:language | dcterms:language
+      - dcterms:license … dcterms:requires | dcterms:license … dcterms:requires
+        - dcterms:license | dcterms:license
+        - dcterms:mediator | dcterms:mediator
+        - dcterms:medium | dcterms:medium
+        - dcterms:memberOf | dcterms:memberOf
+        - dcterms:modified | dcterms:modified
+        - dcterms:provenance | dcterms:provenance
+        - dcterms:publisher | dcterms:publisher
+        - dcterms:rangeIncludes | dcterms:rangeIncludes
+        - dcterms:references | dcterms:references
+        - dcterms:relation | dcterms:relation
+        - dcterms:replaces | dcterms:replaces
+        - dcterms:requires | dcterms:requires
+      - dcterms:rights … dcterms:valid | dcterms:rights … dcterms:valid
+        - dcterms:rights | dcterms:rights
+        - dcterms:rightsHolder | dcterms:rightsHolder
+        - dcterms:source | dcterms:source
+        - dcterms:spatial | dcterms:spatial
+        - dcterms:subject | dcterms:subject
+        - dcterms:tableOfContents | dcterms:tableOfContents
+        - dcterms:temporal | dcterms:temporal
+        - dcterms:title | dcterms:title
+        - dcterms:type | dcterms:type
+        - dcterms:valid | dcterms:valid
+    - Esquema de codificación | Encoding scheme
+  - 3 · MARC 21 | MARC standards {marc-21}
+    - Cabecera MARC | MARC leader
+    - Directorio MARC | MARC directory
+    - Indicadores de campo | Field indicators
+    - Códigos de subcampo | Subfield codes
+    - Descripción material MARC | MARC physical description
+      - MARC 300 | MARC 300
+      - MARC 306 | MARC 306
+      - MARC 310 | MARC 310
+      - MARC 336 | MARC 336
+      - MARC 337 | MARC 337
+      - MARC 338 | MARC 338
+      - MARC 340 | MARC 340
+      - MARC 344 | MARC 344
+      - MARC 347 | MARC 347
+  - 4 · Control de autoridades | Authority control {control-de-autoridades}
+    - Fichero de autoridades | Authority file
+    - VIAF | VIAF
+    - Punto de acceso autorizado | Authorized access point
+    - Desambiguación de autor | Author name disambiguation
+  - 5 · Contrastar calidad de metadatos | Metadata quality {contrastar-calidad-de-metadatos}
+    - Completitud del registro | Record completeness
+    - Reconciliación de entidades | Entity reconciliation
+    - Validación de cardinalidades | Cardinality validation
+    - Correspondencia de esquemas | Metadata crosswalk
 - Organización del conocimiento | Knowledge organization
-  - 1 · Materia documental | Subject heading
-  - 2 · Tesauros | Thesaurus (information retrieval)
-  - 3 · Clasificación facetada | Faceted classification
-  - 4 · SKOS | Simple Knowledge Organization System
-  - 5 · Comparar vocabularios controlados | Vocabulary alignment
+  - 1 · Materia documental | Subject heading {materia-documental}
+    - Encabezamiento de materia | Subject heading
+    - Descriptor documental | Index term
+    - Indización precoordinada | Pre-coordinate indexing
+    - Indización poscoordinada | Post-coordinate indexing
+  - 2 · Tesauros | Thesaurus (information retrieval) {tesauros}
+    - Término preferido | Preferred term
+    - Término alternativo | Alternative term
+    - Relación jerárquica | Hierarchical relation
+    - Nota de alcance | Scope note
+  - 3 · Clasificación facetada | Faceted classification {clasificacion-facetada}
+    - Clasificación Colon | Colon classification
+    - Análisis de facetas | Facet analysis
+    - Orden de citación | Citation order
+    - Clasificación decimal universal | Universal Decimal Classification
+  - 4 · SKOS | Simple Knowledge Organization System {skos}
+    - Esquema conceptual | Concept scheme
+    - Integridad de etiquetas | Label integrity
+    - Modelo de conceptos SKOS | SKOS vocabulary
+      - skos:Collection … skos:definition | skos:Collection … skos:definition
+        - skos:Collection | skos:Collection
+        - skos:Concept | skos:Concept
+        - skos:ConceptScheme | skos:ConceptScheme
+        - skos:OrderedCollection | skos:OrderedCollection
+        - skos:altLabel | skos:altLabel
+        - skos:broadMatch | skos:broadMatch
+        - skos:broader | skos:broader
+        - skos:broaderTransitive | skos:broaderTransitive
+        - skos:changeNote | skos:changeNote
+        - skos:closeMatch | skos:closeMatch {skos-closematch-a65}
+        - skos:definition | skos:definition
+      - skos:editorialNote … skos:narrowMatch | skos:editorialNote … skos:narrowMatch
+        - skos:editorialNote | skos:editorialNote
+        - skos:exactMatch | skos:exactMatch {skos-exactmatch-a65}
+        - skos:example | skos:example
+        - skos:hasTopConcept | skos:hasTopConcept
+        - skos:hiddenLabel | skos:hiddenLabel
+        - skos:historyNote | skos:historyNote
+        - skos:inScheme | skos:inScheme
+        - skos:mappingRelation | skos:mappingRelation
+        - skos:member | skos:member
+        - skos:memberList | skos:memberList
+        - skos:narrowMatch | skos:narrowMatch
+      - skos:narrower … skos:topConceptOf | skos:narrower … skos:topConceptOf
+        - skos:narrower | skos:narrower
+        - skos:narrowerTransitive | skos:narrowerTransitive
+        - skos:notation | skos:notation
+        - skos:note | skos:note
+        - skos:prefLabel | skos:prefLabel
+        - skos:related | skos:related
+        - skos:relatedMatch | skos:relatedMatch
+        - skos:scopeNote | skos:scopeNote
+        - skos:semanticRelation | skos:semanticRelation
+        - skos:topConceptOf | skos:topConceptOf
+    - SKOS-XL | SKOS-XL
+  - 5 · Comparar vocabularios controlados | Vocabulary alignment {comparar-vocabularios-controlados}
+    - Alineación de tesauros | Thesaurus alignment
+    - Equivalencia parcial | Partial equivalence
+    - Deriva terminológica | Terminological drift
+    - Consistencia entre indizadores | Inter-indexer consistency
 - Identificadores persistentes | Persistent identifier
-  - 1 · URI | Uniform Resource Identifier
-  - 2 · DOI | Digital object identifier
-  - 3 · ORCID | ORCID
-  - 4 · Resolución de identificadores | Handle System
-  - 5 · Medir persistencia de referencias | Link rot
+  - 1 · URI | Uniform Resource Identifier {uri}
+    - Referencia relativa | Relative reference
+    - Identificador de fragmento | URI fragment
+    - Nombre de recurso uniforme | Uniform Resource Name
+    - IRI | Internationalized Resource Identifier {iri-a65}
+  - 2 · DOI | Digital object identifier {doi}
+    - Prefijo DOI | DOI prefix
+    - Sufijo DOI | DOI suffix
+    - Agencia de registro DOI | DOI registration agency
+    - DataCite | DataCite
+    - Crossref Metadata Search | Crossref Metadata Search
+  - 3 · ORCID | ORCID {orcid}
+    - Dígito de control ORCID | ORCID check digit
+    - Afiliación institucional | Institutional affiliation
+    - Identificador de organización ROR | Research Organization Registry
+    - ISNI | International Standard Name Identifier
+  - 4 · Resolución de identificadores | Handle System {resolucion-de-identificadores}
+    - Handle System | Handle System
+    - Archival Resource Key | Archival Resource Key
+    - PURL | Persistent uniform resource locator
+    - Negociación de contenido RDF | RDF content negotiation
+  - 5 · Medir persistencia de referencias | Link rot {medir-persistencia-de-referencias}
+    - Rotura de enlaces | Link rot
+    - Deriva del contenido | Content drift
+    - Memento Framework | Memento Framework
+    - Archivo de referencias | Web citation archiving
 - Preservación digital | Digital preservation
-  - 1 · Objeto digital | Digital object
-  - 2 · Procedencia archivística | Provenance
-  - 3 · Modelo OAIS | Open Archival Information System
-  - 4 · Migración y emulación | Format migration
-  - 5 · Auditar preservación a largo plazo | Preservation audit
+  - 1 · Objeto digital | Digital object {objeto-digital}
+    - Unidad intelectual | Intellectual entity
+    - Representación digital | Digital representation
+    - Fichero maestro | Preservation master
+    - Copia de acceso | Access copy
+  - 2 · Procedencia archivística | Provenance {procedencia-archivistica}
+    - Fondo documental | Archival fonds
+    - Orden original | Original order
+    - Relaciones y clases PROV-O | PROV-O terms
+      - prov:Activity … prov:EmptyCollection | prov:Activity … prov:EmptyCollection
+        - prov:Activity | prov:Activity {prov-activity-a65}
+        - prov:ActivityInfluence | prov:ActivityInfluence
+        - prov:Agent | prov:Agent {prov-agent-a65}
+        - prov:AgentInfluence | prov:AgentInfluence
+        - prov:Association | prov:Association
+        - prov:Attribution | prov:Attribution
+        - prov:Bundle | prov:Bundle
+        - prov:Collection | prov:Collection
+        - prov:Communication | prov:Communication
+        - prov:Delegation | prov:Delegation
+        - prov:Derivation | prov:Derivation
+        - prov:EmptyCollection | prov:EmptyCollection
+      - prov:End … prov:PrimarySource | prov:End … prov:PrimarySource
+        - prov:End | prov:End
+        - prov:Entity | prov:Entity {prov-entity-a65}
+        - prov:EntityInfluence | prov:EntityInfluence
+        - prov:Generation | prov:Generation
+        - prov:Influence | prov:Influence
+        - prov:InstantaneousEvent | prov:InstantaneousEvent
+        - prov:Invalidation | prov:Invalidation
+        - prov:Location | prov:Location
+        - prov:Organization | prov:Organization
+        - prov:Person | prov:Person
+        - prov:Plan | prov:Plan
+        - prov:PrimarySource | prov:PrimarySource
+      - prov:Quotation … prov:atTime | prov:Quotation … prov:atTime
+        - prov:Quotation | prov:Quotation
+        - prov:Revision | prov:Revision
+        - prov:Role | prov:Role
+        - prov:SoftwareAgent | prov:SoftwareAgent
+        - prov:Start | prov:Start
+        - prov:Usage | prov:Usage
+        - prov:actedOnBehalfOf | prov:actedOnBehalfOf
+        - prov:activity | prov:activity {prov-activity-a65-2}
+        - prov:agent | prov:agent {prov-agent-a65-2}
+        - prov:alternateOf | prov:alternateOf
+        - prov:atLocation | prov:atLocation
+        - prov:atTime | prov:atTime
+      - prov:endedAtTime … prov:influenced | prov:endedAtTime … prov:influenced
+        - prov:endedAtTime | prov:endedAtTime
+        - prov:entity | prov:entity {prov-entity-a65-2}
+        - prov:generated | prov:generated
+        - prov:generatedAtTime | prov:generatedAtTime
+        - prov:hadActivity | prov:hadActivity
+        - prov:hadGeneration | prov:hadGeneration
+        - prov:hadMember | prov:hadMember
+        - prov:hadPlan | prov:hadPlan
+        - prov:hadPrimarySource | prov:hadPrimarySource
+        - prov:hadRole | prov:hadRole
+        - prov:hadUsage | prov:hadUsage
+        - prov:influenced | prov:influenced
+      - prov:influencer … prov:qualifiedInfluence | prov:influencer … prov:qualifiedInfluence
+        - prov:influencer | prov:influencer
+        - prov:invalidated | prov:invalidated
+        - prov:invalidatedAtTime | prov:invalidatedAtTime
+        - prov:label | prov:label
+        - prov:qualifiedAssociation | prov:qualifiedAssociation
+        - prov:qualifiedAttribution | prov:qualifiedAttribution
+        - prov:qualifiedCommunication | prov:qualifiedCommunication
+        - prov:qualifiedDelegation | prov:qualifiedDelegation
+        - prov:qualifiedDerivation | prov:qualifiedDerivation
+        - prov:qualifiedEnd | prov:qualifiedEnd
+        - prov:qualifiedGeneration | prov:qualifiedGeneration
+        - prov:qualifiedInfluence | prov:qualifiedInfluence
+      - prov:qualifiedInvalidation … prov:wasAssociatedWith | prov:qualifiedInvalidation … prov:wasAssociatedWith
+        - prov:qualifiedInvalidation | prov:qualifiedInvalidation
+        - prov:qualifiedPrimarySource | prov:qualifiedPrimarySource
+        - prov:qualifiedQuotation | prov:qualifiedQuotation
+        - prov:qualifiedRevision | prov:qualifiedRevision
+        - prov:qualifiedStart | prov:qualifiedStart
+        - prov:qualifiedUsage | prov:qualifiedUsage
+        - prov:specializationOf | prov:specializationOf
+        - prov:startedAtTime | prov:startedAtTime
+        - prov:type | prov:type
+        - prov:used | prov:used
+        - prov:value | prov:value
+        - prov:wasAssociatedWith | prov:wasAssociatedWith
+      - prov:wasAttributedTo … prov:wasStartedBy | prov:wasAttributedTo … prov:wasStartedBy
+        - prov:wasAttributedTo | prov:wasAttributedTo {prov-wasattributedto-a65}
+        - prov:wasDerivedFrom | prov:wasDerivedFrom {prov-wasderivedfrom-a65}
+        - prov:wasEndedBy | prov:wasEndedBy
+        - prov:wasGeneratedBy | prov:wasGeneratedBy
+        - prov:wasInfluencedBy | prov:wasInfluencedBy
+        - prov:wasInformedBy | prov:wasInformedBy
+        - prov:wasInvalidatedBy | prov:wasInvalidatedBy
+        - prov:wasQuotedFrom | prov:wasQuotedFrom
+        - prov:wasRevisionOf | prov:wasRevisionOf
+        - prov:wasStartedBy | prov:wasStartedBy
+    - PREMIS | PREMIS
+  - 3 · Modelo OAIS | Open Archival Information System {modelo-oais}
+    - Paquetes de información | OAIS information packages
+      - SIP · Submission Information Package | SIP · Submission Information Package
+      - AIP · Archival Information Package | AIP · Archival Information Package
+      - DIP · Dissemination Information Package | DIP · Dissemination Information Package
+    - Comunidad designada | Designated community
+    - Información de representación | Representation information
+    - Archivo permanente | Archival storage
+  - 4 · Migración y emulación | Format migration {migracion-y-emulacion}
+    - Normalización de formatos | Format normalization
+    - Obsolescencia de soportes | Digital obsolescence
+    - Emulación de plataformas | Platform emulation
+    - Registro de formatos | File format registry
+      - PRONOM | PRONOM
+      - Global Digital Format Registry | Global Digital Format Registry
+  - 5 · Auditar preservación a largo plazo | Preservation audit {auditar-preservacion-a-largo-plazo}
+    - Comprobación de integridad de archivo | File fixity
+    - Auditoría de repositorios | Trustworthy digital repository
+    - ISO 16363 | ISO 16363
+    - Prueba de restauración | Restoration test
 - Procesamiento documental | Document analysis
-  - 1 · Páginas y bloques | Page layout
-  - 2 · OCR | Optical character recognition
-  - 3 · Análisis de maquetación | Document layout analysis
-  - 4 · Extracción de tablas | Table extraction
-  - 5 · Evaluar tasa de error de caracteres | Character error rate
+  - 1 · Páginas y bloques | Page layout {paginas-y-bloques}
+    - Página física | Physical page
+    - Área de texto | Text region
+    - Línea base tipográfica | Baseline (typography)
+    - Orden de lectura | Reading order
+  - 2 · OCR | Optical character recognition {ocr}
+    - Corrección de inclinación | Deskewing
+    - Binarización adaptativa | Adaptive binarization
+    - Segmentación de caracteres | Character segmentation
+    - Tesseract OCR | Tesseract OCR
+  - 3 · Análisis de maquetación | Document layout analysis {analisis-de-maquetacion}
+    - Análisis de columnas | Column detection
+    - Detección de cabeceras | Header detection
+    - Detección de pies | Footer detection
+    - Representación de maquetación | Layout representation
+      - ALTO XML | ALTO XML
+      - PAGE XML | PAGE XML
+      - hOCR | hOCR
+  - 4 · Extracción de tablas | Table extraction {extraccion-de-tablas}
+    - Localización de tablas | Table detection
+    - Reconocimiento de estructura tabular | Table structure recognition
+    - Celdas combinadas | Spanning cells
+    - Asociación de encabezados | Header association
+  - 5 · Evaluar tasa de error de caracteres | Character error rate {evaluar-tasa-de-error-de-caracteres}
+    - Verdad de referencia OCR | OCR ground truth
+    - Tasa de error por palabra | Word error rate
+    - Alineación de transcripciones | Transcription alignment
+    - Errores de sustitución | Substitution errors
 - Humanidades digitales | Digital humanities
-  - 1 · Corpus documental | Text corpus
-  - 2 · Edición crítica | Critical edition
-  - 3 · Codificación TEI | Text Encoding Initiative
-  - 4 · Análisis estilométrico | Stylometry
-  - 5 · Estudiar sesgos de digitalización | Digitization bias
+  - 1 · Corpus documental | Text corpus {corpus-documental}
+    - Corpus paralelo | Parallel text
+    - Corpus diacrónico | Diachronic corpus
+    - Edición diplomática | Diplomatic transcription
+    - Facsímil digital | Digital facsimile
+  - 2 · Edición crítica | Critical edition {edicion-critica}
+    - Testimonio textual | Textual witness
+    - Cotejo textual | Collation (textual criticism)
+    - Estemática | Stemmatics
+    - Variante de lectura | Variant reading
+  - 3 · Codificación TEI | Text Encoding Initiative {codificacion-tei}
+    - Estructura de la edición | TEI document structure
+      - tei:TEI … tei:front | tei:TEI … tei:front
+        - tei:TEI | tei:TEI
+        - tei:teiHeader | tei:teiHeader
+        - tei:fileDesc | tei:fileDesc
+        - tei:titleStmt | tei:titleStmt
+        - tei:publicationStmt | tei:publicationStmt
+        - tei:sourceDesc | tei:sourceDesc
+        - tei:encodingDesc | tei:encodingDesc
+        - tei:profileDesc | tei:profileDesc
+        - tei:revisionDesc | tei:revisionDesc
+        - tei:text | tei:text
+        - tei:front | tei:front
+      - tei:body … tei:lg | tei:body … tei:lg
+        - tei:body | tei:body
+        - tei:back | tei:back
+        - tei:div | tei:div
+        - tei:div1 | tei:div1
+        - tei:div2 | tei:div2
+        - tei:head | tei:head
+        - tei:argument | tei:argument
+        - tei:trailer | tei:trailer
+        - tei:p | tei:p
+        - tei:ab | tei:ab
+        - tei:lg | tei:lg
+      - tei:l … tei:monogr | tei:l … tei:monogr
+        - tei:l | tei:l
+        - tei:sp | tei:sp
+        - tei:speaker | tei:speaker
+        - tei:stage | tei:stage
+        - tei:note | tei:note
+        - tei:quote | tei:quote
+        - tei:cit | tei:cit
+        - tei:bibl | tei:bibl
+        - tei:listBibl | tei:listBibl
+        - tei:biblStruct | tei:biblStruct
+        - tei:monogr | tei:monogr
+      - tei:analytic … tei:row | tei:analytic … tei:row
+        - tei:analytic | tei:analytic
+        - tei:imprint | tei:imprint
+        - tei:author | tei:author
+        - tei:editor | tei:editor
+        - tei:publisher | tei:publisher
+        - tei:date | tei:date
+        - tei:idno | tei:idno
+        - tei:list | tei:list
+        - tei:item | tei:item
+        - tei:table | tei:table
+        - tei:row | tei:row
+      - tei:cell … tei:cb | tei:cell … tei:cb
+        - tei:cell | tei:cell
+        - tei:figure | tei:figure
+        - tei:graphic | tei:graphic
+        - tei:facsimile | tei:facsimile
+        - tei:surface | tei:surface
+        - tei:zone | tei:zone
+        - tei:pb | tei:pb
+        - tei:lb | tei:lb
+        - tei:cb | tei:cb
+    - Aparato crítico TEI | Critical apparatus
+      - tei:app … tei:handNote | tei:app … tei:handNote
+        - tei:app | tei:app
+        - tei:lem | tei:lem
+        - tei:rdg | tei:rdg
+        - tei:rdgGrp | tei:rdgGrp
+        - tei:witDetail | tei:witDetail
+        - tei:witness | tei:witness
+        - tei:listWit | tei:listWit
+        - tei:variantEncoding | tei:variantEncoding
+        - tei:lacunaStart | tei:lacunaStart
+        - tei:lacunaEnd | tei:lacunaEnd
+        - tei:handNote | tei:handNote
+      - tei:handShift … tei:subst | tei:handShift … tei:subst
+        - tei:handShift | tei:handShift
+        - tei:choice | tei:choice
+        - tei:sic | tei:sic
+        - tei:corr | tei:corr
+        - tei:abbr | tei:abbr
+        - tei:expan | tei:expan
+        - tei:orig | tei:orig
+        - tei:reg | tei:reg
+        - tei:add | tei:add
+        - tei:del | tei:del
+        - tei:subst | tei:subst
+      - tei:gap … tei:ref | tei:gap … tei:ref
+        - tei:gap | tei:gap
+        - tei:supplied | tei:supplied
+        - tei:unclear | tei:unclear
+        - tei:damage | tei:damage
+        - tei:restore | tei:restore
+        - tei:surplus | tei:surplus
+        - tei:anchor | tei:anchor
+        - tei:span | tei:span
+        - tei:spanGrp | tei:spanGrp
+        - tei:ptr | tei:ptr
+        - tei:ref | tei:ref
+      - tei:seg … tei:refState | tei:seg … tei:refState
+        - tei:seg | tei:seg
+        - tei:w | tei:w
+        - tei:pc | tei:pc
+        - tei:name | tei:name
+        - tei:persName | tei:persName
+        - tei:placeName | tei:placeName
+        - tei:orgName | tei:orgName
+        - tei:rs | tei:rs
+        - tei:refState | tei:refState
+    - TEI ODD | TEI ODD
+    - Esquema RELAX NG | RELAX NG
+  - 4 · Análisis estilométrico | Stylometry {analisis-estilometrico}
+    - Atribución de autoría | Authorship attribution
+    - Delta de Burrows | Burrows's Delta
+    - Frecuencias léxicas | Word frequency
+    - Hápax | Hapax legomenon
+  - 5 · Estudiar sesgos de digitalización | Digitization bias {estudiar-sesgos-de-digitalizacion}
+    - Silencio archivístico | Archival silence
+    - Sesgo de conservación | Preservation bias
+    - Sesgo de selección del corpus | Corpus selection bias
+    - Calidad de transcripción | Transcription quality
