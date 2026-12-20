@@ -8,7 +8,18 @@ const N = D.notas || {}
 const $ = (s) => document.querySelector(s)
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
 const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-const enlace = (k, texto = T[k].t) => `<a href="#/${k}" data-k="${k}">${esc(texto)}</a>`
+const NIV = D.niveles || {}
+const etiqueta = (k) => {
+  const t = T[k]
+  if (t.k === 'area') return `<span class="num">${t.a}</span> ${esc(t.t)}`
+  if (t.k === 'nivel') return `<span class="niv n${t.n}" title="${esc(NIV[t.n])}">${t.n}</span> ${esc(t.t)}`
+  return esc(t.t)
+}
+const enlace = (k, texto) => `<a href="#/${k}" data-k="${k}">${texto === undefined ? etiqueta(k) : esc(texto)}</a>`
+const areaDe = (k) => { for (let x = k; x; x = T[x].p) if (T[x].k === 'area') return x; return null }
+const AREA = Object.fromEntries(Object.entries(T).filter(([, t]) => t.k === 'area').map(([k, t]) => [t.a, k]))
+const F = D.fuentes || {}
+const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}" target="_blank" rel="noreferrer">${esc(F[n].t)}</a> <span class="cuenta">· ${esc([F[n].k, F[n].l].filter(Boolean).join(' · '))}</span>` : esc(n)
 const PASOS = ['Observar', 'Cuestionar', 'Investigar', 'Experimentar', 'Comprender']
 const arbol = $('#arbol'), pagina = $('#pagina'), relaciones = $('#relaciones')
 
@@ -47,9 +58,9 @@ arbol.addEventListener('click', (ev) => {
 })
 
 /* ---------- Página de un tema ---------- */
-const toc = (k, nivel = 2) =>
-  T[k].h.length
-    ? `<ul class="toc">${T[k].h.map((h) => `<li>${enlace(h)}${marca(h)}${T[h].h.length ? ` <span class="cuenta">· ${total(h)}</span>` : ''}${nivel > 1 ? toc(h, nivel - 1) : ''}</li>`).join('')}</ul>`
+const toc = (k, nivel = 2, hijos = T[k].h) =>
+  hijos.length
+    ? `<ul class="toc">${hijos.map((h) => `<li>${enlace(h)}${marca(h)}${T[h].h.length ? ` <span class="cuenta">· ${total(h)}</span>` : ''}${nivel > 1 ? toc(h, nivel - 1) : ''}</li>`).join('')}</ul>`
     : ''
 function secciones(texto) {
   const out = {}
@@ -97,33 +108,76 @@ function tema(k) {
   const ruta = camino(k)
   const notas = secciones(N[k]?.texto)
   const obs = obsidian(k)
+  const ak = areaDe(k)
+  const materiales = ak ? T[ak].m?.materiales || [] : []
   pagina.innerHTML = `
     <div class="ruta">/${ruta.slice(1).map((x) => `<a href="#/${x}">${x}</a>`).join('/')}</div>
-    <h1>${esc(t.t)}</h1>
-    <p class="en">${esc(t.en)}${N[k] ? ` · <span class="estado">${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}</span>` : ''}</p>
-    ${t.h.length ? `<h2>Contenido</h2>${toc(k)}` : ''}
+    <h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
+    <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${N[k] ? ` · <span class="estado">${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}</span>` : ''}</p>
+    ${contenido(k)}
     ${PASOS.map((p, i) => `<h2 id="${norm(p)}"><span class="paso">${i + 1}</span>${p}</h2>
+      ${p === 'Investigar' && materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul><p class="sub">Buscar este tema</p>` : ''}
       ${p === 'Investigar' ? `<ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}
       ${notas[p] ? `<div class="nota">${esc(notas[p])}</div>` : `<p class="vacio">${GUIA[p]}</p>`}`).join('')}
     <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre Atlas con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>`
   relacionesDe(k)
 }
 
+function contenido(k) {
+  const t = T[k]
+  if (t.k === 'area') {
+    const m = t.m || {}
+    const filas = t.h.map((s) => {
+      const lv = Object.fromEntries(T[s].h.filter((x) => T[x].k === 'nivel').map((x) => [T[x].n, x]))
+      const extra = T[s].h.filter((x) => T[x].k !== 'nivel').length
+      return `<tr><th>${enlace(s)}${extra ? ` <span class="cuenta">· ${extra}</span>` : ''}</th>${[1, 2, 3, 4, 5].map((n) => `<td>${lv[n] ? enlace(lv[n], T[lv[n]].t) : ''}</td>`).join('')}</tr>`
+    }).join('')
+    return `<div class="ficha">
+      <p><strong>Base recomendada</strong> · ${m.base?.length ? m.base.map((b) => enlace(AREA[b])).join(' · ') : 'Entrada libre'}${m.nota ? `<br>${esc(m.nota)}` : ''}</p>
+      ${m.prueba ? `<p><strong>Prueba de dominio</strong> · ${esc(m.prueba)}</p>` : ''}</div>
+      <h2>Subtemas por nivel</h2>
+      <div class="tabla"><table class="niveles"><thead><tr><th>Subtema</th>${[1, 2, 3, 4, 5].map((n) => `<th><span class="niv n${n}">${n}</span> ${esc(NIV[n])}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table></div>
+      <p class="leyenda">El número tras un subtema indica cuántos conceptos tiene desglosados.</p>
+      <h2>Desglose completo</h2>${toc(k, 3)}`
+  }
+  if (t.k === 'subtema') {
+    const niveles = t.h.filter((x) => T[x].k === 'nivel'), resto = t.h.filter((x) => T[x].k !== 'nivel')
+    return `<h2>Itinerario</h2><ol class="itinerario">${niveles.map((x) => `<li>${enlace(x)}${marca(x)}${T[x].h.length ? ` <span class="cuenta">· ${total(x)}</span>` : ''}${toc(x, 1)}</li>`).join('')}</ol>
+      ${resto.length ? `<h2>Desglose de conceptos</h2>${toc(k, 3, resto)}` : ''}`
+  }
+  return t.h.length ? `<h2>Contenido</h2>${toc(k)}` : ''
+}
+
 function portada() {
-  const ramas = T[D.raiz].h
+  const grupos = T[D.raiz].h
+  const cuenta = (tipo) => Object.values(T).filter((t) => t.k === tipo).length
   const conNotas = Object.keys(N).length
   pagina.innerHTML = `
     <div class="ruta">/</div>
     <h1>Ciencias de la computación</h1>
-    <p class="en">Computer science · ${Object.keys(T).length - 1} temas en ${ramas.length} ramas${conNotas ? ` · ${conNotas} con tus notas` : ''}</p>
+    <p class="en">Computer science · ${cuenta('area')} áreas · ${cuenta('subtema')} subtemas · ${cuenta('nivel')} entradas por nivel · ${cuenta('concepto')} conceptos${conNotas ? ` · ${conNotas} con tus notas` : ''}</p>
     <div class="metodo"><strong>Cómo se estudia aquí.</strong> Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de Obsidian:
       <ol>${PASOS.map((p) => `<li><strong>${p}.</strong> ${GUIA[p]}</li>`).join('')}</ol>
-      Atlas no explica: ordena el campo y te da dónde investigar. La explicación la construyes tú.</div>
-    <h2>Ramas</h2>
-    <ul class="ramas-portada">${ramas.map((r) => `<li>${enlace(r)} <span class="cuenta">· ${total(r)} temas</span><br><small class="en">${esc(T[r].en)}</small></li>`).join('')}</ul>
-    <h2>Árbol completo</h2>${toc(D.raiz, 2)}`
+      Cada subtema sube por cinco niveles: ${[1, 2, 3, 4, 5].map((n) => `<span class="niv n${n}">${n}</span> ${esc(NIV[n])}`).join(' · ')}. Lee <a href="#/-/itinerario">el itinerario</a> para ver qué evidencia pide cada nivel, los proyectos y las rutas.</div>
+    ${grupos.map((g) => `<h2>${esc(T[g].t)} <span class="cuenta">· ${total(g)} temas</span></h2>
+      <ul class="ramas-portada">${T[g].h.map((a) => `<li>${enlace(a)} <span class="cuenta">· ${total(a)}</span><br><small class="en">${esc(T[a].en)}</small></li>`).join('')}</ul>`).join('')}
+    <p><a href="#/-/itinerario">Itinerario, proyectos y rutas</a> · <a href="#/-/fuentes">Las ${Object.keys(F).length} fuentes</a></p>`
   relacionesDe(D.raiz)
 }
+
+function paginaFija(nombre) {
+  if (nombre === 'fuentes') {
+    pagina.innerHTML = `<div class="ruta">/-/fuentes</div><h1>Fuentes</h1>
+      <p class="en">Planes de estudio, cursos abiertos, libros, enciclopedias y artículos. ⭐ marca los recursos de acceso abierto destacados.</p>
+      <ol class="biblio">${Object.entries(F).map(([n, f]) => `<li value="${n}">${f.s ? '⭐ ' : ''}${fuente(n)}${usos[n] ? `<br><small>${usos[n].map((a) => enlace(a)).join(' · ')}</small>` : ''}</li>`).join('')}</ol>`
+  } else {
+    const p = D.paginas?.[nombre]
+    pagina.innerHTML = `<div class="ruta">/-/${esc(nombre)}</div><h1>${esc(p?.t || nombre)}</h1><div class="md">${p?.html || ''}</div>`
+  }
+  relaciones.innerHTML = `<h4>Páginas</h4><ul><li><a href="#/">Portada</a></li>${Object.keys(D.paginas || {}).map((x) => `<li><a href="#/-/${x}">${esc(D.paginas[x].t)}</a></li>`).join('')}<li><a href="#/-/fuentes">Fuentes</a></li></ul>`
+}
+const usos = {}
+for (const [k, t] of Object.entries(T)) for (const n of t.m?.materiales || []) (usos[n] ||= []).push(k)
 
 /* ---------- Barra derecha: grafo local y vecinos ---------- */
 let g = null
@@ -137,7 +191,7 @@ function relacionesDe(k) {
   }
   const nodos = [...ids].map((x) => ({
     id: x,
-    label: T[x].t,
+    label: T[x].k === 'area' ? `${T[x].a} · ${T[x].t}` : T[x].k === 'nivel' ? `${T[x].n} · ${T[x].t}` : T[x].t,
     r: x === k ? 8 : x === t.p ? 6 : 3 + Math.min(5, Math.sqrt(T[x].h.length) * 1.5),
     color: x === k ? '#004b6b' : x === t.p ? '#6d4100' : T[x].h.length ? '#5b8299' : '#9aa5ab',
     marca: N[x] ? '#2b7a3d' : null,
@@ -153,13 +207,13 @@ function relacionesDe(k) {
 
 /* ---------- Búsqueda ---------- */
 const q = $('#q'), res = $('#resultados')
-const indice = Object.entries(T).map(([k, t]) => [k, norm(t.t + ' ' + t.en)])
+const indice = Object.entries(T).map(([k, t]) => [k, norm(t.t + ' ' + t.en + (t.k === 'area' ? ' ' + t.a : ''))])
 q.addEventListener('input', () => {
   const v = norm(q.value.trim())
   if (!v) return (res.hidden = true)
-  const hits = indice.filter(([, n]) => n.includes(v)).slice(0, 15)
+  const hits = indice.filter(([, n]) => n.includes(v)).slice(0, 30)
   res.innerHTML = hits.length
-    ? hits.map(([k], i) => `<a href="#/${k}" aria-selected="${i === 0}">${esc(T[k].t)}<small>${esc(camino(k).slice(1, -1).map((x) => T[x].t).join(' / ') || 'rama')}</small></a>`).join('')
+    ? hits.map(([k], i) => `<a href="#/${k}" aria-selected="${i === 0}">${etiqueta(k)}<small>${esc(camino(k).slice(1, -1).map((x) => T[x].t).join(' / ') || 'rama')}</small></a>`).join('')
     : '<p class="vacio" style="padding:4px 8px">Sin resultados</p>'
   res.hidden = false
 })
@@ -179,6 +233,14 @@ const actualId = () => {
   return T[k] ? k : D.raiz
 }
 function mostrar() {
+  const fija = location.hash.match(/^#\/-\/(.+)$/)
+  if (fija) {
+    paginaFija(decodeURIComponent(fija[1]))
+    document.title = 'Atlas'
+    pintarArbol(D.raiz)
+    window.scrollTo(0, 0)
+    return
+  }
   const k = actualId()
   k === D.raiz ? portada() : tema(k)
   document.title = (k === D.raiz ? '' : T[k].t + ' · ') + 'Atlas'

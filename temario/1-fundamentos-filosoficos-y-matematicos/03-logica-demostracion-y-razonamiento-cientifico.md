@@ -1,0 +1,95 @@
+---
+area: 03
+prueba: Formaliza tres afirmaciones sobre un bucle, demuestra una por inducción y refuta otra con el menor contraejemplo posible.
+materiales: 78, 79, 53, 68
+---
+# Lógica, demostración y razonamiento científico | Logic, proof and scientific reasoning
+
+- Lógica proposicional | Propositional logic
+  - 1 · Proposición y verdad | Proposition and truth value
+  - 2 · Tablas y equivalencias | Truth tables and logical equivalence
+  - 3 · Formas normales | Normal forms
+  - 4 · Satisfacibilidad y resolución | Satisfiability and resolution
+  - 5 · Comparar pruebas de insatisfacibilidad | Proofs of unsatisfiability
+  - Proposición | Proposition
+  - Conectivas lógicas | Logical connective
+  - Implicación material | Material conditional
+  - Equivalencia lógica | Logical equivalence
+  - Tautología | Tautology (logic)
+  - Satisfacibilidad | Boolean satisfiability problem
+  - Forma normal conjuntiva | Conjunctive normal form
+  - Deducción natural | Natural deduction
+  - Conectiva lógica | Logical connective
+  - Modus ponens
+  - Forma normal disyuntiva | Disjunctive normal form
+  - Resolución | Resolution (logic)
+  - Cláusula de Horn | Horn clause
+- Primer orden | First-order logic
+  - 1 · Predicados | Predicates
+  - 2 · Cuantificadores y negación | Quantifiers and negation
+  - 3 · Estructuras y modelos | Structures and models
+  - 4 · Deducción natural | Natural deduction
+  - 5 · Estudiar límites de expresividad | Expressive power of logics
+  - Predicado | Predicate (mathematical logic)
+  - Cuantificadores | Quantifier (logic)
+  - Interpretación y modelos | Interpretation (logic)
+  - Teorema de completitud de Gödel | Gödel's completeness theorem
+  - Teoremas de incompletitud | Gödel's incompleteness theorems
+  - Lógica de primer orden | First-order logic
+  - Unificación | Unification (computer science)
+  - Skolemización | Skolem normal form
+  - Teorema de Löwenheim-Skolem | Löwenheim–Skolem theorem
+  - Lógica de segundo orden | Second-order logic
+- Demostración | Mathematical proof
+  - 1 · Hipótesis y conclusión | Hypothesis and conclusion
+  - 2 · Prueba directa y contrapositiva | Direct proof and contraposition
+  - 3 · Contradicción e inducción fuerte | Proof by contradiction and strong induction
+  - 4 · Inducción estructural y buena fundación | Structural induction and well-founded induction
+  - 5 · Mecanizar una prueba | Mechanized proof
+  - Demostración directa | Direct proof
+  - Demostración por contraposición | Contraposition
+  - Reducción al absurdo | Proof by contradiction
+  - Demostración por casos | Proof by exhaustion
+  - Contraejemplo | Counterexample
+  - Inducción matemática | Mathematical induction
+  - Inducción estructural | Structural induction
+  - Demostración constructiva | Constructive proof
+  - Demostración matemática | Mathematical proof
+  - Inducción fuerte | Mathematical induction
+  - Buen orden | Well-order
+  - Prueba por agotamiento | Proof by exhaustion
+  - Teoría de la demostración | Proof theory
+  - Cálculo de secuentes | Sequent calculus
+- Lógica para computación | Logic in computer science
+  - 1 · Precondiciones | Preconditions
+  - 2 · Invariantes | Invariants
+  - 3 · Lógica de Hoare | Hoare logic
+  - 4 · Lógicas temporales y modales | Temporal and modal logics
+  - 5 · Verificar propiedades de vivacidad | Liveness properties
+  - Lógica temporal | Temporal logic
+  - Verificación de modelos | Model checking
+  - Asistentes de demostración | Proof assistant
+    - Lean | Lean (proof assistant)
+    - Coq | Rocq
+  - Correspondencia de Curry-Howard | Curry–Howard correspondence
+  - Lógica modal | Modal logic
+  - Lógica intuicionista | Intuitionistic logic
+  - Lógica dinámica | Dynamic logic (modal logic)
+  - Lógica de separación | Separation logic
+  - Teoría de modelos finitos | Finite model theory
+- Razonamiento científico | Scientific reasoning
+  - 1 · Pregunta y evidencia | Question and evidence
+  - 2 · Hipótesis refutable | Falsifiable hypothesis
+  - 3 · Controles y variables de confusión | Controls and confounding variables
+  - 4 · Validez interna y externa | Internal and external validity
+  - 5 · Replicar una afirmación publicada | Replication of published claims
+  - Hipótesis | Hypothesis
+  - Experimento controlado | Scientific control
+  - Falsabilidad | Falsifiability
+  - Reproducibilidad | Reproducibility
+  - Sesgo cognitivo | Cognitive bias
+  - Método hipotético-deductivo | Hypothetico-deductive model
+  - Navaja de Occam | Occam's razor
+  - Sesgo de confirmación | Confirmation bias
+  - Falacia lógica | Fallacy
+  - Razonamiento bayesiano | Bayesian inference

@@ -1,0 +1,181 @@
+---
+area: 38
+base: 21, 37, 24
+nota: Para desplegar en varios equipos, añade 28.
+prueba: Entrena un modelo diminuto en texto de uso permitido. Publica configuración, curva de pérdida, memoria máxima y una comparación con n-gramas.
+materiales: 156, 221, 218, 220, 219
+---
+# Entrenamiento, adaptación y sistemas de IA | Training, adaptation and AI systems
+
+- Corpus | Training corpus
+  - 1 · Procedencia y licencia | Provenance and licensing
+  - 2 · Limpieza y deduplicación | Cleaning and deduplication
+  - 3 · Separación de evaluación | Evaluation split
+  - 4 · Mezcla y ponderación de fuentes | Data mixture and source weighting
+  - 5 · Medir contaminación entre particiones | Train-test contamination
+  - Common Crawl
+  - Extracción de texto web | Web text extraction
+  - Filtrado de calidad | Data quality filtering
+    - Clasificador de calidad | Quality classifier
+    - Heurísticas de filtrado | Heuristic filtering
+  - Deduplicación | Data deduplication
+    - MinHash
+    - Hash sensible a la localidad | Locality-sensitive hashing
+    - Deduplicación exacta por sufijos | Exact substring deduplication
+  - Identificación de idioma | Language identification
+  - Eliminación de datos personales | PII removal
+  - Contaminación de datos | Data contamination
+  - Datos sintéticos | Synthetic data
+  - Conjuntos de datos abiertos | Open datasets for language models
+    - The Pile | The Pile (dataset)
+    - FineWeb
+    - RedPajama
+- Preentrenamiento | Pretraining
+  - 1 · Objetivo y lote | Objective and batch
+  - 2 · Paso de optimización | Optimization step
+  - 3 · Calentamiento y checkpoints | Warmup and checkpoints
+  - 4 · Leyes de escala y presupuesto | Scaling laws and compute budget
+  - 5 · Ajustar curvas a varias escalas pequeñas | Fitting scaling curves at small scales
+  - Modelo de lenguaje grande | Large language model
+  - Pérdida de entrenamiento | Training loss
+  - Tamaño de lote | Batch size
+    - Tamaño de lote crítico | Critical batch size
+  - Programación de la tasa de aprendizaje | Learning rate schedule
+    - Calentamiento | Learning rate warmup
+    - Decaimiento coseno | Cosine annealing
+    - Programación WSD | Warmup-stable-decay schedule
+  - AdamW
+  - Recorte de gradiente | Gradient clipping
+  - Picos de pérdida | Loss spike
+  - Leyes de escalado | Neural scaling law
+    - Leyes de Kaplan | Kaplan scaling laws
+    - Chinchilla | Chinchilla (language model)
+    - Cómputo óptimo | Compute-optimal training
+  - FLOP de entrenamiento | Training compute
+  - µP | Maximal update parametrization
+  - Habilidades emergentes | Emergent abilities
+  - Puntos de control | Checkpointing
+- Paralelismo de modelos | Model parallelism
+  - 1 · Presupuesto de memoria | Memory budget
+  - 2 · Acumulación de gradiente | Gradient accumulation
+  - 3 · Paralelismo de datos | Data parallelism
+  - 4 · Partición tensorial, de etapas y de estados | Tensor, pipeline and optimizer state sharding
+  - 5 · Medir tiempo de comunicación | Communication time
+  - Memoria de entrenamiento | Training memory footprint
+    - Pesos, gradientes y estados del optimizador | Optimizer state memory
+    - Activaciones | Activation memory
+  - Paralelismo de datos distribuido | Distributed data parallel
+  - All-reduce
+    - All-reduce en anillo | Ring all-reduce
+  - ZeRO | Zero redundancy optimizer
+  - FSDP | Fully sharded data parallel
+  - Paralelismo tensorial | Tensor parallelism
+  - Paralelismo de canalización | Pipeline parallelism
+    - Burbuja de canalización | Pipeline bubble
+    - GPipe
+    - 1F1B | One-forward-one-backward schedule
+  - Paralelismo de secuencia | Sequence parallelism
+  - Paralelismo de expertos | Expert parallelism
+  - NCCL | NVIDIA Collective Communications Library
+  - NVLink
+  - Megatron-LM
+  - DeepSpeed
+- Eficiencia | Training efficiency
+  - 1 · Precisión numérica | Numerical precision
+  - 2 · Precisión mixta | Mixed-precision training
+  - 3 · Recomputación de activaciones | Activation recomputation
+  - 4 · FlashAttention y fusión | FlashAttention and kernel fusion
+  - 5 · Contrastar E/S y memoria pico | I/O and peak memory
+  - Formatos numéricos | Floating-point formats for deep learning
+    - FP32 | Single-precision floating-point format
+    - FP16 | Half-precision floating-point format
+    - BF16 | Bfloat16 floating-point format
+    - FP8
+  - Escalado de la pérdida | Loss scaling
+  - Puntos de control de activaciones | Gradient checkpointing
+  - Fusión de núcleos | Kernel fusion
+  - Triton | Triton (programming language)
+  - Utilización de FLOP del modelo | Model FLOPs utilization
+  - Compilación de grafos | Graph compilation
+    - torch.compile | PyTorch 2 compiler
+    - XLA | XLA (compiler)
+- Adaptación | Model adaptation
+  - 1 · Ejemplos de tarea | Task examples
+  - 2 · Ajuste supervisado | Supervised fine-tuning
+  - 3 · Adaptadores y LoRA | Adapters and LoRA
+  - 4 · Cuantización y QLoRA | Quantization and QLoRA
+  - 5 · Comparar olvido y coste | Catastrophic forgetting versus cost
+  - Ajuste fino | Fine-tuning (deep learning)
+  - Ajuste por instrucciones | Instruction tuning
+  - Aprendizaje en contexto | In-context learning
+    - Pocos ejemplos | Few-shot learning
+    - Cadena de pensamiento | Chain-of-thought prompting
+  - Ingeniería de prompts | Prompt engineering
+  - Ajuste fino eficiente en parámetros | Parameter-efficient fine-tuning
+    - LoRA | Low-rank adaptation
+    - QLoRA
+    - Prefix tuning
+    - Adaptadores | Adapter modules
+  - Destilación del conocimiento | Knowledge distillation
+  - Olvido catastrófico | Catastrophic interference
+  - Fusión de modelos | Model merging
+  - Cuantización | Quantization (machine learning)
+    - Cuantización posentrenamiento | Post-training quantization
+    - GPTQ
+    - AWQ | Activation-aware weight quantization
+    - Entrenamiento consciente de la cuantización | Quantization-aware training
+  - Poda | Pruning (artificial neural network)
+- Servicio | Model serving
+  - 1 · Petición de generación | Generation request
+  - 2 · Procesamiento por lotes | Batching
+  - 3 · Cuantización de pesos | Weight quantization
+  - 4 · Caché paginada y lotes continuos | Paged KV cache and continuous batching
+  - 5 · Estimar coste por token útil | Cost per useful token
+  - Servidor de inferencia | Inference server
+    - vLLM
+    - Text Generation Inference
+  - Procesamiento continuo por lotes | Continuous batching
+  - Prellenado por trozos | Chunked prefill
+  - Caché de prefijos | Prefix caching
+  - Desagregación de prellenado y decodificación | Prefill-decode disaggregation
+  - Latencia y caudal | Latency and throughput trade-off
+  - Coste por token | Cost per token
+  - Enrutamiento entre modelos | Model routing
+- RAG y herramientas | Retrieval-augmented generation and tools
+  - 1 · Contexto y fuentes | Context and sources
+  - 2 · Fragmentos y embeddings | Chunking and embeddings
+  - 3 · Recuperación y reranking | Retrieval and reranking
+  - 4 · Herramientas y estado de agente | Tool use and agent state
+  - 5 · Aislar fallos de búsqueda y generación | Isolating retrieval versus generation failures
+  - Generación aumentada por recuperación | Retrieval-augmented generation
+  - Base de datos vectorial | Vector database
+  - Búsqueda aproximada de vecinos | Approximate nearest neighbor search
+    - HNSW | Hierarchical navigable small world
+    - IVF | Inverted file index
+    - Cuantización de producto | Product quantization
+  - Fragmentación de documentos | Document chunking
+  - Embeddings de oraciones | Sentence embedding
+  - Reordenamiento | Reranking
+    - Codificador cruzado | Cross-encoder
+  - Búsqueda híbrida | Hybrid search
+  - Llamada a funciones | Function calling
+  - Agente de IA | AI agent
+    - ReAct | ReAct (prompting)
+    - Memoria del agente | Agent memory
+    - Planificación del agente | Agent planning
+  - Model Context Protocol
+  - Salida estructurada | Structured output
+- MLOps
+  - 1 · Versión de modelo | Model versioning
+  - 2 · Registro de experimentos | Experiment tracking
+  - 3 · Validación antes de publicar | Pre-release validation
+  - 4 · Deriva y reversión | Model drift and rollback
+  - 5 · Reproducir una degradación observada | Reproducing an observed degradation
+  - Seguimiento de experimentos | Experiment tracking
+  - Registro de modelos | Model registry
+  - Linaje de modelos | Model lineage
+  - Pruebas A/B de modelos | A/B testing
+  - Despliegue en sombra | Shadow deployment
+  - Deriva de datos | Concept drift
+  - Monitorización de modelos | Model monitoring
+  - Evaluación continua | Continuous evaluation

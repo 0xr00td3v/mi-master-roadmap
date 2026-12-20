@@ -1,0 +1,137 @@
+---
+area: 35
+base: 08, 34
+prueba: Implementa una red pequeña y verifica su gradiente por diferencias finitas. Registra qué cambia al retirar la normalización.
+materiales: 163, 164, 170, 165
+---
+# Aprendizaje profundo y modelos generativos | Deep learning and generative models
+
+- Redes neuronales | Neural networks
+  - 1 · Perceptrón | Perceptron
+  - 2 · Capas y activaciones | Layers and activation functions
+  - 3 · Retropropagación | Backpropagation
+  - 4 · Propagación de gradientes profundos | Vanishing and exploding gradients
+  - 5 · Medir saturación entre capas | Saturation across layers
+  - Neurona artificial | Artificial neuron
+  - Red neuronal prealimentada | Feedforward neural network
+  - Función de activación | Activation function
+  - Red neuronal artificial | Artificial neural network
+  - Teorema de aproximación universal | Universal approximation theorem
+  - Funciones de activación | Activation function
+    - Sigmoide | Sigmoid function
+    - Tangente hiperbólica | Hyperbolic functions
+    - ReLU | Rectifier (neural networks)
+    - Leaky ReLU
+  - Problema del gradiente que se desvanece | Vanishing gradient problem
+  - Gradiente explosivo | Exploding gradient problem
+  - Abandono | Dropout (neural networks)
+- Diferenciación | Automatic differentiation
+  - 1 · Derivada local | Local derivative
+  - 2 · Grafo computacional | Computational graph
+  - 3 · Modo inverso | Reverse-mode differentiation
+  - 4 · Productos jacobiano-vector | Jacobian-vector products
+  - 5 · Comparar memoria de estrategias de autodiferenciación | Memory of autodiff strategies
+  - Retropropagación | Backpropagation
+  - Diferenciación automática | Automatic differentiation
+    - Modo directo | Forward accumulation
+    - Modo inverso | Reverse accumulation
+  - Regla de la cadena | Chain rule
+  - Números duales | Dual number
+  - PyTorch
+  - JAX | JAX (software)
+  - micrograd | Micrograd
+- Entrenamiento | Training neural networks
+  - 1 · Lotes y épocas | Batches and epochs
+  - 2 · SGD y momento | SGD and momentum
+  - 3 · Adam y programación de tasa | Adam and learning rate schedules
+  - 4 · Inicialización y normalización | Initialization and normalization
+  - 5 · Contrastar estabilidad entre semillas | Stability across random seeds
+  - Descenso estocástico del gradiente | Stochastic gradient descent
+  - Descenso de gradiente estocástico | Stochastic gradient descent
+  - Minilotes | Mini-batch gradient descent
+  - Momento | Momentum (optimization)
+  - Nesterov | Nesterov accelerated gradient
+  - RMSProp | RMSprop
+  - Adam | Adam (optimization algorithm)
+  - Inicialización de pesos | Weight initialization
+    - Inicialización de Xavier | Xavier initialization
+    - Inicialización de He | He initialization
+  - Normalización por lotes | Batch normalization
+  - Paisaje de pérdida | Loss landscape
+  - Mínimos planos | Flat minima
+  - Aumento de datos | Data augmentation
+- Arquitecturas | Neural network architectures
+  - 1 · MLP | Multilayer perceptron
+  - 2 · Convoluciones | Convolutions
+  - 3 · RNN, LSTM y GRU | RNN, LSTM and GRU
+  - 4 · Conexiones residuales y atención | Residual connections and attention
+  - 5 · Comparar sesgos inductivos | Inductive biases
+  - Red neuronal convolucional | Convolutional neural network
+    - Convolución | Convolution
+    - Agrupamiento máximo | Max pooling
+    - Campo receptivo | Receptive field
+    - LeNet
+    - AlexNet
+    - ResNet | Residual neural network
+    - U-Net
+  - Red neuronal recurrente | Recurrent neural network
+    - Retropropagación en el tiempo | Backpropagation through time
+    - LSTM | Long short-term memory
+    - GRU | Gated recurrent unit
+  - Perceptrón multicapa | Multilayer perceptron
+  - Seq2seq
+  - Conexión residual | Residual connection
+- Representaciones | Representation learning
+  - 1 · Vectores aprendidos | Learned embeddings
+  - 2 · Autoencoders
+  - 3 · Aprendizaje contrastivo | Contrastive learning
+    - SimCLR
+    - Pérdida InfoNCE | InfoNCE
+  - 4 · Autosupervisión y transferencia | Self-supervised learning and transfer learning
+  - 5 · Evaluar transferencia con pocas etiquetas | Few-shot transfer evaluation
+  - Aprendizaje de representaciones | Feature learning
+  - Autoencoder
+    - Autoencoder de eliminación de ruido | Denoising autoencoder
+  - Aprendizaje autosupervisado | Self-supervised learning
+  - Aprendizaje por transferencia | Transfer learning
+  - Modelo fundacional | Foundation model
+  - Hipótesis de la variedad | Manifold hypothesis
+- Generación | Generative models
+  - 1 · Muestreo | Sampling
+  - 2 · Modelo autorregresivo | Autoregressive model
+  - 3 · VAE y GAN | VAE and GAN
+  - 4 · Difusión y flujos normalizantes | Diffusion models and normalizing flows
+  - 5 · Comparar cobertura y diversidad | Mode coverage and diversity
+  - Modelos generativos | Generative model
+    - Autocodificador variacional | Variational autoencoder
+    - Red generativa adversaria | Generative adversarial network
+    - Modelo de difusión | Diffusion model
+  - Modelo generativo | Generative model
+  - Autoencoder variacional | Variational autoencoder
+    - Cota inferior de la evidencia | Evidence lower bound
+    - Truco de reparametrización | Reparameterization trick
+  - Red generativa antagónica | Generative adversarial network
+    - Colapso de modos | Mode collapse
+    - StyleGAN
+  - Modelo de difusión | Diffusion model
+    - DDPM | Denoising diffusion probabilistic model
+    - Coincidencia de puntuaciones | Score matching
+    - Guía sin clasificador | Classifier-free guidance
+    - Difusión latente | Latent diffusion model
+  - Flujo normalizante | Normalizing flow
+  - Coincidencia de flujo | Flow matching
+  - Modelo basado en energía | Energy-based model
+  - Fréchet Inception Distance | Fréchet inception distance
+- Redes de grafos | Graph neural networks
+  - 1 · Nodos con atributos | Nodes with features
+  - 2 · Agregación de vecinos | Neighbor aggregation
+  - 3 · Paso de mensajes | Message passing
+  - 4 · Equivarianza y sobresuavizado | Equivariance and oversmoothing
+  - 5 · Examinar límites de expresividad | Expressive power of GNNs
+  - Red neuronal de grafos | Graph neural network
+  - Red convolucional de grafos | Graph convolutional network
+  - GraphSAGE
+  - Red de atención de grafos | Graph attention network
+  - Prueba de Weisfeiler-Lehman | Weisfeiler–Lehman graph isomorphism test
+  - Redes equivariantes | Equivariant neural network
+  - Embeddings de nodos | Node embedding

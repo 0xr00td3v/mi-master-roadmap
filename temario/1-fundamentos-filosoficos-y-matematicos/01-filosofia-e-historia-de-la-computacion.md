@@ -1,0 +1,80 @@
+---
+area: 01
+prueba: Defiende dos definiciones de computación aplicándolas a un reloj, un programa y una neurona. Expón un contraejemplo.
+materiales: 49, 50, 52, 61, 55
+---
+# Filosofía e historia de la computación | Philosophy and history of computing
+
+- Objeto de estudio | Subject matter of computing
+  - 1 · Dato e instrucción | Data and instruction
+  - 2 · Algoritmo y proceso | Algorithm and process
+  - 3 · Modelo y realización física | Model and physical realization
+  - 4 · Computación analógica y digital | Analog and digital computation
+  - 5 · Contrastar criterios de implementación | Implementation criteria for physical computation
+  - Ciencias de la computación | Computer science
+  - Computación | Computation
+  - Filosofía de las ciencias de la computación | Philosophy of computer science
+  - Algoritmo | Algorithm
+  - Pensamiento computacional | Computational thinking
+  - Abstracción | Abstraction (computer science)
+  - Computadora analógica | Analog computer
+  - Computación no convencional | Unconventional computing
+  - Hipótesis de Church-Turing física | Church–Turing–Deutsch principle
+- Historia | History of computing
+  - 1 · Ábaco y cálculo manual | Abacus and manual calculation
+  - 2 · Tarjetas y máquinas programables | Punched cards and programmable machines
+  - 3 · Programa almacenado y tiempo compartido | Stored program and time-sharing
+  - 4 · Internet, software libre y nube | Internet, free software and cloud computing
+  - 5 · Contrastar dos historias con fuentes primarias | Primary sources in history of computing
+  - Historia de la computación | History of computing hardware
+  - Alan Turing
+  - Ábaco | Abacus
+  - Máquina analítica | Analytical Engine
+  - Ada Lovelace
+  - Charles Babbage
+  - Tarjeta perforada | Punched card
+  - ENIAC
+  - Arquitectura de von Neumann | Von Neumann architecture
+  - Grace Hopper
+  - Transistor
+  - Circuito integrado | Integrated circuit
+  - Tiempo compartido | Time-sharing
+  - Unix
+  - ARPANET
+  - Computadora personal | Personal computer
+  - Movimiento del software libre | Free software movement
+  - Proyecto GNU | GNU Project
+  - Linux
+  - World Wide Web
+  - Historia de la inteligencia artificial | History of artificial intelligence
+  - Premio Turing | Turing Award
+- Conocimiento | Philosophy of science and knowledge
+  - 1 · Observación e inferencia | Observation and inference
+  - 2 · Explicación y predicción | Explanation and prediction
+  - 3 · Abstracción y niveles de descripción | Abstraction and levels of description
+  - 4 · Simulación como evidencia | Simulation as evidence
+  - 5 · Evaluar límites de una explicación computacional | Limits of computational explanation
+  - Epistemología | Epistemology
+  - Método científico | Scientific method
+  - Razonamiento inductivo | Inductive reasoning
+  - Inferencia abductiva | Abductive reasoning
+  - Falsacionismo | Falsifiability
+  - Paradigma científico | Paradigm shift
+  - Niveles de abstracción | Abstraction layer
+  - Modelo científico | Scientific modelling
+  - Explicación científica | Scientific explanation
+- Información y significado | Information and meaning
+  - 1 · Símbolo y referente | Symbol and referent
+  - 2 · Sintaxis y semántica | Syntax and semantics
+  - 3 · Representación y contexto | Representation and context
+  - 4 · Fundamentación de símbolos | Symbol grounding problem
+  - 5 · Comparar teorías de representación | Theories of mental representation
+  - Información | Information
+  - Semiótica | Semiotics
+  - Sintaxis | Syntax
+  - Semántica | Semantics
+  - Problema del anclaje de símbolos | Symbol grounding problem
+  - Habitación china | Chinese room
+  - Prueba de Turing | Turing test
+  - Hipótesis del sistema de símbolos físicos | Physical symbol system
+  - Intencionalidad | Intentionality

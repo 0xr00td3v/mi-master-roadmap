@@ -1,0 +1,93 @@
+---
+area: 47
+base: 01
+prueba: Escribe una ficha de impacto para una aplicación doméstica. Identifica a quién afectan sus errores, qué datos conserva y cómo reclamar una corrección.
+materiales: 55, 5, 84, 126, 144
+---
+# Sociedad, ética y economía de la computación | Society, ethics and economics of computing
+
+- Ética profesional | Professional ethics
+  - 1 · Responsabilidad | Responsibility
+  - 2 · Conflictos de interés | Conflicts of interest
+  - 3 · Análisis de afectados | Stakeholder analysis
+  - 4 · Decisiones bajo incertidumbre | Decisions under uncertainty
+  - 5 · Comparar marcos éticos en un caso | Ethical frameworks in a case study
+  - Ética informática | Computer ethics
+  - Código de ética de la ACM | ACM Code of Ethics
+  - Responsabilidad algorítmica | Algorithmic accountability
+  - Denuncia de irregularidades | Whistleblower
+  - Consecuencialismo | Consequentialism
+  - Deontología | Deontology
+  - Ética de la virtud | Virtue ethics
+  - Therac-25
+  - Diseño sensible a valores | Value sensitive design
+- Derechos y licencias | Rights and licenses
+  - 1 · Autoría y atribución | Authorship and attribution
+  - 2 · Licencias de software y datos | Software and data licenses
+  - 3 · Compatibilidad y redistribución | License compatibility and redistribution
+  - 4 · Gobierno de comunidades | Open source community governance
+  - 5 · Reconstruir procedencia de dependencias | Dependency provenance
+  - Software libre | Free software
+  - Licencias de software | Software license
+  - Derecho de autor | Copyright
+  - Código abierto | Open source
+  - Licencia GPL | GNU General Public License
+  - Licencia MIT | MIT License
+  - Licencia Apache | Apache License
+  - Copyleft
+  - Licencias Creative Commons | Creative Commons license
+  - Patente de software | Software patent
+  - Dominio público | Public domain
+  - Gobernanza de proyectos de código abierto | Open-source governance
+- Equidad e inclusión | Equity and inclusion
+  - 1 · Brecha digital | Digital divide
+  - 2 · Barreras de acceso | Access barriers
+  - 3 · Sesgos de representación | Representation bias
+  - 4 · Criterios de equidad en tensión | Conflicting fairness criteria
+  - 5 · Evaluar diferencias entre poblaciones | Disparities across populations
+  - Sesgo algorítmico | Algorithmic bias
+  - Equidad en aprendizaje automático | Fairness (machine learning)
+  - Paridad demográfica | Demographic parity
+  - Igualdad de oportunidades en modelos | Equalized odds
+  - Teorema de imposibilidad de equidad | Fairness (machine learning)
+  - Inclusión digital | Digital inclusion
+- Economía digital | Digital economy
+  - 1 · Coste marginal | Marginal cost
+  - 2 · Efectos de red | Network effects
+  - 3 · Mercados de plataformas | Platform markets
+  - 4 · Diseño de mecanismos | Mechanism design
+  - 5 · Modelar incentivos de participación | Participation incentives
+  - Efecto de red | Network effect
+  - Mercado de dos lados | Two-sided market
+  - Economía de plataformas | Platform economy
+  - Bloqueo del proveedor | Vendor lock-in
+  - Economía de la atención | Attention economy
+  - Bienes públicos digitales | Digital public goods
+- Computación social | Social computing
+  - 1 · Comunidades | Online communities
+  - 2 · Grafos sociales | Social graphs
+  - 3 · Difusión de información | Information diffusion
+  - 4 · Moderación y coordinación | Content moderation and coordination
+  - 5 · Estudiar sesgo de muestreo social | Sampling bias in social data
+  - Análisis de redes sociales | Social network analysis
+  - Ley de potencias | Power law
+  - Mundo pequeño | Small-world network
+  - Cascada de información | Information cascade
+  - Cámara de eco | Echo chamber (media)
+  - Moderación de contenidos | Content moderation
+  - Sabiduría de las multitudes | Wisdom of the crowd
+  - Wikipedia como comunidad | Wikipedia community
+- Educación informática | Computing education
+  - 1 · Modelos mentales | Mental models
+  - 2 · Errores conceptuales | Misconceptions
+  - 3 · Diseño de ejercicios | Exercise design
+  - 4 · Evaluación de transferencia | Transfer of learning
+  - 5 · Medir aprendizaje diferido | Delayed learning measurement
+  - Educación en ciencias de la computación | Computer science education
+  - Construccionismo | Constructionism (learning theory)
+  - Práctica de recuperación | Testing effect
+  - Repetición espaciada | Spaced repetition
+  - Práctica deliberada | Practice (learning method)
+  - Metacognición | Metacognition
+  - Concepto umbral | Threshold concept
+  - Taxonomía de Bloom | Bloom's taxonomy

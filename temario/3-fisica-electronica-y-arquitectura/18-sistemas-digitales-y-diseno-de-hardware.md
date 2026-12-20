@@ -1,0 +1,143 @@
+---
+area: 18
+base: 02, 03
+nota: Para retardos y diseño físico, añade 16.
+prueba: Construye en simulación una CPU con registros, ALU y memoria. Traza un programa que sume una secuencia y termine.
+materiales: 92, 45, 100, 3
+---
+# Sistemas digitales y diseño de hardware | Digital systems and hardware design
+
+- Representación | Data representation
+  - 1 · Binario y hexadecimal | Binary and hexadecimal
+  - 2 · Complemento a dos | Two's complement
+  - 3 · Punto fijo y flotante IEEE 754 | Fixed point and IEEE 754 floating point
+  - 4 · Redondeo, subnormales y NaN | Rounding, subnormal numbers and NaN
+  - 5 · Cuantificar pérdidas de precisión | Loss of precision
+  - Bit
+  - Byte
+  - Sistema binario | Binary number
+  - Sistema hexadecimal | Hexadecimal
+  - Sistema octal | Octal
+  - Notación posicional | Positional notation
+  - Enteros sin signo | Integer (computer science)
+  - Desbordamiento aritmético | Integer overflow
+  - Coma flotante | Floating-point arithmetic
+    - IEEE 754
+    - Error de redondeo | Round-off error
+    - Épsilon de máquina | Machine epsilon
+  - Endianness
+  - Sistema numérico | Numeral system
+  - Signo y magnitud | Signed number representations
+  - Complemento a uno | Ones' complement
+  - Aritmética de punto fijo | Fixed-point arithmetic
+  - IEEE 754
+  - Número subnormal | Subnormal number
+  - NaN
+  - BCD | Binary-coded decimal
+  - Código Gray | Gray code
+- Álgebra de Boole | Boolean algebra
+  - 1 · AND, OR y NOT | AND, OR and NOT
+  - 2 · Tablas y leyes de De Morgan | Truth tables and De Morgan laws
+  - 3 · Mapas de Karnaugh | Karnaugh maps
+  - 4 · Minimización lógica | Logic minimization
+  - 5 · Comparar área de circuitos equivalentes | Area of equivalent circuits
+  - Operaciones lógicas | Logical connective
+  - Tabla de verdad | Truth table
+  - Leyes de De Morgan | De Morgan's laws
+  - Forma canónica | Canonical normal form
+  - Mapa de Karnaugh | Karnaugh map
+  - Algoritmo de Quine-McCluskey | Quine–McCluskey algorithm
+  - Completitud funcional | Functional completeness
+- Puertas | Logic gates
+  - 1 · XOR, NAND y NOR | XOR, NAND and NOR gates
+  - 2 · Universalidad | Functional completeness
+  - 3 · Retardos de propagación | Propagation delay
+  - 4 · Riesgos y transitorios | Hazards and glitches
+  - 5 · Simular sensibilidad temporal | Timing sensitivity simulation
+  - Puerta AND | AND gate
+  - Puerta OR | OR gate
+  - Puerta NOT | Inverter (logic gate)
+  - Puerta NAND | NAND gate
+  - Puerta NOR | NOR gate
+  - Puerta XOR | XOR gate
+  - Familia lógica | Logic family
+    - Lógica CMOS | CMOS
+    - Lógica TTL | Transistor–transistor logic
+  - Fan-out
+- Combinacional | Combinational logic
+  - 1 · Multiplexor y decodificador | Multiplexer and decoder
+  - 2 · Sumador completo | Full adder
+  - 3 · ALU y comparador | ALU and comparator
+  - 4 · Anticipación de acarreo | Carry-lookahead adder
+  - 5 · Evaluar retardo crítico | Critical path delay
+  - Multiplexor | Multiplexer
+  - Demultiplexor | Demultiplexer
+  - Decodificador | Binary decoder
+  - Codificador | Encoder (digital)
+  - Comparador digital | Digital comparator
+  - Circuito sumador | Adder (electronics)
+- Secuencial | Sequential logic
+  - 1 · Reloj y biestables | Clock and flip-flops
+  - 2 · Registros y contadores | Registers and counters
+  - 3 · Máquinas de estados | Finite-state machines
+  - 4 · Metastabilidad y sincronización | Metastability and synchronization
+  - 5 · Comprobar cruces de reloj | Clock domain crossing
+  - Latch | Latch (electronics)
+  - Biestable D | Flip-flop (electronics)
+  - Registro de desplazamiento | Shift register
+  - Contador digital | Counter (digital)
+  - Máquina de estados finitos | Finite-state machine
+    - Máquina de Moore | Moore machine
+    - Máquina de Mealy | Mealy machine
+  - Circuito síncrono | Synchronous circuit
+  - Circuito asíncrono | Asynchronous circuit
+  - Metaestabilidad | Metastability (electronics)
+- Memorias digitales | Digital memory
+  - 1 · Celda y dirección | Memory cell and address
+  - 2 · RAM y ROM | RAM and ROM
+  - 3 · SRAM, DRAM y refresco | SRAM, DRAM and refresh
+  - 4 · Memorias multipuerto | Multiport memory
+  - 5 · Comparar latencia y densidad | Latency versus density
+  - ROM | Read-only memory
+  - Celda de memoria | Memory cell (computing)
+- Diseño digital | Digital design
+  - 1 · Diagramas temporales | Timing diagrams
+  - 2 · HDL y banco de pruebas | HDL and testbench
+  - 3 · Síntesis en FPGA | FPGA synthesis
+  - 4 · Restricciones temporales y ASIC | Timing constraints and ASIC
+  - 5 · Evaluar área, potencia y frecuencia | Area, power and frequency trade-offs
+  - Lenguaje de descripción de hardware | Hardware description language
+    - Verilog
+    - VHDL
+  - Simulación lógica | Logic simulation
+  - Síntesis lógica | Logic synthesis
+  - Circuito integrado | Integrated circuit
+    - VLSI | Very large-scale integration
+    - Fotolitografía | Photolithography
+  - Verilog
+  - VHDL
+  - SystemVerilog
+  - FPGA | Field-programmable gate array
+  - Tabla de consulta | Lookup table
+  - ASIC | Application-specific integrated circuit
+  - Análisis temporal estático | Static timing analysis
+  - Diseño a nivel de transferencia de registros | Register-transfer level
+  - Síntesis de alto nivel | High-level synthesis
+  - Yosys
+- Computadora desde cero | Computer from scratch
+  - 1 · Ruta de datos | Datapath
+  - 2 · Unidad de control | Control unit
+  - 3 · Ciclo de instrucción | Instruction cycle
+  - 4 · Ensamblador y programa de prueba | Assembler and test program
+  - 5 · Verificar equivalencia con un emulador | Equivalence checking with an emulator
+  - Chips elementales desde NAND | NAND logic
+  - ALU del curso Hack | Arithmetic logic unit
+  - Memoria del curso Hack | Random-access memory
+  - CPU del curso Hack | Central processing unit
+  - Ensamblador del curso Hack | Assembly language
+  - Nand2Tetris | Nand to Tetris
+  - Computadora con conjunto de instrucciones mínimo | One-instruction set computer
+  - Emulador de CPU | Emulator
+  - CHIP-8
+  - Computadora de 8 bits en placa de pruebas | Homebuilt computer
+  - RISC-V en FPGA | RISC-V

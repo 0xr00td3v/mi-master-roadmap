@@ -1,0 +1,102 @@
+---
+area: 06
+base: 02
+prueba: Reconstruye una imagen en escala de grises con tres rangos de SVD. Compara memoria y error.
+materiales: 70, 72, 69
+---
+# Álgebra lineal y geometría | Linear algebra and geometry
+
+- Vectores | Vectors
+  - 1 · Coordenadas y normas | Coordinates and norms
+  - 2 · Producto interno | Inner product
+  - 3 · Bases e independencia | Basis and linear independence
+  - 4 · Espacios duales | Dual spaces
+  - 5 · Comparar geometrías de representación | Geometry of representations
+  - Vector | Vector (mathematics and physics)
+  - Espacio vectorial | Vector space
+  - Combinación lineal | Linear combination
+  - Independencia lineal | Linear independence
+  - Base | Basis (linear algebra)
+  - Producto escalar | Dot product
+  - Norma | Norm (mathematics)
+  - Producto vectorial | Cross product
+  - Norma vectorial | Norm (mathematics)
+  - Distancia euclídea | Euclidean distance
+  - Subespacio vectorial | Linear subspace
+  - Dimensión | Dimension (vector space)
+  - Espacio dual | Dual space
+  - Espacio con producto interno | Inner product space
+- Matrices
+  - 1 · Filas y columnas | Rows and columns
+  - 2 · Producto y transpuesta | Matrix product and transpose
+  - 3 · Rango y núcleo | Rank and kernel
+  - 4 · Cambios de base | Change of basis
+  - 5 · Analizar estructuras de bajo rango | Low-rank structure
+  - Matriz | Matrix (mathematics)
+  - Multiplicación de matrices | Matrix multiplication
+  - Determinante | Determinant
+  - Matriz inversa | Invertible matrix
+  - Transformación lineal | Linear map
+  - Matriz identidad | Identity matrix
+  - Matriz transpuesta | Transpose
+  - Traza | Trace (linear algebra)
+  - Rango de una matriz | Rank (linear algebra)
+  - Núcleo | Kernel (linear algebra)
+  - Teorema del rango | Rank–nullity theorem
+  - Matriz de cambio de base | Change of basis
+  - Matriz dispersa | Sparse matrix
+  - Matriz definida positiva | Definite matrix
+- Sistemas lineales | Systems of linear equations
+  - 1 · Ecuaciones simultáneas | Simultaneous equations
+  - 2 · Eliminación de Gauss | Gaussian elimination
+  - 3 · LU y pivoteo | LU decomposition and pivoting
+  - 4 · Condicionamiento | Condition number
+  - 5 · Medir sensibilidad a perturbaciones | Perturbation sensitivity
+  - Eliminación gaussiana | Gaussian elimination
+  - Sistema de ecuaciones lineales | System of linear equations
+  - Forma escalonada | Row echelon form
+  - Descomposición LU | LU decomposition
+  - Descomposición de Cholesky | Cholesky decomposition
+  - Número de condición | Condition number
+  - Regla de Cramer | Cramer's rule
+- Ortogonalidad | Orthogonality
+  - 1 · Proyección sobre una recta | Projection onto a line
+  - 2 · Gram-Schmidt | Gram-Schmidt process
+  - 3 · Mínimos cuadrados y QR | Least squares and QR decomposition
+  - 4 · Proyectores y regularización | Projection matrices and regularization
+  - 5 · Contrastar estabilidad de factorizaciones | Stability of matrix factorizations
+  - Base ortonormal | Orthonormal basis
+  - Proceso de Gram-Schmidt | Gram–Schmidt process
+  - Descomposición QR | QR decomposition
+  - Mínimos cuadrados | Least squares
+  - Proyección ortogonal | Projection (linear algebra)
+  - Matriz ortogonal | Orthogonal matrix
+  - Seudoinversa | Moore–Penrose inverse
+- Espectro | Spectral theory
+  - 1 · Vectores propios | Eigenvectors
+  - 2 · Diagonalización | Diagonalization
+  - 3 · Matrices simétricas | Symmetric matrices
+  - 4 · SVD y aproximación de rango bajo | Singular value decomposition and low-rank approximation
+  - 5 · Comparar espectros de datos | Spectra of data matrices
+  - Valores y vectores propios | Eigenvalues and eigenvectors
+  - Descomposición en valores singulares | Singular value decomposition
+  - Valor propio | Eigenvalues and eigenvectors
+  - Polinomio característico | Characteristic polynomial
+  - Matriz diagonalizable | Diagonalizable matrix
+  - Teorema espectral | Spectral theorem
+  - Aproximación de rango bajo | Low-rank approximation
+  - Método de la potencia | Power iteration
+  - Teoría espectral de grafos | Spectral graph theory
+  - Forma canónica de Jordan | Jordan normal form
+- Tensores | Tensors
+  - 1 · Ejes y dimensiones | Axes and dimensions
+  - 2 · Indexación y difusión | Indexing and broadcasting
+  - 3 · Contracciones | Tensor contraction
+  - 4 · Producto de Kronecker | Kronecker product
+  - 5 · Reducir coste de una contracción | Cost of tensor contraction
+  - Tensor
+  - Notación de Einstein | Einstein notation
+  - Difusión de arreglos | Array programming
+  - NumPy
+  - Descomposición tensorial | Tensor decomposition
+  - Producto exterior | Outer product

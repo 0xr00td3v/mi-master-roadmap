@@ -1,0 +1,107 @@
+---
+area: 05
+base: 02
+prueba: Compara una derivada analítica con diferencias finitas para varios pasos. Explica por qué el error vuelve a crecer.
+materiales: 63, 64, 65, 76
+---
+# Cálculo y análisis | Calculus and analysis
+
+- Límites | Limits
+  - 1 · Aproximación gráfica | Graphical approximation of limits
+  - 2 · Continuidad | Continuity
+  - 3 · Definición épsilon-delta | Epsilon-delta definition
+  - 4 · Convergencia uniforme | Uniform convergence
+  - 5 · Justificar intercambio de límites | Interchange of limiting operations
+  - Límite | Limit (mathematics)
+  - Límite de una función | Limit of a function
+  - Límite de una sucesión | Limit of a sequence
+  - Límites laterales | One-sided limit
+  - Asíntota | Asymptote
+  - Teorema del valor intermedio | Intermediate value theorem
+  - Continuidad uniforme | Uniform continuity
+  - Números reales y completitud | Completeness of the real numbers
+  - Supremo e ínfimo | Infimum and supremum
+- Derivación | Differentiation
+  - 1 · Pendiente | Slope and tangent line
+  - 2 · Reglas y cadena | Differentiation rules and chain rule
+  - 3 · Taylor y resto | Taylor series and remainder
+  - 4 · Diferenciación implícita | Implicit differentiation
+  - 5 · Acotar error de una aproximación | Approximation error bounds
+  - Derivada | Derivative
+    - Regla de la cadena | Chain rule
+    - Derivada parcial | Partial derivative
+    - Gradiente | Gradient
+  - Regla del producto | Product rule
+  - Regla del cociente | Quotient rule
+  - Regla de la cadena | Chain rule
+  - Teorema del valor medio | Mean value theorem
+  - Regla de L'Hôpital | L'Hôpital's rule
+  - Serie de Taylor | Taylor series
+  - Máximos y mínimos | Maxima and minima
+  - Diferencias finitas | Finite difference
+- Integración | Integration
+  - 1 · Área y sumas | Area and Riemann sums
+  - 2 · Teorema fundamental | Fundamental theorem of calculus
+  - 3 · Cambios de variable | Change of variables
+  - 4 · Integrales múltiples | Multiple integrals
+  - 5 · Comparar métodos de cuadratura | Numerical quadrature methods
+  - Integral
+    - Teorema fundamental del cálculo | Fundamental theorem of calculus
+    - Integral múltiple | Multiple integral
+  - Suma de Riemann | Riemann sum
+  - Integral indefinida | Antiderivative
+  - Teorema fundamental del cálculo | Fundamental theorem of calculus
+  - Integración por partes | Integration by parts
+  - Integración por sustitución | Integration by substitution
+  - Integral impropia | Improper integral
+  - Integral de Lebesgue | Lebesgue integration
+  - Regla del trapecio | Trapezoidal rule
+  - Regla de Simpson | Simpson's rule
+- Varias variables | Multivariable calculus
+  - 1 · Superficies | Surfaces
+  - 2 · Derivadas parciales | Partial derivatives
+  - 3 · Gradientes y jacobianos | Gradients and Jacobians
+  - 4 · Hessianos y curvatura | Hessians and curvature
+  - 5 · Estudiar sensibilidad local | Local sensitivity analysis
+  - Cálculo multivariable | Multivariable calculus
+  - Derivada parcial | Partial derivative
+  - Gradiente | Gradient
+  - Derivada direccional | Directional derivative
+  - Matriz jacobiana | Jacobian matrix and determinant
+  - Matriz hessiana | Hessian matrix
+  - Multiplicadores de Lagrange | Lagrange multiplier
+  - Integral de línea | Line integral
+  - Teorema de la divergencia | Divergence theorem
+  - Teorema de Stokes | Stokes' theorem
+- Ecuaciones diferenciales | Differential equations
+  - 1 · Tasa de cambio | Rate of change
+  - 2 · Variables separables | Separable equations
+  - 3 · Sistemas lineales | Linear systems of differential equations
+  - 4 · Estabilidad y rigidez | Stability and stiffness
+  - 5 · Comparar integradores en una dinámica | Numerical integrators for dynamics
+  - Ecuación diferencial ordinaria | Ordinary differential equation
+  - Problema de valor inicial | Initial value problem
+  - Ecuación lineal de primer orden | Linear differential equation
+  - Oscilador armónico | Harmonic oscillator
+  - Retrato de fase | Phase portrait
+  - Ecuación diferencial rígida | Stiff equation
+  - Ecuación diferencial parcial | Partial differential equation
+    - Ecuación del calor | Heat equation
+    - Ecuación de onda | Wave equation
+  - Sistema dinámico | Dynamical system
+  - Caos | Chaos theory
+- Series
+  - 1 · Sumas parciales | Partial sums
+  - 2 · Serie geométrica | Geometric series
+  - 3 · Criterios de convergencia | Convergence tests
+  - 4 · Series de potencias | Power series
+  - 5 · Medir efecto del truncamiento | Truncation error
+  - Sucesiones | Sequence
+  - Serie de Taylor | Taylor series
+  - Serie de Fourier | Fourier series
+  - Serie matemática | Series (mathematics)
+  - Serie armónica | Harmonic series (mathematics)
+  - Criterio del cociente | Ratio test
+  - Serie de potencias | Power series
+  - Radio de convergencia | Radius of convergence
+  - Notación asintótica | Asymptotic analysis

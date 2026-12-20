@@ -1,0 +1,117 @@
+---
+area: 32
+base: 06, 10
+nota: Para simulación física, añade 16.
+prueba: Renderiza una escena 3D con cámara móvil. Compara calidad y coste al variar resolución, iluminación y muestreo.
+materiales: 150, 151, 152, 153
+---
+# Gráficos, simulación y entornos interactivos | Computer graphics, simulation and interactive environments
+
+- Imagen digital | Digital image
+  - 1 · Píxel y color | Pixel and color
+  - 2 · Espacios de color | Color spaces
+  - 3 · Interpolación y texturas | Interpolation and textures
+  - 4 · HDR y gestión de color | HDR and color management
+  - 5 · Medir error perceptual | Perceptual error
+  - Píxel | Pixel
+  - Espacio de color | Color space
+    - sRGB | SRGB
+    - CIELAB | CIELAB color space
+    - HSV | HSL and HSV
+  - Compresión de imágenes | Image compression
+  - Imagen rasterizada | Raster graphics
+  - Gráficos vectoriales | Vector graphics
+  - Modelo de color RGB | RGB color model
+  - Corrección gamma | Gamma correction
+  - Canal alfa | Alpha compositing
+  - Mapeo de texturas | Texture mapping
+  - Mipmap
+  - Filtrado bilineal | Bilinear interpolation
+  - Imagen de alto rango dinámico | High-dynamic-range imaging
+  - Mapeo de tonos | Tone mapping
+- Geometría 3D | 3D geometry
+  - 1 · Puntos y mallas | Points and meshes
+  - 2 · Transformaciones homogéneas | Homogeneous transformations
+  - 3 · Cámara y perspectiva | Camera and perspective
+  - 4 · Cuaterniones y curvas | Quaternions and curves
+  - 5 · Estudiar estabilidad de rotaciones | Rotation stability
+  - Transformaciones geométricas | Transformation matrix
+  - Proyección en perspectiva | 3D projection
+  - Malla poligonal | Polygon mesh
+  - Coordenadas homogéneas | Homogeneous coordinates
+  - Matriz modelo-vista-proyección | 3D projection
+  - Frustum de visión | Viewing frustum
+  - Curva de Bézier | Bézier curve
+  - B-spline
+  - NURBS | Non-uniform rational B-spline
+  - Superficie de subdivisión | Subdivision surface
+  - Estructura de aceleración | Bounding volume hierarchy
+  - Octree
+- Rasterización | Rasterization
+  - 1 · Triángulos | Triangles
+  - 2 · Búfer de profundidad | Depth buffer
+  - 3 · Sombreadores | Shaders
+  - 4 · Antialiasing temporal | Temporal antialiasing
+  - 5 · Comparar artefactos de movimiento | Motion artifacts
+  - Pipeline gráfico | Graphics pipeline
+  - OpenGL
+  - Vulkan
+  - Canal de gráficos | Graphics pipeline
+  - Z-buffer | Z-buffering
+  - Recorte | Clipping (computer graphics)
+  - Sombreador de vértices | Vertex shader
+  - Sombreador de fragmentos | Fragment shader
+  - Sombreador de cómputo | Compute kernel
+  - WebGPU
+  - Antialiasing | Spatial anti-aliasing
+  - Renderizado diferido | Deferred shading
+- Iluminación | Lighting and rendering
+  - 1 · Luz y sombra | Light and shadow
+  - 2 · Reflexión y materiales | Reflection and materials
+  - 3 · Trazado de rayos | Ray tracing
+  - 4 · Transporte de luz y caminos | Light transport and path tracing
+  - 5 · Medir ruido por muestra | Noise per sample
+  - Sombreado | Shading
+  - Modelo de reflexión de Phong | Phong reflection model
+  - Modelo de Blinn-Phong | Blinn–Phong reflection model
+  - Sombreado de Gouraud | Gouraud shading
+  - BRDF | Bidirectional reflectance distribution function
+  - Renderizado basado en física | Physically based rendering
+  - Mapeo de sombras | Shadow mapping
+  - Oclusión ambiental | Ambient occlusion
+  - Ecuación de renderizado | Rendering equation
+  - Trazado de caminos | Path tracing
+  - Iluminación global | Global illumination
+  - Eliminación de ruido en renderizado | Denoising in rendering
+- Animación y juegos | Animation and games
+  - 1 · Bucle de actualización | Game loop
+  - 2 · Interpolación de poses | Pose interpolation
+  - 3 · Colisiones y cuerpos rígidos | Collisions and rigid bodies
+  - 4 · Animación esquelética y simulación | Skeletal animation and physics simulation
+  - 5 · Evaluar estabilidad del paso temporal | Time-step stability
+  - Animación por computador | Computer animation
+  - Fotogramas clave | Key frame
+  - Interpolación esférica | Slerp
+  - Animación esquelética | Skeletal animation
+  - Detección de colisiones | Collision detection
+  - Dinámica de cuerpos rígidos | Rigid body dynamics
+  - Integración de Verlet | Verlet integration
+  - Sistema de partículas | Particle system
+  - Simulación de fluidos | Fluid simulation
+  - Motor de videojuegos | Game engine
+    - Godot | Godot (game engine)
+  - Entidad-componente-sistema | Entity component system
+  - Bucle de juego de paso fijo | Game programming
+- Realidad extendida | Extended reality
+  - 1 · Estereoscopía | Stereoscopy
+  - 2 · Seguimiento de pose | Pose tracking
+  - 3 · Registro espacial | Spatial registration
+  - 4 · Renderizado foveado | Foveated rendering
+  - 5 · Estimar latencia de movimiento a fotón | Motion-to-photon latency
+  - Realidad virtual | Virtual reality
+  - Realidad aumentada | Augmented reality
+  - Visor de realidad virtual | Virtual reality headset
+  - Seguimiento de seis grados de libertad | Six degrees of freedom
+  - Renderizado estereoscópico | Stereoscopy
+  - Mareo por simulación | Virtual reality sickness
+  - OpenXR

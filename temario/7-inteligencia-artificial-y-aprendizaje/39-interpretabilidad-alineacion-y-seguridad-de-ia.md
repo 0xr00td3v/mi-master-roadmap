@@ -1,0 +1,132 @@
+---
+area: 39
+base: 29, 37
+nota: Para contrastar RLHF y DPO, consulta también 41.
+prueba: Diseña una evaluación con ejemplos reservados. Compara dos variantes, separa fallos de formato y de contenido y documenta casos ambiguos.
+materiales: 174, 166, 167, 216, 217, 176, 175, 169
+---
+# Interpretabilidad, alineación y seguridad de IA | Interpretability, alignment and AI safety
+
+- Interpretabilidad | Interpretability
+  - 1 · Predicción y explicación | Prediction and explanation
+  - 2 · Importancia por permutación | Permutation importance
+  - 3 · SHAP y atribución por gradientes | SHAP and gradient attribution
+  - 4 · Fidelidad de explicaciones | Faithfulness of explanations
+  - 5 · Validar estabilidad de atribuciones | Attribution stability
+  - Inteligencia artificial explicable | Explainable artificial intelligence
+  - Interpretabilidad intrínseca y post hoc | Intrinsic and post-hoc interpretability
+  - Importancia de características | Feature importance
+  - Gráficos de dependencia parcial | Partial dependence plot
+  - LIME | Local interpretable model-agnostic explanations
+  - Valor de Shapley | Shapley value
+  - Mapas de saliencia | Saliency map
+  - Gradientes integrados | Integrated gradients
+  - Grad-CAM
+  - Explicaciones contrafactuales | Counterfactual explanation
+- Mecanismos internos | Mechanistic interpretability
+  - 1 · Activaciones por capa | Activations per layer
+  - 2 · Sondas lineales | Linear probes
+  - 3 · Ablación y parcheo de activaciones | Ablation and activation patching
+  - 4 · Circuitos y superposición | Circuits and superposition
+  - 5 · Contrastar una hipótesis causal con controles | Causal hypothesis testing with controls
+  - Interpretabilidad mecanicista | Mechanistic interpretability
+  - Sondeo de representaciones | Probing (machine learning)
+  - Parcheo de activaciones | Activation patching
+  - Mediación causal | Causal mediation analysis
+  - Ablación | Ablation (artificial intelligence)
+  - Cabezas de inducción | Induction head
+  - Circuito de un modelo | Neural circuit (interpretability)
+  - Superposición | Superposition (neural networks)
+  - Polisemanticidad | Polysemantic neuron
+  - Edición de modelos | Model editing
+    - ROME | Rank-one model editing
+  - Dirección de activación | Activation steering
+  - Transformers de juguete | Toy models of superposition
+- Representaciones internas | Internal representations
+  - 1 · Neurona y característica | Neuron and feature
+  - 2 · Direcciones del espacio residual | Directions in the residual stream
+  - 3 · Autoencoders dispersos | Sparse autoencoders
+  - 4 · Diccionarios y representaciones distribuidas | Dictionary learning and distributed representations
+  - 5 · Medir cobertura y errores de reconstrucción | Reconstruction coverage and error
+  - Hipótesis de representación lineal | Linear representation hypothesis
+  - Codificación dispersa | Sparse coding
+  - Autoencoder disperso | Sparse autoencoder
+  - Aprendizaje de diccionario | Dictionary learning
+  - Transcodificador | Transcoder (interpretability)
+  - Característica monosemántica | Monosemanticity
+  - Atribución de circuitos | Attribution graph
+  - Geometría de las representaciones | Representational geometry
+  - Análisis de similitud de representaciones | Representational similarity analysis
+- Alineación | AI alignment
+  - 1 · Preferencias humanas | Human preferences
+  - 2 · Demostraciones e instrucciones | Demonstrations and instruction following
+  - 3 · Modelos de recompensa y RLHF | Reward models and RLHF
+  - 4 · DPO y sesgos de preferencia | Direct preference optimization and preference biases
+  - 5 · Comparar desacuerdo entre evaluadores | Inter-annotator disagreement
+  - Interpretabilidad | Explainable artificial intelligence
+  - Sesgo algorítmico | Algorithmic bias
+  - Alineación de la IA | AI alignment
+  - Especificación de objetivos | Specification gaming
+  - Hackeo de recompensa | Reward hacking
+  - Ley de Goodhart | Goodhart's law
+  - Aprendizaje por refuerzo con retroalimentación humana | Reinforcement learning from human feedback
+    - Modelo de recompensa | Reward model
+    - Modelo de Bradley-Terry | Bradley–Terry model
+    - Penalización KL | KL divergence penalty
+  - Optimización directa de preferencias | Direct preference optimization
+  - IA constitucional | Constitutional AI
+  - Retroalimentación de IA | Reinforcement learning from AI feedback
+  - Supervisión escalable | Scalable oversight
+  - Generalización débil a fuerte | Weak-to-strong generalization
+  - Adulación | Sycophancy (artificial intelligence)
+  - Generalización errónea de objetivos | Goal misgeneralization
+  - Alucinación | Hallucination (artificial intelligence)
+- Evaluación | AI evaluation
+  - 1 · Referencia y rúbrica | Benchmark and rubric
+  - 2 · Casos reservados | Held-out test cases
+  - 3 · Robustez y calibración | Robustness and calibration
+  - 4 · Evaluación humana y automática | Human and automated evaluation
+  - 5 · Medir acuerdo y contaminación | Agreement and contamination
+  - Banco de pruebas | Benchmark (computing)
+    - MMLU
+    - HumanEval
+    - GSM8K
+    - SWE-bench
+  - Evaluación por modelo juez | LLM-as-a-judge
+  - Arena de chatbots | Chatbot Arena
+  - Sistema Elo | Elo rating system
+  - Pruebas de capacidades peligrosas | Dangerous capability evaluation
+  - Equipo rojo | Red team
+  - Robustez adversaria | Adversarial machine learning
+  - Saturación de bancos de pruebas | Benchmark saturation
+- Seguridad de modelos | AI safety
+  - 1 · Riesgo y uso previsto | Risk and intended use
+  - 2 · Limitaciones y supervisión | Limitations and oversight
+  - 3 · Privacidad y permisos de herramientas | Privacy and tool permissions
+  - 4 · Evaluación de riesgos y trazabilidad | Risk assessment and traceability
+  - 5 · Evaluar fallos de supervisión en simulación | Oversight failures in simulation
+  - Seguridad de la IA | AI safety
+  - Jailbreak | Jailbreak (artificial intelligence)
+  - Inyección de prompts | Prompt injection
+  - Envenenamiento de datos | Data poisoning
+  - Puertas traseras en modelos | Backdoor (machine learning)
+  - Ataque de inferencia de pertenencia | Membership inference attack
+  - Extracción de datos de entrenamiento | Training data extraction
+  - Filtros de entrada y salida | Content moderation classifiers
+  - Marcas de agua en texto generado | Watermarking of AI-generated content
+  - Control de la IA | AI control
+  - Engaño estratégico | Deceptive alignment
+- Gobernanza | AI governance
+  - 1 · Ficha del modelo | Model card
+  - 2 · Procedencia de datos | Data provenance
+  - 3 · Umbrales de despliegue | Deployment thresholds
+  - 4 · Auditoría y seguimiento | Audit and monitoring
+  - 5 · Comprobar eficacia de controles | Effectiveness of controls
+  - Gobernanza de la IA | Regulation of artificial intelligence
+  - Ley de IA de la Unión Europea | Artificial Intelligence Act
+  - Marco de gestión de riesgos del NIST | NIST AI Risk Management Framework
+  - ISO/IEC 42001
+  - Política de escalado responsable | Responsible scaling policy
+  - Fichas de modelos | Model card
+  - Hojas de datos | Datasheets for datasets
+  - Auditoría algorítmica | Algorithmic audit

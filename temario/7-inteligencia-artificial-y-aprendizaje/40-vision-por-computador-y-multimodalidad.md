@@ -1,0 +1,100 @@
+---
+area: 40
+base: 32, 35
+prueba: Compara un clasificador de imágenes con una referencia simple y mide cómo cambia al variar luz, recorte y fondo.
+materiales: 153, 154, 163
+---
+# Visión por computador y multimodalidad | Computer vision and multimodality
+
+- Visión clásica | Classical computer vision
+  - 1 · Intensidad e histograma | Intensity and histogram
+  - 2 · Filtros y bordes | Filters and edge detection
+  - 3 · Puntos clave y descriptores | Keypoints and descriptors
+  - 4 · Correspondencias robustas | Robust matching and RANSAC
+  - 5 · Medir invariancia a iluminación | Illumination invariance
+  - Convolución | Convolution
+  - Detección de bordes | Edge detection
+    - Operador de Sobel | Sobel operator
+    - Detector de Canny | Canny edge detector
+  - Segmentación de imágenes | Image segmentation
+  - Detección de objetos | Object detection
+  - Visión por computador | Computer vision
+  - Procesamiento digital de imágenes | Digital image processing
+  - Ecualización del histograma | Histogram equalization
+  - Umbralización | Thresholding (image processing)
+    - Método de Otsu | Otsu's method
+  - Filtro gaussiano | Gaussian blur
+  - Transformada de Hough | Hough transform
+  - Morfología matemática | Mathematical morphology
+  - Detector de esquinas de Harris | Harris corner detector
+  - SIFT | Scale-invariant feature transform
+  - ORB | Oriented FAST and rotated BRIEF
+  - RANSAC | Random sample consensus
+  - Pirámide de imágenes | Pyramid (image processing)
+  - OpenCV
+- Geometría visual | Geometric computer vision
+  - 1 · Proyección | Projection
+  - 2 · Calibración de cámara | Camera calibration
+  - 3 · Estéreo y profundidad | Stereo vision and depth
+  - 4 · Estructura a partir del movimiento | Structure from motion
+  - 5 · Medir error de reproyección | Reprojection error
+  - Modelo de cámara estenopeica | Pinhole camera model
+  - Parámetros intrínsecos y extrínsecos | Camera resectioning
+  - Distorsión de lente | Distortion (optics)
+  - Homografía | Homography (computer vision)
+  - Geometría epipolar | Epipolar geometry
+    - Matriz fundamental | Fundamental matrix (computer vision)
+    - Matriz esencial | Essential matrix
+  - Visión estéreo | Computer stereo vision
+  - Triangulación | Triangulation (computer vision)
+  - Ajuste de haces | Bundle adjustment
+  - Odometría visual | Visual odometry
+  - Campos de radiancia neuronales | Neural radiance field
+  - Gaussian splatting
+- Reconocimiento | Visual recognition
+  - 1 · Clases de imagen | Image classification
+  - 2 · CNN y transferencia | CNN and transfer learning
+  - 3 · Detección y segmentación | Object detection and image segmentation
+  - 4 · Transformers visuales | Vision transformer
+  - 5 · Evaluar generalización entre dominios | Domain generalization
+  - ImageNet
+  - Clasificación de imágenes | Image classification
+  - Detección de objetos | Object detection
+    - R-CNN | Region Based Convolutional Neural Networks
+    - YOLO | You Only Look Once
+    - Supresión de no máximos | Non-maximum suppression
+    - Intersección sobre unión | Jaccard index
+  - Segmentación de imágenes | Image segmentation
+    - Segmentación semántica | Semantic segmentation
+    - Segmentación de instancias | Instance segmentation
+    - Segment Anything | Segment Anything Model
+  - Reconocimiento facial | Facial recognition system
+  - Estimación de pose humana | Pose estimation
+- Vídeo | Video analysis
+  - 1 · Cuadros y movimiento | Frames and motion
+  - 2 · Flujo óptico | Optical flow
+    - Método de Lucas-Kanade | Lucas–Kanade method
+  - 3 · Seguimiento de objetos | Object tracking
+  - 4 · Modelos espaciotemporales | Spatiotemporal models
+  - 5 · Medir consistencia de trayectorias | Trajectory consistency
+  - Sustracción de fondo | Foreground detection
+  - Seguimiento de vídeo | Video tracking
+    - Filtro de Kalman en seguimiento | Kalman filter tracking
+    - SORT | Simple online and realtime tracking
+  - Reconocimiento de acciones | Activity recognition
+  - Convoluciones 3D | 3D convolutional neural network
+  - Compresión de vídeo | Video compression
+- Multimodalidad | Multimodal learning
+  - 1 · Pares imagen-texto | Image-text pairs
+  - 2 · Representación conjunta | Joint embedding
+  - 3 · Aprendizaje contrastivo | Contrastive language-image pretraining
+  - 4 · Fusión y atención cruzada | Fusion and cross-attention
+  - 5 · Evaluar dependencia de cada modalidad | Modality dependence
+  - Aprendizaje multimodal | Multimodal learning
+  - CLIP | Contrastive Language-Image Pre-training
+  - Descripción de imágenes | Image captioning
+  - Respuesta visual a preguntas | Visual question answering
+  - Modelo de lenguaje visual | Vision-language model
+  - Generación de imágenes a partir de texto | Text-to-image model
+  - Reconocimiento óptico de caracteres | Optical character recognition
+  - Modelos de audio y texto | Speech-to-text model

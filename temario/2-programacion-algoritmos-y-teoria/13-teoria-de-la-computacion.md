@@ -1,0 +1,120 @@
+---
+area: 13
+base: 03, 04, 12
+prueba: Diseña un autómata para un lenguaje regular y prueba que otro requiere memoria sin cota. Explica qué cambia al añadir una pila.
+materiales: 80, 51, 68, 197
+---
+# Teoría de la computación | Theory of computation
+
+- Lenguajes formales | Formal languages
+  - 1 · Alfabetos y palabras | Alphabets and words
+  - 2 · Expresiones regulares | Regular expressions
+  - 3 · Gramáticas libres de contexto | Context-free grammars
+  - 4 · Jerarquía de Chomsky | Chomsky hierarchy
+  - 5 · Estudiar cierre bajo operaciones | Closure properties
+  - Alfabeto | Alphabet (formal languages)
+  - Gramática formal | Formal grammar
+  - Lenguaje formal | Formal language
+  - Forma de Backus-Naur | Backus–Naur form
+  - Gramática ambigua | Ambiguous grammar
+  - Forma normal de Chomsky | Chomsky normal form
+  - Lenguaje sensible al contexto | Context-sensitive language
+  - Lenguaje recursivamente enumerable | Recursively enumerable language
+- Autómatas | Automata theory
+  - 1 · Estados y transiciones | States and transitions
+  - 2 · DFA y NFA | DFA and NFA
+  - 3 · Minimización y equivalencia | Minimization and equivalence of automata
+  - 4 · Autómatas de pila | Pushdown automata
+  - 5 · Comparar tamaño de representaciones | Succinctness of representations
+  - Autómata finito determinista | Deterministic finite automaton
+  - Autómata finito no determinista | Nondeterministic finite automaton
+  - Lenguaje regular | Regular language
+  - Lema del bombeo | Pumping lemma for regular languages
+  - Autómata de pila | Pushdown automaton
+  - Gramática libre de contexto | Context-free grammar
+  - Teoría de autómatas | Automata theory
+  - Construcción de subconjuntos | Powerset construction
+  - Algoritmo de minimización de Hopcroft | DFA minimization
+  - Teorema de Myhill-Nerode | Myhill–Nerode theorem
+  - Autómata linealmente acotado | Linear bounded automaton
+  - Transductor de estados finitos | Finite-state transducer
+  - Autómata celular | Cellular automaton
+    - Juego de la vida | Conway's Game of Life
+- Computabilidad | Computability theory
+  - 1 · Máquina de Turing | Turing machine
+  - 2 · Decisión y reconocimiento | Decidability and recognizability
+  - 3 · Problema de parada | Halting problem
+  - 4 · Reducciones y teorema de Rice | Reductions and Rice theorem
+  - 5 · Clasificar problemas de programas | Classifying problems about programs
+  - Tesis de Church-Turing | Church–Turing thesis
+  - Máquina de Turing universal | Universal Turing machine
+  - Problema de la parada | Halting problem
+  - Indecidibilidad | Undecidable problem
+  - Reducción | Reduction (complexity)
+  - Teorema de Rice | Rice's theorem
+  - Teoría de la computabilidad | Computability theory
+  - Problema de decisión | Decision problem
+  - Argumento diagonal | Diagonal argument
+  - Problema de correspondencia de Post | Post correspondence problem
+  - Décimo problema de Hilbert | Hilbert's tenth problem
+  - Castor afanoso | Busy beaver
+  - Grados de Turing | Turing degree
+  - Oráculo | Oracle machine
+- Complejidad | Computational complexity
+  - 1 · Tiempo y espacio | Time and space complexity
+  - 2 · P y NP | P and NP
+  - 3 · NP-completitud | NP-completeness
+  - 4 · PSPACE y jerarquías | PSPACE and complexity hierarchies
+  - 5 · Examinar límites de un argumento de separación | Barriers to complexity separation
+  - Clase P | P (complexity)
+  - Clase NP | NP (complexity)
+  - NP-completo | NP-completeness
+  - Teorema de Cook-Levin | Cook–Levin theorem
+  - P versus NP | P versus NP problem
+  - PSPACE
+  - Complejidad probabilística | BPP (complexity)
+  - Jerarquía polinómica | Polynomial hierarchy
+  - Clase de complejidad | Complexity class
+  - Reducción polinómica | Polynomial-time reduction
+  - Problema SAT | Boolean satisfiability problem
+  - Lista de problemas NP-completos | List of NP-complete problems
+    - Problema del viajante | Travelling salesman problem
+    - Problema de la mochila | Knapsack problem
+    - Coloreado de grafos | Graph coloring
+  - coNP | Co-NP
+  - NP-difícil | NP-hardness
+  - Teorema de Savitch | Savitch's theorem
+  - Teorema de jerarquía temporal | Time hierarchy theorem
+  - Clases probabilísticas | BPP (complexity)
+  - Complejidad de circuitos | Circuit complexity
+  - Complejidad parametrizada | Parameterized complexity
+  - Hipótesis del tiempo exponencial | Exponential time hypothesis
+  - Pruebas interactivas | Interactive proof system
+  - Teorema PCP | PCP theorem
+- Modelos de cálculo | Models of computation
+  - 1 · Máquinas de registros | Register machines
+  - 2 · Cálculo lambda | Lambda calculus
+  - 3 · Equivalencia de modelos | Equivalence of models of computation
+  - 4 · Circuitos y uniformidad | Circuits and uniformity
+  - 5 · Estudiar coste de simulación | Simulation overhead between models
+  - Funciones recursivas | General recursive function
+  - Modelo de cálculo | Model of computation
+  - Máquina de registros | Register machine
+  - Máquina RAM | Random-access machine
+  - Funciones recursivas primitivas | Primitive recursive function
+  - Función de Ackermann | Ackermann function
+  - Combinador | Combinatory logic
+  - Sistema de reescritura | Rewriting
+  - Circuito booleano | Boolean circuit
+  - Turing completitud | Turing completeness
+- Información algorítmica | Algorithmic information theory
+  - 1 · Descripción de una cadena | Description of a string
+  - 2 · Programas descriptivos | Descriptive programs
+  - 3 · Complejidad de Kolmogórov | Kolmogorov complexity
+  - 4 · Incomputabilidad e incompresibilidad | Incomputability and incompressibility
+  - 5 · Contrastar compresores como aproximaciones | Compressors as complexity approximations
+  - Teoría algorítmica de la información | Algorithmic information theory
+  - Constante de Chaitin | Chaitin's constant
+  - Longitud mínima de descripción | Minimum description length
+  - Inducción de Solomonoff | Solomonoff's theory of inductive inference
+  - Aleatoriedad algorítmica | Algorithmically random sequence

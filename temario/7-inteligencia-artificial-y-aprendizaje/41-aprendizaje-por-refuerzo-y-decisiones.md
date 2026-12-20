@@ -1,0 +1,91 @@
+---
+area: 41
+base: 07, 33
+nota: Para refuerzo profundo, incorpora 35 antes de la cuarta fila.
+prueba: Entrena un agente tabular en una cuadrícula y compáralo con una política aleatoria durante varias semillas. Separa recompensa y tasa de éxito.
+materiales: 172, 173, 158
+---
+# Aprendizaje por refuerzo y decisiones | Reinforcement learning and decision making
+
+- Decisiones | Sequential decision making
+  - 1 · Acciones y recompensa | Actions and reward
+  - 2 · Retorno descontado | Discounted return
+  - 3 · Procesos de decisión de Markov | Markov decision process
+  - 4 · Observabilidad parcial | Partially observable Markov decision process
+  - 5 · Medir el valor de información adicional | Value of information
+  - Teoría de la decisión | Decision theory
+  - Utilidad esperada | Expected utility hypothesis
+  - Proceso de decisión de Markov | Markov decision process
+  - POMDP | Partially observable Markov decision process
+  - Estado de creencia | Belief state
+  - Factor de descuento | Discount factor
+  - Diseño de recompensas | Reward shaping
+- Planificación dinámica | Dynamic programming
+  - 1 · Valor de un estado | State value
+  - 2 · Ecuaciones de Bellman | Bellman equation
+  - 3 · Iteración de valor y política | Value iteration and policy iteration
+  - 4 · Aproximación de valor | Value function approximation
+  - 5 · Comparar velocidad de convergencia | Convergence speed
+  - Programación dinámica | Dynamic programming
+  - Ecuación de Bellman | Bellman equation
+  - Iteración de valor | Value iteration
+  - Iteración de política | Policy iteration
+  - Función de valor | Value function
+  - Función Q | Q-function
+- Aprendizaje | Reinforcement learning
+  - 1 · Exploración y explotación | Exploration and exploitation
+  - 2 · Bandidos | Multi-armed bandit
+  - 3 · Monte Carlo y diferencias temporales | Monte Carlo and temporal-difference learning
+  - 4 · SARSA y Q-learning | SARSA and Q-learning
+  - 5 · Medir sensibilidad a la exploración | Sensitivity to exploration
+  - Aprendizaje por refuerzo | Reinforcement learning
+    - Proceso de decisión de Márkov | Markov decision process
+    - Q-learning
+  - Dilema exploración-explotación | Exploration–exploitation dilemma
+  - Bandido multibrazo | Multi-armed bandit
+    - Épsilon-voraz | Epsilon-greedy strategy
+    - Cota superior de confianza | Upper confidence bound
+    - Muestreo de Thompson | Thompson sampling
+  - Aprendizaje por diferencias temporales | Temporal difference learning
+    - TD(λ) | TD-lambda
+  - Q-learning
+  - SARSA | State–action–reward–state–action
+  - Aprendizaje fuera de política | Off-policy learning
+  - Aprendizaje basado en modelos | Model-based reinforcement learning
+    - Dyna | Dyna-Q
+  - Aprendizaje por imitación | Imitation learning
+  - Aprendizaje por refuerzo inverso | Inverse reinforcement learning
+  - Aprendizaje por refuerzo fuera de línea | Offline reinforcement learning
+- Refuerzo profundo | Deep reinforcement learning
+  - 1 · Política parametrizada | Parameterized policy
+  - 2 · DQN | Deep Q-network
+  - 3 · Gradiente de política | Policy gradient
+  - 4 · Actor-crítico y PPO | Actor-critic and proximal policy optimization
+  - 5 · Evaluar estabilidad entre semillas | Stability across random seeds
+  - Aprendizaje por refuerzo profundo | Deep reinforcement learning
+  - Red Q profunda | Deep Q-network
+    - Repetición de experiencias | Experience replay
+    - Red objetivo | Target network
+  - REINFORCE | REINFORCE algorithm
+  - Teorema del gradiente de política | Policy gradient theorem
+  - Actor-crítico | Actor-critic algorithm
+    - A2C | Advantage actor critic
+    - Estimación de ventaja generalizada | Generalized advantage estimation
+  - Optimización de política proximal | Proximal policy optimization
+  - TRPO | Trust region policy optimization
+  - SAC | Soft actor-critic
+  - MuZero
+  - Gymnasium | Gymnasium (OpenAI Gym)
+- Sistemas multiagente | Multi-agent systems
+  - 1 · Cooperación y competencia | Cooperation and competition
+  - 2 · Juegos matriciales | Matrix games
+  - 3 · Equilibrio de Nash | Nash equilibrium
+  - 4 · Aprendizaje descentralizado | Decentralized learning
+  - 5 · Estudiar coordinación emergente | Emergent coordination
+  - Sistema multiagente | Multi-agent system
+  - Teoría de juegos | Game theory
+  - Dilema del prisionero | Prisoner's dilemma
+  - Juego de suma cero | Zero-sum game
+  - Aprendizaje por refuerzo multiagente | Multi-agent reinforcement learning
+  - Autojuego | Self-play
+  - Subastas | Auction theory

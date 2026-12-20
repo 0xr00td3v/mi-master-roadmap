@@ -1,0 +1,135 @@
+---
+area: 04
+base: 02, 03
+prueba: Cuenta caminos en una cuadrícula por enumeración y por recurrencia. Prueba cuándo dan el mismo resultado.
+materiales: 67, 68, 57, 201
+---
+# Matemática discreta y álgebra abstracta | Discrete mathematics and abstract algebra
+
+- Conjuntos | Sets
+  - 1 · Pertenencia y subconjuntos | Membership and subsets
+  - 2 · Unión y producto cartesiano | Union and Cartesian product
+  - 3 · Relaciones de equivalencia | Equivalence relations
+  - 4 · Órdenes parciales y retículos | Partial orders and lattices
+  - 5 · Modelar dependencias con órdenes | Dependency modeling with partial orders
+  - Teoría de conjuntos | Set theory
+    - Conjunto | Set (mathematics)
+    - Operaciones con conjuntos | Set operations
+    - Conjunto potencia | Power set
+    - Producto cartesiano | Cartesian product
+    - Cardinalidad | Cardinality
+    - Conjunto numerable | Countable set
+    - Argumento de la diagonal de Cantor | Cantor's diagonal argument
+  - Conjunto potencia | Power set
+  - Diagrama de Venn | Venn diagram
+  - Relación de orden | Order theory
+  - Clausura transitiva | Transitive closure
+  - Paradoja de Russell | Russell's paradox
+  - Axiomas de Zermelo-Fraenkel | Zermelo–Fraenkel set theory
+- Aplicaciones | Functions between sets
+  - 1 · Inyección y sobreyección | Injective and surjective functions
+  - 2 · Biyectividad | Bijection
+  - 3 · Principio del palomar | Pigeonhole principle
+  - 4 · Cardinalidad y diagonalización | Cardinality and diagonal argument
+  - 5 · Comparar tamaños de lenguajes | Cardinality of formal languages
+  - Relaciones | Binary relation
+    - Relación de equivalencia | Equivalence relation
+    - Relación de orden | Partially ordered set
+    - Clausura transitiva | Transitive closure
+  - Función inyectiva | Injective function
+  - Función sobreyectiva | Surjective function
+  - Biyección | Bijection
+  - Conjunto numerable | Countable set
+  - Argumento diagonal de Cantor | Cantor's diagonal argument
+- Combinatoria | Combinatorics
+  - 1 · Suma y producto | Rule of sum and rule of product
+  - 2 · Permutaciones y combinaciones | Permutations and combinations
+  - 3 · Inclusión y exclusión | Inclusion-exclusion principle
+  - 4 · Funciones generadoras | Generating functions
+  - 5 · Derivar una identidad de conteo | Combinatorial identities
+  - Principio de multiplicación | Rule of product
+  - Permutaciones | Permutation
+  - Combinaciones | Combination
+  - Coeficiente binomial | Binomial coefficient
+  - Principio del palomar | Pigeonhole principle
+  - Principio de inclusión-exclusión | Inclusion–exclusion principle
+  - Relaciones de recurrencia | Recurrence relation
+  - Triángulo de Pascal | Pascal's triangle
+  - Números de Catalan | Catalan number
+  - Números de Stirling | Stirling number
+  - Función generadora | Generating function
+  - Teoría de Ramsey | Ramsey theory
+- Recurrencias | Recurrence relations
+  - 1 · Patrones recursivos | Recursive patterns
+  - 2 · Expansión y sustitución | Expansion and substitution method
+  - 3 · Ecuaciones características | Characteristic equation
+  - 4 · Recurrencias de división | Divide-and-conquer recurrences
+  - 5 · Validar una cota ajustada | Tight asymptotic bounds
+  - Relación de recurrencia | Recurrence relation
+  - Sucesión de Fibonacci | Fibonacci sequence
+  - Torres de Hanói | Tower of Hanoi
+  - Recurrencia lineal | Linear recurrence with constant coefficients
+- Grafos | Graph theory
+  - 1 · Vértices y aristas | Vertices and edges
+  - 2 · Caminos y ciclos | Paths and cycles
+  - 3 · Árboles y conectividad | Trees and connectivity
+  - 4 · Planaridad y coloración | Planarity and graph coloring
+  - 5 · Comparar familias de grafos | Graph families
+  - Teoría de grafos | Graph theory
+    - Grafo | Graph (discrete mathematics)
+    - Grafo dirigido | Directed graph
+    - Camino | Path (graph theory)
+    - Ciclo | Cycle (graph theory)
+    - Árbol | Tree (graph theory)
+    - Grafo bipartito | Bipartite graph
+    - Grafo planar | Planar graph
+    - Coloración de grafos | Graph coloring
+    - Camino euleriano | Eulerian path
+    - Camino hamiltoniano | Hamiltonian path
+    - Emparejamiento | Matching (graph theory)
+  - Grafo | Graph (discrete mathematics)
+  - Grado de un vértice | Degree (graph theory)
+  - Árbol | Tree (graph theory)
+  - Grafo bipartito | Bipartite graph
+  - Grafo plano | Planar graph
+  - Teorema de los cuatro colores | Four color theorem
+  - Isomorfismo de grafos | Graph isomorphism
+  - Fórmula de Euler | Euler characteristic
+- Aritmética discreta | Discrete arithmetic
+  - 1 · Divisibilidad | Divisibility
+  - 2 · Cociente y resto | Quotient and remainder
+  - 3 · Congruencias | Congruences
+  - 4 · Periodicidad modular | Modular periodicity
+  - 5 · Analizar ciclos de un contador | Counter cycles and modular arithmetic
+  - Números primos | Prime number
+  - Máximo común divisor | Greatest common divisor
+  - Aritmética modular | Modular arithmetic
+  - Teoría de números | Number theory
+    - Algoritmo de Euclides | Euclidean algorithm
+    - Pequeño teorema de Fermat | Fermat's little theorem
+    - Teorema chino del resto | Chinese remainder theorem
+    - Función phi de Euler | Euler's totient function
+  - Algoritmo de Euclides extendido | Extended Euclidean algorithm
+  - Pequeño teorema de Fermat | Fermat's little theorem
+  - Función φ de Euler | Euler's totient function
+  - Inverso modular | Modular multiplicative inverse
+  - Teorema fundamental de la aritmética | Fundamental theorem of arithmetic
+- Álgebra abstracta | Abstract algebra
+  - 1 · Operaciones y cierre | Binary operations and closure
+  - 2 · Monoides y grupos | Monoids and groups
+  - 3 · Anillos y cuerpos | Rings and fields
+  - 4 · Homomorfismos y acciones | Homomorphisms and group actions
+  - 5 · Identificar simetrías de un problema | Symmetry in problem solving
+  - Grupo | Group (mathematics)
+  - Anillo | Ring (mathematics)
+  - Cuerpo | Field (mathematics)
+  - Cuerpo finito | Finite field
+  - Retículo | Lattice (order)
+  - Grupo cíclico | Cyclic group
+  - Grupo de permutaciones | Permutation group
+  - Teorema de Lagrange | Lagrange's theorem (group theory)
+  - Grupo abeliano | Abelian group
+  - Cuerpo de Galois | Finite field
+  - Anillo de polinomios | Polynomial ring
+  - Álgebra de Boole como estructura | Boolean algebra (structure)
+  - Teoría de categorías | Category theory

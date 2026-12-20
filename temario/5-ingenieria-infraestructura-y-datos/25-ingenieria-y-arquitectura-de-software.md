@@ -1,0 +1,143 @@
+---
+area: 25
+base: 10
+prueba: Separa el lector de métricas de Syswatch de la interfaz. Añade una salida JSON sin tocar el cálculo y registra la decisión de diseño.
+materiales: 4, 47, 133, 125, 17
+---
+# Ingeniería y arquitectura de software | Software engineering and architecture
+
+- Requisitos | Requirements engineering
+  - 1 · Actor y necesidad | Actor and need
+  - 2 · Historias y aceptación | User stories and acceptance criteria
+  - 3 · Restricciones no funcionales | Non-functional requirements
+  - 4 · Trazabilidad y conflictos | Traceability and requirement conflicts
+  - 5 · Medir efecto de cambios | Change impact analysis
+  - Requisito funcional | Functional requirement
+  - Requisito no funcional | Non-functional requirement
+  - Caso de uso | Use case
+  - Ingeniería de requisitos | Requirements engineering
+  - Historia de usuario | User story
+  - Criterios de aceptación | Acceptance testing
+  - Matriz de trazabilidad | Traceability matrix
+  - Partes interesadas | Project stakeholder
+- Diseño modular | Modular design
+  - 1 · Responsabilidad | Single responsibility
+  - 2 · Interfaces y contratos | Interfaces and contracts
+  - 3 · Cohesión y acoplamiento | Cohesion and coupling
+  - 4 · Inversión de dependencias | Dependency inversion
+  - 5 · Comparar coste de evolución | Cost of software evolution
+  - Abstracción | Abstraction (computer science)
+  - Modularidad | Modular programming
+  - Acoplamiento y cohesión | Coupling (computer programming)
+  - Patrones de diseño | Software design pattern
+  - UML | Unified Modeling Language
+  - Principios SOLID | SOLID
+  - Ocultamiento de información | Information hiding
+  - Separación de intereses | Separation of concerns
+  - Inyección de dependencias | Dependency injection
+  - Patrón de diseño | Software design pattern
+    - Patrones creacionales | Creational pattern
+    - Patrones estructurales | Structural pattern
+    - Patrones de comportamiento | Behavioral pattern
+  - Antipatrón | Anti-pattern
+  - Diseño guiado por el dominio | Domain-driven design
+- Arquitectura | Software architecture
+  - 1 · Componentes y conectores | Components and connectors
+  - 2 · Capas y módulos | Layers and modules
+  - 3 · Puertos y adaptadores | Ports and adapters
+  - 4 · Eventos y servicios distribuidos | Event-driven and distributed services
+  - 5 · Evaluar escenarios de calidad | Quality attribute scenarios
+  - Arquitectura de software | Software architecture
+  - Arquitectura en capas | Multitier architecture
+  - Arquitectura hexagonal | Hexagonal architecture (software)
+  - Arquitectura limpia | Clean architecture
+  - Microservicios | Microservices
+  - Monolito modular | Monolithic application
+  - Arquitectura orientada a eventos | Event-driven architecture
+  - Abastecimiento de eventos | Event sourcing
+  - CQRS | Command query responsibility segregation
+  - Registro de decisiones de arquitectura | Architectural decision
+  - Modelo C4 | C4 model
+- Construcción | Software construction
+  - 1 · Convenciones | Coding conventions
+  - 2 · Revisión de código | Code review
+  - 3 · Dependencias y versiones | Dependencies and semantic versioning
+  - 4 · Compilaciones reproducibles | Reproducible builds
+  - 5 · Medir reproducibilidad entre equipos | Build reproducibility across teams
+  - Código limpio | Code review
+  - Refactorización | Code refactoring
+  - Deuda técnica | Technical debt
+  - Construcción de software | Software construction
+  - Control de versiones | Version control
+  - Versionado semántico | Software versioning
+  - Gestor de dependencias | Package manager
+  - Sistema de compilación | Build automation
+    - Make | Make (software)
+    - CMake
+    - Bazel | Bazel (software)
+  - Compilación reproducible | Reproducible builds
+  - Programación en pareja | Pair programming
+- Pruebas | Software testing
+  - 1 · Casos normales y límites | Normal and boundary cases
+  - 2 · Unitarias e integración | Unit and integration testing
+  - 3 · Propiedades y contratos | Property-based testing and contracts
+  - 4 · Mutación y pruebas de modelos | Mutation testing and model-based testing
+  - 5 · Medir defectos detectados por técnica | Defect detection effectiveness
+  - Prueba unitaria | Unit testing
+  - Prueba de integración | Integration testing
+  - Desarrollo guiado por pruebas | Test-driven development
+  - Cobertura de código | Code coverage
+  - Pruebas de software | Software testing
+  - Pirámide de pruebas | Test automation
+  - Prueba de extremo a extremo | System testing
+  - Pruebas basadas en propiedades | Property testing
+  - Pruebas de mutación | Mutation testing
+  - Objeto simulado | Mock object
+  - Pruebas de regresión | Regression testing
+  - Pruebas de rendimiento | Software performance testing
+  - Fuzzing
+- Procesos | Software process
+  - 1 · Tareas y versiones | Tasks and releases
+  - 2 · Iteraciones y entregas | Iterations and delivery
+  - 3 · Gestión de riesgos | Risk management
+  - 4 · Estimación bajo incertidumbre | Software estimation under uncertainty
+  - 5 · Evaluar métricas de proceso | Software process metrics
+  - Modelo en cascada | Waterfall model
+  - Desarrollo ágil | Agile software development
+  - Integración continua | Continuous integration
+  - DevOps
+  - Proceso de desarrollo de software | Software development process
+  - Scrum | Scrum (software development)
+  - Kanban | Kanban (development)
+  - Programación extrema | Extreme programming
+  - Estimación de esfuerzo | Software development effort estimation
+  - Ley de Brooks | Brooks's law
+  - Ley de Conway | Conway's law
+- Mantenimiento | Software maintenance
+  - 1 · Lectura de código | Code reading
+  - 2 · Refactorización | Refactoring
+  - 3 · Migraciones compatibles | Backward-compatible migrations
+  - 4 · Deuda técnica y sistemas heredados | Technical debt and legacy systems
+  - 5 · Estudiar evolución con Git | Software evolution mining with Git
+  - Control de configuración | Software configuration management
+  - Observabilidad | Observability (software)
+  - Fiabilidad | Software reliability testing
+  - Mantenimiento de software | Software maintenance
+  - Deuda técnica | Technical debt
+  - Sistema heredado | Legacy system
+  - Patrón estrangulador | Strangler fig pattern
+  - Leyes de Lehman | Lehman's laws of software evolution
+  - Olor de código | Code smell
+  - Complejidad ciclomática | Cyclomatic complexity
+- Sistemas de información | Information systems
+  - 1 · Procesos de negocio | Business processes
+  - 2 · Modelado de dominio | Domain modeling
+  - 3 · Integración de sistemas | Systems integration
+  - 4 · Arquitectura empresarial | Enterprise architecture
+  - 5 · Evaluar interoperabilidad organizativa | Organizational interoperability
+  - Sistema de información | Information system
+  - Planificación de recursos empresariales | Enterprise resource planning
+  - Modelado de procesos de negocio | Business process modeling
+  - BPMN | Business Process Model and Notation
+  - TOGAF | The Open Group Architecture Framework
+  - Integración de aplicaciones empresariales | Enterprise application integration

@@ -1,0 +1,128 @@
+---
+area: 16
+base: 02
+prueba: Simula un circuito RC, predice su constante de tiempo y comprueba cuándo alcanza aproximadamente el 63 % de la tensión final.
+materiales: 86, 100, 101
+---
+# Física, electricidad y electrónica | Physics, electricity and electronics
+
+- Mecánica y unidades | Mechanics and units
+  - 1 · Sistema internacional | International System of Units
+  - 2 · Fuerza y movimiento | Force and motion
+  - 3 · Trabajo, potencia y energía | Work, power and energy
+  - 4 · Oscilaciones y amortiguamiento | Oscillations and damping
+  - 5 · Ajustar un modelo a mediciones | Fitting a model to measurements
+  - Sistema Internacional de Unidades | International System of Units
+  - Energía | Energy
+  - Potencia | Power (physics)
+  - Análisis dimensional | Dimensional analysis
+  - Leyes de Newton | Newton's laws of motion
+  - Energía cinética | Kinetic energy
+  - Energía potencial | Potential energy
+  - Conservación de la energía | Conservation of energy
+  - Movimiento armónico simple | Simple harmonic motion
+  - Resonancia | Resonance
+- Electricidad | Electricity
+  - 1 · Carga, corriente y tensión | Charge, current and voltage
+  - 2 · Ley de Ohm | Ohm law
+  - 3 · Kirchhoff y equivalentes | Kirchhoff laws and equivalent circuits
+  - 4 · Transitorios RC y RLC | RC and RLC transients
+  - 5 · Evaluar tolerancias de componentes | Component tolerances
+  - Carga eléctrica | Electric charge
+  - Campo eléctrico | Electric field
+  - Tensión eléctrica | Voltage
+  - Corriente eléctrica | Electric current
+  - Resistencia eléctrica | Electrical resistance and conductance
+  - Leyes de Kirchhoff | Kirchhoff's circuit laws
+  - Capacitor
+  - Inductor
+  - Circuito RC | RC circuit
+  - Corriente alterna | Alternating current
+  - Potencia eléctrica | Electric power
+  - Divisor de tensión | Voltage divider
+  - Teorema de Thévenin | Thévenin's theorem
+  - Impedancia | Electrical impedance
+  - Circuito RLC | RLC circuit
+  - Fuente de alimentación | Power supply
+- Electromagnetismo | Electromagnetism
+  - 1 · Campos y fuerzas | Fields and forces
+  - 2 · Inducción y capacitancia | Inductance and capacitance
+  - 3 · Ondas y propagación | Waves and propagation
+  - 4 · Líneas de transmisión | Transmission lines
+  - 5 · Simular reflexiones de señal | Signal reflections
+  - Campo magnético | Magnetic field
+  - Ecuaciones de Maxwell | Maxwell's equations
+  - Onda electromagnética | Electromagnetic radiation
+  - Línea de transmisión | Transmission line
+  - Ley de Faraday | Faraday's law of induction
+  - Ley de Coulomb | Coulomb's law
+  - Espectro electromagnético | Electromagnetic spectrum
+  - Antena | Antenna (radio)
+  - Integridad de señal | Signal integrity
+  - Interferencia electromagnética | Electromagnetic interference
+- Física moderna | Modern physics
+  - 1 · Fotones y energía | Photons and energy
+  - 2 · Estados cuantizados | Quantized states
+  - 3 · Bandas de energía | Energy bands
+  - 4 · Efecto túnel | Quantum tunnelling
+  - 5 · Contrastar límites físicos de escalado | Physical limits of transistor scaling
+  - Mecánica cuántica | Quantum mechanics
+  - Límite de Landauer | Landauer's principle
+  - Efecto fotoeléctrico | Photoelectric effect
+  - Dualidad onda-partícula | Wave–particle duality
+  - Ecuación de Schrödinger | Schrödinger equation
+  - Principio de exclusión de Pauli | Pauli exclusion principle
+- Semiconductores | Semiconductors
+  - 1 · Conductores y aislantes | Conductors and insulators
+  - 2 · Diodo y unión PN | Diode and p-n junction
+  - 3 · BJT y MOSFET | BJT and MOSFET
+  - 4 · Inversor CMOS | CMOS inverter
+  - 5 · Comparar fugas y conmutación | Leakage and switching
+  - Banda de energía | Electronic band structure
+  - Dopaje | Doping (semiconductor)
+  - Unión PN | P–n junction
+  - Diodo | Diode
+  - Transistor bipolar | Bipolar junction transistor
+  - Transistor de efecto de campo | Field-effect transistor
+    - MOSFET
+    - Tensión umbral | Threshold voltage
+  - Tecnología CMOS | CMOS
+  - Escalado de transistores | Semiconductor device fabrication
+  - Semiconductor
+  - Silicio | Silicon
+  - Semiconductor intrínseco | Intrinsic semiconductor
+  - Fotolitografía | Photolithography
+  - Fabricación de semiconductores | Semiconductor device fabrication
+  - Nodo de proceso | Semiconductor process
+  - FinFET | Fin field-effect transistor
+  - LED | Light-emitting diode
+- Electrónica analógica | Analog electronics
+  - 1 · Señal y ruido | Signal and noise
+  - 2 · Amplificador operacional | Operational amplifier
+  - 3 · Filtros activos | Active filters
+  - 4 · Realimentación y estabilidad | Feedback and stability
+  - 5 · Medir distorsión y ancho de banda | Distortion and bandwidth
+  - Filtro electrónico | Electronic filter
+  - Realimentación negativa | Negative feedback
+  - Amplificador inversor | Operational amplifier applications
+  - Comparador | Comparator
+  - Filtro activo | Active filter
+  - Ruido electrónico | Noise (electronics)
+  - Oscilador | Electronic oscillator
+  - Regulador de tensión | Voltage regulator
+- Instrumentación | Instrumentation
+  - 1 · Esquema y hoja de datos | Schematic and datasheet
+  - 2 · Multímetro y osciloscopio virtual | Multimeter and virtual oscilloscope
+  - 3 · Calibración y resolución | Calibration and resolution
+  - 4 · Incertidumbre metrológica | Measurement uncertainty
+  - 5 · Comparar cadenas de medida | Measurement chains
+  - Multímetro | Multimeter
+  - Osciloscopio | Oscilloscope
+  - Hoja de datos | Datasheet
+  - Esquema electrónico | Circuit diagram
+  - Placa de pruebas | Breadboard
+  - Placa de circuito impreso | Printed circuit board
+  - KiCad
+  - SPICE
+  - Incertidumbre de medida | Measurement uncertainty
+  - Calibración | Calibration

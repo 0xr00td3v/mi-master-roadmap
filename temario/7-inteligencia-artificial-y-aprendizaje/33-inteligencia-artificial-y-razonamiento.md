@@ -1,0 +1,128 @@
+---
+area: 33
+base: 07, 12
+prueba: Resuelve un laberinto con búsqueda en anchura, coste uniforme y A*. Justifica la heurística y compara nodos expandidos.
+materiales: 158, 15, 53
+---
+# Inteligencia artificial y razonamiento | Artificial intelligence and reasoning
+
+- Agentes | Intelligent agents
+  - 1 · Estado y acción | State and action
+  - 2 · Entorno y recompensa | Environment and reward
+  - 3 · Observabilidad parcial | Partial observability
+  - 4 · Decisiones bajo incertidumbre | Decisions under uncertainty
+  - 5 · Evaluar robustez a cambios del entorno | Robustness to environment changes
+  - Agente inteligente | Intelligent agent
+    - Agente reactivo | Reactive agent
+    - Agente basado en modelos | Model-based agent
+    - Agente basado en objetivos | Goal-based agent
+    - Agente basado en utilidad | Utility-based agent
+  - Entorno de tareas | Task environment
+  - Arquitectura BDI | Belief–desire–intention software model
+  - Arquitectura de subsunción | Subsumption architecture
+  - Arquitecturas cognitivas | Cognitive architecture
+    - SOAR | Soar (cognitive architecture)
+    - ACT-R
+- Búsqueda | State-space search
+  - 1 · Espacio de estados | State space
+  - 2 · Coste uniforme | Uniform-cost search
+  - 3 · Heurísticas y A* | Heuristics and A* search
+  - 4 · Búsqueda bidireccional | Bidirectional search
+  - 5 · Comparar admisibilidad y eficiencia | Admissibility versus efficiency
+  - Búsqueda heurística | Heuristic (computer science)
+  - Búsqueda adversaria | Minimax
+  - Satisfacción de restricciones | Constraint satisfaction problem
+  - Búsqueda no informada | Uninformed search
+    - Búsqueda en profundidad iterativa | Iterative deepening depth-first search
+    - Búsqueda de coste uniforme | Uniform-cost search
+  - Búsqueda informada | Informed search
+    - Búsqueda voraz primero el mejor | Best-first search
+    - Heurística admisible | Admissible heuristic
+    - Heurística consistente | Consistent heuristic
+    - IDA* | Iterative deepening A*
+  - Búsqueda local | Local search (optimization)
+    - Ascenso de colinas | Hill climbing
+    - Recocido simulado | Simulated annealing
+    - Búsqueda tabú | Tabu search
+    - Algoritmo genético | Genetic algorithm
+  - Búsqueda en haz local | Beam search
+- Juegos | Game playing
+  - 1 · Árbol de juego | Game tree
+  - 2 · Minimax
+  - 3 · Poda alfa-beta | Alpha-beta pruning
+  - 4 · Monte Carlo en árboles | Monte Carlo tree search
+  - 5 · Medir fuerza con presupuesto fijo | Playing strength under fixed budget
+  - Teoría de juegos combinatorios | Combinatorial game theory
+  - Función de evaluación | Evaluation function
+  - Profundización iterativa en juegos | Iterative deepening in game search
+  - Tablas de transposición | Transposition table
+  - Expectiminimax
+  - AlphaGo
+  - AlphaZero
+  - Stockfish | Stockfish (chess)
+- Restricciones | Constraint satisfaction
+  - 1 · Variables y dominios | Variables and domains
+  - 2 · Vuelta atrás | Backtracking
+  - 3 · Consistencia de arcos | Arc consistency
+  - 4 · Propagación y optimización | Constraint propagation and optimization
+  - 5 · Comparar órdenes de variables | Variable ordering heuristics
+  - Problema de satisfacción de restricciones | Constraint satisfaction problem
+  - AC-3 | AC-3 algorithm
+  - Comprobación hacia delante | Forward checking
+  - Heurística de valores mínimos restantes | Minimum remaining values heuristic
+  - Satisfacibilidad booleana | Boolean satisfiability problem
+    - DPLL | DPLL algorithm
+    - CDCL | Conflict-driven clause learning
+  - Satisfacibilidad módulo teorías | Satisfiability modulo theories
+  - Programación con restricciones | Constraint programming
+- Conocimiento | Knowledge representation
+  - 1 · Hechos y reglas | Facts and rules
+  - 2 · Inferencia simbólica | Symbolic inference
+  - 3 · Ontologías y grafos | Ontologies and knowledge graphs
+  - 4 · Razonamiento no monótono | Non-monotonic reasoning
+  - 5 · Comprobar consistencia de una base | Knowledge base consistency
+  - Ontología | Ontology (information science)
+  - Redes bayesianas | Bayesian network
+  - Lógica de descripción | Description logic
+  - OWL | Web Ontology Language
+  - Encadenamiento hacia delante | Forward chaining
+  - Encadenamiento hacia atrás | Backward chaining
+  - Prolog
+  - Datalog
+  - Sistema experto | Expert system
+  - Marcos y redes semánticas | Frame (artificial intelligence)
+  - Razonamiento de sentido común | Commonsense reasoning
+  - Lógica difusa | Fuzzy logic
+  - IA neurosimbólica | Neuro-symbolic AI
+- Planificación | Automated planning
+  - 1 · Metas y operadores | Goals and operators
+  - 2 · Planificación clásica | Classical planning
+  - 3 · Planes jerárquicos | Hierarchical task network
+  - 4 · Planificación temporal | Temporal planning
+  - 5 · Replanificar ante un cambio | Replanning
+  - STRIPS | Stanford Research Institute Problem Solver
+  - PDDL | Planning Domain Definition Language
+  - Planificación de orden parcial | Partial-order planning
+  - Graphplan
+  - Planificación como satisfacibilidad | Satplan
+  - Red jerárquica de tareas | Hierarchical task network
+  - Planificación de movimiento | Motion planning
+- IA probabilística | Probabilistic AI
+  - 1 · Incertidumbre | Uncertainty
+  - 2 · Redes bayesianas | Bayesian networks
+  - 3 · Eliminación de variables | Variable elimination
+  - 4 · Inferencia aproximada | Approximate inference
+  - 5 · Comparar error y tiempo de inferencia | Inference error versus time
+  - Razonamiento probabilístico | Probabilistic reasoning
+  - Red bayesiana | Bayesian network
+    - d-separación | D-separation
+    - Manto de Markov | Markov blanket
+  - Campo aleatorio de Markov | Markov random field
+  - Modelo oculto de Markov | Hidden Markov model
+    - Algoritmo de Viterbi | Viterbi algorithm
+    - Algoritmo hacia delante y atrás | Forward–backward algorithm
+  - Propagación de creencias | Belief propagation
+  - Muestreo de Gibbs | Gibbs sampling
+  - Inferencia variacional | Variational Bayesian methods
+  - Programación probabilística | Probabilistic programming
+  - Filtro de partículas | Particle filter

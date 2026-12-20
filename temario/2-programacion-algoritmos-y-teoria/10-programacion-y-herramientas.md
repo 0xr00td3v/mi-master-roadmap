@@ -1,0 +1,118 @@
+---
+area: 10
+prueba: Escribe una utilidad de terminal que lea un archivo, filtre registros y emita un resumen. Pruébala con entrada vacía, corrupta y válida.
+materiales: 43, 44, 121, 123, 122
+---
+# Programación y herramientas | Programming and tools
+
+- Control de flujo | Control flow
+  - 1 · Expresiones y variables | Expressions and variables
+  - 2 · Condiciones y bucles | Conditionals and loops
+  - 3 · Funciones y recursión | Functions and recursion
+  - 4 · Iteradores y generadores | Iterators and generators
+  - 5 · Comparar modelos de ejecución | Models of program execution
+  - Algoritmo | Algorithm
+  - Pseudocódigo | Pseudocode
+  - Asignación | Assignment (computer science)
+  - Expresión | Expression (computer science)
+  - Estructuras de control | Control flow
+    - Condicional | Conditional (computer programming)
+    - Bucle | Control flow
+    - Recursión | Recursion (computer science)
+  - Función | Function (computer programming)
+    - Parámetro | Parameter (computer programming)
+    - Valor de retorno | Return statement
+    - Ámbito | Scope (computer science)
+  - Programación estructurada | Structured programming
+  - Sentencia condicional | Conditional (computer programming)
+  - Bucle for | For loop
+  - Bucle while | While loop
+  - Recursión | Recursion (computer science)
+  - Recursión de cola | Tail call
+  - Iterador | Iterator
+  - Generador | Generator (computer programming)
+  - Pila de llamadas | Call stack
+- Datos | Data types
+  - 1 · Valores y tipos | Values and types
+  - 2 · Cadenas y arreglos | Strings and arrays
+  - 3 · Registros y mapas | Records and maps
+  - 4 · Tipos abstractos | Abstract data types
+  - 5 · Evaluar representaciones alternativas | Alternative data representations
+  - Variable | Variable (computer science)
+  - Tipo de dato | Data type
+  - Tipo primitivo | Primitive data type
+  - Cadena de caracteres | String (computer science)
+  - Arreglo | Array (data structure)
+  - Arreglo asociativo | Associative array
+  - Registro | Record (computer science)
+  - Tipo abstracto de datos | Abstract data type
+  - Mutabilidad | Immutable object
+- Entrada y salida | Input and output
+  - 1 · Terminal y argumentos | Terminal and command-line arguments
+  - 2 · Archivos y rutas | Files and paths
+  - 3 · Análisis de texto y errores | Text parsing and error handling
+  - 4 · Flujos incrementales | Incremental streams
+  - 5 · Medir memoria al procesar archivos grandes | Memory use when processing large files
+  - Interfaz de línea de comandos | Command-line interface
+  - Argumentos de línea de comandos | Command-line argument parsing
+  - Entrada estándar | Standard streams
+  - Ruta de archivo | Path (computing)
+  - Codificación de archivos de texto | Character encoding
+  - Análisis de texto | Parsing
+  - Flujo de datos | Stream (computing)
+- Depuración | Debugging
+  - 1 · Prueba de escritorio | Desk checking
+  - 2 · Puntos de ruptura | Breakpoints
+  - 3 · Pila y depurador | Call stack and debugger
+  - 4 · Reducción de casos fallidos | Test case reduction
+  - 5 · Comparar estrategias de localización | Fault localization strategies
+  - Pruebas | Software testing
+  - Depurador | Debugger
+  - Punto de interrupción | Breakpoint
+  - Depuración con patito de goma | Rubber duck debugging
+  - Registro de eventos | Logging (computing)
+  - Búsqueda binaria de fallos | Git bisect
+  - Delta debugging
+  - Volcado de memoria | Core dump
+- Herramientas | Programming tools
+  - 1 · Editor y shell | Text editor and shell
+  - 2 · Git y diferencias | Git and diffs
+  - 3 · Ramas y revisión | Branches and code review
+  - 4 · Compilación automatizada | Build automation
+  - 5 · Reconstruir un entorno reproducible | Reproducible environments
+  - Control de versiones | Version control
+    - Git
+  - Editor de texto | Text editor
+    - Vim | Vim (text editor)
+    - Neovim
+  - Git
+    - Commit | Commit (version control)
+    - Rama | Branching (version control)
+    - Fusión | Merge (version control)
+    - Rebase | Rebasing
+  - GitHub
+  - Entorno de desarrollo integrado | Integrated development environment
+  - Language Server Protocol
+  - Terminal | Terminal emulator
+  - tmux | Tmux
+- Scripting
+  - 1 · Comandos y tuberías | Commands and pipelines
+  - 2 · Python y módulos | Python and modules
+  - 3 · Automatización con pruebas | Automation with tests
+  - 4 · Empaquetado y dependencias | Packaging and dependencies
+  - 5 · Medir portabilidad entre entornos | Portability across environments
+  - Expresiones regulares | Regular expression
+  - Línea de comandos | Command-line interface
+    - Shell de Unix | Unix shell
+    - Bash | Bash (Unix shell)
+    - Tuberías | Pipeline (Unix)
+  - Lenguaje de scripting | Scripting language
+  - Script de shell | Shell script
+  - Coreutils | GNU Core Utilities
+  - grep | Grep
+  - sed | Sed
+  - AWK
+  - Expresión regular | Regular expression
+  - Python | Python (programming language)
+  - pip y entornos virtuales | Pip (package manager)
+  - Makefile | Make (software)

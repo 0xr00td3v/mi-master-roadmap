@@ -1,0 +1,98 @@
+---
+area: 46
+base: 06, 07, 13
+prueba: Simula un par de Bell. Predice las frecuencias de medición en dos bases y compara las predicciones con muestreos repetidos.
+materiales: 177, 178, 179
+---
+# Computación e información cuántica | Quantum computing and quantum information
+
+- Estados | Quantum states
+  - 1 · Bit y cúbit | Bit and qubit
+  - 2 · Amplitud y fase | Amplitude and phase
+  - 3 · Esfera de Bloch | Bloch sphere
+  - 4 · Estados mixtos y matrices de densidad | Mixed states and density matrices
+  - 5 · Comparar representaciones de estados | State representations
+  - Cúbit | Qubit
+  - Superposición | Quantum superposition
+  - Entrelazamiento | Quantum entanglement
+  - Computación cuántica | Quantum computing
+  - Superposición cuántica | Quantum superposition
+  - Notación bra-ket | Bra–ket notation
+  - Estado puro y estado mixto | Quantum state
+  - Matriz de densidad | Density matrix
+  - Espacio de Hilbert | Hilbert space
+- Circuitos | Quantum circuits
+  - 1 · Puertas X y H | Pauli-X and Hadamard gates
+  - 2 · Composición unitaria | Unitary composition
+  - 3 · Puertas controladas | Controlled gates
+  - 4 · Descomposición y profundidad | Gate decomposition and circuit depth
+  - 5 · Medir coste de una compilación | Quantum compilation cost
+  - Puerta cuántica | Quantum logic gate
+  - Algoritmo de Shor | Shor's algorithm
+  - Algoritmo de Grover | Grover's algorithm
+  - Circuito cuántico | Quantum circuit
+  - Puerta lógica cuántica | Quantum logic gate
+    - Puertas de Pauli | Pauli matrices
+    - Puerta de Hadamard | Hadamard transform
+    - Puerta CNOT | Controlled NOT gate
+    - Puerta de Toffoli | Toffoli gate
+    - Puerta de fase | Phase gate
+  - Conjunto universal de puertas | Universal quantum gate set
+  - Teorema de Solovay-Kitaev | Solovay–Kitaev theorem
+  - Algoritmo de Deutsch-Jozsa | Deutsch–Jozsa algorithm
+  - Algoritmo de Bernstein-Vazirani | Bernstein–Vazirani algorithm
+  - Algoritmo de Simon | Simon's problem
+  - Transformada cuántica de Fourier | Quantum Fourier transform
+  - Estimación de fase cuántica | Quantum phase estimation algorithm
+  - Compilación cuántica | Quantum compiler
+  - Qiskit
+- Información cuántica | Quantum information
+  - 1 · Medición | Quantum measurement
+  - 2 · Producto tensorial | Tensor product
+  - 3 · Entrelazamiento | Quantum entanglement
+  - 4 · Teleportación y canales | Quantum teleportation and quantum channels
+  - 5 · Estimar fidelidad bajo ruido | Fidelity under noise
+  - Teoría de la información cuántica | Quantum information
+  - Medición cuántica | Measurement in quantum mechanics
+  - Entrelazamiento cuántico | Quantum entanglement
+  - Estados de Bell | Bell state
+  - Desigualdad de Bell | Bell's theorem
+  - Teorema de no clonación | No-cloning theorem
+  - Teleportación cuántica | Quantum teleportation
+  - Codificación superdensa | Superdense coding
+  - Distribución cuántica de claves | Quantum key distribution
+    - BB84
+  - Entropía de von Neumann | Von Neumann entropy
+- Ruido | Quantum noise
+  - 1 · Resultados aleatorios | Random outcomes
+  - 2 · Descoherencia | Decoherence
+  - 3 · Modelos de error | Quantum error models
+  - 4 · Corrección cuántica de errores | Quantum error correction
+    - Código de Shor | Shor code
+    - Código de superficie | Surface code
+    - Umbral de tolerancia a fallos | Threshold theorem
+  - 5 · Evaluar un código didáctico | Toy error-correcting codes
+  - Decoherencia cuántica | Quantum decoherence
+  - Canal cuántico | Quantum channel
+  - Canal despolarizante | Quantum depolarizing channel
+  - Computación cuántica tolerante a fallos | Fault-tolerant quantum computation
+  - NISQ | Noisy intermediate-scale quantum era
+  - Mitigación de errores | Quantum error mitigation
+  - Plataformas físicas | Physical implementations of quantum computers
+    - Cúbits superconductores | Superconducting quantum computing
+    - Iones atrapados | Trapped-ion quantum computer
+    - Fotónica | Linear optical quantum computing
+- Simulación cuántica | Quantum simulation
+  - 1 · Vector de estado | State vector simulation
+  - 2 · Circuitos pequeños | Small circuits
+  - 3 · Observables
+  - 4 · Métodos variacionales | Variational quantum algorithms
+  - 5 · Contrastar simulación y predicción | Simulation versus prediction
+  - Simulación de vector de estado | Quantum circuit simulation
+  - Redes tensoriales | Tensor network
+  - Algoritmo variacional cuántico | Variational quantum eigensolver
+  - QAOA | Quantum approximate optimization algorithm
+  - Recocido cuántico | Quantum annealing
+  - Ventaja cuántica | Quantum supremacy
+  - Clase BQP | BQP
+  - Aprendizaje automático cuántico | Quantum machine learning

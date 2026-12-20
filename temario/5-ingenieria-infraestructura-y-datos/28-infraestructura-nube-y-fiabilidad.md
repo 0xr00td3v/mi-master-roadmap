@@ -1,0 +1,126 @@
+---
+area: 28
+base: 20, 22, 25
+prueba: Despliega un servicio local, define un objetivo de disponibilidad y restaura una copia en un entorno limpio.
+materiales: 111, 132, 133, 130, 131
+---
+# Infraestructura, nube y fiabilidad | Infrastructure, cloud and reliability
+
+- Administración | System administration
+  - 1 · Usuarios y permisos | Users and permissions
+  - 2 · Servicios y registros | Services and logs
+  - 3 · Discos, volúmenes y copias | Disks, volumes and backups
+  - 4 · Automatización declarativa | Declarative automation
+  - 5 · Ensayar recuperación completa | Full recovery drill
+  - Administración de sistemas | System administrator
+  - systemd | Systemd
+  - Registro del sistema | Syslog
+  - Gestión de paquetes | Package manager
+  - SSH | Secure Shell
+  - Cron
+  - Copia de seguridad | Backup
+    - Regla 3-2-1 | 3-2-1 backup rule
+  - RAID
+  - LVM | Logical Volume Manager (Linux)
+  - ZFS
+  - Gestión de configuración | Configuration management
+    - Ansible | Ansible (software)
+  - Infraestructura como código | Infrastructure as code
+    - Terraform | Terraform (software)
+  - NixOS
+- Contenedores | Containers
+  - 1 · Imagen y proceso | Image and process
+  - 2 · Volúmenes y redes | Volumes and container networking
+  - 3 · Espacios de nombres y cgroups | Namespaces and cgroups
+  - 4 · Aislamiento y cuotas | Isolation and quotas
+  - 5 · Medir interferencia entre cargas | Noisy neighbor interference
+  - Contenedor | Containerization (computing)
+  - Docker | Docker (software)
+  - Imagen OCI | Open Container Initiative
+  - Dockerfile
+  - Espacios de nombres de Linux | Linux namespaces
+  - cgroups | Cgroups
+  - Podman
+  - Sistema de archivos por capas | Union mount
+  - Seguridad de contenedores | Container security
+- Nube | Cloud computing
+  - 1 · IaaS, PaaS y SaaS | IaaS, PaaS and SaaS
+  - 2 · Regiones y zonas | Regions and availability zones
+  - 3 · Balanceo y autoescalado | Load balancing and autoscaling
+  - 4 · Arquitecturas sin servidor | Serverless computing
+  - 5 · Comparar coste por solicitud | Cost per request
+  - Elasticidad | Elasticity (cloud computing)
+  - Orquestación de contenedores | Kubernetes
+  - Arquitectura de microservicios | Microservices
+  - Computación en la nube | Cloud computing
+  - Infraestructura como servicio | Infrastructure as a service
+  - Plataforma como servicio | Platform as a service
+  - Software como servicio | Software as a service
+  - Amazon Web Services
+  - Almacenamiento de objetos | Object storage
+    - Amazon S3
+  - Balanceador de carga | Load balancing (computing)
+  - Escalado automático | Autoscaling
+  - Computación sin servidor | Serverless computing
+  - Red de distribución de contenidos | Content delivery network
+  - Multinube | Multicloud
+- Orquestación | Container orchestration
+  - 1 · Estado deseado | Desired state
+  - 2 · Réplicas y servicios | Replicas and services
+  - 3 · Planificación y salud | Scheduling and health checks
+  - 4 · Operadores y reconciliación | Operators and reconciliation loop
+  - 5 · Analizar convergencia ante fallos | Convergence under failures
+  - Orquestación de contenedores | Orchestration (computing)
+  - Kubernetes
+    - Pod | Kubernetes pod
+    - Controlador | Kubernetes controller
+    - Helm | Helm (package manager)
+  - Malla de servicios | Service mesh
+  - Descubrimiento de servicios | Service discovery
+  - Bucle de reconciliación | Control loop
+  - etcd | Etcd
+- Entrega | Continuous delivery
+  - 1 · Pruebas automáticas | Automated tests
+  - 2 · Integración continua | Continuous integration
+  - 3 · Artefactos versionados | Versioned artifacts
+  - 4 · Canarios y reversión | Canary releases and rollback
+  - 5 · Medir tasas de cambio fallido | Change failure rate
+  - Entrega continua | Continuous delivery
+  - Despliegue continuo | Continuous deployment
+  - GitHub Actions
+  - DevOps
+  - Despliegue azul-verde | Blue–green deployment
+  - Despliegue canario | Feature toggle
+  - GitOps
+  - Métricas DORA | DevOps Research and Assessment
+- SRE | Site reliability engineering
+  - 1 · Métricas y registros | Metrics and logs
+  - 2 · SLI y SLO | SLI and SLO
+  - 3 · Trazas y alertas | Distributed tracing and alerting
+  - 4 · Presupuesto de error e incidentes | Error budget and incident management
+  - 5 · Validar un objetivo con datos | Validating an objective with data
+  - Ingeniería de fiabilidad de sitios | Site reliability engineering
+  - Observabilidad | Observability (software)
+  - Indicador de nivel de servicio | Service level indicator
+  - Objetivo de nivel de servicio | Service-level objective
+  - Acuerdo de nivel de servicio | Service-level agreement
+  - Presupuesto de error | Error budget
+  - Prometheus | Prometheus (software)
+  - Grafana
+  - OpenTelemetry
+  - Trazado distribuido | Tracing (software)
+  - Gestión de incidentes | Incident management
+  - Postmortem sin culpables | Postmortem documentation
+  - Ingeniería del caos | Chaos engineering
+- Sostenibilidad | Sustainable computing
+  - 1 · Consumo y coste | Consumption and cost
+  - 2 · Dimensionamiento | Right-sizing
+  - 3 · Utilización y capacidad | Utilization and capacity planning
+  - 4 · Energía y huella de carbono | Energy and carbon footprint
+  - 5 · Comparar impacto por tarea útil | Impact per unit of useful work
+  - Computación verde | Green computing
+  - PUE | Power usage effectiveness
+  - Centro de datos | Data center
+  - Huella de carbono del software | Carbon footprint
+  - FinOps
+  - Planificación de capacidad | Capacity planning

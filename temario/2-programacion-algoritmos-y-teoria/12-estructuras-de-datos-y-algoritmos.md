@@ -1,0 +1,219 @@
+---
+area: 12
+base: 03, 04, 10
+prueba: Implementa un índice de palabras con dos estructuras. Justifica la complejidad y mide búsquedas con datos ordenados, aleatorios y repetidos.
+materiales: 81, 58, 82, 83
+---
+# Estructuras de datos y algoritmos | Data structures and algorithms
+
+- Análisis | Analysis of algorithms
+  - 1 · Conteo de operaciones | Counting operations
+  - 2 · O, Ω y Θ | Big O, Omega and Theta notation
+  - 3 · Recurrencias y coste amortizado | Recurrences and amortized cost
+  - 4 · Cotas inferiores | Lower bounds
+  - 5 · Contrastar modelo y rendimiento real | Model versus real performance
+  - Notación O grande | Big O notation
+  - Complejidad temporal | Time complexity
+  - Complejidad espacial | Space complexity
+  - Peor caso y caso medio | Best, worst and average case
+  - Análisis amortizado | Amortized analysis
+  - Teorema maestro | Master theorem (analysis of algorithms)
+  - Corrección de algoritmos | Correctness (computer science)
+    - Invariante de bucle | Loop invariant
+  - Análisis de algoritmos | Analysis of algorithms
+  - Modelo de costo | Model of computation
+  - Método de Akra-Bazzi | Akra–Bazzi method
+  - Método del potencial | Potential method
+  - Análisis suavizado | Smoothed analysis
+  - Modelo de memoria externa | External memory algorithm
+- Secuencias | Sequences
+  - 1 · Arreglos y listas | Arrays and linked lists
+  - 2 · Pilas, colas y deques | Stacks, queues and deques
+  - 3 · Vectores dinámicos | Dynamic arrays
+  - 4 · Listas por bloques | Unrolled linked lists
+  - 5 · Medir influencia de la localidad | Influence of locality
+  - Arreglo dinámico | Dynamic array
+  - Lista enlazada | Linked list
+  - Pila | Stack (abstract data type)
+  - Cola | Queue (abstract data type)
+  - Lista doblemente enlazada | Doubly linked list
+  - Búfer circular | Circular buffer
+  - Cola doble | Double-ended queue
+  - Lista por saltos | Skip list
+  - Cuerda | Rope (data structure)
+  - Búfer de huecos | Gap buffer
+- Diccionarios | Dictionaries
+  - 1 · Búsqueda por clave | Lookup by key
+  - 2 · Tablas de dispersión | Hash tables
+  - 3 · Colisiones y redimensionamiento | Collisions and resizing
+  - 4 · Filtros de Bloom | Bloom filters
+  - 5 · Estimar falsos positivos | False positive rate
+  - Tabla hash | Hash table
+    - Función hash | Hash function
+    - Colisión hash | Hash collision
+  - Filtro de Bloom | Bloom filter
+  - Conjuntos disjuntos | Disjoint-set data structure
+  - Función hash | Hash function
+  - Direccionamiento abierto | Open addressing
+  - Encadenamiento separado | Hash table
+  - Hashing de cuco | Cuckoo hashing
+  - Hashing de Robin Hood | Hash table
+  - Hashing universal | Universal hashing
+  - Hashing perfecto | Perfect hash function
+  - Filtro de cuco | Cuckoo filter
+  - HyperLogLog
+- Árboles | Trees
+  - 1 · Recorridos | Tree traversals
+  - 2 · Árbol binario de búsqueda | Binary search tree
+  - 3 · AVL y rojinegros | AVL and red-black trees
+  - 4 · Árboles persistentes | Persistent data structures
+  - 5 · Comparar políticas de equilibrio | Tree balancing policies
+  - Cola de prioridad | Priority queue
+  - Montículo | Heap (data structure)
+  - Árbol binario | Binary tree
+  - Árbol AVL | AVL tree
+  - Árbol rojo-negro | Red–black tree
+  - Árbol B | B-tree
+  - Trie
+  - Árbol de segmentos | Segment tree
+  - Árbol rojinegro | Red–black tree
+  - Árbol biselado | Splay tree
+  - Treap
+  - Árbol B en memoria | B-tree
+  - Árbol de Fenwick | Fenwick tree
+  - Árbol k-d | K-d tree
+  - Árbol R | R-tree
+  - Montículo de Fibonacci | Fibonacci heap
+- Ordenamiento | Sorting
+  - 1 · Selección e inserción | Selection sort and insertion sort
+  - 2 · Mezcla y partición | Merge sort and partitioning
+  - 3 · Montículos y selección | Heaps and selection algorithms
+  - 4 · Ordenamiento externo y radix | External sorting and radix sort
+  - 5 · Estudiar distribuciones adversas | Adversarial input distributions
+  - Búsqueda binaria | Binary search
+  - Ordenamiento por inserción | Insertion sort
+  - Ordenamiento por mezcla | Merge sort
+  - Quicksort
+  - Heapsort
+  - Ordenamiento por conteo | Counting sort
+  - Cota inferior de comparación | Comparison sort
+  - Algoritmo de ordenamiento | Sorting algorithm
+  - Estabilidad del ordenamiento | Sorting algorithm
+  - Timsort
+  - Introsort
+  - Ordenamiento radix | Radix sort
+  - Ordenamiento por cubetas | Bucket sort
+  - Algoritmo de selección rápida | Quickselect
+  - Mediana de medianas | Median of medians
+  - Ordenamiento externo | External sorting
+- Diseño | Algorithm design
+  - 1 · Fuerza bruta | Brute force
+  - 2 · Divide y vencerás | Divide and conquer
+  - 3 · Voraces y programación dinámica | Greedy algorithms and dynamic programming
+  - 4 · Ramificación y poda | Branch and bound
+  - 5 · Demostrar corrección o hallar contraejemplo | Correctness proof or counterexample
+  - Algoritmo voraz | Greedy algorithm
+  - Programación dinámica | Dynamic programming
+  - Vuelta atrás | Backtracking
+  - Algoritmo aleatorizado | Randomized algorithm
+  - Memorización | Memoization
+  - Problema de la mochila | Knapsack problem
+  - Subsecuencia común más larga | Longest common subsequence
+  - Distancia de edición | Levenshtein distance
+  - Algoritmo de Huffman como voraz | Huffman coding
+  - Matroide | Matroid
+  - Problema de las n reinas | Eight queens puzzle
+  - Técnica de dos punteros | Two-pointer technique
+  - Ventana deslizante | Sliding window protocol
+- Grafos | Graph algorithms
+  - 1 · Listas y matrices | Adjacency lists and matrices
+  - 2 · BFS y DFS | Breadth-first and depth-first search
+  - 3 · Dijkstra y árboles de expansión | Dijkstra algorithm and spanning trees
+  - 4 · Flujo máximo y emparejamiento | Maximum flow and matching
+  - 5 · Comparar algoritmos en grafos dispersos | Algorithms on sparse graphs
+  - Representación de grafos | Graph (abstract data type)
+  - Búsqueda en anchura | Breadth-first search
+  - Búsqueda en profundidad | Depth-first search
+  - Ordenamiento topológico | Topological sorting
+  - Componentes fuertemente conexas | Strongly connected component
+  - Algoritmo de Dijkstra | Dijkstra's algorithm
+  - Algoritmo de Bellman-Ford | Bellman–Ford algorithm
+  - Algoritmo de Floyd-Warshall | Floyd–Warshall algorithm
+  - Algoritmo A* | A* search algorithm
+  - Árbol de expansión mínima | Minimum spanning tree
+    - Algoritmo de Kruskal | Kruskal's algorithm
+    - Algoritmo de Prim | Prim's algorithm
+  - Flujo máximo | Maximum flow problem
+  - Grafo dirigido acíclico | Directed acyclic graph
+  - Algoritmo de Kruskal | Kruskal's algorithm
+  - Algoritmo de Prim | Prim's algorithm
+  - Algoritmo de Tarjan | Tarjan's strongly connected components algorithm
+  - Algoritmo de Ford-Fulkerson | Ford–Fulkerson algorithm
+  - Algoritmo de Edmonds-Karp | Edmonds–Karp algorithm
+  - Emparejamiento bipartito | Matching (graph theory)
+  - Algoritmo húngaro | Hungarian algorithm
+  - Corte mínimo | Minimum cut
+  - Ciclo euleriano | Eulerian path
+  - Ciclo hamiltoniano | Hamiltonian path
+- Cadenas | String algorithms
+  - 1 · Búsqueda directa | Naive string search
+  - 2 · Tries y prefijos | Tries and prefixes
+  - 3 · KMP y arreglo de sufijos | KMP algorithm and suffix array
+  - 4 · Índices comprimidos | Compressed indexes
+  - 5 · Medir búsquedas sobre corpus multilingües | Search over multilingual corpora
+  - Algoritmo KMP | Knuth–Morris–Pratt algorithm
+  - Algoritmo de Rabin-Karp | Rabin–Karp algorithm
+  - Distancia de edición | Edit distance
+  - Árbol de sufijos | Suffix tree
+  - Algoritmo de Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm
+  - Algoritmo de Boyer-Moore | Boyer–Moore string-search algorithm
+  - Algoritmo de Aho-Corasick | Aho–Corasick algorithm
+  - Arreglo de sufijos | Suffix array
+  - Índice FM | FM-index
+  - Algoritmo Z | Z-algorithm
+- Algoritmos algebraicos | Algebraic algorithms
+  - 1 · Evaluación de polinomios | Polynomial evaluation
+  - 2 · Regla de Horner | Horner method
+  - 3 · Convolución y FFT | Convolution and fast Fourier transform
+  - 4 · Multiplicación rápida de matrices | Fast matrix multiplication
+  - 5 · Medir el umbral entre métodos | Crossover point between algorithms
+  - Exponenciación rápida | Exponentiation by squaring
+  - Transformada rápida de Fourier | Fast Fourier transform
+  - Multiplicación de Karatsuba | Karatsuba algorithm
+  - Algoritmo de Euclides | Euclidean algorithm
+  - Algoritmo de Karatsuba | Karatsuba algorithm
+  - Algoritmo de Strassen | Strassen algorithm
+  - Criba de Eratóstenes | Sieve of Eratosthenes
+  - Prueba de primalidad de Miller-Rabin | Miller–Rabin primality test
+  - Teorema chino del resto | Chinese remainder theorem
+- Geometría algorítmica | Computational geometry
+  - 1 · Orientación de puntos | Point orientation
+  - 2 · Intersección de segmentos | Segment intersection
+  - 3 · Envolvente convexa | Convex hull
+  - 4 · Voronoi y Delaunay | Voronoi diagram and Delaunay triangulation
+  - 5 · Evaluar robustez ante redondeo | Robustness under rounding
+  - Geometría computacional | Computational geometry
+    - Envolvente convexa | Convex hull
+  - Escaneo de Graham | Graham scan
+  - Algoritmo de Andrew | Convex hull algorithms
+  - Algoritmo de barrido | Sweep line algorithm
+  - Diagrama de Voronoi | Voronoi diagram
+  - Triangulación de Delaunay | Delaunay triangulation
+  - Punto en polígono | Point in polygon
+  - Par de puntos más cercano | Closest pair of points problem
+- Algoritmos avanzados | Advanced algorithms
+  - 1 · Aleatorización | Randomized algorithms
+  - 2 · Aproximación | Approximation algorithms
+  - 3 · Algoritmos en línea | Online algorithms
+  - 4 · Flujos de datos y resúmenes | Streaming algorithms and sketches
+  - 5 · Evaluar garantías con memoria limitada | Guarantees under limited memory
+  - Algoritmos de aproximación | Approximation algorithm
+  - Algoritmos de flujo de datos | Streaming algorithm
+  - Algoritmos paralelos | Parallel algorithm
+  - Algoritmo de Las Vegas | Las Vegas algorithm
+  - Algoritmo de Monte Carlo | Monte Carlo algorithm
+  - Count-min sketch | Count–min sketch
+  - Muestreo de reservorio | Reservoir sampling
+  - Análisis competitivo | Competitive analysis (online algorithm)
+  - Problema de paginación en línea | Page replacement algorithm
+  - Esquema de aproximación en tiempo polinómico | Polynomial-time approximation scheme

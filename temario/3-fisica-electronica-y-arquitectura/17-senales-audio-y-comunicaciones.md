@@ -1,0 +1,108 @@
+---
+area: 17
+base: 05, 06, 16
+nota: Para analizar señales aleatorias, añade 07.
+prueba: Muestrea una señal sintética a dos frecuencias, identifica aliasing y evalúa un filtro antes de reducir la tasa.
+materiales: 85, 75, 104
+---
+# Señales, audio y comunicaciones | Signals, audio and communications
+
+- Señales | Signals
+  - 1 · Amplitud y periodo | Amplitude and period
+  - 2 · Muestreo y cuantización | Sampling and quantization
+  - 3 · Nyquist y aliasing | Nyquist theorem and aliasing
+  - 4 · Reconstrucción e interpolación | Reconstruction and interpolation
+  - 5 · Estimar distorsión por submuestreo | Distortion from downsampling
+  - Señal analógica | Analog signal
+  - Señal digital | Digital signal
+  - Muestreo | Sampling (signal processing)
+  - Teorema de Nyquist-Shannon | Nyquist–Shannon sampling theorem
+  - Cuantización | Quantization (signal processing)
+  - Conversión analógico-digital | Analog-to-digital converter
+  - Ruido | Noise (electronics)
+  - Procesamiento de señales | Signal processing
+  - Señal periódica | Periodic function
+  - Señal de tiempo discreto | Discrete-time signal
+  - Teorema de muestreo | Nyquist–Shannon sampling theorem
+  - Aliasing
+  - Filtro antialiasing | Anti-aliasing filter
+  - Ruido de cuantización | Quantization (signal processing)
+  - Relación señal-ruido | Signal-to-noise ratio
+  - Sobremuestreo | Oversampling
+  - Diezmado | Downsampling (signal processing)
+- Sistemas lineales | Linear time-invariant systems
+  - 1 · Impulso y respuesta | Impulse response
+  - 2 · Convolución | Convolution
+  - 3 · Transformadas de Fourier | Fourier transforms
+  - 4 · Laplace y transformada Z | Laplace transform and Z-transform
+  - 5 · Comparar representaciones tiempo-frecuencia | Time-frequency representations
+  - Transformada de Fourier | Fourier transform
+  - Sistema LTI | Linear time-invariant system
+  - Respuesta al impulso | Impulse response
+  - Delta de Dirac | Dirac delta function
+  - Convolución discreta | Convolution
+  - Serie de Fourier | Fourier series
+  - Transformada discreta de Fourier | Discrete Fourier transform
+  - Transformada rápida de Fourier | Fast Fourier transform
+  - Transformada de Laplace | Laplace transform
+  - Transformada Z | Z-transform
+  - Polos y ceros | Zeros and poles
+  - Transformada de Fourier de tiempo corto | Short-time Fourier transform
+  - Transformada ondícula | Wavelet transform
+- Filtros | Digital filters
+  - 1 · Media móvil | Moving average
+  - 2 · Respuesta en frecuencia | Frequency response
+  - 3 · FIR e IIR | FIR and IIR filters
+  - 4 · Filtros adaptativos | Adaptive filters
+  - 5 · Contrastar retardo y atenuación | Delay versus attenuation
+  - Filtro digital | Digital filter
+  - Filtro de media móvil | Moving average
+  - Respuesta impulsional finita | Finite impulse response
+  - Respuesta impulsional infinita | Infinite impulse response
+  - Filtro paso bajo | Low-pass filter
+  - Filtro paso alto | High-pass filter
+  - Filtro paso banda | Band-pass filter
+  - Filtro de Butterworth | Butterworth filter
+  - Método de ventanas | Window function
+  - Filtro adaptativo | Adaptive filter
+    - LMS | Least mean squares filter
+  - Filtro de Wiener | Wiener filter
+- Audio y voz | Audio and speech
+  - 1 · PCM y decibelios | PCM and decibels
+  - 2 · Espectrogramas | Spectrograms
+  - 3 · Coeficientes cepstrales | Mel-frequency cepstral coefficients
+  - 4 · Síntesis y separación de fuentes | Speech synthesis and source separation
+  - 5 · Evaluar inteligibilidad y artefactos | Intelligibility and artifacts
+  - Audio digital | Digital audio
+  - Modulación por impulsos codificados | Pulse-code modulation
+  - Decibelio | Decibel
+  - Psicoacústica | Psychoacoustics
+  - Espectrograma | Spectrogram
+  - Escala mel | Mel scale
+  - MFCC | Mel-frequency cepstrum
+  - Códec de audio | Audio codec
+    - MP3
+    - Opus | Opus (audio format)
+  - Síntesis de voz | Speech synthesis
+  - Separación de fuentes | Signal separation
+  - Cancelación de eco | Echo suppression and cancellation
+- Comunicaciones | Digital communications
+  - 1 · Portadora y ancho de banda | Carrier and bandwidth
+  - 2 · Modulación digital | Digital modulation
+    - ASK, FSK y PSK | Phase-shift keying
+    - QAM | Quadrature amplitude modulation
+  - 3 · Sincronización y detección | Synchronization and detection
+  - 4 · OFDM y ecualización | OFDM and equalization
+  - 5 · Comparar error bajo ruido simulado | Error rate under simulated noise
+  - Telecomunicación | Telecommunications
+  - Modulación de amplitud | Amplitude modulation
+  - Modulación de frecuencia | Frequency modulation
+  - Diagrama de constelación | Constellation diagram
+  - Teorema de Shannon-Hartley | Shannon–Hartley theorem
+  - Ruido blanco gaussiano aditivo | Additive white Gaussian noise
+  - Tasa de error de bit | Bit error rate
+  - OFDM | Orthogonal frequency-division multiplexing
+  - Multiplexación | Multiplexing
+  - Espectro ensanchado | Spread spectrum
+  - Radio definida por software | Software-defined radio
+  - MIMO

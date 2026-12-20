@@ -1,0 +1,110 @@
+---
+area: 43
+base: 06, 17, 33, 08
+nota: Si usas hardware, añade 42. Para navegación visual, añade 40.
+prueba: Simula un robot que sigue una trayectoria. Añade ruido a los sensores y mide error de posición y tiempo de recuperación.
+materiales: 187, 185, 186, 188, 182
+---
+# Control, robótica y autonomía | Control, robotics and autonomy
+
+- Control | Control theory
+  - 1 · Referencia y error | Reference and error
+  - 2 · Realimentación y PID | Feedback and PID controller
+  - 3 · Espacio de estados | State-space representation
+  - 4 · Control óptimo y predictivo | Optimal control and model predictive control
+  - 5 · Evaluar estabilidad ante perturbaciones | Stability under disturbances
+  - Teoría de control | Control theory
+  - Lazo abierto y lazo cerrado | Open-loop controller
+  - Función de transferencia | Transfer function
+  - Diagrama de bloques | Block diagram
+  - Controlador PID | Proportional–integral–derivative controller
+    - Sintonización de Ziegler-Nichols | Ziegler–Nichols method
+    - Saturación integral | Integral windup
+  - Estabilidad | Stability theory
+    - Criterio de Routh-Hurwitz | Routh–Hurwitz stability criterion
+    - Estabilidad de Lyapunov | Lyapunov stability
+  - Lugar de las raíces | Root locus analysis
+  - Diagrama de Bode | Bode plot
+  - Controlabilidad | Controllability
+  - Observabilidad | Observability
+  - Regulador cuadrático lineal | Linear–quadratic regulator
+  - Control predictivo por modelo | Model predictive control
+  - Control adaptativo | Adaptive control
+  - Control robusto | Robust control
+- Cinemática | Robot kinematics
+  - 1 · Marcos de referencia | Reference frames
+  - 2 · Rotaciones y traslaciones | Rotations and translations
+  - 3 · Cinemática directa e inversa | Forward and inverse kinematics
+  - 4 · Jacobianos y singularidades | Jacobians and singularities
+  - 5 · Comparar solvers de movimiento | Inverse kinematics solvers
+  - Cinemática de robots | Robot kinematics
+  - Grados de libertad | Degrees of freedom (mechanics)
+  - Matriz de rotación | Rotation matrix
+  - Ángulos de Euler | Euler angles
+  - Bloqueo de cardán | Gimbal lock
+  - Cuaterniones y rotación | Quaternions and spatial rotation
+  - Transformación homogénea | Transformation matrix
+  - Parámetros de Denavit-Hartenberg | Denavit–Hartenberg parameters
+  - Cinemática directa | Forward kinematics
+  - Cinemática inversa | Inverse kinematics
+  - Robot diferencial | Differential wheeled robot
+- Dinámica | Robot dynamics
+  - 1 · Masa e inercia | Mass and inertia
+  - 2 · Fuerzas y pares | Forces and torques
+  - 3 · Ecuaciones de movimiento | Equations of motion
+  - 4 · Contacto y fricción | Contact and friction
+  - 5 · Validar una trayectoria simulada | Simulated trajectory validation
+  - Dinámica de robots | Robot dynamics
+  - Mecánica lagrangiana | Lagrangian mechanics
+  - Ecuaciones de Newton-Euler | Newton–Euler equations
+  - Momento de inercia | Moment of inertia
+  - Fricción de Coulomb | Friction
+  - Motor de física | Physics engine
+    - MuJoCo
+    - Gazebo | Gazebo (simulator)
+  - Brecha entre simulación y realidad | Sim-to-real transfer
+- Localización | Robot localization
+  - 1 · Odometría | Odometry
+  - 2 · Actualización bayesiana | Bayesian update
+  - 3 · Filtro de Kalman | Kalman filter
+  - 4 · Partículas y SLAM | Particle filter and SLAM
+  - 5 · Medir deriva de localización | Localization drift
+  - Navegación inercial | Inertial navigation system
+  - GPS | Global Positioning System
+  - Filtro de Kalman extendido | Extended Kalman filter
+  - Filtro de Kalman sin aroma | Unscented Kalman filter
+  - Localización de Monte Carlo | Monte Carlo localization
+  - SLAM | Simultaneous localization and mapping
+    - SLAM con grafos | GraphSLAM
+    - ORB-SLAM
+  - Lidar
+  - Nube de puntos | Point cloud
+    - ICP | Iterative closest point
+- Movimiento | Motion planning
+  - 1 · Mapa de ocupación | Occupancy grid
+  - 2 · Planificación de rutas | Path planning
+  - 3 · Espacio de configuración | Configuration space
+  - 4 · RRT y optimización de trayectorias | RRT and trajectory optimization
+  - 5 · Comparar éxito y coste de rutas | Path success and cost
+  - Planificación de movimiento | Motion planning
+  - Algoritmo A* en cuadrículas | A* search algorithm
+  - Hoja de ruta probabilística | Probabilistic roadmap
+  - RRT | Rapidly exploring random tree
+  - Campos de potencial | Potential field method
+  - Optimización de trayectorias | Trajectory optimization
+  - Evitación de obstáculos | Obstacle avoidance
+  - Vehículo autónomo | Self-driving car
+  - ROS | Robot Operating System
+- Manipulación | Robotic manipulation
+  - 1 · Pinzas y objetos | Grippers and objects
+  - 2 · Poses de agarre | Grasp poses
+  - 3 · Planificación de agarre | Grasp planning
+  - 4 · Control de fuerza | Force control
+  - 5 · Medir robustez a cambios de pose | Robustness to pose changes
+  - Manipulador robótico | Robotic arm
+  - Efector final | Robot end effector
+  - Agarre robótico | Robotic grasping
+  - Cierre de fuerza | Force closure
+  - Control de impedancia | Impedance control
+  - Teleoperación | Teleoperation
+  - Aprendizaje robótico | Robot learning

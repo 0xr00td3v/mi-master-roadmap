@@ -1,0 +1,86 @@
+---
+area: 44
+base: 05, 06, 07
+prueba: Simula una neurona de integración y disparo. Modifica una sola variable por ensayo y explica el cambio en frecuencia de disparo.
+materiales: 54, 180, 181
+---
+# Ciencias cognitivas y neurociencia computacional | Cognitive science and computational neuroscience
+
+- Cognición | Cognition
+  - 1 · Percepción y acción | Perception and action
+  - 2 · Atención y memoria | Attention and memory
+  - 3 · Modelos simbólicos y conexionistas | Symbolic and connectionist models
+  - 4 · Inferencia predictiva | Predictive processing
+  - 5 · Contrastar explicaciones de una tarea | Competing explanations of a task
+  - Ciencia cognitiva | Cognitive science
+  - Niveles de análisis de Marr | David Marr (neuroscientist)
+  - Percepción | Perception
+  - Atención | Attention
+  - Memoria de trabajo | Working memory
+  - Memoria a largo plazo | Long-term memory
+  - Carga cognitiva | Cognitive load
+  - Teoría computacional de la mente | Computational theory of mind
+  - Conexionismo | Connectionism
+  - Procesamiento predictivo | Predictive coding
+  - Principio de energía libre | Free energy principle
+  - Cognición corporizada | Embodied cognition
+  - Sesgo cognitivo | Cognitive bias
+  - Heurísticas y sesgos | Heuristics in judgment and decision-making
+- Neurona | Neuron models
+  - 1 · Potencial de membrana | Membrane potential
+  - 2 · Sinapsis y disparo | Synapses and spiking
+  - 3 · Integración y disparo con fuga | Leaky integrate-and-fire model
+  - 4 · Modelo de Hodgkin-Huxley | Hodgkin-Huxley model
+  - 5 · Comparar fidelidad y coste | Fidelity versus cost
+  - Potencial de acción | Action potential
+  - Potencial de reposo | Resting potential
+  - Canal iónico | Ion channel
+  - Sinapsis química | Chemical synapse
+  - Neurotransmisor | Neurotransmitter
+  - Dendrita | Dendrite
+  - Modelo de integración y disparo | Biological neuron model
+  - Modelo de Izhikevich | Izhikevich model
+  - Teoría del cable | Cable theory
+- Codificación neural | Neural coding
+  - 1 · Trenes de impulsos | Spike trains
+  - 2 · Tasa de disparo | Firing rate
+  - 3 · Curvas de sintonía | Tuning curves
+  - 4 · Decodificación poblacional | Population decoding
+  - 5 · Estimar información de una respuesta | Information in a neural response
+  - Código de tasa | Rate coding
+  - Código temporal | Temporal coding
+  - Codificación poblacional | Population coding
+  - Curva de sintonía | Tuning curve
+  - Campo receptivo neuronal | Receptive field
+  - Codificación eficiente | Efficient coding hypothesis
+  - Electrofisiología | Electrophysiology
+  - Electroencefalografía | Electroencephalography
+  - Resonancia magnética funcional | Functional magnetic resonance imaging
+  - Interfaz cerebro-computadora | Brain–computer interface
+- Aprendizaje biológico | Biological learning
+  - 1 · Plasticidad | Synaptic plasticity
+  - 2 · Regla de Hebb | Hebbian learning
+  - 3 · Plasticidad dependiente del tiempo | Spike-timing-dependent plasticity
+  - 4 · Dinámica de redes recurrentes | Recurrent network dynamics
+  - 5 · Contrastar reglas locales | Local learning rules
+  - Plasticidad sináptica | Synaptic plasticity
+  - Teoría hebbiana | Hebbian theory
+  - Potenciación a largo plazo | Long-term potentiation
+  - Plasticidad dependiente del tiempo de disparo | Spike-timing-dependent plasticity
+  - Red de Hopfield | Hopfield network
+  - Atractor | Attractor network
+  - Red neuronal de impulsos | Spiking neural network
+  - Computación neuromórfica | Neuromorphic computing
+  - Aprendizaje por refuerzo y dopamina | Reward prediction error
+- Modelado cognitivo | Cognitive modeling
+  - 1 · Tiempo de reacción | Reaction time
+  - 2 · Elección y error | Choice and error
+  - 3 · Acumulación de evidencia | Drift-diffusion model
+  - 4 · Modelos bayesianos jerárquicos | Hierarchical Bayesian models
+  - 5 · Comprobar identificabilidad | Model identifiability
+  - Modelo de difusión de deriva | Drift-diffusion model
+  - Teoría de detección de señales | Detection theory
+  - Ley de Weber-Fechner | Weber–Fechner law
+  - Cognición bayesiana | Bayesian approaches to brain function
+  - Modelo bayesiano jerárquico | Bayesian hierarchical modeling
+  - Comparación de modelos | Model selection

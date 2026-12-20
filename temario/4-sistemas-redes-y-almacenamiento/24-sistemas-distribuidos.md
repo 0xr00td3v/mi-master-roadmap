@@ -1,0 +1,103 @@
+---
+area: 24
+base: 20, 22
+nota: Para los protocolos de almacenamiento, añade 23.
+prueba: Simula tres réplicas. Introduce retrasos y mensajes duplicados y comprueba qué operaciones son idempotentes.
+materiales: 136, 137, 194
+---
+# Sistemas distribuidos | Distributed systems
+
+- Comunicación | Distributed communication
+  - 1 · Mensajes y fallos parciales | Messages and partial failures
+  - 2 · RPC y serialización | RPC and serialization
+  - 3 · Plazos y reintentos | Timeouts and retries
+  - 4 · Semántica de entrega | Delivery semantics
+  - 5 · Evaluar duplicados tras una caída | Duplicates after a crash
+  - Llamada a procedimiento remoto | Remote procedure call
+  - Sistema distribuido | Distributed computing
+  - Falacias de la computación distribuida | Fallacies of distributed computing
+  - Serialización | Serialization
+  - Semántica al menos una vez | At-least-once delivery
+  - Intermediario de mensajes | Message broker
+  - Publicación-suscripción | Publish–subscribe pattern
+  - Retroceso exponencial | Exponential backoff
+  - Interruptor de circuito | Circuit breaker design pattern
+- Tiempo | Time in distributed systems
+  - 1 · Relojes físicos | Physical clocks
+  - 2 · Orden causal | Causal ordering
+  - 3 · Relojes de Lamport y vectores | Lamport clocks and vector clocks
+  - 4 · Instantáneas distribuidas | Distributed snapshots
+  - 5 · Reconstruir un orden parcial | Partial order reconstruction
+  - Relojes lógicos | Lamport timestamp
+  - Relojes vectoriales | Vector clock
+  - Sincronización de relojes | Clock synchronization
+  - Protocolo de tiempo de precisión | Precision Time Protocol
+  - Relación sucedió antes | Happened-before
+  - Reloj de Lamport | Lamport timestamp
+  - Reloj vectorial | Vector clock
+  - Reloj lógico híbrido | Hybrid logical clock
+  - Algoritmo de Chandy-Lamport | Chandy–Lamport algorithm
+  - TrueTime | Spanner (database)
+- Replicación | Replication
+  - 1 · Primario y seguidores | Primary-backup replication
+  - 2 · Quórums | Quorums
+  - 3 · Consistencia eventual y linealizabilidad | Eventual consistency and linearizability
+  - 4 · CRDT y convergencia | CRDT and convergence
+  - 5 · Validar historiales observados | History checking
+  - Modelos de consistencia | Consistency model
+  - Linealizabilidad | Linearizability
+  - Consistencia secuencial | Sequential consistency
+  - Consistencia causal | Causal consistency
+  - Consistencia eventual | Eventual consistency
+  - Quórum | Quorum (distributed computing)
+  - Tipo de datos replicado sin conflictos | Conflict-free replicated data type
+  - Transformación operacional | Operational transformation
+  - Jepsen | Jepsen (software)
+- Consenso | Consensus
+  - 1 · Acuerdo y líder | Agreement and leader
+  - 2 · Elección y términos | Leader election and terms
+  - 3 · Registro replicado con Raft | Raft replicated log
+  - 4 · Límites del consenso asíncrono | Impossibility of asynchronous consensus
+  - 5 · Comparar progreso bajo particiones | Progress under network partitions
+  - Exclusión mutua distribuida | Distributed mutual exclusion
+  - Elección de líder | Leader election
+  - Problema de los generales bizantinos | Byzantine fault
+  - Paxos | Paxos (computer science)
+  - Raft | Raft (algorithm)
+  - Imposibilidad FLP | Consensus (computer science)
+  - PBFT | Practical Byzantine fault tolerance
+  - Confirmación en dos fases | Two-phase commit protocol
+  - Confirmación en tres fases | Three-phase commit protocol
+  - ZooKeeper | Apache ZooKeeper
+  - Cadena de bloques | Blockchain
+- Partición | Data partitioning
+  - 1 · Distribución por rango | Range partitioning
+  - 2 · Asignación consistente | Consistent hashing
+  - 3 · Reequilibrio | Rebalancing
+  - 4 · Puntos calientes y sesgo | Hot spots and skew
+  - 5 · Medir coste de migración | Migration cost
+  - Fragmentación | Shard (database architecture)
+  - Hashing consistente | Consistent hashing
+  - Hashing de rendezvous | Rendezvous hashing
+  - Tabla hash distribuida | Distributed hash table
+    - Chord | Chord (peer-to-peer)
+    - Kademlia
+  - Dynamo | Dynamo (storage system)
+  - Sistema de archivos distribuido | Distributed file system
+    - Google File System
+    - HDFS | Apache Hadoop
+- Resiliencia | Resilience
+  - 1 · Disponibilidad y fallo | Availability and failure
+  - 2 · Redundancia | Redundancy
+  - 3 · Detección de fallos | Failure detection
+  - 4 · Recuperación y límites de CAP | Recovery and CAP theorem
+  - 5 · Evaluar degradación controlada | Graceful degradation
+  - Modelos de fallo | Fault tolerance
+  - Tolerancia a fallos | Fault tolerance
+  - Teorema CAP | CAP theorem
+  - Teorema PACELC | PACELC theorem
+  - Detector de fallos | Failure detector
+  - Protocolo de chismes | Gossip protocol
+  - Cerebro dividido | Split-brain (computing)
+  - Fencing | Fencing (computing)
+  - Alta disponibilidad | High availability

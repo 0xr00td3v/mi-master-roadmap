@@ -1,0 +1,198 @@
+---
+area: 19
+base: 11, 18
+nota: Para un primer recorrido basta con las nociones de C y representación binaria.
+prueba: Traza una carga de memoria desde la instrucción hasta la RAM y mide el efecto del orden de recorrido de una matriz.
+materiales: 45, 93, 94, 110
+---
+# Arquitectura y microarquitectura | Computer architecture and microarchitecture
+
+- Modelos | Architecture models
+  - 1 · Von Neumann y Harvard | Von Neumann and Harvard architectures
+  - 2 · Programa almacenado | Stored-program computer
+  - 3 · Control cableado y microprogramado | Hardwired and microprogrammed control
+  - 4 · Separación entre ISA y microarquitectura | ISA versus microarchitecture
+  - 5 · Contrastar diseños para una carga | Design trade-offs for a workload
+  - Cuello de botella de von Neumann | Von Neumann bottleneck
+  - Arquitectura Harvard | Harvard architecture
+- CPU | Central processing unit
+  - 1 · Contador y registros | Program counter and registers
+  - 2 · Búsqueda y decodificación | Instruction fetch and decode
+  - 3 · Ejecución y retiro | Execution and retirement
+  - 4 · Excepciones precisas | Precise exceptions
+  - 5 · Analizar trazas de instrucciones | Instruction trace analysis
+  - Ciclo de instrucción | Instruction cycle
+    - Búsqueda de instrucción | Instruction fetch
+    - Decodificación | Instruction decoding
+    - Ejecución | Execution (computing)
+    - Escritura de resultados | Write-back
+  - Ruta de datos | Datapath
+    - Banco de registros | Register file
+      - Registro del procesador | Processor register
+        - Biestable | Flip-flop (electronics)
+          - Latch SR | SR latch
+            - Puerta NAND | NAND gate
+              - Transistor MOSFET | MOSFET
+    - Unidad aritmético-lógica | Arithmetic logic unit
+      - Sumador | Adder (electronics)
+        - Semisumador | Half adder
+        - Sumador completo | Full adder
+        - Sumador con acarreo en cascada | Ripple-carry adder
+        - Sumador con anticipación de acarreo | Carry-lookahead adder
+      - Desplazador de barril | Barrel shifter
+      - Multiplicador binario | Binary multiplier
+      - Banderas de estado | Status register
+    - Unidad de coma flotante | Floating-point unit
+    - Bus | Bus (computing)
+      - Bus de datos | Data bus
+      - Bus de direcciones | Address bus
+      - Bus de control | Control bus
+  - Unidad de control | Control unit
+    - Control cableado | Hardwired control
+    - Microprogramación | Microcode
+    - Contador de programa | Program counter
+    - Registro de instrucción | Instruction register
+  - Reloj | Clock signal
+    - Frecuencia de reloj | Clock rate
+    - Retardo de propagación | Propagation delay
+    - Ruta crítica | Critical path method
+- ISA | Instruction set architecture
+  - 1 · Operaciones y operandos | Operations and operands
+  - 2 · Ensamblador RISC-V | RISC-V assembly
+  - 3 · Saltos, pila y llamadas | Branches, stack and calls
+  - 4 · Extensiones vectoriales | Vector extensions
+  - 5 · Comparar densidad de instrucciones | Code density
+  - Instrucción de máquina | Machine code
+  - Lenguaje ensamblador | Assembly language
+  - Modos de direccionamiento | Addressing mode
+  - Formato de instrucción | Instruction format
+  - RISC | Reduced instruction set computer
+  - CISC | Complex instruction set computer
+  - RISC-V
+  - ARM | ARM architecture family
+  - x86-64
+  - Convención de llamada | Calling convention
+  - Pila de llamadas | Call stack
+- Rendimiento | Computer performance
+  - 1 · Latencia y rendimiento sostenido | Latency and sustained throughput
+  - 2 · CPI y frecuencia | CPI and clock frequency
+  - 3 · Ley de Amdahl | Amdahl law
+  - 4 · Contadores y modelo Roofline | Performance counters and roofline model
+  - 5 · Validar un cuello de botella | Bottleneck validation
+  - Ciclos por instrucción | Cycles per instruction
+  - Instrucciones por segundo | Instructions per second
+  - Ley de Moore | Moore's law
+  - Escalado de Dennard | Dennard scaling
+  - Banco de pruebas de rendimiento | Benchmark (computing)
+  - Modelo roofline | Roofline model
+- Segmentación | Instruction pipelining
+  - 1 · Etapas del cauce | Pipeline stages
+  - 2 · Dependencias y burbujas | Dependencies and pipeline bubbles
+  - 3 · Reenvío y bloqueos | Forwarding and stalls
+  - 4 · Predicción de saltos | Branch prediction
+    - Predictor de dos bits | Saturating counter
+    - Búfer de destinos de salto | Branch target predictor
+  - 5 · Simular penalizaciones del cauce | Pipeline penalty simulation
+  - Etapas del pipeline | Classic RISC pipeline
+  - Riesgos | Hazard (computer architecture)
+    - Riesgo de datos | Data hazard
+    - Riesgo de control | Control hazard
+    - Riesgo estructural | Structural hazard
+  - Adelantamiento | Operand forwarding
+  - Burbuja | Bubble (computing)
+  - Ejecución especulativa | Speculative execution
+- Paralelismo de instrucciones | Instruction-level parallelism
+  - 1 · Independencia | Instruction independence
+  - 2 · Emisión múltiple | Multiple issue
+  - 3 · Renombrado de registros | Register renaming
+  - 4 · Ejecución fuera de orden | Out-of-order execution
+    - Algoritmo de Tomasulo | Tomasulo's algorithm
+    - Renombrado de registros | Register renaming
+    - Búfer de reordenamiento | Re-order buffer
+  - 5 · Estudiar tamaño de ventana | Instruction window size
+  - Superescalar | Superscalar processor
+  - VLIW | Very long instruction word
+  - Multihilo simultáneo | Simultaneous multithreading
+- Jerarquía de memoria | Memory hierarchy
+  - 1 · Localidad | Locality of reference
+  - 2 · Cachés y líneas | Caches and cache lines
+  - 3 · Asociatividad y reemplazo | Associativity and replacement policies
+  - 4 · TLB y precarga | TLB and prefetching
+  - 5 · Modelar fallos de caché | Cache miss modeling
+  - Localidad de referencia | Locality of reference
+  - Memoria caché | CPU cache
+    - Línea de caché | Cache line
+    - Asociatividad | Cache placement policies
+    - Políticas de reemplazo | Cache replacement policies
+    - Escritura directa y diferida | Write-through and write-back
+    - Fallos de caché | Cache miss
+    - Coherencia de caché | Cache coherence
+      - Protocolo MESI | MESI protocol
+  - Memoria principal | Computer memory
+    - SRAM | Static random-access memory
+    - DRAM | Dynamic random-access memory
+      - Refresco de memoria | Memory refresh
+      - DDR SDRAM
+    - Controlador de memoria | Memory controller
+  - Memoria virtual en hardware | Memory management unit
+    - Paginación | Paging
+    - TLB | Translation lookaside buffer
+    - Tabla de páginas | Page table
+  - Almacenamiento secundario | Computer data storage
+    - Disco duro | Hard disk drive
+    - Unidad de estado sólido | Solid-state drive
+      - Memoria flash | Flash memory
+- Entrada y salida | Input/output
+  - 1 · Buses y puertos | Buses and ports
+  - 2 · Interrupciones | Interrupts
+  - 3 · DMA y controladores | DMA and device controllers
+  - 4 · PCIe e IOMMU | PCI Express and IOMMU
+  - 5 · Medir coste de transferencias | Cost of data transfers
+  - Interrupción | Interrupt
+    - Excepción de hardware | Exception handling
+    - Controlador de interrupciones | Programmable interrupt controller
+  - E/S mapeada en memoria | Memory-mapped I/O
+  - Sondeo | Polling (computer science)
+  - Acceso directo a memoria | Direct memory access
+  - PCI Express
+  - USB
+- Multiprocesadores | Multiprocessors
+  - 1 · Núcleos e hilos | Cores and hardware threads
+  - 2 · Memoria compartida | Shared memory
+  - 3 · Coherencia y consistencia | Cache coherence and memory consistency
+  - 4 · NUMA y directorios | NUMA and directory protocols
+  - 5 · Detectar falsa compartición | False sharing
+  - Procesador multinúcleo | Multi-core processor
+  - NUMA | Non-uniform memory access
+  - Modelo de consistencia de memoria | Consistency model
+  - Instrucciones atómicas | Linearizability
+    - Comparar e intercambiar | Compare-and-swap
+- Aceleradores | Hardware accelerators
+  - 1 · CPU y GPU | CPU versus GPU
+  - 2 · SIMD y SIMT | SIMD and SIMT
+  - 3 · Bloques y memoria local | Thread blocks and local memory
+  - 4 · Unidades tensoriales | Tensor processing units
+  - 5 · Comparar rendimiento por vatio | Performance per watt
+  - SIMD | Single instruction, multiple data
+  - GPU | Graphics processing unit
+    - Modelo de ejecución SIMT | Single instruction, multiple threads
+    - CUDA
+  - TPU | Tensor Processing Unit
+  - FPGA | Field-programmable gate array
+- Seguridad del hardware | Hardware security
+  - 1 · Modos de privilegio | Privilege levels
+  - 2 · Aislamiento de memoria | Memory isolation
+  - 3 · Arranque verificado | Verified boot
+  - 4 · Entornos de ejecución confiables | Trusted execution environments
+  - 5 · Evaluar garantías documentadas | Documented security guarantees
+  - Ataque de canal lateral | Side-channel attack
+  - Spectre | Spectre (security vulnerability)
+  - Meltdown | Meltdown (security vulnerability)
+- Energía | Energy and power
+  - 1 · Potencia y calor | Power and heat
+  - 2 · Consumo dinámico y estático | Dynamic and static power
+  - 3 · Escalado de tensión y frecuencia | Dynamic voltage and frequency scaling
+  - 4 · Límites térmicos | Thermal limits
+  - 5 · Medir energía por tarea | Energy per task
+  - Escalado dinámico de frecuencia | Dynamic frequency scaling
+  - Disipación térmica | Thermal design power

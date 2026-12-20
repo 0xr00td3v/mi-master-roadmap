@@ -1,0 +1,141 @@
+---
+area: 23
+base: 10, 12
+nota: Para transacciones concurrentes y réplicas, consulta 21 y 24.
+prueba: Crea un almacén persistente de clave y valor. Añade un índice, interrumpe una escritura de prueba y comprueba qué se recupera.
+materiales: 46, 135, 134, 114, 115
+---
+# Bases de datos y motores de almacenamiento | Databases and storage engines
+
+- Modelo relacional | Relational model
+  - 1 · Tablas y claves | Tables and keys
+  - 2 · Relaciones y restricciones | Relationships and integrity constraints
+  - 3 · Álgebra relacional | Relational algebra
+  - 4 · Dependencias y formas normales | Functional dependencies and normal forms
+  - 5 · Demostrar descomposición sin pérdidas | Lossless-join decomposition
+  - Relación y tupla | Relation (database)
+  - Clave primaria | Primary key
+  - Clave foránea | Foreign key
+  - Normalización | Database normalization
+  - Modelo entidad-relación | Entity–relationship model
+  - Integridad referencial | Referential integrity
+  - Dependencia funcional | Functional dependency
+  - Formas normales | Database normalization
+    - Primera forma normal | First normal form
+    - Segunda forma normal | Second normal form
+    - Tercera forma normal | Third normal form
+    - Forma normal de Boyce-Codd | Boyce–Codd normal form
+  - Cálculo relacional | Relational calculus
+  - Desnormalización | Denormalization
+- SQL
+  - 1 · Selección y filtros | Selection and filtering
+  - 2 · Uniones y agregación | Joins and aggregation
+  - 3 · Ventanas y CTE | Window functions and CTE
+  - 4 · Consultas recursivas | Recursive queries
+  - 5 · Contrastar consultas equivalentes | Equivalent queries
+  - Consultas | Select (SQL)
+  - Uniones | Join (SQL)
+  - Agregación | Aggregate function
+  - Vistas | View (SQL)
+  - SELECT | Select (SQL)
+  - JOIN | Join (SQL)
+  - GROUP BY | Group by (SQL)
+  - Subconsulta | Subquery
+  - Funciones de ventana | Window function (SQL)
+  - Expresión de tabla común | Hierarchical and recursive queries in SQL
+  - Vista | View (SQL)
+  - Procedimiento almacenado | Stored procedure
+  - Disparador | Database trigger
+  - Valor nulo | Null (SQL)
+  - PostgreSQL
+  - SQLite
+- Almacenamiento | Database storage
+  - 1 · Archivo y registro | File and record
+  - 2 · Páginas y ranuras | Pages and slotted pages
+  - 3 · Árboles B+ y LSM | B+ trees and LSM trees
+  - 4 · Compactación y gestor de búferes | Compaction and buffer manager
+  - 5 · Medir amplificación de escritura | Write amplification
+  - Índice | Database index
+  - Almacenamiento por páginas | Page (computer memory)
+  - Registro de escritura anticipada | Write-ahead logging
+  - Motor de almacenamiento | Database engine
+  - Árbol B | B-tree
+  - Árbol LSM | Log-structured merge-tree
+  - Página de datos | Page (computer memory)
+  - Gestor de búfer | Database buffer
+  - Almacenamiento por columnas | Column-oriented DBMS
+  - Índice hash | Hash table
+  - Índice de mapa de bits | Bitmap index
+  - RocksDB
+- Consultas | Query processing
+  - 1 · Análisis y plan | Parsing and query plan
+  - 2 · Índices y selectividad | Indexes and selectivity
+  - 3 · Estrategias de unión | Join algorithms
+  - 4 · Optimización por costes | Cost-based optimization
+  - 5 · Explicar errores de cardinalidad | Cardinality estimation errors
+  - Plan de consulta | Query plan
+  - Optimizador de consultas | Query optimization
+  - Procesamiento de consultas | Query processing
+  - Optimización de consultas | Query optimization
+  - Plan de ejecución | Query plan
+  - Unión por bucles anidados | Nested loop join
+  - Unión por hash | Hash join
+  - Unión por mezcla | Sort-merge join
+  - Estimación de cardinalidad | Cardinality estimation
+  - Ejecución vectorizada | Vectorized query execution
+  - Compilación de consultas | Query compilation
+- Transacciones | Database transactions
+  - 1 · Atomicidad y durabilidad | Atomicity and durability
+  - 2 · Aislamiento y anomalías | Isolation levels and anomalies
+  - 3 · Bloqueos y MVCC | Locking and MVCC
+  - 4 · Serialización y recuperación WAL | Serializability and WAL recovery
+  - 5 · Comprobar historias concurrentes | Concurrent history checking
+  - ACID
+  - Niveles de aislamiento | Isolation (database systems)
+  - Control de concurrencia multiversión | Multiversion concurrency control
+  - Bloqueo en dos fases | Two-phase locking
+  - Recuperación ante fallos | Algorithms for Recovery and Isolation Exploiting Semantics
+  - Transacción | Database transaction
+  - Aislamiento de transacciones | Isolation (database systems)
+  - Lectura sucia | Dirty read
+  - Aislamiento de instantánea | Snapshot isolation
+  - Serializabilidad | Serializability
+  - Control de concurrencia | Concurrency control
+  - Control de concurrencia optimista | Optimistic concurrency control
+  - ARIES | Algorithms for Recovery and Isolation Exploiting Semantics
+  - Registro de escritura anticipada | Write-ahead logging
+- Otros modelos | Non-relational data models
+  - 1 · Clave-valor | Key-value store
+  - 2 · Documentos y columnas | Document and column-family stores
+  - 3 · Grafos y series temporales | Graph databases and time series databases
+  - 4 · Almacenamiento poliglota | Polyglot persistence
+  - 5 · Medir coste de cambiar de modelo | Cost of switching data models
+  - Documentos | Document-oriented database
+  - Grafos | Graph database
+  - Columnar | Column-oriented DBMS
+  - NoSQL
+  - Base de datos clave-valor | Key–value database
+  - Base de datos documental | Document-oriented database
+    - MongoDB
+  - Base de datos orientada a grafos | Graph database
+    - Neo4j
+    - Cypher | Cypher (query language)
+  - Base de datos de series temporales | Time series database
+  - Base de datos vectorial | Vector database
+  - Base de datos en memoria | In-memory database
+- Bases distribuidas | Distributed databases
+  - 1 · Réplica y partición | Replication and partitioning
+  - 2 · Claves de distribución | Distribution keys
+  - 3 · Confirmación en dos fases | Two-phase commit
+  - 4 · Transacciones geodistribuidas | Geo-distributed transactions
+  - 5 · Medir conflictos y disponibilidad | Conflicts and availability
+  - Replicación | Replication (computing)
+  - Particionado | Shard (database architecture)
+  - Teorema CAP | CAP theorem
+  - Base de datos distribuida | Distributed database
+  - Replicación de bases de datos | Database replication
+  - NewSQL
+  - Spanner | Spanner (database)
+  - CockroachDB
+  - Cassandra | Apache Cassandra
+  - Transacciones distribuidas | Distributed transaction

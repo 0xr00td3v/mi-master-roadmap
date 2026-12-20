@@ -1,0 +1,114 @@
+---
+area: 21
+base: 12, 20
+nota: Para el rendimiento de GPU y cachés, añade 19.
+prueba: Paraleliza un histograma. Comprueba igualdad con la salida secuencial y explica la aceleración con uno, dos y cuatro trabajadores.
+materiales: 90, 109, 110, 94
+---
+# Concurrencia, paralelismo y HPC | Concurrency, parallelism and high-performance computing
+
+- Concurrencia | Concurrency
+  - 1 · Procesos e hilos | Processes and threads
+  - 2 · Intercalado y carreras | Interleaving and race conditions
+  - 3 · Exclusión mutua | Mutual exclusion
+  - 4 · Interbloqueo e inanición | Deadlock and starvation
+  - 5 · Reproducir un intercalado fallido | Reproducing a failing interleaving
+  - Programación concurrente | Concurrent computing
+  - Hilo de ejecución | Thread (computing)
+  - POSIX threads | Pthreads
+  - Hilos verdes | Green thread
+  - Corrutina | Coroutine
+  - Async/await
+  - Condición de carrera | Race condition
+  - Carrera de datos | Data race
+  - ThreadSanitizer
+  - Bloqueo activo | Livelock
+  - Inanición | Starvation (computer science)
+  - Condiciones de Coffman | Deadlock (computer science)
+- Sincronización | Synchronization
+  - 1 · Sección crítica | Critical section
+  - 2 · Mutex y semáforos | Mutexes and semaphores
+  - 3 · Barreras y monitores | Barriers and monitors
+  - 4 · Atómicos y orden de memoria | Atomics and memory ordering
+  - 5 · Comparar garantías de progreso | Progress guarantees
+  - Condición de carrera | Race condition
+  - Exclusión mutua | Mutual exclusion
+  - Semáforo | Semaphore (programming)
+  - Monitor | Monitor (synchronization)
+  - Interbloqueo | Deadlock
+  - Problema de los filósofos | Dining philosophers problem
+  - Estructuras sin bloqueo | Non-blocking algorithm
+  - Mutex | Lock (computer science)
+  - Cerrojo giratorio | Spinlock
+  - Variable de condición | Condition variable
+  - Barrera | Barrier (computer science)
+  - Cerrojo de lectura y escritura | Readers–writer lock
+  - Comparar e intercambiar | Compare-and-swap
+  - Problema ABA | ABA problem
+  - Algoritmos sin bloqueo | Non-blocking algorithm
+  - Modelo de memoria de C11 | Memory model (programming)
+  - Barrera de memoria | Memory barrier
+  - RCU | Read-copy-update
+  - Memoria transaccional | Transactional memory
+- Modelos | Concurrency models
+  - 1 · Tareas independientes | Independent tasks
+  - 2 · Productor y consumidor | Producer-consumer problem
+  - 3 · Actores y canales | Actors and channels
+  - 4 · Robo de trabajo | Work stealing
+  - 5 · Medir equilibrio de carga | Load balancing
+  - Taxonomía de Flynn | Flynn's taxonomy
+  - Ley de Gustafson | Gustafson's law
+  - Modelo de actores | Actor model
+  - Procesos secuenciales comunicantes | Communicating sequential processes
+  - Canales de Go | Go (programming language)
+  - Futuros y promesas | Futures and promises
+  - Grupo de hilos | Thread pool
+  - Fork-join | Fork–join model
+  - Modelo BSP | Bulk synchronous parallel
+  - Modelo PRAM | Parallel RAM
+- Paralelismo de datos | Data parallelism
+  - 1 · Partición | Data partitioning
+  - 2 · Mapeo y reducción | Map and reduce
+  - 3 · Prefijos paralelos | Parallel prefix sum
+  - 4 · Algoritmos sensibles a caché | Cache-oblivious algorithms
+  - 5 · Contrastar tráfico de memoria | Memory traffic
+  - Paralelismo de tareas | Task parallelism
+  - MapReduce
+  - Vectorización SIMD | Automatic vectorization
+  - Suma de prefijos | Prefix sum
+  - Reducción paralela | Reduction operator
+  - Algoritmo vergonzosamente paralelo | Embarrassingly parallel
+  - Algoritmos ajenos a la caché | Cache-oblivious algorithm
+  - Multiplicación de matrices por bloques | Loop nest optimization
+- GPU | GPU programming
+  - 1 · Hilos y bloques | Threads and blocks
+  - 2 · Transferencias | Host-device transfers
+  - 3 · Acceso coalescente | Memory coalescing
+  - 4 · Fusión de núcleos y ocupación | Kernel fusion and occupancy
+  - 5 · Analizar trazas de ejecución | GPU execution traces
+  - GPGPU | General-purpose computing on graphics processing units
+  - CUDA
+  - OpenCL
+  - Warp | Single instruction, multiple threads
+  - Memoria compartida de GPU | GPU memory hierarchy
+  - Ocupación de la GPU | Occupancy (GPU)
+  - Divergencia de hilos | Thread divergence
+  - Tensor Cores | Tensor core
+  - ROCm
+- HPC | High-performance computing
+  - 1 · Nodo y clúster | Node and cluster
+  - 2 · Mensajes MPI | MPI message passing
+  - 3 · Colectivas y dominios | Collective operations and domain decomposition
+  - 4 · Escalado fuerte y débil | Strong and weak scaling
+  - 5 · Medir coste de comunicación | Communication cost
+  - OpenMP
+  - MPI | Message Passing Interface
+  - Computación de alto rendimiento | High-performance computing
+  - Supercomputadora | Supercomputer
+  - Red de interconexión | Interconnect (integrated circuits)
+    - InfiniBand
+  - Slurm | Slurm Workload Manager
+  - LINPACK | LINPACK benchmarks
+  - TOP500
+  - BLAS | Basic Linear Algebra Subprograms
+  - LAPACK
