@@ -3,139 +3,481 @@ area: 23
 base: 10, 12
 nota: Para transacciones concurrentes y réplicas, consulta 21 y 24.
 prueba: Crea un almacén persistente de clave y valor. Añade un índice, interrumpe una escritura de prueba y comprueba qué se recupera.
-materiales: 46, 135, 134, 114, 115
+materiales: 46, 135, 134, 114, 115, 409, 410, 415
 ---
 # Bases de datos y motores de almacenamiento | Databases and storage engines
 
 - Modelo relacional | Relational model
-  - 1 · Tablas y claves | Tables and keys
-  - 2 · Relaciones y restricciones | Relationships and integrity constraints
-  - 3 · Álgebra relacional | Relational algebra
-  - 4 · Dependencias y formas normales | Functional dependencies and normal forms
-  - 5 · Demostrar descomposición sin pérdidas | Lossless-join decomposition
-  - Relación y tupla | Relation (database)
-  - Clave primaria | Primary key
-  - Clave foránea | Foreign key
-  - Normalización | Database normalization
-  - Modelo entidad-relación | Entity–relationship model
-  - Integridad referencial | Referential integrity
-  - Dependencia funcional | Functional dependency
-  - Formas normales | Database normalization
-    - Primera forma normal | First normal form
-    - Segunda forma normal | Second normal form
-    - Tercera forma normal | Third normal form
-    - Forma normal de Boyce-Codd | Boyce–Codd normal form
-  - Cálculo relacional | Relational calculus
-  - Desnormalización | Denormalization
-- SQL
-  - 1 · Selección y filtros | Selection and filtering
-  - 2 · Uniones y agregación | Joins and aggregation
-  - 3 · Ventanas y CTE | Window functions and CTE
-  - 4 · Consultas recursivas | Recursive queries
-  - 5 · Contrastar consultas equivalentes | Equivalent queries
-  - Consultas | Select (SQL)
-  - Uniones | Join (SQL)
-  - Agregación | Aggregate function
-  - Vistas | View (SQL)
-  - SELECT | Select (SQL)
-  - JOIN | Join (SQL)
-  - GROUP BY | Group by (SQL)
-  - Subconsulta | Subquery
-  - Funciones de ventana | Window function (SQL)
-  - Expresión de tabla común | Hierarchical and recursive queries in SQL
-  - Vista | View (SQL)
-  - Procedimiento almacenado | Stored procedure
-  - Disparador | Database trigger
-  - Valor nulo | Null (SQL)
-  - PostgreSQL
-  - SQLite
+  - 1 · Tablas y claves | Tables and keys {tablas-y-claves}
+    - Clave candidata | Candidate key
+    - Superclave | Superkey
+    - Clave compuesta | Composite key
+    - Clave sustituta | Surrogate key
+    - Clave primaria | Primary key
+    - Clave foránea | Foreign key
+  - 2 · Relaciones y restricciones | Relationships and integrity constraints {relaciones-y-restricciones}
+    - Restricciones SQL | SQL constraints
+      - NOT NULL | NOT NULL
+      - UNIQUE | UNIQUE
+      - PRIMARY KEY | PRIMARY KEY
+      - FOREIGN KEY | FOREIGN KEY
+      - CHECK | CHECK {check-a23}
+      - EXCLUDE | EXCLUDE
+    - CREATE · PostgreSQL | CREATE · PostgreSQL
+      - CREATE ACCESS METHOD … CREATE FOREIGN TABLE | CREATE ACCESS METHOD … CREATE FOREIGN TABLE
+        - CREATE ACCESS METHOD | CREATE ACCESS METHOD
+        - CREATE AGGREGATE | CREATE AGGREGATE
+        - CREATE CAST | CREATE CAST
+        - CREATE COLLATION | CREATE COLLATION
+        - CREATE CONVERSION | CREATE CONVERSION
+        - CREATE DATABASE | CREATE DATABASE
+        - CREATE DOMAIN | CREATE DOMAIN
+        - CREATE EVENT TRIGGER | CREATE EVENT TRIGGER
+        - CREATE EXTENSION | CREATE EXTENSION
+        - CREATE FOREIGN DATA WRAPPER | CREATE FOREIGN DATA WRAPPER
+        - CREATE FOREIGN TABLE | CREATE FOREIGN TABLE
+      - CREATE FUNCTION … CREATE PUBLICATION | CREATE FUNCTION … CREATE PUBLICATION
+        - CREATE FUNCTION | CREATE FUNCTION
+        - CREATE GROUP | CREATE GROUP
+        - CREATE INDEX | CREATE INDEX
+        - CREATE LANGUAGE | CREATE LANGUAGE
+        - CREATE MATERIALIZED VIEW | CREATE MATERIALIZED VIEW
+        - CREATE OPERATOR | CREATE OPERATOR
+        - CREATE OPERATOR CLASS | CREATE OPERATOR CLASS
+        - CREATE OPERATOR FAMILY | CREATE OPERATOR FAMILY
+        - CREATE POLICY | CREATE POLICY
+        - CREATE PROCEDURE | CREATE PROCEDURE
+        - CREATE PUBLICATION | CREATE PUBLICATION
+      - CREATE ROLE … CREATE TEXT SEARCH CONFIGURATION | CREATE ROLE … CREATE TEXT SEARCH CONFIGURATION
+        - CREATE ROLE | CREATE ROLE
+        - CREATE RULE | CREATE RULE
+        - CREATE SCHEMA | CREATE SCHEMA
+        - CREATE SEQUENCE | CREATE SEQUENCE
+        - CREATE SERVER | CREATE SERVER
+        - CREATE STATISTICS | CREATE STATISTICS
+        - CREATE SUBSCRIPTION | CREATE SUBSCRIPTION
+        - CREATE TABLE | CREATE TABLE
+        - CREATE TABLE AS | CREATE TABLE AS
+        - CREATE TABLESPACE | CREATE TABLESPACE
+        - CREATE TEXT SEARCH CONFIGURATION | CREATE TEXT SEARCH CONFIGURATION
+      - CREATE TEXT SEARCH DICTIONARY … CREATE VIEW | CREATE TEXT SEARCH DICTIONARY … CREATE VIEW
+        - CREATE TEXT SEARCH DICTIONARY | CREATE TEXT SEARCH DICTIONARY
+        - CREATE TEXT SEARCH PARSER | CREATE TEXT SEARCH PARSER
+        - CREATE TEXT SEARCH TEMPLATE | CREATE TEXT SEARCH TEMPLATE
+        - CREATE TRANSFORM | CREATE TRANSFORM
+        - CREATE TRIGGER | CREATE TRIGGER
+        - CREATE TYPE | CREATE TYPE
+        - CREATE USER | CREATE USER
+        - CREATE USER MAPPING | CREATE USER MAPPING
+        - CREATE VIEW | CREATE VIEW
+    - ALTER · PostgreSQL | ALTER · PostgreSQL
+      - ALTER AGGREGATE … ALTER FUNCTION | ALTER AGGREGATE … ALTER FUNCTION
+        - ALTER AGGREGATE | ALTER AGGREGATE
+        - ALTER COLLATION | ALTER COLLATION
+        - ALTER CONVERSION | ALTER CONVERSION
+        - ALTER DATABASE | ALTER DATABASE
+        - ALTER DEFAULT PRIVILEGES | ALTER DEFAULT PRIVILEGES
+        - ALTER DOMAIN | ALTER DOMAIN
+        - ALTER EVENT TRIGGER | ALTER EVENT TRIGGER
+        - ALTER EXTENSION | ALTER EXTENSION
+        - ALTER FOREIGN DATA WRAPPER | ALTER FOREIGN DATA WRAPPER
+        - ALTER FOREIGN TABLE | ALTER FOREIGN TABLE
+        - ALTER FUNCTION | ALTER FUNCTION
+      - ALTER GROUP … ALTER PUBLICATION | ALTER GROUP … ALTER PUBLICATION
+        - ALTER GROUP | ALTER GROUP
+        - ALTER INDEX | ALTER INDEX
+        - ALTER LANGUAGE | ALTER LANGUAGE
+        - ALTER LARGE OBJECT | ALTER LARGE OBJECT
+        - ALTER MATERIALIZED VIEW | ALTER MATERIALIZED VIEW
+        - ALTER OPERATOR | ALTER OPERATOR
+        - ALTER OPERATOR CLASS | ALTER OPERATOR CLASS
+        - ALTER OPERATOR FAMILY | ALTER OPERATOR FAMILY
+        - ALTER POLICY | ALTER POLICY
+        - ALTER PROCEDURE | ALTER PROCEDURE
+        - ALTER PUBLICATION | ALTER PUBLICATION
+      - ALTER ROLE … ALTER TABLESPACE | ALTER ROLE … ALTER TABLESPACE
+        - ALTER ROLE | ALTER ROLE
+        - ALTER ROUTINE | ALTER ROUTINE
+        - ALTER RULE | ALTER RULE
+        - ALTER SCHEMA | ALTER SCHEMA
+        - ALTER SEQUENCE | ALTER SEQUENCE
+        - ALTER SERVER | ALTER SERVER
+        - ALTER STATISTICS | ALTER STATISTICS
+        - ALTER SUBSCRIPTION | ALTER SUBSCRIPTION
+        - ALTER SYSTEM | ALTER SYSTEM
+        - ALTER TABLE | ALTER TABLE
+        - ALTER TABLESPACE | ALTER TABLESPACE
+      - ALTER TEXT SEARCH CONFIGURATION … ALTER VIEW | ALTER TEXT SEARCH CONFIGURATION … ALTER VIEW
+        - ALTER TEXT SEARCH CONFIGURATION | ALTER TEXT SEARCH CONFIGURATION
+        - ALTER TEXT SEARCH DICTIONARY | ALTER TEXT SEARCH DICTIONARY
+        - ALTER TEXT SEARCH PARSER | ALTER TEXT SEARCH PARSER
+        - ALTER TEXT SEARCH TEMPLATE | ALTER TEXT SEARCH TEMPLATE
+        - ALTER TRIGGER | ALTER TRIGGER
+        - ALTER TYPE | ALTER TYPE
+        - ALTER USER | ALTER USER
+        - ALTER USER MAPPING | ALTER USER MAPPING
+        - ALTER VIEW | ALTER VIEW
+    - Modelo entidad-relación | Entity–relationship model
+    - Integridad referencial | Referential integrity
+  - 3 · Álgebra relacional | Relational algebra {algebra-relacional}
+    - Operaciones relacionales | Relational operations
+      - Selección | Selection
+      - Proyección | Projection {proyeccion-a23}
+      - Renombrado | Renaming
+      - División relacional | Relational division
+      - Semijoin | Semijoin
+      - Antijoin | Antijoin
+    - Cálculo de tuplas | Tuple relational calculus
+    - Cálculo de dominios | Domain relational calculus
+    - Relación y tupla | Relation (database)
+    - Cálculo relacional | Relational calculus
+  - 4 · Dependencias y formas normales | Functional dependencies and normal forms {dependencias-y-formas-normales}
+    - Dependencia parcial | Partial dependency
+    - Dependencia transitiva | Transitive dependency {dependencia-transitiva-a23}
+    - Dependencia multivaluada | Multivalued dependency
+    - Formas normales | Database normalization {formas-normales-modelo-relacional}
+      - Primera forma normal | First normal form
+      - Segunda forma normal | Second normal form
+      - Tercera forma normal | Third normal form
+      - Forma normal de Boyce-Codd | Boyce–Codd normal form
+      - 1NF | 1NF
+      - 2NF | 2NF
+      - 3NF | 3NF
+      - BCNF | BCNF
+      - 4NF | 4NF
+      - 5NF | 5NF
+      - 6NF | 6NF
+    - Normalización | Database normalization
+    - Dependencia funcional | Functional dependency
+  - 5 · Demostrar descomposición sin pérdidas | Lossless-join decomposition {demostrar-descomposicion-sin-perdidas}
+    - Chase | Chase
+    - Clausura de atributos | Attribute closure
+    - Preservación de dependencias | Dependency preservation
+    - Recubrimiento mínimo | Minimal cover
+    - Desnormalización | Denormalization
+- SQL | SQL
+  - 1 · Selección y filtros | Selection and filtering {seleccion-y-filtros}
+    - Cláusulas SELECT | SELECT clauses
+      - DISTINCT | DISTINCT
+      - FROM | FROM
+      - WHERE | WHERE
+      - ORDER BY | ORDER BY
+      - LIMIT | LIMIT
+      - OFFSET | OFFSET
+      - FETCH | FETCH {fetch-a23}
+    - Predicados SQL | SQL predicates
+      - BETWEEN | BETWEEN
+      - IN | IN
+      - LIKE | LIKE
+      - ILIKE | ILIKE
+      - EXISTS | EXISTS
+      - IS NULL | IS NULL
+    - Operadores de conjuntos | Set operators
+      - UNION | UNION
+      - INTERSECT | INTERSECT
+      - EXCEPT | EXCEPT
+    - Consultas | Select (SQL)
+    - SELECT | Select (SQL)
+  - 2 · Uniones y agregación | Joins and aggregation {uniones-y-agregacion}
+    - Tipos de JOIN | SQL joins
+      - INNER JOIN | INNER JOIN
+      - LEFT JOIN | LEFT JOIN
+      - RIGHT JOIN | RIGHT JOIN
+      - FULL JOIN | FULL JOIN
+      - CROSS JOIN | CROSS JOIN
+      - LATERAL | LATERAL
+    - Agregados SQL | SQL aggregates
+      - COUNT | COUNT
+      - SUM | SUM
+      - AVG | AVG
+      - MAX | MAX
+      - MIN | MIN
+      - STRING_AGG | STRING_AGG
+      - ARRAY_AGG | ARRAY_AGG
+      - BOOL_AND | BOOL_AND
+      - STDDEV | STDDEV
+      - VARIANCE | VARIANCE
+    - Agrupación SQL | SQL grouping
+      - GROUP BY | GROUP BY {group-by-a23}
+      - HAVING | HAVING
+      - ROLLUP | ROLLUP
+      - CUBE | CUBE
+      - GROUPING SETS | GROUPING SETS
+    - Uniones | Join (SQL) {uniones-sql}
+    - Agregación | Aggregate function
+    - JOIN | Join (SQL)
+    - GROUP BY | Group by (SQL)
+  - 3 · Ventanas y CTE | Window functions and CTE {ventanas-y-cte}
+    - Funciones de ventana | Window function (SQL)
+      - ROW_NUMBER | ROW_NUMBER
+      - RANK | RANK
+      - DENSE_RANK | DENSE_RANK
+      - NTILE | NTILE
+      - LAG | LAG
+      - LEAD | LEAD
+      - FIRST_VALUE | FIRST_VALUE
+      - LAST_VALUE | LAST_VALUE
+      - NTH_VALUE | NTH_VALUE
+      - CUME_DIST | CUME_DIST
+      - PERCENT_RANK | PERCENT_RANK
+    - Marco de ventana | Window frame
+      - ROWS | ROWS
+      - RANGE | RANGE
+      - GROUPS | GROUPS {groups-a23}
+    - CTE materializada | Materialized CTE
+    - Vistas | View (SQL)
+    - Vista | View (SQL)
+    - Valor nulo | Null (SQL)
+  - 4 · Consultas recursivas | Recursive queries {consultas-recursivas}
+    - WITH RECURSIVE | WITH RECURSIVE
+    - SEARCH DEPTH FIRST | SEARCH DEPTH FIRST
+    - SEARCH BREADTH FIRST | SEARCH BREADTH FIRST
+    - CYCLE | CYCLE
+    - Subconsulta | Subquery
+    - Expresión de tabla común | Hierarchical and recursive queries in SQL
+    - Procedimiento almacenado | Stored procedure
+  - 5 · Contrastar consultas equivalentes | Equivalent queries {contrastar-consultas-equivalentes}
+    - Semántica multiconjunto | Bag semantics
+    - Lógica ternaria SQL | SQL three-valued logic
+    - EXCEPT ALL | EXCEPT ALL
+    - Disparador | Database trigger
+    - PostgreSQL | PostgreSQL
+    - SQLite | SQLite
 - Almacenamiento | Database storage
-  - 1 · Archivo y registro | File and record
-  - 2 · Páginas y ranuras | Pages and slotted pages
-  - 3 · Árboles B+ y LSM | B+ trees and LSM trees
-  - 4 · Compactación y gestor de búferes | Compaction and buffer manager
-  - 5 · Medir amplificación de escritura | Write amplification
-  - Índice | Database index
-  - Almacenamiento por páginas | Page (computer memory)
-  - Registro de escritura anticipada | Write-ahead logging
-  - Motor de almacenamiento | Database engine
-  - Árbol B | B-tree
-  - Árbol LSM | Log-structured merge-tree
-  - Página de datos | Page (computer memory)
-  - Gestor de búfer | Database buffer
-  - Almacenamiento por columnas | Column-oriented DBMS
-  - Índice hash | Hash table
-  - Índice de mapa de bits | Bitmap index
-  - RocksDB
-- Consultas | Query processing
-  - 1 · Análisis y plan | Parsing and query plan
-  - 2 · Índices y selectividad | Indexes and selectivity
-  - 3 · Estrategias de unión | Join algorithms
-  - 4 · Optimización por costes | Cost-based optimization
-  - 5 · Explicar errores de cardinalidad | Cardinality estimation errors
-  - Plan de consulta | Query plan
-  - Optimizador de consultas | Query optimization
-  - Procesamiento de consultas | Query processing
-  - Optimización de consultas | Query optimization
-  - Plan de ejecución | Query plan
-  - Unión por bucles anidados | Nested loop join
-  - Unión por hash | Hash join
-  - Unión por mezcla | Sort-merge join
-  - Estimación de cardinalidad | Cardinality estimation
-  - Ejecución vectorizada | Vectorized query execution
-  - Compilación de consultas | Query compilation
+  - 1 · Archivo y registro | File and record {archivo-y-registro}
+    - Archivo montículo | Heap file
+    - Registro de longitud fija | Fixed-length record
+    - Registro variable | Variable-length record
+    - Índice | Database index
+    - Registro de escritura anticipada | Write-ahead logging
+    - Motor de almacenamiento | Database engine
+  - 2 · Páginas y ranuras | Pages and slotted pages {paginas-y-ranuras}
+    - Cabecera de página | Page header
+    - Directorio de ranuras | Slot directory
+    - Mapa de espacio libre | Free space map
+    - TOAST | TOAST
+    - Almacenamiento por páginas | Page (computer memory)
+    - Página de datos | Page (computer memory)
+    - Índice hash | Hash table
+  - 3 · Árboles B+ y LSM | B+ trees and LSM trees {arboles-b-y-lsm}
+    - Memtable | Memtable
+    - SSTable | SSTable
+    - Fence pointer | Fence pointer
+    - Separador interno | Separator key
+    - Árbol B | B-tree {arbol-b-almacenamiento}
+    - Árbol LSM | Log-structured merge-tree
+    - RocksDB | RocksDB
+  - 4 · Compactación y gestor de búferes | Compaction and buffer manager {compactacion-y-gestor-de-buferes}
+    - Políticas de compactación | Compaction strategies
+      - Leveled | Leveled
+      - Size-tiered | Size-tiered
+      - Universal compaction | Universal compaction
+      - FIFO compaction | FIFO compaction
+    - Pin de página | Page pin
+    - LRU-K | LRU-K
+    - ARC | ARC
+    - Gestor de búfer | Database buffer
+    - Almacenamiento por columnas | Column-oriented DBMS
+    - Índice de mapa de bits | Bitmap index
+  - 5 · Medir amplificación de escritura | Write amplification {medir-amplificacion-de-escritura}
+    - Amplificación de lectura | Read amplification
+    - Amplificación de espacio | Space amplification
+    - RocksDB statistics | RocksDB statistics
+- Consultas | Query processing {consultas-bases-de-datos-y-motores-de-almacenamiento}
+  - 1 · Análisis y plan | Parsing and query plan {analisis-y-plan}
+    - Árbol de consulta | Query tree
+    - Plan lógico | Logical plan
+    - Plan físico | Physical plan
+    - EXPLAIN ANALYZE | EXPLAIN ANALYZE
+    - Plan de consulta | Query plan
+    - Procesamiento de consultas | Query processing
+    - Plan de ejecución | Query plan
+  - 2 · Índices y selectividad | Indexes and selectivity {indices-y-selectividad}
+    - Índices PostgreSQL | PostgreSQL indexes
+      - B-tree | B-tree
+      - GiST | GiST
+      - SP-GiST | SP-GiST
+      - GIN | GIN
+      - BRIN | BRIN
+      - Hash | Hash
+    - Índice parcial | Partial index
+    - Índice de cobertura | Covering index
+  - 3 · Estrategias de unión | Join algorithms {estrategias-de-union}
+    - Nested Loop | Nested Loop
+    - Hash Join | Hash Join
+    - Merge Join | Merge Join
+    - Index Nested Loop | Index Nested Loop
+    - Unión por bucles anidados | Nested loop join
+    - Unión por hash | Hash join
+    - Unión por mezcla | Sort-merge join
+  - 4 · Optimización por costes | Cost-based optimization {optimizacion-por-costes}
+    - Costes PostgreSQL | PostgreSQL planner costs
+      - seq_page_cost | seq_page_cost
+      - random_page_cost | random_page_cost
+      - cpu_tuple_cost | cpu_tuple_cost
+      - cpu_index_tuple_cost | cpu_index_tuple_cost
+      - cpu_operator_cost | cpu_operator_cost
+    - Selinger | Selinger
+    - GEQO | GEQO
+    - Optimizador de consultas | Query optimization
+    - Optimización de consultas | Query optimization
+    - Ejecución vectorizada | Vectorized query execution
+    - Compilación de consultas | Query compilation
+  - 5 · Explicar errores de cardinalidad | Cardinality estimation errors {explicar-errores-de-cardinalidad}
+    - Histograma de frecuencias | Frequency histogram
+    - MCV | MCV
+    - Estadísticas extendidas | Extended statistics
+    - Q-error | Q-error
+    - Estimación de cardinalidad | Cardinality estimation
 - Transacciones | Database transactions
-  - 1 · Atomicidad y durabilidad | Atomicity and durability
-  - 2 · Aislamiento y anomalías | Isolation levels and anomalies
-  - 3 · Bloqueos y MVCC | Locking and MVCC
-  - 4 · Serialización y recuperación WAL | Serializability and WAL recovery
-  - 5 · Comprobar historias concurrentes | Concurrent history checking
-  - ACID
-  - Niveles de aislamiento | Isolation (database systems)
-  - Control de concurrencia multiversión | Multiversion concurrency control
-  - Bloqueo en dos fases | Two-phase locking
-  - Recuperación ante fallos | Algorithms for Recovery and Isolation Exploiting Semantics
-  - Transacción | Database transaction
-  - Aislamiento de transacciones | Isolation (database systems)
-  - Lectura sucia | Dirty read
-  - Aislamiento de instantánea | Snapshot isolation
-  - Serializabilidad | Serializability
-  - Control de concurrencia | Concurrency control
-  - Control de concurrencia optimista | Optimistic concurrency control
-  - ARIES | Algorithms for Recovery and Isolation Exploiting Semantics
-  - Registro de escritura anticipada | Write-ahead logging
+  - 1 · Atomicidad y durabilidad | Atomicity and durability {atomicidad-y-durabilidad}
+    - Ciclo transaccional | Transaction commands
+      - BEGIN | BEGIN
+      - COMMIT | COMMIT {commit-a23}
+      - ROLLBACK | ROLLBACK
+      - SAVEPOINT | SAVEPOINT
+      - RELEASE | RELEASE {release-a23}
+    - Registro WAL | WAL record
+    - Punto de control | Checkpoint
+    - ACID | ACID
+  - 2 · Aislamiento y anomalías | Isolation levels and anomalies {aislamiento-y-anomalias}
+    - Niveles SQL | SQL isolation levels
+      - Read uncommitted | Read uncommitted
+      - Read committed | Read committed
+      - Repeatable read | Repeatable read
+      - Serializable | Serializable
+    - Anomalías de lectura | Read anomalies
+      - Lectura sucia | Dirty read {lectura-sucia-a23}
+      - Lectura no repetible | Non-repeatable read
+      - Lectura fantasma | Phantom read
+    - Write skew | Write skew
+    - Niveles de aislamiento | Isolation (database systems)
+    - Aislamiento de transacciones | Isolation (database systems)
+    - Lectura sucia | Dirty read
+    - Aislamiento de instantánea | Snapshot isolation
+  - 3 · Bloqueos y MVCC | Locking and MVCC {bloqueos-y-mvcc}
+    - 2PL | 2PL
+    - SS2PL | SS2PL
+    - Marcas de versión | Tuple version metadata
+      - xmin | xmin
+      - xmax | xmax
+      - cmin | cmin
+      - cmax | cmax
+      - ctid | ctid
+    - Control de concurrencia multiversión | Multiversion concurrency control
+    - Bloqueo en dos fases | Two-phase locking
+    - Transacción | Database transaction
+    - Control de concurrencia | Concurrency control
+  - 4 · Serialización y recuperación WAL | Serializability and WAL recovery {serializacion-y-recuperacion-wal}
+    - ARIES | Algorithms for Recovery and Isolation Exploiting Semantics
+      - Fase de análisis | Analysis phase
+      - Rehacer | Redo
+      - Deshacer | Undo
+    - SSI | SSI
+    - LSN | LSN
+    - Recuperación ante fallos | Algorithms for Recovery and Isolation Exploiting Semantics
+    - Serializabilidad | Serializability
+  - 5 · Comprobar historias concurrentes | Concurrent history checking {comprobar-historias-concurrentes}
+    - Grafo de precedencias | Precedence graph
+    - Serialización por conflictos | Conflict serializability
+    - Hermitage | Hermitage
+    - Elle | Elle
+    - Control de concurrencia optimista | Optimistic concurrency control
+    - Registro de escritura anticipada | Write-ahead logging {registro-de-escritura-anticipada-transacciones}
 - Otros modelos | Non-relational data models
-  - 1 · Clave-valor | Key-value store
-  - 2 · Documentos y columnas | Document and column-family stores
-  - 3 · Grafos y series temporales | Graph databases and time series databases
-  - 4 · Almacenamiento poliglota | Polyglot persistence
-  - 5 · Medir coste de cambiar de modelo | Cost of switching data models
-  - Documentos | Document-oriented database
-  - Grafos | Graph database
-  - Columnar | Column-oriented DBMS
-  - NoSQL
-  - Base de datos clave-valor | Key–value database
-  - Base de datos documental | Document-oriented database
-    - MongoDB
-  - Base de datos orientada a grafos | Graph database
-    - Neo4j
-    - Cypher | Cypher (query language)
-  - Base de datos de series temporales | Time series database
-  - Base de datos vectorial | Vector database
-  - Base de datos en memoria | In-memory database
+  - 1 · Clave-valor | Key-value store {clave-valor}
+    - Cadenas en Redis | Redis strings
+      - GET | GET {get-a23}
+      - SET | SET
+      - MGET | MGET
+      - MSET | MSET
+      - INCR | INCR
+      - DECR | DECR
+      - APPEND | APPEND
+      - GETRANGE | GETRANGE
+      - SETRANGE | SETRANGE
+      - STRLEN | STRLEN {strlen-a23}
+    - Conjuntos Redis | Redis sets
+      - SADD | SADD
+      - SREM | SREM
+      - SINTER | SINTER
+      - SUNION | SUNION
+      - SDIFF | SDIFF
+      - SISMEMBER | SISMEMBER
+      - SCARD | SCARD
+    - Hashes Redis | Redis hashes
+      - HGET | HGET
+      - HSET | HSET
+      - HDEL | HDEL
+      - HGETALL | HGETALL
+      - HKEYS | HKEYS
+      - HVALS | HVALS
+      - HSCAN | HSCAN
+    - NoSQL | NoSQL
+    - Base de datos clave-valor | Key–value database
+  - 2 · Documentos y columnas | Document and column-family stores {documentos-y-columnas}
+    - BSON | BSON
+    - JSONB | JSONB
+    - Cassandra | Cassandra {cassandra-a23}
+    - CouchDB | CouchDB
+    - MongoDB | MongoDB {mongodb-a23}
+    - Documentos | Document-oriented database
+    - Columnar | Column-oriented DBMS
+    - Base de datos documental | Document-oriented database
+      - MongoDB | MongoDB
+  - 3 · Grafos y series temporales | Graph databases and time series databases {grafos-y-series-temporales}
+    - Neo4j | Neo4j {neo4j-a23}
+    - Cypher | Cypher {cypher-a23}
+    - Gremlin | Gremlin
+    - InfluxDB | InfluxDB
+    - TimescaleDB | TimescaleDB
+    - PromQL | PromQL
+    - Grafos | Graph database {grafos-otros-modelos}
+    - Base de datos orientada a grafos | Graph database
+      - Neo4j | Neo4j
+      - Cypher | Cypher (query language)
+    - Base de datos de series temporales | Time series database
+  - 4 · Almacenamiento poliglota | Polyglot persistence {almacenamiento-poliglota}
+    - Persistencia políglota | Polyglot persistence
+    - Trino | Trino
+    - FDW | FDW
+    - Presto | Presto
+    - Base de datos vectorial | Vector database
+  - 5 · Medir coste de cambiar de modelo | Cost of switching data models {medir-coste-de-cambiar-de-modelo}
+    - Migración de esquema | Schema migration
+    - Coste de traducción | Translation cost
+    - Impedancia objeto-relacional | Object–relational impedance mismatch
+    - Base de datos en memoria | In-memory database
 - Bases distribuidas | Distributed databases
-  - 1 · Réplica y partición | Replication and partitioning
-  - 2 · Claves de distribución | Distribution keys
-  - 3 · Confirmación en dos fases | Two-phase commit
-  - 4 · Transacciones geodistribuidas | Geo-distributed transactions
-  - 5 · Medir conflictos y disponibilidad | Conflicts and availability
-  - Replicación | Replication (computing)
-  - Particionado | Shard (database architecture)
-  - Teorema CAP | CAP theorem
-  - Base de datos distribuida | Distributed database
-  - Replicación de bases de datos | Database replication
-  - NewSQL
-  - Spanner | Spanner (database)
-  - CockroachDB
-  - Cassandra | Apache Cassandra
-  - Transacciones distribuidas | Distributed transaction
+  - 1 · Réplica y partición | Replication and partitioning {replica-y-particion}
+    - Partición horizontal | Horizontal partitioning
+    - Partición vertical | Vertical partitioning
+    - Replicación lógica | Logical replication
+    - Replicación | Replication (computing)
+    - Particionado | Shard (database architecture)
+    - Replicación de bases de datos | Database replication
+  - 2 · Claves de distribución | Distribution keys {claves-de-distribucion}
+    - Partición por hash | Hash partitioning
+    - Partición por lista | List partitioning
+    - Colocación por clave | Key colocation
+    - Teorema CAP | CAP theorem
+    - Base de datos distribuida | Distributed database
+  - 3 · Confirmación en dos fases | Two-phase commit {confirmacion-en-dos-fases}
+    - PREPARE TRANSACTION | PREPARE TRANSACTION
+    - COMMIT PREPARED | COMMIT PREPARED
+    - ROLLBACK PREPARED | ROLLBACK PREPARED
+    - Coordinador de transacción | Transaction coordinator
+  - 4 · Transacciones geodistribuidas | Geo-distributed transactions {transacciones-geodistribuidas}
+    - Spanner | Spanner (database)
+    - TrueTime | TrueTime {truetime-a23}
+    - CockroachDB | CockroachDB
+    - Calvin | Calvin
+    - TiDB | TiDB
+    - NewSQL | NewSQL
+    - Transacciones distribuidas | Distributed transaction
+  - 5 · Medir conflictos y disponibilidad | Conflicts and availability {medir-conflictos-y-disponibilidad}
+    - Tasa de abortos | Abort rate
+    - Contención por fila | Row contention
+    - Retraso de réplica | Replica lag
+    - YCSB | YCSB
+    - Cassandra | Apache Cassandra

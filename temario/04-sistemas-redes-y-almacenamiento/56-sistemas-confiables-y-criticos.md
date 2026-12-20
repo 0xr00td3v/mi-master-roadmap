@@ -3,43 +3,185 @@ area: 56
 base: 20, 24, 25
 nota: Empieza por Sistemas operativos y Linux, Sistemas distribuidos, Ingeniería y arquitectura de software.
 prueba: Construye un árbol de fallos de un controlador simulado y demuestra su transición a un estado seguro ante una lectura imposible.
-materiales: 3, 238, 263, 284
+materiales: 3, 238, 263, 284, 420
 ---
 # Sistemas confiables y críticos | Dependable and safety-critical systems
 
 - Fiabilidad | Reliability engineering {fiabilidad-a56}
-  - 1 · Fallo y avería | Fault and failure
-  - 2 · Tiempo medio hasta fallo | Mean time to failure
-  - 3 · Distribución de Weibull | Weibull distribution
-  - 4 · Modelos de riesgos proporcionales | Proportional hazards model
-  - 5 · Estimar tasa de fallo | Failure rate estimation
+  - 1 · Fallo y avería | Fault and failure {fallo-y-averia}
+    - Defecto | Fault
+    - Estado erróneo | Error state
+    - Fallo de servicio | Service failure
+    - Fallo latente | Latent fault
+  - 2 · Tiempo medio hasta fallo | Mean time to failure {tiempo-medio-hasta-fallo}
+    - MTTF | MTTF
+    - MTBF | MTBF
+    - Función de supervivencia | Survival function
+    - Tasa instantánea de fallo | Hazard rate
+  - 3 · Distribución de Weibull | Weibull distribution {distribucion-de-weibull}
+    - Parámetro de forma | Shape parameter
+    - Parámetro de escala | Scale parameter
+    - Curva de bañera | Bathtub curve
+    - Gráfico de Weibull | Weibull plot
+  - 4 · Modelos de riesgos proporcionales | Proportional hazards model {modelos-de-riesgos-proporcionales}
+    - Modelo de Cox | Cox proportional hazards model
+    - Riesgo basal | Baseline hazard
+    - Razón de riesgos | Hazard ratio
+    - Residuos de Schoenfeld | Schoenfeld residuals
+  - 5 · Estimar tasa de fallo | Failure rate estimation {estimar-tasa-de-fallo}
+    - Kaplan-Meier | Kaplan-Meier
+    - Nelson-Aalen | Nelson-Aalen
+    - Censura por la derecha | Right censoring
+    - Ensayo acelerado | Accelerated life testing
 - Disponibilidad | Availability
-  - 1 · Tiempo de actividad | Uptime
-  - 2 · Reparabilidad | Maintainability
-  - 3 · Bloques de fiabilidad | Reliability block diagram
-  - 4 · Fallos de causa común | Common cause failure
-  - 5 · Comparar redundancias | Redundancy evaluation
+  - 1 · Tiempo de actividad | Uptime {tiempo-de-actividad}
+    - Disponibilidad puntual | Point availability
+    - Disponibilidad estacionaria | Steady-state availability
+    - Indisponibilidad | Unavailability
+    - Parada planificada | Planned downtime
+  - 2 · Reparabilidad | Maintainability {reparabilidad}
+    - MTTR | MTTR
+    - MTTD | MTTD
+    - Tiempo logístico | Logistic delay
+    - Tiempo de restauración | Time to restore
+  - 3 · Bloques de fiabilidad | Reliability block diagram {bloques-de-fiabilidad}
+    - Bloques en serie | Series system
+    - Bloques en paralelo | Parallel system
+    - Sistema k de n | k-out-of-n system
+    - Conjunto de corte mínimo | Minimal cut set
+  - 4 · Fallos de causa común | Common cause failure {fallos-de-causa-comun}
+    - Factor beta | Beta factor model
+    - Factor alfa | Alpha factor model
+    - Fallo dependiente | Dependent failure
+    - Fallo en cascada | Cascading failure
+  - 5 · Comparar redundancias | Redundancy evaluation {comparar-redundancias}
+    - Reserva caliente | Hot spare
+    - Reserva tibia | Warm spare
+    - Reserva fría | Cold spare
+    - Redundancia modular | Modular redundancy
 - Tolerancia a fallos | Fault tolerance {tolerancia-a-fallos-a56}
   - 1 · Detección de fallos | Fault detection {deteccion-de-fallos-a56}
-  - 2 · Duplicación | Duplication
-  - 3 · Votación mayoritaria | Triple modular redundancy
-  - 4 · Diversidad de diseño | Design diversity
+    - Temporizador de vigilancia | Watchdog timer {temporizador-de-vigilancia-a56}
+    - Autodiagnóstico | Self-diagnosis
+    - Prueba de plausibilidad | Plausibility check
+    - Detección de discrepancia | Discrepancy detection
+  - 2 · Duplicación | Duplication {duplicacion}
+    - DMR | DMR
+    - Ejecución sincronizada | Lockstep execution
+    - Comparador redundante | Redundant comparator
+    - Replicación temporal | Time redundancy
+  - 3 · Votación mayoritaria | Triple modular redundancy {votacion-mayoritaria}
+    - TMR | TMR {tmr-a56}
+    - Votante mayoritario | Majority voter
+    - Votación mediana | Median voting
+    - Votante distribuido | Distributed voter
+  - 4 · Diversidad de diseño | Design diversity {diversidad-de-diseno}
+    - Programación N versiones | N-version programming
+    - Bloques de recuperación | Recovery blocks
+    - Diversidad funcional | Functional diversity
+    - Diversidad de plataformas | Platform diversity
   - 5 · Evaluar degradación controlada | Graceful degradation {evaluar-degradacion-controlada-a56}
+    - Modo degradado | Degraded mode {modo-degradado-a56}
+    - Operación a prueba de fallos | Fail-safe operation
+    - Operación tras fallo | Fail-operational behavior
+    - Modo de emergencia | Emergency mode
 - Seguridad funcional | Functional safety
-  - 1 · Peligro y daño | Hazard
-  - 2 · Estado seguro | Fail-safe
-  - 3 · IEC 61508 | IEC 61508
-  - 4 · ISO 26262 | ISO 26262
-  - 5 · Contrastar niveles de integridad | Safety integrity level
+  - 1 · Peligro y daño | Hazard {peligro-y-dano}
+    - Fuente de peligro | Hazard source
+    - Situación peligrosa | Hazardous situation
+    - Evento peligroso | Hazardous event
+    - Riesgo residual | Residual risk {riesgo-residual-a56}
+  - 2 · Estado seguro | Fail-safe {estado-seguro}
+    - Parada segura | Safe shutdown {parada-segura-a56}
+    - Función de seguridad | Safety function
+    - Enclavamiento | Interlock
+    - Monitor independiente | Independent monitor
+  - 3 · IEC 61508 | IEC 61508 {iec-61508}
+    - Niveles SIL | Safety integrity levels
+      - SIL1 | SIL1
+      - SIL2 | SIL2
+      - SIL3 | SIL3
+      - SIL4 | SIL4
+    - PFDavg | PFDavg
+    - PFH | PFH
+    - Ciclo de seguridad | Safety lifecycle
+  - 4 · ISO 26262 | ISO 26262 {iso-26262}
+    - HARA | HARA
+    - ASIL | ASIL
+      - ASIL-A | ASIL-A
+      - ASIL-B | ASIL-B
+      - ASIL-C | ASIL-C
+      - ASIL-D | ASIL-D
+    - SPFM | SPFM
+    - LFM | LFM
+    - PMHF | PMHF
+  - 5 · Contrastar niveles de integridad | Safety integrity level {contrastar-niveles-de-integridad}
+    - Integridad sistemática | Systematic safety integrity
+    - Integridad aleatoria | Random hardware integrity
+    - Cobertura diagnóstica | Diagnostic coverage
+    - Fracción de fallos seguros | Safe failure fraction
 - Análisis de peligros | Hazard analysis
-  - 1 · Severidad | Severity
-  - 2 · FMEA | Failure mode and effects analysis
-  - 3 · Árbol de fallos | Fault tree analysis
-  - 4 · Análisis STPA | Systems theoretic process analysis
-  - 5 · Validar escenarios de peligro | Hazard scenario validation
+  - 1 · Severidad | Severity {severidad}
+    - Gravedad de daño | Harm severity
+    - Exposición | Exposure
+    - Controlabilidad | Controllability {controlabilidad-a56}
+    - Probabilidad de ocurrencia | Occurrence probability
+  - 2 · FMEA | Failure mode and effects analysis {fmea}
+    - Modo de fallo | Failure mode
+    - Efecto local | Local effect
+    - Efecto final | End effect
+    - FMECA | FMECA
+    - Número de prioridad de riesgo | Risk priority number
+  - 3 · Árbol de fallos | Fault tree analysis {arbol-de-fallos}
+    - Evento superior | Top event
+    - Evento básico | Basic event
+    - Compuerta de fallo | Fault tree gate
+      - AND | AND {and-a56}
+      - OR | OR {or-a56}
+      - PAND | PAND
+    - Causa mínima | Minimal cause
+  - 4 · Análisis STPA | Systems theoretic process analysis {analisis-stpa}
+    - Restricción de seguridad | Safety constraint
+    - Acción de control insegura | Unsafe control action
+    - Estructura de control | Control structure
+    - Escenario de pérdida | Loss scenario {escenario-de-perdida-a56}
+  - 5 · Validar escenarios de peligro | Hazard scenario validation {validar-escenarios-de-peligro}
+    - Registro de peligros | Hazard log
+    - Barrera preventiva | Preventive barrier
+    - Barrera mitigadora | Mitigation barrier
+    - Análisis bow-tie | Bow-tie analysis
 - Certificación | Certification
-  - 1 · Requisitos de garantía | Assurance requirements
-  - 2 · Trazabilidad de evidencias | Evidence traceability
-  - 3 · DO-178C | DO-178C
-  - 4 · Cobertura MC/DC | Modified condition/decision coverage
-  - 5 · Revisar argumentos de seguridad | Safety case review
+  - 1 · Requisitos de garantía | Assurance requirements {requisitos-de-garantia}
+    - Objetivo de garantía | Assurance objective
+    - Independencia de verificación | Verification independence
+    - Requisito derivado | Derived requirement
+    - Base de certificación | Certification basis
+  - 2 · Trazabilidad de evidencias | Evidence traceability {trazabilidad-de-evidencias}
+    - Matriz de trazabilidad | Traceability matrix {matriz-de-trazabilidad-a56}
+    - Trazabilidad bidireccional | Bidirectional traceability {trazabilidad-bidireccional-a56}
+    - Registro de revisión | Review record {registro-de-revision-a56}
+    - Línea base de evidencia | Evidence baseline
+  - 3 · DO-178C | DO-178C {do-178c}
+    - Niveles de software aeronáutico | Airborne software levels
+      - DAL-A | DAL-A
+      - DAL-B | DAL-B
+      - DAL-C | DAL-C
+      - DAL-D | DAL-D
+      - DAL-E | DAL-E
+    - PSAC | PSAC
+    - SCI | SCI
+    - SAS | SAS
+    - DO-330 | DO-330
+    - DO-331 | DO-331
+    - DO-332 | DO-332
+    - DO-333 | DO-333
+  - 4 · Cobertura MC/DC | Modified condition/decision coverage {cobertura-mc-dc}
+    - Cobertura de sentencias | Statement coverage
+    - Cobertura de decisiones | Decision coverage
+    - MC/DC de causa única | Unique-cause MC/DC
+    - MC/DC de enmascaramiento | Masking MC/DC
+  - 5 · Revisar argumentos de seguridad | Safety case review {revisar-argumentos-de-seguridad}
+    - GSN | GSN
+    - CAE | CAE
+    - Argumento de suficiencia | Sufficiency argument
+    - Derrotador de argumento | Argument defeater

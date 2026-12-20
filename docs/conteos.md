@@ -204,60 +204,60 @@
 | 54 | Computación reversible | — | 26 |
 | 54 | Computación analógica moderna | — | 26 |
 | 54 | Espintrónica | — | 26 |
-| Grupo | **Sistemas, redes y almacenamiento** | 648 | 722 |
-| 20 | **Sistemas operativos y Linux** | 164 | 164 |
-| 20 | Fundamentos | 20 | 20 |
-| 20 | Procesos | 24 | 24 |
-| 20 | Planificación | 19 | 19 |
-| 20 | Memoria virtual | 22 | 22 |
-| 20 | Archivos | 22 | 22 |
-| 20 | Entrada y salida | 15 | 15 |
-| 20 | Linux | 27 | 27 |
-| 20 | Virtualización | 14 | 14 |
-| 21 | **Concurrencia, paralelismo y HPC** | 106 | 106 |
-| 21 | Concurrencia | 18 | 18 |
-| 21 | Sincronización | 25 | 25 |
-| 21 | Modelos | 16 | 16 |
-| 21 | Paralelismo de datos | 14 | 14 |
-| 21 | GPU | 15 | 15 |
-| 21 | HPC | 17 | 17 |
-| 22 | **Redes e Internet** | 149 | 149 |
-| 22 | Capas | 15 | 15 |
-| 22 | Física y enlace | 23 | 23 |
-| 22 | Red | 27 | 27 |
-| 22 | Transporte | 23 | 23 |
-| 22 | Aplicación | 26 | 26 |
-| 22 | Rendimiento | 16 | 16 |
-| 22 | Redes modernas | 18 | 18 |
-| 23 | **Bases de datos y motores de almacenamiento** | 133 | 133 |
-| 23 | Modelo relacional | 20 | 20 |
-| 23 | SQL | 22 | 22 |
-| 23 | Almacenamiento | 18 | 18 |
-| 23 | Consultas | 17 | 17 |
-| 23 | Transacciones | 20 | 20 |
-| 23 | Otros modelos | 19 | 19 |
-| 23 | Bases distribuidas | 16 | 16 |
-| 24 | **Sistemas distribuidos** | 95 | 95 |
-| 24 | Comunicación | 15 | 15 |
-| 24 | Tiempo | 16 | 16 |
-| 24 | Replicación | 15 | 15 |
-| 24 | Consenso | 17 | 17 |
-| 24 | Partición | 16 | 16 |
-| 24 | Resiliencia | 15 | 15 |
-| 55 | **Rendimiento y evaluación de sistemas** | — | 37 |
-| 55 | Teoría de colas | — | 6 |
-| 55 | Modelado analítico | — | 6 |
-| 55 | Simulación discreta | — | 6 |
-| 55 | Medición y benchmarks | — | 6 |
-| 55 | Capacidad | — | 6 |
-| 55 | Diagnóstico del rendimiento | — | 6 |
-| 56 | **Sistemas confiables y críticos** | — | 37 |
-| 56 | Fiabilidad | — | 6 |
-| 56 | Disponibilidad | — | 6 |
-| 56 | Tolerancia a fallos | — | 6 |
-| 56 | Seguridad funcional | — | 6 |
-| 56 | Análisis de peligros | — | 6 |
-| 56 | Certificación | — | 6 |
+| Grupo | **Sistemas, redes y almacenamiento** | 648 | 2598 |
+| 20 | **Sistemas operativos y Linux** | 164 | 599 |
+| 20 | Fundamentos | 20 | 41 |
+| 20 | Procesos | 24 | 183 |
+| 20 | Planificación | 19 | 37 |
+| 20 | Memoria virtual | 22 | 112 |
+| 20 | Archivos | 22 | 43 |
+| 20 | Entrada y salida | 15 | 45 |
+| 20 | Linux | 27 | 101 |
+| 20 | Virtualización | 14 | 36 |
+| 21 | **Concurrencia, paralelismo y HPC** | 106 | 470 |
+| 21 | Concurrencia | 18 | 43 |
+| 21 | Sincronización | 25 | 63 |
+| 21 | Modelos | 16 | 38 |
+| 21 | Paralelismo de datos | 14 | 89 |
+| 21 | GPU | 15 | 40 |
+| 21 | HPC | 17 | 196 |
+| 22 | **Redes e Internet** | 149 | 461 |
+| 22 | Capas | 15 | 38 |
+| 22 | Física y enlace | 23 | 49 |
+| 22 | Red | 27 | 63 |
+| 22 | Transporte | 23 | 84 |
+| 22 | Aplicación | 26 | 161 |
+| 22 | Rendimiento | 16 | 32 |
+| 22 | Redes modernas | 18 | 33 |
+| 23 | **Bases de datos y motores de almacenamiento** | 133 | 475 |
+| 23 | Modelo relacional | 20 | 148 |
+| 23 | SQL | 22 | 88 |
+| 23 | Almacenamiento | 18 | 40 |
+| 23 | Consultas | 17 | 46 |
+| 23 | Transacciones | 20 | 55 |
+| 23 | Otros modelos | 19 | 64 |
+| 23 | Bases distribuidas | 16 | 33 |
+| 24 | **Sistemas distribuidos** | 95 | 234 |
+| 24 | Comunicación | 15 | 59 |
+| 24 | Tiempo | 16 | 31 |
+| 24 | Replicación | 15 | 39 |
+| 24 | Consenso | 17 | 42 |
+| 24 | Partición | 16 | 31 |
+| 24 | Resiliencia | 15 | 31 |
+| 55 | **Rendimiento y evaluación de sistemas** | — | 179 |
+| 55 | Teoría de colas | — | 32 |
+| 55 | Modelado analítico | — | 26 |
+| 55 | Simulación discreta | — | 33 |
+| 55 | Medición y benchmarks | — | 29 |
+| 55 | Capacidad | — | 26 |
+| 55 | Diagnóstico del rendimiento | — | 32 |
+| 56 | **Sistemas confiables y críticos** | — | 179 |
+| 56 | Fiabilidad | — | 26 |
+| 56 | Disponibilidad | — | 26 |
+| 56 | Tolerancia a fallos | — | 26 |
+| 56 | Seguridad funcional | — | 35 |
+| 56 | Análisis de peligros | — | 30 |
+| 56 | Certificación | — | 35 |
 | Grupo | **Ingeniería de software, infraestructura y datos** | 706 | 672 |
 | 25 | **Ingeniería y arquitectura de software** | 136 | 136 |
 | 25 | Requisitos | 14 | 14 |

@@ -3,43 +3,185 @@ area: 55
 base: 07, 20, 21
 nota: Empieza por Probabilidad, estadística y causalidad, Sistemas operativos y Linux, Concurrencia, paralelismo y HPC.
 prueba: Reproduce un ensayo de carga con calentamiento, repeticiones y percentiles y explica qué recurso limita el servicio.
-materiales: 222, 229, 253
+materiales: 222, 229, 253, 416, 421
 ---
 # Rendimiento y evaluación de sistemas | Computer performance evaluation
 
 - Teoría de colas | Queueing theory {teoria-de-colas-a55}
-  - 1 · Llegadas y servicio | Arrival process
+  - 1 · Llegadas y servicio | Arrival process {llegadas-y-servicio}
+    - Notación de Kendall | Kendall's notation
+    - Llegadas por unidad de tiempo | Arrival rate
+    - Tasa de servicio | Service rate
+    - Disciplina de cola | Queue discipline
+      - FIFO | FIFO {fifo-a55}
+      - LIFO | LIFO
+      - SIRO | SIRO
+      - PS | PS
   - 2 · Ley de Little | Little's law {ley-de-little-a55}
-  - 3 · Cola M/M/1 | M/M/1 queue
-  - 4 · Redes de Jackson | Jackson network
-  - 5 · Contrastar tiempos de espera | Waiting time analysis
+    - Número medio en sistema | Mean population
+    - Tiempo medio de residencia | Mean sojourn time
+    - Flujo efectivo | Effective throughput
+    - Conservación de flujo | Flow conservation
+  - 3 · Cola M/M/1 | M/M/1 queue {cola-m-m-1}
+    - Intensidad de tráfico | Traffic intensity
+    - Probabilidad de vacío | Idle probability
+    - Distribución estacionaria de cola | Stationary queue length
+    - Tiempo de espera en cola | Queue waiting time
+  - 4 · Redes de Jackson | Jackson network {redes-de-jackson}
+    - Red abierta | Open network
+    - Red cerrada | Closed network
+    - Matriz de encaminamiento | Routing matrix
+    - Forma producto | Product form
+  - 5 · Contrastar tiempos de espera | Waiting time analysis {contrastar-tiempos-de-espera}
+    - Erlang B | Erlang B
+    - Erlang C | Erlang C
+    - Pollaczek-Khinchine | Pollaczek-Khinchine
+    - Kingman | Kingman
+    - M/G/1 | M/G/1
+    - G/G/1 | G/G/1
 - Modelado analítico | Analytical modeling
-  - 1 · Demanda de servicio | Service demand
-  - 2 · Utilización | Utilization
-  - 3 · Modelo de carga abierta | Open workload
-  - 4 · Análisis del valor medio | Mean value analysis
-  - 5 · Validar predicciones de latencia | Latency prediction
+  - 1 · Demanda de servicio | Service demand {demanda-de-servicio}
+    - Visitas a un recurso | Visit count
+    - Tiempo por visita | Service time per visit
+    - Demanda agregada | Aggregate demand
+    - Ley de demanda de servicio | Service demand law
+  - 2 · Utilización | Utilization {utilizacion}
+    - Recurso ocupado | Busy resource
+    - Fracción ociosa | Idle fraction
+    - Ley de utilización | Utilization law
+    - Utilización máxima | Peak utilization
+  - 3 · Modelo de carga abierta | Open workload {modelo-de-carga-abierta}
+    - Llegadas exógenas | Exogenous arrivals
+    - Usuario interactivo | Interactive user
+    - Tiempo de reflexión | Think time
+    - Ley interactiva | Interactive response time law
+  - 4 · Análisis del valor medio | Mean value analysis {analisis-del-valor-medio}
+    - MVA exacto | Exact MVA
+    - MVA aproximado | Approximate MVA
+    - Bard-Schweitzer | Bard-Schweitzer
+    - Teorema de llegada | Arrival theorem
+  - 5 · Validar predicciones de latencia | Latency prediction {validar-predicciones-de-latencia}
+    - Error porcentual medio | Mean percentage error
+    - MAPE | MAPE
+    - RMSE | RMSE
+    - Diagrama de residuos | Residual plot
 - Simulación discreta | Discrete-event simulation
-  - 1 · Eventos discretos | Discrete events
-  - 2 · Reloj lógico | Simulation clock
-  - 3 · Distribuciones de servicio | Service time distribution
-  - 4 · Simulación regenerativa | Regenerative simulation
-  - 5 · Medir sesgo de inicialización | Initialization bias
+  - 1 · Eventos discretos | Discrete events {eventos-discretos}
+    - Calendario de eventos | Event calendar
+    - Entidad simulada | Simulation entity
+    - Estado de simulación | Simulation state
+    - Recurso compartido | Shared resource
+  - 2 · Reloj lógico | Simulation clock {reloj-logico}
+    - Próximo evento | Next-event time advance
+    - Prioridad de evento | Event priority
+    - Evento simultáneo | Simultaneous event
+    - SimPy | SimPy
+      - Environment | Environment
+      - Event | Event
+      - Process | Process
+      - Timeout | Timeout
+      - Resource | Resource {resource-a55}
+      - Store | Store {store-a55}
+      - Container | Container
+  - 3 · Distribuciones de servicio | Service time distribution {distribuciones-de-servicio}
+    - Servicio determinista | Deterministic service
+    - Servicio exponencial | Exponential service
+    - Servicio Erlang | Erlang service
+    - Servicio hiperexponencial | Hyperexponential service
+  - 4 · Simulación regenerativa | Regenerative simulation {simulacion-regenerativa}
+    - Punto de regeneración | Regeneration point
+    - Ciclo regenerativo | Regeneration cycle
+    - Proceso de renovación | Renewal process
+    - Recompensa de ciclo | Cycle reward
+  - 5 · Medir sesgo de inicialización | Initialization bias {medir-sesgo-de-inicializacion}
+    - Transitorio inicial | Initial transient
+    - Periodo de calentamiento | Warm-up period
+    - Método de Welch | Welch's method
+    - Medias por lotes | Batch means
 - Medición y benchmarks | Benchmarking
-  - 1 · Tiempo de pared | Wall-clock time
-  - 2 · Microbenchmarks | Microbenchmark
-  - 3 · Repeticiones independientes | Independent replications
-  - 4 · Intervalos de confianza de ratios | Ratio confidence intervals
-  - 5 · Replicar una prueba de carga | Load test replication
+  - 1 · Tiempo de pared | Wall-clock time {tiempo-de-pared}
+    - CLOCK_REALTIME | CLOCK_REALTIME
+    - CLOCK_MONOTONIC | CLOCK_MONOTONIC
+    - CLOCK_PROCESS_CPUTIME_ID | CLOCK_PROCESS_CPUTIME_ID
+    - CLOCK_THREAD_CPUTIME_ID | CLOCK_THREAD_CPUTIME_ID
+  - 2 · Microbenchmarks | Microbenchmark {microbenchmarks}
+    - JMH | JMH
+    - Google Benchmark | Google Benchmark
+    - pyperf | pyperf
+    - Criterion | Criterion
+    - hyperfine | hyperfine
+  - 3 · Repeticiones independientes | Independent replications {repeticiones-independientes}
+    - Efecto de orden | Order effect
+    - Variación entre ejecuciones | Between-run variance
+    - Reinicio de proceso | Process restart
+    - Semillas independientes | Independent seeds
+  - 4 · Intervalos de confianza de ratios | Ratio confidence intervals {intervalos-de-confianza-de-ratios}
+    - Cociente de medias | Ratio of means
+    - Media geométrica | Geometric mean
+    - Intervalo de Fieller | Fieller interval
+    - Bootstrap pareado | Paired bootstrap
+  - 5 · Replicar una prueba de carga | Load test replication {replicar-una-prueba-de-carga}
+    - wrk | wrk
+    - Locust | Locust
+    - k6 | k6
+    - Gatling | Gatling
+    - JMeter | JMeter
+    - Vegeta | Vegeta
 - Capacidad | Capacity planning
-  - 1 · Carga ofrecida | Offered load
-  - 2 · Saturación | Saturation
-  - 3 · Demanda máxima | Peak demand
-  - 4 · Elasticidad de recursos | Resource elasticity
-  - 5 · Estimar margen de capacidad | Capacity headroom
+  - 1 · Carga ofrecida | Offered load {carga-ofrecida}
+    - Solicitudes por segundo | Requests per second
+    - Clientes concurrentes | Concurrent users
+    - Perfil de llegada | Arrival profile
+    - Mezcla de operaciones | Operation mix
+  - 2 · Saturación | Saturation {saturacion}
+    - Punto de rodilla | Knee point
+    - Cola creciente | Queue buildup
+    - Límite de caudal | Throughput bound
+    - Contención de recurso | Resource contention
+  - 3 · Demanda máxima | Peak demand {demanda-maxima}
+    - Demanda pico | Peak demand
+    - Factor de pico | Peak factor
+    - Envolvente de tráfico | Traffic envelope
+    - Demanda estacional | Seasonal demand
+  - 4 · Elasticidad de recursos | Resource elasticity {elasticidad-de-recursos}
+    - Escalado horizontal | Horizontal scaling
+    - Escalado vertical | Vertical scaling
+    - Retardo de aprovisionamiento | Provisioning delay
+    - Histéresis de escalado | Scaling hysteresis
+  - 5 · Estimar margen de capacidad | Capacity headroom {estimar-margen-de-capacidad}
+    - Reserva operativa | Capacity reserve
+    - Carga sostenible | Sustainable load
+    - Capacidad N+1 | N+1 capacity
+    - Margen ante ráfagas | Burst headroom
 - Diagnóstico del rendimiento | Performance analysis
-  - 1 · Contadores de recursos | Resource counters
-  - 2 · Muestreo de pila | Stack sampling
-  - 3 · Gráficos de llama | Flame graph
-  - 4 · Análisis causal de rendimiento | Causal profiling
-  - 5 · Localizar cuellos de botella | Bottleneck analysis
+  - 1 · Contadores de recursos | Resource counters {contadores-de-recursos}
+    - Método USE | USE method
+    - Utilización CPU | CPU utilization
+    - IOPS | IOPS
+    - Herramientas de actividad | Activity monitors
+      - vmstat | vmstat
+      - sar | sar
+      - pidstat | pidstat
+      - mpstat | mpstat
+      - iotop | iotop
+  - 2 · Muestreo de pila | Stack sampling {muestreo-de-pila}
+    - perf record | perf record
+    - perf report | perf report
+    - perf top | perf top
+    - perf annotate | perf annotate
+    - perf list | perf list
+  - 3 · Gráficos de llama | Flame graph {graficos-de-llama}
+    - FlameGraph | FlameGraph
+    - FlameScope | FlameScope
+    - Speedscope | Speedscope
+    - pprof | pprof
+  - 4 · Análisis causal de rendimiento | Causal profiling {analisis-causal-de-rendimiento}
+    - Coz | Coz
+    - Aceleración virtual | Virtual speedup
+    - Perfil diferencial | Differential profile
+    - Dependencia de rendimiento | Performance dependency
+  - 5 · Localizar cuellos de botella | Bottleneck analysis {localizar-cuellos-de-botella}
+    - Saturación de CPU | CPU saturation
+    - Saturación de disco | Disk saturation
+    - Contención de bloqueo | Lock contention
+    - Espera de red | Network wait

@@ -2,155 +2,467 @@
 area: 22
 base: 10
 prueba: Implementa un servidor HTTP local con respuestas, errores y lectura parcial. Verifica el intercambio con un cliente independiente.
-materiales: 104, 105, 106, 108
+materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
 ---
 # Redes e Internet | Computer networks and the Internet
 
 - Capas | Network layers
-  - 1 · Cliente y servidor | Client and server
-  - 2 · Encapsulación | Encapsulation
-  - 3 · Modelos TCP/IP y OSI | TCP/IP and OSI models
-  - 4 · Diseño extremo a extremo | End-to-end principle
-  - 5 · Seguir una petición entre capas | Tracing a request across layers
-  - Modelo OSI | OSI model
-  - Modelo TCP/IP | Internet protocol suite
-  - Red de computadoras | Computer network
-  - Internet
-  - Conmutación de paquetes | Packet switching
-  - Familia de protocolos de Internet | Internet protocol suite
-  - RFC | Request for Comments
-  - Principio extremo a extremo | End-to-end principle
-  - Wireshark
+  - 1 · Cliente y servidor | Client and server {cliente-y-servidor}
+    - Punto final | Endpoint
+    - Dirección de servicio | Service address
+    - Petición-respuesta | Request–response
+    - Internet | Internet
+  - 2 · Encapsulación | Encapsulation {encapsulacion}
+    - PDU | PDU
+    - SDU | SDU
+    - Cabecera de protocolo | Protocol header
+    - Tráiler de trama | Frame trailer
+  - 3 · Modelos TCP/IP y OSI | TCP/IP and OSI models {modelos-tcp-ip-y-osi}
+    - Capas OSI | OSI layers
+      - Física | Physical layer
+      - Enlace | Data link layer
+      - Red | Network layer {red-a22}
+      - Transporte | Transport layer {transporte-a22}
+      - Sesión | Session layer
+      - Presentación | Presentation layer
+      - Aplicación | Application layer {aplicacion-a22}
+    - Suite Internet | Internet protocol suite
+    - SAP | SAP
+    - Modelo OSI | OSI model
+    - Modelo TCP/IP | Internet protocol suite
+    - Red de computadoras | Computer network
+    - Conmutación de paquetes | Packet switching
+    - Familia de protocolos de Internet | Internet protocol suite
+  - 4 · Diseño extremo a extremo | End-to-end principle {diseno-extremo-a-extremo}
+    - Principio de extremo a extremo | End-to-end principle
+    - Destino compartido | Fate sharing
+    - Estado blando | Soft state
+    - Principio extremo a extremo | End-to-end principle
+  - 5 · Seguir una petición entre capas | Tracing a request across layers {seguir-una-peticion-entre-capas}
+    - Resolución local | Local resolution
+    - Conexión de transporte | Transport connection
+    - Transferencia de aplicación | Application transfer
+    - RFC | Request for Comments
+    - Wireshark | Wireshark
 - Física y enlace | Physical and link layers
-  - 1 · Medios y tramas | Media and frames
-  - 2 · Ethernet y MAC | Ethernet and MAC address
-  - 3 · Conmutación, VLAN y Wi-Fi | Switching, VLAN and Wi-Fi
-  - 4 · Acceso compartido y movilidad | Shared medium access and mobility
-  - 5 · Simular contención del medio | Medium contention simulation
-  - Medios de transmisión | Transmission medium
-  - Codificación de línea | Line code
-  - Ethernet
-  - Dirección MAC | MAC address
-  - Wi-Fi
-  - Conmutador de red | Network switch
-  - Par trenzado | Twisted pair
-  - Fibra óptica | Optical fiber
-  - Trama Ethernet | Ethernet frame
-  - CSMA/CD | Carrier-sense multiple access with collision detection
-  - CSMA/CA | Carrier-sense multiple access with collision avoidance
-  - ARP | Address Resolution Protocol
-  - VLAN
-  - Protocolo de árbol de expansión | Spanning Tree Protocol
-  - IEEE 802.11
-  - Redes celulares | Cellular network
-    - 5G
+  - 1 · Medios y tramas | Media and frames {medios-y-tramas}
+    - Medios físicos | Transmission media
+      - Par trenzado | Twisted pair {par-trenzado-a22}
+      - Fibra monomodo | Single-mode fiber
+      - Fibra multimodo | Multimode fiber
+      - Coaxial | Coaxial cable
+    - Preámbulo | Preamble
+    - FCS | FCS
+    - Medios de transmisión | Transmission medium
+    - Par trenzado | Twisted pair
+    - Fibra óptica | Optical fiber
+  - 2 · Ethernet y MAC | Ethernet and MAC address {ethernet-y-mac}
+    - EtherType | EtherType
+    - Unicast | Unicast
+    - Multicast | Multicast
+    - Broadcast | Broadcast
+    - Ethernet | Ethernet
+    - Dirección MAC | MAC address
+    - Trama Ethernet | Ethernet frame
+  - 3 · Conmutación, VLAN y Wi-Fi | Switching, VLAN and Wi-Fi {conmutacion-vlan-y-wi-fi}
+    - IEEE 802.1Q | IEEE 802.1Q
+    - STP | STP
+    - RSTP | RSTP
+    - Wi-Fi | Wi-Fi
+      - 802.11a | 802.11a
+      - 802.11b | 802.11b
+      - 802.11g | 802.11g
+      - 802.11n | 802.11n
+      - 802.11ac | 802.11ac
+      - 802.11ax | 802.11ax
+      - 802.11be | 802.11be
+    - Conmutador de red | Network switch
+    - VLAN | VLAN
+    - IEEE 802.11 | IEEE 802.11
+  - 4 · Acceso compartido y movilidad | Shared medium access and mobility {acceso-compartido-y-movilidad}
+    - CSMA/CD | Carrier-sense multiple access with collision detection
+    - CSMA/CA | Carrier-sense multiple access with collision avoidance
+    - RTS/CTS | RTS/CTS
+    - Roaming | Roaming
+    - ARP | Address Resolution Protocol
+    - Redes celulares | Cellular network
+      - 5G | 5G
+  - 5 · Simular contención del medio | Medium contention simulation {simular-contencion-del-medio}
+    - ALOHA | ALOHA
+    - Slotted ALOHA | Slotted ALOHA
+    - Backoff exponencial | Exponential backoff
+    - Codificación de línea | Line code
+    - Protocolo de árbol de expansión | Spanning Tree Protocol
 - Red | Network layer
-  - 1 · Dirección IP | IP address
-  - 2 · Subredes y CIDR | Subnets and CIDR
-  - 3 · Enrutamiento, ICMP e IPv6 | Routing, ICMP and IPv6
-  - 4 · OSPF y BGP | OSPF and BGP
-  - 5 · Simular convergencia de rutas | Route convergence simulation
-  - Protocolo IP | Internet Protocol
-  - IPv4
-  - IPv6
-  - Subred | Subnet
-  - Enrutamiento | Routing
-    - Vector de distancias | Distance-vector routing protocol
-    - Estado de enlace | Link-state routing protocol
-    - BGP | Border Gateway Protocol
-  - NAT | Network address translation
-  - ICMP | Internet Control Message Protocol
-  - CIDR | Classless Inter-Domain Routing
-  - DHCP | Dynamic Host Configuration Protocol
-  - Tabla de enrutamiento | Routing table
-  - Encaminamiento por vector de distancias | Distance-vector routing protocol
-  - Encaminamiento por estado de enlace | Link-state routing protocol
-  - OSPF | Open Shortest Path First
-  - BGP | Border Gateway Protocol
-  - Sistema autónomo | Autonomous system (Internet)
-  - traceroute | Traceroute
-  - MTU | Maximum transmission unit
-  - Multidifusión | Multicast
+  - 1 · Dirección IP | IP address {direccion-ip}
+    - IPv4 | IPv4
+    - IPv6 | IPv6
+    - Direcciones especiales | Special addresses
+      - Loopback | Loopback
+      - Link-local | Link-local
+      - Anycast | Anycast
+    - Protocolo IP | Internet Protocol
+    - Enrutamiento | Routing
+      - Vector de distancias | Distance-vector routing protocol
+      - Estado de enlace | Link-state routing protocol
+      - BGP | Border Gateway Protocol
+    - NAT | Network address translation
+  - 2 · Subredes y CIDR | Subnets and CIDR {subredes-y-cidr}
+    - Máscara de red | Netmask
+    - Prefijo de red | Network prefix
+    - VLSM | VLSM
+    - Agregación de rutas | Route aggregation
+    - Subred | Subnet
+    - CIDR | Classless Inter-Domain Routing
+  - 3 · Enrutamiento, ICMP e IPv6 | Routing, ICMP and IPv6 {enrutamiento-icmp-e-ipv6}
+    - ICMPv6 | ICMPv6
+      - NDP | NDP
+      - SLAAC | SLAAC
+      - NS | NS
+      - NA | NA
+      - RS | RS
+      - RA | RA {ra-a22}
+    - MTU | Maximum transmission unit
+    - Fragmentación IP | IP fragmentation
+    - ICMP | Internet Control Message Protocol
+    - DHCP | Dynamic Host Configuration Protocol
+    - Encaminamiento por estado de enlace | Link-state routing protocol
+  - 4 · OSPF y BGP | OSPF and BGP {ospf-y-bgp}
+    - Estados BGP | BGP states
+      - Idle | Idle {idle-a22}
+      - Connect | Connect
+      - Active | Active {active-a22}
+      - OpenSent | OpenSent
+      - OpenConfirm | OpenConfirm
+      - Established | Established
+    - Atributos BGP | BGP attributes
+      - AS_PATH | AS_PATH
+      - NEXT_HOP | NEXT_HOP
+      - LOCAL_PREF | LOCAL_PREF
+      - MED | MED
+      - ORIGIN | ORIGIN
+    - Áreas OSPF | OSPF areas
+      - Backbone | Backbone
+      - Stub | Stub
+      - NSSA | NSSA
+    - OSPF | Open Shortest Path First
+    - BGP | Border Gateway Protocol {bgp-red}
+    - Sistema autónomo | Autonomous system (Internet)
+  - 5 · Simular convergencia de rutas | Route convergence simulation {simular-convergencia-de-rutas}
+    - Conteo al infinito | Count to infinity
+    - Split horizon | Split horizon
+    - Poison reverse | Poison reverse
+    - Tabla de enrutamiento | Routing table
+    - Encaminamiento por vector de distancias | Distance-vector routing protocol
+    - traceroute | Traceroute
+    - Multidifusión | Multicast
 - Transporte | Transport layer
-  - 1 · Puertos y sockets | Ports and sockets
-  - 2 · TCP y UDP | TCP and UDP
-  - 3 · Ventanas y retransmisión | Sliding window and retransmission
-  - 4 · Congestión y QUIC | Congestion control and QUIC
-  - 5 · Comparar flujos con pérdida simulada | Flows under simulated packet loss
-  - UDP | User Datagram Protocol
-  - TCP | Transmission Control Protocol
-    - Acuerdo en tres pasos | Handshake (computing)
-    - Control de flujo | Flow control (data)
-    - Control de congestión | TCP congestion control
-  - Puerto de red | Port (computer networking)
-  - Socket de red | Network socket
-  - Protocolo de control de transmisión | Transmission Control Protocol
-    - Apretón de manos en tres pasos | Handshake (computing)
-    - Ventana deslizante | Sliding window protocol
-    - Control de congestión | TCP congestion control
-    - CUBIC | CUBIC TCP
-    - BBR | TCP congestion control
-  - QUIC
-  - API de sockets de Berkeley | Berkeley sockets
-  - Bloqueo de cabeza de línea | Head-of-line blocking
-  - Algoritmo de Nagle | Nagle's algorithm
+  - 1 · Puertos y sockets | Ports and sockets {puertos-y-sockets}
+    - API de sockets | Socket API
+      - socket | socket {socket-a22}
+      - bind | bind
+      - listen | listen
+      - accept | accept
+      - connect | connect {connect-a22}
+      - send | send
+      - recv | recv
+      - shutdown | shutdown
+      - getsockopt | getsockopt
+      - setsockopt | setsockopt
+    - Dominios de socket | Socket domains
+      - AF_INET | AF_INET
+      - AF_INET6 | AF_INET6
+      - AF_UNIX | AF_UNIX
+    - Tipos de socket | Socket types
+      - SOCK_STREAM | SOCK_STREAM
+      - SOCK_DGRAM | SOCK_DGRAM
+      - SOCK_SEQPACKET | SOCK_SEQPACKET
+    - Puerto de red | Port (computer networking)
+    - Socket de red | Network socket
+    - API de sockets de Berkeley | Berkeley sockets
+  - 2 · TCP y UDP | TCP and UDP {tcp-y-udp}
+    - Banderas TCP | TCP flags
+      - SYN | SYN
+      - ACK | ACK
+      - FIN | FIN
+      - RST | RST
+      - PSH | PSH
+      - URG | URG
+      - ECE | ECE
+      - CWR | CWR
+    - Estados TCP | TCP states
+      - LISTEN | LISTEN {listen-a22}
+      - SYN-SENT | SYN-SENT
+      - SYN-RECEIVED | SYN-RECEIVED
+      - ESTABLISHED | ESTABLISHED {established-a22}
+      - FIN-WAIT-1 | FIN-WAIT-1
+      - FIN-WAIT-2 | FIN-WAIT-2
+      - CLOSE-WAIT | CLOSE-WAIT
+      - CLOSING | CLOSING
+      - LAST-ACK | LAST-ACK
+      - TIME-WAIT | TIME-WAIT
+    - Longitud UDP | UDP length
+    - UDP | User Datagram Protocol
+    - TCP | Transmission Control Protocol
+      - Acuerdo en tres pasos | Handshake (computing)
+      - Control de flujo | Flow control (data) {control-de-flujo-tcp}
+      - Control de congestión | TCP congestion control
+    - Protocolo de control de transmisión | Transmission Control Protocol
+      - Apretón de manos en tres pasos | Handshake (computing)
+      - Ventana deslizante | Sliding window protocol {ventana-deslizante-protocolo-de-control-de-transmision}
+      - Control de congestión | TCP congestion control {control-de-congestion-protocolo-de-control-de-transmision}
+      - CUBIC | CUBIC TCP
+      - BBR | TCP congestion control
+  - 3 · Ventanas y retransmisión | Sliding window and retransmission {ventanas-y-retransmision}
+    - SACK | SACK
+    - RTT suavizado | Smoothed RTT
+    - RTO | RTO
+    - Fast retransmit | Fast retransmit
+  - 4 · Congestión y QUIC | Congestion control and QUIC {congestion-y-quic}
+    - Control de congestión | Congestion control {control-de-congestion-a22}
+      - Reno | Reno
+      - NewReno | NewReno
+      - CUBIC | CUBIC {cubic-a22}
+      - BBR | BBR {bbr-a22}
+      - DCTCP | DCTCP
+    - QUIC frames | QUIC frames
+      - STREAM | STREAM {stream-a22}
+      - ACK | ACK {ack-a22}
+      - CRYPTO | CRYPTO
+      - PING | PING
+      - MAX_DATA | MAX_DATA
+      - PATH_CHALLENGE | PATH_CHALLENGE
+    - 0-RTT | 0-RTT
+    - QUIC | QUIC
+    - Bloqueo de cabeza de línea | Head-of-line blocking
+  - 5 · Comparar flujos con pérdida simulada | Flows under simulated packet loss {comparar-flujos-con-perdida-simulada}
+    - Goodput | Goodput
+    - Reordenamiento | Packet reordering {reordenamiento-a22}
+    - Pérdida en ráfagas | Burst loss
+    - Algoritmo de Nagle | Nagle's algorithm
 - Aplicación | Application layer
-  - 1 · URL y DNS | URL and DNS
-  - 2 · HTTP, SMTP e IMAP | HTTP, SMTP and IMAP
-  - 3 · Caché y negociación | HTTP caching and content negotiation
-  - 4 · HTTP/2, HTTP/3 y CDN | HTTP/2, HTTP/3 and CDN
-  - 5 · Medir coste de resolución y conexión | Cost of name resolution and connection setup
-  - DNS | Domain Name System
-  - HTTP
-    - Métodos HTTP | HTTP method
-    - Códigos de estado HTTP | List of HTTP status codes
-    - HTTP/2
-    - HTTP/3
-  - TLS | Transport Layer Security
-  - Correo electrónico | Email
-  - Arquitectura cliente-servidor | Client–server model
-  - Red entre pares | Peer-to-peer
-  - Sistema de nombres de dominio | Domain Name System
-    - Resolutor recursivo | Domain Name System resolver
-    - DNSSEC | Domain Name System Security Extensions
-  - URL
-  - Caché HTTP | HTTP caching
-  - Proxy inverso | Reverse proxy
-  - SMTP | Simple Mail Transfer Protocol
-  - IMAP | Internet Message Access Protocol
-  - NTP | Network Time Protocol
-  - WebRTC
-- Rendimiento | Network performance
-  - 1 · Ancho de banda y latencia | Bandwidth and latency
-  - 2 · RTT y caudal | Round-trip time and throughput
-  - 3 · Producto ancho de banda por retardo | Bandwidth-delay product
-  - 4 · Colas y variación del retardo | Queueing and jitter
-  - 5 · Evaluar percentiles extremo a extremo | End-to-end latency percentiles
-  - Latencia | Latency (engineering)
-  - Ancho de banda | Bandwidth (computing)
-  - Pérdida de paquetes | Packet loss
-  - Latencia de red | Network delay
-  - Tiempo de ida y vuelta | Round-trip delay
-  - Bufferbloat
-  - Calidad de servicio | Quality of service
-  - iperf | Iperf
-  - Teoría de colas | Queueing theory
-  - Ley de Little | Little's law
+  - 1 · URL y DNS | URL and DNS {url-y-dns}
+    - Componentes URI | URI components
+      - Esquema | Scheme
+      - Autoridad | Authority
+      - Ruta URI | URI path
+      - Consulta | Query
+      - Fragmento | Fragment
+    - Registros DNS | DNS records
+      - A | A {a-a22}
+      - AAAA | AAAA
+      - NS | NS {ns-a22}
+      - SOA | SOA {soa-a22}
+      - PTR | PTR
+      - MX | MX
+      - TXT | TXT
+      - CNAME | CNAME
+      - SRV | SRV {srv-a22}
+      - CAA | CAA
+      - SVCB | SVCB
+      - HTTPS | HTTPS
+    - Resolución iterativa | Iterative resolution
+    - DNS | Domain Name System
+    - HTTP | HTTP
+      - Métodos HTTP | HTTP method
+      - Códigos de estado HTTP | List of HTTP status codes
+      - HTTP/2 | HTTP/2
+      - HTTP/3 | HTTP/3
+    - TLS | Transport Layer Security
+    - Sistema de nombres de dominio | Domain Name System
+      - Resolutor recursivo | Domain Name System resolver
+      - DNSSEC | Domain Name System Security Extensions
+    - URL | URL
+  - 2 · HTTP, SMTP e IMAP | HTTP, SMTP and IMAP {http-smtp-e-imap}
+    - Métodos HTTP | HTTP methods {metodos-http-a22}
+      - GET | GET
+      - HEAD | HEAD {head-a22}
+      - POST | POST
+      - PUT | PUT
+      - PATCH | PATCH
+      - DELETE | DELETE
+      - CONNECT | CONNECT {connect-a22-2}
+      - OPTIONS | OPTIONS
+      - TRACE | TRACE
+    - HTTP 1xx | HTTP 1xx
+      - HTTP 100 Continue | HTTP 100 Continue
+      - HTTP 101 Switching Protocols | HTTP 101 Switching Protocols
+      - HTTP 102 Processing | HTTP 102 Processing
+      - HTTP 103 Early Hints | HTTP 103 Early Hints
+      - HTTP 104 Upload Resumption Supported (TEMPORARY - registered 2024-11-13, extension registered 2026-12-08, expires 2027-11-13) | HTTP 104 Upload Resumption Supported (TEMPORARY - registered 2024-11-13, extension registered 2026-12-08, expires 2027-11-13)
+    - HTTP 2xx | HTTP 2xx
+      - HTTP 200 OK | HTTP 200 OK
+      - HTTP 201 Created | HTTP 201 Created
+      - HTTP 202 Accepted | HTTP 202 Accepted
+      - HTTP 203 Non-Authoritative Information | HTTP 203 Non-Authoritative Information
+      - HTTP 204 No Content | HTTP 204 No Content
+      - HTTP 205 Reset Content | HTTP 205 Reset Content
+      - HTTP 206 Partial Content | HTTP 206 Partial Content
+      - HTTP 207 Multi-Status | HTTP 207 Multi-Status
+      - HTTP 208 Already Reported | HTTP 208 Already Reported
+      - HTTP 226 IM Used | HTTP 226 IM Used
+    - HTTP 3xx | HTTP 3xx
+      - HTTP 300 Multiple Choices | HTTP 300 Multiple Choices
+      - HTTP 301 Moved Permanently | HTTP 301 Moved Permanently
+      - HTTP 302 Found | HTTP 302 Found
+      - HTTP 303 See Other | HTTP 303 See Other
+      - HTTP 304 Not Modified | HTTP 304 Not Modified
+      - HTTP 305 Use Proxy | HTTP 305 Use Proxy
+      - HTTP 307 Temporary Redirect | HTTP 307 Temporary Redirect
+      - HTTP 308 Permanent Redirect | HTTP 308 Permanent Redirect
+    - HTTP 4xx | HTTP 4xx
+      - HTTP 400 Bad Request … HTTP 409 Conflict | HTTP 400 Bad Request … HTTP 409 Conflict
+        - HTTP 400 Bad Request | HTTP 400 Bad Request
+        - HTTP 401 Unauthorized | HTTP 401 Unauthorized
+        - HTTP 402 Payment Required | HTTP 402 Payment Required
+        - HTTP 403 Forbidden | HTTP 403 Forbidden
+        - HTTP 404 Not Found | HTTP 404 Not Found
+        - HTTP 405 Method Not Allowed | HTTP 405 Method Not Allowed
+        - HTTP 406 Not Acceptable | HTTP 406 Not Acceptable
+        - HTTP 407 Proxy Authentication Required | HTTP 407 Proxy Authentication Required
+        - HTTP 408 Request Timeout | HTTP 408 Request Timeout
+        - HTTP 409 Conflict | HTTP 409 Conflict
+      - HTTP 410 Gone … HTTP 422 Unprocessable Content | HTTP 410 Gone … HTTP 422 Unprocessable Content
+        - HTTP 410 Gone | HTTP 410 Gone
+        - HTTP 411 Length Required | HTTP 411 Length Required
+        - HTTP 412 Precondition Failed | HTTP 412 Precondition Failed
+        - HTTP 413 Content Too Large | HTTP 413 Content Too Large
+        - HTTP 414 URI Too Long | HTTP 414 URI Too Long
+        - HTTP 415 Unsupported Media Type | HTTP 415 Unsupported Media Type
+        - HTTP 416 Range Not Satisfiable | HTTP 416 Range Not Satisfiable
+        - HTTP 417 Expectation Failed | HTTP 417 Expectation Failed
+        - HTTP 421 Misdirected Request | HTTP 421 Misdirected Request
+        - HTTP 422 Unprocessable Content | HTTP 422 Unprocessable Content
+      - HTTP 423 Locked … HTTP 451 Unavailable For Legal Reasons | HTTP 423 Locked … HTTP 451 Unavailable For Legal Reasons
+        - HTTP 423 Locked | HTTP 423 Locked
+        - HTTP 424 Failed Dependency | HTTP 424 Failed Dependency
+        - HTTP 425 Too Early | HTTP 425 Too Early
+        - HTTP 426 Upgrade Required | HTTP 426 Upgrade Required
+        - HTTP 427 Unassigned | HTTP 427 Unassigned
+        - HTTP 428 Precondition Required | HTTP 428 Precondition Required
+        - HTTP 429 Too Many Requests | HTTP 429 Too Many Requests
+        - HTTP 430 Unassigned | HTTP 430 Unassigned
+        - HTTP 431 Request Header Fields Too Large | HTTP 431 Request Header Fields Too Large
+        - HTTP 451 Unavailable For Legal Reasons | HTTP 451 Unavailable For Legal Reasons
+    - HTTP 5xx | HTTP 5xx
+      - HTTP 500 Internal Server Error | HTTP 500 Internal Server Error
+      - HTTP 501 Not Implemented | HTTP 501 Not Implemented
+      - HTTP 502 Bad Gateway | HTTP 502 Bad Gateway
+      - HTTP 503 Service Unavailable | HTTP 503 Service Unavailable
+      - HTTP 504 Gateway Timeout | HTTP 504 Gateway Timeout
+      - HTTP 505 HTTP Version Not Supported | HTTP 505 HTTP Version Not Supported
+      - HTTP 506 Variant Also Negotiates | HTTP 506 Variant Also Negotiates
+      - HTTP 507 Insufficient Storage | HTTP 507 Insufficient Storage
+      - HTTP 508 Loop Detected | HTTP 508 Loop Detected
+      - HTTP 509 Unassigned | HTTP 509 Unassigned
+      - HTTP 510 Not Extended (OBSOLETED) | HTTP 510 Not Extended (OBSOLETED)
+      - HTTP 511 Network Authentication Required | HTTP 511 Network Authentication Required
+    - SMTP | Simple Mail Transfer Protocol
+      - EHLO | EHLO
+      - MAIL | MAIL
+      - RCPT | RCPT
+      - DATA | DATA {data-a22}
+      - QUIT | QUIT
+    - IMAP | Internet Message Access Protocol
+      - SELECT | SELECT {select-a22}
+      - FETCH | FETCH
+      - STORE | STORE {store-a22}
+      - SEARCH | SEARCH
+      - EXPUNGE | EXPUNGE
+      - IDLE | IDLE {idle-a22-2}
+    - Correo electrónico | Email
+  - 3 · Caché y negociación | HTTP caching and content negotiation {cache-y-negociacion}
+    - Cabeceras de caché | Cache headers
+      - Cache-Control | Cache-Control
+      - ETag | ETag
+      - Last-Modified | Last-Modified
+      - If-None-Match | If-None-Match
+      - If-Modified-Since | If-Modified-Since
+      - Age | Age
+      - Expires | Expires
+    - Cabeceras de negociación | Negotiation headers
+      - Accept | Accept {accept-a22}
+      - Accept-Encoding | Accept-Encoding
+      - Accept-Language | Accept-Language
+      - Vary | Vary
+    - Revalidación | Revalidation
+    - Arquitectura cliente-servidor | Client–server model
+    - Red entre pares | Peer-to-peer
+    - Caché HTTP | HTTP caching
+  - 4 · HTTP/2, HTTP/3 y CDN | HTTP/2, HTTP/3 and CDN {http-2-http-3-y-cdn}
+    - HPACK | HPACK
+    - QPACK | QPACK
+    - Multiplexación HTTP | HTTP multiplexing
+    - Anycast de CDN | CDN anycast
+    - Proxy inverso | Reverse proxy
+    - WebRTC | WebRTC
+  - 5 · Medir coste de resolución y conexión | Cost of name resolution and connection setup {medir-coste-de-resolucion-y-conexion}
+    - TTFB | TTFB
+    - Tiempo DNS | DNS lookup time
+    - Conexión reutilizada | Connection reuse
+    - NTP | Network Time Protocol
+- Rendimiento | Network performance {rendimiento-redes-e-internet}
+  - 1 · Ancho de banda y latencia | Bandwidth and latency {ancho-de-banda-y-latencia}
+    - Caudal útil | Payload rate
+    - Latencia de propagación | Propagation delay
+    - Latencia de serialización | Serialization delay
+    - Latencia | Latency (engineering)
+    - Ancho de banda | Bandwidth (computing)
+  - 2 · RTT y caudal | Round-trip time and throughput {rtt-y-caudal}
+    - RTT mínimo | Minimum RTT
+    - Retardo unidireccional | One-way delay
+    - Capacidad disponible | Available capacity
+    - Tiempo de ida y vuelta | Round-trip delay
+  - 3 · Producto ancho de banda por retardo | Bandwidth-delay product {producto-ancho-de-banda-por-retardo}
+    - Ventana de recepción | Receive window
+    - Escalado de ventana | Window scaling
+    - Datos en vuelo | Bytes in flight
+    - Pérdida de paquetes | Packet loss
+    - Latencia de red | Network delay
+    - iperf | Iperf
+  - 4 · Colas y variación del retardo | Queueing and jitter {colas-y-variacion-del-retardo}
+    - RED | RED {red-a22-2}
+    - CoDel | CoDel
+    - FQ-CoDel | FQ-CoDel
+    - Bufferbloat | Bufferbloat
+    - Calidad de servicio | Quality of service
+    - Teoría de colas | Queueing theory {teoria-de-colas-rendimiento}
+  - 5 · Evaluar percentiles extremo a extremo | End-to-end latency percentiles {evaluar-percentiles-extremo-a-extremo}
+    - P50 | P50
+    - P95 | P95
+    - P99 | P99
+    - P99.9 | P99.9
+    - Ley de Little | Little's law
 - Redes modernas | Modern networks
-  - 1 · Planos de control y datos | Control plane and data plane
-  - 2 · Redes superpuestas | Overlay networks
-  - 3 · SDN y virtualización | Software-defined networking and network virtualization
-  - 4 · Redes programables | Programmable networks
-  - 5 · Comparar topologías de centros de datos | Data center network topologies
-  - Redes definidas por software | Software-defined networking
-  - Red de distribución de contenidos | Content delivery network
-  - OpenFlow
-  - P4 | P4 (programming language)
-  - Virtualización de funciones de red | Network function virtualization
-  - VXLAN | Virtual Extensible LAN
-  - Red privada virtual | Virtual private network
-    - WireGuard
-  - Topología Clos | Clos network
-  - Red de centro de datos | Data center network architectures
-  - XDP | Express Data Path
-  - DPDK | Data Plane Development Kit
+  - 1 · Planos de control y datos | Control plane and data plane {planos-de-control-y-datos}
+    - RIB | RIB
+    - FIB | FIB
+    - TCAM | TCAM
+  - 2 · Redes superpuestas | Overlay networks {redes-superpuestas}
+    - VXLAN | Virtual Extensible LAN
+    - Geneve | Geneve
+    - GRE | GRE
+    - EVPN | EVPN
+    - Red de distribución de contenidos | Content delivery network
+  - 3 · SDN y virtualización | Software-defined networking and network virtualization {sdn-y-virtualizacion}
+    - OpenFlow | OpenFlow
+    - Open vSwitch | Open vSwitch
+    - NFV | NFV
+    - OVN | OVN
+    - Redes definidas por software | Software-defined networking
+    - Virtualización de funciones de red | Network function virtualization
+    - Red privada virtual | Virtual private network
+      - WireGuard | WireGuard
+  - 4 · Redes programables | Programmable networks {redes-programables}
+    - P4 | P4 (programming language)
+    - P4Runtime | P4Runtime
+    - eBPF | eBPF {ebpf-a22}
+    - XDP | Express Data Path
+    - DPDK | Data Plane Development Kit
+  - 5 · Comparar topologías de centros de datos | Data center network topologies {comparar-topologias-de-centros-de-datos}
+    - Leaf-spine | Leaf-spine
+    - Fat-tree | Fat-tree
+    - Clos | Clos
+    - Dragonfly | Dragonfly
+    - Topología Clos | Clos network
+    - Red de centro de datos | Data center network architectures
