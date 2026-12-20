@@ -8,38 +8,158 @@ materiales: 65, 69, 229, 255
 # Análisis y estructuras avanzadas | Advanced analysis and structures
 
 - Análisis real | Real analysis
-  - 1 · Supremo | Supremum
-  - 2 · Completitud | Completeness
-  - 3 · Compacidad | Compactness
-  - 4 · Equicontinuidad | Equicontinuity
-  - 5 · Comparar modos de convergencia | Modes of convergence
+  - 1 · Supremo | Supremum {supremo}
+    - Cota superior | Upper bound
+    - Cota inferior | Lower bound
+    - Ínfimo | Infimum
+    - Máximo de conjunto | Maximum
+  - 2 · Completitud | Completeness {completitud}
+    - Sucesión de Cauchy | Cauchy sequence
+    - Cortadura de Dedekind | Dedekind cut
+    - Intervalos encajados | Nested intervals
+    - Axioma del supremo | Least upper bound property
+  - 3 · Compacidad | Compactness {compacidad}
+    - Recubrimiento abierto | Open cover
+    - Subrecubrimiento finito | Finite subcover
+    - Heine-Borel | Heine-Borel
+    - Bolzano-Weierstrass | Bolzano-Weierstrass
+  - 4 · Equicontinuidad | Equicontinuity {equicontinuidad}
+    - Familia uniformemente acotada | Uniformly bounded family
+    - Módulo de continuidad | Modulus of continuity
+    - Arzelà-Ascoli | Arzelà-Ascoli
+    - Teorema de Dini | Dini's theorem
+  - 5 · Comparar modos de convergencia | Modes of convergence {comparar-modos-de-convergencia}
+    - Convergencia casi uniforme | Almost uniform convergence
+    - Convergencia localmente uniforme | Locally uniform convergence
+    - Convergencia absoluta | Absolute convergence
+    - Convergencia normal | Normal convergence
 - Teoría de la medida | Measure theory
-  - 1 · Longitud de intervalos | Interval length
-  - 2 · Sigma-álgebra | Sigma-algebra
+  - 1 · Longitud de intervalos | Interval length {longitud-de-intervalos}
+    - Medida exterior | Outer measure
+    - Medida de Jordan | Jordan measure
+    - Aditividad finita | Finite additivity
+    - Medida nula | Null set
+  - 2 · Sigma-álgebra | Sigma-algebra {sigma-algebra}
+    - Conjunto boreliano | Borel set
+    - Espacio medible | Measurable space
+    - Función medible | Measurable function
+    - Medida completa | Complete measure
   - 3 · Integral de Lebesgue | Lebesgue integration {integral-de-lebesgue-a49}
-  - 4 · Medidas producto | Product measure
-  - 5 · Estudiar intercambio de límites | Interchange of limits
+    - Función simple | Simple function
+    - Parte positiva | Positive part
+    - Integrabilidad absoluta | Absolute integrability
+    - Casi en todas partes | Almost everywhere
+  - 4 · Medidas producto | Product measure {medidas-producto}
+    - Rectángulo medible | Measurable rectangle
+    - Teorema de Tonelli | Tonelli's theorem
+    - Sigma-finitud | Sigma-finite measure
+    - Sección de conjunto | Set section
+  - 5 · Estudiar intercambio de límites | Interchange of limits {estudiar-intercambio-de-limites}
+    - Lema de Fatou | Fatou's lemma
+    - Convergencia dominada | Dominated convergence theorem
+    - Convergencia monótona | Monotone convergence theorem
+    - Integrabilidad uniforme | Uniform integrability
 - Topología | Topology
-  - 1 · Conjuntos abiertos | Open set
-  - 2 · Bases topológicas | Basis (topology)
-  - 3 · Conexidad | Connected space
-  - 4 · Topología cociente | Quotient topology
-  - 5 · Clasificar espacios por invariantes | Topological invariants
+  - 1 · Conjuntos abiertos | Open set {conjuntos-abiertos}
+    - Espacio topológico | Topological space
+    - Cerrado | Closed set
+    - Interior topológico | Interior
+    - Clausura topológica | Closure
+  - 2 · Bases topológicas | Basis (topology) {bases-topologicas}
+    - Subbase | Subbase
+    - Base local | Local base
+    - Primer axioma de numerabilidad | First-countable space
+    - Segundo axioma de numerabilidad | Second-countable space
+  - 3 · Conexidad | Connected space {conexidad}
+    - Componente conexa | Connected component
+    - Conexidad por caminos | Path connectedness
+    - Conexidad local | Local connectedness
+    - Espacio totalmente disconexo | Totally disconnected space
+  - 4 · Topología cociente | Quotient topology {topologia-cociente}
+    - Mapa cociente | Quotient map
+    - Identificación topológica | Identification space
+    - Toro | Torus
+    - Banda de Möbius | Möbius strip
+  - 5 · Clasificar espacios por invariantes | Topological invariants {clasificar-espacios-por-invariantes}
+    - Homeomorfismo | Homeomorphism
+    - Grupo fundamental | Fundamental group
+    - Característica de Euler | Euler characteristic
+    - Número de Betti | Betti number
 - Análisis funcional | Functional analysis
-  - 1 · Normas vectoriales | Norm (mathematics)
-  - 2 · Espacios de Banach | Banach space
-  - 3 · Espacios de Hilbert | Hilbert space
-  - 4 · Operadores compactos | Compact operator
-  - 5 · Comparar espectros de operadores | Operator spectra
+  - 1 · Normas vectoriales | Norm (mathematics) {normas-vectoriales}
+    - Seminorma | Seminorm
+    - Espacio normado | Normed vector space
+    - Normas equivalentes | Equivalent norms
+    - Norma de operador | Operator norm
+  - 2 · Espacios de Banach | Banach space {espacios-de-banach}
+    - Espacio Lp | Lp space
+    - Espacio de sucesiones | Sequence space
+    - Hahn-Banach | Hahn-Banach
+    - Teorema de la aplicación abierta | Open mapping theorem
+  - 3 · Espacios de Hilbert | Hilbert space {espacios-de-hilbert}
+    - Base hilbertiana | Hilbert basis
+    - Identidad de Parseval | Parseval's identity
+    - Desigualdad de Bessel | Bessel's inequality
+    - Representación de Riesz | Riesz representation theorem
+  - 4 · Operadores compactos | Compact operator {operadores-compactos}
+    - Operador de rango finito | Finite-rank operator
+    - Operador integral | Integral operator
+    - Operador autoadjunto | Self-adjoint operator
+    - Alternativa de Fredholm | Fredholm alternative
+  - 5 · Comparar espectros de operadores | Operator spectra {comparar-espectros-de-operadores}
+    - Resolvente | Resolvent
+    - Espectro puntual | Point spectrum
+    - Espectro continuo | Continuous spectrum
+    - Espectro residual | Residual spectrum
 - Geometría diferencial | Differential geometry
-  - 1 · Curvas parametrizadas | Parametric curve
-  - 2 · Variedades diferenciables | Differentiable manifold
-  - 3 · Espacios tangentes | Tangent space
-  - 4 · Geodésicas | Geodesic
-  - 5 · Evaluar discretizaciones de curvatura | Discrete curvature
+  - 1 · Curvas parametrizadas | Parametric curve {curvas-parametrizadas}
+    - Longitud de arco | Arc length
+    - Curvatura | Curvature
+    - Torsión de curva | Torsion of a curve
+    - Marco de Frenet | Frenet–Serret formulas
+  - 2 · Variedades diferenciables | Differentiable manifold {variedades-diferenciables}
+    - Carta local | Coordinate chart
+    - Atlas diferenciable | Atlas
+    - Aplicación de transición | Transition map
+    - Subvariedad | Submanifold
+  - 3 · Espacios tangentes | Tangent space {espacios-tangentes}
+    - Vector tangente | Tangent vector
+    - Fibrado tangente | Tangent bundle
+    - Espacio cotangente | Cotangent space
+    - Campo vectorial | Vector field
+  - 4 · Geodésicas | Geodesic {geodesicas}
+    - Métrica riemanniana | Riemannian metric
+    - Conexión afín | Affine connection
+    - Símbolos de Christoffel | Christoffel symbols
+    - Transporte paralelo | Parallel transport
+  - 5 · Evaluar discretizaciones de curvatura | Discrete curvature {evaluar-discretizaciones-de-curvatura}
+    - Defecto angular | Angular defect
+    - Curvatura gaussiana | Gaussian curvature
+    - Curvatura media | Mean curvature
+    - Gauss-Bonnet | Gauss-Bonnet
 - Análisis complejo | Complex analysis
-  - 1 · Plano complejo | Complex plane
-  - 2 · Funciones holomorfas | Holomorphic function
-  - 3 · Integral de contorno | Contour integration
-  - 4 · Residuos complejos | Residue theorem
-  - 5 · Localizar singularidades | Isolated singularity
+  - 1 · Plano complejo | Complex plane {plano-complejo}
+    - Módulo complejo | Complex modulus
+    - Argumento complejo | Argument
+    - Disco abierto | Open disk
+    - Esfera de Riemann | Riemann sphere
+  - 2 · Funciones holomorfas | Holomorphic function {funciones-holomorfas}
+    - Ecuaciones de Cauchy-Riemann | Cauchy–Riemann equations
+    - Función entera | Entire function
+    - Función armónica | Harmonic function
+    - Aplicación conforme | Conformal map
+  - 3 · Integral de contorno | Contour integration {integral-de-contorno}
+    - Índice de curva | Winding number
+    - Teorema integral de Cauchy | Cauchy's integral theorem
+    - Fórmula integral de Cauchy | Cauchy's integral formula
+    - Lema de Jordan | Jordan's lemma
+  - 4 · Residuos complejos | Residue theorem {residuos-complejos}
+    - Serie de Laurent | Laurent series
+    - Parte principal | Principal part
+    - Polo simple | Simple pole
+    - Principio del argumento | Argument principle
+  - 5 · Localizar singularidades | Isolated singularity {localizar-singularidades}
+    - Singularidad removible | Removable singularity
+    - Polo múltiple | Higher order pole
+    - Singularidad esencial | Essential singularity
+    - Teorema de Rouché | Rouché's theorem

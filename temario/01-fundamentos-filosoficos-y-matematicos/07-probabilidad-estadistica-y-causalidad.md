@@ -3,128 +3,217 @@ area: 07
 base: 02, 04
 nota: Para densidades y esperanzas continuas, añade 05.
 prueba: Simula dos poblaciones, calcula intervalos de confianza y muestra un caso en que un factor de confusión invierte una asociación.
-materiales: 73, 77, 87, 74
+materiales: 73, 77, 87, 74, 340
 ---
 # Probabilidad, estadística y causalidad | Probability, statistics and causality
 
 - Probabilidad | Probability
-  - 1 · Espacio muestral | Sample space
-  - 2 · Condicional e independencia | Conditional probability and independence
-  - 3 · Bayes y probabilidad total | Bayes theorem and law of total probability
-  - 4 · Esperanza condicional | Conditional expectation
-  - 5 · Comparar estimadores bayesianos | Bayesian estimators
-  - Probabilidad condicional | Conditional probability
-  - Teorema de Bayes | Bayes' theorem
-  - Independencia | Independence (probability theory)
-  - Teoría de la probabilidad | Probability theory
-  - Axiomas de Kolmogórov | Probability axioms
-  - Ley de probabilidad total | Law of total probability
-  - Paradoja de Monty Hall | Monty Hall problem
-  - Probabilidad bayesiana | Bayesian probability
+  - 1 · Espacio muestral | Sample space {espacio-muestral}
+    - Evento elemental | Elementary event
+    - Espacio de probabilidad | Probability space
+    - Paradoja de Monty Hall | Monty Hall problem
+  - 2 · Condicional e independencia | Conditional probability and independence {condicional-e-independencia}
+    - Independencia por pares | Pairwise independence
+    - Independencia mutua | Mutual independence
+    - Probabilidad condicional | Conditional probability
+    - Independencia | Independence (probability theory)
+  - 3 · Bayes y probabilidad total | Bayes theorem and law of total probability {bayes-y-probabilidad-total}
+    - Probabilidad previa | Prior probability
+    - Probabilidad posterior | Posterior probability
+    - Teorema de Bayes | Bayes' theorem
+    - Teoría de la probabilidad | Probability theory
+    - Axiomas de Kolmogórov | Probability axioms
+    - Ley de probabilidad total | Law of total probability
+  - 4 · Esperanza condicional | Conditional expectation {esperanza-condicional}
+    - Esperanza iterada | Law of total expectation
+    - Varianza total | Law of total variance
+    - Proyección en L² | L2 projection
+  - 5 · Comparar estimadores bayesianos | Bayesian estimators {comparar-estimadores-bayesianos}
+    - Riesgo de Bayes | Bayes risk
+    - Estimador MAP | Maximum a posteriori estimation
+    - Media posterior | Posterior mean
+    - Probabilidad bayesiana | Bayesian probability
 - Variables aleatorias | Random variables
-  - 1 · Media y varianza | Mean and variance
-  - 2 · Distribuciones discretas | Discrete probability distributions
-  - 3 · Densidades y distribuciones conjuntas | Probability density and joint distributions
-  - 4 · Transformación de variables | Transformation of random variables
-  - 5 · Ajustar colas de distribuciones | Heavy-tailed distributions
-  - Variable aleatoria | Random variable
-  - Esperanza | Expected value
-  - Varianza | Variance
-  - Distribuciones | Probability distribution
-    - Distribución binomial | Binomial distribution
-    - Distribución de Poisson | Poisson distribution
-    - Distribución normal | Normal distribution
-    - Distribución exponencial | Exponential distribution
-  - Ley de los grandes números | Law of large numbers
-  - Teorema central del límite | Central limit theorem
-  - Función de distribución | Cumulative distribution function
-  - Distribución de Bernoulli | Bernoulli distribution
-  - Distribución binomial | Binomial distribution
-  - Distribución de Poisson | Poisson distribution
-  - Distribución geométrica | Geometric distribution
-  - Distribución uniforme | Continuous uniform distribution
-  - Distribución normal | Normal distribution
-  - Distribución exponencial | Exponential distribution
-  - Distribución multinomial | Multinomial distribution
-  - Covarianza | Covariance
-  - Desigualdad de Chebyshov | Chebyshev's inequality
-  - Desigualdades de concentración | Concentration inequality
-    - Desigualdad de Hoeffding | Hoeffding's inequality
+  - 1 · Media y varianza | Mean and variance {media-y-varianza}
+    - Momento central | Central moment
+    - Desviación típica | Standard deviation
+    - Esperanza | Expected value
+    - Varianza | Variance
+    - Ley de los grandes números | Law of large numbers
+    - Covarianza | Covariance
+  - 2 · Distribuciones discretas | Discrete probability distributions {distribuciones-discretas}
+    - Bernoulli | Bernoulli
+    - Binomial | Binomial
+    - Poisson | Poisson
+    - Geométrica | Geometric distribution
+    - Hipergeométrica | Hypergeometric distribution
+    - Distribuciones | Probability distribution
+      - Distribución binomial | Binomial distribution
+      - Distribución de Poisson | Poisson distribution
+      - Distribución normal | Normal distribution
+      - Distribución exponencial | Exponential distribution
+    - Función de distribución | Cumulative distribution function
+    - Distribución geométrica | Geometric distribution
+    - Distribución normal | Normal distribution {distribucion-normal-variables-aleatorias}
+  - 3 · Densidades y distribuciones conjuntas | Probability density and joint distributions {densidades-y-distribuciones-conjuntas}
+    - Densidad marginal | Marginal distribution
+    - Distribución conjunta | Joint probability distribution {distribucion-conjunta-a07}
+    - Teorema central del límite | Central limit theorem
+    - Distribución de Bernoulli | Bernoulli distribution
+    - Distribución binomial | Binomial distribution {distribucion-binomial-variables-aleatorias}
+    - Distribución de Poisson | Poisson distribution {distribucion-de-poisson-variables-aleatorias}
+    - Distribución uniforme | Continuous uniform distribution
+    - Distribución exponencial | Exponential distribution {distribucion-exponencial-variables-aleatorias}
+  - 4 · Transformación de variables | Transformation of random variables {transformacion-de-variables}
+    - Transformación integral de probabilidad | Probability integral transform
+    - Fórmula del jacobiano | Jacobian transformation
+    - Convolución de densidades | Convolution of densities
+    - Variable aleatoria | Random variable
+  - 5 · Ajustar colas de distribuciones | Heavy-tailed distributions {ajustar-colas-de-distribuciones}
+    - Distribución de Pareto | Pareto distribution
+    - Estimador de Hill | Hill estimator
+    - Gráfico cuantil-cuantil | Q–Q plot
+    - Distribución multinomial | Multinomial distribution
+    - Desigualdad de Chebyshov | Chebyshev's inequality
+    - Desigualdades de concentración | Concentration inequality
+      - Desigualdad de Hoeffding | Hoeffding's inequality
 - Muestreo | Sampling
-  - 1 · Población y muestra | Population and sample
-  - 2 · Sesgo y variabilidad | Bias and variability
-  - 3 · Grandes números y límite central | Law of large numbers and central limit theorem
-  - 4 · Bootstrap y remuestreo | Bootstrap and resampling
-  - 5 · Medir cobertura empírica | Empirical coverage of intervals
-  - Estadística descriptiva | Descriptive statistics
-  - Muestreo estadístico | Sampling (statistics)
-  - Error estándar | Standard error
-  - Estimador | Estimator
-  - Sesgo de un estimador | Bias of an estimator
-  - Bootstrap | Bootstrapping (statistics)
-  - Muestreo estratificado | Stratified sampling
+  - 1 · Población y muestra | Population and sample {poblacion-y-muestra}
+    - Marco muestral | Sampling frame
+    - Muestreo estratificado | Stratified sampling
+    - Estadística descriptiva | Descriptive statistics
+    - Muestreo estadístico | Sampling (statistics)
+  - 2 · Sesgo y variabilidad | Bias and variability {sesgo-y-variabilidad}
+    - Error cuadrático medio | Mean squared error {error-cuadratico-medio-a07}
+    - Consistencia de estimadores | Consistent estimator
+    - Error estándar | Standard error
+    - Sesgo de un estimador | Bias of an estimator
+  - 3 · Grandes números y límite central | Law of large numbers and central limit theorem {grandes-numeros-y-limite-central}
+    - Ley débil | Weak law of large numbers
+    - Ley fuerte | Strong law of large numbers
+    - Lindeberg-Lévy | Lindeberg-Lévy
+  - 4 · Bootstrap y remuestreo | Bootstrap and resampling {bootstrap-y-remuestreo}
+    - Jackknife | Jackknife
+    - Bootstrap paramétrico | Parametric bootstrap
+    - Bootstrap por bloques | Block bootstrap
+    - Bootstrap | Bootstrapping (statistics)
+  - 5 · Medir cobertura empírica | Empirical coverage of intervals {medir-cobertura-empirica}
+    - Cobertura nominal | Nominal coverage
+    - Intervalo percentil | Percentile interval
+    - Intervalo BCa | BCa interval
+    - Estimador | Estimator
 - Inferencia | Statistical inference
-  - 1 · Histogramas y cuantiles | Histograms and quantiles
-  - 2 · Intervalos de confianza | Confidence intervals
-  - 3 · Contrastes y potencia | Hypothesis testing and statistical power
-  - 4 · Comparaciones múltiples | Multiple comparisons
-  - 5 · Evaluar falsos descubrimientos | False discovery rate
-  - Estimación | Estimation theory
-  - Intervalo de confianza | Confidence interval
-  - Contraste de hipótesis | Statistical hypothesis testing
-  - Inferencia bayesiana | Bayesian inference
-  - Inferencia estadística | Statistical inference
-  - Prueba de hipótesis | Statistical hypothesis testing
-  - Valor p | P-value
-  - Error de tipo I y II | Type I and type II errors
-  - Potencia estadística | Power (statistics)
-  - Prueba t de Student | Student's t-test
-  - Prueba chi-cuadrado | Chi-squared test
-  - Tamaño del efecto | Effect size
-  - Corrección de Bonferroni | Bonferroni correction
-  - Tasa de falsos descubrimientos | False discovery rate
-  - Crisis de replicación | Replication crisis
+  - 1 · Histogramas y cuantiles | Histograms and quantiles {histogramas-y-cuantiles}
+    - Mediana | Median
+    - Cuartil | Quartile
+    - Rango intercuartílico | Interquartile range
+    - Estimación | Estimation theory
+  - 2 · Intervalos de confianza | Confidence intervals {intervalos-de-confianza}
+    - Estadístico pivotal | Pivotal quantity
+    - Intervalo de Wilson | Wilson score interval
+    - Intervalo de confianza | Confidence interval
+    - Inferencia bayesiana | Bayesian inference
+  - 3 · Contrastes y potencia | Hypothesis testing and statistical power {contrastes-y-potencia}
+    - Error tipo I | Type I error
+    - Error tipo II | Type II error
+    - Valor p | P-value
+    - Contraste de hipótesis | Statistical hypothesis testing
+    - Inferencia estadística | Statistical inference
+    - Prueba de hipótesis | Statistical hypothesis testing
+    - Potencia estadística | Power (statistics)
+  - 4 · Comparaciones múltiples | Multiple comparisons {comparaciones-multiples}
+    - Corrección de Bonferroni | Bonferroni correction
+    - Holm-Bonferroni | Holm-Bonferroni
+    - Tukey HSD | Tukey HSD
+    - Error de tipo I y II | Type I and type II errors
+    - Prueba t de Student | Student's t-test
+    - Prueba chi-cuadrado | Chi-squared test
+    - Tamaño del efecto | Effect size
+  - 5 · Evaluar falsos descubrimientos | False discovery rate {evaluar-falsos-descubrimientos}
+    - Benjamini-Hochberg | Benjamini-Hochberg
+    - Benjamini-Yekutieli | Benjamini-Yekutieli
+    - Valor q | Q-value
+    - Tasa de falsos descubrimientos | False discovery rate
+    - Crisis de replicación | Replication crisis
 - Modelos | Statistical models
-  - 1 · Correlación | Correlation
-  - 2 · Regresión lineal | Linear regression
-  - 3 · Máxima verosimilitud | Maximum likelihood estimation
-  - 4 · Modelos jerárquicos | Hierarchical models
-  - 5 · Contrastar supuestos con residuos | Regression diagnostics and residuals
-  - Coeficiente de correlación de Pearson | Pearson correlation coefficient
-  - Mínimos cuadrados ordinarios | Ordinary least squares
-  - Modelo lineal generalizado | Generalized linear model
-  - Estimación de máxima verosimilitud | Maximum likelihood estimation
-  - Estimación máxima a posteriori | Maximum a posteriori estimation
-  - Distribución a priori conjugada | Conjugate prior
-  - Modelo jerárquico | Multilevel model
-  - Criterio de información de Akaike | Akaike information criterion
+  - 1 · Correlación | Correlation {correlacion}
+    - Rho de Spearman | Spearman's rank correlation coefficient
+    - Tau de Kendall | Kendall rank correlation coefficient
+    - Coeficiente de correlación de Pearson | Pearson correlation coefficient
+    - Distribución a priori conjugada | Conjugate prior
+  - 2 · Regresión lineal | Linear regression {regresion-lineal}
+    - Intercepto | Intercept
+    - Modelo sin intercepto | Regression through the origin
+    - Mínimos cuadrados ordinarios | Ordinary least squares
+    - Modelo lineal generalizado | Generalized linear model
+  - 3 · Máxima verosimilitud | Maximum likelihood estimation {maxima-verosimilitud}
+    - Función de puntuación | Score
+    - Información de Fisher | Fisher information
+    - Estimación de máxima verosimilitud | Maximum likelihood estimation
+    - Estimación máxima a posteriori | Maximum a posteriori estimation
+    - Criterio de información de Akaike | Akaike information criterion
+  - 4 · Modelos jerárquicos | Hierarchical models {modelos-jerarquicos}
+    - Efectos fijos | Fixed effects model
+    - Efectos aleatorios | Random effects model
+    - Agrupación parcial | Partial pooling
+    - Modelo jerárquico | Multilevel model
+  - 5 · Contrastar supuestos con residuos | Regression diagnostics and residuals {contrastar-supuestos-con-residuos}
+    - Distancia de Cook | Cook's distance
+    - Residuo estudentizado | Studentized residual
+    - Durbin-Watson | Durbin-Watson
 - Procesos estocásticos | Stochastic processes
-  - 1 · Caminata aleatoria | Random walk
-  - 2 · Cadenas de Markov | Markov chains
-  - 3 · Distribución estacionaria | Stationary distribution
-  - 4 · Procesos de Poisson y colas | Poisson processes and queueing theory
-  - 5 · Estimar tiempos de mezcla | Markov chain mixing time
-  - Proceso estocástico | Stochastic process
-  - Paseo aleatorio | Random walk
-  - Cadena de Markov | Markov chain
-  - Proceso de Poisson | Poisson point process
-  - Teoría de colas | Queueing theory
-  - Movimiento browniano | Brownian motion
-  - Martingala | Martingale (probability theory)
+  - 1 · Caminata aleatoria | Random walk {caminata-aleatoria}
+    - Ruina del jugador | Gambler's ruin
+    - Primer retorno | First return time
+    - Paseo aleatorio | Random walk
+  - 2 · Cadenas de Markov | Markov chains {cadenas-de-markov}
+    - Matriz estocástica | Stochastic matrix
+    - Estado absorbente | Absorbing state
+    - Cadena de Markov | Markov chain
+    - Movimiento browniano | Brownian motion
+    - Martingala | Martingale (probability theory)
+  - 3 · Distribución estacionaria | Stationary distribution {distribucion-estacionaria}
+    - Balance detallado | Detailed balance
+    - Ergodicidad | Ergodicity
+    - Aperiodicidad | Aperiodicity
+  - 4 · Procesos de Poisson y colas | Poisson processes and queueing theory {procesos-de-poisson-y-colas}
+    - M/M/1 | M/M/1
+    - M/M/c | M/M/c
+    - Ley de Little | Little's law {ley-de-little-a07}
+    - Proceso estocástico | Stochastic process
+    - Proceso de Poisson | Poisson point process
+    - Teoría de colas | Queueing theory
+  - 5 · Estimar tiempos de mezcla | Markov chain mixing time {estimar-tiempos-de-mezcla}
+    - Acoplamiento probabilístico | Coupling
+    - Variación total | Total variation distance
+    - Tiempo de relajación | Relaxation time
 - Causalidad | Causality
-  - 1 · Asociación y causa | Association and causation
-  - 2 · Aleatorización | Randomized controlled trial
-  - 3 · Grafos causales | Causal graphs
-  - 4 · Intervenciones e identificación | Interventions and causal identification
-  - 5 · Evaluar sensibilidad a confusión oculta | Sensitivity analysis for unmeasured confounding
-  - Correlación y causalidad | Correlation does not imply causation
-  - Inferencia causal | Causal inference
-  - Correlación no implica causalidad | Correlation does not imply causation
-  - Variable de confusión | Confounding
-  - Ensayo controlado aleatorizado | Randomized controlled trial
-  - Grafo acíclico dirigido causal | Causal graph
-  - Cálculo do | Do-calculus
-  - Modelo de resultados potenciales | Rubin causal model
-  - Variables instrumentales | Instrumental variables estimation
-  - Diferencias en diferencias | Difference in differences
-  - Emparejamiento por puntuación de propensión | Propensity score matching
+  - 1 · Asociación y causa | Association and causation {asociacion-y-causa}
+    - Paradoja de Simpson | Simpson's paradox {paradoja-de-simpson-a07}
+    - Contrafactual | Counterfactual
+    - Correlación y causalidad | Correlation does not imply causation
+    - Correlación no implica causalidad | Correlation does not imply causation
+  - 2 · Aleatorización | Randomized controlled trial {aleatorizacion}
+    - Asignación aleatoria | Random assignment
+    - Bloqueo experimental | Blocking
+    - Intención de tratar | Intention-to-treat analysis
+    - Ensayo controlado aleatorizado | Randomized controlled trial
+    - Cálculo do | Do-calculus
+  - 3 · Grafos causales | Causal graphs {grafos-causales}
+    - Colisionador | Collider
+    - Mediador | Mediator
+    - Separación d | D-separation
+    - Inferencia causal | Causal inference
+    - Grafo acíclico dirigido causal | Causal graph
+    - Modelo de resultados potenciales | Rubin causal model
+  - 4 · Intervenciones e identificación | Interventions and causal identification {intervenciones-e-identificacion}
+    - Criterio de puerta trasera | Back-door criterion
+    - Criterio de puerta delantera | Front-door criterion
+    - Variables instrumentales | Instrumental variables estimation
+  - 5 · Evaluar sensibilidad a confusión oculta | Sensitivity analysis for unmeasured confounding {evaluar-sensibilidad-a-confusion-oculta}
+    - Valor E | E-value
+    - Cotas de Rosenbaum | Rosenbaum bounds
+    - Variable instrumental | Instrumental variable
+    - Variable de confusión | Confounding
+    - Diferencias en diferencias | Difference in differences
+    - Emparejamiento por puntuación de propensión | Propensity score matching

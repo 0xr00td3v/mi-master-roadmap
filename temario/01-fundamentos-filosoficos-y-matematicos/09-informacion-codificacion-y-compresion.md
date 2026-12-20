@@ -6,70 +6,158 @@ materiales: 75, 52, 59
 ---
 # Información, codificación y compresión | Information, coding and compression
 
-- Información | Information theory
-  - 1 · Bits y alternativas | Bits and alternatives
-  - 2 · Sorpresa y entropía | Self-information and entropy
-  - 3 · Entropía condicional | Conditional entropy
-  - 4 · Información mutua y divergencia KL | Mutual information and KL divergence
-  - 5 · Estimar sesgo en muestras pequeñas | Entropy estimation bias in small samples
-  - Entropía | Entropy (information theory)
-  - Información mutua | Mutual information
-  - Teoría de la información | Information theory
-  - Bit
-  - Entropía de Shannon | Entropy (information theory)
-  - Entropía conjunta | Joint entropy
-  - Entropía cruzada | Cross-entropy
-  - Divergencia de Kullback-Leibler | Kullback–Leibler divergence
-  - Desigualdad del procesamiento de datos | Data processing inequality
-  - Claude Shannon
+- Información | Information theory {informacion-informacion-codificacion-y-compresion}
+  - 1 · Bits y alternativas | Bits and alternatives {bits-y-alternativas}
+    - Dígito ternario | Trit
+    - Nat | Nat {nat-a09}
+    - Hartley | Hartley
+    - Teoría de la información | Information theory
+    - Bit | Bit
+    - Claude Shannon | Claude Shannon
+  - 2 · Sorpresa y entropía | Self-information and entropy {sorpresa-y-entropia}
+    - Autoinformación | Self-information
+    - Entropía de Rényi | Rényi entropy
+    - Minentropía | Min-entropy
+    - Entropías generalizadas | Generalized entropies
+      - Entropía de Tsallis | Tsallis entropy
+      - Entropía de Hartley | Hartley entropy
+      - Entropía diferencial | Differential entropy
+    - Entropía | Entropy (information theory)
+    - Entropía de Shannon | Entropy (information theory)
+    - Entropía conjunta | Joint entropy
+    - Entropía cruzada | Cross-entropy
+  - 3 · Entropía condicional | Conditional entropy {entropia-condicional}
+    - Regla de la cadena de entropía | Chain rule for entropy
+    - Tasa de entropía | Entropy rate
+    - Equivocación | Equivocation
+  - 4 · Información mutua y divergencia KL | Mutual information and KL divergence {informacion-mutua-y-divergencia-kl}
+    - Divergencia de Jensen-Shannon | Jensen–Shannon divergence
+    - Información mutua condicional | Conditional mutual information
+    - Información específica | Specific information
+    - Información mutua | Mutual information
+    - Divergencia de Kullback-Leibler | Kullback–Leibler divergence
+    - Desigualdad del procesamiento de datos | Data processing inequality
+  - 5 · Estimar sesgo en muestras pequeñas | Entropy estimation bias in small samples {estimar-sesgo-en-muestras-pequenas}
+    - Estimador por sustitución | Plug-in estimator
+    - Corrección de Miller-Madow | Miller–Madow correction
+    - Estimador de Grassberger | Grassberger estimator
 - Codificación de fuente | Source coding
-  - 1 · Códigos fijos | Fixed-length codes
-  - 2 · Prefijos y Huffman | Prefix codes and Huffman coding
-  - 3 · Codificación aritmética | Arithmetic coding
-  - 4 · Modelado de contexto | Context modeling
-  - 5 · Comparar redundancia frente a entropía | Redundancy versus entropy
-  - Código de Huffman | Huffman coding
-  - Teorema de codificación de fuente | Shannon's source coding theorem
-  - Código prefijo | Prefix code
-  - Desigualdad de Kraft | Kraft–McMillan inequality
-  - Codificación Huffman | Huffman coding
-  - Sistemas numéricos asimétricos | Asymmetric numeral systems
-  - Codificación de Elias | Elias gamma coding
+  - 1 · Códigos fijos | Fixed-length codes {codigos-fijos}
+    - Palabra de código | Codeword
+    - Alfabeto de fuente | Source alphabet
+    - Código de bloque | Block code
+  - 2 · Prefijos y Huffman | Prefix codes and Huffman coding {prefijos-y-huffman}
+    - Huffman canónico | Canonical Huffman code
+    - Huffman adaptativo | Adaptive Huffman coding
+    - Shannon-Fano | Shannon-Fano
+    - Códigos universales | Universal codes
+      - Elías gamma | Elias gamma coding
+      - Elías delta | Elias delta coding
+      - Elías omega | Elias omega coding
+      - Código de Golomb | Golomb coding
+      - Código de Rice | Rice coding
+    - Código de Huffman | Huffman coding
+    - Código prefijo | Prefix code
+    - Desigualdad de Kraft | Kraft–McMillan inequality
+    - Codificación Huffman | Huffman coding
+    - Codificación de Elias | Elias gamma coding
+  - 3 · Codificación aritmética | Arithmetic coding {codificacion-aritmetica}
+    - Codificación de rango | Range coding
+    - Renormalización de intervalo | Interval renormalization
+    - CABAC | CABAC
+    - Variantes ANS | ANS variants
+      - rANS | rANS
+      - tANS | tANS
+      - FSE | FSE
+    - Sistemas numéricos asimétricos | Asymmetric numeral systems
+  - 4 · Modelado de contexto | Context modeling {modelado-de-contexto}
+    - PPM | PPM
+    - CTW | CTW
+    - Contexto de orden cero | Order-zero model
+  - 5 · Comparar redundancia frente a entropía | Redundancy versus entropy {comparar-redundancia-frente-a-entropia}
+    - Longitud esperada | Expected code length
+    - Redundancia minimax | Minimax redundancy
+    - Complejidad de código universal | Universal coding redundancy
+    - Teorema de codificación de fuente | Shannon's source coding theorem
 - Compresión | Data compression
-  - 1 · Longitud de rachas | Run-length encoding
-  - 2 · LZ y diccionarios | LZ77 and dictionary coders
-  - 3 · Transformación y cuantización | Transform coding and quantization
-  - 4 · Tasa y distorsión | Rate-distortion theory
-  - 5 · Medir calidad perceptual | Perceptual quality metrics
-  - Compresión de datos | Data compression
-  - Compresión sin pérdida | Lossless compression
-  - Compresión con pérdida | Lossy compression
-  - LZ77 y LZ78 | LZ77 and LZ78
-  - DEFLATE | Deflate
-  - Zstandard | Zstd
-  - Transformada de Burrows-Wheeler | Burrows–Wheeler transform
-  - Transformada discreta del coseno | Discrete cosine transform
-  - JPEG
-  - Teoría de tasa-distorsión | Rate–distortion theory
+  - 1 · Longitud de rachas | Run-length encoding {longitud-de-rachas}
+    - RLE | RLE
+    - PackBits | PackBits
+    - PCX | PCX
+    - Codificación de ráfagas en TIFF | TIFF run encoding
+      - CCITT Group 3 | CCITT Group 3
+      - CCITT Group 4 | CCITT Group 4
+      - Modified Huffman coding | Modified Huffman coding
+    - Compresión de datos | Data compression
+    - Compresión sin pérdida | Lossless compression
+  - 2 · LZ y diccionarios | LZ77 and dictionary coders {lz-y-diccionarios}
+    - LZW | LZW
+    - LZSS | LZSS
+    - LZMA | LZMA
+    - LZ4 | LZ4
+    - Brotli | Brotli
+    - Compresión con pérdida | Lossy compression
+    - LZ77 y LZ78 | LZ77 and LZ78
+    - DEFLATE | Deflate
+    - Zstandard | Zstd
+  - 3 · Transformación y cuantización | Transform coding and quantization {transformacion-y-cuantizacion}
+    - MDCT | MDCT
+    - DWT | DWT
+    - Cuantización vectorial | Vector quantization
+    - Transformada de Burrows-Wheeler | Burrows–Wheeler transform
+    - Transformada discreta del coseno | Discrete cosine transform
+    - JPEG | JPEG
+  - 4 · Tasa y distorsión | Rate-distortion theory {tasa-y-distorsion}
+    - Distorsión cuadrática | Squared distortion
+    - Cota inferior de Shannon | Shannon lower bound
+    - Blahut-Arimoto | Blahut-Arimoto
+    - Teoría de tasa-distorsión | Rate–distortion theory
+  - 5 · Medir calidad perceptual | Perceptual quality metrics {medir-calidad-perceptual}
+    - PSNR | PSNR
+    - SSIM | SSIM
+    - VMAF | VMAF
+    - MS-SSIM | MS-SSIM
 - Canales | Channel coding
-  - 1 · Ruido y errores | Noise and errors
-  - 2 · Paridad y distancia | Parity and Hamming distance
-  - 3 · Códigos de Hamming | Hamming codes
-  - 4 · Capacidad y códigos de canal | Channel capacity and channel codes
-  - 5 · Simular curvas de error | Bit error rate curves
-  - Capacidad de canal | Channel capacity
-  - Detección y corrección de errores | Error detection and correction
-    - Bit de paridad | Parity bit
-    - Código Hamming | Hamming code
-    - Suma de verificación | Checksum
-    - CRC | Cyclic redundancy check
-  - Canal de comunicación | Channel (communications)
-  - Teorema de codificación de canal | Noisy-channel coding theorem
-  - Distancia de Hamming | Hamming distance
-  - Bit de paridad | Parity bit
-  - Código de Hamming | Hamming code
-  - Comprobación de redundancia cíclica | Cyclic redundancy check
-  - Código Reed-Solomon | Reed–Solomon error correction
-  - Código convolucional | Convolutional code
-  - Código LDPC | Low-density parity-check code
-  - Turbo código | Turbo code
+  - 1 · Ruido y errores | Noise and errors {ruido-y-errores}
+    - Canal binario simétrico | Binary symmetric channel
+    - Canal de borrado | Binary erasure channel
+    - AWGN | AWGN
+    - Detección y corrección de errores | Error detection and correction
+      - Bit de paridad | Parity bit
+      - Código Hamming | Hamming code
+      - Suma de verificación | Checksum
+      - CRC | Cyclic redundancy check
+    - Canal de comunicación | Channel (communications)
+  - 2 · Paridad y distancia | Parity and Hamming distance {paridad-y-distancia}
+    - Paridad par | Even parity
+    - Peso de Hamming | Hamming weight
+    - Distancia mínima | Minimum distance
+    - Distancia de Hamming | Hamming distance
+    - Bit de paridad | Parity bit {bit-de-paridad-canales}
+    - Comprobación de redundancia cíclica | Cyclic redundancy check
+  - 3 · Códigos de Hamming | Hamming codes {codigos-de-hamming}
+    - Hamming (7 4) | Hamming (7 4)
+    - SECDED | SECDED
+    - Matriz de control de paridad | Parity-check matrix
+    - Código de Hamming | Hamming code
+  - 4 · Capacidad y códigos de canal | Channel capacity and channel codes {capacidad-y-codigos-de-canal}
+    - Códigos polares | Polar codes
+    - Códigos BCH | BCH code
+    - Códigos de repetición | Repetition code
+    - Decodificación de canal | Channel decoding
+      - Viterbi | Viterbi
+      - BCJR | BCJR
+      - Sum-product | Sum-product
+      - Min-sum | Min-sum
+      - Cancelación sucesiva | Successive cancellation
+    - Capacidad de canal | Channel capacity
+    - Teorema de codificación de canal | Noisy-channel coding theorem
+    - Código Reed-Solomon | Reed–Solomon error correction
+    - Código convolucional | Convolutional code
+    - Código LDPC | Low-density parity-check code
+    - Turbo código | Turbo code
+  - 5 · Simular curvas de error | Bit error rate curves {simular-curvas-de-error}
+    - BER | BER
+    - FER | FER
+    - Eb/N0 | Eb/N0
+    - Diagrama de ojo | Eye pattern

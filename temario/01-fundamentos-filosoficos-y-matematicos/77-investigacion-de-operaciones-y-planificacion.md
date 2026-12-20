@@ -8,38 +8,158 @@ materiales: 71, 229, 273
 # Investigación de operaciones y planificación | Operations research and scheduling
 
 - Modelos de decisión | Decision analysis
-  - 1 · Alternativas y criterios | Decision criteria
-  - 2 · Árboles de decisión | Decision tree
+  - 1 · Alternativas y criterios | Decision criteria {alternativas-y-criterios}
+    - Matriz de decisión | Decision matrix
+    - Preferencia | Preference
+    - Criterio de coste | Cost criterion
+    - Criterio de beneficio | Benefit criterion
+  - 2 · Árboles de decisión | Decision tree {arboles-de-decision}
+    - Nodo de azar | Chance node
+    - Nodo de decisión | Decision node
+    - Resultado terminal | Terminal outcome
+    - Inducción hacia atrás | Backward induction
   - 3 · Utilidad esperada | Expected utility {utilidad-esperada-a77}
-  - 4 · Optimización robusta | Robust optimization
-  - 5 · Evaluar valor de información | Value of information
+    - Utilidad cardinal | Cardinal utility
+    - Aversión al riesgo | Risk aversion
+    - Equivalente cierto | Certainty equivalent
+    - Prima de riesgo | Risk premium
+  - 4 · Optimización robusta | Robust optimization {optimizacion-robusta}
+    - Conjunto de incertidumbre | Uncertainty set
+    - Presupuesto de incertidumbre | Uncertainty budget
+    - Solución nominal | Nominal solution
+    - Minimax regret | Minimax regret
+  - 5 · Evaluar valor de información | Value of information {evaluar-valor-de-informacion}
+    - EVPI | EVPI
+    - EVSI | EVSI
+    - EVPPI | EVPPI
+    - Valor neto de muestreo | Expected net benefit of sampling
 - Asignación de recursos | Resource allocation
-  - 1 · Recursos escasos | Resource constraints
+  - 1 · Recursos escasos | Resource constraints {recursos-escasos}
+    - Bien divisible | Divisible good
+    - Bien indivisible | Indivisible good
+    - Presupuesto de recurso | Resource budget
+    - Precio sombra | Shadow price
   - 2 · Problema de asignación | Assignment problem {problema-de-asignacion-a77}
-  - 3 · Método húngaro | Hungarian algorithm
-  - 4 · Asignación generalizada | Generalized assignment problem
-  - 5 · Medir coste de equidad | Price of fairness
+    - Matriz de costes | Cost matrix
+    - Emparejamiento perfecto | Perfect matching
+    - Grafo bipartito ponderado | Weighted bipartite graph
+    - Asignación rectangular | Rectangular assignment
+  - 3 · Método húngaro | Hungarian algorithm {metodo-hungaro}
+    - Reducción por filas | Row reduction
+    - Reducción por columnas | Column reduction
+    - Cobertura de ceros | Zero covering
+    - Camino aumentante | Augmenting path
+  - 4 · Asignación generalizada | Generalized assignment problem {asignacion-generalizada}
+    - Capacidad de agente | Agent capacity
+    - Coste de asignación | Assignment cost
+    - Restricción de exclusividad | Exclusivity constraint
+    - Asignación múltiple | Multiple assignment
+  - 5 · Medir coste de equidad | Price of fairness {medir-coste-de-equidad}
+    - Equidad max-min | Max-min fairness
+    - Equidad proporcional | Proportional fairness
+    - Ausencia de envidia | Envy-freeness
+    - Precio de la equidad | Price of fairness
 - Programación de tareas | Scheduling theory
-  - 1 · Tarea y duración | Processing time
-  - 2 · Secuenciación de tareas | Job sequencing
-  - 3 · Taller de flujo | Flow-shop scheduling
-  - 4 · Taller flexible | Job-shop scheduling
-  - 5 · Comparar retraso ponderado | Weighted tardiness
+  - 1 · Tarea y duración | Processing time {tarea-y-duracion}
+    - Tiempo de proceso | Processing time
+    - Fecha de liberación | Release date
+    - Fecha de entrega | Due date
+    - Precedencia de tareas | Task precedence
+  - 2 · Secuenciación de tareas | Job sequencing {secuenciacion-de-tareas}
+    - SPT | SPT
+    - EDD | EDD
+    - FCFS | FCFS {fcfs-a77}
+    - WSPT | WSPT
+  - 3 · Taller de flujo | Flow-shop scheduling {taller-de-flujo}
+    - Regla de Johnson | Johnson's rule
+    - Flow shop permutacional | Permutation flow shop
+    - Heurística NEH | NEH heuristic
+    - Tiempo de preparación | Setup time
+  - 4 · Taller flexible | Job-shop scheduling {taller-flexible}
+    - Máquinas paralelas | Parallel machines
+    - Rutas alternativas | Alternative routings
+    - Tiempo ocioso | Idle time
+    - Calendario de recursos | Resource calendar
+  - 5 · Comparar retraso ponderado | Weighted tardiness {comparar-retraso-ponderado}
+    - Makespan | Makespan
+    - Tardanza máxima | Maximum tardiness
+    - Tardanza total | Total tardiness
+    - Trabajos tardíos | Number of tardy jobs
 - Rutas de vehículos | Vehicle routing problem
-  - 1 · Origen y destino | Origin–destination matrix
+  - 1 · Origen y destino | Origin–destination matrix {origen-y-destino}
+    - Depósito central | Central depot
+    - Parada de reparto | Delivery stop
+    - Distancia de viaje | Travel distance
+    - Matriz origen-destino | Origin–destination matrix
   - 2 · Problema del viajante | Travelling salesman problem {problema-del-viajante-a77}
-  - 3 · Capacidades de flota | Capacitated vehicle routing
-  - 4 · Ventanas temporales | Vehicle routing with time windows
-  - 5 · Contrastar coste de rutas | Route cost
+    - TSP simétrico | Symmetric TSP
+    - TSP asimétrico | Asymmetric TSP
+    - 2-opt | 2-opt
+    - Christofides | Christofides
+  - 3 · Capacidades de flota | Capacitated vehicle routing {capacidades-de-flota}
+    - CVRP | CVRP
+    - Flota heterogénea | Heterogeneous fleet
+    - Entregas divididas | Split deliveries
+    - Recogida y entrega | Pickup and delivery
+  - 4 · Ventanas temporales | Vehicle routing with time windows {ventanas-temporales}
+    - VRPTW | VRPTW
+    - Tiempo de servicio | Service time
+    - Ventana dura | Hard time window
+    - Ventana blanda | Soft time window
+  - 5 · Contrastar coste de rutas | Route cost {contrastar-coste-de-rutas}
+    - Coste fijo de vehículo | Fixed vehicle cost
+    - Coste por kilómetro | Distance cost
+    - Coste de espera | Waiting cost
+    - Clarke-Wright | Clarke-Wright
 - Inventarios | Inventory theory
-  - 1 · Existencias | Inventory
-  - 2 · Punto de pedido | Reorder point
-  - 3 · Lote económico | Economic order quantity
-  - 4 · Demanda estocástica | Newsvendor model
-  - 5 · Estimar coste de faltantes | Stockout cost
+  - 1 · Existencias | Inventory {existencias}
+    - Inventario disponible | On-hand inventory
+    - Inventario en tránsito | Pipeline inventory
+    - Posición de inventario | Inventory position
+    - Ciclo de reposición | Replenishment cycle
+  - 2 · Punto de pedido | Reorder point {punto-de-pedido}
+    - Tiempo de suministro | Lead time
+    - Stock de seguridad | Safety stock
+    - Revisión continua | Continuous review
+    - Revisión periódica | Periodic review {revision-periodica-a77}
+  - 3 · Lote económico | Economic order quantity {lote-economico}
+    - EOQ | EOQ
+    - EPQ | EPQ
+    - Coste de pedido | Ordering cost
+    - Coste de almacenamiento | Holding cost
+  - 4 · Demanda estocástica | Newsvendor model {demanda-estocastica}
+    - Modelo del vendedor de periódicos | Newsvendor model
+    - Demanda intermitente | Intermittent demand
+    - Demanda durante reposición | Lead time demand
+    - Método de Croston | Croston's method
+  - 5 · Estimar coste de faltantes | Stockout cost {estimar-coste-de-faltantes}
+    - Venta perdida | Lost sale
+    - Pedido pendiente | Backorder
+    - Nivel de servicio de ciclo | Cycle service level
+    - Tasa de surtido | Fill rate
 - Optimización con restricciones | Constraint optimization
-  - 1 · Dominio finito | Finite domain
-  - 2 · Restricciones globales | Global constraint
-  - 3 · Propagación de dominios | Constraint propagation
-  - 4 · Descomposición de modelos | Decomposition methods
-  - 5 · Comparar formulaciones equivalentes | Formulation strength
+  - 1 · Dominio finito | Finite domain {dominio-finito}
+    - Variable de dominio finito | Finite domain variable
+    - Valor admisible | Admissible value
+    - Restricción unaria | Unary constraint
+    - Restricción binaria | Binary constraint
+  - 2 · Restricciones globales | Global constraint {restricciones-globales}
+    - AllDifferent | AllDifferent
+    - Cumulative | Cumulative
+    - GlobalCardinality | GlobalCardinality
+    - NoOverlap | NoOverlap
+  - 3 · Propagación de dominios | Constraint propagation {propagacion-de-dominios}
+    - AC-3 | AC-3 {ac-3-a77}
+    - AC-4 | AC-4
+    - Consistencia de caminos | Path consistency
+    - Consistencia de nodos | Node consistency
+  - 4 · Descomposición de modelos | Decomposition methods {descomposicion-de-modelos}
+    - Descomposición binaria | Binary decomposition
+    - Variable auxiliar | Auxiliary variable
+    - Canalización de variables | Channeling constraint
+    - Ruptura de simetrías | Symmetry breaking
+  - 5 · Comparar formulaciones equivalentes | Formulation strength {comparar-formulaciones-equivalentes}
+    - CP-SAT | CP-SAT
+    - Choco | Choco
+    - JaCoP | JaCoP
+    - IBM CP Optimizer | IBM CP Optimizer
