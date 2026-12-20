@@ -54,7 +54,7 @@ function pintarArbol(actual) {
   enCamino = new Set(ruta)
   const y = lateral.scrollTop
   if (nuevas || !arbol.querySelector('ul')) {
-    arbol.innerHTML = `<h3>Temario</h3><ul>${T[D.raiz].h.map(fila).join('')}</ul>`
+    arbol.innerHTML = `<h3>Temario <button class="colapsar" type="button" title="Cerrar todas las ramas">Colapsar todo</button></h3><ul>${T[D.raiz].h.map(fila).join('')}</ul>`
   } else {
     arbol.querySelectorAll('li.camino').forEach((li) => li.classList.remove('camino'))
     arbol.querySelectorAll('a.actual').forEach((a) => a.classList.remove('actual'))
@@ -91,7 +91,19 @@ function cerrar(li, k) {
   ul.animate([{ height: `${h}px`, opacity: 1 }, { height: '0px', opacity: 0 }],
     { duration: duracion(h) * 0.8, easing: 'cubic-bezier(.4,0,.6,1)' }).onfinish = () => { if (!abiertos.has(k)) ul.remove() }
 }
+function colapsarTodo() {
+  for (const b of arbol.querySelectorAll(':scope > ul > li > .fila > button[aria-expanded="true"]')) {
+    const k = b.dataset.k
+    abiertos.delete(k)
+    b.setAttribute('aria-expanded', false)
+    b.setAttribute('aria-label', `Abrir ${T[k].t}`)
+    cerrar(b.closest('li'), k)
+  }
+  abiertos.clear()
+  lateral.scrollTo({ top: 0, behavior: suave ? 'smooth' : 'auto' })
+}
 arbol.addEventListener('click', (ev) => {
+  if (ev.target.closest('.colapsar')) return colapsarTodo()
   const b = ev.target.closest('button[data-k]')
   if (!b) return
   const k = b.dataset.k, li = b.closest('li')
@@ -101,6 +113,47 @@ arbol.addEventListener('click', (ev) => {
   b.setAttribute('aria-label', `${abrirla ? 'Cerrar' : 'Abrir'} ${T[k].t}`)
   abrirla ? abrir(li, k) : cerrar(li, k)
 })
+
+/* Barra de desplazamiento discreta: solo aparece mientras te desplazas y se desvanece enseguida. */
+function barraDiscreta(el) {
+  const barra = document.createElement('div')
+  barra.className = 'barra-discreta'
+  document.body.append(barra)
+  let oculta = 0, arrastre = null
+  const medir = () => {
+    const { scrollTop, scrollHeight, clientHeight } = el
+    if (scrollHeight <= clientHeight + 1) return false
+    const r = el.getBoundingClientRect()
+    const alto = Math.max(32, r.height * clientHeight / scrollHeight)
+    const y = r.top + (scrollTop / (scrollHeight - clientHeight)) * (r.height - alto)
+    barra.style.cssText = `top:${y}px;left:${r.right - 8}px;height:${alto}px`
+    return true
+  }
+  const mostrar = () => {
+    if (!medir()) return
+    barra.classList.add('visible')
+    clearTimeout(oculta)
+    if (!arrastre) oculta = setTimeout(() => barra.classList.remove('visible'), 650)
+  }
+  el.addEventListener('scroll', mostrar, { passive: true })
+  barra.addEventListener('pointerdown', (ev) => {
+    arrastre = { y: ev.clientY, top: el.scrollTop }
+    barra.setPointerCapture(ev.pointerId)
+    barra.classList.add('visible', 'activa')
+    ev.preventDefault()
+  })
+  barra.addEventListener('pointermove', (ev) => {
+    if (!arrastre) return
+    const r = el.getBoundingClientRect()
+    const escala = (el.scrollHeight - el.clientHeight) / (r.height - barra.offsetHeight)
+    el.scrollTop = arrastre.top + (ev.clientY - arrastre.y) * escala
+  })
+  const soltar = () => { arrastre = null; barra.classList.remove('activa'); mostrar() }
+  barra.addEventListener('pointerup', soltar)
+  barra.addEventListener('pointercancel', soltar)
+}
+barraDiscreta(lateral)
+barraDiscreta(relaciones)
 
 /* ---------- Página de un tema ---------- */
 const toc = (k, nivel = 2, hijos = T[k].h) =>

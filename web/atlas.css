@@ -131,3 +131,17 @@ table.niveles tbody th { font-weight: normal; white-space: nowrap; }
 .materiales li, .biblio li { margin: 3px 0; }
 .biblio small { color: var(--tenue); }
 .md h2 { font-size: 23px; }
+
+/* Colapsar todo */
+#arbol h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+#arbol .colapsar { width: auto; font: 13px var(--serif); color: var(--enlace); background: none; border: 0; padding: 0; cursor: pointer; }
+#arbol .colapsar:hover { color: var(--enlace-hover); text-decoration: underline; }
+
+/* Barra de desplazamiento discreta en las barras laterales */
+#lateral, #relaciones { scrollbar-width: none; }
+#lateral::-webkit-scrollbar, #relaciones::-webkit-scrollbar { display: none; }
+.barra-discreta { position: fixed; width: 6px; border-radius: 3px; background: rgba(62, 67, 73, .38);
+  opacity: 0; pointer-events: none; transition: opacity .35s ease; z-index: 5; touch-action: none; }
+.barra-discreta.visible { opacity: 1; pointer-events: auto; transition: opacity .12s ease; }
+.barra-discreta.activa, .barra-discreta:hover { background: rgba(62, 67, 73, .6); }
+@media (max-width: 760px) { .barra-discreta { display: none; } }
