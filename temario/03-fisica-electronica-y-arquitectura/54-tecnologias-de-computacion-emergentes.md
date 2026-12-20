@@ -8,44 +8,185 @@ materiales: 3, 223, 271
 # Tecnologías de computación emergentes | Emerging computing technologies
 
 - Computación neuromórfica | Neuromorphic computing {computacion-neuromorfica-a54}
-  - 1 · Espigas neuronales | Neural spikes
-  - 2 · Sinapsis electrónicas | Electronic synapse
-  - 3 · Codificación temporal | Temporal coding
-  - 4 · Procesamiento por eventos | Event-driven processing
-  - 5 · Medir energía por evento | Energy per event
+  - 1 · Espigas neuronales | Neural spikes {espigas-neuronales}
+    - Tren de impulsos | Spike train
+    - Umbral de disparo | Firing threshold
+    - Periodo refractario | Refractory period
+    - Modelo LIF | Leaky integrate-and-fire model
+  - 2 · Sinapsis electrónicas | Electronic synapse {sinapsis-electronicas}
+    - Peso sináptico | Synaptic weight
+    - Plasticidad STDP | Spike-timing-dependent plasticity
+    - Sinapsis de silicio | Silicon synapse
+    - Sinapsis memristiva | Memristive synapse
+  - 3 · Codificación temporal | Temporal coding {codificacion-temporal}
+    - Código de latencia | Latency coding
+    - Código de fase | Phase coding
+    - Código de rango | Rank order coding
+    - TTFS | TTFS
+  - 4 · Procesamiento por eventos | Event-driven processing {procesamiento-por-eventos}
+    - AER | AER
+    - TrueNorth | TrueNorth
+    - Loihi | Loihi
+    - SpiNNaker | SpiNNaker
+    - BrainScaleS | BrainScaleS
+  - 5 · Medir energía por evento | Energy per event {medir-energia-por-evento}
+    - SOP/s | SOP/s
+    - Energía sináptica | Energy per synaptic operation
+    - Latencia de espiga | Spike latency
+    - Actividad dispersa | Sparse activity
 - Fotónica computacional | Optical computing
-  - 1 · Guías de onda | Waveguide
-  - 2 · Moduladores ópticos | Optical modulator
-  - 3 · Interferencia óptica | Optical interference
-  - 4 · Matrices fotónicas | Photonic matrix processors
-  - 5 · Comparar pérdidas ópticas | Optical loss
+  - 1 · Guías de onda | Waveguide {guias-de-onda}
+    - Índice de refracción | Refractive index
+    - Reflexión interna total | Total internal reflection
+    - Modo guiado | Guided mode
+    - Acoplador direccional | Directional coupler
+  - 2 · Moduladores ópticos | Optical modulator {moduladores-opticos}
+    - Efecto Pockels | Pockels effect
+    - Efecto Kerr | Kerr effect
+    - Modulador de fase | Phase modulator
+    - Modulador de intensidad | Intensity modulator
+  - 3 · Interferencia óptica | Optical interference {interferencia-optica}
+    - Mach-Zehnder | Mach-Zehnder
+    - Michelson | Michelson
+    - Fabry-Pérot | Fabry-Pérot
+    - Resonador de anillo | Ring resonator
+  - 4 · Matrices fotónicas | Photonic matrix processors {matrices-fotonicas}
+    - Malla interferométrica | Interferometer mesh
+    - Descomposición de Reck | Reck decomposition
+    - Descomposición de Clements | Clements decomposition
+    - WDM | WDM
+  - 5 · Comparar pérdidas ópticas | Optical loss {comparar-perdidas-opticas}
+    - Pérdida de inserción | Insertion loss
+    - Pérdida por acoplo | Coupling loss
+    - Atenuación de guía | Propagation loss
+    - Relación de extinción | Extinction ratio
 - Modelos moleculares de cómputo | Molecular computing
-  - 1 · Información molecular | Molecular information
-  - 2 · Computación con ADN | DNA computing
-  - 3 · Modelos de membranas | Membrane computing
-  - 4 · Sistemas de reescritura | Abstract rewriting system
-  - 5 · Contrastar expresividad formal | Computational expressiveness
+  - 1 · Información molecular | Molecular information {informacion-molecular}
+    - Alfabeto molecular | Molecular alphabet
+    - Palabra abstracta | Abstract word
+    - Multiconjunto simbólico | Symbolic multiset
+    - Configuración molecular formal | Formal molecular configuration
+  - 2 · Computación con ADN | DNA computing {computacion-con-adn}
+    - Modelo de Adleman | Adleman model
+    - Modelo de pegatinas | Sticker model
+    - Modelo de empalme | Splicing system
+    - Modelo de teselas | Abstract tile assembly model
+  - 3 · Modelos de membranas | Membrane computing {modelos-de-membranas}
+    - Sistema P | P system
+    - Jerarquía de membranas | Membrane hierarchy
+    - Sistema P de tejidos | Tissue P system
+    - Paralelismo maximal | Maximal parallelism
+  - 4 · Sistemas de reescritura | Abstract rewriting system {sistemas-de-reescritura}
+    - Sistema de Post | Post canonical system
+    - Sistema de Thue | Semi-Thue system
+    - Sistema de Lindenmayer | L-system
+    - Gramática de multiconjuntos | Multiset grammar
+  - 5 · Contrastar expresividad formal | Computational expressiveness {contrastar-expresividad-formal}
+    - Poder generativo | Generative capacity
+    - Universalidad computacional | Computational universality
+    - Confluencia de reescritura | Confluence
+    - Problema de alcanzabilidad | Reachability problem
 - Computación en memoria | In-memory computing
-  - 1 · Memristores | Memristor
-  - 2 · Memoria resistiva | Resistive random-access memory
-  - 3 · Matrices de barras cruzadas | Crossbar switch
-  - 4 · Acumulación analógica | Analog accumulation
-  - 5 · Evaluar variabilidad de celdas | Device variability
+  - 1 · Memristores | Memristor {memristores}
+    - Memristancia | Memristance
+    - Curva de histéresis | Hysteresis loop
+    - Estado resistivo | Resistance state
+    - Conductancia programable | Programmable conductance
+  - 2 · Memoria resistiva | Resistive random-access memory {memoria-resistiva}
+    - ReRAM | ReRAM
+    - PCM de memoria | Phase-change memory
+    - CBRAM | CBRAM
+    - OxRAM | OxRAM
+  - 3 · Matrices de barras cruzadas | Crossbar switch {matrices-de-barras-cruzadas}
+    - Celda 1T1R | 1T1R cell
+    - Selector de cruce | Crosspoint selector
+    - Corriente parásita | Sneak current
+    - Resistencia de línea | Line resistance
+  - 4 · Acumulación analógica | Analog accumulation {acumulacion-analogica}
+    - Producto matriz-vector en memoria | In-memory matrix-vector multiplication
+    - Suma de corrientes | Current summation
+    - Peso diferencial | Differential weight
+    - Conversión periférica | Peripheral conversion
+  - 5 · Evaluar variabilidad de celdas | Device variability {evaluar-variabilidad-de-celdas}
+    - Variación entre dispositivos | Device-to-device variability
+    - Variación entre ciclos | Cycle-to-cycle variability
+    - Deriva de conductancia | Conductance drift
+    - Resistencia de escritura | Write endurance
 - Computación reversible | Reversible computing
-  - 1 · Operación biyectiva | Bijection
+  - 1 · Operación biyectiva | Bijection {operacion-biyectiva}
+    - Permutación de estados | State permutation
+    - Inversa lógica | Logical inverse
+    - Bit auxiliar | Ancilla bit
+    - Salida residual | Garbage output
   - 2 · Puerta de Toffoli | Toffoli gate {puerta-de-toffoli-a54}
-  - 3 · Puerta de Fredkin | Fredkin gate
-  - 4 · Principio de Landauer | Landauer's principle
-  - 5 · Estimar disipación mínima | Minimum dissipation
+    - CCNOT | CCNOT
+    - CNOT | CNOT
+    - Puerta de Peres | Peres gate
+    - Reversibilidad lógica | Logical reversibility
+  - 3 · Puerta de Fredkin | Fredkin gate {puerta-de-fredkin}
+    - CSWAP | CSWAP
+    - Lógica conservativa | Conservative logic
+    - Modelo de bolas de billar | Billiard-ball computer
+    - Conservación de peso | Hamming weight preservation
+  - 4 · Principio de Landauer | Landauer's principle {principio-de-landauer}
+    - Borrado lógico | Logical erasure
+    - Entropía térmica | Thermodynamic entropy
+    - Demonio de Maxwell | Maxwell's demon
+    - Motor de Szilard | Szilard engine
+  - 5 · Estimar disipación mínima | Minimum dissipation {estimar-disipacion-minima}
+    - Descomputación de Bennett | Bennett uncomputation
+    - Lógica adiabática | Adiabatic logic
+    - Computación browniana | Brownian computation
+    - Compromiso tiempo-espacio | Time–space tradeoff
 - Computación analógica moderna | Analog computing
-  - 1 · Magnitud continua | Continuous signal
-  - 2 · Integrador analógico | Analog integrator
-  - 3 · Computación mixta | Mixed-signal computing
-  - 4 · Matrices analógicas reconfigurables | Field-programmable analog array
-  - 5 · Medir deriva térmica | Thermal drift
+  - 1 · Magnitud continua | Continuous signal {magnitud-continua}
+    - Codificación en tensión | Voltage encoding
+    - Codificación en corriente | Current encoding
+    - Representación temporal | Time-domain representation
+    - Variable continua | Continuous variable
+  - 2 · Integrador analógico | Analog integrator {integrador-analogico}
+    - Integrador inversor | Inverting integrator
+    - Condensador de integración | Integrating capacitor
+    - Integrador con fuga | Leaky integrator
+    - GPAC | GPAC
+  - 3 · Computación mixta | Mixed-signal computing {computacion-mixta}
+    - ADC | ADC
+    - DAC | DAC
+    - Sample and hold | Sample and hold
+    - Condensador conmutado | Switched capacitor
+  - 4 · Matrices analógicas reconfigurables | Field-programmable analog array {matrices-analogicas-reconfigurables}
+    - FPAA | FPAA
+    - Bloque analógico configurable | Configurable analog block
+    - Matriz de interruptores | Switch matrix
+    - OTAs | Operational transconductance amplifiers
+  - 5 · Medir deriva térmica | Thermal drift {medir-deriva-termica}
+    - Tensión de offset | Offset voltage
+    - Deriva de ganancia | Gain drift
+    - Ruido 1/f | Flicker noise
+    - Referencia bandgap | Bandgap voltage reference
 - Espintrónica | Spintronics
-  - 1 · Espín electrónico | Electron spin
-  - 2 · Magnetorresistencia | Magnetoresistance
-  - 3 · Unión túnel magnética | Magnetic tunnel junction
-  - 4 · Memoria MRAM | Magnetoresistive random-access memory
-  - 5 · Evaluar retención magnética | Magnetic retention
+  - 1 · Espín electrónico | Electron spin {espin-electronico}
+    - Momento magnético | Magnetic moment
+    - Polarización de espín | Spin polarization
+    - Corriente de espín | Spin current
+    - Relajación de espín | Spin relaxation
+  - 2 · Magnetorresistencia | Magnetoresistance {magnetorresistencia}
+    - AMR | AMR
+    - GMR | GMR
+    - TMR | TMR
+    - Válvula de espín | Spin valve
+  - 3 · Unión túnel magnética | Magnetic tunnel junction {union-tunel-magnetica}
+    - Capa libre | Free layer
+    - Capa de referencia | Reference layer
+    - Barrera túnel | Tunnel barrier
+    - Configuración antiparalela | Antiparallel configuration
+  - 4 · Memoria MRAM | Magnetoresistive random-access memory {memoria-mram}
+    - STT-MRAM | STT-MRAM
+    - SOT-MRAM | SOT-MRAM
+    - Toggle MRAM | Toggle MRAM
+    - Racetrack memory | Racetrack memory
+  - 5 · Evaluar retención magnética | Magnetic retention {evaluar-retencion-magnetica}
+    - Coercitividad | Coercivity
+    - Anisotropía magnética | Magnetic anisotropy
+    - Estabilidad térmica | Thermal stability
+    - Ley de Néel-Arrhenius | Néel relaxation theory

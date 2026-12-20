@@ -3,106 +3,385 @@ area: 17
 base: 05, 06, 16
 nota: Para analizar señales aleatorias, añade 07.
 prueba: Muestrea una señal sintética a dos frecuencias, identifica aliasing y evalúa un filtro antes de reducir la tasa.
-materiales: 85, 75, 104
+materiales: 85, 75, 104, 345, 346, 347, 348, 395, 396
 ---
 # Señales, audio y comunicaciones | Signals, audio and communications
 
 - Señales | Signals
-  - 1 · Amplitud y periodo | Amplitude and period
-  - 2 · Muestreo y cuantización | Sampling and quantization
-  - 3 · Nyquist y aliasing | Nyquist theorem and aliasing
-  - 4 · Reconstrucción e interpolación | Reconstruction and interpolation
-  - 5 · Estimar distorsión por submuestreo | Distortion from downsampling
-  - Señal analógica | Analog signal
-  - Señal digital | Digital signal
-  - Muestreo | Sampling (signal processing)
-  - Teorema de Nyquist-Shannon | Nyquist–Shannon sampling theorem
-  - Cuantización | Quantization (signal processing)
-  - Conversión analógico-digital | Analog-to-digital converter
-  - Ruido | Noise (electronics)
-  - Procesamiento de señales | Signal processing
-  - Señal periódica | Periodic function
-  - Señal de tiempo discreto | Discrete-time signal
-  - Teorema de muestreo | Nyquist–Shannon sampling theorem
-  - Aliasing
-  - Filtro antialiasing | Anti-aliasing filter
-  - Ruido de cuantización | Quantization (signal processing)
-  - Relación señal-ruido | Signal-to-noise ratio
-  - Sobremuestreo | Oversampling
-  - Diezmado | Downsampling (signal processing)
-- Sistemas lineales | Linear time-invariant systems
-  - 1 · Impulso y respuesta | Impulse response
-  - 2 · Convolución | Convolution
-  - 3 · Transformadas de Fourier | Fourier transforms
-  - 4 · Laplace y transformada Z | Laplace transform and Z-transform
-  - 5 · Comparar representaciones tiempo-frecuencia | Time-frequency representations
-  - Transformada de Fourier | Fourier transform
-  - Sistema LTI | Linear time-invariant system
-  - Respuesta al impulso | Impulse response
-  - Delta de Dirac | Dirac delta function
-  - Convolución discreta | Convolution
-  - Serie de Fourier | Fourier series
-  - Transformada discreta de Fourier | Discrete Fourier transform
-  - Transformada rápida de Fourier | Fast Fourier transform
-  - Transformada de Laplace | Laplace transform
-  - Transformada Z | Z-transform
-  - Polos y ceros | Zeros and poles
-  - Transformada de Fourier de tiempo corto | Short-time Fourier transform
-  - Transformada ondícula | Wavelet transform
+  - 1 · Amplitud y periodo | Amplitude and period {amplitud-y-periodo}
+    - Valor eficaz | Root mean square
+    - Valor pico a pico | Peak-to-peak amplitude
+    - Fase inicial | Initial phase
+    - SciPy · chirp – unit_impulse | SciPy · chirp – unit_impulse
+      - scipy.signal.chirp | scipy.signal.chirp
+      - scipy.signal.gausspulse | scipy.signal.gausspulse
+      - scipy.signal.max_len_seq | scipy.signal.max_len_seq
+      - scipy.signal.sawtooth | scipy.signal.sawtooth
+      - scipy.signal.square | scipy.signal.square
+      - scipy.signal.sweep_poly | scipy.signal.sweep_poly
+      - scipy.signal.unit_impulse | scipy.signal.unit_impulse
+    - Señal analógica | Analog signal
+    - Señal digital | Digital signal
+    - Señal periódica | Periodic function
+    - Señal de tiempo discreto | Discrete-time signal
+  - 2 · Muestreo y cuantización | Sampling and quantization {muestreo-y-cuantizacion}
+    - Frecuencia de muestreo | Sampling frequency
+    - Profundidad de bits | Bit depth
+    - Cuantificador uniforme | Uniform quantizer
+    - Muestreo | Sampling (signal processing) {muestreo-senales}
+    - Cuantización | Quantization (signal processing)
+    - Ruido | Noise (electronics)
+    - Procesamiento de señales | Signal processing
+    - Ruido de cuantización | Quantization (signal processing)
+  - 3 · Nyquist y aliasing | Nyquist theorem and aliasing {nyquist-y-aliasing}
+    - Frecuencia de plegado | Folding frequency
+    - Banda de guarda | Guard band
+    - Filtro antialias | Anti-aliasing filter
+    - Teorema de Nyquist-Shannon | Nyquist–Shannon sampling theorem
+    - Filtro antialiasing | Anti-aliasing filter
+  - 4 · Reconstrucción e interpolación | Reconstruction and interpolation {reconstruccion-e-interpolacion}
+    - Retenedor de orden cero | Zero-order hold
+    - Interpolación sinc | Sinc interpolation
+    - SciPy · gauss_spline – whittaker_henderson | SciPy · gauss_spline – whittaker_henderson
+      - scipy.signal.gauss_spline | scipy.signal.gauss_spline
+      - scipy.signal.cspline1d | scipy.signal.cspline1d
+      - scipy.signal.qspline1d | scipy.signal.qspline1d
+      - scipy.signal.cspline2d | scipy.signal.cspline2d
+      - scipy.signal.qspline2d | scipy.signal.qspline2d
+      - scipy.signal.cspline1d_eval | scipy.signal.cspline1d_eval
+      - scipy.signal.qspline1d_eval | scipy.signal.qspline1d_eval
+      - scipy.signal.spline_filter | scipy.signal.spline_filter
+      - scipy.signal.whittaker_henderson | scipy.signal.whittaker_henderson
+    - Conversión analógico-digital | Analog-to-digital converter
+    - Teorema de muestreo | Nyquist–Shannon sampling theorem
+    - Aliasing | Aliasing
+  - 5 · Estimar distorsión por submuestreo | Distortion from downsampling {estimar-distorsion-por-submuestreo}
+    - Fuga espectral | Spectral leakage
+    - Distorsión de fase | Phase distortion
+    - SciPy · argrelmin – peak_widths | SciPy · argrelmin – peak_widths
+      - scipy.signal.argrelmin | scipy.signal.argrelmin
+      - scipy.signal.argrelmax | scipy.signal.argrelmax
+      - scipy.signal.argrelextrema | scipy.signal.argrelextrema
+      - scipy.signal.find_peaks | scipy.signal.find_peaks
+      - scipy.signal.find_peaks_cwt | scipy.signal.find_peaks_cwt
+      - scipy.signal.peak_prominences | scipy.signal.peak_prominences
+      - scipy.signal.peak_widths | scipy.signal.peak_widths
+    - Relación señal-ruido | Signal-to-noise ratio
+    - Sobremuestreo | Oversampling
+    - Diezmado | Downsampling (signal processing)
+- Sistemas lineales | Linear time-invariant systems {sistemas-lineales-senales-audio-y-comunicaciones}
+  - 1 · Impulso y respuesta | Impulse response {impulso-y-respuesta}
+    - Impulso unitario | Unit impulse
+    - Linealidad | Linearity
+    - Invariancia temporal | Time invariance
+    - SciPy · lti – bode | SciPy · lti – bode
+      - scipy.signal.lti | scipy.signal.lti
+      - scipy.signal.StateSpace | scipy.signal.StateSpace
+      - scipy.signal.TransferFunction | scipy.signal.TransferFunction
+      - scipy.signal.ZerosPolesGain | scipy.signal.ZerosPolesGain
+      - scipy.signal.lsim | scipy.signal.lsim
+      - scipy.signal.impulse | scipy.signal.impulse
+      - scipy.signal.step | scipy.signal.step
+      - scipy.signal.freqresp | scipy.signal.freqresp
+      - scipy.signal.bode | scipy.signal.bode
+    - Respuesta al impulso | Impulse response
+  - 2 · Convolución | Convolution {convolucion}
+    - Convolución circular | Circular convolution
+    - Solapamiento y suma | Overlap-add method
+    - SciPy · convolve – correlation_lags | SciPy · convolve – correlation_lags
+      - scipy.signal.convolve | scipy.signal.convolve
+      - scipy.signal.correlate | scipy.signal.correlate
+      - scipy.signal.fftconvolve | scipy.signal.fftconvolve
+      - scipy.signal.oaconvolve | scipy.signal.oaconvolve
+      - scipy.signal.convolve2d | scipy.signal.convolve2d
+      - scipy.signal.correlate2d | scipy.signal.correlate2d
+      - scipy.signal.sepfir2d | scipy.signal.sepfir2d
+      - scipy.signal.choose_conv_method | scipy.signal.choose_conv_method
+      - scipy.signal.correlation_lags | scipy.signal.correlation_lags
+    - Delta de Dirac | Dirac delta function
+    - Convolución discreta | Convolution
+    - Polos y ceros | Zeros and poles
+  - 3 · Transformadas de Fourier | Fourier transforms {transformadas-de-fourier}
+    - DFT | DFT
+    - DTFT | DTFT
+    - FFT | FFT
+    - SciPy · czt – czt_points | SciPy · czt – czt_points
+      - scipy.signal.czt | scipy.signal.czt
+      - scipy.signal.zoom_fft | scipy.signal.zoom_fft
+      - scipy.signal.CZT | scipy.signal.CZT {scipy-signal-czt-a17}
+      - scipy.signal.ZoomFFT | scipy.signal.ZoomFFT
+      - scipy.signal.czt_points | scipy.signal.czt_points
+    - Transformada de Fourier | Fourier transform
+    - Serie de Fourier | Fourier series {serie-de-fourier-sistemas-lineales}
+    - Transformada discreta de Fourier | Discrete Fourier transform
+    - Transformada rápida de Fourier | Fast Fourier transform {transformada-rapida-de-fourier-sistemas-lineales}
+    - Transformada de Fourier de tiempo corto | Short-time Fourier transform
+  - 4 · Laplace y transformada Z | Laplace transform and Z-transform {laplace-y-transformada-z}
+    - Región de convergencia | Region of convergence
+    - SciPy · dlti – dbode | SciPy · dlti – dbode
+      - scipy.signal.dlti | scipy.signal.dlti
+      - scipy.signal.StateSpace | scipy.signal.StateSpace {scipy-signal-statespace-a17}
+      - scipy.signal.TransferFunction | scipy.signal.TransferFunction {scipy-signal-transferfunction-a17}
+      - scipy.signal.ZerosPolesGain | scipy.signal.ZerosPolesGain {scipy-signal-zerospolesgain-a17}
+      - scipy.signal.dlsim | scipy.signal.dlsim
+      - scipy.signal.dimpulse | scipy.signal.dimpulse
+      - scipy.signal.dstep | scipy.signal.dstep
+      - scipy.signal.dfreqresp | scipy.signal.dfreqresp
+      - scipy.signal.dbode | scipy.signal.dbode
+    - SciPy · tf2zpk – place_poles | SciPy · tf2zpk – place_poles
+      - scipy.signal.tf2zpk | scipy.signal.tf2zpk
+      - scipy.signal.tf2sos | scipy.signal.tf2sos
+      - scipy.signal.tf2ss | scipy.signal.tf2ss
+      - scipy.signal.zpk2tf | scipy.signal.zpk2tf
+      - scipy.signal.zpk2sos | scipy.signal.zpk2sos
+      - scipy.signal.zpk2ss | scipy.signal.zpk2ss
+      - scipy.signal.ss2tf | scipy.signal.ss2tf
+      - scipy.signal.ss2zpk | scipy.signal.ss2zpk
+      - scipy.signal.sos2zpk | scipy.signal.sos2zpk
+      - scipy.signal.sos2tf | scipy.signal.sos2tf
+      - scipy.signal.cont2discrete | scipy.signal.cont2discrete
+      - scipy.signal.place_poles | scipy.signal.place_poles
+    - Transformada de Laplace | Laplace transform
+    - Transformada Z | Z-transform
+    - Transformada ondícula | Wavelet transform
+  - 5 · Comparar representaciones tiempo-frecuencia | Time-frequency representations {comparar-representaciones-tiempo-frecuencia}
+    - STFT | STFT
+    - CWT | CWT
+    - Wigner-Ville | Wigner-Ville
+    - SciPy · periodogram – vectorstrength | SciPy · periodogram – vectorstrength
+      - scipy.signal.periodogram | scipy.signal.periodogram
+      - scipy.signal.welch | scipy.signal.welch
+      - scipy.signal.csd | scipy.signal.csd
+      - scipy.signal.coherence | scipy.signal.coherence
+      - scipy.signal.spectrogram | scipy.signal.spectrogram
+      - scipy.signal.lombscargle | scipy.signal.lombscargle
+      - scipy.signal.vectorstrength | scipy.signal.vectorstrength
+    - SciPy · ShortTimeFFT – check_NOLA | SciPy · ShortTimeFFT – check_NOLA
+      - scipy.signal.ShortTimeFFT | scipy.signal.ShortTimeFFT
+      - scipy.signal.closest_STFT_dual_window | scipy.signal.closest_STFT_dual_window
+      - scipy.signal.stft | scipy.signal.stft
+      - scipy.signal.istft | scipy.signal.istft
+      - scipy.signal.check_COLA | scipy.signal.check_COLA
+      - scipy.signal.check_NOLA | scipy.signal.check_NOLA
+    - Sistema LTI | Linear time-invariant system
 - Filtros | Digital filters
-  - 1 · Media móvil | Moving average
-  - 2 · Respuesta en frecuencia | Frequency response
-  - 3 · FIR e IIR | FIR and IIR filters
-  - 4 · Filtros adaptativos | Adaptive filters
-  - 5 · Contrastar retardo y atenuación | Delay versus attenuation
-  - Filtro digital | Digital filter
-  - Filtro de media móvil | Moving average
-  - Respuesta impulsional finita | Finite impulse response
-  - Respuesta impulsional infinita | Infinite impulse response
-  - Filtro paso bajo | Low-pass filter
-  - Filtro paso alto | High-pass filter
-  - Filtro paso banda | Band-pass filter
-  - Filtro de Butterworth | Butterworth filter
-  - Método de ventanas | Window function
-  - Filtro adaptativo | Adaptive filter
-    - LMS | Least mean squares filter
-  - Filtro de Wiener | Wiener filter
+  - 1 · Media móvil | Moving average {media-movil}
+    - Media móvil exponencial | Exponential moving average
+    - Núcleo rectangular | Boxcar function
+    - Media móvil ponderada | Weighted moving average
+    - Filtro de media móvil | Moving average
+  - 2 · Respuesta en frecuencia | Frequency response {respuesta-en-frecuencia}
+    - Banda de paso | Passband
+    - Banda de rechazo | Stopband
+    - Rizado | Ripple
+    - SciPy · bilinear – firwin_2d | SciPy · bilinear – firwin_2d
+      - scipy.signal.bilinear | scipy.signal.bilinear
+      - scipy.signal.bilinear_zpk | scipy.signal.bilinear_zpk
+      - scipy.signal.findfreqs | scipy.signal.findfreqs
+      - scipy.signal.firls | scipy.signal.firls
+      - scipy.signal.firwin | scipy.signal.firwin
+      - scipy.signal.firwin2 | scipy.signal.firwin2
+      - scipy.signal.firwin_2d | scipy.signal.firwin_2d
+    - SciPy · freqs – gammatone | SciPy · freqs – gammatone
+      - scipy.signal.freqs | scipy.signal.freqs
+      - scipy.signal.freqs_zpk | scipy.signal.freqs_zpk
+      - scipy.signal.freqz | scipy.signal.freqz
+      - scipy.signal.sosfreqz | scipy.signal.sosfreqz
+      - scipy.signal.freqz_sos | scipy.signal.freqz_sos
+      - scipy.signal.freqz_zpk | scipy.signal.freqz_zpk
+      - scipy.signal.gammatone | scipy.signal.gammatone
+    - SciPy · group_delay – minimum_phase | SciPy · group_delay – minimum_phase
+      - scipy.signal.group_delay | scipy.signal.group_delay
+      - scipy.signal.iirdesign | scipy.signal.iirdesign
+      - scipy.signal.iirfilter | scipy.signal.iirfilter
+      - scipy.signal.kaiser_atten | scipy.signal.kaiser_atten
+      - scipy.signal.kaiser_beta | scipy.signal.kaiser_beta
+      - scipy.signal.kaiserord | scipy.signal.kaiserord
+      - scipy.signal.minimum_phase | scipy.signal.minimum_phase
+    - SciPy · savgol_coeffs – abcd_normalize | SciPy · savgol_coeffs – abcd_normalize
+      - scipy.signal.savgol_coeffs | scipy.signal.savgol_coeffs
+      - scipy.signal.remez | scipy.signal.remez
+      - scipy.signal.unique_roots | scipy.signal.unique_roots
+      - scipy.signal.residue | scipy.signal.residue
+      - scipy.signal.residuez | scipy.signal.residuez
+      - scipy.signal.invres | scipy.signal.invres
+      - scipy.signal.invresz | scipy.signal.invresz
+      - scipy.signal.BadCoefficients | scipy.signal.BadCoefficients
+      - scipy.signal.abcd_normalize | scipy.signal.abcd_normalize
+    - SciPy · band_stop_obj – cheb2ap | SciPy · band_stop_obj – cheb2ap
+      - scipy.signal.band_stop_obj | scipy.signal.band_stop_obj
+      - scipy.signal.besselap | scipy.signal.besselap
+      - scipy.signal.buttap | scipy.signal.buttap
+      - scipy.signal.cheb1ap | scipy.signal.cheb1ap
+      - scipy.signal.cheb2ap | scipy.signal.cheb2ap
+    - SciPy · ellipap – normalize | SciPy · ellipap – normalize
+      - scipy.signal.ellipap | scipy.signal.ellipap
+      - scipy.signal.lp2bp | scipy.signal.lp2bp
+      - scipy.signal.lp2bp_zpk | scipy.signal.lp2bp_zpk
+      - scipy.signal.lp2bs | scipy.signal.lp2bs
+      - scipy.signal.lp2bs_zpk | scipy.signal.lp2bs_zpk
+      - scipy.signal.lp2hp | scipy.signal.lp2hp
+      - scipy.signal.lp2hp_zpk | scipy.signal.lp2hp_zpk
+      - scipy.signal.lp2lp | scipy.signal.lp2lp
+      - scipy.signal.lp2lp_zpk | scipy.signal.lp2lp_zpk
+      - scipy.signal.normalize | scipy.signal.normalize
+    - Respuesta impulsional finita | Finite impulse response
+    - Respuesta impulsional infinita | Infinite impulse response
+  - 3 · FIR e IIR | FIR and IIR filters {fir-e-iir}
+    - Fase lineal | Linear phase
+    - Secciones de segundo orden | Second-order sections
+    - SciPy · butter – iircomb | SciPy · butter – iircomb
+      - scipy.signal.butter | scipy.signal.butter
+      - scipy.signal.buttord | scipy.signal.buttord
+      - scipy.signal.cheby1 | scipy.signal.cheby1
+      - scipy.signal.cheb1ord | scipy.signal.cheb1ord
+      - scipy.signal.cheby2 | scipy.signal.cheby2
+      - scipy.signal.cheb2ord | scipy.signal.cheb2ord
+      - scipy.signal.ellip | scipy.signal.ellip
+      - scipy.signal.ellipord | scipy.signal.ellipord
+      - scipy.signal.bessel | scipy.signal.bessel
+      - scipy.signal.iirnotch | scipy.signal.iirnotch
+      - scipy.signal.iirpeak | scipy.signal.iirpeak
+      - scipy.signal.iircomb | scipy.signal.iircomb
+    - Filtro de Butterworth | Butterworth filter
+    - Método de ventanas | Window function
+  - 4 · Filtros adaptativos | Adaptive filters {filtros-adaptativos}
+    - LMS | LMS {lms-a17}
+    - NLMS | NLMS
+    - RLS | RLS
+    - Filtro de Kalman | Kalman filter {filtro-de-kalman-a17}
+    - Filtro digital | Digital filter
+    - Filtro paso bajo | Low-pass filter
+    - Filtro paso alto | High-pass filter
+    - Filtro paso banda | Band-pass filter
+    - Filtro adaptativo | Adaptive filter
+      - LMS | Least mean squares filter
+    - Filtro de Wiener | Wiener filter
+  - 5 · Contrastar retardo y atenuación | Delay versus attenuation {contrastar-retardo-y-atenuacion}
+    - Retardo fraccional | Fractional delay
+    - Fase mínima | Minimum phase
+    - SciPy · order_filter – symiirorder2 | SciPy · order_filter – symiirorder2
+      - scipy.signal.order_filter | scipy.signal.order_filter
+      - scipy.signal.medfilt | scipy.signal.medfilt
+      - scipy.signal.medfilt2d | scipy.signal.medfilt2d
+      - scipy.signal.wiener | scipy.signal.wiener
+      - scipy.signal.symiirorder1 | scipy.signal.symiirorder1
+      - scipy.signal.symiirorder2 | scipy.signal.symiirorder2
+    - SciPy · lfilter – sosfiltfilt | SciPy · lfilter – sosfiltfilt
+      - scipy.signal.lfilter | scipy.signal.lfilter
+      - scipy.signal.lfiltic | scipy.signal.lfiltic
+      - scipy.signal.lfilter_zi | scipy.signal.lfilter_zi
+      - scipy.signal.filtfilt | scipy.signal.filtfilt
+      - scipy.signal.savgol_filter | scipy.signal.savgol_filter
+      - scipy.signal.deconvolve | scipy.signal.deconvolve
+      - scipy.signal.sosfilt | scipy.signal.sosfilt
+      - scipy.signal.sosfilt_zi | scipy.signal.sosfilt_zi
+      - scipy.signal.sosfiltfilt | scipy.signal.sosfiltfilt
+    - SciPy · hilbert – upfirdn | SciPy · hilbert – upfirdn
+      - scipy.signal.hilbert | scipy.signal.hilbert
+      - scipy.signal.hilbert2 | scipy.signal.hilbert2
+      - scipy.signal.envelope | scipy.signal.envelope
+      - scipy.signal.decimate | scipy.signal.decimate
+      - scipy.signal.detrend | scipy.signal.detrend
+      - scipy.signal.resample | scipy.signal.resample
+      - scipy.signal.resample_poly | scipy.signal.resample_poly
+      - scipy.signal.upfirdn | scipy.signal.upfirdn
 - Audio y voz | Audio and speech
-  - 1 · PCM y decibelios | PCM and decibels
-  - 2 · Espectrogramas | Spectrograms
-  - 3 · Coeficientes cepstrales | Mel-frequency cepstral coefficients
-  - 4 · Síntesis y separación de fuentes | Speech synthesis and source separation
-  - 5 · Evaluar inteligibilidad y artefactos | Intelligibility and artifacts
-  - Audio digital | Digital audio
-  - Modulación por impulsos codificados | Pulse-code modulation
-  - Decibelio | Decibel
-  - Psicoacústica | Psychoacoustics
-  - Espectrograma | Spectrogram
-  - Escala mel | Mel scale
-  - MFCC | Mel-frequency cepstrum
-  - Códec de audio | Audio codec
-    - MP3
-    - Opus | Opus (audio format)
-  - Síntesis de voz | Speech synthesis
-  - Separación de fuentes | Signal separation
-  - Cancelación de eco | Echo suppression and cancellation
+  - 1 · PCM y decibelios | PCM and decibels {pcm-y-decibelios}
+    - dBFS | dBFS
+    - dBu | dBu
+    - dBV | dBV
+    - PCM lineal | Linear PCM
+    - ADPCM | ADPCM
+    - Audio digital | Digital audio
+    - Modulación por impulsos codificados | Pulse-code modulation
+    - Decibelio | Decibel
+  - 2 · Espectrogramas | Spectrograms {espectrogramas}
+    - Ventanas espectrales | Window functions
+      - Hann | Hann
+      - Hamming | Hamming
+      - Blackman | Blackman
+      - Bartlett | Bartlett
+      - Kaiser | Kaiser
+      - Tukey | Tukey
+      - Nuttall | Nuttall
+      - Flattop | Flattop
+    - Salto de trama | Hop size
+    - Tamaño de ventana | Window length
+    - Psicoacústica | Psychoacoustics
+    - Espectrograma | Spectrogram
+  - 3 · Coeficientes cepstrales | Mel-frequency cepstral coefficients {coeficientes-cepstrales}
+    - MFCC | Mel-frequency cepstrum
+    - PLP | PLP
+    - Escala mel | Mel scale
+    - Preénfasis | Pre-emphasis
+  - 4 · Síntesis y separación de fuentes | Speech synthesis and source separation {sintesis-y-separacion-de-fuentes}
+    - LPC | LPC
+    - Vocoder | Vocoder
+    - WORLD | WORLD
+    - FastICA | FastICA
+    - HPSS | HPSS
+    - Códec de audio | Audio codec
+      - MP3 | MP3
+      - Opus | Opus (audio format)
+    - Síntesis de voz | Speech synthesis
+    - Separación de fuentes | Signal separation
+  - 5 · Evaluar inteligibilidad y artefactos | Intelligibility and artifacts {evaluar-inteligibilidad-y-artefactos}
+    - PESQ | PESQ
+    - POLQA | POLQA
+    - STOI | STOI
+    - ViSQOL | ViSQOL
+    - MOS | MOS
+    - Cancelación de eco | Echo suppression and cancellation
 - Comunicaciones | Digital communications
-  - 1 · Portadora y ancho de banda | Carrier and bandwidth
-  - 2 · Modulación digital | Digital modulation
+  - 1 · Portadora y ancho de banda | Carrier and bandwidth {portadora-y-ancho-de-banda}
+    - Banda base | Baseband
+    - Banda lateral | Sideband
+    - Modulación analógica | Analog modulation
+      - AM | AM
+      - FM | FM
+      - PM | PM
+      - SSB | SSB
+      - DSB-SC | DSB-SC
+    - Diagrama de constelación | Constellation diagram
+  - 2 · Modulación digital | Digital modulation {modulacion-digital}
     - ASK, FSK y PSK | Phase-shift keying
     - QAM | Quadrature amplitude modulation
-  - 3 · Sincronización y detección | Synchronization and detection
-  - 4 · OFDM y ecualización | OFDM and equalization
-  - 5 · Comparar error bajo ruido simulado | Error rate under simulated noise
-  - Telecomunicación | Telecommunications
-  - Modulación de amplitud | Amplitude modulation
-  - Modulación de frecuencia | Frequency modulation
-  - Diagrama de constelación | Constellation diagram
-  - Teorema de Shannon-Hartley | Shannon–Hartley theorem
-  - Ruido blanco gaussiano aditivo | Additive white Gaussian noise
-  - Tasa de error de bit | Bit error rate
-  - OFDM | Orthogonal frequency-division multiplexing
-  - Multiplexación | Multiplexing
-  - Espectro ensanchado | Spread spectrum
-  - Radio definida por software | Software-defined radio
-  - MIMO
+    - Constelaciones digitales | Digital constellations
+      - BPSK | BPSK
+      - QPSK | QPSK
+      - OQPSK | OQPSK
+      - 8PSK | 8PSK
+      - 16QAM | 16QAM
+      - 64QAM | 64QAM
+      - 256QAM | 256QAM
+      - GMSK | GMSK
+    - Diagrama IQ | Constellation diagram
+    - Código Gray | Gray code {codigo-gray-a17}
+    - Telecomunicación | Telecommunications
+    - Modulación de amplitud | Amplitude modulation
+    - Modulación de frecuencia | Frequency modulation
+  - 3 · Sincronización y detección | Synchronization and detection {sincronizacion-y-deteccion}
+    - Lazo de Costas | Costas loop
+    - PLL | PLL
+    - Filtro adaptado | Matched filter
+    - Teorema de Shannon-Hartley | Shannon–Hartley theorem
+    - Ruido blanco gaussiano aditivo | Additive white Gaussian noise
+    - Espectro ensanchado | Spread spectrum
+  - 4 · OFDM y ecualización | OFDM and equalization {ofdm-y-ecualizacion}
+    - Prefijo cíclico | Cyclic prefix
+    - Piloto de canal | Pilot signal
+    - Ecualizadores | Equalizers
+      - ZF | ZF
+      - MMSE | MMSE
+      - DFE | DFE
+    - OFDM | Orthogonal frequency-division multiplexing
+    - Multiplexación | Multiplexing
+    - Radio definida por software | Software-defined radio
+    - MIMO | MIMO
+  - 5 · Comparar error bajo ruido simulado | Error rate under simulated noise {comparar-error-bajo-ruido-simulado}
+    - Canal de Rayleigh | Rayleigh fading
+    - Canal de Rice | Rician fading
+    - EVM | EVM
+    - SNR | SNR
+    - Tasa de error de bit | Bit error rate

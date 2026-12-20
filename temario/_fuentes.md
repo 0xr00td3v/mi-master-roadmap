@@ -392,3 +392,10 @@
 392. [Debugging with GDB](https://sourceware.org/gdb/current/onlinedocs/gdb.html/) — web · Inglés
 393. [The Open Group · POSIX.1-2024 System Interfaces](https://pubs.opengroup.org/onlinepubs/9799919799/functions/contents.html) — web · Inglés
 394. [⭐ Algorithms for Competitive Programming](https://cp-algorithms.com/) — web · Inglés
+395. [SciPy · Signal processing](https://docs.scipy.org/doc/scipy/reference/signal.html) — web · Inglés
+396. [SciPy · Window functions](https://docs.scipy.org/doc/scipy/reference/signal.windows.html) — web · Inglés
+397. [ngspice · Documentation](https://ngspice.sourceforge.io/docs.html) — web · Inglés
+398. [Logisim · Library reference](https://www.cburch.com/logisim/docs/2.7/en/html/libs/index.html) — web · Inglés
+399. [RISC-V International · Instruction encodings](https://github.com/riscv/riscv-opcodes) — repositorio · Inglés
+400. [Intel · Intrinsics Guide](https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html) — web · Inglés
+401. [SkyWater · SKY130 high density standard cells](https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/README.html) — web · Inglés

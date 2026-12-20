@@ -2,127 +2,292 @@
 area: 16
 base: 02
 prueba: Simula un circuito RC, predice su constante de tiempo y comprueba cuándo alcanza aproximadamente el 63 % de la tensión final.
-materiales: 86, 100, 101
+materiales: 86, 100, 101, 397
 ---
 # Física, electricidad y electrónica | Physics, electricity and electronics
 
 - Mecánica y unidades | Mechanics and units
-  - 1 · Sistema internacional | International System of Units
-  - 2 · Fuerza y movimiento | Force and motion
-  - 3 · Trabajo, potencia y energía | Work, power and energy
-  - 4 · Oscilaciones y amortiguamiento | Oscillations and damping
-  - 5 · Ajustar un modelo a mediciones | Fitting a model to measurements
-  - Sistema Internacional de Unidades | International System of Units
-  - Energía | Energy
-  - Potencia | Power (physics)
-  - Análisis dimensional | Dimensional analysis
-  - Leyes de Newton | Newton's laws of motion
-  - Energía cinética | Kinetic energy
-  - Energía potencial | Potential energy
-  - Conservación de la energía | Conservation of energy
-  - Movimiento armónico simple | Simple harmonic motion
-  - Resonancia | Resonance
+  - 1 · Sistema internacional | International System of Units {sistema-internacional}
+    - Unidades básicas | SI base units
+      - kg | kg
+      - m | m
+      - s | s {s-a16}
+      - A | A {a-a16}
+      - K | K
+      - mol | mol
+      - cd | cd {cd-a16}
+    - Prefijos SI | SI prefixes
+      - nano | nano
+      - micro | micro
+      - mili | milli
+      - kilo | kilo
+      - mega | mega
+      - giga | giga
+    - Unidades derivadas | Derived units
+      - Hz | Hz
+      - N | N
+      - Pa | Pa
+      - J | J
+      - W | W
+    - Sistema Internacional de Unidades | International System of Units
+  - 2 · Fuerza y movimiento | Force and motion {fuerza-y-movimiento}
+    - Cinemática | Kinematics {cinematica-a16}
+      - Posición | Position
+      - Velocidad | Velocity
+      - Aceleración | Acceleration
+    - Leyes de Newton | Newton's laws of motion
+    - Impulso mecánico | Impulse
+    - Movimiento armónico simple | Simple harmonic motion
+  - 3 · Trabajo, potencia y energía | Work, power and energy {trabajo-potencia-y-energia}
+    - Energía cinética | Kinetic energy
+    - Energía potencial | Potential energy
+    - Eficiencia mecánica | Mechanical efficiency
+    - Energía | Energy
+    - Potencia | Power (physics)
+    - Conservación de la energía | Conservation of energy
+  - 4 · Oscilaciones y amortiguamiento | Oscillations and damping {oscilaciones-y-amortiguamiento}
+    - Frecuencia natural | Natural frequency
+    - Factor Q | Q factor
+    - Regímenes de amortiguación | Damping regimes
+      - Subamortiguado | Underdamped
+      - Crítico | Critical damping
+      - Sobreamortiguado | Overdamped
+  - 5 · Ajustar un modelo a mediciones | Fitting a model to measurements {ajustar-un-modelo-a-mediciones}
+    - Sesgo instrumental | Instrumental bias
+    - Residuo normalizado | Normalized residual
+    - Coeficiente de determinación | Coefficient of determination
+    - Análisis dimensional | Dimensional analysis
+    - Resonancia | Resonance
 - Electricidad | Electricity
-  - 1 · Carga, corriente y tensión | Charge, current and voltage
-  - 2 · Ley de Ohm | Ohm law
-  - 3 · Kirchhoff y equivalentes | Kirchhoff laws and equivalent circuits
-  - 4 · Transitorios RC y RLC | RC and RLC transients
-  - 5 · Evaluar tolerancias de componentes | Component tolerances
-  - Carga eléctrica | Electric charge
-  - Campo eléctrico | Electric field
-  - Tensión eléctrica | Voltage
-  - Corriente eléctrica | Electric current
-  - Resistencia eléctrica | Electrical resistance and conductance
-  - Leyes de Kirchhoff | Kirchhoff's circuit laws
-  - Capacitor
-  - Inductor
-  - Circuito RC | RC circuit
-  - Corriente alterna | Alternating current
-  - Potencia eléctrica | Electric power
-  - Divisor de tensión | Voltage divider
-  - Teorema de Thévenin | Thévenin's theorem
-  - Impedancia | Electrical impedance
-  - Circuito RLC | RLC circuit
-  - Fuente de alimentación | Power supply
+  - 1 · Carga, corriente y tensión | Charge, current and voltage {carga-corriente-y-tension}
+    - Culombio | Coulomb
+    - Amperio | Ampere
+    - Voltio | Volt
+    - Potencial de referencia | Reference potential
+    - Carga eléctrica | Electric charge
+    - Tensión eléctrica | Voltage
+    - Corriente eléctrica | Electric current
+    - Resistencia eléctrica | Electrical resistance and conductance
+    - Potencia eléctrica | Electric power
+  - 2 · Ley de Ohm | Ohm law {ley-de-ohm}
+    - Conductancia | Electrical conductance
+    - Resistividad | Electrical resistivity
+    - Divisor de tensión | Voltage divider
+    - Campo eléctrico | Electric field
+    - Inductor | Inductor
+  - 3 · Kirchhoff y equivalentes | Kirchhoff laws and equivalent circuits {kirchhoff-y-equivalentes}
+    - Corrientes de malla | Mesh analysis
+    - Análisis nodal | Nodal analysis
+    - Superposición eléctrica | Superposition theorem
+    - Leyes de Kirchhoff | Kirchhoff's circuit laws
+    - Capacitor | Capacitor
+    - Teorema de Thévenin | Thévenin's theorem
+  - 4 · Transitorios RC y RLC | RC and RLC transients {transitorios-rc-y-rlc}
+    - Constante de tiempo | Time constant
+    - Respuesta al escalón | Step response
+    - Polos de circuito | Circuit poles
+    - Circuito RC | RC circuit
+    - Corriente alterna | Alternating current
+    - Circuito RLC | RLC circuit
+  - 5 · Evaluar tolerancias de componentes | Component tolerances {evaluar-tolerancias-de-componentes}
+    - Código de colores | Electronic color code
+    - Tolerancia acumulada | Tolerance stackup
+    - Coeficiente térmico | Temperature coefficient
+    - Impedancia | Electrical impedance
+    - Fuente de alimentación | Power supply
 - Electromagnetismo | Electromagnetism
-  - 1 · Campos y fuerzas | Fields and forces
-  - 2 · Inducción y capacitancia | Inductance and capacitance
-  - 3 · Ondas y propagación | Waves and propagation
-  - 4 · Líneas de transmisión | Transmission lines
-  - 5 · Simular reflexiones de señal | Signal reflections
-  - Campo magnético | Magnetic field
-  - Ecuaciones de Maxwell | Maxwell's equations
-  - Onda electromagnética | Electromagnetic radiation
-  - Línea de transmisión | Transmission line
-  - Ley de Faraday | Faraday's law of induction
-  - Ley de Coulomb | Coulomb's law
-  - Espectro electromagnético | Electromagnetic spectrum
-  - Antena | Antenna (radio)
-  - Integridad de señal | Signal integrity
-  - Interferencia electromagnética | Electromagnetic interference
+  - 1 · Campos y fuerzas | Fields and forces {campos-y-fuerzas}
+    - Fuerza de Lorentz | Lorentz force
+    - Flujo magnético | Magnetic flux
+    - Permitividad | Permittivity
+    - Campo magnético | Magnetic field
+    - Ecuaciones de Maxwell | Maxwell's equations
+    - Ley de Faraday | Faraday's law of induction
+    - Ley de Coulomb | Coulomb's law
+  - 2 · Inducción y capacitancia | Inductance and capacitance {induccion-y-capacitancia}
+    - Inductancia mutua | Mutual inductance
+    - Flujo eléctrico | Electric flux
+    - Dieléctrico | Dielectric
+  - 3 · Ondas y propagación | Waves and propagation {ondas-y-propagacion}
+    - Polarización electromagnética | Polarization
+    - Vector de Poynting | Poynting vector
+    - Velocidad de fase | Phase velocity
+    - Onda electromagnética | Electromagnetic radiation
+    - Espectro electromagnético | Electromagnetic spectrum
+  - 4 · Líneas de transmisión | Transmission lines {lineas-de-transmision}
+    - Impedancia característica | Characteristic impedance
+    - Retardo de grupo | Group delay
+    - Parámetros distribuidos | Distributed-element model
+    - Línea de transmisión | Transmission line
+    - Antena | Antenna (radio)
+  - 5 · Simular reflexiones de señal | Signal reflections {simular-reflexiones-de-senal}
+    - Carta de Smith | Smith chart
+    - Coeficiente de reflexión | Reflection coefficient
+    - ROE | Standing wave ratio
+    - Parámetros S | Scattering parameters
+      - S11 | S11
+      - S12 | S12
+      - S21 | S21
+      - S22 | S22
+    - Integridad de señal | Signal integrity
+    - Interferencia electromagnética | Electromagnetic interference
 - Física moderna | Modern physics
-  - 1 · Fotones y energía | Photons and energy
-  - 2 · Estados cuantizados | Quantized states
-  - 3 · Bandas de energía | Energy bands
-  - 4 · Efecto túnel | Quantum tunnelling
-  - 5 · Contrastar límites físicos de escalado | Physical limits of transistor scaling
-  - Mecánica cuántica | Quantum mechanics
-  - Límite de Landauer | Landauer's principle
-  - Efecto fotoeléctrico | Photoelectric effect
-  - Dualidad onda-partícula | Wave–particle duality
-  - Ecuación de Schrödinger | Schrödinger equation
-  - Principio de exclusión de Pauli | Pauli exclusion principle
+  - 1 · Fotones y energía | Photons and energy {fotones-y-energia}
+    - Constante de Planck | Planck constant
+    - Frecuencia umbral | Threshold frequency
+    - Efecto fotoeléctrico | Photoelectric effect
+    - Mecánica cuántica | Quantum mechanics
+    - Dualidad onda-partícula | Wave–particle duality
+  - 2 · Estados cuantizados | Quantized states {estados-cuantizados}
+    - Pozo infinito | Particle in a box
+    - Estado fundamental | Ground state
+    - Estado excitado | Excited state
+    - Límite de Landauer | Landauer's principle
+  - 3 · Bandas de energía | Energy bands {bandas-de-energia}
+    - Banda de valencia | Valence band
+    - Banda de conducción | Conduction band
+    - Nivel de Fermi | Fermi level
+    - Ecuación de Schrödinger | Schrödinger equation
+  - 4 · Efecto túnel | Quantum tunnelling {efecto-tunel}
+    - Barrera de potencial | Potential barrier
+    - Coeficiente de transmisión | Transmission coefficient
+    - Diodo túnel | Tunnel diode
+  - 5 · Contrastar límites físicos de escalado | Physical limits of transistor scaling {contrastar-limites-fisicos-de-escalado}
+    - Escalado de Dennard | Dennard scaling {escalado-de-dennard-a16}
+    - Efecto de canal corto | Short-channel effect
+    - Límite de pendiente subumbral | Subthreshold slope
+    - Principio de exclusión de Pauli | Pauli exclusion principle
 - Semiconductores | Semiconductors
-  - 1 · Conductores y aislantes | Conductors and insulators
-  - 2 · Diodo y unión PN | Diode and p-n junction
-  - 3 · BJT y MOSFET | BJT and MOSFET
-  - 4 · Inversor CMOS | CMOS inverter
-  - 5 · Comparar fugas y conmutación | Leakage and switching
-  - Banda de energía | Electronic band structure
-  - Dopaje | Doping (semiconductor)
-  - Unión PN | P–n junction
-  - Diodo | Diode
-  - Transistor bipolar | Bipolar junction transistor
-  - Transistor de efecto de campo | Field-effect transistor
-    - MOSFET
-    - Tensión umbral | Threshold voltage
-  - Tecnología CMOS | CMOS
-  - Escalado de transistores | Semiconductor device fabrication
-  - Semiconductor
-  - Silicio | Silicon
-  - Semiconductor intrínseco | Intrinsic semiconductor
-  - Fotolitografía | Photolithography
-  - Fabricación de semiconductores | Semiconductor device fabrication
-  - Nodo de proceso | Semiconductor process
-  - FinFET | Fin field-effect transistor
-  - LED | Light-emitting diode
+  - 1 · Conductores y aislantes | Conductors and insulators {conductores-y-aislantes}
+    - Portadores de carga | Charge carrier
+      - Electrón | Electron {electron-a16}
+      - Hueco | Electron hole
+    - Movilidad de portadores | Electron mobility
+    - Silicio intrínseco | Intrinsic semiconductor
+    - Banda de energía | Electronic band structure
+    - Dopaje | Doping (semiconductor)
+    - Transistor bipolar | Bipolar junction transistor
+    - Semiconductor intrínseco | Intrinsic semiconductor
+    - Fabricación de semiconductores | Semiconductor device fabrication
+  - 2 · Diodo y unión PN | Diode and p-n junction {diodo-y-union-pn}
+    - Zona de agotamiento | Depletion region
+    - Polarización directa | Forward bias
+    - Polarización inversa | Reverse bias
+    - Diodos especiales | Special diodes
+      - Schottky | Schottky
+      - Zener | Zener
+      - LED | LED {led-a16}
+      - PIN | PIN
+    - Unión PN | P–n junction
+    - Diodo | Diode
+  - 3 · BJT y MOSFET | BJT and MOSFET {bjt-y-mosfet}
+    - Familias de transistor | Transistor families
+      - NPN | NPN
+      - PNP | PNP
+      - NMOS | NMOS
+      - PMOS | PMOS
+      - JFET | JFET
+      - FinFET | FinFET {finfet-a16}
+      - GAAFET | GAAFET
+    - Regiones MOS | MOSFET regions
+      - Corte | Cutoff
+      - Triodo | Triode
+      - Saturación | Saturation {saturacion-a16}
+    - Vgs | Vgs
+    - Vds | Vds
+    - Vth | Vth
+    - Transistor de efecto de campo | Field-effect transistor
+      - MOSFET | MOSFET
+      - Tensión umbral | Threshold voltage
+    - Escalado de transistores | Semiconductor device fabrication
+    - Semiconductor | Semiconductor
+    - Silicio | Silicon
+  - 4 · Inversor CMOS | CMOS inverter {inversor-cmos}
+    - Margen de ruido | Noise margin
+    - Curva de transferencia | Voltage transfer characteristic
+    - Capacitancia de carga | Load capacitance
+    - Tecnología CMOS | CMOS
+    - Fotolitografía | Photolithography
+    - FinFET | Fin field-effect transistor
+  - 5 · Comparar fugas y conmutación | Leakage and switching {comparar-fugas-y-conmutacion}
+    - Fuga de compuerta | Gate leakage
+    - Fuga subumbral | Subthreshold leakage
+    - Carga de puerta | Gate charge
+    - Producto potencia-retardo | Power–delay product
+    - Nodo de proceso | Semiconductor process
+    - LED | Light-emitting diode
 - Electrónica analógica | Analog electronics
-  - 1 · Señal y ruido | Signal and noise
-  - 2 · Amplificador operacional | Operational amplifier
-  - 3 · Filtros activos | Active filters
-  - 4 · Realimentación y estabilidad | Feedback and stability
-  - 5 · Medir distorsión y ancho de banda | Distortion and bandwidth
-  - Filtro electrónico | Electronic filter
-  - Realimentación negativa | Negative feedback
-  - Amplificador inversor | Operational amplifier applications
-  - Comparador | Comparator
-  - Filtro activo | Active filter
-  - Ruido electrónico | Noise (electronics)
-  - Oscilador | Electronic oscillator
-  - Regulador de tensión | Voltage regulator
+  - 1 · Señal y ruido | Signal and noise {senal-y-ruido}
+    - Ruido térmico | Johnson–Nyquist noise
+    - Ruido de disparo | Shot noise
+    - Ruido rosa | Pink noise
+    - Ruido electrónico | Noise (electronics)
+  - 2 · Amplificador operacional | Operational amplifier {amplificador-operacional}
+    - Configuraciones operacionales | Op-amp configurations
+      - Inversor | Inverting amplifier
+      - No inversor | Non-inverting amplifier
+      - Seguidor de tensión | Voltage follower
+      - Sumador analógico | Summing amplifier
+      - Amplificador diferencial | Differential amplifier
+    - CMRR | CMRR
+    - PSRR | PSRR
+    - Slew rate | Slew rate
+    - Amplificador inversor | Operational amplifier applications
+    - Oscilador | Electronic oscillator
+  - 3 · Filtros activos | Active filters {filtros-activos}
+    - Sallen-Key | Sallen-Key
+    - Biquad | Biquad
+    - Multiple feedback | Multiple feedback
+    - Filtro electrónico | Electronic filter
+    - Comparador | Comparator
+    - Filtro activo | Active filter
+  - 4 · Realimentación y estabilidad | Feedback and stability {realimentacion-y-estabilidad}
+    - Margen de fase | Phase margin
+    - Margen de ganancia | Gain margin
+    - Diagrama de Bode | Bode plot {diagrama-de-bode-a16}
+    - Realimentación negativa | Negative feedback
+    - Regulador de tensión | Voltage regulator
+  - 5 · Medir distorsión y ancho de banda | Distortion and bandwidth {medir-distorsion-y-ancho-de-banda}
+    - THD | THD
+    - THD+N | THD+N
+    - SINAD | SINAD
+    - SFDR | SFDR
+    - GBW | GBW
 - Instrumentación | Instrumentation
-  - 1 · Esquema y hoja de datos | Schematic and datasheet
-  - 2 · Multímetro y osciloscopio virtual | Multimeter and virtual oscilloscope
-  - 3 · Calibración y resolución | Calibration and resolution
-  - 4 · Incertidumbre metrológica | Measurement uncertainty
-  - 5 · Comparar cadenas de medida | Measurement chains
-  - Multímetro | Multimeter
-  - Osciloscopio | Oscilloscope
-  - Hoja de datos | Datasheet
-  - Esquema electrónico | Circuit diagram
-  - Placa de pruebas | Breadboard
-  - Placa de circuito impreso | Printed circuit board
-  - KiCad
-  - SPICE
-  - Incertidumbre de medida | Measurement uncertainty
-  - Calibración | Calibration
+  - 1 · Esquema y hoja de datos | Schematic and datasheet {esquema-y-hoja-de-datos}
+    - Símbolo esquemático | Schematic symbol
+    - Patillaje | Pinout
+    - Máximos absolutos | Absolute maximum ratings
+    - Hoja de datos | Datasheet
+    - Placa de pruebas | Breadboard
+  - 2 · Multímetro y osciloscopio virtual | Multimeter and virtual oscilloscope {multimetro-y-osciloscopio-virtual}
+    - Escala vertical | Vertical scale
+    - Base de tiempos | Time base
+    - Disparo de osciloscopio | Oscilloscope trigger
+    - Multímetro | Multimeter
+    - Osciloscopio | Oscilloscope
+    - Esquema electrónico | Circuit diagram
+  - 3 · Calibración y resolución | Calibration and resolution {calibracion-y-resolucion}
+    - Patrón de medida | Measurement standard
+    - Error de cero | Zero error
+    - Linealidad instrumental | Instrument linearity
+    - Placa de circuito impreso | Printed circuit board
+    - KiCad | KiCad
+    - Calibración | Calibration
+  - 4 · Incertidumbre metrológica | Measurement uncertainty {incertidumbre-metrologica}
+    - Incertidumbre tipo A | Type A uncertainty
+    - Incertidumbre tipo B | Type B uncertainty
+    - Incertidumbre expandida | Expanded uncertainty
+    - SPICE | SPICE
+    - Incertidumbre de medida | Measurement uncertainty
+  - 5 · Comparar cadenas de medida | Measurement chains {comparar-cadenas-de-medida}
+    - ENOB | ENOB
+    - INL | INL
+    - DNL | DNL
+    - Análisis de ngspice | ngspice analyses
+      - .op | .op
+      - .ac | .ac
+      - .dc | .dc
+      - .tran | .tran
+      - .noise | .noise
+      - .four | .four

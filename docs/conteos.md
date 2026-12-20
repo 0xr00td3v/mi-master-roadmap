@@ -151,59 +151,59 @@
 | 52 | Subastas | — | 26 |
 | 52 | Elección social | — | 26 |
 | 52 | Mercados computacionales | — | 26 |
-| Grupo | **Física, electrónica y arquitectura** | 547 | 633 |
-| 16 | **Física, electricidad y electrónica** | 121 | 121 |
-| 16 | Mecánica y unidades | 16 | 16 |
-| 16 | Electricidad | 22 | 22 |
-| 16 | Electromagnetismo | 16 | 16 |
-| 16 | Física moderna | 12 | 12 |
-| 16 | Semiconductores | 24 | 24 |
-| 16 | Electrónica analógica | 14 | 14 |
-| 16 | Instrumentación | 16 | 16 |
-| 17 | **Señales, audio y comunicaciones** | 100 | 100 |
-| 17 | Señales | 23 | 23 |
-| 17 | Sistemas lineales | 19 | 19 |
-| 17 | Filtros | 18 | 18 |
-| 17 | Audio y voz | 19 | 19 |
-| 17 | Comunicaciones | 20 | 20 |
-| 18 | **Sistemas digitales y diseño de hardware** | 135 | 135 |
-| 18 | Representación | 28 | 28 |
-| 18 | Álgebra de Boole | 13 | 13 |
-| 18 | Puertas | 16 | 16 |
-| 18 | Combinacional | 12 | 12 |
-| 18 | Secuencial | 16 | 16 |
-| 18 | Memorias digitales | 8 | 8 |
-| 18 | Diseño digital | 24 | 24 |
-| 18 | Computadora desde cero | 17 | 17 |
-| 19 | **Arquitectura y microarquitectura** | 190 | 190 |
-| 19 | Modelos | 8 | 8 |
-| 19 | CPU | 41 | 41 |
-| 19 | ISA | 17 | 17 |
-| 19 | Rendimiento | 12 | 12 |
-| 19 | Segmentación | 16 | 16 |
-| 19 | Paralelismo de instrucciones | 12 | 12 |
-| 19 | Jerarquía de memoria | 29 | 29 |
-| 19 | Entrada y salida | 14 | 14 |
-| 19 | Multiprocesadores | 11 | 11 |
-| 19 | Aceleradores | 12 | 12 |
-| 19 | Seguridad del hardware | 9 | 9 |
-| 19 | Energía | 8 | 8 |
-| 53 | **VLSI y automatización del diseño electrónico** | — | 43 |
-| 53 | Fabricación de chips | — | 6 |
-| 53 | Síntesis lógica | — | 6 |
-| 53 | Diseño físico | — | 6 |
-| 53 | Verificación física | — | 6 |
-| 53 | Prueba de circuitos | — | 6 |
-| 53 | Placas y encapsulado | — | 6 |
-| 53 | Potencia y fiabilidad de circuitos | — | 6 |
-| 54 | **Tecnologías de computación emergentes** | — | 43 |
-| 54 | Computación neuromórfica | — | 6 |
-| 54 | Fotónica computacional | — | 6 |
-| 54 | Modelos moleculares de cómputo | — | 6 |
-| 54 | Computación en memoria | — | 6 |
-| 54 | Computación reversible | — | 6 |
-| 54 | Computación analógica moderna | — | 6 |
-| 54 | Espintrónica | — | 6 |
+| Grupo | **Física, electrónica y arquitectura** | 547 | 1906 |
+| 16 | **Física, electricidad y electrónica** | 121 | 286 |
+| 16 | Mecánica y unidades | 16 | 52 |
+| 16 | Electricidad | 22 | 37 |
+| 16 | Electromagnetismo | 16 | 36 |
+| 16 | Física moderna | 12 | 26 |
+| 16 | Semiconductores | 24 | 59 |
+| 16 | Electrónica analógica | 14 | 37 |
+| 16 | Instrumentación | 16 | 38 |
+| 17 | **Señales, audio y comunicaciones** | 100 | 379 |
+| 17 | Señales | 23 | 62 |
+| 17 | Sistemas lineales | 19 | 95 |
+| 17 | Filtros | 18 | 122 |
+| 17 | Audio y voz | 19 | 47 |
+| 17 | Comunicaciones | 20 | 52 |
+| 18 | **Sistemas digitales y diseño de hardware** | 135 | 269 |
+| 18 | Representación | 28 | 46 |
+| 18 | Álgebra de Boole | 13 | 28 |
+| 18 | Puertas | 16 | 30 |
+| 18 | Combinacional | 12 | 26 |
+| 18 | Secuencial | 16 | 35 |
+| 18 | Memorias digitales | 8 | 25 |
+| 18 | Diseño digital | 24 | 46 |
+| 18 | Computadora desde cero | 17 | 32 |
+| 19 | **Arquitectura y microarquitectura** | 190 | 594 |
+| 19 | Modelos | 8 | 25 |
+| 19 | CPU | 41 | 56 |
+| 19 | ISA | 17 | 212 |
+| 19 | Rendimiento | 12 | 32 |
+| 19 | Segmentación | 16 | 36 |
+| 19 | Paralelismo de instrucciones | 12 | 26 |
+| 19 | Jerarquía de memoria | 29 | 49 |
+| 19 | Entrada y salida | 14 | 37 |
+| 19 | Multiprocesadores | 11 | 31 |
+| 19 | Aceleradores | 12 | 36 |
+| 19 | Seguridad del hardware | 9 | 28 |
+| 19 | Energía | 8 | 25 |
+| 53 | **VLSI y automatización del diseño electrónico** | — | 193 |
+| 53 | Fabricación de chips | — | 28 |
+| 53 | Síntesis lógica | — | 26 |
+| 53 | Diseño físico | — | 26 |
+| 53 | Verificación física | — | 31 |
+| 53 | Prueba de circuitos | — | 26 |
+| 53 | Placas y encapsulado | — | 28 |
+| 53 | Potencia y fiabilidad de circuitos | — | 27 |
+| 54 | **Tecnologías de computación emergentes** | — | 184 |
+| 54 | Computación neuromórfica | — | 27 |
+| 54 | Fotónica computacional | — | 26 |
+| 54 | Modelos moleculares de cómputo | — | 26 |
+| 54 | Computación en memoria | — | 26 |
+| 54 | Computación reversible | — | 26 |
+| 54 | Computación analógica moderna | — | 26 |
+| 54 | Espintrónica | — | 26 |
 | Grupo | **Sistemas, redes y almacenamiento** | 648 | 722 |
 | 20 | **Sistemas operativos y Linux** | 164 | 164 |
 | 20 | Fundamentos | 20 | 20 |
