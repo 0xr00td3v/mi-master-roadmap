@@ -292,3 +292,96 @@
 292. [ACM e IEEE-CS · Information Technology Curricula 2017](https://www.acm.org/binaries/content/assets/education/curricula-recommendations/it2017.pdf) — PDF · Inglés
 293. [ACM e IEEE-CS · Software Engineering 2014](https://www.acm.org/binaries/content/assets/education/se2014.pdf) — PDF · Inglés
 294. [INCOSE · About Systems Engineering](https://www.incose.org/about-systems-engineering/) — web · Inglés
+295. [⭐ Stanford Engineering Everywhere · Courses](https://see.stanford.edu/Course) — web · Inglés
+296. [Stanford SEE · CS106A · Programming Methodology](https://see.stanford.edu/Course/CS106A) — curso · Inglés
+297. [CS106A · Simple programs and patterns](https://see.stanford.edu/materials/icspmcs106a/11-prog-patterns.pdf) — PDF · Inglés
+298. [CS106A · Control statements](https://see.stanford.edu/materials/icspmcs106a/12-control-statements.pdf) — PDF · Inglés
+299. [CS106A · Methods](https://see.stanford.edu/materials/icspmcs106a/14-methods.pdf) — PDF · Inglés
+300. [CS106A · Variables](https://see.stanford.edu/materials/icspmcs106a/18-variables.pdf) — PDF · Inglés
+301. [Stanford SEE · CS106B · Programming Abstractions](https://see.stanford.edu/Course/CS106B) — curso · Inglés
+302. [CS106B · Introduction to C++](https://see.stanford.edu/materials/icspacs106b/H04-IntroToC.pdf) — PDF · Inglés
+303. [CS106B · Decomposition examples](https://see.stanford.edu/materials/icspacs106b/H13-DecompExample.pdf) — PDF · Inglés
+304. [CS106B · Exhaustive recursion and backtracking](https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf) — PDF · Inglés
+305. [Stanford SEE · CS107 · Programming Paradigms](https://see.stanford.edu/Course/CS107) — curso · Inglés
+306. [CS107 · Introducing the STL](https://see.stanford.edu/materials/icsppcs107/03-Introducing-The-STL.pdf) — PDF · Inglés
+307. [CS107 · Unix Basics](https://see.stanford.edu/materials/icsppcs107/05-Unix-Basics.pdf) — PDF · Inglés
+308. [CS107 · Computer Architecture](https://see.stanford.edu/materials/icsppcs107/06-Computer-Architecture.pdf) — PDF · Inglés
+309. [CS107 · Arrays the Full Story](https://see.stanford.edu/materials/icsppcs107/07-Arrays-The-Full-Story.pdf) — PDF · Inglés
+310. [CS107 · Memory](https://see.stanford.edu/materials/icsppcs107/memory.pdf) — PDF · Inglés
+311. [CS107 · Stack Implementation](https://see.stanford.edu/materials/icsppcs107/stack-implementation.pdf) — PDF · Inglés
+312. [CS107 · Simple Code Generation](https://see.stanford.edu/materials/icsppcs107/13-Simple-Code-Generation.pdf) — PDF · Inglés
+313. [CS107 · Function Call and Return](https://see.stanford.edu/materials/icsppcs107/15-Function-Call-And-Return.pdf) — PDF · Inglés
+314. [CS107 · Concurrency Examples](https://see.stanford.edu/materials/icsppcs107/23-Concurrency-Examples.pdf) — PDF · Inglés
+315. [CS107 · Introduction to Scheme](https://see.stanford.edu/materials/icsppcs107/29-Introduction-To-Scheme.pdf) — PDF · Inglés
+316. [CS107 · Scheme Functions](https://see.stanford.edu/materials/icsppcs107/30-Scheme-Functions.pdf) — PDF · Inglés
+317. [CS107 · Functions as Data](https://see.stanford.edu/materials/icsppcs107/31-Functions-As-Data.pdf) — PDF · Inglés
+318. [CS107 · Python Basics](https://see.stanford.edu/materials/icsppcs107/35-Python-Basics.pdf) — PDF · Inglés
+319. [Stanford SEE · CS223A · Introduction to Robotics](https://see.stanford.edu/Course/CS223A) — curso · Inglés
+320. [CS223A · Kinematics-1](https://see.stanford.edu/materials/aiircs223a/handout2_Kinematics-1.pdf) — PDF · Inglés
+321. [CS223A · Jacobian](https://see.stanford.edu/materials/aiircs223a/handout4_Jacobian.pdf) — PDF · Inglés
+322. [CS223A · Trajectory Planning](https://see.stanford.edu/materials/aiircs223a/handout6_Trajectory.pdf) — PDF · Inglés
+323. [CS223A · Dynamics](https://see.stanford.edu/materials/aiircs223a/handout7_Dynamics.pdf) — PDF · Inglés
+324. [CS223A · Control](https://see.stanford.edu/materials/aiircs223a/handout8_Control.pdf) — PDF · Inglés
+325. [Stanford SEE · CS229 · Machine Learning](https://see.stanford.edu/Course/CS229) — curso · Inglés
+326. [CS229 · Supervised learning](https://see.stanford.edu/materials/aimlcs229/cs229-notes1.pdf) — PDF · Inglés
+327. [CS229 · Generative learning algorithms](https://see.stanford.edu/materials/aimlcs229/cs229-notes2.pdf) — PDF · Inglés
+328. [CS229 · Support vector machines](https://see.stanford.edu/materials/aimlcs229/cs229-notes3.pdf) — PDF · Inglés
+329. [CS229 · Learning theory](https://see.stanford.edu/materials/aimlcs229/cs229-notes4.pdf) — PDF · Inglés
+330. [CS229 · Regularization and model selection](https://see.stanford.edu/materials/aimlcs229/cs229-notes5.pdf) — PDF · Inglés
+331. [CS229 · Perceptron and large margins](https://see.stanford.edu/materials/aimlcs229/cs229-notes6.pdf) — PDF · Inglés
+332. [CS229 · K-means](https://see.stanford.edu/materials/aimlcs229/cs229-notes7a.pdf) — PDF · Inglés
+333. [CS229 · Gaussian mixtures](https://see.stanford.edu/materials/aimlcs229/cs229-notes7b.pdf) — PDF · Inglés
+334. [CS229 · Expectation maximization](https://see.stanford.edu/materials/aimlcs229/cs229-notes8.pdf) — PDF · Inglés
+335. [CS229 · Factor analysis](https://see.stanford.edu/materials/aimlcs229/cs229-notes9.pdf) — PDF · Inglés
+336. [CS229 · Principal components](https://see.stanford.edu/materials/aimlcs229/cs229-notes10.pdf) — PDF · Inglés
+337. [CS229 · Independent components](https://see.stanford.edu/materials/aimlcs229/cs229-notes11.pdf) — PDF · Inglés
+338. [CS229 · Reinforcement learning and control](https://see.stanford.edu/materials/aimlcs229/cs229-notes12.pdf) — PDF · Inglés
+339. [CS229 · Linear algebra review](https://see.stanford.edu/materials/aimlcs229/cs229-linalg.pdf) — PDF · Inglés
+340. [CS229 · Probability theory review](https://see.stanford.edu/materials/aimlcs229/cs229-prob.pdf) — PDF · Inglés
+341. [CS229 · Convex optimization I](https://see.stanford.edu/materials/aimlcs229/cs229-cvxopt.pdf) — PDF · Inglés
+342. [CS229 · Convex optimization II](https://see.stanford.edu/materials/aimlcs229/cs229-cvxopt2.pdf) — PDF · Inglés
+343. [CS229 · Hidden Markov models](https://see.stanford.edu/materials/aimlcs229/cs229-hmm.pdf) — PDF · Inglés
+344. [CS229 · Gaussian processes](https://see.stanford.edu/materials/aimlcs229/cs229-gp.pdf) — PDF · Inglés
+345. [Stanford SEE · EE261 · The Fourier Transform and its Applications](https://see.stanford.edu/Course/EE261) — curso · Inglés
+346. [EE261 · Course Reader](https://see.stanford.edu/materials/lsoftaee261/book-fall-07.pdf) — PDF · Inglés
+347. [EE261 · Formula Sheet](https://see.stanford.edu/materials/lsoftaee261/Formulas.pdf) — PDF · Inglés
+348. [EE261 · Chapter 8, with all exponents](https://see.stanford.edu/materials/lsoftaee261/chap8.pdf) — PDF · Inglés
+349. [Stanford SEE · EE263 · Introduction to Linear Dynamical Systems](https://see.stanford.edu/Course/EE263) — curso · Inglés
+350. [EE263 · Linear functions](https://see.stanford.edu/materials/lsoeldsee263/02-lin-fcts.pdf) — PDF · Inglés
+351. [EE263 · Linear algebra review](https://see.stanford.edu/materials/lsoeldsee263/03-lin-alg.pdf) — PDF · Inglés
+352. [EE263 · Orthonormal sets of vectors and QR factorization](https://see.stanford.edu/materials/lsoeldsee263/04-qr.pdf) — PDF · Inglés
+353. [EE263 · Least-squares](https://see.stanford.edu/materials/lsoeldsee263/05-ls.pdf) — PDF · Inglés
+354. [EE263 · Least-squares applications](https://see.stanford.edu/materials/lsoeldsee263/06-ls-app.pdf) — PDF · Inglés
+355. [EE263 · Regularized least-squares and Gauss-Newton method](https://see.stanford.edu/materials/lsoeldsee263/07-ls-reg.pdf) — PDF · Inglés
+356. [EE263 · Least-norm solutions of underdetermined equations](https://see.stanford.edu/materials/lsoeldsee263/08-min-norm.pdf) — PDF · Inglés
+357. [EE263 · Autonomous linear dynamical systems](https://see.stanford.edu/materials/lsoeldsee263/09-auto-sys.pdf) — PDF · Inglés
+358. [EE263 · Solution via Laplace transform and matrix exponential](https://see.stanford.edu/materials/lsoeldsee263/10-expm.pdf) — PDF · Inglés
+359. [EE263 · Eigenvectors and diagonalization](https://see.stanford.edu/materials/lsoeldsee263/11-eig.pdf) — PDF · Inglés
+360. [EE263 · Jordan canonical form](https://see.stanford.edu/materials/lsoeldsee263/12-jcf.pdf) — PDF · Inglés
+361. [EE263 · Linear dynamical systems with inputs and outputs](https://see.stanford.edu/materials/lsoeldsee263/13-lin-sys.pdf) — PDF · Inglés
+362. [EE263 · Example: Aircraft dynamics](https://see.stanford.edu/materials/lsoeldsee263/14-aircraft.pdf) — PDF · Inglés
+363. [EE263 · Symmetric matrices, quadratic forms, matrix norm, and SVD](https://see.stanford.edu/materials/lsoeldsee263/15-symm.pdf) — PDF · Inglés
+364. [EE263 · SVD applications](https://see.stanford.edu/materials/lsoeldsee263/16-svd.pdf) — PDF · Inglés
+365. [EE263 · Controllability and state transfer](https://see.stanford.edu/materials/lsoeldsee263/18-contr.pdf) — PDF · Inglés
+366. [EE263 · Observability and state estimation](https://see.stanford.edu/materials/lsoeldsee263/19-observ.pdf) — PDF · Inglés
+367. [EE263 · Summary and final comments](https://see.stanford.edu/materials/lsoeldsee263/20-synopsis.pdf) — PDF · Inglés
+368. [EE263 · Matrix primer notes](https://see.stanford.edu/materials/lsoeldsee263/Additional1-notes-matrix-primer.pdf) — PDF · Inglés
+369. [Stanford SEE · EE364A · Convex Optimization I](https://see.stanford.edu/Course/EE364A) — curso · Inglés
+370. [EE364A · Convex Sets](https://see.stanford.edu/materials/lsocoee364a/02ConvexSets.pdf) — PDF · Inglés
+371. [EE364A · Convex Functions](https://see.stanford.edu/materials/lsocoee364a/03ConvexFunctions.pdf) — PDF · Inglés
+372. [EE364A · Convex Optimization Problems](https://see.stanford.edu/materials/lsocoee364a/04ConvexOptimizationProblems.pdf) — PDF · Inglés
+373. [EE364A · Duality](https://see.stanford.edu/materials/lsocoee364a/05Duality.pdf) — PDF · Inglés
+374. [EE364A · Approximation and Fitting](https://see.stanford.edu/materials/lsocoee364a/06Approximation.pdf) — PDF · Inglés
+375. [EE364A · Statistical Estimation](https://see.stanford.edu/materials/lsocoee364a/07StatisticalEst.pdf) — PDF · Inglés
+376. [EE364A · Geometric Problems](https://see.stanford.edu/materials/lsocoee364a/08GeometricalProbs.pdf) — PDF · Inglés
+377. [EE364A · Numerical Linear Algebra Background](https://see.stanford.edu/materials/lsocoee364a/09NumLinAlg.pdf) — PDF · Inglés
+378. [EE364A · Unconstrained Minimization](https://see.stanford.edu/materials/lsocoee364a/10UnconstrainedMin.pdf) — PDF · Inglés
+379. [EE364A · Equality Constrained Minimization](https://see.stanford.edu/materials/lsocoee364a/11EqualityMin.pdf) — PDF · Inglés
+380. [EE364A · Interior-point Methods](https://see.stanford.edu/materials/lsocoee364a/12InteriorPoint.pdf) — PDF · Inglés
+381. [Stanford SEE · EE364B · Convex Optimization II](https://see.stanford.edu/Course/EE364B) — curso · Inglés
+382. [EE364B · Subgradients](https://see.stanford.edu/materials/lsocoee364b/01-subgradients_notes.pdf) — PDF · Inglés
+383. [EE364B · Subgradient methods](https://see.stanford.edu/materials/lsocoee364b/02-subgrad_method_notes.pdf) — PDF · Inglés
+384. [EE364B · Stochastic subgradient methods](https://see.stanford.edu/materials/lsocoee364b/04-stoch_subgrad_notes.pdf) — PDF · Inglés
+385. [EE364B · Localization and cutting planes](https://see.stanford.edu/materials/lsocoee364b/05-localization_methods_notes.pdf) — PDF · Inglés
+386. [EE364B · Analytic center cutting planes](https://see.stanford.edu/materials/lsocoee364b/06-accpm_notes.pdf) — PDF · Inglés
+387. [EE364B · Decomposition methods](https://see.stanford.edu/materials/lsocoee364b/08-decomposition_notes.pdf) — PDF · Inglés

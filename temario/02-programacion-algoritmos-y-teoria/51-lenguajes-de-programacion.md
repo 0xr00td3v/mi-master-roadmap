@@ -3,73 +3,602 @@ area: 51
 base: 10, 11, 14
 nota: Empieza por Programación y herramientas, C y programación de sistemas, Paradigmas y semántica de lenguajes.
 prueba: Implementa un contador de frecuencias en tres familias y contrasta representación, tipos, concurrencia, biblioteca y herramientas.
-materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279
+materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316, 318
 ---
 # Lenguajes de programación | Programming languages
 
 - Ensamblador | Assembly language {ensamblador-a51}
-  - 1 · Mnemónicos | Instruction mnemonics
+  - 1 · Mnemónicos | Instruction mnemonics {mnemonicos}
+    - Opcode | Opcode
+    - Operando | Operand
+    - Directiva | Assembler directive
   - 2 · Ensamblador RISC-V | RISC-V assembly {ensamblador-risc-v-a51}
-  - 3 · Ensamblador ARM | ARM assembly
-  - 4 · Ensamblador x86-64 | x86 assembly language
-  - 5 · Comparar convenciones de llamada | Calling convention comparison
+    - RISC-V | RISC-V {risc-v-a51}
+      - Instrucción de RISC-V · addi | RISC-V instruction · addi
+      - Registros de RISC-V · XLEN | RISC-V registers · XLEN
+      - Direccionamiento de RISC-V · lw / sw | RISC-V addressing · lw / sw
+      - Sincronización de RISC-V · AMO | RISC-V synchronization · AMO
+      - Interfaz de sistema de RISC-V · ecall | RISC-V system interface · ecall
+      - Ensamblador de RISC-V · Spike | RISC-V assembler · Spike
+      - Modismos de RISC-V · li / mv | RISC-V idioms · li / mv
+      - Evolución de RISC-V · RV32I → RV64I | RISC-V evolution · RV32I → RV64I
+    - ABI ILP32 | ABI ILP32
+    - ABI LP64 | ABI LP64
+  - 3 · Ensamblador ARM | ARM assembly {ensamblador-arm}
+    - ARM | ARM {arm-a51}
+      - Instrucción de ARM · LDR | ARM instruction · LDR
+      - Registros de ARM · Wn / Xn | ARM registers · Wn / Xn
+      - Direccionamiento de ARM · STP / LDP | ARM addressing · STP / LDP
+      - Sincronización de ARM · LDAR / STLR | ARM synchronization · LDAR / STLR
+      - Interfaz de sistema de ARM · SVC | ARM system interface · SVC
+      - Ensamblador de ARM · armclang | ARM assembler · armclang
+      - Modismos de ARM · ADRP + ADD | ARM idioms · ADRP + ADD
+      - Evolución de ARM · A32 → A64 | ARM evolution · A32 → A64
+    - AArch32 | AArch32
+    - AArch64 | AArch64
+  - 4 · Ensamblador x86-64 | x86 assembly language {ensamblador-x86-64}
+    - x86-64 | x86-64 {x86-64-a51}
+      - Instrucción de x86-64 · MOV | x86-64 instruction · MOV
+      - Registros de x86-64 · AL / AX / EAX / RAX | x86-64 registers · AL / AX / EAX / RAX
+      - Direccionamiento de x86-64 · RIP + disp32 | x86-64 addressing · RIP + disp32
+      - Sincronización de x86-64 · LOCK | x86-64 synchronization · LOCK
+      - Interfaz de sistema de x86-64 · SYSCALL | x86-64 system interface · SYSCALL
+      - Ensamblador de x86-64 · NASM | x86-64 assembler · NASM
+      - Modismos de x86-64 · LEA | x86-64 idioms · LEA
+      - Evolución de x86-64 · IA-32 → AMD64 | x86-64 evolution · IA-32 → AMD64
+    - AT&T | AT&T
+    - Intel syntax | Intel syntax
+  - 5 · Comparar convenciones de llamada | Calling convention comparison {comparar-convenciones-de-llamada}
+    - System V AMD64 | System V AMD64
+    - Windows x64 | Windows x64
+    - AAPCS64 | AAPCS64
 - Familia C y sistemas | Systems programming languages
-  - 1 · C y sus dialectos | C (programming language)
-  - 2 · Go y Zig | Go and Zig
-  - 3 · C++ moderno | Modern C++
-  - 4 · Rust y propiedad | Rust ownership
-  - 5 · Medir coste de abstracciones | Zero-cost abstractions
+  - 1 · C y sus dialectos | C (programming language) {c-y-sus-dialectos}
+    - C | C {c-a51}
+      - Sintaxis de C · typedef | C syntax · typedef
+      - Tipos de C · _Generic | C types · _Generic
+      - Memoria de C · malloc / free | C memory · malloc / free
+      - Concurrencia de C · _Atomic | C concurrency · _Atomic
+      - Biblioteca de C · stdio.h | C library · stdio.h
+      - Herramientas de C · GCC | C tooling · GCC
+      - Modismos de C · container_of | C idioms · container_of
+      - Evolución de C · C89 → C23 | C evolution · C89 → C23
+    - K&R | K&R
+    - ANSI C | ANSI C
+  - 2 · Go y Zig | Go and Zig {go-y-zig}
+    - Zig | Zig {zig-a51}
+      - Sintaxis de Zig · comptime | Zig syntax · comptime
+      - Tipos de Zig · error union | Zig types · error union
+      - Memoria de Zig · std.mem.Allocator | Zig memory · std.mem.Allocator
+      - Concurrencia de Zig · std.Thread | Zig concurrency · std.Thread
+      - Bibliotecas y ecosistema de Zig · std.ArrayList · zig build | Zig libraries and ecosystem · std.ArrayList · zig build
+      - Modismos de Zig · errdefer | Zig idioms · errdefer
+      - Evolución de Zig · Zig 0.13 | Zig evolution · Zig 0.13
+    - Go | Go {go-a51}
+      - Sintaxis de Go · defer | Go syntax · defer
+      - Tipos de Go · interface | Go types · interface
+      - Memoria de Go · new / make | Go memory · new / make
+      - Concurrencia de Go · goroutine | Go concurrency · goroutine
+      - Bibliotecas y ecosistema de Go · io.Reader · go mod | Go libraries and ecosystem · io.Reader · go mod
+      - Modismos de Go · comma ok | Go idioms · comma ok
+      - Evolución de Go · Go 1.18 | Go evolution · Go 1.18
+    - C ABI | C ABI
+  - 3 · C++ moderno | Modern C++ {c-moderno}
+    - C++ | C++ {c-a51-2}
+      - Sintaxis de C++ · template | C++ syntax · template
+      - Tipos de C++ · concepts | C++ types · concepts
+      - Memoria de C++ · std::unique_ptr | C++ memory · std::unique_ptr
+      - Concurrencia de C++ · std::jthread | C++ concurrency · std::jthread
+      - Bibliotecas y ecosistema de C++ · std::ranges · Clang | C++ libraries and ecosystem · std::ranges · Clang
+      - Modismos de C++ · RAII | C++ idioms · RAII
+      - Evolución de C++ · C++98 → C++23 | C++ evolution · C++98 → C++23
+    - SFINAE | SFINAE
+    - CTAD | CTAD
+  - 4 · Rust y propiedad | Rust ownership {rust-y-propiedad}
+    - Rust | Rust {rust-a51}
+      - Sintaxis de Rust · match | Rust syntax · match
+      - Tipos de Rust · trait | Rust types · trait
+      - Memoria de Rust · Box<T> | Rust memory · Box<T>
+      - Concurrencia de Rust · Send / Sync | Rust concurrency · Send / Sync
+      - Bibliotecas y ecosistema de Rust · std::iter · Cargo | Rust libraries and ecosystem · std::iter · Cargo
+      - Modismos de Rust · Result<T, E> | Rust idioms · Result<T, E>
+      - Evolución de Rust · Rust 2024 | Rust evolution · Rust 2024
+    - NLL | NLL
+    - Drop | Drop
+  - 5 · Medir coste de abstracciones | Zero-cost abstractions {medir-coste-de-abstracciones}
+    - NRVO | NRVO
+    - Monomorfización | Monomorphization
+    - Desvirtualización | Devirtualization
 - Máquinas virtuales gestionadas | Managed languages
-  - 1 · Java y bytecode | Java bytecode
-  - 2 · C# y CLR | Common Language Runtime
-  - 3 · Kotlin y nulabilidad | Kotlin null safety
-  - 4 · Scala y tipos algebraicos | Scala type system
-  - 5 · Comparar interoperabilidad entre runtimes | Runtime interoperability
+  - 1 · Java y bytecode | Java bytecode {java-y-bytecode}
+    - Java | Java
+      - Sintaxis de Java · record | Java syntax · record
+      - Tipos de Java · wildcards | Java types · wildcards
+      - Memoria de Java · GC G1 | Java memory · GC G1
+      - Concurrencia de Java · CompletableFuture | Java concurrency · CompletableFuture
+      - Bibliotecas y ecosistema de Java · java.util.stream · JDK | Java libraries and ecosystem · java.util.stream · JDK
+      - Modismos de Java · try-with-resources | Java idioms · try-with-resources
+      - Evolución de Java · Java SE 21 | Java evolution · Java SE 21
+    - HotSpot | HotSpot
+    - JAR | JAR
+  - 2 · C# y CLR | Common Language Runtime {c-y-clr}
+    - C# | C# {c-a51-3}
+      - Sintaxis de C# · using | C# syntax · using
+      - Tipos de C# · Nullable<T> | C# types · Nullable<T>
+      - Memoria de C# · Span<T> | C# memory · Span<T>
+      - Concurrencia de C# · Task | C# concurrency · Task
+      - Bibliotecas y ecosistema de C# · LINQ · NuGet | C# libraries and ecosystem · LINQ · NuGet
+      - Modismos de C# · IDisposable | C# idioms · IDisposable
+      - Evolución de C# · C# 12 | C# evolution · C# 12
+    - CTS | CTS
+    - CIL | CIL
+  - 3 · Kotlin y nulabilidad | Kotlin null safety {kotlin-y-nulabilidad}
+    - Kotlin | Kotlin {kotlin-a51}
+      - Sintaxis de Kotlin · when | Kotlin syntax · when
+      - Tipos de Kotlin · String? | Kotlin types · String?
+      - Memoria de Kotlin · Kotlin/Native GC | Kotlin memory · Kotlin/Native GC
+      - Concurrencia de Kotlin · coroutineScope | Kotlin concurrency · coroutineScope
+      - Bibliotecas y ecosistema de Kotlin · kotlin.collections · Gradle | Kotlin libraries and ecosystem · kotlin.collections · Gradle
+      - Modismos de Kotlin · let / apply | Kotlin idioms · let / apply
+      - Evolución de Kotlin · Kotlin 2.0 | Kotlin evolution · Kotlin 2.0
+    - JVM target | JVM target
+    - Kotlin Multiplatform | Kotlin Multiplatform
+  - 4 · Scala y tipos algebraicos | Scala type system {scala-y-tipos-algebraicos}
+    - Scala | Scala
+      - Sintaxis de Scala · given | Scala syntax · given
+      - Tipos de Scala · Nothing | Scala types · Nothing
+      - Memoria de Scala · AnyVal | Scala memory · AnyVal
+      - Concurrencia de Scala · Future | Scala concurrency · Future
+      - Bibliotecas y ecosistema de Scala · scala.collection · sbt | Scala libraries and ecosystem · scala.collection · sbt
+      - Modismos de Scala · for / yield | Scala idioms · for / yield
+      - Evolución de Scala · Scala 3 | Scala evolution · Scala 3
+    - Dotty | Dotty
+    - TASTy | TASTy
+  - 5 · Comparar interoperabilidad entre runtimes | Runtime interoperability {comparar-interoperabilidad-entre-runtimes}
+    - JNI | JNI
+    - P/Invoke | P/Invoke
+    - GraalVM | GraalVM
 - Guiones y lenguajes dinámicos | Scripting language
-  - 1 · Python y Bash | Python and Bash
-  - 2 · Ruby y PHP | Ruby and PHP
-  - 3 · Perl y Lua | Perl and Lua
-  - 4 · JavaScript y TypeScript | JavaScript and TypeScript
-  - 5 · Medir especialización dinámica | Dynamic specialization
+  - 1 · Python y Bash | Python and Bash {python-y-bash}
+    - Bash | Bash {bash-a51}
+      - Sintaxis de Bash · case | Bash syntax · case
+      - Tipos de Bash · declare -A | Bash types · declare -A
+      - Memoria de Bash · subshell | Bash memory · subshell
+      - Concurrencia de Bash · wait | Bash concurrency · wait
+      - Bibliotecas y ecosistema de Bash · printf · ShellCheck | Bash libraries and ecosystem · printf · ShellCheck
+      - Modismos de Bash · getopts | Bash idioms · getopts
+      - Evolución de Bash · Bash 5 | Bash evolution · Bash 5
+    - Python | Python {python-a51}
+      - Sintaxis de Python · def | Python syntax · def
+      - Tipos de Python · typing.Protocol | Python types · typing.Protocol
+      - Memoria de Python · CPython refcount | Python memory · CPython refcount
+      - Concurrencia de Python · asyncio | Python concurrency · asyncio
+      - Bibliotecas y ecosistema de Python · collections · venv | Python libraries and ecosystem · collections · venv
+      - Modismos de Python · with | Python idioms · with
+      - Evolución de Python · Python 3 | Python evolution · Python 3
+    - Shebang | Shebang
+  - 2 · Ruby y PHP | Ruby and PHP {ruby-y-php}
+    - PHP | PHP
+      - Sintaxis de PHP · namespace | PHP syntax · namespace
+      - Tipos de PHP · strict_types | PHP types · strict_types
+      - Memoria de PHP · gc_collect_cycles | PHP memory · gc_collect_cycles
+      - Concurrencia de PHP · Fiber | PHP concurrency · Fiber
+      - Bibliotecas y ecosistema de PHP · SPL · Composer | PHP libraries and ecosystem · SPL · Composer
+      - Modismos de PHP · foreach | PHP idioms · foreach
+      - Evolución de PHP · PHP 8 | PHP evolution · PHP 8
+    - Ruby | Ruby
+      - Sintaxis de Ruby · yield | Ruby syntax · yield
+      - Tipos de Ruby · RBS | Ruby types · RBS
+      - Memoria de Ruby · ObjectSpace | Ruby memory · ObjectSpace
+      - Concurrencia de Ruby · Ractor | Ruby concurrency · Ractor
+      - Bibliotecas y ecosistema de Ruby · Enumerable · Bundler | Ruby libraries and ecosystem · Enumerable · Bundler
+      - Modismos de Ruby · each | Ruby idioms · each
+      - Evolución de Ruby · Ruby 3 | Ruby evolution · Ruby 3
+    - FastCGI | FastCGI
+  - 3 · Perl y Lua | Perl and Lua {perl-y-lua}
+    - Lua | Lua
+      - Sintaxis de Lua · local | Lua syntax · local
+      - Tipos de Lua · metatable | Lua types · metatable
+      - Memoria de Lua · collectgarbage | Lua memory · collectgarbage
+      - Concurrencia de Lua · coroutine | Lua concurrency · coroutine
+      - Bibliotecas y ecosistema de Lua · table · LuaRocks | Lua libraries and ecosystem · table · LuaRocks
+      - Modismos de Lua · __index | Lua idioms · __index
+      - Evolución de Lua · Lua 5.4 | Lua evolution · Lua 5.4
+    - Perl | Perl
+      - Sintaxis de Perl · my | Perl syntax · my
+      - Tipos de Perl · scalar | Perl types · scalar
+      - Memoria de Perl · weak references | Perl memory · weak references
+      - Concurrencia de Perl · ithreads | Perl concurrency · ithreads
+      - Bibliotecas y ecosistema de Perl · File::Spec · CPAN | Perl libraries and ecosystem · File::Spec · CPAN
+      - Modismos de Perl · map / grep | Perl idioms · map / grep
+      - Evolución de Perl · Perl 5 | Perl evolution · Perl 5
+    - LuaJIT | LuaJIT
+  - 4 · JavaScript y TypeScript | JavaScript and TypeScript {javascript-y-typescript}
+    - TypeScript | TypeScript {typescript-a51}
+      - Sintaxis de TypeScript · as const | TypeScript syntax · as const
+      - Tipos de TypeScript · keyof | TypeScript types · keyof
+      - Memoria de TypeScript · ArrayBuffer | TypeScript memory · ArrayBuffer
+      - Concurrencia de TypeScript · PromiseLike | TypeScript concurrency · PromiseLike
+      - Bibliotecas y ecosistema de TypeScript · lib.es5.d.ts · tsc | TypeScript libraries and ecosystem · lib.es5.d.ts · tsc
+      - Modismos de TypeScript · satisfies | TypeScript idioms · satisfies
+      - Evolución de TypeScript · TypeScript 5 | TypeScript evolution · TypeScript 5
+    - JavaScript | JavaScript {javascript-a51}
+      - Sintaxis de JavaScript · let / const | JavaScript syntax · let / const
+      - Tipos de JavaScript · typeof | JavaScript types · typeof
+      - Memoria de JavaScript · WeakMap | JavaScript memory · WeakMap
+      - Concurrencia de JavaScript · Promise | JavaScript concurrency · Promise
+      - Bibliotecas y ecosistema de JavaScript · Array.prototype · Node.js | JavaScript libraries and ecosystem · Array.prototype · Node.js
+      - Modismos de JavaScript · destructuring | JavaScript idioms · destructuring
+      - Evolución de JavaScript · ES2015 | JavaScript evolution · ES2015
+    - ECMA-262 | ECMA-262
+  - 5 · Medir especialización dinámica | Dynamic specialization {medir-especializacion-dinamica}
+    - PyPy | PyPy
+    - V8 TurboFan | V8 TurboFan
+    - Truffle | Truffle
 - Lenguajes funcionales | Functional programming
-  - 1 · Lisp, Scheme y Racket | Lisp dialects
-  - 2 · OCaml y F# | ML family
-  - 3 · Haskell y Clojure | Haskell and Clojure
-  - 4 · Erlang y Elixir | BEAM languages
-  - 5 · Comparar estrategias de evaluación | Evaluation strategy
+  - 1 · Lisp, Scheme y Racket | Lisp dialects {lisp-scheme-y-racket}
+    - Racket | Racket
+      - Sintaxis de Racket · #lang | Racket syntax · #lang
+      - Tipos de Racket · Typed Racket | Racket types · Typed Racket
+      - Memoria de Racket · custodian | Racket memory · custodian
+      - Concurrencia de Racket · places | Racket concurrency · places
+      - Bibliotecas y ecosistema de Racket · racket/list · raco | Racket libraries and ecosystem · racket/list · raco
+      - Modismos de Racket · syntax-parse | Racket idioms · syntax-parse
+      - Evolución de Racket · PLT Scheme → Racket | Racket evolution · PLT Scheme → Racket
+    - Scheme | Scheme {scheme-a51}
+      - Sintaxis de Scheme · define | Scheme syntax · define
+      - Tipos de Scheme · pair? | Scheme types · pair?
+      - Memoria de Scheme · cons | Scheme memory · cons
+      - Concurrencia de Scheme · SRFI 18 | Scheme concurrency · SRFI 18
+      - Bibliotecas y ecosistema de Scheme · scheme base · Guile | Scheme libraries and ecosystem · scheme base · Guile
+      - Modismos de Scheme · call/cc | Scheme idioms · call/cc
+      - Evolución de Scheme · R7RS | Scheme evolution · R7RS
+    - Common Lisp | Common Lisp
+      - Sintaxis de Common Lisp · defun | Common Lisp syntax · defun
+      - Tipos de Common Lisp · deftype | Common Lisp types · deftype
+      - Memoria de Common Lisp · dynamic-extent | Common Lisp memory · dynamic-extent
+      - Concurrencia de Common Lisp · Bordeaux Threads | Common Lisp concurrency · Bordeaux Threads
+      - Bibliotecas y ecosistema de Common Lisp · loop · SBCL | Common Lisp libraries and ecosystem · loop · SBCL
+      - Modismos de Common Lisp · defmacro | Common Lisp idioms · defmacro
+      - Evolución de Common Lisp · ANSI Common Lisp | Common Lisp evolution · ANSI Common Lisp
+  - 2 · OCaml y F# | ML family {ocaml-y-f}
+    - F# | F#
+      - Sintaxis de F# · let | F# syntax · let
+      - Tipos de F# · option | F# types · option
+      - Memoria de F# · struct | F# memory · struct
+      - Concurrencia de F# · Async | F# concurrency · Async
+      - Bibliotecas y ecosistema de F# · Seq · F# Interactive | F# libraries and ecosystem · Seq · F# Interactive
+      - Modismos de F# · pipe forward | F# idioms · pipe forward
+      - Evolución de F# · F# 8 | F# evolution · F# 8
+    - OCaml | OCaml {ocaml-a51}
+      - Sintaxis de OCaml · let rec | OCaml syntax · let rec
+      - Tipos de OCaml · GADT | OCaml types · GADT
+      - Memoria de OCaml · Gc.minor | OCaml memory · Gc.minor
+      - Concurrencia de OCaml · Domain | OCaml concurrency · Domain
+      - Bibliotecas y ecosistema de OCaml · Stdlib.List · opam | OCaml libraries and ecosystem · Stdlib.List · opam
+      - Modismos de OCaml · functor | OCaml idioms · functor
+      - Evolución de OCaml · OCaml 5 | OCaml evolution · OCaml 5
+    - MLton | MLton
+  - 3 · Haskell y Clojure | Haskell and Clojure {haskell-y-clojure}
+    - Clojure | Clojure
+      - Sintaxis de Clojure · defn | Clojure syntax · defn
+      - Tipos de Clojure · protocol | Clojure types · protocol
+      - Memoria de Clojure · PersistentVector | Clojure memory · PersistentVector
+      - Concurrencia de Clojure · agent | Clojure concurrency · agent
+      - Bibliotecas y ecosistema de Clojure · clojure.core · Leiningen | Clojure libraries and ecosystem · clojure.core · Leiningen
+      - Modismos de Clojure · thread-first | Clojure idioms · thread-first
+      - Evolución de Clojure · Clojure 1.11 | Clojure evolution · Clojure 1.11
+    - Haskell | Haskell {haskell-a51}
+      - Sintaxis de Haskell · do | Haskell syntax · do
+      - Tipos de Haskell · typeclass | Haskell types · typeclass
+      - Memoria de Haskell · thunk | Haskell memory · thunk
+      - Concurrencia de Haskell · STM | Haskell concurrency · STM
+      - Bibliotecas y ecosistema de Haskell · Prelude · Cabal | Haskell libraries and ecosystem · Prelude · Cabal
+      - Modismos de Haskell · foldr | Haskell idioms · foldr
+      - Evolución de Haskell · Haskell 2010 | Haskell evolution · Haskell 2010
+    - JVM Lisp | JVM Lisp
+  - 4 · Erlang y Elixir | BEAM languages {erlang-y-elixir}
+    - Elixir | Elixir
+      - Sintaxis de Elixir · defmodule | Elixir syntax · defmodule
+      - Tipos de Elixir · @spec | Elixir types · @spec
+      - Memoria de Elixir · BEAM binary | Elixir memory · BEAM binary
+      - Concurrencia de Elixir · Task.async | Elixir concurrency · Task.async
+      - Bibliotecas y ecosistema de Elixir · Enum · Mix | Elixir libraries and ecosystem · Enum · Mix
+      - Modismos de Elixir · with | Elixir idioms · with
+      - Evolución de Elixir · Elixir 1.17 | Elixir evolution · Elixir 1.17
+    - Erlang | Erlang {erlang-a51}
+      - Sintaxis de Erlang · receive | Erlang syntax · receive
+      - Tipos de Erlang · typespec | Erlang types · typespec
+      - Memoria de Erlang · BEAM heap | Erlang memory · BEAM heap
+      - Concurrencia de Erlang · spawn | Erlang concurrency · spawn
+      - Bibliotecas y ecosistema de Erlang · lists · rebar3 | Erlang libraries and ecosystem · lists · rebar3
+      - Modismos de Erlang · gen_server | Erlang idioms · gen_server
+      - Evolución de Erlang · Erlang/OTP 27 | Erlang evolution · Erlang/OTP 27
+    - OTP | OTP
+  - 5 · Comparar estrategias de evaluación | Evaluation strategy {comparar-estrategias-de-evaluacion}
+    - WHNF | WHNF
+    - Call by need | Call by need
+    - Call by value | Call by value
 - Lógicos y de restricciones | Constraint programming
-  - 1 · Hechos y consultas | Facts and queries
+  - 1 · Hechos y consultas | Facts and queries {hechos-y-consultas}
+    - Átomo lógico | Logic atom
+    - Variable lógica | Logic variable
+    - Cláusula de Horn | Horn clause {clausula-de-horn-a51}
   - 2 · Prolog | Prolog {prolog-a51}
+    - Prolog | Prolog {prolog-a51-2}
+      - Sintaxis de Prolog · :- | Prolog syntax · :-
+      - Elementos de Prolog · atom/1 | Prolog constructs · atom/1
+      - Representación de Prolog · trail | Prolog representation · trail
+      - Operación de Prolog · thread_create/3 | Prolog operation · thread_create/3
+      - Recursos y herramientas de Prolog · library(lists) · SWI-Prolog | Prolog resources and tools · library(lists) · SWI-Prolog
+      - Patrones de Prolog · DCG | Prolog patterns · DCG
+      - Especificaciones y variantes de Prolog · ISO 13211 | Prolog specifications and variants · ISO 13211
+    - WAM | WAM
+    - SLD | SLD
   - 3 · Datalog | Datalog {datalog-a51}
-  - 4 · MiniZinc | MiniZinc
-  - 5 · Comparar propagadores de dominio | Domain propagation
+    - Datalog | Datalog {datalog-a51-2}
+      - Sintaxis de Datalog · .decl | Datalog syntax · .decl
+      - Elementos de Datalog · symbol | Datalog constructs · symbol
+      - Representación de Datalog · B-tree | Datalog representation · B-tree
+      - Operación de Datalog · OpenMP | Datalog operation · OpenMP
+      - Recursos y herramientas de Datalog · functors · Soufflé | Datalog resources and tools · functors · Soufflé
+      - Patrones de Datalog · semi-naive evaluation | Datalog patterns · semi-naive evaluation
+      - Especificaciones y variantes de Datalog · Datalog± | Datalog specifications and variants · Datalog±
+    - EDB | EDB
+    - IDB | IDB
+  - 4 · MiniZinc | MiniZinc {minizinc}
+    - MiniZinc | MiniZinc {minizinc-a51}
+      - Sintaxis de MiniZinc · constraint | MiniZinc syntax · constraint
+      - Elementos de MiniZinc · var int | MiniZinc constructs · var int
+      - Representación de MiniZinc · FlatZinc | MiniZinc representation · FlatZinc
+      - Operación de MiniZinc · -p | MiniZinc operation · -p
+      - Recursos y herramientas de MiniZinc · alldifferent · Gecode | MiniZinc resources and tools · alldifferent · Gecode
+      - Patrones de MiniZinc · solve satisfy | MiniZinc patterns · solve satisfy
+      - Especificaciones y variantes de MiniZinc · MiniZinc 2 | MiniZinc specifications and variants · MiniZinc 2
+    - Chuffed | Chuffed
+    - OR-Tools | OR-Tools
+  - 5 · Comparar propagadores de dominio | Domain propagation {comparar-propagadores-de-dominio}
+    - Consistencia de cotas | Bounds consistency
+    - Consistencia de dominio | Domain consistency
+    - Consistencia de rango | Range consistency
 - Lenguajes científicos | Scientific programming languages
-  - 1 · R y vectores | R (programming language)
-  - 2 · MATLAB y Octave | MATLAB and Octave
-  - 3 · Fortran moderno | Modern Fortran
-  - 4 · Julia y despacho múltiple | Multiple dispatch
-  - 5 · Evaluar rendimiento vectorizado | Vectorization performance
+  - 1 · R y vectores | R (programming language) {r-y-vectores}
+    - R | R
+      - Sintaxis de R · function | R syntax · function
+      - Tipos de R · factor | R types · factor
+      - Memoria de R · tracemem | R memory · tracemem
+      - Concurrencia de R · parallel | R concurrency · parallel
+      - Bibliotecas y ecosistema de R · stats · CRAN | R libraries and ecosystem · stats · CRAN
+      - Modismos de R · apply | R idioms · apply
+      - Evolución de R · R 4 | R evolution · R 4
+    - S3 | S3
+    - S4 | S4 {s4-a51}
+  - 2 · MATLAB y Octave | MATLAB and Octave {matlab-y-octave}
+    - GNU Octave | GNU Octave
+      - Sintaxis de GNU Octave · endfunction | GNU Octave syntax · endfunction
+      - Tipos de GNU Octave · class | GNU Octave types · class
+      - Memoria de GNU Octave · clear | GNU Octave memory · clear
+      - Concurrencia de GNU Octave · parcellfun | GNU Octave concurrency · parcellfun
+      - Bibliotecas y ecosistema de GNU Octave · lsode · pkg | GNU Octave libraries and ecosystem · lsode · pkg
+      - Modismos de GNU Octave · arrayfun | GNU Octave idioms · arrayfun
+      - Evolución de GNU Octave · Octave 9 | GNU Octave evolution · Octave 9
+    - MATLAB | MATLAB
+      - Sintaxis de MATLAB · end | MATLAB syntax · end
+      - Tipos de MATLAB · double | MATLAB types · double
+      - Memoria de MATLAB · whos | MATLAB memory · whos
+      - Concurrencia de MATLAB · parfor | MATLAB concurrency · parfor
+      - Bibliotecas y ecosistema de MATLAB · ode45 · Simulink | MATLAB libraries and ecosystem · ode45 · Simulink
+      - Modismos de MATLAB · bsxfun | MATLAB idioms · bsxfun
+      - Evolución de MATLAB · R2024a | MATLAB evolution · R2024a
+    - MEX | MEX
+  - 3 · Fortran moderno | Modern Fortran {fortran-moderno}
+    - Fortran | Fortran
+      - Sintaxis de Fortran · implicit none | Fortran syntax · implicit none
+      - Tipos de Fortran · kind | Fortran types · kind
+      - Memoria de Fortran · allocatable | Fortran memory · allocatable
+      - Concurrencia de Fortran · coarray | Fortran concurrency · coarray
+      - Bibliotecas y ecosistema de Fortran · iso_fortran_env · gfortran | Fortran libraries and ecosystem · iso_fortran_env · gfortran
+      - Modismos de Fortran · pure | Fortran idioms · pure
+      - Evolución de Fortran · FORTRAN 77 → Fortran 2018 | Fortran evolution · FORTRAN 77 → Fortran 2018
+    - DO CONCURRENT | DO CONCURRENT
+    - OpenMP SIMD | OpenMP SIMD
+  - 4 · Julia y despacho múltiple | Multiple dispatch {julia-y-despacho-multiple}
+    - Julia | Julia
+      - Sintaxis de Julia · begin | Julia syntax · begin
+      - Tipos de Julia · Union | Julia types · Union
+      - Memoria de Julia · GC.@preserve | Julia memory · GC.@preserve
+      - Concurrencia de Julia · Threads.@spawn | Julia concurrency · Threads.@spawn
+      - Bibliotecas y ecosistema de Julia · LinearAlgebra · Pkg | Julia libraries and ecosystem · LinearAlgebra · Pkg
+      - Modismos de Julia · broadcast | Julia idioms · broadcast
+      - Evolución de Julia · Julia 1.10 | Julia evolution · Julia 1.10
+    - LLVM IR | LLVM IR {llvm-ir-a51}
+    - BLAS | BLAS {blas-a51}
+  - 5 · Evaluar rendimiento vectorizado | Vectorization performance {evaluar-rendimiento-vectorizado}
+    - Stride | Stride {stride-a51}
+    - Loop fusion | Loop fusion
+    - Cache blocking | Cache blocking
 - Datos y consulta | Query language
   - 1 · Expresiones regulares | Regular expression {expresiones-regulares-a51}
-  - 2 · jq | jq
-  - 3 · SQL declarativo | SQL
+    - Expresiones regulares | Regular expressions {expresiones-regulares-a51-2}
+      - Sintaxis de Expresiones regulares · [a-z] | Regular expressions syntax · [a-z]
+      - Elementos de Expresiones regulares · Unicode Script | Regular expressions constructs · Unicode Script
+      - Representación de Expresiones regulares · captures | Regular expressions representation · captures
+      - Operación de Expresiones regulares · lookahead | Regular expressions operation · lookahead
+      - Recursos y herramientas de Expresiones regulares · PCRE2 · regex101 | Regular expressions resources and tools · PCRE2 · regex101
+      - Patrones de Expresiones regulares · non-greedy | Regular expressions patterns · non-greedy
+      - Especificaciones y variantes de Expresiones regulares · POSIX ERE | Regular expressions specifications and variants · POSIX ERE
+    - BRE | BRE
+    - PCRE | PCRE
+  - 2 · jq | jq {jq}
+    - jq | jq {jq-a51}
+      - Sintaxis de jq · .[] | jq syntax · .[]
+      - Elementos de jq · type | jq constructs · type
+      - Representación de jq · --stream | jq representation · --stream
+      - Operación de jq · inputs | jq operation · inputs
+      - Recursos y herramientas de jq · group_by · jq CLI | jq resources and tools · group_by · jq CLI
+      - Patrones de jq · map(select) | jq patterns · map(select)
+      - Especificaciones y variantes de jq · jq 1.7 | jq specifications and variants · jq 1.7
+    - jq reduce | jq reduce
+    - jq path | jq path
+  - 3 · SQL declarativo | SQL {sql-declarativo}
+    - SQL | SQL {sql-a51}
+      - Sintaxis de SQL · SELECT | SQL syntax · SELECT
+      - Elementos de SQL · DECIMAL | SQL constructs · DECIMAL
+      - Representación de SQL · TEMPORARY TABLE | SQL representation · TEMPORARY TABLE
+      - Operación de SQL · ISOLATION LEVEL | SQL operation · ISOLATION LEVEL
+      - Recursos y herramientas de SQL · COALESCE · psql | SQL resources and tools · COALESCE · psql
+      - Patrones de SQL · WITH RECURSIVE | SQL patterns · WITH RECURSIVE
+      - Especificaciones y variantes de SQL · SQL:2023 | SQL specifications and variants · SQL:2023
+    - DDL | DDL
+    - DML | DML
   - 4 · GraphQL | GraphQL {graphql-a51}
-  - 5 · Comparar semánticas de consulta | Query semantics
+    - GraphQL | GraphQL {graphql-a51-2}
+      - Sintaxis de GraphQL · query | GraphQL syntax · query
+      - Elementos de GraphQL · scalar | GraphQL constructs · scalar
+      - Representación de GraphQL · DataLoader cache | GraphQL representation · DataLoader cache
+      - Operación de GraphQL · subscription | GraphQL operation · subscription
+      - Recursos y herramientas de GraphQL · __schema · GraphiQL | GraphQL resources and tools · __schema · GraphiQL
+      - Patrones de GraphQL · fragment | GraphQL patterns · fragment
+      - Especificaciones y variantes de GraphQL · October 2021 | GraphQL specifications and variants · October 2021
+    - SDL | SDL
+    - Relay | Relay
+  - 5 · Comparar semánticas de consulta | Query semantics {comparar-semanticas-de-consulta}
+    - SPARQL | SPARQL {sparql-a51}
+    - XQuery | XQuery
+    - JSONPath | JSONPath
 - Descripción de hardware | Hardware description language
-  - 1 · Señales y módulos | Signals and modules
+  - 1 · Señales y módulos | Signals and modules {senales-y-modulos}
+    - RTL | RTL
+    - Netlist | Netlist
+    - Testbench | Testbench
   - 2 · Verilog | Verilog {verilog-a51}
+    - Verilog | Verilog {verilog-a51-2}
+      - Sintaxis de Verilog · module | Verilog syntax · module
+      - Elementos de Verilog · wire / reg | Verilog constructs · wire / reg
+      - Representación de Verilog · RAM | Verilog representation · RAM
+      - Operación de Verilog · always | Verilog operation · always
+      - Recursos y herramientas de Verilog · $display · Icarus Verilog | Verilog resources and tools · $display · Icarus Verilog
+      - Patrones de Verilog · nonblocking assignment | Verilog patterns · nonblocking assignment
+      - Especificaciones y variantes de Verilog · IEEE 1364 | Verilog specifications and variants · IEEE 1364
+    - SystemVerilog | SystemVerilog {systemverilog-a51}
+    - Verilator | Verilator
   - 3 · VHDL | VHDL {vhdl-a51}
-  - 4 · Chisel | Chisel
-  - 5 · Contrastar síntesis de circuitos | Logic synthesis comparison
+    - VHDL | VHDL {vhdl-a51-2}
+      - Sintaxis de VHDL · entity | VHDL syntax · entity
+      - Elementos de VHDL · std_logic | VHDL constructs · std_logic
+      - Representación de VHDL · signal | VHDL representation · signal
+      - Operación de VHDL · process | VHDL operation · process
+      - Recursos y herramientas de VHDL · numeric_std · GHDL | VHDL resources and tools · numeric_std · GHDL
+      - Patrones de VHDL · generate | VHDL patterns · generate
+      - Especificaciones y variantes de VHDL · IEEE 1076 | VHDL specifications and variants · IEEE 1076
+    - Delta cycle | Delta cycle
+    - Testbench VHDL | Testbench VHDL
+  - 4 · Chisel | Chisel {chisel}
+    - Chisel | Chisel {chisel-a51}
+      - Sintaxis de Chisel · Module | Chisel syntax · Module
+      - Elementos de Chisel · UInt | Chisel constructs · UInt
+      - Representación de Chisel · SyncReadMem | Chisel representation · SyncReadMem
+      - Operación de Chisel · when | Chisel operation · when
+      - Recursos y herramientas de Chisel · chisel3.util · FIRRTL | Chisel resources and tools · chisel3.util · FIRRTL
+      - Patrones de Chisel · Decoupled | Chisel patterns · Decoupled
+      - Especificaciones y variantes de Chisel · Chisel 3 | Chisel specifications and variants · Chisel 3
+    - CIRCT | CIRCT
+    - VerilogEmitter | VerilogEmitter
+  - 5 · Contrastar síntesis de circuitos | Logic synthesis comparison {contrastar-sintesis-de-circuitos}
+    - Yosys | Yosys {yosys-a51}
+    - Vivado | Vivado
+    - Quartus | Quartus
 - Marcado y configuración | Markup and configuration languages
-  - 1 · Markdown y HTML | Markdown and HTML
-  - 2 · JSON y TOML | JSON and TOML
-  - 3 · YAML y esquemas | YAML schemas
-  - 4 · LaTeX y macros | LaTeX macros
-  - 5 · Evaluar portabilidad documental | Document portability
+  - 1 · Markdown y HTML | Markdown and HTML {markdown-y-html}
+    - HTML | HTML {html-a51}
+      - Sintaxis de HTML · DOCTYPE | HTML syntax · DOCTYPE
+      - Elementos de HTML · input type | HTML constructs · input type
+      - Representación de HTML · DOM | HTML representation · DOM
+      - Operación de HTML · async / defer | HTML operation · async / defer
+      - Recursos y herramientas de HTML · form · Nu HTML Checker | HTML resources and tools · form · Nu HTML Checker
+      - Patrones de HTML · picture | HTML patterns · picture
+      - Especificaciones y variantes de HTML · HTML Living Standard | HTML specifications and variants · HTML Living Standard
+    - Markdown | Markdown
+      - Sintaxis de Markdown · ATX | Markdown syntax · ATX
+      - Elementos de Markdown · code span | Markdown constructs · code span
+      - Representación de Markdown · AST | Markdown representation · AST
+      - Operación de Markdown · link reference | Markdown operation · link reference
+      - Recursos y herramientas de Markdown · autolink · cmark | Markdown resources and tools · autolink · cmark
+      - Patrones de Markdown · fenced code | Markdown patterns · fenced code
+      - Especificaciones y variantes de Markdown · CommonMark | Markdown specifications and variants · CommonMark
+    - GFM | GFM
+  - 2 · JSON y TOML | JSON and TOML {json-y-toml}
+    - TOML | TOML
+      - Sintaxis de TOML · [table] | TOML syntax · [table]
+      - Elementos de TOML · offset date-time | TOML constructs · offset date-time
+      - Representación de TOML · array | TOML representation · array
+      - Operación de TOML · dotted keys | TOML operation · dotted keys
+      - Recursos y herramientas de TOML · tomllib · Taplo | TOML resources and tools · tomllib · Taplo
+      - Patrones de TOML · [[products]] | TOML patterns · [[products]]
+      - Especificaciones y variantes de TOML · TOML 1.0 | TOML specifications and variants · TOML 1.0
+    - JSON | JSON {json-a51}
+      - Sintaxis de JSON · object | JSON syntax · object
+      - Elementos de JSON · number | JSON constructs · number
+      - Representación de JSON · JSON Pointer | JSON representation · JSON Pointer
+      - Operación de JSON · JSON Patch | JSON operation · JSON Patch
+      - Recursos y herramientas de JSON · JSON Schema · JSON.parse | JSON resources and tools · JSON Schema · JSON.parse
+      - Patrones de JSON · JSON Lines | JSON patterns · JSON Lines
+      - Especificaciones y variantes de JSON · RFC 8259 | JSON specifications and variants · RFC 8259
+    - ECMA-404 | ECMA-404
+  - 3 · YAML y esquemas | YAML schemas {yaml-y-esquemas}
+    - YAML | YAML
+      - Sintaxis de YAML · --- | YAML syntax · ---
+      - Elementos de YAML · !!str | YAML constructs · !!str
+      - Representación de YAML · anchor | YAML representation · anchor
+      - Operación de YAML · alias | YAML operation · alias
+      - Recursos y herramientas de YAML · Core Schema · yamllint | YAML resources and tools · Core Schema · yamllint
+      - Patrones de YAML · block scalar | YAML patterns · block scalar
+      - Especificaciones y variantes de YAML · YAML 1.2 | YAML specifications and variants · YAML 1.2
+    - JSON Schema de YAML | YAML JSON schema
+    - Fail-safe schema | Fail-safe schema
+  - 4 · LaTeX y macros | LaTeX macros {latex-y-macros}
+    - LaTeX | LaTeX {latex-a51}
+      - Sintaxis de LaTeX · documentclass | LaTeX syntax · documentclass
+      - Elementos de LaTeX · counter | LaTeX constructs · counter
+      - Representación de LaTeX · savebox | LaTeX representation · savebox
+      - Operación de LaTeX · includeonly | LaTeX operation · includeonly
+      - Recursos y herramientas de LaTeX · amsmath · TeX Live | LaTeX resources and tools · amsmath · TeX Live
+      - Patrones de LaTeX · newcommand | LaTeX patterns · newcommand
+      - Especificaciones y variantes de LaTeX · LaTeX2e | LaTeX specifications and variants · LaTeX2e
+    - LuaTeX | LuaTeX
+    - XeTeX | XeTeX
+  - 5 · Evaluar portabilidad documental | Document portability {evaluar-portabilidad-documental}
+    - Pandoc | Pandoc
+    - AsciiDoc | AsciiDoc
+    - reStructuredText | reStructuredText
 - Genealogía e historia de los lenguajes | History of programming languages
-  - 1 · Generaciones de lenguajes | Programming language generations
-  - 2 · Familia ALGOL | ALGOL family
-  - 3 · Influencia de Smalltalk | Smalltalk influence
-  - 4 · Evolución de estándares | Language standardization
-  - 5 · Rastrear préstamos entre lenguajes | Language feature genealogy
+  - 1 · Generaciones de lenguajes | Programming language generations {generaciones-de-lenguajes}
+    - Autocode | Autocode
+    - FLOW-MATIC | FLOW-MATIC
+    - COBOL | COBOL
+    - APL | APL
+    - BASIC | BASIC
+  - 2 · Familia ALGOL | ALGOL family {familia-algol}
+    - ALGOL 58 | ALGOL 58
+    - ALGOL 60 | ALGOL 60
+    - ALGOL 68 | ALGOL 68
+    - Pascal | Pascal
+    - Simula 67 | Simula 67
+  - 3 · Influencia de Smalltalk | Smalltalk influence {influencia-de-smalltalk}
+    - Smalltalk-72 | Smalltalk-72
+    - Smalltalk-80 | Smalltalk-80
+    - Self | Self
+    - Objective-C | Objective-C
+    - Squeak | Squeak
+  - 4 · Evolución de estándares | Language standardization {evolucion-de-estandares}
+    - WG14 | WG14
+    - WG21 | WG21
+    - TC39 | TC39
+    - Java Community Process | Java Community Process
+    - PEP | PEP {pep-a51}
+  - 5 · Rastrear préstamos entre lenguajes | Language feature genealogy {rastrear-prestamos-entre-lenguajes}
+    - BCPL → B → C | BCPL → B → C
+    - ML → Caml → OCaml | ML → Caml → OCaml
+    - Simula → C++ | Simula → C++
+    - Erlang → Elixir | Erlang → Elixir
+    - Scheme → Racket | Scheme → Racket

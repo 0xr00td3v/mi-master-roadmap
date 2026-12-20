@@ -84,7 +84,7 @@
 | 77 | Rutas de vehículos | — | 6 |
 | 77 | Inventarios | — | 6 |
 | 77 | Optimización con restricciones | — | 6 |
-| Grupo | **Programación, algoritmos y teoría** | 785 | 889 |
+| Grupo | **Programación, algoritmos y teoría** | 785 | 1418 |
 | 10 | **Programación y herramientas** | 112 | 112 |
 | 10 | Control de flujo | 27 | 27 |
 | 10 | Datos | 15 | 15 |
@@ -132,18 +132,18 @@
 | 15 | Optimización | 18 | 18 |
 | 15 | Generación | 18 | 18 |
 | 15 | Ejecución | 21 | 21 |
-| 51 | **Lenguajes de programación** | — | 67 |
-| 51 | Ensamblador | — | 6 |
-| 51 | Familia C y sistemas | — | 6 |
-| 51 | Máquinas virtuales gestionadas | — | 6 |
-| 51 | Guiones y lenguajes dinámicos | — | 6 |
-| 51 | Lenguajes funcionales | — | 6 |
-| 51 | Lógicos y de restricciones | — | 6 |
-| 51 | Lenguajes científicos | — | 6 |
-| 51 | Datos y consulta | — | 6 |
-| 51 | Descripción de hardware | — | 6 |
-| 51 | Marcado y configuración | — | 6 |
-| 51 | Genealogía e historia de los lenguajes | — | 6 |
+| 51 | **Lenguajes de programación** | — | 596 |
+| 51 | Ensamblador | — | 45 |
+| 51 | Familia C y sistemas | — | 57 |
+| 51 | Máquinas virtuales gestionadas | — | 49 |
+| 51 | Guiones y lenguajes dinámicos | — | 77 |
+| 51 | Lenguajes funcionales | — | 84 |
+| 51 | Lógicos y de restricciones | — | 42 |
+| 51 | Lenguajes científicos | — | 56 |
+| 51 | Datos y consulta | — | 49 |
+| 51 | Descripción de hardware | — | 42 |
+| 51 | Marcado y configuración | — | 63 |
+| 51 | Genealogía e historia de los lenguajes | — | 31 |
 | 52 | **Teoría de juegos algorítmica y economía computacional** | — | 37 |
 | 52 | Juegos estratégicos | — | 6 |
 | 52 | Equilibrios | — | 6 |
