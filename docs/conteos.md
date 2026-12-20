@@ -318,35 +318,35 @@
 | 59 | Procesos de negocio | — | 30 |
 | 59 | Comercio electrónico | — | 196 |
 | 59 | Gestión del conocimiento | — | 26 |
-| Grupo | **Interacción, gráficos y medios** | 205 | 279 |
-| 31 | **Interacción humano-computador y visualización** | 95 | 95 |
-| 31 | Investigación de usuarios | 14 | 14 |
-| 31 | Interacción | 19 | 19 |
-| 31 | Diseño | 16 | 16 |
-| 31 | Accesibilidad | 13 | 13 |
-| 31 | Visualización | 19 | 19 |
-| 31 | Usabilidad | 13 | 13 |
-| 32 | **Gráficos, simulación y entornos interactivos** | 109 | 109 |
-| 32 | Imagen digital | 22 | 22 |
-| 32 | Geometría 3D | 18 | 18 |
-| 32 | Rasterización | 18 | 18 |
-| 32 | Iluminación | 18 | 18 |
-| 32 | Animación y juegos | 19 | 19 |
-| 32 | Realidad extendida | 13 | 13 |
-| 60 | **Multimedia, imagen y sonido por computador** | — | 37 |
-| 60 | Procesamiento de imagen | — | 6 |
-| 60 | Codificación de vídeo | — | 6 |
-| 60 | Contenedores multimedia | — | 6 |
-| 60 | Distribución de medios | — | 6 |
-| 60 | Síntesis de sonido | — | 6 |
-| 60 | Música computacional | — | 6 |
-| 61 | **Computación colaborativa, social y ubicua** | — | 37 |
-| 61 | Trabajo cooperativo | — | 6 |
-| 61 | Edición simultánea | — | 6 |
-| 61 | Plataformas sociales | — | 6 |
-| 61 | Computación ubicua | — | 6 |
-| 61 | Informática vestible | — | 6 |
-| 61 | Contexto computacional | — | 6 |
+| Grupo | **Interacción, gráficos y medios** | 205 | 2010 |
+| 31 | **Interacción humano-computador y visualización** | 95 | 550 |
+| 31 | Investigación de usuarios | 14 | 31 |
+| 31 | Interacción | 19 | 36 |
+| 31 | Diseño | 16 | 31 |
+| 31 | Accesibilidad | 13 | 282 |
+| 31 | Visualización | 19 | 140 |
+| 31 | Usabilidad | 13 | 29 |
+| 32 | **Gráficos, simulación y entornos interactivos** | 109 | 583 |
+| 32 | Imagen digital | 22 | 134 |
+| 32 | Geometría 3D | 18 | 34 |
+| 32 | Rasterización | 18 | 123 |
+| 32 | Iluminación | 18 | 37 |
+| 32 | Animación y juegos | 19 | 154 |
+| 32 | Realidad extendida | 13 | 100 |
+| 60 | **Multimedia, imagen y sonido por computador** | — | 557 |
+| 60 | Procesamiento de imagen | — | 141 |
+| 60 | Codificación de vídeo | — | 49 |
+| 60 | Contenedores multimedia | — | 65 |
+| 60 | Distribución de medios | — | 27 |
+| 60 | Síntesis de sonido | — | 246 |
+| 60 | Música computacional | — | 28 |
+| 61 | **Computación colaborativa, social y ubicua** | — | 319 |
+| 61 | Trabajo cooperativo | — | 112 |
+| 61 | Edición simultánea | — | 51 |
+| 61 | Plataformas sociales | — | 28 |
+| 61 | Computación ubicua | — | 34 |
+| 61 | Informática vestible | — | 67 |
+| 61 | Contexto computacional | — | 26 |
 | Grupo | **Inteligencia artificial y aprendizaje** | 1118 | 1155 |
 | 33 | **Inteligencia artificial y razonamiento** | 121 | 121 |
 | 33 | Agentes | 17 | 17 |

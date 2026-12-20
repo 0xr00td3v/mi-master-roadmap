@@ -3,115 +3,589 @@ area: 32
 base: 06, 10
 nota: Para simulación física, añade 16.
 prueba: Renderiza una escena 3D con cámara móvil. Compara calidad y coste al variar resolución, iluminación y muestreo.
-materiales: 150, 151, 152, 153
+materiales: 150, 151, 152, 153, 436, 437, 423, 442
 ---
 # Gráficos, simulación y entornos interactivos | Computer graphics, simulation and interactive environments
 
 - Imagen digital | Digital image
-  - 1 · Píxel y color | Pixel and color
-  - 2 · Espacios de color | Color spaces
-  - 3 · Interpolación y texturas | Interpolation and textures
-  - 4 · HDR y gestión de color | HDR and color management
-  - 5 · Medir error perceptual | Perceptual error
-  - Píxel | Pixel
-  - Espacio de color | Color space
-    - sRGB | SRGB
-    - CIELAB | CIELAB color space
-    - HSV | HSL and HSV
-  - Compresión de imágenes | Image compression
-  - Imagen rasterizada | Raster graphics
-  - Gráficos vectoriales | Vector graphics
-  - Modelo de color RGB | RGB color model
-  - Corrección gamma | Gamma correction
-  - Canal alfa | Alpha compositing
-  - Mapeo de texturas | Texture mapping
-  - Mipmap
-  - Filtrado bilineal | Bilinear interpolation
-  - Imagen de alto rango dinámico | High-dynamic-range imaging
-  - Mapeo de tonos | Tone mapping
+  - 1 · Píxel y color | Pixel and color {pixel-y-color}
+    - Resolución espacial | Spatial resolution
+    - Canal alfa | Alpha compositing
+    - Profundidad de color | Color depth
+    - Mapa de bits | Bitmap
+    - SVG 2 | SVG 2
+      - a … feColorMatrix | a … feColorMatrix
+        - a | a {a-a32}
+        - animate | animate
+        - animateMotion | animateMotion
+        - animateTransform | animateTransform
+        - circle | circle
+        - clipPath | clipPath
+        - defs | defs
+        - desc | desc
+        - ellipse | ellipse
+        - feBlend | feBlend
+        - feColorMatrix | feColorMatrix
+      - feComponentTransfer … feFuncG | feComponentTransfer … feFuncG
+        - feComponentTransfer | feComponentTransfer
+        - feComposite | feComposite
+        - feConvolveMatrix | feConvolveMatrix
+        - feDiffuseLighting | feDiffuseLighting
+        - feDisplacementMap | feDisplacementMap
+        - feDistantLight | feDistantLight
+        - feDropShadow | feDropShadow
+        - feFlood | feFlood
+        - feFuncA | feFuncA
+        - feFuncB | feFuncB
+        - feFuncG | feFuncG
+      - feFuncR … feTile | feFuncR … feTile
+        - feFuncR | feFuncR
+        - feGaussianBlur | feGaussianBlur
+        - feImage | feImage
+        - feMerge | feMerge
+        - feMergeNode | feMergeNode
+        - feMorphology | feMorphology
+        - feOffset | feOffset
+        - fePointLight | fePointLight
+        - feSpecularLighting | feSpecularLighting
+        - feSpotLight | feSpotLight
+        - feTile | feTile
+      - feTurbulence … mpath | feTurbulence … mpath
+        - feTurbulence | feTurbulence
+        - filter | filter
+        - foreignObject | foreignObject
+        - g | g
+        - image | image
+        - line | line {line-a32}
+        - linearGradient | linearGradient
+        - marker | marker
+        - mask | mask
+        - metadata | metadata
+        - mpath | mpath
+      - path … svg | path … svg
+        - path | path {path-a32}
+        - pattern | pattern
+        - polygon | polygon
+        - polyline | polyline
+        - radialGradient | radialGradient
+        - rect | rect
+        - script | script
+        - set | set {set-a32}
+        - stop | stop
+        - style | style
+        - svg | svg
+      - switch … view | switch … view
+        - switch | switch {switch-a32}
+        - symbol | symbol {symbol-a32}
+        - text | text {text-a32}
+        - textPath | textPath
+        - title | title
+        - tspan | tspan
+        - use | use
+        - view | view
+    - Píxel | Pixel
+    - Imagen rasterizada | Raster graphics
+  - 2 · Espacios de color | Color spaces {espacios-de-color}
+    - RGB | RGB
+    - HSL | HSL
+    - HSV | HSV {hsv-a32}
+    - CIELAB | CIELAB {cielab-a32}
+    - CIEXYZ | CIEXYZ
+    - OKLab | OKLab
+    - YCbCr | YCbCr
+    - Espacio de color | Color space
+      - sRGB | SRGB
+      - CIELAB | CIELAB color space
+      - HSV | HSL and HSV
+    - Modelo de color RGB | RGB color model
+  - 3 · Interpolación y texturas | Interpolation and textures {interpolacion-y-texturas}
+    - Filtrado bilineal | Bilinear interpolation
+    - Trilineal | Trilinear filtering
+    - Mipmap | Mipmap
+    - WebGPU · Texture | WebGPU · Texture
+      - GPUAddressMode … GPUStorageTextureAccess | GPUAddressMode … GPUStorageTextureAccess
+        - GPUAddressMode | GPUAddressMode
+        - GPUErrorFilter | GPUErrorFilter
+        - GPUExternalTextureBindingLayout | GPUExternalTextureBindingLayout
+        - GPUExternalTextureDescriptor | GPUExternalTextureDescriptor
+        - GPUFilterMode | GPUFilterMode
+        - GPUMipmapFilterMode | GPUMipmapFilterMode
+        - GPUSamplerBindingLayout | GPUSamplerBindingLayout
+        - GPUSamplerBindingType | GPUSamplerBindingType
+        - GPUSamplerDescriptor | GPUSamplerDescriptor
+        - GPUStorageTextureAccess | GPUStorageTextureAccess
+      - GPUStorageTextureBindingLayout … GPUTextureViewDimension | GPUStorageTextureBindingLayout … GPUTextureViewDimension
+        - GPUStorageTextureBindingLayout | GPUStorageTextureBindingLayout
+        - GPUTextureAspect | GPUTextureAspect
+        - GPUTextureBindingLayout | GPUTextureBindingLayout
+        - GPUTextureDimension | GPUTextureDimension
+        - GPUTextureFormat | GPUTextureFormat
+        - GPUTextureSampleType | GPUTextureSampleType
+        - GPUTextureUsage | GPUTextureUsage
+        - GPUTextureUsageFlags | GPUTextureUsageFlags
+        - GPUTextureViewDescriptor | GPUTextureViewDescriptor
+        - GPUTextureViewDimension | GPUTextureViewDimension
+    - Compresión de imágenes | Image compression
+    - Gráficos vectoriales | Vector graphics
+    - Mapeo de texturas | Texture mapping
+    - Imagen de alto rango dinámico | High-dynamic-range imaging
+  - 4 · HDR y gestión de color | HDR and color management {hdr-y-gestion-de-color}
+    - HDR10 | HDR10
+    - HLG | HLG
+    - PQ | PQ
+    - ACES | ACES
+    - ICC | ICC
+    - Corrección gamma | Gamma correction
+  - 5 · Medir error perceptual | Perceptual error {medir-error-perceptual}
+    - Delta E 76 | Delta E 76
+    - CIEDE2000 | CIEDE2000
+    - Error de cuantización | Quantization error
+    - Mapeo de tonos | Tone mapping
 - Geometría 3D | 3D geometry
-  - 1 · Puntos y mallas | Points and meshes
-  - 2 · Transformaciones homogéneas | Homogeneous transformations
-  - 3 · Cámara y perspectiva | Camera and perspective
-  - 4 · Cuaterniones y curvas | Quaternions and curves
-  - 5 · Estudiar estabilidad de rotaciones | Rotation stability
-  - Transformaciones geométricas | Transformation matrix
-  - Proyección en perspectiva | 3D projection
-  - Malla poligonal | Polygon mesh
-  - Coordenadas homogéneas | Homogeneous coordinates
-  - Matriz modelo-vista-proyección | 3D projection
-  - Frustum de visión | Viewing frustum
-  - Curva de Bézier | Bézier curve
-  - B-spline
-  - NURBS | Non-uniform rational B-spline
-  - Superficie de subdivisión | Subdivision surface
-  - Estructura de aceleración | Bounding volume hierarchy
-  - Octree
+  - 1 · Puntos y mallas | Points and meshes {puntos-y-mallas}
+    - Vértice 3D | 3D vertex
+    - Normal de superficie | Surface normal
+    - Malla triangular | Triangle mesh
+    - Half-edge | Half-edge
+    - Malla poligonal | Polygon mesh
+  - 2 · Transformaciones homogéneas | Homogeneous transformations {transformaciones-homogeneas}
+    - Traslación 3D | 3D translation
+    - Rotación 3D | 3D rotation
+    - Escala no uniforme | Nonuniform scaling
+    - Coordenada homogénea | Homogeneous coordinate
+    - Transformaciones geométricas | Transformation matrix
+    - Coordenadas homogéneas | Homogeneous coordinates
+    - Matriz modelo-vista-proyección | 3D projection
+  - 3 · Cámara y perspectiva | Camera and perspective {camara-y-perspectiva}
+    - Frustum | Frustum
+    - Proyección ortográfica | Orthographic projection
+    - Proyección perspectiva | Perspective projection
+    - Plano de recorte | Clipping plane
+    - Proyección en perspectiva | 3D projection
+    - Frustum de visión | Viewing frustum
+  - 4 · Cuaterniones y curvas | Quaternions and curves {cuaterniones-y-curvas}
+    - SLERP | SLERP
+    - Curva de Bézier | Bézier curve
+    - B-spline | B-spline
+    - NURBS | Non-uniform rational B-spline
+    - Superficie de subdivisión | Subdivision surface
+    - Octree | Octree
+  - 5 · Estudiar estabilidad de rotaciones | Rotation stability {estudiar-estabilidad-de-rotaciones}
+    - Bloqueo de cardán | Gimbal lock {bloqueo-de-cardan-a32}
+    - Deriva de cuaternión | Quaternion drift
+    - Reortonormalización | Reorthonormalization
+    - Estructura de aceleración | Bounding volume hierarchy
 - Rasterización | Rasterization
-  - 1 · Triángulos | Triangles
-  - 2 · Búfer de profundidad | Depth buffer
-  - 3 · Sombreadores | Shaders
-  - 4 · Antialiasing temporal | Temporal antialiasing
-  - 5 · Comparar artefactos de movimiento | Motion artifacts
-  - Pipeline gráfico | Graphics pipeline
-  - OpenGL
-  - Vulkan
-  - Canal de gráficos | Graphics pipeline
-  - Z-buffer | Z-buffering
-  - Recorte | Clipping (computer graphics)
-  - Sombreador de vértices | Vertex shader
-  - Sombreador de fragmentos | Fragment shader
-  - Sombreador de cómputo | Compute kernel
-  - WebGPU
-  - Antialiasing | Spatial anti-aliasing
-  - Renderizado diferido | Deferred shading
+  - 1 · Triángulos | Triangles {triangulos}
+    - Coordenadas baricéntricas | Barycentric coordinates
+    - Descarte de caras | Back-face culling
+    - Regla superior izquierda | Top-left rule
+    - WebGPU · Render | WebGPU · Render
+      - GPUBlendComponent … GPUDepthBias | GPUBlendComponent … GPUDepthBias
+        - GPUBlendComponent | GPUBlendComponent
+        - GPUBlendFactor | GPUBlendFactor
+        - GPUBlendOperation | GPUBlendOperation
+        - GPUBlendState | GPUBlendState
+        - GPUColor | GPUColor
+        - GPUColorDict | GPUColorDict
+        - GPUColorTargetState | GPUColorTargetState
+        - GPUColorWrite | GPUColorWrite
+        - GPUColorWriteFlags | GPUColorWriteFlags
+        - GPUCompareFunction | GPUCompareFunction
+        - GPUCullMode | GPUCullMode
+        - GPUDepthBias | GPUDepthBias
+      - GPUDepthStencilState … GPURenderPassColorAttachment | GPUDepthStencilState … GPURenderPassColorAttachment
+        - GPUDepthStencilState | GPUDepthStencilState
+        - GPUFragmentState | GPUFragmentState
+        - GPUFrontFace | GPUFrontFace
+        - GPUIndex32 | GPUIndex32
+        - GPUIndexFormat | GPUIndexFormat
+        - GPUMultisampleState | GPUMultisampleState
+        - GPUPrimitiveState | GPUPrimitiveState
+        - GPUPrimitiveTopology | GPUPrimitiveTopology
+        - GPURenderBundleDescriptor | GPURenderBundleDescriptor
+        - GPURenderBundleEncoder | GPURenderBundleEncoder
+        - GPURenderBundleEncoderDescriptor | GPURenderBundleEncoderDescriptor
+        - GPURenderPassColorAttachment | GPURenderPassColorAttachment
+      - GPURenderPassDepthStencilAttachment … GPUVertexStepMode | GPURenderPassDepthStencilAttachment … GPUVertexStepMode
+        - GPURenderPassDepthStencilAttachment | GPURenderPassDepthStencilAttachment
+        - GPURenderPassDescriptor | GPURenderPassDescriptor
+        - GPURenderPassLayout | GPURenderPassLayout
+        - GPURenderPassTimestampWrites | GPURenderPassTimestampWrites
+        - GPUStencilFaceState | GPUStencilFaceState
+        - GPUStencilOperation | GPUStencilOperation
+        - GPUStencilValue | GPUStencilValue
+        - GPUVertexAttribute | GPUVertexAttribute
+        - GPUVertexFormat | GPUVertexFormat
+        - GPUVertexState | GPUVertexState
+        - GPUVertexStepMode | GPUVertexStepMode
+    - OpenGL | OpenGL
+    - Vulkan | Vulkan
+  - 2 · Búfer de profundidad | Depth buffer {bufer-de-profundidad}
+    - Z-fighting | Z-fighting
+    - Early Z | Early Z
+    - Reversed Z | Reversed Z
+    - Stencil buffer | Stencil buffer
+    - Pipeline gráfico | Graphics pipeline
+    - Canal de gráficos | Graphics pipeline
+    - Z-buffer | Z-buffering
+    - Recorte | Clipping (computer graphics)
+  - 3 · Sombreadores | Shaders {sombreadores}
+    - WGSL | WGSL
+    - GLSL | GLSL
+    - HLSL | HLSL
+    - SPIR-V | SPIR-V
+    - WebGPU · Shader | WebGPU · Shader
+      - GPUBindGroupDescriptor … GPUBufferMapState | GPUBindGroupDescriptor … GPUBufferMapState
+        - GPUBindGroupDescriptor | GPUBindGroupDescriptor
+        - GPUBindGroupEntry | GPUBindGroupEntry
+        - GPUBindGroupLayoutDescriptor | GPUBindGroupLayoutDescriptor
+        - GPUBindGroupLayoutEntry | GPUBindGroupLayoutEntry
+        - GPUBindingCommandsMixin | GPUBindingCommandsMixin
+        - GPUBindingResource | GPUBindingResource
+        - GPUBufferBinding | GPUBufferBinding
+        - GPUBufferBindingLayout | GPUBufferBindingLayout
+        - GPUBufferBindingType | GPUBufferBindingType
+        - GPUBufferDynamicOffset | GPUBufferDynamicOffset
+        - GPUBufferMapState | GPUBufferMapState
+      - GPUBufferUsage … GPUPipelineConstantValue | GPUBufferUsage … GPUPipelineConstantValue
+        - GPUBufferUsage | GPUBufferUsage
+        - GPUBufferUsageFlags | GPUBufferUsageFlags
+        - GPUCommandBufferDescriptor | GPUCommandBufferDescriptor
+        - GPUCompilationInfo | GPUCompilationInfo
+        - GPUCompilationMessage | GPUCompilationMessage
+        - GPUCompilationMessageType | GPUCompilationMessageType
+        - GPUComputePassDescriptor | GPUComputePassDescriptor
+        - GPUComputePassTimestampWrites | GPUComputePassTimestampWrites
+        - GPUComputePipelineDescriptor | GPUComputePipelineDescriptor
+        - GPUPipelineBase | GPUPipelineBase
+        - GPUPipelineConstantValue | GPUPipelineConstantValue
+      - GPUPipelineDescriptorBase … GPUVertexBufferLayout | GPUPipelineDescriptorBase … GPUVertexBufferLayout
+        - GPUPipelineDescriptorBase | GPUPipelineDescriptorBase
+        - GPUPipelineError | GPUPipelineError
+        - GPUPipelineErrorInit | GPUPipelineErrorInit
+        - GPUPipelineErrorReason | GPUPipelineErrorReason
+        - GPUPipelineLayoutDescriptor | GPUPipelineLayoutDescriptor
+        - GPURenderPipelineDescriptor | GPURenderPipelineDescriptor
+        - GPUShaderModuleCompilationHint | GPUShaderModuleCompilationHint
+        - GPUShaderModuleDescriptor | GPUShaderModuleDescriptor
+        - GPUShaderStage | GPUShaderStage
+        - GPUShaderStageFlags | GPUShaderStageFlags
+        - GPUVertexBufferLayout | GPUVertexBufferLayout
+    - Sombreador de vértices | Vertex shader
+    - Sombreador de fragmentos | Fragment shader
+    - Renderizado diferido | Deferred shading
+  - 4 · Antialiasing temporal | Temporal antialiasing {antialiasing-temporal}
+    - TAA | TAA
+    - FXAA | FXAA
+    - MSAA | MSAA
+    - SMAA | SMAA
+    - Jitter de cámara | Camera jitter
+    - Antialiasing | Spatial anti-aliasing
+  - 5 · Comparar artefactos de movimiento | Motion artifacts {comparar-artefactos-de-movimiento}
+    - Ghosting | Ghosting
+    - Parpadeo temporal | Temporal flicker
+    - Vectores de movimiento | Motion vectors
+    - WebGPU · Queue | WebGPU · Queue
+      - GPUCanvasConfiguration | GPUCanvasConfiguration
+      - GPUCanvasContext | GPUCanvasContext
+      - GPUCommandEncoderDescriptor | GPUCommandEncoderDescriptor
+      - GPUDebugCommandsMixin | GPUDebugCommandsMixin
+      - GPUDeviceLostInfo | GPUDeviceLostInfo
+      - GPUDeviceLostReason | GPUDeviceLostReason
+      - GPUQuerySetDescriptor | GPUQuerySetDescriptor
+      - GPUQueryType | GPUQueryType
+      - GPURequestAdapterOptions | GPURequestAdapterOptions
+    - Sombreador de cómputo | Compute kernel
+    - WebGPU | WebGPU
 - Iluminación | Lighting and rendering
-  - 1 · Luz y sombra | Light and shadow
-  - 2 · Reflexión y materiales | Reflection and materials
-  - 3 · Trazado de rayos | Ray tracing
-  - 4 · Transporte de luz y caminos | Light transport and path tracing
-  - 5 · Medir ruido por muestra | Noise per sample
-  - Sombreado | Shading
-  - Modelo de reflexión de Phong | Phong reflection model
-  - Modelo de Blinn-Phong | Blinn–Phong reflection model
-  - Sombreado de Gouraud | Gouraud shading
-  - BRDF | Bidirectional reflectance distribution function
-  - Renderizado basado en física | Physically based rendering
-  - Mapeo de sombras | Shadow mapping
-  - Oclusión ambiental | Ambient occlusion
-  - Ecuación de renderizado | Rendering equation
-  - Trazado de caminos | Path tracing
-  - Iluminación global | Global illumination
-  - Eliminación de ruido en renderizado | Denoising in rendering
+  - 1 · Luz y sombra | Light and shadow {luz-y-sombra}
+    - Luz puntual | Point light
+    - Luz direccional | Directional light
+    - Mapa de sombras | Shadow map
+    - Sombras en cascada | Cascaded shadow maps
+    - Sombreado | Shading
+    - Sombreado de Gouraud | Gouraud shading
+    - Mapeo de sombras | Shadow mapping
+  - 2 · Reflexión y materiales | Reflection and materials {reflexion-y-materiales}
+    - BRDF | Bidirectional reflectance distribution function
+    - BSDF | BSDF
+    - Lambert | Lambert
+    - Blinn-Phong | Blinn-Phong
+    - Cook-Torrance | Cook-Torrance
+    - GGX | GGX
+    - Modelo de reflexión de Phong | Phong reflection model
+    - Modelo de Blinn-Phong | Blinn–Phong reflection model
+  - 3 · Trazado de rayos | Ray tracing {trazado-de-rayos}
+    - Rayo primario | Primary ray
+    - Intersección rayo-triángulo | Ray–triangle intersection
+    - BVH | BVH
+    - K-d tree | K-d tree
+    - Renderizado basado en física | Physically based rendering
+    - Oclusión ambiental | Ambient occlusion
+  - 4 · Transporte de luz y caminos | Light transport and path tracing {transporte-de-luz-y-caminos}
+    - Ecuación de renderizado | Rendering equation
+    - Path tracing | Path tracing
+    - Bidirectional path tracing | Bidirectional path tracing
+    - Photon mapping | Photon mapping
+    - Trazado de caminos | Path tracing
+    - Iluminación global | Global illumination
+  - 5 · Medir ruido por muestra | Noise per sample {medir-ruido-por-muestra}
+    - Muestreo de importancia múltiple | Multiple importance sampling
+    - Ruleta rusa | Russian roulette
+    - Varianza de luminancia | Luminance variance
+    - Eliminación de ruido en renderizado | Denoising in rendering
 - Animación y juegos | Animation and games
-  - 1 · Bucle de actualización | Game loop
-  - 2 · Interpolación de poses | Pose interpolation
-  - 3 · Colisiones y cuerpos rígidos | Collisions and rigid bodies
-  - 4 · Animación esquelética y simulación | Skeletal animation and physics simulation
-  - 5 · Evaluar estabilidad del paso temporal | Time-step stability
-  - Animación por computador | Computer animation
-  - Fotogramas clave | Key frame
-  - Interpolación esférica | Slerp
-  - Animación esquelética | Skeletal animation
-  - Detección de colisiones | Collision detection
-  - Dinámica de cuerpos rígidos | Rigid body dynamics
-  - Integración de Verlet | Verlet integration
-  - Sistema de partículas | Particle system
-  - Simulación de fluidos | Fluid simulation
-  - Motor de videojuegos | Game engine
-    - Godot | Godot (game engine)
-  - Entidad-componente-sistema | Entity component system
-  - Bucle de juego de paso fijo | Game programming
+  - 1 · Bucle de actualización | Game loop {bucle-de-actualizacion}
+    - Paso fijo | Fixed time step {paso-fijo-a32}
+    - Delta de tiempo | Delta time
+    - Game loop | Game loop
+    - ECS | ECS
+    - D3 · force | D3 · force
+      - D3 · d3.forceSimulation … D3 · simulation.find | D3 · d3.forceSimulation … D3 · simulation.find
+        - D3 · d3.forceSimulation | D3 · d3.forceSimulation
+        - D3 · simulation.restart | D3 · simulation.restart
+        - D3 · simulation.stop | D3 · simulation.stop
+        - D3 · simulation.tick | D3 · simulation.tick
+        - D3 · simulation.nodes | D3 · simulation.nodes
+        - D3 · simulation.alpha | D3 · simulation.alpha
+        - D3 · simulation.alphaMin | D3 · simulation.alphaMin
+        - D3 · simulation.alphaDecay | D3 · simulation.alphaDecay
+        - D3 · simulation.alphaTarget | D3 · simulation.alphaTarget
+        - D3 · simulation.velocityDecay | D3 · simulation.velocityDecay
+        - D3 · simulation.force | D3 · simulation.force
+        - D3 · simulation.find | D3 · simulation.find
+      - D3 · simulation.randomSource … D3 · collide.iterations | D3 · simulation.randomSource … D3 · collide.iterations
+        - D3 · simulation.randomSource | D3 · simulation.randomSource
+        - D3 · simulation.on | D3 · simulation.on
+        - D3 · force | D3 · force {d3-force-a32}
+        - D3 · force.initialize | D3 · force.initialize
+        - D3 · d3.forceCenter | D3 · d3.forceCenter
+        - D3 · center.x | D3 · center.x
+        - D3 · center.y | D3 · center.y
+        - D3 · center.strength | D3 · center.strength
+        - D3 · d3.forceCollide | D3 · d3.forceCollide
+        - D3 · collide.radius | D3 · collide.radius
+        - D3 · collide.strength | D3 · collide.strength
+        - D3 · collide.iterations | D3 · collide.iterations
+      - D3 · d3.forceLink … D3 · d3.forceX | D3 · d3.forceLink … D3 · d3.forceX
+        - D3 · d3.forceLink | D3 · d3.forceLink
+        - D3 · link.links | D3 · link.links
+        - D3 · link.id | D3 · link.id
+        - D3 · link.distance | D3 · link.distance
+        - D3 · link.strength | D3 · link.strength
+        - D3 · link.iterations | D3 · link.iterations
+        - D3 · d3.forceManyBody | D3 · d3.forceManyBody
+        - D3 · manyBody.strength | D3 · manyBody.strength
+        - D3 · manyBody.theta | D3 · manyBody.theta
+        - D3 · manyBody.distanceMin | D3 · manyBody.distanceMin
+        - D3 · manyBody.distanceMax | D3 · manyBody.distanceMax
+        - D3 · d3.forceX | D3 · d3.forceX
+      - D3 · x.strength … D3 · node.ancestors | D3 · x.strength … D3 · node.ancestors
+        - D3 · x.strength | D3 · x.strength
+        - D3 · x.x | D3 · x.x
+        - D3 · d3.forceY | D3 · d3.forceY
+        - D3 · y.strength | D3 · y.strength
+        - D3 · y.y | D3 · y.y
+        - D3 · d3.forceRadial | D3 · d3.forceRadial
+        - D3 · radial.strength | D3 · radial.strength
+        - D3 · radial.radius | D3 · radial.radius
+        - D3 · radial.x | D3 · radial.x
+        - D3 · radial.y | D3 · radial.y
+        - D3 · d3.hierarchy | D3 · d3.hierarchy
+        - D3 · node.ancestors | D3 · node.ancestors
+      - D3 · node.descendants … D3 · node.eachBefore | D3 · node.descendants … D3 · node.eachBefore
+        - D3 · node.descendants | D3 · node.descendants
+        - D3 · node.leaves | D3 · node.leaves
+        - D3 · node.find | D3 · node.find
+        - D3 · node.path | D3 · node.path
+        - D3 · node.links | D3 · node.links
+        - D3 · node.sum | D3 · node.sum
+        - D3 · node.count | D3 · node.count
+        - D3 · node.sort | D3 · node.sort
+        - D3 · node[Symbol.iterator] | D3 · node[Symbol.iterator]
+        - D3 · node.each | D3 · node.each
+        - D3 · node.eachAfter | D3 · node.eachAfter
+        - D3 · node.eachBefore | D3 · node.eachBefore
+      - D3 · node.copy … D3 · d3.tree | D3 · node.copy … D3 · d3.tree
+        - D3 · node.copy | D3 · node.copy
+        - D3 · d3.stratify | D3 · d3.stratify
+        - D3 · stratify | D3 · stratify
+        - D3 · stratify.id | D3 · stratify.id
+        - D3 · stratify.parentId | D3 · stratify.parentId
+        - D3 · stratify.path | D3 · stratify.path
+        - D3 · d3.cluster | D3 · d3.cluster
+        - D3 · cluster | D3 · cluster
+        - D3 · cluster.size | D3 · cluster.size
+        - D3 · cluster.nodeSize | D3 · cluster.nodeSize
+        - D3 · cluster.separation | D3 · cluster.separation
+        - D3 · d3.tree | D3 · d3.tree
+      - D3 · tree … D3 · treemap.paddingOuter | D3 · tree … D3 · treemap.paddingOuter
+        - D3 · tree | D3 · tree
+        - D3 · tree.size | D3 · tree.size
+        - D3 · tree.nodeSize | D3 · tree.nodeSize
+        - D3 · tree.separation | D3 · tree.separation
+        - D3 · d3.treemap | D3 · d3.treemap
+        - D3 · treemap | D3 · treemap
+        - D3 · treemap.tile | D3 · treemap.tile
+        - D3 · treemap.size | D3 · treemap.size
+        - D3 · treemap.round | D3 · treemap.round
+        - D3 · treemap.padding | D3 · treemap.padding
+        - D3 · treemap.paddingInner | D3 · treemap.paddingInner
+        - D3 · treemap.paddingOuter | D3 · treemap.paddingOuter
+      - D3 · treemap.paddingTop … D3 · d3.partition | D3 · treemap.paddingTop … D3 · d3.partition
+        - D3 · treemap.paddingTop | D3 · treemap.paddingTop
+        - D3 · treemap.paddingRight | D3 · treemap.paddingRight
+        - D3 · treemap.paddingBottom | D3 · treemap.paddingBottom
+        - D3 · treemap.paddingLeft | D3 · treemap.paddingLeft
+        - D3 · d3.treemapBinary | D3 · d3.treemapBinary
+        - D3 · d3.treemapDice | D3 · d3.treemapDice
+        - D3 · d3.treemapSlice | D3 · d3.treemapSlice
+        - D3 · d3.treemapSliceDice | D3 · d3.treemapSliceDice
+        - D3 · d3.treemapSquarify | D3 · d3.treemapSquarify
+        - D3 · d3.treemapResquarify | D3 · d3.treemapResquarify
+        - D3 · squarify.ratio | D3 · squarify.ratio
+        - D3 · d3.partition | D3 · d3.partition
+      - D3 · partition … D3 · d3.packEnclose | D3 · partition … D3 · d3.packEnclose
+        - D3 · partition | D3 · partition
+        - D3 · partition.size | D3 · partition.size
+        - D3 · partition.round | D3 · partition.round
+        - D3 · partition.padding | D3 · partition.padding
+        - D3 · d3.pack | D3 · d3.pack
+        - D3 · pack | D3 · pack
+        - D3 · pack.radius | D3 · pack.radius
+        - D3 · pack.size | D3 · pack.size
+        - D3 · pack.padding | D3 · pack.padding
+        - D3 · d3.packSiblings | D3 · d3.packSiblings
+        - D3 · d3.packEnclose | D3 · d3.packEnclose
+  - 2 · Interpolación de poses | Pose interpolation {interpolacion-de-poses}
+    - Fotograma clave | Key frame
+    - Interpolación cúbica | Cubic interpolation
+    - Mezcla de poses | Pose blending
+    - Fotogramas clave | Key frame
+    - Interpolación esférica | Slerp
+    - Integración de Verlet | Verlet integration
+  - 3 · Colisiones y cuerpos rígidos | Collisions and rigid bodies {colisiones-y-cuerpos-rigidos}
+    - Fase amplia | Broad phase
+    - Fase estrecha | Narrow phase
+    - GJK | GJK
+    - EPA | EPA
+    - SAT de colisiones | Separating axis theorem
+    - Detección de colisiones | Collision detection
+    - Dinámica de cuerpos rígidos | Rigid body dynamics
+    - Sistema de partículas | Particle system
+  - 4 · Animación esquelética y simulación | Skeletal animation and physics simulation {animacion-esqueletica-y-simulacion}
+    - Skinning | Skinning
+    - Esqueleto jerárquico | Hierarchical skeleton
+    - Cinemática inversa | Inverse kinematics {cinematica-inversa-a32}
+    - Animación por computador | Computer animation
+    - Animación esquelética | Skeletal animation
+    - Simulación de fluidos | Fluid simulation
+    - Motor de videojuegos | Game engine
+      - Godot | Godot (game engine)
+    - Bucle de juego de paso fijo | Game programming
+  - 5 · Evaluar estabilidad del paso temporal | Time-step stability {evaluar-estabilidad-del-paso-temporal}
+    - Euler semiimplícito | Semi-implicit Euler
+    - Restricciones de posición | Position-based dynamics
+    - Túnel de colisión | Collision tunneling
+    - Entidad-componente-sistema | Entity component system
 - Realidad extendida | Extended reality
-  - 1 · Estereoscopía | Stereoscopy
-  - 2 · Seguimiento de pose | Pose tracking
-  - 3 · Registro espacial | Spatial registration
-  - 4 · Renderizado foveado | Foveated rendering
-  - 5 · Estimar latencia de movimiento a fotón | Motion-to-photon latency
-  - Realidad virtual | Virtual reality
-  - Realidad aumentada | Augmented reality
-  - Visor de realidad virtual | Virtual reality headset
-  - Seguimiento de seis grados de libertad | Six degrees of freedom
-  - Renderizado estereoscópico | Stereoscopy
-  - Mareo por simulación | Virtual reality sickness
-  - OpenXR
+  - 1 · Estereoscopía | Stereoscopy {estereoscopia}
+    - Disparidad binocular | Binocular disparity
+    - Distancia interpupilar | Interpupillary distance
+    - Convergencia ocular | Vergence
+    - Renderizado estereoscópico | Stereoscopy
+  - 2 · Seguimiento de pose | Pose tracking {seguimiento-de-pose}
+    - 3DoF | 3DoF
+    - 6DoF | 6DoF
+    - Inside-out tracking | Inside-out tracking
+    - Web API · XR | Web API · XR
+      - WebGL2RenderingContext … WebGLSampler | WebGL2RenderingContext … WebGLSampler
+        - WebGL2RenderingContext | WebGL2RenderingContext
+        - WebGLActiveInfo | WebGLActiveInfo
+        - WebGLBuffer | WebGLBuffer
+        - WebGLContextEvent | WebGLContextEvent
+        - WebGLFramebuffer | WebGLFramebuffer
+        - WebGLObject | WebGLObject
+        - WebGLProgram | WebGLProgram
+        - WebGLQuery | WebGLQuery
+        - WebGLRenderbuffer | WebGLRenderbuffer
+        - WebGLRenderingContext | WebGLRenderingContext
+        - WebGLSampler | WebGLSampler
+      - WebGLShader … XRCompositionLayer | WebGLShader … XRCompositionLayer
+        - WebGLShader | WebGLShader
+        - WebGLShaderPrecisionFormat | WebGLShaderPrecisionFormat
+        - WebGLSync | WebGLSync
+        - WebGLTexture | WebGLTexture
+        - WebGLTransformFeedback | WebGLTransformFeedback
+        - WebGLUniformLocation | WebGLUniformLocation
+        - WebGLVertexArrayObject | WebGLVertexArrayObject
+        - XRAnchor | XRAnchor
+        - XRAnchorSet | XRAnchorSet
+        - XRBoundedReferenceSpace | XRBoundedReferenceSpace
+        - XRCompositionLayer | XRCompositionLayer
+      - XRCPUDepthInformation … XRInputSourceArray | XRCPUDepthInformation … XRInputSourceArray
+        - XRCPUDepthInformation | XRCPUDepthInformation
+        - XRCubeLayer | XRCubeLayer
+        - XRCylinderLayer | XRCylinderLayer
+        - XRDepthInformation | XRDepthInformation
+        - XREquirectLayer | XREquirectLayer
+        - XRFrame | XRFrame
+        - XRHand | XRHand
+        - XRHitTestResult | XRHitTestResult
+        - XRHitTestSource | XRHitTestSource
+        - XRInputSource | XRInputSource
+        - XRInputSourceArray | XRInputSourceArray
+      - XRInputSourceEvent … XRProjectionLayer | XRInputSourceEvent … XRProjectionLayer
+        - XRInputSourceEvent | XRInputSourceEvent
+        - XRInputSourcesChangeEvent | XRInputSourcesChangeEvent
+        - XRJointPose | XRJointPose
+        - XRJointSpace | XRJointSpace
+        - XRLayer | XRLayer
+        - XRLayerEvent | XRLayerEvent
+        - XRLightEstimate | XRLightEstimate
+        - XRLightProbe | XRLightProbe
+        - XRMediaBinding | XRMediaBinding
+        - XRPose | XRPose
+        - XRProjectionLayer | XRProjectionLayer
+      - XRQuadLayer … XRSystem | XRQuadLayer … XRSystem
+        - XRQuadLayer | XRQuadLayer
+        - XRRay | XRRay
+        - XRReferenceSpace | XRReferenceSpace
+        - XRReferenceSpaceEvent | XRReferenceSpaceEvent
+        - XRRenderState | XRRenderState
+        - XRRigidTransform | XRRigidTransform
+        - XRSession | XRSession
+        - XRSessionEvent | XRSessionEvent
+        - XRSpace | XRSpace
+        - XRSubImage | XRSubImage
+        - XRSystem | XRSystem
+      - XRTransientInputHitTestResult … XRWebGLSubImage | XRTransientInputHitTestResult … XRWebGLSubImage
+        - XRTransientInputHitTestResult | XRTransientInputHitTestResult
+        - XRTransientInputHitTestSource | XRTransientInputHitTestSource
+        - XRView | XRView
+        - XRViewerPose | XRViewerPose
+        - XRViewport | XRViewport
+        - XRVisibilityMaskChangeEvent | XRVisibilityMaskChangeEvent
+        - XRWebGLBinding | XRWebGLBinding
+        - XRWebGLDepthInformation | XRWebGLDepthInformation
+        - XRWebGLLayer | XRWebGLLayer
+        - XRWebGLSubImage | XRWebGLSubImage
+    - Realidad virtual | Virtual reality
+    - Realidad aumentada | Augmented reality
+    - Visor de realidad virtual | Virtual reality headset
+  - 3 · Registro espacial | Spatial registration {registro-espacial}
+    - Ancla espacial | Spatial anchor
+    - Reconstrucción de escena | Scene reconstruction
+    - Oclusión espacial | Spatial occlusion
+    - Seguimiento de seis grados de libertad | Six degrees of freedom
+  - 4 · Renderizado foveado | Foveated rendering {renderizado-foveado}
+    - Seguimiento ocular | Eye tracking {seguimiento-ocular-a32}
+    - Sombreado de tasa variable | Variable rate shading
+    - Región foveal | Foveal region
+    - Mareo por simulación | Virtual reality sickness
+    - OpenXR | OpenXR
+  - 5 · Estimar latencia de movimiento a fotón | Motion-to-photon latency {estimar-latencia-de-movimiento-a-foton}
+    - Reproyección asíncrona | Asynchronous reprojection
+    - Predicción de pose | Pose prediction
+    - Tiempo de barrido | Scanout time

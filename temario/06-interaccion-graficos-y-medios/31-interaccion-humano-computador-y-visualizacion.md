@@ -2,101 +2,556 @@
 area: 31
 base: 10
 prueba: Diseña dos vistas de Syswatch y mide cuánto tarda una persona en identificar el recurso saturado. Comprueba teclado, contraste y lectura sin color.
-materiales: 149, 147, 148, 120
+materiales: 149, 147, 148, 120, 270, 435, 442
 ---
 # Interacción humano-computador y visualización | Human-computer interaction and visualization
 
 - Investigación de usuarios | User research
-  - 1 · Tareas y contexto | Tasks and context
-  - 2 · Entrevistas y observación | Interviews and observation
-  - 3 · Muestreo cualitativo | Qualitative sampling
-  - 4 · Estudios longitudinales | Longitudinal studies
-  - 5 · Contrastar intención y comportamiento | Intention versus behavior
-  - Diseño centrado en el usuario | User-centered design
-  - Entrevista contextual | Contextual inquiry
-  - Persona | Persona (user experience)
-  - Mapa del recorrido del usuario | Customer journey map
-  - Análisis de tareas | Task analysis
-  - Estudio de diario | Diary study
-  - Etnografía digital | Digital ethnography
-  - Teoría fundamentada | Grounded theory
+  - 1 · Tareas y contexto | Tasks and context {tareas-y-contexto}
+    - Perfil de usuario | User profile
+    - Análisis de tarea | Task analysis
+    - Entrevista contextual | Contextual inquiry
+    - Escenario de uso | Usage scenario
+    - Diseño centrado en el usuario | User-centered design
+    - Análisis de tareas | Task analysis
+  - 2 · Entrevistas y observación | Interviews and observation {entrevistas-y-observacion}
+    - Entrevista semiestructurada | Semi-structured interview
+    - Etnografía | Ethnography
+    - Observación participante | Participant observation
+    - Diario de campo | Field notes
+  - 3 · Muestreo cualitativo | Qualitative sampling {muestreo-cualitativo}
+    - Muestreo intencional | Purposive sampling
+    - Muestreo teórico | Theoretical sampling
+    - Saturación temática | Thematic saturation
+    - Codificación abierta | Open coding
+    - Persona | Persona (user experience)
+    - Mapa del recorrido del usuario | Customer journey map
+  - 4 · Estudios longitudinales | Longitudinal studies {estudios-longitudinales}
+    - Estudio de diario | Diary study
+    - Muestreo de experiencia | Experience sampling
+    - Panel de usuarios | User panel
+    - Deserción longitudinal | Panel attrition
+    - Etnografía digital | Digital ethnography
+    - Teoría fundamentada | Grounded theory
+  - 5 · Contrastar intención y comportamiento | Intention versus behavior {contrastar-intencion-y-comportamiento}
+    - Brecha intención-conducta | Intention–behavior gap
+    - Triangulación de métodos | Method triangulation
+    - Sesgo de deseabilidad social | Social desirability bias
 - Interacción | Interaction
-  - 1 · Acciones y respuesta | Actions and feedback
-  - 2 · Modelos mentales | Mental models
-  - 3 · Carga cognitiva | Cognitive load
-  - 4 · Leyes de Fitts y Hick | Fitts law and Hick law
-  - 5 · Medir velocidad y errores | Speed and error measurement
-  - Usabilidad | Usability
-  - Accesibilidad | Computer accessibility
-  - Diseño centrado en el usuario | User-centered design
-  - Interacción persona-computadora | Human–computer interaction
-  - Golfos de ejecución y evaluación | Gulf of execution
-  - Affordance
-  - Ley de Fitts | Fitts's law
-  - Ley de Hick | Hick's law
-  - Modelo GOMS | GOMS
-  - Manipulación directa | Direct manipulation interface
-  - Interfaz de línea de comandos | Command-line interface
-  - Interfaz de voz | Voice user interface
-  - Pantalla táctil | Touchscreen
-- Diseño | Interaction design
-  - 1 · Bocetos | Sketching
-  - 2 · Prototipos navegables | Clickable prototypes
-  - 3 · Patrones de interacción | Interaction design patterns
-  - 4 · Sistemas de diseño | Design systems
-  - 5 · Comparar variantes de navegación | Navigation variant comparison
-  - Diseño de interacción | Interaction design
-  - Diseño de experiencia de usuario | User experience design
-  - Arquitectura de información | Information architecture
-  - Wireframe | Website wireframe
-  - Prototipado | Prototype
-  - Heurísticas de Nielsen | Heuristic evaluation
-  - Principios de Gestalt | Principles of grouping
-  - Sistema de diseño | Design system
-  - Diseño atómico | Atomic design
-  - Patrones oscuros | Dark pattern
-- Accesibilidad | Accessibility
-  - 1 · Contraste y foco | Contrast and focus
-  - 2 · Semántica y teclado | Semantics and keyboard navigation
-  - 3 · Lectores de pantalla | Screen readers
-  - 4 · Evaluación WCAG | WCAG evaluation
-  - 5 · Documentar barreras con usuarios | Documenting barriers with users
-  - Accesibilidad web | Web accessibility
-  - WCAG | Web Content Accessibility Guidelines
-  - WAI-ARIA
-  - Lector de pantalla | Screen reader
-  - Daltonismo | Color blindness
-  - Diseño universal | Universal design
-  - Tecnología de asistencia | Assistive technology
+  - 1 · Acciones y respuesta | Actions and feedback {acciones-y-respuesta}
+    - Significante | Signifier
+    - Posibilidad de acción | Affordance
+    - Retroalimentación háptica | Haptic feedback
+    - Usabilidad | Usability
+    - Interacción persona-computadora | Human–computer interaction
+    - Golfos de ejecución y evaluación | Gulf of execution
+  - 2 · Modelos mentales | Mental models {modelos-mentales}
+    - Correspondencia natural | Natural mapping
+    - Metáfora de interfaz | Interface metaphor
+    - Brecha de ejecución | Gulf of execution
+    - Brecha de evaluación | Gulf of evaluation
+    - Diseño centrado en el usuario | User-centered design {diseno-centrado-en-el-usuario-interaccion}
+    - Modelo GOMS | GOMS
+  - 3 · Carga cognitiva | Cognitive load {carga-cognitiva}
+    - Memoria de trabajo | Working memory {memoria-de-trabajo-a31}
+    - Carga intrínseca | Intrinsic load
+    - Carga extrínseca | Extraneous load
+    - Accesibilidad | Computer accessibility
+    - Affordance | Affordance
+    - Manipulación directa | Direct manipulation interface
+    - Interfaz de voz | Voice user interface
+  - 4 · Leyes de Fitts y Hick | Fitts law and Hick law {leyes-de-fitts-y-hick}
+    - Índice de dificultad | Index of difficulty
+    - Ancho efectivo | Effective target width
+    - Ley de conducción | Steering law
+    - Ley de Fitts | Fitts's law
+    - Ley de Hick | Hick's law
+  - 5 · Medir velocidad y errores | Speed and error measurement {medir-velocidad-y-errores}
+    - Modelo KLM | Keystroke-level model
+    - GOMS | GOMS
+    - Tiempo de reacción | Reaction time {tiempo-de-reaccion-a31}
+    - Compromiso velocidad-precisión | Speed–accuracy tradeoff
+    - Interfaz de línea de comandos | Command-line interface {interfaz-de-linea-de-comandos-interaccion}
+    - Pantalla táctil | Touchscreen
+- Diseño | Interaction design {diseno-interaccion-humano-computador-y-visualizacion}
+  - 1 · Bocetos | Sketching {bocetos}
+    - Boceto en papel | Paper prototype
+    - Storyboard | Storyboard
+    - Wireframe | Website wireframe
+    - Patrones oscuros | Dark pattern
+  - 2 · Prototipos navegables | Clickable prototypes {prototipos-navegables}
+    - Flujo de tareas | Task flow
+    - Asistente simulado | Wizard of Oz prototype
+    - Prototipo de alta fidelidad | High fidelity prototype
+    - Prototipado | Prototype
+  - 3 · Patrones de interacción | Interaction design patterns {patrones-de-interaccion}
+    - Revelado progresivo | Progressive disclosure
+    - Manipulación directa | Direct manipulation {manipulacion-directa-a31}
+    - Deshacer y rehacer | Undo and redo
+    - Diseño de interacción | Interaction design
+    - Diseño de experiencia de usuario | User experience design
+    - Heurísticas de Nielsen | Heuristic evaluation
+    - Principios de Gestalt | Principles of grouping
+  - 4 · Sistemas de diseño | Design systems {sistemas-de-diseno}
+    - Token de diseño | Design token
+    - Componente compuesto | Composite component
+    - Guía de estilo | Style guide
+    - Storybook | Storybook
+    - Arquitectura de información | Information architecture
+    - Sistema de diseño | Design system
+    - Diseño atómico | Atomic design
+  - 5 · Comparar variantes de navegación | Navigation variant comparison {comparar-variantes-de-navegacion}
+    - Clasificación de tarjetas | Card sorting
+    - Prueba de árbol | Tree testing
+    - Primer clic | First-click testing
+- Accesibilidad | Accessibility {accesibilidad-interaccion-humano-computador-y-visualizacion}
+  - 1 · Contraste y foco | Contrast and focus {contraste-y-foco}
+    - Contraste mínimo | Minimum contrast
+    - Orden de foco | Focus order
+    - Foco visible | Focus visible
+    - Ampliación de texto | Text resizing
+    - Daltonismo | Color blindness
+    - Diseño universal | Universal design
+  - 2 · Semántica y teclado | Semantics and keyboard navigation {semantica-y-teclado}
+    - Roles ARIA | ARIA roles
+      - role alert … role columnheader | role alert … role columnheader
+        - role alert | role alert
+        - role alertdialog | role alertdialog
+        - role application | role application
+        - role article | role article
+        - role banner | role banner
+        - role blockquote | role blockquote
+        - role button | role button
+        - role caption | role caption
+        - role cell | role cell
+        - role checkbox | role checkbox
+        - role code | role code
+        - role columnheader | role columnheader
+      - role combobox … role feed | role combobox … role feed
+        - role combobox | role combobox
+        - role command | role command
+        - role complementary | role complementary
+        - role composite | role composite
+        - role contentinfo | role contentinfo
+        - role definition | role definition
+        - role deletion | role deletion
+        - role dialog | role dialog
+        - role directory | role directory
+        - role document | role document
+        - role emphasis | role emphasis
+        - role feed | role feed
+      - role figure … role link | role figure … role link
+        - role figure | role figure
+        - role form | role form
+        - role generic | role generic
+        - role grid | role grid
+        - role gridcell | role gridcell
+        - role group | role group
+        - role heading | role heading
+        - role img | role img
+        - role input | role input
+        - role insertion | role insertion
+        - role landmark | role landmark
+        - role link | role link
+      - role list … role menuitemcheckbox | role list … role menuitemcheckbox
+        - role list | role list
+        - role listbox | role listbox
+        - role listitem | role listitem
+        - role log | role log
+        - role main | role main
+        - role marquee | role marquee
+        - role math | role math
+        - role meter | role meter
+        - role menu | role menu
+        - role menubar | role menubar
+        - role menuitem | role menuitem
+        - role menuitemcheckbox | role menuitemcheckbox
+      - role menuitemradio … role region | role menuitemradio … role region
+        - role menuitemradio | role menuitemradio
+        - role navigation | role navigation
+        - role none | role none
+        - role note | role note
+        - role option | role option
+        - role paragraph | role paragraph
+        - role presentation | role presentation
+        - role progressbar | role progressbar
+        - role radio | role radio
+        - role radiogroup | role radiogroup
+        - role range | role range
+        - role region | role region
+      - role roletype … role slider | role roletype … role slider
+        - role roletype | role roletype
+        - role row | role row
+        - role rowgroup | role rowgroup
+        - role rowheader | role rowheader
+        - role scrollbar | role scrollbar
+        - role search | role search
+        - role searchbox | role searchbox
+        - role section | role section
+        - role sectionhead | role sectionhead
+        - role select | role select
+        - role separator | role separator
+        - role slider | role slider
+      - role spinbutton … role term | role spinbutton … role term
+        - role spinbutton | role spinbutton
+        - role status | role status
+        - role strong | role strong
+        - role structure | role structure
+        - role subscript | role subscript
+        - role superscript | role superscript
+        - role switch | role switch
+        - role tab | role tab
+        - role table | role table
+        - role tablist | role tablist
+        - role tabpanel | role tabpanel
+        - role term | role term
+      - role textbox … role window | role textbox … role window
+        - role textbox | role textbox
+        - role time | role time
+        - role timer | role timer
+        - role toolbar | role toolbar
+        - role tooltip | role tooltip
+        - role tree | role tree
+        - role treegrid | role treegrid
+        - role treeitem | role treeitem
+        - role widget | role widget
+        - role window | role window
+    - Estados y propiedades ARIA | ARIA states and properties
+      - aria-activedescendant … aria-details | aria-activedescendant … aria-details
+        - aria-activedescendant | aria-activedescendant
+        - aria-atomic | aria-atomic
+        - aria-autocomplete | aria-autocomplete
+        - aria-busy | aria-busy
+        - aria-checked | aria-checked
+        - aria-colcount | aria-colcount
+        - aria-colindex | aria-colindex
+        - aria-colspan | aria-colspan
+        - aria-controls | aria-controls
+        - aria-current | aria-current
+        - aria-describedby | aria-describedby
+        - aria-details | aria-details
+      - aria-disabled … aria-labelledby | aria-disabled … aria-labelledby
+        - aria-disabled | aria-disabled
+        - aria-dropeffect | aria-dropeffect
+        - aria-errormessage | aria-errormessage
+        - aria-expanded | aria-expanded
+        - aria-flowto | aria-flowto
+        - aria-grabbed | aria-grabbed
+        - aria-haspopup | aria-haspopup
+        - aria-hidden | aria-hidden
+        - aria-invalid | aria-invalid
+        - aria-keyshortcuts | aria-keyshortcuts
+        - aria-label | aria-label
+        - aria-labelledby | aria-labelledby
+      - aria-level … aria-relevant | aria-level … aria-relevant
+        - aria-level | aria-level
+        - aria-live | aria-live
+        - aria-modal | aria-modal
+        - aria-multiline | aria-multiline
+        - aria-multiselectable | aria-multiselectable
+        - aria-orientation | aria-orientation
+        - aria-owns | aria-owns
+        - aria-placeholder | aria-placeholder
+        - aria-posinset | aria-posinset
+        - aria-pressed | aria-pressed
+        - aria-readonly | aria-readonly
+        - aria-relevant | aria-relevant
+      - aria-required … aria-valuetext | aria-required … aria-valuetext
+        - aria-required | aria-required
+        - aria-roledescription | aria-roledescription
+        - aria-rowcount | aria-rowcount
+        - aria-rowindex | aria-rowindex
+        - aria-rowspan | aria-rowspan
+        - aria-selected | aria-selected
+        - aria-setsize | aria-setsize
+        - aria-sort | aria-sort
+        - aria-valuemax | aria-valuemax
+        - aria-valuemin | aria-valuemin
+        - aria-valuenow | aria-valuenow
+        - aria-valuetext | aria-valuetext
+    - Trampa de teclado | Keyboard trap
+    - Índice de tabulación | Tab order
+  - 3 · Lectores de pantalla | Screen readers {lectores-de-pantalla}
+    - NVDA | NVDA
+    - VoiceOver | VoiceOver
+    - Orca | Orca
+    - TalkBack | TalkBack
+    - JAWS | JAWS
+    - Lector de pantalla | Screen reader
+  - 4 · Evaluación WCAG | WCAG evaluation {evaluacion-wcag}
+    - Perceptible | Perceivable
+      - WCAG 1.1.1 … WCAG 1.2.9 | WCAG 1.1.1 … WCAG 1.2.9
+        - WCAG 1.1.1 | WCAG 1.1.1
+        - WCAG 1.2.1 | WCAG 1.2.1
+        - WCAG 1.2.2 | WCAG 1.2.2
+        - WCAG 1.2.3 | WCAG 1.2.3
+        - WCAG 1.2.4 | WCAG 1.2.4
+        - WCAG 1.2.5 | WCAG 1.2.5
+        - WCAG 1.2.6 | WCAG 1.2.6
+        - WCAG 1.2.7 | WCAG 1.2.7
+        - WCAG 1.2.8 | WCAG 1.2.8
+        - WCAG 1.2.9 | WCAG 1.2.9
+      - WCAG 1.3.1 … WCAG 1.4.4 | WCAG 1.3.1 … WCAG 1.4.4
+        - WCAG 1.3.1 | WCAG 1.3.1
+        - WCAG 1.3.2 | WCAG 1.3.2
+        - WCAG 1.3.3 | WCAG 1.3.3
+        - WCAG 1.3.4 | WCAG 1.3.4
+        - WCAG 1.3.5 | WCAG 1.3.5
+        - WCAG 1.3.6 | WCAG 1.3.6
+        - WCAG 1.4.1 | WCAG 1.4.1
+        - WCAG 1.4.2 | WCAG 1.4.2
+        - WCAG 1.4.3 | WCAG 1.4.3
+        - WCAG 1.4.4 | WCAG 1.4.4
+      - WCAG 1.4.5 … WCAG 1.4.13 | WCAG 1.4.5 … WCAG 1.4.13
+        - WCAG 1.4.5 | WCAG 1.4.5
+        - WCAG 1.4.6 | WCAG 1.4.6
+        - WCAG 1.4.7 | WCAG 1.4.7
+        - WCAG 1.4.8 | WCAG 1.4.8
+        - WCAG 1.4.9 | WCAG 1.4.9
+        - WCAG 1.4.10 | WCAG 1.4.10
+        - WCAG 1.4.11 | WCAG 1.4.11
+        - WCAG 1.4.12 | WCAG 1.4.12
+        - WCAG 1.4.13 | WCAG 1.4.13
+    - Operable | Operable
+      - WCAG 2.1.1 … WCAG 2.3.2 | WCAG 2.1.1 … WCAG 2.3.2
+        - WCAG 2.1.1 | WCAG 2.1.1
+        - WCAG 2.1.2 | WCAG 2.1.2
+        - WCAG 2.1.3 | WCAG 2.1.3
+        - WCAG 2.1.4 | WCAG 2.1.4
+        - WCAG 2.2.1 | WCAG 2.2.1
+        - WCAG 2.2.2 | WCAG 2.2.2
+        - WCAG 2.2.3 | WCAG 2.2.3
+        - WCAG 2.2.4 | WCAG 2.2.4
+        - WCAG 2.2.5 | WCAG 2.2.5
+        - WCAG 2.2.6 | WCAG 2.2.6
+        - WCAG 2.3.1 | WCAG 2.3.1
+        - WCAG 2.3.2 | WCAG 2.3.2
+      - WCAG 2.3.3 … WCAG 2.4.11 | WCAG 2.3.3 … WCAG 2.4.11
+        - WCAG 2.3.3 | WCAG 2.3.3
+        - WCAG 2.4.1 | WCAG 2.4.1
+        - WCAG 2.4.2 | WCAG 2.4.2
+        - WCAG 2.4.3 | WCAG 2.4.3
+        - WCAG 2.4.4 | WCAG 2.4.4
+        - WCAG 2.4.5 | WCAG 2.4.5
+        - WCAG 2.4.6 | WCAG 2.4.6
+        - WCAG 2.4.7 | WCAG 2.4.7
+        - WCAG 2.4.8 | WCAG 2.4.8
+        - WCAG 2.4.9 | WCAG 2.4.9
+        - WCAG 2.4.10 | WCAG 2.4.10
+        - WCAG 2.4.11 | WCAG 2.4.11
+      - WCAG 2.4.12 … WCAG 2.5.8 | WCAG 2.4.12 … WCAG 2.5.8
+        - WCAG 2.4.12 | WCAG 2.4.12
+        - WCAG 2.4.13 | WCAG 2.4.13
+        - WCAG 2.5.1 | WCAG 2.5.1
+        - WCAG 2.5.2 | WCAG 2.5.2
+        - WCAG 2.5.3 | WCAG 2.5.3
+        - WCAG 2.5.4 | WCAG 2.5.4
+        - WCAG 2.5.5 | WCAG 2.5.5
+        - WCAG 2.5.6 | WCAG 2.5.6
+        - WCAG 2.5.7 | WCAG 2.5.7
+        - WCAG 2.5.8 | WCAG 2.5.8
+    - Comprensible | Understandable
+      - WCAG 3.1.1 … WCAG 3.2.5 | WCAG 3.1.1 … WCAG 3.2.5
+        - WCAG 3.1.1 | WCAG 3.1.1
+        - WCAG 3.1.2 | WCAG 3.1.2
+        - WCAG 3.1.3 | WCAG 3.1.3
+        - WCAG 3.1.4 | WCAG 3.1.4
+        - WCAG 3.1.5 | WCAG 3.1.5
+        - WCAG 3.1.6 | WCAG 3.1.6
+        - WCAG 3.2.1 | WCAG 3.2.1
+        - WCAG 3.2.2 | WCAG 3.2.2
+        - WCAG 3.2.3 | WCAG 3.2.3
+        - WCAG 3.2.4 | WCAG 3.2.4
+        - WCAG 3.2.5 | WCAG 3.2.5
+      - WCAG 3.2.6 … WCAG 3.3.9 | WCAG 3.2.6 … WCAG 3.3.9
+        - WCAG 3.2.6 | WCAG 3.2.6
+        - WCAG 3.3.1 | WCAG 3.3.1
+        - WCAG 3.3.2 | WCAG 3.3.2
+        - WCAG 3.3.3 | WCAG 3.3.3
+        - WCAG 3.3.4 | WCAG 3.3.4
+        - WCAG 3.3.5 | WCAG 3.3.5
+        - WCAG 3.3.6 | WCAG 3.3.6
+        - WCAG 3.3.7 | WCAG 3.3.7
+        - WCAG 3.3.8 | WCAG 3.3.8
+        - WCAG 3.3.9 | WCAG 3.3.9
+    - Robusto | Robust
+      - WCAG 4.1.2 | WCAG 4.1.2
+      - WCAG 4.1.3 | WCAG 4.1.3
+    - WCAG | Web Content Accessibility Guidelines
+    - WAI-ARIA | WAI-ARIA
+  - 5 · Documentar barreras con usuarios | Documenting barriers with users {documentar-barreras-con-usuarios}
+    - Barreras motoras | Motor barriers
+    - Barreras sensoriales | Sensory barriers
+    - Barreras cognitivas | Cognitive barriers
+    - Diseño participativo | Participatory design {diseno-participativo-a31}
+    - Accesibilidad web | Web accessibility
+    - Tecnología de asistencia | Assistive technology
 - Visualización | Data visualization
-  - 1 · Marcas y escalas | Marks and scales
-  - 2 · Distribuciones y tendencias | Distributions and trends
-  - 3 · Vistas coordinadas | Coordinated views
-  - 4 · Visualización multivariable e incertidumbre | Multivariate and uncertainty visualization
-  - 5 · Evaluar errores de interpretación | Misinterpretation of charts
-  - Visualización de datos | Data and information visualization
-  - Gramática de gráficos | Grammar of graphics
-  - Codificación visual | Visual variable
-  - Atención preatentiva | Pre-attentive processing
-  - Paleta de colores | Color scheme
-  - Gráfico de dispersión | Scatter plot
-  - Histograma | Histogram
-  - Mapa de calor | Heat map
-  - Coordenadas paralelas | Parallel coordinates
-  - Pequeños múltiplos | Small multiple
-  - Barras de error | Error bar
-  - D3.js
-  - Vega-Lite | Vega (visualization)
-- Usabilidad | Usability
-  - 1 · Recorrido de tareas | Cognitive walkthrough
-  - 2 · Prueba moderada | Moderated usability testing
-  - 3 · Métricas y cuestionarios | Usability metrics and questionnaires
-  - 4 · Experimentos controlados | Controlled experiments
-  - 5 · Contrastar aprendizaje y retención | Learnability and retention
-  - Prueba de usabilidad | Usability testing
-  - Pensar en voz alta | Think aloud protocol
-  - Recorrido cognitivo | Cognitive walkthrough
-  - Escala de usabilidad del sistema | System usability scale
-  - NASA-TLX
-  - Pruebas A/B | A/B testing
-  - Seguimiento ocular | Eye tracking
+  - 1 · Marcas y escalas | Marks and scales {marcas-y-escalas}
+    - Marca puntual | Point mark
+    - Canal visual | Visual channel
+    - D3 · scale | D3 · scale
+      - D3 · d3.scaleLinear … D3 · linear.nice | D3 · d3.scaleLinear … D3 · linear.nice
+        - D3 · d3.scaleLinear | D3 · d3.scaleLinear
+        - D3 · linear | D3 · linear
+        - D3 · linear.invert | D3 · linear.invert
+        - D3 · linear.domain | D3 · linear.domain
+        - D3 · linear.range | D3 · linear.range
+        - D3 · linear.rangeRound | D3 · linear.rangeRound
+        - D3 · linear.clamp | D3 · linear.clamp
+        - D3 · linear.unknown | D3 · linear.unknown
+        - D3 · linear.interpolate | D3 · linear.interpolate
+        - D3 · linear.ticks | D3 · linear.ticks
+        - D3 · linear.tickFormat | D3 · linear.tickFormat
+        - D3 · linear.nice | D3 · linear.nice
+      - D3 · linear.copy … D3 · log.nice | D3 · linear.copy … D3 · log.nice
+        - D3 · linear.copy | D3 · linear.copy
+        - D3 · d3.tickFormat | D3 · d3.tickFormat
+        - D3 · d3.scaleIdentity | D3 · d3.scaleIdentity
+        - D3 · d3.scaleRadial | D3 · d3.scaleRadial
+        - D3 · d3.scalePow | D3 · d3.scalePow
+        - D3 · d3.scaleSqrt | D3 · d3.scaleSqrt
+        - D3 · pow.exponent | D3 · pow.exponent
+        - D3 · d3.scaleLog | D3 · d3.scaleLog
+        - D3 · log.base | D3 · log.base
+        - D3 · log.ticks | D3 · log.ticks
+        - D3 · log.tickFormat | D3 · log.tickFormat
+        - D3 · log.nice | D3 · log.nice
+      - D3 · d3.scaleSymlog … D3 · d3.scaleSequentialLog | D3 · d3.scaleSymlog … D3 · d3.scaleSequentialLog
+        - D3 · d3.scaleSymlog | D3 · d3.scaleSymlog
+        - D3 · symlog.constant | D3 · symlog.constant
+        - D3 · d3.scaleTime | D3 · d3.scaleTime
+        - D3 · time.ticks | D3 · time.ticks
+        - D3 · time.tickFormat | D3 · time.tickFormat
+        - D3 · time.nice | D3 · time.nice
+        - D3 · d3.scaleUtc | D3 · d3.scaleUtc
+        - D3 · d3.scaleSequential | D3 · d3.scaleSequential
+        - D3 · sequential.interpolator | D3 · sequential.interpolator
+        - D3 · sequential.range | D3 · sequential.range
+        - D3 · sequential.rangeRound | D3 · sequential.rangeRound
+        - D3 · d3.scaleSequentialLog | D3 · d3.scaleSequentialLog
+      - D3 · d3.scaleSequentialPow … D3 · d3.scaleDivergingSqrt | D3 · d3.scaleSequentialPow … D3 · d3.scaleDivergingSqrt
+        - D3 · d3.scaleSequentialPow | D3 · d3.scaleSequentialPow
+        - D3 · d3.scaleSequentialSqrt | D3 · d3.scaleSequentialSqrt
+        - D3 · d3.scaleSequentialSymlog | D3 · d3.scaleSequentialSymlog
+        - D3 · d3.scaleSequentialQuantile | D3 · d3.scaleSequentialQuantile
+        - D3 · sequentialQuantile.quantiles | D3 · sequentialQuantile.quantiles
+        - D3 · d3.scaleDiverging | D3 · d3.scaleDiverging
+        - D3 · diverging.interpolator | D3 · diverging.interpolator
+        - D3 · diverging.range | D3 · diverging.range
+        - D3 · diverging.rangeRound | D3 · diverging.rangeRound
+        - D3 · d3.scaleDivergingLog | D3 · d3.scaleDivergingLog
+        - D3 · d3.scaleDivergingPow | D3 · d3.scaleDivergingPow
+        - D3 · d3.scaleDivergingSqrt | D3 · d3.scaleDivergingSqrt
+      - D3 · d3.scaleDivergingSymlog … D3 · quantile.domain | D3 · d3.scaleDivergingSymlog … D3 · quantile.domain
+        - D3 · d3.scaleDivergingSymlog | D3 · d3.scaleDivergingSymlog
+        - D3 · d3.scaleQuantize | D3 · d3.scaleQuantize
+        - D3 · quantize | D3 · quantize
+        - D3 · quantize.invertExtent | D3 · quantize.invertExtent
+        - D3 · quantize.domain | D3 · quantize.domain
+        - D3 · quantize.range | D3 · quantize.range
+        - D3 · quantize.thresholds | D3 · quantize.thresholds
+        - D3 · quantize.copy | D3 · quantize.copy
+        - D3 · d3.scaleQuantile | D3 · d3.scaleQuantile
+        - D3 · quantile | D3 · quantile
+        - D3 · quantile.invertExtent | D3 · quantile.invertExtent
+        - D3 · quantile.domain | D3 · quantile.domain
+      - D3 · quantile.range … D3 · ordinal.domain | D3 · quantile.range … D3 · ordinal.domain
+        - D3 · quantile.range | D3 · quantile.range
+        - D3 · quantile.quantiles | D3 · quantile.quantiles
+        - D3 · quantile.copy | D3 · quantile.copy
+        - D3 · d3.scaleThreshold | D3 · d3.scaleThreshold
+        - D3 · threshold | D3 · threshold
+        - D3 · threshold.invertExtent | D3 · threshold.invertExtent
+        - D3 · threshold.domain | D3 · threshold.domain
+        - D3 · threshold.range | D3 · threshold.range
+        - D3 · threshold.copy | D3 · threshold.copy
+        - D3 · d3.scaleOrdinal | D3 · d3.scaleOrdinal
+        - D3 · ordinal | D3 · ordinal
+        - D3 · ordinal.domain | D3 · ordinal.domain
+      - D3 · ordinal.range … D3 · band.paddingOuter | D3 · ordinal.range … D3 · band.paddingOuter
+        - D3 · ordinal.range | D3 · ordinal.range
+        - D3 · ordinal.unknown | D3 · ordinal.unknown
+        - D3 · ordinal.copy | D3 · ordinal.copy
+        - D3 · d3.scaleImplicit | D3 · d3.scaleImplicit
+        - D3 · d3.scaleBand | D3 · d3.scaleBand
+        - D3 · band | D3 · band
+        - D3 · band.domain | D3 · band.domain
+        - D3 · band.range | D3 · band.range
+        - D3 · band.rangeRound | D3 · band.rangeRound
+        - D3 · band.round | D3 · band.round
+        - D3 · band.paddingInner | D3 · band.paddingInner
+        - D3 · band.paddingOuter | D3 · band.paddingOuter
+      - D3 · band.padding … D3 · point.padding | D3 · band.padding … D3 · point.padding
+        - D3 · band.padding | D3 · band.padding
+        - D3 · band.align | D3 · band.align
+        - D3 · band.bandwidth | D3 · band.bandwidth
+        - D3 · band.step | D3 · band.step
+        - D3 · band.copy | D3 · band.copy
+        - D3 · d3.scalePoint | D3 · d3.scalePoint
+        - D3 · point | D3 · point
+        - D3 · point.domain | D3 · point.domain
+        - D3 · point.range | D3 · point.range
+        - D3 · point.rangeRound | D3 · point.rangeRound
+        - D3 · point.round | D3 · point.round
+        - D3 · point.padding | D3 · point.padding
+      - D3 · point.align … D3 · point.copy | D3 · point.align … D3 · point.copy
+        - D3 · point.align | D3 · point.align
+        - D3 · point.bandwidth | D3 · point.bandwidth
+        - D3 · point.step | D3 · point.step
+        - D3 · point.copy | D3 · point.copy
+    - Gramática de gráficos | Grammar of graphics
+    - Paleta de colores | Color scheme
+  - 2 · Distribuciones y tendencias | Distributions and trends {distribuciones-y-tendencias}
+    - Histograma | Histogram
+    - Gráfico de violín | Violin plot
+    - Serie de líneas | Line chart
+  - 3 · Vistas coordinadas | Coordinated views {vistas-coordinadas}
+    - Selección enlazada | Brushing and linking
+    - Filtro cruzado | Crossfilter
+    - Pequeños múltiplos | Small multiple
+    - Atención preatentiva | Pre-attentive processing
+    - Gráfico de dispersión | Scatter plot
+    - D3.js | D3.js
+  - 4 · Visualización multivariable e incertidumbre | Multivariate and uncertainty visualization {visualizacion-multivariable-e-incertidumbre}
+    - Coordenadas paralelas | Parallel coordinates
+    - Matriz de dispersión | Scatterplot matrix
+    - Bandas de confianza | Confidence band
+    - Mapa de calor | Heat map
+    - Visualización de datos | Data and information visualization {visualizacion-de-datos-visualizacion}
+    - Codificación visual | Visual variable
+  - 5 · Evaluar errores de interpretación | Misinterpretation of charts {evaluar-errores-de-interpretacion}
+    - Escala truncada | Truncated axis
+    - Superposición de puntos | Overplotting
+    - Percepción de área | Area perception
+    - Barras de error | Error bar
+    - Vega-Lite | Vega (visualization)
+- Usabilidad | Usability {usabilidad-interaccion-humano-computador-y-visualizacion}
+  - 1 · Recorrido de tareas | Cognitive walkthrough {recorrido-de-tareas}
+    - Recorrido cognitivo | Cognitive walkthrough
+    - Evaluación heurística | Heuristic evaluation
+    - Severidad de problema | Problem severity
+    - Pensar en voz alta | Think aloud protocol
+  - 2 · Prueba moderada | Moderated usability testing {prueba-moderada}
+    - Pensamiento en voz alta | Think aloud protocol
+    - Moderación remota | Remote moderation
+    - Registro de incidentes críticos | Critical incident technique
+    - Prueba de usabilidad | Usability testing
+    - Escala de usabilidad del sistema | System usability scale
+  - 3 · Métricas y cuestionarios | Usability metrics and questionnaires {metricas-y-cuestionarios}
+    - SUS | SUS
+    - UMUX-Lite | UMUX-Lite
+    - NASA-TLX | NASA-TLX
+    - UEQ | UEQ
+    - SEQ | SEQ
+  - 4 · Experimentos controlados | Controlled experiments {experimentos-controlados}
+    - Diseño entre sujetos | Between-subjects design
+    - Diseño intrasujeto | Within-subject design
+    - Contrabalanceo | Counterbalancing
+    - Cuadrado latino | Latin square
+    - Pruebas A/B | A/B testing
+    - Seguimiento ocular | Eye tracking
+  - 5 · Contrastar aprendizaje y retención | Learnability and retention {contrastar-aprendizaje-y-retencion}
+    - Curva de aprendizaje | Learning curve
+    - Prueba diferida | Delayed test
+    - Transferencia de habilidad | Skill transfer

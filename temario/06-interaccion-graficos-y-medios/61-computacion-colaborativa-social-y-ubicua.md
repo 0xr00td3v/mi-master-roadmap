@@ -3,43 +3,325 @@ area: 61
 base: 24, 31
 nota: Empieza por Sistemas distribuidos, Interacción humano-computador y visualización.
 prueba: Simula ediciones concurrentes en una pizarra, reconecta un cliente y comprueba convergencia y visibilidad de los cambios.
-materiales: 222, 223, 258
+materiales: 222, 223, 258, 441, 423, 443
 ---
 # Computación colaborativa, social y ubicua | Collaborative, social and ubiquitous computing
 
 - Trabajo cooperativo | Computer-supported cooperative work
-  - 1 · Tarea compartida | Shared task
-  - 2 · Roles de equipo | Team roles
-  - 3 · Conciencia de grupo | Group awareness
-  - 4 · Coordinación distribuida | Distributed coordination
-  - 5 · Medir esfuerzo de coordinación | Coordination cost
+  - 1 · Tarea compartida | Shared task {tarea-compartida}
+    - Artefacto compartido | Shared artifact
+    - Espacio común | Common workspace
+    - Interdependencia de tareas | Task interdependence
+    - Memoria de grupo | Group memory
+  - 2 · Roles de equipo | Team roles {roles-de-equipo}
+    - Facilitador | Facilitator
+    - Editor | Editor
+    - Revisor | Reviewer
+    - Observador | Observer
+  - 3 · Conciencia de grupo | Group awareness {conciencia-de-grupo}
+    - Indicador de presencia | Presence indicator
+    - Notificación de actividad | Activity notification
+    - Conciencia periférica | Peripheral awareness
+    - Historial de actividad | Activity history
+  - 4 · Coordinación distribuida | Distributed coordination {coordinacion-distribuida}
+    - Matriz tiempo-lugar | Time-space matrix
+    - Colaboración síncrona | Synchronous collaboration
+    - Colaboración asíncrona | Asynchronous collaboration
+    - WebRTC | WebRTC {webrtc-a61}
+      - RTCConfiguration … RTCIceConnectionState | RTCConfiguration … RTCIceConnectionState
+        - RTCConfiguration | RTCConfiguration
+        - RTCIceServer | RTCIceServer
+        - RTCIceTransportPolicy | RTCIceTransportPolicy
+        - RTCBundlePolicy | RTCBundlePolicy
+        - RTCRtcpMuxPolicy | RTCRtcpMuxPolicy
+        - RTCOfferAnswerOptions | RTCOfferAnswerOptions
+        - RTCOfferOptions | RTCOfferOptions
+        - RTCAnswerOptions | RTCAnswerOptions
+        - RTCSignalingState | RTCSignalingState
+        - RTCIceGatheringState | RTCIceGatheringState
+        - RTCPeerConnectionState | RTCPeerConnectionState
+        - RTCIceConnectionState | RTCIceConnectionState
+      - RTCPeerConnection … RTCIceCandidateType | RTCPeerConnection … RTCIceCandidateType
+        - RTCPeerConnection | RTCPeerConnection
+        - RTCPeerConnectionErrorCallback | RTCPeerConnectionErrorCallback
+        - RTCSessionDescriptionCallback | RTCSessionDescriptionCallback
+        - RTCSdpType | RTCSdpType
+        - RTCSessionDescription | RTCSessionDescription
+        - RTCSessionDescriptionInit | RTCSessionDescriptionInit
+        - RTCLocalSessionDescriptionInit | RTCLocalSessionDescriptionInit
+        - RTCIceCandidate | RTCIceCandidate
+        - RTCIceCandidateInit | RTCIceCandidateInit
+        - RTCIceProtocol | RTCIceProtocol
+        - RTCIceTcpCandidateType | RTCIceTcpCandidateType
+        - RTCIceCandidateType | RTCIceCandidateType
+      - RTCIceServerTransportProtocol … RTCRtpSendParameters | RTCIceServerTransportProtocol … RTCRtpSendParameters
+        - RTCIceServerTransportProtocol | RTCIceServerTransportProtocol
+        - RTCPeerConnectionIceEvent | RTCPeerConnectionIceEvent
+        - RTCPeerConnectionIceEventInit | RTCPeerConnectionIceEventInit
+        - RTCPeerConnectionIceErrorEvent | RTCPeerConnectionIceErrorEvent
+        - RTCPeerConnectionIceErrorEventInit | RTCPeerConnectionIceErrorEventInit
+        - RTCCertificateExpiration | RTCCertificateExpiration
+        - RTCCertificate | RTCCertificate
+        - RTCRtpTransceiverInit | RTCRtpTransceiverInit
+        - RTCRtpTransceiverDirection | RTCRtpTransceiverDirection
+        - RTCRtpSender | RTCRtpSender
+        - RTCRtpParameters | RTCRtpParameters
+        - RTCRtpSendParameters | RTCRtpSendParameters
+      - RTCRtpReceiveParameters … RTCRtpContributingSource | RTCRtpReceiveParameters … RTCRtpContributingSource
+        - RTCRtpReceiveParameters | RTCRtpReceiveParameters
+        - RTCRtpCodingParameters | RTCRtpCodingParameters
+        - RTCRtpEncodingParameters | RTCRtpEncodingParameters
+        - RTCRtcpParameters | RTCRtcpParameters
+        - RTCRtpHeaderExtensionParameters | RTCRtpHeaderExtensionParameters
+        - RTCRtpCodec | RTCRtpCodec
+        - RTCRtpCodecParameters | RTCRtpCodecParameters
+        - RTCRtpCapabilities | RTCRtpCapabilities
+        - RTCRtpHeaderExtensionCapability | RTCRtpHeaderExtensionCapability
+        - RTCSetParameterOptions | RTCSetParameterOptions
+        - RTCRtpReceiver | RTCRtpReceiver
+        - RTCRtpContributingSource | RTCRtpContributingSource
+      - RTCRtpSynchronizationSource … RTCIceComponent | RTCRtpSynchronizationSource … RTCIceComponent
+        - RTCRtpSynchronizationSource | RTCRtpSynchronizationSource
+        - RTCRtpTransceiver | RTCRtpTransceiver
+        - RTCDtlsTransport | RTCDtlsTransport
+        - RTCDtlsTransportState | RTCDtlsTransportState
+        - RTCDtlsFingerprint | RTCDtlsFingerprint
+        - RTCIceTransport | RTCIceTransport
+        - RTCIceParameters | RTCIceParameters
+        - RTCIceCandidatePair | RTCIceCandidatePair
+        - RTCIceGathererState | RTCIceGathererState
+        - RTCIceTransportState | RTCIceTransportState
+        - RTCIceRole | RTCIceRole
+        - RTCIceComponent | RTCIceComponent
+      - RTCTrackEvent … RTCDTMFToneChangeEventInit | RTCTrackEvent … RTCDTMFToneChangeEventInit
+        - RTCTrackEvent | RTCTrackEvent
+        - RTCTrackEventInit | RTCTrackEventInit
+        - RTCSctpTransport | RTCSctpTransport
+        - RTCSctpTransportState | RTCSctpTransportState
+        - RTCDataChannel | RTCDataChannel
+        - RTCDataChannelInit | RTCDataChannelInit
+        - RTCDataChannelState | RTCDataChannelState
+        - RTCDataChannelEvent | RTCDataChannelEvent
+        - RTCDataChannelEventInit | RTCDataChannelEventInit
+        - RTCDTMFSender | RTCDTMFSender
+        - RTCDTMFToneChangeEvent | RTCDTMFToneChangeEvent
+        - RTCDTMFToneChangeEventInit | RTCDTMFToneChangeEventInit
+      - RTCStatsReport … RTCErrorEventInit | RTCStatsReport … RTCErrorEventInit
+        - RTCStatsReport | RTCStatsReport
+        - RTCStats | RTCStats
+        - RTCError | RTCError
+        - RTCErrorInit | RTCErrorInit
+        - RTCErrorDetailType | RTCErrorDetailType
+        - RTCErrorEvent | RTCErrorEvent
+        - RTCErrorEventInit | RTCErrorEventInit
+  - 5 · Medir esfuerzo de coordinación | Coordination cost {medir-esfuerzo-de-coordinacion}
+    - Tiempo de coordinación | Coordination time
+    - Cambio de contexto colaborativo | Collaborative context switching
+    - Latencia de respuesta | Response latency
+    - Turnos de palabra | Turn-taking
 - Edición simultánea | Collaborative real-time editor
-  - 1 · Cursor compartido | Shared cursor
-  - 2 · Historial de edición | Revision history
+  - 1 · Cursor compartido | Shared cursor {cursor-compartido}
+    - Selección compartida | Shared selection
+    - Identidad de participante | Participant identity
+    - Posición remota | Remote position
+    - Web API · BroadcastChannel | Web API · BroadcastChannel
+      - BroadcastChannel … PresentationRequest | BroadcastChannel … PresentationRequest
+        - BroadcastChannel | BroadcastChannel {broadcastchannel-a61}
+        - LockManager | LockManager
+        - MessagePort | MessagePort {messageport-a61}
+        - Presentation | Presentation
+        - PresentationAvailability | PresentationAvailability
+        - PresentationConnection | PresentationConnection
+        - PresentationConnectionAvailableEvent | PresentationConnectionAvailableEvent
+        - PresentationConnectionCloseEvent | PresentationConnectionCloseEvent
+        - PresentationConnectionList | PresentationConnectionList
+        - PresentationReceiver | PresentationReceiver
+        - PresentationRequest | PresentationRequest
+      - RemotePlayback … WebTransportSendStream | RemotePlayback … WebTransportSendStream
+        - RemotePlayback | RemotePlayback
+        - SharedWorker | SharedWorker
+        - SharedWorkerGlobalScope | SharedWorkerGlobalScope
+        - WebTransport | WebTransport
+        - WebTransportBidirectionalStream | WebTransportBidirectionalStream
+        - WebTransportDatagramDuplexStream | WebTransportDatagramDuplexStream
+        - WebTransportDatagramsWritable | WebTransportDatagramsWritable
+        - WebTransportError | WebTransportError
+        - WebTransportReceiveStream | WebTransportReceiveStream
+        - WebTransportSendGroup | WebTransportSendGroup
+        - WebTransportSendStream | WebTransportSendStream
+  - 2 · Historial de edición | Revision history {historial-de-edicion}
+    - Operación de edición | Edit operation
+    - Revisión base | Base revision
+    - Deshacer colaborativo | Collaborative undo
+    - Fusión de cambios | Change merging
   - 3 · Transformación operacional | Operational transformation {transformacion-operacional-a61}
-  - 4 · Secuencias replicadas | Replicated sequences
-  - 5 · Contrastar conservación de intención | Intention preservation
+    - Transformación de inclusión | Inclusion transformation
+    - Transformación de exclusión | Exclusion transformation
+    - TP1 | TP1
+    - TP2 | TP2
+  - 4 · Secuencias replicadas | Replicated sequences {secuencias-replicadas}
+    - RGA | RGA
+    - Logoot | Logoot
+    - LSEQ | LSEQ
+    - Yjs | Yjs
+    - Automerge | Automerge
+  - 5 · Contrastar conservación de intención | Intention preservation {contrastar-conservacion-de-intencion}
+    - Convergencia de réplicas | Replica convergence
+    - Preservación causal | Causality preservation
+    - Intención de inserción | Insertion intent
+    - Ediciones concurrentes | Concurrent edits
 - Plataformas sociales | Social computing
-  - 1 · Perfil y vínculo | Social tie
-  - 2 · Reputación digital | Reputation system
-  - 3 · Producción entre pares | Peer production
-  - 4 · Moderación distribuida | Distributed moderation
-  - 5 · Estudiar sesgo de participación | Participation inequality
+  - 1 · Perfil y vínculo | Social tie {perfil-y-vinculo}
+    - Grafo social | Social graph
+    - Vínculo débil | Weak tie
+    - Relación dirigida | Directed relationship
+    - Identidad contextual | Contextual identity
+  - 2 · Reputación digital | Reputation system {reputacion-digital}
+    - Señal de reputación | Reputation signal
+    - Valoración acumulada | Aggregated rating
+    - Recomendación social | Social recommendation
+    - Confianza transitiva | Transitive trust
+  - 3 · Producción entre pares | Peer production {produccion-entre-pares}
+    - Crowdsourcing | Crowdsourcing
+    - Producción de bienes comunes | Commons-based peer production
+    - Wiki | Wiki
+    - Comunidad de software libre | Free software community
+  - 4 · Moderación distribuida | Distributed moderation {moderacion-distribuida}
+    - Reglas de comunidad | Community guidelines
+    - Revisión comunitaria | Community review
+    - Apelación | Appeal
+    - Moderación federada | Federated moderation
+    - ActivityPub | ActivityPub
+    - AT Protocol | AT Protocol
+  - 5 · Estudiar sesgo de participación | Participation inequality {estudiar-sesgo-de-participacion}
+    - Desigualdad de participación | Participation inequality
+    - Regla 90-9-1 | 90–9–1 rule
+    - Cámara de eco | Echo chamber {camara-de-eco-a61}
+    - Homofilia | Homophily
 - Computación ubicua | Ubiquitous computing
-  - 1 · Entorno instrumentado | Smart environment
+  - 1 · Entorno instrumentado | Smart environment {entorno-instrumentado}
+    - Objeto conectado | Connected object
+    - Espacio inteligente | Smart space
+    - Interfaz tangible | Tangible user interface
+    - Interacción ambiental | Ambient interaction
   - 2 · Descubrimiento de servicios | Service discovery {descubrimiento-de-servicios-a61}
-  - 3 · Continuidad de sesión | Session continuity
-  - 4 · Inteligencia ambiental | Ambient intelligence
-  - 5 · Evaluar interrupciones contextuales | Interruptibility
+    - mDNS | mDNS
+    - DNS-SD | DNS-SD
+    - SSDP | SSDP
+    - BLE Advertising | BLE Advertising
+    - WoT Discovery | WoT Discovery
+  - 3 · Continuidad de sesión | Session continuity {continuidad-de-sesion}
+    - Traspaso entre dispositivos | Device handoff
+    - Migración de sesión | Session migration
+    - Sesión persistente | Persistent session
+    - Sincronización de estado | State synchronization
+  - 4 · Inteligencia ambiental | Ambient intelligence {inteligencia-ambiental}
+    - W3C WoT | W3C WoT
+      - Thing Description | Thing Description
+      - PropertyAffordance | PropertyAffordance
+      - ActionAffordance | ActionAffordance
+      - EventAffordance | EventAffordance
+      - DataSchema | DataSchema
+      - Form | Form {form-a61}
+      - Link | Link
+    - Automatización contextual | Context-aware automation
+    - Interacción implícita | Implicit interaction
+    - Computación calmada | Calm technology
+  - 5 · Evaluar interrupciones contextuales | Interruptibility {evaluar-interrupciones-contextuales}
+    - Coste de interrupción | Interruption cost
+    - Reanudación de tarea | Task resumption
+    - Momento oportuno | Opportune moment
+    - Sobrecarga de notificaciones | Notification overload
 - Informática vestible | Wearable computing
-  - 1 · Dispositivo corporal | Wearable device
-  - 2 · Sensores de movimiento | Motion sensors
-  - 3 · Red corporal | Body area network
-  - 4 · Reconocimiento de actividades | Activity recognition
-  - 5 · Medir autonomía de uso | Battery lifetime
+  - 1 · Dispositivo corporal | Wearable device {dispositivo-corporal}
+    - Reloj inteligente | Smartwatch
+    - Textil electrónico | Electronic textile
+    - Anillo inteligente | Smart ring
+    - Gafas inteligentes | Smart glasses
+  - 2 · Sensores de movimiento | Motion sensors {sensores-de-movimiento}
+    - Web API · Sensor | Web API · Sensor
+      - AbsoluteOrientationSensor … BluetoothRemoteGATTService | AbsoluteOrientationSensor … BluetoothRemoteGATTService
+        - AbsoluteOrientationSensor | AbsoluteOrientationSensor
+        - Accelerometer | Accelerometer
+        - AmbientLightSensor | AmbientLightSensor
+        - BatteryManager | BatteryManager
+        - Bluetooth | Bluetooth
+        - BluetoothCharacteristicProperties | BluetoothCharacteristicProperties
+        - BluetoothDevice | BluetoothDevice
+        - BluetoothRemoteGATTCharacteristic | BluetoothRemoteGATTCharacteristic
+        - BluetoothRemoteGATTDescriptor | BluetoothRemoteGATTDescriptor
+        - BluetoothRemoteGATTServer | BluetoothRemoteGATTServer
+        - BluetoothRemoteGATTService | BluetoothRemoteGATTService
+      - BluetoothUUID … GravitySensor | BluetoothUUID … GravitySensor
+        - BluetoothUUID | BluetoothUUID
+        - DeviceMotionEvent | DeviceMotionEvent
+        - DeviceMotionEventAcceleration | DeviceMotionEventAcceleration
+        - DeviceMotionEventRotationRate | DeviceMotionEventRotationRate
+        - DeviceOrientationEvent | DeviceOrientationEvent
+        - DevicePosture | DevicePosture
+        - Geolocation | Geolocation
+        - GeolocationCoordinates | GeolocationCoordinates
+        - GeolocationPosition | GeolocationPosition
+        - GeolocationPositionError | GeolocationPositionError
+        - GravitySensor | GravitySensor
+      - Gyroscope … SVGAnimateMotionElement | Gyroscope … SVGAnimateMotionElement
+        - Gyroscope | Gyroscope
+        - HTMLGeolocationElement | HTMLGeolocationElement
+        - LinearAccelerationSensor | LinearAccelerationSensor
+        - Magnetometer | Magnetometer
+        - OrientationSensor | OrientationSensor
+        - PositionSensorVRDevice | PositionSensorVRDevice
+        - RelativeOrientationSensor | RelativeOrientationSensor
+        - ScreenOrientation | ScreenOrientation
+        - Sensor | Sensor {sensor-a61}
+        - SensorErrorEvent | SensorErrorEvent
+        - SVGAnimateMotionElement | SVGAnimateMotionElement
+    - Acelerómetro triaxial | Triaxial accelerometer
+    - Giróscopo MEMS | MEMS gyroscope
+    - Fusión inercial | Inertial fusion
+  - 3 · Red corporal | Body area network {red-corporal}
+    - WBAN | WBAN
+    - IEEE 802.15.6 | IEEE 802.15.6
+    - Bluetooth LE | Bluetooth LE
+    - GATT | GATT
+      - Service | Service {service-a61}
+      - Characteristic | Characteristic
+      - Descriptor | Descriptor
+      - Notification | Notification
+      - Indication | Indication
+  - 4 · Reconocimiento de actividades | Activity recognition {reconocimiento-de-actividades}
+    - Detección de paso | Step detection
+    - Reconocimiento de gesto | Gesture recognition
+    - Clasificación de postura | Posture classification
+    - Segmentación de actividad | Activity segmentation
+  - 5 · Medir autonomía de uso | Battery lifetime {medir-autonomia-de-uso}
+    - Consumo en reposo | Idle current
+    - Frecuencia de reporte | Reporting rate {frecuencia-de-reporte-a61}
+    - Transmisión por lotes | Batch transmission
+    - Duración de batería | Battery life
 - Contexto computacional | Context awareness
   - 1 · Localización | Location awareness {localizacion-a61}
-  - 2 · Eventos de proximidad | Proximity detection
-  - 3 · Modelos de contexto | Context modeling
-  - 4 · Inferencia contextual | Context inference
-  - 5 · Medir errores de adaptación | Adaptation accuracy
+    - GNSS | GNSS
+    - Posicionamiento interior | Indoor positioning
+    - Geocerca | Geofence
+    - Trilateración | Trilateration
+  - 2 · Eventos de proximidad | Proximity detection {eventos-de-proximidad}
+    - RSSI | RSSI
+    - UWB | UWB
+    - Tiempo de vuelo | Time of flight
+    - Baliza BLE | BLE beacon
+  - 3 · Modelos de contexto | Context modeling {modelos-de-contexto}
+    - Modelo clave-valor | Key-value context model
+    - Ontología de contexto | Context ontology
+    - Grafo de contexto | Context graph
+    - Contexto temporal | Temporal context
+  - 4 · Inferencia contextual | Context inference {inferencia-contextual}
+    - Reglas situacionales | Situation rules
+    - Confianza contextual | Context confidence
+    - Actividad inferida | Inferred activity
+    - Ambigüedad de sensores | Sensor ambiguity
+  - 5 · Medir errores de adaptación | Adaptation accuracy {medir-errores-de-adaptacion}
+    - Falsa activación | False activation
+    - Evento omitido | Missed event
+    - Adaptación tardía | Delayed adaptation
+    - Estabilidad de contexto | Context stability
