@@ -598,3 +598,7 @@ Se conservan como entradas de consulta en contextos distintos. La tabla permite 
 | xTimerGetTimerDaemonTaskHandle | 42 · xTimerCreate … pcTimerGetName / 42 · ulTaskNotifyValueClearIndexed … vApplicationGetTimerTaskMemory |
 | Árbol | 04 · Árboles y conectividad / 04 · Teoría de grafos |
 | Árbol de decisión | 34 · Aprendizaje supervisado / 34 · Árboles y bosques |
+
+## Integración en el repositorio
+
+Al integrar esta revisión se quitaron 6.747 temas que eran listados de API y de campos copiados de documentación técnica (por ejemplo, funciones de scikit-learn, campos de `/proc/meminfo`, funciones de PostGIS o FFmpeg, recursos de Kubernetes o propiedades de ontologías). Cada listado se conserva como una sola hoja con el nombre de la biblioteca o el formato, que sirve para ir a su documentación. El temario integrado tiene 18.806 temas. Las cifras de `conteos.md` y de las tablas anteriores corresponden a la versión de 25.554 temas, antes de esa limpieza.
