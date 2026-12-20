@@ -26,7 +26,7 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 /* Barra izquierda */
 #lateral { padding: 26px 18px 40px 22px; font-size: 15px; position: sticky; top: 0; height: 100vh; overflow: auto; }
 .logo { display: block; text-align: center; text-decoration: none; color: var(--texto); }
-.logo img { display: block; margin: 0 auto 6px; width: 96px; height: auto; }
+.logo img { display: block; margin: 0 auto 8px; width: 104px; height: auto; }
 .logo .nombre { display: block; font: 400 24px/1.15 var(--serif); letter-spacing: .3px; }
 .logo .logo-sub { display: block; font: italic 400 16px/1.3 var(--serif); color: var(--tenue); margin: 2px 0 16px; }
 .lema { text-align: center; color: var(--tenue); font-size: 14px; margin: 2px 0 16px; }

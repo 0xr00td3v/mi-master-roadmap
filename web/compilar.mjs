@@ -11,6 +11,7 @@ const html = readFileSync('index.html', 'utf8')
   .replace('/*ESTILOS*/', () => readFileSync('atlas.css', 'utf8'))
   .replace('/*DATOS*/', () => data.replace(/</g, '\\u003c'))
   .replace('/*APLICACION*/', () => app.outputFiles[0].text)
+  .replace('/*LOGO*/', () => 'data:image/png;base64,' + readFileSync('logo.png').toString('base64'))
 writeFileSync(out, html)
 const n = Object.keys(JSON.parse(data).temas).length
 console.log(`Atlas · ${n} temas · ${(html.length / 1e6).toFixed(2)} MB`)

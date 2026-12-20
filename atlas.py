@@ -310,7 +310,7 @@ def build(local=False, out=None):
 
 
 def stamp():
-    files = [*TEMARIO.rglob("*.md"), *NOTAS.glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html"]
+    files = [*TEMARIO.rglob("*.md"), *NOTAS.glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png"]
     return tuple(sorted((str(p), p.stat().st_mtime_ns) for p in files if p.exists()))
 
 
