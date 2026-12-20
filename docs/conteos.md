@@ -423,61 +423,61 @@
 | 62 | Inteligencia de enjambre | — | 26 |
 | 62 | Vida artificial | — | 30 |
 | 62 | Computación flexible | — | 26 |
-| Grupo | **Sistemas físicos y ciencias interdisciplinarias** | 468 | 585 |
-| 42 | **Sistemas embebidos, tiempo real e IoT** | 111 | 111 |
-| 42 | Microcontroladores | 24 | 24 |
-| 42 | Sensores y actuadores | 22 | 22 |
-| 42 | Buses | 15 | 15 |
-| 42 | Tiempo real | 16 | 16 |
-| 42 | Firmware | 16 | 16 |
-| 42 | IoT | 17 | 17 |
-| 43 | **Control, robótica y autonomía** | 102 | 102 |
-| 43 | Control | 24 | 24 |
-| 43 | Cinemática | 17 | 17 |
-| 43 | Dinámica | 15 | 15 |
-| 43 | Localización | 17 | 17 |
-| 43 | Movimiento | 15 | 15 |
-| 43 | Manipulación | 13 | 13 |
-| 44 | **Ciencias cognitivas y neurociencia computacional** | 79 | 79 |
-| 44 | Cognición | 20 | 20 |
-| 44 | Neurona | 15 | 15 |
-| 44 | Codificación neural | 16 | 16 |
-| 44 | Aprendizaje biológico | 15 | 15 |
-| 44 | Modelado cognitivo | 12 | 12 |
-| 45 | **Bioinformática y datos biológicos** | 84 | 84 |
-| 45 | Datos biológicos | 21 | 21 |
-| 45 | Informática biomédica | 14 | 14 |
-| 45 | Análisis descriptivo | 21 | 21 |
-| 45 | Redes y ontologías | 13 | 13 |
-| 45 | Reproducibilidad | 14 | 14 |
-| 46 | **Computación e información cuántica** | 91 | 91 |
-| 46 | Estados | 15 | 15 |
-| 46 | Circuitos | 25 | 25 |
-| 46 | Información cuántica | 17 | 17 |
-| 46 | Ruido | 19 | 19 |
-| 46 | Simulación cuántica | 14 | 14 |
-| 63 | **Computación aplicada a las ciencias y la ingeniería** | — | 43 |
-| 63 | Física computacional | — | 6 |
-| 63 | Química computacional | — | 6 |
-| 63 | Ciencia computacional de materiales | — | 6 |
-| 63 | Clima y atmósfera | — | 6 |
-| 63 | Astronomía computacional | — | 6 |
-| 63 | Economía y finanzas computacionales | — | 6 |
-| 63 | Mecánica y gemelos digitales | — | 6 |
-| 64 | **Ciencia de redes** | — | 37 |
-| 64 | Redes complejas | — | 6 |
-| 64 | Centralidad | — | 6 |
-| 64 | Grafos aleatorios | — | 6 |
-| 64 | Comunidades | — | 6 |
-| 64 | Difusión de información | — | 6 |
-| 64 | Redes de información | — | 6 |
-| 76 | **Información geográfica y computación espacial** | — | 37 |
-| 76 | Referencia espacial | — | 6 |
-| 76 | Datos geográficos | — | 6 |
-| 76 | Consultas espaciales | — | 6 |
-| 76 | Análisis territorial | — | 6 |
-| 76 | Teledetección | — | 6 |
-| 76 | Infraestructuras geoespaciales | — | 6 |
+| Grupo | **Sistemas físicos y ciencias interdisciplinarias** | 468 | 3150 |
+| 42 | **Sistemas embebidos, tiempo real e IoT** | 111 | 542 |
+| 42 | Microcontroladores | 24 | 113 |
+| 42 | Sensores y actuadores | 22 | 44 |
+| 42 | Buses | 15 | 41 |
+| 42 | Tiempo real | 16 | 183 |
+| 42 | Firmware | 16 | 108 |
+| 42 | IoT | 17 | 52 |
+| 43 | **Control, robótica y autonomía** | 102 | 406 |
+| 43 | Control | 24 | 177 |
+| 43 | Cinemática | 17 | 68 |
+| 43 | Dinámica | 15 | 31 |
+| 43 | Localización | 17 | 69 |
+| 43 | Movimiento | 15 | 34 |
+| 43 | Manipulación | 13 | 26 |
+| 44 | **Ciencias cognitivas y neurociencia computacional** | 79 | 334 |
+| 44 | Cognición | 20 | 76 |
+| 44 | Neurona | 15 | 51 |
+| 44 | Codificación neural | 16 | 141 |
+| 44 | Aprendizaje biológico | 15 | 34 |
+| 44 | Modelado cognitivo | 12 | 31 |
+| 45 | **Bioinformática y datos biológicos** | 84 | 234 |
+| 45 | Datos biológicos | 21 | 41 |
+| 45 | Informática biomédica | 14 | 79 |
+| 45 | Análisis descriptivo | 21 | 41 |
+| 45 | Redes y ontologías | 13 | 38 |
+| 45 | Reproducibilidad | 14 | 34 |
+| 46 | **Computación e información cuántica** | 91 | 363 |
+| 46 | Estados | 15 | 101 |
+| 46 | Circuitos | 25 | 120 |
+| 46 | Información cuántica | 17 | 32 |
+| 46 | Ruido | 19 | 43 |
+| 46 | Simulación cuántica | 14 | 66 |
+| 63 | **Computación aplicada a las ciencias y la ingeniería** | — | 363 |
+| 63 | Física computacional | — | 26 |
+| 63 | Química computacional | — | 26 |
+| 63 | Ciencia computacional de materiales | — | 26 |
+| 63 | Clima y atmósfera | — | 87 |
+| 63 | Astronomía computacional | — | 145 |
+| 63 | Economía y finanzas computacionales | — | 26 |
+| 63 | Mecánica y gemelos digitales | — | 26 |
+| 64 | **Ciencia de redes** | — | 351 |
+| 64 | Redes complejas | — | 85 |
+| 64 | Centralidad | — | 74 |
+| 64 | Grafos aleatorios | — | 66 |
+| 64 | Comunidades | — | 64 |
+| 64 | Difusión de información | — | 26 |
+| 64 | Redes de información | — | 35 |
+| 76 | **Información geográfica y computación espacial** | — | 556 |
+| 76 | Referencia espacial | — | 32 |
+| 76 | Datos geográficos | — | 235 |
+| 76 | Consultas espaciales | — | 79 |
+| 76 | Análisis territorial | — | 96 |
+| 76 | Teledetección | — | 28 |
+| 76 | Infraestructuras geoespaciales | — | 85 |
 | Grupo | **Sociedad, información e investigación** | 183 | 257 |
 | 47 | **Sociedad, ética y economía de la computación** | 86 | 86 |
 | 47 | Ética profesional | 15 | 15 |

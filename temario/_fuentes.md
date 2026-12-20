@@ -485,3 +485,30 @@
 485. [Switch Transformers](https://arxiv.org/abs/2101.03961) — web · Inglés
 486. [Machine Learning Systems](https://mlsysbook.ai/) — web · Inglés
 487. [vLLM · Inference and serving](https://docs.vllm.ai/en/latest/) — web · Inglés
+488. [Espressif · ESP32-S3 peripheral API](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/peripherals/index.html) — web · Inglés
+489. [Espressif · ESP32-S3 system API](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/index.html) — web · Inglés
+490. [Espressif · ESP32-S3 networking](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/network/index.html) — web · Inglés
+491. [Espressif · FreeRTOS IDF](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/api-reference/system/freertos_idf.html) — web · Inglés
+492. [Python Control Systems Library · Functions](https://python-control.readthedocs.io/en/latest/functions.html) — web · Inglés
+493. [ROS 2 · geometry_msgs](https://docs.ros.org/en/rolling/p/geometry_msgs/) — web · Inglés
+494. [ROS 2 · sensor_msgs](https://docs.ros.org/en/rolling/p/sensor_msgs/) — web · Inglés
+495. [MNE · Reading raw data](https://mne.tools/stable/api/reading_raw_data.html) — web · Inglés
+496. [MNE · Time-frequency analysis](https://mne.tools/stable/api/time_frequency.html) — web · Inglés
+497. [MNE · Statistics](https://mne.tools/stable/api/statistics.html) — web · Inglés
+498. [Neo · Data model](https://neo.readthedocs.io/en/latest/api_reference.html) — web · Inglés
+499. [PyNWB · API](https://pynwb.readthedocs.io/en/stable/pynwb.html) — web · Inglés
+500. [HL7 FHIR · Data types](https://hl7.org/fhir/datatypes.html) — web · Inglés
+501. [HL7 FHIR · Terminology](https://hl7.org/fhir/terminologies.html) — web · Inglés
+502. [W3C · PROV-O](https://www.w3.org/TR/prov-o/) — web · Inglés
+503. [W3C · RDF Data Cube](https://www.w3.org/TR/vocab-data-cube/) — web · Inglés
+504. [PennyLane · Operations](https://docs.pennylane.ai/en/stable/introduction/operations.html) — web · Inglés
+505. [QuTiP · Quantum objects](https://qutip.readthedocs.io/en/stable/apidoc/quantumobject.html) — web · Inglés
+506. [Astropy · Coordinates](https://docs.astropy.org/en/stable/coordinates/index.html) — web · Inglés
+507. [Astropy · Units](https://docs.astropy.org/en/stable/units/ref_api.html) — web · Inglés
+508. [Xarray · DataArray](https://docs.xarray.dev/en/stable/generated/xarray.DataArray.html) — web · Inglés
+509. [NetworkX · Centrality](https://networkx.org/documentation/stable/reference/algorithms/centrality.html) — web · Inglés
+510. [NetworkX · Communities](https://networkx.org/documentation/stable/reference/algorithms/community.html) — web · Inglés
+511. [NetworkX · Link prediction](https://networkx.org/documentation/stable/reference/algorithms/link_prediction.html) — web · Inglés
+512. [NetworkX · Graph generators](https://networkx.org/documentation/stable/reference/generators.html) — web · Inglés
+513. [PostGIS · Reference](https://postgis.net/docs/reference.html) — web · Inglés
+514. [GeoPandas · GeoSeries](https://geopandas.org/en/stable/docs/reference/geoseries.html) — web · Inglés

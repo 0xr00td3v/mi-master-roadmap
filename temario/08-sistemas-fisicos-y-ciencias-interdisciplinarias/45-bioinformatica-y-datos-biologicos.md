@@ -2,90 +2,240 @@
 area: 45
 base: 07, 12
 prueba: Usa datos educativos ya publicados para comparar dos representaciones de una tabla de anotaciones. Documenta versiones, ausencias y límites de interpretación.
-materiales: 183, 184, 213
+materiales: 183, 184, 213, 500, 501, 502, 503
 ---
 # Bioinformática y datos biológicos | Bioinformatics and biological data
 
 - Datos biológicos | Biological data
-  - 1 · Entidades y atributos | Entities and attributes
-  - 2 · Identificadores y formatos | Identifiers and file formats
-  - 3 · Anotación y metadatos | Annotation and metadata
-  - 4 · Integración de catálogos | Biological database integration
-  - 5 · Evaluar coherencia entre versiones | Consistency across releases
-  - Bioinformática | Bioinformatics
-  - ADN | DNA
-  - Dogma central de la biología molecular | Central dogma of molecular biology
-  - Gen | Gene
-  - Genoma | Genome
-  - Proteína | Protein
-  - Secuenciación de ADN | DNA sequencing
-  - Formato FASTA | FASTA format
-  - Formato FASTQ | FASTQ format
-  - Formato SAM y BAM | SAM (file format)
-  - Formato VCF | Variant Call Format
-  - GenBank
-  - UniProt
-  - Protein Data Bank
-  - Ensembl | Ensembl genome database project
+  - 1 · Entidades y atributos | Entities and attributes {entidades-y-atributos}
+    - Entidad observada | Observed entity
+    - Unidad observacional | Observational unit
+    - Tipo de entidad | Entity type
+    - Relación de pertenencia | Membership relation
+    - ADN | DNA
+    - Dogma central de la biología molecular | Central dogma of molecular biology
+    - Gen | Gene
+    - Proteína | Protein
+  - 2 · Identificadores y formatos | Identifiers and file formats {identificadores-y-formatos}
+    - Identificador de registro | Record identifier
+    - Identificador de colección | Collection identifier
+    - Esquema tabular | Tabular schema
+    - Campo controlado | Controlled field
+    - Formato FASTA | FASTA format
+    - Formato FASTQ | FASTQ format
+    - Formato SAM y BAM | SAM (file format)
+    - Formato VCF | Variant Call Format
+  - 3 · Anotación y metadatos | Annotation and metadata {anotacion-y-metadatos}
+    - Metadato descriptivo | Descriptive metadata
+    - Metadato administrativo | Administrative metadata
+    - Anotación de procedencia | Provenance annotation
+    - Versión de vocabulario | Vocabulary version
+    - Genoma | Genome
+    - Secuenciación de ADN | DNA sequencing
+    - UniProt | UniProt
+  - 4 · Integración de catálogos | Biological database integration {integracion-de-catalogos}
+    - Catálogo federado | Federated catalog
+    - Referencia cruzada | Cross-reference
+    - Correspondencia de esquema | Schema mapping
+    - Registro canónico | Canonical record
+    - Bioinformática | Bioinformatics
+    - GenBank | GenBank
+    - Protein Data Bank | Protein Data Bank
+    - Ensembl | Ensembl genome database project
+  - 5 · Evaluar coherencia entre versiones | Consistency across releases {evaluar-coherencia-entre-versiones}
+    - Referencia rota | Broken reference
+    - Registro obsoleto | Obsolete record
+    - Cambio de identificador | Identifier change
+    - Discrepancia de anotación | Annotation discrepancy
 - Informática biomédica | Biomedical informatics
-  - 1 · Registro y variable | Record and variable
-  - 2 · Terminologías | Controlled terminologies
-  - 3 · Interoperabilidad semántica | Semantic interoperability
-  - 4 · Modelos de datos comunes | Common data models
-  - 5 · Medir discrepancias de codificación | Coding discrepancies
-  - Informática médica | Health informatics
-  - Historia clínica electrónica | Electronic health record
-  - HL7 FHIR | Fast Healthcare Interoperability Resources
-  - SNOMED CT
-  - CIE | International Classification of Diseases
-  - LOINC
-  - OMOP | Observational Medical Outcomes Partnership
-  - DICOM
+  - 1 · Registro y variable | Record and variable {registro-y-variable}
+    - Registro sintético | Synthetic record
+    - Unidad de observación | Unit of observation
+    - Campo obligatorio | Required field
+    - Valor ausente | Missing value
+    - Historia clínica electrónica | Electronic health record
+  - 2 · Terminologías | Controlled terminologies {terminologias}
+    - SNOMED CT | SNOMED CT
+    - LOINC | LOINC
+    - UCUM | UCUM
+    - UMLS | UMLS
+    - MeSH | MeSH
+    - Informática médica | Health informatics
+  - 3 · Interoperabilidad semántica | Semantic interoperability {interoperabilidad-semantica}
+    - FHIR · Data types | FHIR · Data types
+      - FHIR Timing … FHIR uri | FHIR Timing … FHIR uri
+        - FHIR Timing | FHIR Timing
+        - FHIR code | FHIR code
+        - FHIR base64Binary | FHIR base64Binary
+        - FHIR url | FHIR url
+        - FHIR integer64 | FHIR integer64
+        - FHIR string | FHIR string
+        - FHIR dateTime | FHIR dateTime
+        - FHIR positiveInt | FHIR positiveInt
+        - FHIR decimal | FHIR decimal
+        - FHIR Attachment | FHIR Attachment
+        - FHIR uri | FHIR uri
+      - FHIR boolean … FHIR Duration | FHIR boolean … FHIR Duration
+        - FHIR boolean | FHIR boolean
+        - FHIR Coding | FHIR Coding
+        - FHIR Signature | FHIR Signature
+        - FHIR CodeableConcept | FHIR CodeableConcept
+        - FHIR Identifier | FHIR Identifier
+        - FHIR Quantity | FHIR Quantity
+        - FHIR Count | FHIR Count
+        - FHIR Ratio | FHIR Ratio
+        - FHIR Distance | FHIR Distance
+        - FHIR Age | FHIR Age
+        - FHIR Duration | FHIR Duration
+      - FHIR RatioRange … FHIR time | FHIR RatioRange … FHIR time
+        - FHIR RatioRange | FHIR RatioRange
+        - FHIR SampledData | FHIR SampledData
+        - FHIR Range | FHIR Range
+        - FHIR Money | FHIR Money
+        - FHIR SimpleQuantity | FHIR SimpleQuantity
+        - FHIR Period | FHIR Period
+        - FHIR Address | FHIR Address
+        - FHIR HumanName | FHIR HumanName
+        - FHIR ContactPoint | FHIR ContactPoint
+        - FHIR canonical | FHIR canonical
+        - FHIR time | FHIR time
+      - FHIR unsignedInt … FHIR uuid | FHIR unsignedInt … FHIR uuid
+        - FHIR unsignedInt | FHIR unsignedInt
+        - FHIR instant | FHIR instant
+        - FHIR markdown | FHIR markdown
+        - FHIR Annotation | FHIR Annotation
+        - FHIR date | FHIR date
+        - FHIR id | FHIR id
+        - FHIR integer | FHIR integer
+        - FHIR oid | FHIR oid
+        - FHIR uuid | FHIR uuid
+    - Conjunto de valores | Value set
+    - Sistema de códigos | Code system
+    - Mapa de conceptos | Concept map
+    - HL7 FHIR | Fast Healthcare Interoperability Resources
+  - 4 · Modelos de datos comunes | Common data models {modelos-de-datos-comunes}
+    - OMOP CDM | OMOP CDM
+    - PCORnet CDM | PCORnet CDM
+    - i2b2 | i2b2
+    - openEHR | openEHR
+    - CIE | International Classification of Diseases
+    - OMOP | Observational Medical Outcomes Partnership
+  - 5 · Medir discrepancias de codificación | Coding discrepancies {medir-discrepancias-de-codificacion}
+    - Código inválido | Invalid code
+    - Ambigüedad de mapeo | Mapping ambiguity
+    - Pérdida de granularidad | Granularity loss
+    - Cobertura terminológica | Terminology coverage
+    - DICOM | DICOM
 - Análisis descriptivo | Descriptive analysis
-  - 1 · Conteos y proporciones | Counts and proportions
-  - 2 · Distribuciones de medidas | Distributions of measurements
-  - 3 · Visualización de matrices | Heatmaps and matrix visualization
-  - 4 · Efectos de lote | Batch effects
-  - 5 · Cuantificar sesgos en datos educativos | Sampling bias in datasets
-  - Alineamiento de secuencias | Sequence alignment
-    - Algoritmo de Needleman-Wunsch | Needleman–Wunsch algorithm
-    - Algoritmo de Smith-Waterman | Smith–Waterman algorithm
-    - BLAST | BLAST (biotechnology)
-    - Matriz de sustitución | Substitution matrix
-  - Alineamiento múltiple | Multiple sequence alignment
-  - Filogenética | Computational phylogenetics
-  - Ensamblaje de genomas | Sequence assembly
-    - Grafo de De Bruijn | De Bruijn graph
-  - Expresión génica | Gene expression
-  - RNA-seq | RNA-Seq
-  - Efecto de lote | Batch effect
-  - Mapa de calor | Heat map
-  - Predicción de estructura de proteínas | Protein structure prediction
-    - AlphaFold
+  - 1 · Conteos y proporciones | Counts and proportions {conteos-y-proporciones}
+    - Frecuencia absoluta | Absolute frequency
+    - Frecuencia relativa | Relative frequency
+    - Denominador poblacional | Population denominator
+    - Proporción observada | Observed proportion
+    - Alineamiento de secuencias | Sequence alignment
+      - Algoritmo de Needleman-Wunsch | Needleman–Wunsch algorithm
+      - Algoritmo de Smith-Waterman | Smith–Waterman algorithm
+      - BLAST | BLAST (biotechnology)
+      - Matriz de sustitución | Substitution matrix
+    - Alineamiento múltiple | Multiple sequence alignment
+  - 2 · Distribuciones de medidas | Distributions of measurements {distribuciones-de-medidas}
+    - Medida de centro | Central tendency
+    - Dispersión robusta | Robust dispersion
+    - Asimetría | Skewness
+    - Percentil | Percentile
+    - Filogenética | Computational phylogenetics
+  - 3 · Visualización de matrices | Heatmaps and matrix visualization {visualizacion-de-matrices}
+    - Fila observacional | Observation row
+    - Columna de variable | Variable column
+    - Matriz de ausencias | Missingness matrix
+    - Escala cromática | Color scale
+    - Ensamblaje de genomas | Sequence assembly
+      - Grafo de De Bruijn | De Bruijn graph
+    - RNA-seq | RNA-Seq
+    - Mapa de calor | Heat map {mapa-de-calor-analisis-descriptivo}
+  - 4 · Efectos de lote | Batch effects {efectos-de-lote}
+    - Origen de lote | Batch origin
+    - Variación entre lotes | Between-batch variation
+    - Variación interna | Within-batch variation
+    - Confusión de fuente | Source confounding
+    - Expresión génica | Gene expression
+    - Efecto de lote | Batch effect
+  - 5 · Cuantificar sesgos en datos educativos | Sampling bias in datasets {cuantificar-sesgos-en-datos-educativos}
+    - Marco de referencia | Reference population
+    - Sesgo de participación | Participation bias
+    - Cobertura por grupo | Subgroup coverage
+    - Diferencia estandarizada | Standardized difference
+    - Predicción de estructura de proteínas | Protein structure prediction
+      - AlphaFold | AlphaFold
 - Redes y ontologías | Biological networks and ontologies
-  - 1 · Relaciones anotadas | Annotated relations
-  - 2 · Jerarquías | Hierarchies
-  - 3 · Grafos de conocimiento | Knowledge graphs
-  - 4 · Procedencia de afirmaciones | Provenance of assertions
-  - 5 · Comparar cobertura de ontologías | Ontology coverage
-  - Biología de sistemas | Systems biology
-  - Red de interacción de proteínas | Protein–protein interaction
-  - Red de regulación génica | Gene regulatory network
-  - Ontología génica | Gene Ontology
-  - Ontología biomédica | Biomedical ontology
-  - Rutas metabólicas | Metabolic pathway
-  - KEGG
-- Reproducibilidad | Reproducible research
-  - 1 · Diccionario de variables | Variable dictionary
-  - 2 · Versiones de datos | Data versioning
-  - 3 · Cuadernos reproducibles | Reproducible notebooks
-  - 4 · Privacidad y gobernanza | Privacy and data governance
-  - 5 · Auditar un análisis publicado | Auditing a published analysis
-  - Investigación reproducible | Reproducibility
-  - Principios FAIR | FAIR data
-  - Cuaderno Jupyter | Project Jupyter
-  - Snakemake
-  - Nextflow
-  - Bioconductor
-  - Conda | Conda (package manager)
-  - Contenedores para ciencia | Containerization in science
+  - 1 · Relaciones anotadas | Annotated relations {relaciones-anotadas}
+    - Sujeto anotado | Annotated subject
+    - Tipo de relación | Relation type
+    - Objeto anotado | Annotated object
+    - Referencia de evidencia | Evidence reference
+    - Red de interacción de proteínas | Protein–protein interaction
+  - 2 · Jerarquías | Hierarchies {jerarquias}
+    - Categoría superior | Parent category
+    - Subclase | Subclass
+    - Relación parte-todo | Part–whole relation
+    - Herencia múltiple de conceptos | Multiple inheritance
+    - Biología de sistemas | Systems biology
+    - Red de regulación génica | Gene regulatory network
+    - Rutas metabólicas | Metabolic pathway
+  - 3 · Grafos de conocimiento | Knowledge graphs {grafos-de-conocimiento}
+    - Identificador de concepto | Concept identifier
+    - Etiqueta preferida | Preferred label
+    - Sinónimo controlado | Controlled synonym
+    - Afirmación reificada | Reified statement
+    - Ontología génica | Gene Ontology
+  - 4 · Procedencia de afirmaciones | Provenance of assertions {procedencia-de-afirmaciones}
+    - PROV-O | PROV-O {prov-o-a45}
+      - prov:Entity | prov:Entity
+      - prov:Agent | prov:Agent
+      - prov:Activity | prov:Activity
+      - prov:wasDerivedFrom | prov:wasDerivedFrom
+      - prov:wasAttributedTo | prov:wasAttributedTo
+    - Fuente primaria | Primary source {fuente-primaria-a45}
+    - Fecha de anotación | Annotation date
+    - Identidad de curador | Curator identity
+    - KEGG | KEGG
+  - 5 · Comparar cobertura de ontologías | Ontology coverage {comparar-cobertura-de-ontologias}
+    - Solapamiento de términos | Term overlap
+    - Término huérfano | Orphan term
+    - Profundidad ontológica | Ontology depth
+    - Acuerdo de anotación | Annotation agreement
+    - Ontología biomédica | Biomedical ontology
+- Reproducibilidad | Reproducible research {reproducibilidad-bioinformatica-y-datos-biologicos}
+  - 1 · Diccionario de variables | Variable dictionary {diccionario-de-variables}
+    - Nombre de variable | Variable name
+    - Escala de medición | Level of measurement
+    - Valores permitidos | Permitted values
+    - Definición de ausencia | Missing value convention
+    - Nextflow | Nextflow
+  - 2 · Versiones de datos | Data versioning {versiones-de-datos}
+    - Versión de conjunto | Dataset release
+    - Historial de revisión | Revision history
+    - Instantánea de catálogo | Catalog snapshot
+    - Citación de datos | Data citation
+    - Principios FAIR | FAIR data
+  - 3 · Cuadernos reproducibles | Reproducible notebooks {cuadernos-reproducibles}
+    - Cuaderno parametrizado | Parameterized notebook
+    - Orden de ejecución | Execution order
+    - Registro de entorno | Environment record
+    - Salida congelada | Frozen output
+    - Investigación reproducible | Reproducibility
+    - Cuaderno Jupyter | Project Jupyter
+    - Snakemake | Snakemake
+    - Bioconductor | Bioconductor
+  - 4 · Privacidad y gobernanza | Privacy and data governance {privacidad-y-gobernanza}
+    - Acceso controlado | Controlled access
+    - Anonimización de informes | Report anonymization
+    - Consentimiento de uso | Use consent
+    - Revisión ética | Ethics review
+    - Conda | Conda (package manager)
+  - 5 · Auditar un análisis publicado | Auditing a published analysis {auditar-un-analisis-publicado}
+    - Disponibilidad de datos | Data availability
+    - Disponibilidad de código | Code availability
+    - Correspondencia de tablas | Table concordance
+    - Registro de discrepancias | Discrepancy log
+    - Contenedores para ciencia | Containerization in science

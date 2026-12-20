@@ -3,43 +3,357 @@ area: 64
 base: 04, 07, 12
 nota: Empieza por Matemática discreta y álgebra abstracta, Probabilidad, estadística y causalidad, Estructuras de datos y algoritmos.
 prueba: Compara una red observada con grafos aleatorios del mismo tamaño y estima la incertidumbre de sus medidas de centralidad.
-materiales: 84, 224, 247
+materiales: 84, 224, 247, 509, 510, 511, 512
 ---
 # Ciencia de redes | Network science
 
 - Redes complejas | Complex network
-  - 1 · Grado de un nodo | Degree (graph theory)
-  - 2 · Distribución de grados | Degree distribution
-  - 3 · Coeficiente de agrupamiento | Clustering coefficient
-  - 4 · Redes multicapa | Multilayer network
-  - 5 · Comparar escalas de conectividad | Connectivity scaling
+  - 1 · Grado de un nodo | Degree (graph theory) {grado-de-un-nodo}
+    - Grado de entrada | In-degree
+    - Grado de salida | Out-degree
+    - Fuerza de nodo | Node strength
+    - NetworkX · Classic | NetworkX · Classic
+      - networkx.generators.classic.balanced_tree … networkx.generators.classic.full_rary_tree | networkx.generators.classic.balanced_tree … networkx.generators.classic.full_rary_tree
+        - networkx.generators.classic.balanced_tree | networkx.generators.classic.balanced_tree
+        - networkx.generators.classic.barbell_graph | networkx.generators.classic.barbell_graph
+        - networkx.generators.classic.binomial_tree | networkx.generators.classic.binomial_tree
+        - networkx.generators.classic.complete_graph | networkx.generators.classic.complete_graph
+        - networkx.generators.classic.complete_multipartite_graph | networkx.generators.classic.complete_multipartite_graph
+        - networkx.generators.classic.circular_ladder_graph | networkx.generators.classic.circular_ladder_graph
+        - networkx.generators.classic.circulant_graph | networkx.generators.classic.circulant_graph
+        - networkx.generators.classic.cycle_graph | networkx.generators.classic.cycle_graph
+        - networkx.generators.classic.dorogovtsev_goltsev_mendes_graph | networkx.generators.classic.dorogovtsev_goltsev_mendes_graph
+        - networkx.generators.classic.empty_graph | networkx.generators.classic.empty_graph
+        - networkx.generators.classic.full_rary_tree | networkx.generators.classic.full_rary_tree
+      - networkx.generators.classic.kneser_graph … networkx.generators.classic.wheel_graph | networkx.generators.classic.kneser_graph … networkx.generators.classic.wheel_graph
+        - networkx.generators.classic.kneser_graph | networkx.generators.classic.kneser_graph
+        - networkx.generators.classic.ladder_graph | networkx.generators.classic.ladder_graph
+        - networkx.generators.classic.lollipop_graph | networkx.generators.classic.lollipop_graph
+        - networkx.generators.classic.null_graph | networkx.generators.classic.null_graph
+        - networkx.generators.classic.path_graph | networkx.generators.classic.path_graph
+        - networkx.generators.classic.star_graph | networkx.generators.classic.star_graph
+        - networkx.generators.classic.tadpole_graph | networkx.generators.classic.tadpole_graph
+        - networkx.generators.classic.trivial_graph | networkx.generators.classic.trivial_graph
+        - networkx.generators.classic.turan_graph | networkx.generators.classic.turan_graph
+        - networkx.generators.classic.wheel_graph | networkx.generators.classic.wheel_graph
+  - 2 · Distribución de grados | Degree distribution {distribucion-de-grados}
+    - Ley de potencias | Power law {ley-de-potencias-a64}
+    - Distribución acumulada complementaria | Complementary cumulative distribution
+    - Secuencia de grados | Degree sequence
+    - NetworkX · Degree Sequence | NetworkX · Degree Sequence
+      - networkx.generators.degree_seq.configuration_model | networkx.generators.degree_seq.configuration_model
+      - networkx.generators.degree_seq.directed_configuration_model | networkx.generators.degree_seq.directed_configuration_model
+      - networkx.generators.degree_seq.expected_degree_graph | networkx.generators.degree_seq.expected_degree_graph
+      - networkx.generators.degree_seq.havel_hakimi_graph | networkx.generators.degree_seq.havel_hakimi_graph
+      - networkx.generators.degree_seq.directed_havel_hakimi_graph | networkx.generators.degree_seq.directed_havel_hakimi_graph
+      - networkx.generators.degree_seq.degree_sequence_tree | networkx.generators.degree_seq.degree_sequence_tree
+      - networkx.generators.degree_seq.random_degree_sequence_graph | networkx.generators.degree_seq.random_degree_sequence_graph
+  - 3 · Coeficiente de agrupamiento | Clustering coefficient {coeficiente-de-agrupamiento}
+    - Triángulos locales | Local triangles
+    - Transitividad de red | Network transitivity
+    - Coeficiente ponderado | Weighted clustering
+    - NetworkX · Random Clustered | NetworkX · Random Clustered
+      - networkx.generators.random_clustered.random_clustered_graph | networkx.generators.random_clustered.random_clustered_graph
+  - 4 · Redes multicapa | Multilayer network {redes-multicapa}
+    - Capa de red compleja | Network layer
+    - Red multiplex | Multiplex network
+    - Arista intercapa | Interlayer edge
+    - Acoplamiento entre capas | Interlayer coupling
+  - 5 · Comparar escalas de conectividad | Connectivity scaling {comparar-escalas-de-conectividad}
+    - Diámetro efectivo | Effective diameter
+    - Longitud de camino media | Average path length
+    - Componente gigante | Giant component
+    - NetworkX · Small | NetworkX · Small
+      - networkx.generators.small.LCF_graph … networkx.generators.small.generalized_petersen_graph | networkx.generators.small.LCF_graph … networkx.generators.small.generalized_petersen_graph
+        - networkx.generators.small.LCF_graph | networkx.generators.small.LCF_graph
+        - networkx.generators.small.bull_graph | networkx.generators.small.bull_graph
+        - networkx.generators.small.chvatal_graph | networkx.generators.small.chvatal_graph
+        - networkx.generators.small.cubical_graph | networkx.generators.small.cubical_graph
+        - networkx.generators.small.desargues_graph | networkx.generators.small.desargues_graph
+        - networkx.generators.small.diamond_graph | networkx.generators.small.diamond_graph
+        - networkx.generators.small.dodecahedral_graph | networkx.generators.small.dodecahedral_graph
+        - networkx.generators.small.frucht_graph | networkx.generators.small.frucht_graph
+        - networkx.generators.small.generalized_petersen_graph | networkx.generators.small.generalized_petersen_graph
+      - networkx.generators.small.heawood_graph … networkx.generators.small.pappus_graph | networkx.generators.small.heawood_graph … networkx.generators.small.pappus_graph
+        - networkx.generators.small.heawood_graph | networkx.generators.small.heawood_graph
+        - networkx.generators.small.hoffman_singleton_graph | networkx.generators.small.hoffman_singleton_graph
+        - networkx.generators.small.house_graph | networkx.generators.small.house_graph
+        - networkx.generators.small.house_x_graph | networkx.generators.small.house_x_graph
+        - networkx.generators.small.icosahedral_graph | networkx.generators.small.icosahedral_graph
+        - networkx.generators.small.krackhardt_kite_graph | networkx.generators.small.krackhardt_kite_graph
+        - networkx.generators.small.moebius_kantor_graph | networkx.generators.small.moebius_kantor_graph
+        - networkx.generators.small.octahedral_graph | networkx.generators.small.octahedral_graph
+        - networkx.generators.small.pappus_graph | networkx.generators.small.pappus_graph
+      - networkx.generators.small.petersen_graph … networkx.generators.small.tutte_graph | networkx.generators.small.petersen_graph … networkx.generators.small.tutte_graph
+        - networkx.generators.small.petersen_graph | networkx.generators.small.petersen_graph
+        - networkx.generators.small.sedgewick_maze_graph | networkx.generators.small.sedgewick_maze_graph
+        - networkx.generators.small.shrikhande_graph | networkx.generators.small.shrikhande_graph
+        - networkx.generators.small.tetrahedral_graph | networkx.generators.small.tetrahedral_graph
+        - networkx.generators.small.truncated_cube_graph | networkx.generators.small.truncated_cube_graph
+        - networkx.generators.small.truncated_tetrahedron_graph | networkx.generators.small.truncated_tetrahedron_graph
+        - networkx.generators.small.tutte_graph | networkx.generators.small.tutte_graph
 - Centralidad | Centrality
-  - 1 · Grado local | Degree centrality
-  - 2 · Cercanía | Closeness centrality
-  - 3 · Intermediación | Betweenness centrality
-  - 4 · Centralidad espectral | Eigenvector centrality
-  - 5 · Medir estabilidad del ranking | Ranking stability
+  - 1 · Grado local | Degree centrality {grado-local}
+    - Vecindario abierto | Open neighborhood
+    - Vecindario cerrado | Closed neighborhood
+    - Grado normalizado | Normalized degree
+    - NetworkX · Ego Graph | NetworkX · Ego Graph
+      - networkx.generators.ego.ego_graph | networkx.generators.ego.ego_graph
+  - 2 · Cercanía | Closeness centrality {cercania}
+    - Distancia geodésica | Geodesic distance
+    - Cercanía armónica | Harmonic centrality
+    - Excentricidad | Eccentricity
+    - Lejanía | Farness
+  - 3 · Intermediación | Betweenness centrality {intermediacion}
+    - Intermediación de arista | Edge betweenness
+    - Caminos geodésicos | Geodesic paths
+    - Brandes | Brandes
+    - Intermediación de flujo | Flow betweenness
+  - 4 · Centralidad espectral | Eigenvector centrality {centralidad-espectral}
+    - Vector propio principal | Principal eigenvector
+    - Centralidad Katz | Katz centrality
+    - Centralidad alfa | Alpha centrality
+    - NetworkX · Centrality | NetworkX · Centrality
+      - networkx.algorithms.centrality.degree_centrality … networkx.algorithms.centrality.information_centrality | networkx.algorithms.centrality.degree_centrality … networkx.algorithms.centrality.information_centrality
+        - networkx.algorithms.centrality.degree_centrality | networkx.algorithms.centrality.degree_centrality
+        - networkx.algorithms.centrality.in_degree_centrality | networkx.algorithms.centrality.in_degree_centrality
+        - networkx.algorithms.centrality.out_degree_centrality | networkx.algorithms.centrality.out_degree_centrality
+        - networkx.algorithms.centrality.eigenvector_centrality | networkx.algorithms.centrality.eigenvector_centrality
+        - networkx.algorithms.centrality.eigenvector_centrality_numpy | networkx.algorithms.centrality.eigenvector_centrality_numpy
+        - networkx.algorithms.centrality.katz_centrality | networkx.algorithms.centrality.katz_centrality
+        - networkx.algorithms.centrality.katz_centrality_numpy | networkx.algorithms.centrality.katz_centrality_numpy
+        - networkx.algorithms.centrality.closeness_centrality | networkx.algorithms.centrality.closeness_centrality
+        - networkx.algorithms.centrality.incremental_closeness_centrality | networkx.algorithms.centrality.incremental_closeness_centrality
+        - networkx.algorithms.centrality.current_flow_closeness_centrality | networkx.algorithms.centrality.current_flow_closeness_centrality
+        - networkx.algorithms.centrality.information_centrality | networkx.algorithms.centrality.information_centrality
+      - networkx.algorithms.centrality.betweenness_centrality … networkx.algorithms.centrality.group_betweenness_centrality | networkx.algorithms.centrality.betweenness_centrality … networkx.algorithms.centrality.group_betweenness_centrality
+        - networkx.algorithms.centrality.betweenness_centrality | networkx.algorithms.centrality.betweenness_centrality
+        - networkx.algorithms.centrality.betweenness_centrality_subset | networkx.algorithms.centrality.betweenness_centrality_subset
+        - networkx.algorithms.centrality.edge_betweenness_centrality | networkx.algorithms.centrality.edge_betweenness_centrality
+        - networkx.algorithms.centrality.edge_betweenness_centrality_subset | networkx.algorithms.centrality.edge_betweenness_centrality_subset
+        - networkx.algorithms.centrality.current_flow_betweenness_centrality | networkx.algorithms.centrality.current_flow_betweenness_centrality
+        - networkx.algorithms.centrality.edge_current_flow_betweenness_centrality | networkx.algorithms.centrality.edge_current_flow_betweenness_centrality
+        - networkx.algorithms.centrality.approximate_current_flow_betweenness_centrality | networkx.algorithms.centrality.approximate_current_flow_betweenness_centrality
+        - networkx.algorithms.centrality.current_flow_betweenness_centrality_subset | networkx.algorithms.centrality.current_flow_betweenness_centrality_subset
+        - networkx.algorithms.centrality.edge_current_flow_betweenness_centrality_subset | networkx.algorithms.centrality.edge_current_flow_betweenness_centrality_subset
+        - networkx.algorithms.centrality.communicability_betweenness_centrality | networkx.algorithms.centrality.communicability_betweenness_centrality
+        - networkx.algorithms.centrality.group_betweenness_centrality | networkx.algorithms.centrality.group_betweenness_centrality
+      - networkx.algorithms.centrality.group_closeness_centrality … networkx.algorithms.centrality.harmonic_centrality | networkx.algorithms.centrality.group_closeness_centrality … networkx.algorithms.centrality.harmonic_centrality
+        - networkx.algorithms.centrality.group_closeness_centrality | networkx.algorithms.centrality.group_closeness_centrality
+        - networkx.algorithms.centrality.group_degree_centrality | networkx.algorithms.centrality.group_degree_centrality
+        - networkx.algorithms.centrality.group_in_degree_centrality | networkx.algorithms.centrality.group_in_degree_centrality
+        - networkx.algorithms.centrality.group_out_degree_centrality | networkx.algorithms.centrality.group_out_degree_centrality
+        - networkx.algorithms.centrality.prominent_group | networkx.algorithms.centrality.prominent_group
+        - networkx.algorithms.centrality.load_centrality | networkx.algorithms.centrality.load_centrality
+        - networkx.algorithms.centrality.edge_load_centrality | networkx.algorithms.centrality.edge_load_centrality
+        - networkx.algorithms.centrality.subgraph_centrality | networkx.algorithms.centrality.subgraph_centrality
+        - networkx.algorithms.centrality.subgraph_centrality_exp | networkx.algorithms.centrality.subgraph_centrality_exp
+        - networkx.algorithms.centrality.estrada_index | networkx.algorithms.centrality.estrada_index
+        - networkx.algorithms.centrality.harmonic_centrality | networkx.algorithms.centrality.harmonic_centrality
+      - networkx.algorithms.centrality.dispersion … networkx.algorithms.centrality.laplacian_centrality | networkx.algorithms.centrality.dispersion … networkx.algorithms.centrality.laplacian_centrality
+        - networkx.algorithms.centrality.dispersion | networkx.algorithms.centrality.dispersion
+        - networkx.algorithms.centrality.local_reaching_centrality | networkx.algorithms.centrality.local_reaching_centrality
+        - networkx.algorithms.centrality.global_reaching_centrality | networkx.algorithms.centrality.global_reaching_centrality
+        - networkx.algorithms.centrality.percolation_centrality | networkx.algorithms.centrality.percolation_centrality
+        - networkx.algorithms.centrality.second_order_centrality | networkx.algorithms.centrality.second_order_centrality
+        - networkx.algorithms.centrality.trophic_levels | networkx.algorithms.centrality.trophic_levels
+        - networkx.algorithms.centrality.trophic_differences | networkx.algorithms.centrality.trophic_differences
+        - networkx.algorithms.centrality.trophic_incoherence_parameter | networkx.algorithms.centrality.trophic_incoherence_parameter
+        - networkx.algorithms.centrality.voterank | networkx.algorithms.centrality.voterank
+        - networkx.algorithms.centrality.laplacian_centrality | networkx.algorithms.centrality.laplacian_centrality
+  - 5 · Medir estabilidad del ranking | Ranking stability {medir-estabilidad-del-ranking}
+    - Concordancia de orden | Rank agreement
+    - Solapamiento top-k | Top-k overlap
+    - Estabilidad por borrado de aristas | Edge removal stability
+    - Sensibilidad al muestreo | Sampling sensitivity
 - Grafos aleatorios | Random graph
-  - 1 · Aristas aleatorias | Random edges
-  - 2 · Erdős–Rényi | Erdős–Rényi model
-  - 3 · Watts–Strogatz | Watts–Strogatz model
-  - 4 · Enlace preferencial | Preferential attachment
-  - 5 · Contrastar modelos nulos | Network null model
+  - 1 · Aristas aleatorias | Random edges {aristas-aleatorias}
+    - Probabilidad de arista | Edge probability
+    - Grafo simple aleatorio | Simple random graph
+    - Conectividad esperada | Expected connectivity
+    - NetworkX · Random Graphs | NetworkX · Random Graphs
+      - networkx.generators.random_graphs.fast_gnp_random_graph … networkx.generators.random_graphs.random_regular_graph | networkx.generators.random_graphs.fast_gnp_random_graph … networkx.generators.random_graphs.random_regular_graph
+        - networkx.generators.random_graphs.fast_gnp_random_graph | networkx.generators.random_graphs.fast_gnp_random_graph
+        - networkx.generators.random_graphs.gnp_random_graph | networkx.generators.random_graphs.gnp_random_graph
+        - networkx.generators.random_graphs.dense_gnm_random_graph | networkx.generators.random_graphs.dense_gnm_random_graph
+        - networkx.generators.random_graphs.gnm_random_graph | networkx.generators.random_graphs.gnm_random_graph
+        - networkx.generators.random_graphs.erdos_renyi_graph | networkx.generators.random_graphs.erdos_renyi_graph
+        - networkx.generators.random_graphs.binomial_graph | networkx.generators.random_graphs.binomial_graph
+        - networkx.generators.random_graphs.newman_watts_strogatz_graph | networkx.generators.random_graphs.newman_watts_strogatz_graph
+        - networkx.generators.random_graphs.watts_strogatz_graph | networkx.generators.random_graphs.watts_strogatz_graph
+        - networkx.generators.random_graphs.connected_watts_strogatz_graph | networkx.generators.random_graphs.connected_watts_strogatz_graph
+        - networkx.generators.random_graphs.random_regular_graph | networkx.generators.random_graphs.random_regular_graph
+      - networkx.generators.random_graphs.barabasi_albert_graph … networkx.generators.random_graphs.random_powerlaw_tree_sequence | networkx.generators.random_graphs.barabasi_albert_graph … networkx.generators.random_graphs.random_powerlaw_tree_sequence
+        - networkx.generators.random_graphs.barabasi_albert_graph | networkx.generators.random_graphs.barabasi_albert_graph
+        - networkx.generators.random_graphs.dual_barabasi_albert_graph | networkx.generators.random_graphs.dual_barabasi_albert_graph
+        - networkx.generators.random_graphs.extended_barabasi_albert_graph | networkx.generators.random_graphs.extended_barabasi_albert_graph
+        - networkx.generators.random_graphs.powerlaw_cluster_graph | networkx.generators.random_graphs.powerlaw_cluster_graph
+        - networkx.generators.random_graphs.random_kernel_graph | networkx.generators.random_graphs.random_kernel_graph
+        - networkx.generators.random_graphs.random_k_lift | networkx.generators.random_graphs.random_k_lift
+        - networkx.generators.random_graphs.random_lobster_graph | networkx.generators.random_graphs.random_lobster_graph
+        - networkx.generators.random_graphs.random_shell_graph | networkx.generators.random_graphs.random_shell_graph
+        - networkx.generators.random_graphs.random_powerlaw_tree | networkx.generators.random_graphs.random_powerlaw_tree
+        - networkx.generators.random_graphs.random_powerlaw_tree_sequence | networkx.generators.random_graphs.random_powerlaw_tree_sequence
+  - 2 · Erdős–Rényi | Erdős–Rényi model {erdosrenyi}
+    - G(n p) | G(n p)
+    - G(n m) | G(n m)
+    - Umbral de conectividad | Connectivity threshold
+    - Transición de fase | Phase transition
+  - 3 · Watts–Strogatz | Watts–Strogatz model {wattsstrogatz}
+    - Anillo regular | Ring lattice
+    - Probabilidad de reconexión | Rewiring probability
+    - Mundo pequeño | Small-world network {mundo-pequeno-a64}
+    - NetworkX · Lattice | NetworkX · Lattice
+      - networkx.generators.lattice.grid_2d_graph | networkx.generators.lattice.grid_2d_graph
+      - networkx.generators.lattice.grid_graph | networkx.generators.lattice.grid_graph
+      - networkx.generators.lattice.hexagonal_lattice_graph | networkx.generators.lattice.hexagonal_lattice_graph
+      - networkx.generators.lattice.hypercube_graph | networkx.generators.lattice.hypercube_graph
+      - networkx.generators.lattice.triangular_lattice_graph | networkx.generators.lattice.triangular_lattice_graph
+  - 4 · Enlace preferencial | Preferential attachment {enlace-preferencial}
+    - Barabási-Albert | Barabási-Albert
+    - Modelo de aptitud | Fitness model
+    - Conexión acumulativa | Cumulative advantage
+    - NetworkX · Directed | NetworkX · Directed
+      - networkx.generators.directed.gn_graph | networkx.generators.directed.gn_graph
+      - networkx.generators.directed.gnr_graph | networkx.generators.directed.gnr_graph
+      - networkx.generators.directed.gnc_graph | networkx.generators.directed.gnc_graph
+      - networkx.generators.directed.random_k_out_graph | networkx.generators.directed.random_k_out_graph
+      - networkx.generators.directed.scale_free_graph | networkx.generators.directed.scale_free_graph
+  - 5 · Contrastar modelos nulos | Network null model {contrastar-modelos-nulos}
+    - Modelo de configuración | Configuration model
+    - Reasignación de extremos | Edge rewiring
+    - Permutación de etiquetas | Label permutation
+    - NetworkX · Geometric | NetworkX · Geometric
+      - networkx.generators.geometric.geometric_edges | networkx.generators.geometric.geometric_edges
+      - networkx.generators.geometric.geographical_threshold_graph | networkx.generators.geometric.geographical_threshold_graph
+      - networkx.generators.geometric.navigable_small_world_graph | networkx.generators.geometric.navigable_small_world_graph
+      - networkx.generators.geometric.random_geometric_graph | networkx.generators.geometric.random_geometric_graph
+      - networkx.generators.geometric.soft_random_geometric_graph | networkx.generators.geometric.soft_random_geometric_graph
+      - networkx.generators.geometric.thresholded_random_geometric_graph | networkx.generators.geometric.thresholded_random_geometric_graph
+      - networkx.generators.geometric.waxman_graph | networkx.generators.geometric.waxman_graph
+      - networkx.generators.geometric.geometric_soft_configuration_graph | networkx.generators.geometric.geometric_soft_configuration_graph
 - Comunidades | Community structure {comunidades-a64}
-  - 1 · Partición de nodos | Graph partition
+  - 1 · Partición de nodos | Graph partition {particion-de-nodos}
+    - Comunidad disjunta | Disjoint community
+    - Comunidad solapada | Overlapping community
+    - Corte de grafo | Graph cut
+    - NetworkX · Community | NetworkX · Community
+      - networkx.generators.community.caveman_graph | networkx.generators.community.caveman_graph
+      - networkx.generators.community.connected_caveman_graph | networkx.generators.community.connected_caveman_graph
+      - networkx.generators.community.gaussian_random_partition_graph | networkx.generators.community.gaussian_random_partition_graph
+      - networkx.generators.community.LFR_benchmark_graph | networkx.generators.community.LFR_benchmark_graph
+      - networkx.generators.community.planted_partition_graph | networkx.generators.community.planted_partition_graph
+      - networkx.generators.community.random_partition_graph | networkx.generators.community.random_partition_graph
+      - networkx.generators.community.relaxed_caveman_graph | networkx.generators.community.relaxed_caveman_graph
+      - networkx.generators.community.ring_of_cliques | networkx.generators.community.ring_of_cliques
+      - networkx.generators.community.stochastic_block_model | networkx.generators.community.stochastic_block_model
+      - networkx.generators.community.windmill_graph | networkx.generators.community.windmill_graph
   - 2 · Modularidad | Modularity (networks) {modularidad-a64}
-  - 3 · Método de Louvain | Louvain method
-  - 4 · Bloques estocásticos | Stochastic block model
-  - 5 · Comparar resoluciones comunitarias | Resolution limit
+    - Ganancia de modularidad | Modularity gain
+    - Matriz de modularidad | Modularity matrix
+    - Parámetro de resolución | Resolution parameter
+    - Límite de resolución | Resolution limit
+  - 3 · Método de Louvain | Louvain method {metodo-de-louvain}
+    - Movimiento local | Local moving
+    - Agregación de comunidades | Community aggregation
+    - Leiden | Leiden
+    - NetworkX · Communities | NetworkX · Communities
+      - networkx.algorithms.community.bipartitions.kernighan_lin_bisection … networkx.algorithms.community.lukes.lukes_partitioning | networkx.algorithms.community.bipartitions.kernighan_lin_bisection … networkx.algorithms.community.lukes.lukes_partitioning
+        - networkx.algorithms.community.bipartitions.kernighan_lin_bisection | networkx.algorithms.community.bipartitions.kernighan_lin_bisection
+        - networkx.algorithms.community.bipartitions.spectral_modularity_bipartition | networkx.algorithms.community.bipartitions.spectral_modularity_bipartition
+        - networkx.algorithms.community.bipartitions.greedy_node_swap_bipartition | networkx.algorithms.community.bipartitions.greedy_node_swap_bipartition
+        - networkx.algorithms.community.divisive.edge_betweenness_partition | networkx.algorithms.community.divisive.edge_betweenness_partition
+        - networkx.algorithms.community.divisive.edge_current_flow_betweenness_partition | networkx.algorithms.community.divisive.edge_current_flow_betweenness_partition
+        - networkx.algorithms.community.kclique.k_clique_communities | networkx.algorithms.community.kclique.k_clique_communities
+        - networkx.algorithms.community.modularity_max.greedy_modularity_communities | networkx.algorithms.community.modularity_max.greedy_modularity_communities
+        - networkx.algorithms.community.modularity_max.naive_greedy_modularity_communities | networkx.algorithms.community.modularity_max.naive_greedy_modularity_communities
+        - networkx.algorithms.community.lukes.lukes_partitioning | networkx.algorithms.community.lukes.lukes_partitioning
+      - networkx.algorithms.community.label_propagation.asyn_lpa_communities … networkx.algorithms.community.asyn_fluid.asyn_fluidc | networkx.algorithms.community.label_propagation.asyn_lpa_communities … networkx.algorithms.community.asyn_fluid.asyn_fluidc
+        - networkx.algorithms.community.label_propagation.asyn_lpa_communities | networkx.algorithms.community.label_propagation.asyn_lpa_communities
+        - networkx.algorithms.community.label_propagation.label_propagation_communities | networkx.algorithms.community.label_propagation.label_propagation_communities
+        - networkx.algorithms.community.label_propagation.fast_label_propagation_communities | networkx.algorithms.community.label_propagation.fast_label_propagation_communities
+        - networkx.algorithms.community.local.greedy_source_expansion | networkx.algorithms.community.local.greedy_source_expansion
+        - networkx.algorithms.community.louvain.louvain_communities | networkx.algorithms.community.louvain.louvain_communities
+        - networkx.algorithms.community.louvain.louvain_partitions | networkx.algorithms.community.louvain.louvain_partitions
+        - networkx.algorithms.community.leiden.leiden_communities | networkx.algorithms.community.leiden.leiden_communities
+        - networkx.algorithms.community.leiden.leiden_partitions | networkx.algorithms.community.leiden.leiden_partitions
+        - networkx.algorithms.community.asyn_fluid.asyn_fluidc | networkx.algorithms.community.asyn_fluid.asyn_fluidc
+      - networkx.algorithms.community.quality.modularity … networkx.algorithms.community.community_utils.is_cover | networkx.algorithms.community.quality.modularity … networkx.algorithms.community.community_utils.is_cover
+        - networkx.algorithms.community.quality.modularity | networkx.algorithms.community.quality.modularity
+        - networkx.algorithms.community.quality.overlapping_modularity | networkx.algorithms.community.quality.overlapping_modularity
+        - networkx.algorithms.community.quality.constant_potts_model | networkx.algorithms.community.quality.constant_potts_model
+        - networkx.algorithms.community.quality.partition_quality | networkx.algorithms.community.quality.partition_quality
+        - networkx.algorithms.community.centrality.girvan_newman | networkx.algorithms.community.centrality.girvan_newman
+        - networkx.algorithms.community.community_utils.is_partition | networkx.algorithms.community.community_utils.is_partition
+        - networkx.algorithms.community.community_utils.is_cover | networkx.algorithms.community.community_utils.is_cover
+  - 4 · Bloques estocásticos | Stochastic block model {bloques-estocasticos}
+    - SBM | SBM
+    - SBM corregido por grado | Degree-corrected SBM
+    - Bloque anidado | Nested block model
+    - Bloques mixtos | Mixed membership model
+  - 5 · Comparar resoluciones comunitarias | Resolution limit {comparar-resoluciones-comunitarias}
+    - NMI | NMI {nmi-a64}
+    - Información de variación | Variation of information
+    - Índice de Jaccard | Jaccard index
+    - Consenso de particiones | Consensus clustering
 - Difusión de información | Information diffusion {difusion-de-informacion-a64}
-  - 1 · Vecindad local | Neighborhood (graph theory)
-  - 2 · Cascadas de adopción | Information cascade
-  - 3 · Modelo de umbral | Threshold model
-  - 4 · Dinámica de consenso | Consensus dynamics
-  - 5 · Medir velocidad de difusión | Diffusion speed
+  - 1 · Vecindad local | Neighborhood (graph theory) {vecindad-local}
+    - Vecino activo | Active neighbor
+    - Estado de adopción | Adoption state
+    - Influencia social | Social influence
+    - Peso de vínculo | Tie weight
+  - 2 · Cascadas de adopción | Information cascade {cascadas-de-adopcion}
+    - Cascada independiente | Independent cascade
+    - Árbol de propagación | Diffusion tree
+    - Profundidad de cascada | Cascade depth
+    - Ancho de cascada | Cascade width
+  - 3 · Modelo de umbral | Threshold model {modelo-de-umbral}
+    - Umbral lineal | Linear threshold
+    - Umbral heterogéneo | Heterogeneous threshold
+    - Masa crítica | Critical mass
+    - Adopción colectiva | Collective adoption
+  - 4 · Dinámica de consenso | Consensus dynamics {dinamica-de-consenso}
+    - Modelo de DeGroot | DeGroot model
+    - Modelo del votante | Voter model
+    - Confianza acotada | Bounded confidence
+    - Consenso promedio | Average consensus
+  - 5 · Medir velocidad de difusión | Diffusion speed {medir-velocidad-de-difusion}
+    - Tiempo de adopción | Adoption time
+    - Alcance acumulado | Cumulative reach
+    - Tiempo hasta consenso | Time to consensus
+    - Velocidad de cascada | Cascade speed
 - Redes de información | Information network
-  - 1 · Hipervínculos | Hyperlink
-  - 2 · Red de citación | Citation network
+  - 1 · Hipervínculos | Hyperlink {hipervinculos}
+    - Grafo web | Web graph
+    - Nodo colgante | Dangling node
+    - Vecino entrante | In-neighbor
+    - NetworkX · AS graph | NetworkX · AS graph
+      - networkx.generators.internet_as_graphs.random_internet_as_graph | networkx.generators.internet_as_graphs.random_internet_as_graph
+  - 2 · Red de citación | Citation network {red-de-citacion}
+    - Acoplamiento bibliográfico | Bibliographic coupling
+    - Cocitación | Co-citation
+    - Red de coautoría | Co-authorship network
+    - Red bipartita | Bipartite network
   - 3 · PageRank | PageRank {pagerank-a64}
-  - 4 · Redes temporales | Temporal network
-  - 5 · Comparar evolución de enlaces | Link dynamics
+    - Factor de amortiguación | Damping factor
+    - Vector de personalización | Personalization vector
+    - HITS | HITS
+    - SALSA | SALSA
+  - 4 · Redes temporales | Temporal network {redes-temporales}
+    - Enlace temporal | Temporal edge
+    - Camino causal | Time-respecting path
+    - Ventana de agregación | Aggregation window
+    - Instantánea de red | Network snapshot
+  - 5 · Comparar evolución de enlaces | Link dynamics {comparar-evolucion-de-enlaces}
+    - NetworkX · Link prediction | NetworkX · Link prediction
+      - networkx.algorithms.link_prediction.resource_allocation_index | networkx.algorithms.link_prediction.resource_allocation_index
+      - networkx.algorithms.link_prediction.jaccard_coefficient | networkx.algorithms.link_prediction.jaccard_coefficient
+      - networkx.algorithms.link_prediction.adamic_adar_index | networkx.algorithms.link_prediction.adamic_adar_index
+      - networkx.algorithms.link_prediction.preferential_attachment | networkx.algorithms.link_prediction.preferential_attachment
+      - networkx.algorithms.link_prediction.cn_soundarajan_hopcroft | networkx.algorithms.link_prediction.cn_soundarajan_hopcroft
+      - networkx.algorithms.link_prediction.ra_index_soundarajan_hopcroft | networkx.algorithms.link_prediction.ra_index_soundarajan_hopcroft
+      - networkx.algorithms.link_prediction.within_inter_cluster | networkx.algorithms.link_prediction.within_inter_cluster
+      - networkx.algorithms.link_prediction.common_neighbor_centrality | networkx.algorithms.link_prediction.common_neighbor_centrality
+    - Adamic-Adar | Adamic-Adar
+    - Enlace persistente | Persistent link
+    - Rotación de aristas | Edge turnover

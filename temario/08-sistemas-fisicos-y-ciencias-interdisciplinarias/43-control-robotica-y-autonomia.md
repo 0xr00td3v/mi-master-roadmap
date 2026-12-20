@@ -3,108 +3,412 @@ area: 43
 base: 06, 17, 33, 08
 nota: Si usas hardware, añade 42. Para navegación visual, añade 40.
 prueba: Simula un robot que sigue una trayectoria. Añade ruido a los sensores y mide error de posición y tiempo de recuperación.
-materiales: 187, 185, 186, 188, 182
+materiales: 187, 185, 186, 188, 182, 492, 493, 494, 319, 320, 321, 322, 323, 324, 357, 358, 361, 362, 365, 366
 ---
 # Control, robótica y autonomía | Control, robotics and autonomy
 
 - Control | Control theory
-  - 1 · Referencia y error | Reference and error
-  - 2 · Realimentación y PID | Feedback and PID controller
-  - 3 · Espacio de estados | State-space representation
-  - 4 · Control óptimo y predictivo | Optimal control and model predictive control
-  - 5 · Evaluar estabilidad ante perturbaciones | Stability under disturbances
-  - Teoría de control | Control theory
-  - Lazo abierto y lazo cerrado | Open-loop controller
-  - Función de transferencia | Transfer function
-  - Diagrama de bloques | Block diagram
-  - Controlador PID | Proportional–integral–derivative controller
-    - Sintonización de Ziegler-Nichols | Ziegler–Nichols method
-    - Saturación integral | Integral windup
-  - Estabilidad | Stability theory
-    - Criterio de Routh-Hurwitz | Routh–Hurwitz stability criterion
-    - Estabilidad de Lyapunov | Lyapunov stability
-  - Lugar de las raíces | Root locus analysis
-  - Diagrama de Bode | Bode plot
-  - Controlabilidad | Controllability
-  - Observabilidad | Observability
-  - Regulador cuadrático lineal | Linear–quadratic regulator
-  - Control predictivo por modelo | Model predictive control
-  - Control adaptativo | Adaptive control
-  - Control robusto | Robust control
+  - 1 · Referencia y error | Reference and error {referencia-y-error}
+    - Consigna | Setpoint
+    - Salida controlada | Controlled output
+    - Error estacionario | Steady-state error
+    - Control · System Creation | Control · System Creation
+      - control.ss … control.canonical_form | control.ss … control.canonical_form
+        - control.ss | control.ss
+        - control.tf | control.tf
+        - control.frd | control.frd
+        - control.nlsys | control.nlsys
+        - control.zpk | control.zpk
+        - control.pade | control.pade
+        - control.rss | control.rss
+        - control.drss | control.drss
+        - control.canonical_form | control.canonical_form
+      - control.modal_form … control.tfdata | control.modal_form … control.tfdata
+        - control.modal_form | control.modal_form
+        - control.observable_form | control.observable_form
+        - control.reachable_form | control.reachable_form
+        - control.sample_system | control.sample_system
+        - control.similarity_transform | control.similarity_transform
+        - control.ss2tf | control.ss2tf
+        - control.tf2ss | control.tf2ss
+        - control.tfdata | control.tfdata
+    - Lazo abierto y lazo cerrado | Open-loop controller
+  - 2 · Realimentación y PID | Feedback and PID controller {realimentacion-y-pid}
+    - Acción proporcional | Proportional action
+    - Acción integral | Integral action
+    - Acción derivativa | Derivative action
+    - Anti-windup | Anti-windup
+    - Control · System Interconnections | Control · System Interconnections
+      - control.series | control.series
+      - control.parallel | control.parallel
+      - control.negate | control.negate
+      - control.feedback | control.feedback
+      - control.interconnect | control.interconnect
+      - control.append | control.append
+      - control.combine_tf | control.combine_tf
+      - control.split_tf | control.split_tf
+      - control.summing_junction | control.summing_junction
+      - control.connection_table | control.connection_table
+    - Función de transferencia | Transfer function
+    - Controlador PID | Proportional–integral–derivative controller
+      - Sintonización de Ziegler-Nichols | Ziegler–Nichols method
+      - Saturación integral | Integral windup
+  - 3 · Espacio de estados | State-space representation {espacio-de-estados-control}
+    - Matrices de estado | State-space matrices
+      - A | A {a-a43}
+      - B | B {b-a43}
+      - C | C {c-a43}
+      - D | D {d-a43}
+    - Controlabilidad | Controllability
+    - Observabilidad | Observability {observabilidad-control}
+    - Control · Matrix Computations | Control · Matrix Computations
+      - control.care | control.care
+      - control.ctrb | control.ctrb
+      - control.dare | control.dare
+      - control.dlyap | control.dlyap
+      - control.lyap | control.lyap
+      - control.obsv | control.obsv
+      - control.gram | control.gram
+    - Diagrama de bloques | Block diagram
+    - Lugar de las raíces | Root locus analysis
+    - Diagrama de Bode | Bode plot
+  - 4 · Control óptimo y predictivo | Optimal control and model predictive control {control-optimo-y-predictivo}
+    - LQR | LQR
+    - LQG | LQG
+    - MPC | MPC
+    - Control · Control System Synthesis | Control · Control System Synthesis
+      - control.create_statefbk_iosystem | control.create_statefbk_iosystem
+      - control.dlqr | control.dlqr
+      - control.lqr | control.lqr
+      - control.place | control.place
+      - control.place_acker | control.place_acker
+      - control.place_varga | control.place_varga
+      - control.h2syn | control.h2syn
+      - control.hinfsyn | control.hinfsyn
+      - control.mixsyn | control.mixsyn
+      - control.rootlocus_pid_designer | control.rootlocus_pid_designer
+    - Control · Nonlinear System Support | Control · Nonlinear System Support
+      - control.find_operating_point … control.optimal.disturbance_range_constraint | control.find_operating_point … control.optimal.disturbance_range_constraint
+        - control.find_operating_point | control.find_operating_point
+        - control.linearize | control.linearize
+        - control.describing_function | control.describing_function
+        - control.friction_backlash_nonlinearity | control.friction_backlash_nonlinearity
+        - control.relay_hysteresis_nonlinearity | control.relay_hysteresis_nonlinearity
+        - control.saturation_nonlinearity | control.saturation_nonlinearity
+        - control.flatsys.flatsys | control.flatsys.flatsys
+        - control.flatsys.point_to_point | control.flatsys.point_to_point
+        - control.flatsys.solve_flat_optimal | control.flatsys.solve_flat_optimal
+        - control.optimal.create_mpc_iosystem | control.optimal.create_mpc_iosystem
+        - control.optimal.disturbance_range_constraint | control.optimal.disturbance_range_constraint
+      - control.optimal.gaussian_likelihood_cost … control.optimal.state_range_constraint | control.optimal.gaussian_likelihood_cost … control.optimal.state_range_constraint
+        - control.optimal.gaussian_likelihood_cost | control.optimal.gaussian_likelihood_cost
+        - control.optimal.input_poly_constraint | control.optimal.input_poly_constraint
+        - control.optimal.input_range_constraint | control.optimal.input_range_constraint
+        - control.optimal.output_poly_constraint | control.optimal.output_poly_constraint
+        - control.optimal.output_range_constraint | control.optimal.output_range_constraint
+        - control.optimal.quadratic_cost | control.optimal.quadratic_cost
+        - control.optimal.solve_optimal_trajectory | control.optimal.solve_optimal_trajectory
+        - control.optimal.solve_optimal_estimate | control.optimal.solve_optimal_estimate
+        - control.optimal.state_poly_constraint | control.optimal.state_poly_constraint
+        - control.optimal.state_range_constraint | control.optimal.state_range_constraint
+    - Teoría de control | Control theory
+    - Regulador cuadrático lineal | Linear–quadratic regulator
+    - Control predictivo por modelo | Model predictive control
+    - Control adaptativo | Adaptive control
+  - 5 · Evaluar estabilidad ante perturbaciones | Stability under disturbances {evaluar-estabilidad-ante-perturbaciones}
+    - Control · Time Response | Control · Time Response
+      - control.forced_response … control.phase_plane_plot | control.forced_response … control.phase_plane_plot
+        - control.forced_response | control.forced_response
+        - control.impulse_response | control.impulse_response
+        - control.initial_response | control.initial_response
+        - control.input_output_response | control.input_output_response
+        - control.step_response | control.step_response
+        - control.time_response_plot | control.time_response_plot
+        - control.combine_time_responses | control.combine_time_responses
+        - control.phase_plane_plot | control.phase_plane_plot
+      - control.phaseplot.boxgrid … control.phaseplot.streamplot | control.phaseplot.boxgrid … control.phaseplot.streamplot
+        - control.phaseplot.boxgrid | control.phaseplot.boxgrid
+        - control.phaseplot.circlegrid | control.phaseplot.circlegrid
+        - control.phaseplot.equilpoints | control.phaseplot.equilpoints
+        - control.phaseplot.meshgrid | control.phaseplot.meshgrid
+        - control.phaseplot.separatrices | control.phaseplot.separatrices
+        - control.phaseplot.streamlines | control.phaseplot.streamlines
+        - control.phaseplot.vectorfield | control.phaseplot.vectorfield
+        - control.phaseplot.streamplot | control.phaseplot.streamplot
+    - Control · Frequency Response | Control · Frequency Response
+      - control.bode_plot | control.bode_plot
+      - control.describing_function_plot | control.describing_function_plot
+      - control.describing_function_response | control.describing_function_response
+      - control.frequency_response | control.frequency_response {control-frequency-response-a43}
+      - control.nyquist_response | control.nyquist_response
+      - control.nyquist_plot | control.nyquist_plot
+      - control.gangof4_response | control.gangof4_response
+      - control.gangof4_plot | control.gangof4_plot
+      - control.nichols_plot | control.nichols_plot
+      - control.nichols_grid | control.nichols_grid
+    - Control · Control System Analysis | Control · Control System Analysis
+      - control.damp … control.singular_values_response | control.damp … control.singular_values_response
+        - control.damp | control.damp
+        - control.step_info | control.step_info
+        - control.bandwidth | control.bandwidth
+        - control.dcgain | control.dcgain
+        - control.disk_margins | control.disk_margins
+        - control.linfnorm | control.linfnorm
+        - control.margin | control.margin
+        - control.stability_margins | control.stability_margins
+        - control.system_norm | control.system_norm
+        - control.phase_crossover_frequencies | control.phase_crossover_frequencies
+        - control.singular_values_plot | control.singular_values_plot
+        - control.singular_values_response | control.singular_values_response
+      - control.sisotool … control.solve_passivity_LMI | control.sisotool … control.solve_passivity_LMI
+        - control.sisotool | control.sisotool
+        - control.poles | control.poles
+        - control.zeros | control.zeros
+        - control.pole_zero_map | control.pole_zero_map
+        - control.pole_zero_plot | control.pole_zero_plot
+        - control.pole_zero_subplots | control.pole_zero_subplots
+        - control.root_locus_map | control.root_locus_map
+        - control.root_locus_plot | control.root_locus_plot
+        - control.get_input_ff_index | control.get_input_ff_index
+        - control.get_output_fb_index | control.get_output_fb_index
+        - control.ispassive | control.ispassive
+        - control.solve_passivity_LMI | control.solve_passivity_LMI
+    - Control · System ID and Model Reduction | Control · System ID and Model Reduction
+      - control.minimal_realization | control.minimal_realization
+      - control.balanced_reduction | control.balanced_reduction
+      - control.hankel_singular_values | control.hankel_singular_values
+      - control.model_reduction | control.model_reduction
+      - control.eigensys_realization | control.eigensys_realization
+      - control.markov | control.markov
+    - Estabilidad | Stability theory
+      - Criterio de Routh-Hurwitz | Routh–Hurwitz stability criterion
+      - Estabilidad de Lyapunov | Lyapunov stability
+    - Control robusto | Robust control
 - Cinemática | Robot kinematics
-  - 1 · Marcos de referencia | Reference frames
-  - 2 · Rotaciones y traslaciones | Rotations and translations
-  - 3 · Cinemática directa e inversa | Forward and inverse kinematics
-  - 4 · Jacobianos y singularidades | Jacobians and singularities
-  - 5 · Comparar solvers de movimiento | Inverse kinematics solvers
-  - Cinemática de robots | Robot kinematics
-  - Grados de libertad | Degrees of freedom (mechanics)
-  - Matriz de rotación | Rotation matrix
-  - Ángulos de Euler | Euler angles
-  - Bloqueo de cardán | Gimbal lock
-  - Cuaterniones y rotación | Quaternions and spatial rotation
-  - Transformación homogénea | Transformation matrix
-  - Parámetros de Denavit-Hartenberg | Denavit–Hartenberg parameters
-  - Cinemática directa | Forward kinematics
-  - Cinemática inversa | Inverse kinematics
-  - Robot diferencial | Differential wheeled robot
+  - 1 · Marcos de referencia | Reference frames {marcos-de-referencia}
+    - Marco base | Base frame
+    - Marco de herramienta | Tool frame
+    - geometry_msgs | geometry_msgs
+      - geometry_msgs/Accel … geometry_msgs/PolygonInstance | geometry_msgs/Accel … geometry_msgs/PolygonInstance
+        - geometry_msgs/Accel | geometry_msgs/Accel
+        - geometry_msgs/AccelStamped | geometry_msgs/AccelStamped
+        - geometry_msgs/AccelWithCovariance | geometry_msgs/AccelWithCovariance
+        - geometry_msgs/AccelWithCovarianceStamped | geometry_msgs/AccelWithCovarianceStamped
+        - geometry_msgs/Inertia | geometry_msgs/Inertia
+        - geometry_msgs/InertiaStamped | geometry_msgs/InertiaStamped
+        - geometry_msgs/Point | geometry_msgs/Point
+        - geometry_msgs/Point32 | geometry_msgs/Point32
+        - geometry_msgs/PointStamped | geometry_msgs/PointStamped
+        - geometry_msgs/Polygon | geometry_msgs/Polygon
+        - geometry_msgs/PolygonInstance | geometry_msgs/PolygonInstance
+      - geometry_msgs/PolygonInstanceStamped … geometry_msgs/TransformStamped | geometry_msgs/PolygonInstanceStamped … geometry_msgs/TransformStamped
+        - geometry_msgs/PolygonInstanceStamped | geometry_msgs/PolygonInstanceStamped
+        - geometry_msgs/PolygonStamped | geometry_msgs/PolygonStamped
+        - geometry_msgs/Pose | geometry_msgs/Pose
+        - geometry_msgs/PoseArray | geometry_msgs/PoseArray
+        - geometry_msgs/PoseStamped | geometry_msgs/PoseStamped
+        - geometry_msgs/PoseWithCovariance | geometry_msgs/PoseWithCovariance
+        - geometry_msgs/PoseWithCovarianceStamped | geometry_msgs/PoseWithCovarianceStamped
+        - geometry_msgs/Quaternion | geometry_msgs/Quaternion
+        - geometry_msgs/QuaternionStamped | geometry_msgs/QuaternionStamped
+        - geometry_msgs/Transform | geometry_msgs/Transform
+        - geometry_msgs/TransformStamped | geometry_msgs/TransformStamped
+      - geometry_msgs/Twist … geometry_msgs/WrenchStamped | geometry_msgs/Twist … geometry_msgs/WrenchStamped
+        - geometry_msgs/Twist | geometry_msgs/Twist
+        - geometry_msgs/TwistStamped | geometry_msgs/TwistStamped
+        - geometry_msgs/TwistWithCovariance | geometry_msgs/TwistWithCovariance
+        - geometry_msgs/TwistWithCovarianceStamped | geometry_msgs/TwistWithCovarianceStamped
+        - geometry_msgs/Vector3 | geometry_msgs/Vector3
+        - geometry_msgs/Vector3Stamped | geometry_msgs/Vector3Stamped
+        - geometry_msgs/VelocityStamped | geometry_msgs/VelocityStamped
+        - geometry_msgs/VelocityWithCovarianceStamped | geometry_msgs/VelocityWithCovarianceStamped
+        - geometry_msgs/Wrench | geometry_msgs/Wrench
+        - geometry_msgs/WrenchStamped | geometry_msgs/WrenchStamped
+    - Grados de libertad | Degrees of freedom (mechanics)
+    - Bloqueo de cardán | Gimbal lock
+  - 2 · Rotaciones y traslaciones | Rotations and translations {rotaciones-y-traslaciones}
+    - SO(3) | SO(3)
+    - SE(3) | SE(3)
+    - Ángulos de Euler | Euler angles
+    - Cuaternión unitario | Unit quaternion
+    - Matriz de rotación | Rotation matrix
+    - Cuaterniones y rotación | Quaternions and spatial rotation
+  - 3 · Cinemática directa e inversa | Forward and inverse kinematics {cinematica-directa-e-inversa}
+    - Denavit-Hartenberg | Denavit-Hartenberg
+    - Producto de exponenciales | Product of exponentials
+    - Efector final | End effector {efector-final-a43}
+    - Cinemática de robots | Robot kinematics
+    - Cinemática directa | Forward kinematics
+    - Cinemática inversa | Inverse kinematics
+  - 4 · Jacobianos y singularidades | Jacobians and singularities {jacobianos-y-singularidades}
+    - Jacobiano geométrico | Geometric Jacobian
+    - Jacobiano analítico | Analytical Jacobian
+    - Elipsoide de manipulabilidad | Manipulability ellipsoid
+    - Transformación homogénea | Transformation matrix
+    - Parámetros de Denavit-Hartenberg | Denavit–Hartenberg parameters
+  - 5 · Comparar solvers de movimiento | Inverse kinematics solvers {comparar-solvers-de-movimiento}
+    - Pseudoinversa amortiguada | Damped least squares
+    - KDL | KDL
+    - TRAC-IK | TRAC-IK
+    - IKFast | IKFast
+    - Robot diferencial | Differential wheeled robot
 - Dinámica | Robot dynamics
-  - 1 · Masa e inercia | Mass and inertia
-  - 2 · Fuerzas y pares | Forces and torques
-  - 3 · Ecuaciones de movimiento | Equations of motion
-  - 4 · Contacto y fricción | Contact and friction
-  - 5 · Validar una trayectoria simulada | Simulated trajectory validation
-  - Dinámica de robots | Robot dynamics
-  - Mecánica lagrangiana | Lagrangian mechanics
-  - Ecuaciones de Newton-Euler | Newton–Euler equations
-  - Momento de inercia | Moment of inertia
-  - Fricción de Coulomb | Friction
-  - Motor de física | Physics engine
-    - MuJoCo
-    - Gazebo | Gazebo (simulator)
-  - Brecha entre simulación y realidad | Sim-to-real transfer
+  - 1 · Masa e inercia | Mass and inertia {masa-e-inercia}
+    - Centro de masa | Center of mass
+    - Tensor de inercia | Inertia tensor
+    - Eje principal | Principal axis
+    - Momento de inercia | Moment of inertia
+  - 2 · Fuerzas y pares | Forces and torques {fuerzas-y-pares}
+    - Fuerza externa | External force
+    - Par articular | Joint torque
+    - Wrench | Wrench
+    - Dinámica de robots | Robot dynamics
+    - Mecánica lagrangiana | Lagrangian mechanics
+  - 3 · Ecuaciones de movimiento | Equations of motion {ecuaciones-de-movimiento}
+    - Newton-Euler | Newton-Euler
+    - Euler-Lagrange | Euler-Lagrange
+    - Término de Coriolis | Coriolis term
+    - Ecuaciones de Newton-Euler | Newton–Euler equations
+    - Motor de física | Physics engine
+      - MuJoCo | MuJoCo
+      - Gazebo | Gazebo (simulator)
+  - 4 · Contacto y fricción | Contact and friction {contacto-y-friccion}
+    - Fricción de Coulomb | Friction
+    - Cono de fricción | Friction cone
+    - Coeficiente de restitución | Coefficient of restitution
+  - 5 · Validar una trayectoria simulada | Simulated trajectory validation {validar-una-trayectoria-simulada}
+    - MuJoCo | MuJoCo {mujoco-a43}
+    - Gazebo | Gazebo {gazebo-a43}
+    - PyBullet | PyBullet
+    - Drake | Drake
+    - Pinocchio | Pinocchio
+    - Brecha entre simulación y realidad | Sim-to-real transfer
 - Localización | Robot localization
-  - 1 · Odometría | Odometry
-  - 2 · Actualización bayesiana | Bayesian update
-  - 3 · Filtro de Kalman | Kalman filter
-  - 4 · Partículas y SLAM | Particle filter and SLAM
-  - 5 · Medir deriva de localización | Localization drift
-  - Navegación inercial | Inertial navigation system
-  - GPS | Global Positioning System
-  - Filtro de Kalman extendido | Extended Kalman filter
-  - Filtro de Kalman sin aroma | Unscented Kalman filter
-  - Localización de Monte Carlo | Monte Carlo localization
-  - SLAM | Simultaneous localization and mapping
-    - SLAM con grafos | GraphSLAM
-    - ORB-SLAM
-  - Lidar
-  - Nube de puntos | Point cloud
-    - ICP | Iterative closest point
+  - 1 · Odometría | Odometry {odometria}
+    - Odometría de rueda | Wheel odometry
+    - Odometría visual | Visual odometry {odometria-visual-a43}
+    - sensor_msgs | sensor_msgs
+      - sensor_msgs/BatteryState … sensor_msgs/JointState | sensor_msgs/BatteryState … sensor_msgs/JointState
+        - sensor_msgs/BatteryState | sensor_msgs/BatteryState
+        - sensor_msgs/CameraInfo | sensor_msgs/CameraInfo
+        - sensor_msgs/ChannelFloat32 | sensor_msgs/ChannelFloat32
+        - sensor_msgs/CompressedImage | sensor_msgs/CompressedImage
+        - sensor_msgs/FluidPressure | sensor_msgs/FluidPressure
+        - sensor_msgs/Illuminance | sensor_msgs/Illuminance
+        - sensor_msgs/Image | sensor_msgs/Image
+        - sensor_msgs/Imu | sensor_msgs/Imu
+        - sensor_msgs/JointState | sensor_msgs/JointState
+      - sensor_msgs/Joy … sensor_msgs/NavSatFix | sensor_msgs/Joy … sensor_msgs/NavSatFix
+        - sensor_msgs/Joy | sensor_msgs/Joy
+        - sensor_msgs/JoyFeedback | sensor_msgs/JoyFeedback
+        - sensor_msgs/JoyFeedbackArray | sensor_msgs/JoyFeedbackArray
+        - sensor_msgs/LaserEcho | sensor_msgs/LaserEcho
+        - sensor_msgs/LaserScan | sensor_msgs/LaserScan
+        - sensor_msgs/MagneticField | sensor_msgs/MagneticField
+        - sensor_msgs/MultiDOFJointState | sensor_msgs/MultiDOFJointState
+        - sensor_msgs/MultiEchoLaserScan | sensor_msgs/MultiEchoLaserScan
+        - sensor_msgs/NavSatFix | sensor_msgs/NavSatFix
+      - sensor_msgs/NavSatStatus … sensor_msgs/TimeReference | sensor_msgs/NavSatStatus … sensor_msgs/TimeReference
+        - sensor_msgs/NavSatStatus | sensor_msgs/NavSatStatus
+        - sensor_msgs/PointCloud | sensor_msgs/PointCloud
+        - sensor_msgs/PointCloud2 | sensor_msgs/PointCloud2
+        - sensor_msgs/PointField | sensor_msgs/PointField
+        - sensor_msgs/Range | sensor_msgs/Range
+        - sensor_msgs/RegionOfInterest | sensor_msgs/RegionOfInterest
+        - sensor_msgs/RelativeHumidity | sensor_msgs/RelativeHumidity
+        - sensor_msgs/Temperature | sensor_msgs/Temperature
+        - sensor_msgs/TimeReference | sensor_msgs/TimeReference
+    - Navegación inercial | Inertial navigation system
+    - GPS | Global Positioning System
+    - Lidar | Lidar
+  - 2 · Actualización bayesiana | Bayesian update {actualizacion-bayesiana}
+    - Predicción bayesiana | Bayesian prediction
+    - Innovación | Innovation model
+    - Actualización de creencia espacial | Localization update
+  - 3 · Filtro de Kalman | Kalman filter {filtro-de-kalman}
+    - EKF | EKF
+    - UKF | UKF
+    - Control · Stochastic System Support | Control · Stochastic System Support
+      - control.correlation | control.correlation
+      - control.create_estimator_iosystem | control.create_estimator_iosystem
+      - control.dlqe | control.dlqe
+      - control.lqe | control.lqe
+      - control.white_noise | control.white_noise
+    - Filtro de Kalman extendido | Extended Kalman filter
+    - Filtro de Kalman sin aroma | Unscented Kalman filter
+  - 4 · Partículas y SLAM | Particle filter and SLAM {particulas-y-slam}
+    - FastSLAM | FastSLAM
+    - GraphSLAM | GraphSLAM
+    - ORB-SLAM | ORB-SLAM {orb-slam-a43}
+    - Cartographer | Cartographer
+    - GTSAM | GTSAM
+    - Nube de puntos | Point cloud
+      - ICP | Iterative closest point
+  - 5 · Medir deriva de localización | Localization drift {medir-deriva-de-localizacion}
+    - ATE | ATE
+    - RPE | RPE
+    - Error de orientación | Orientation error
+    - Localización de Monte Carlo | Monte Carlo localization
+    - SLAM | Simultaneous localization and mapping
+      - SLAM con grafos | GraphSLAM
+      - ORB-SLAM | ORB-SLAM
 - Movimiento | Motion planning
-  - 1 · Mapa de ocupación | Occupancy grid
-  - 2 · Planificación de rutas | Path planning
-  - 3 · Espacio de configuración | Configuration space
-  - 4 · RRT y optimización de trayectorias | RRT and trajectory optimization
-  - 5 · Comparar éxito y coste de rutas | Path success and cost
-  - Planificación de movimiento | Motion planning
-  - Algoritmo A* en cuadrículas | A* search algorithm
-  - Hoja de ruta probabilística | Probabilistic roadmap
-  - RRT | Rapidly exploring random tree
-  - Campos de potencial | Potential field method
-  - Optimización de trayectorias | Trajectory optimization
-  - Evitación de obstáculos | Obstacle avoidance
-  - Vehículo autónomo | Self-driving car
-  - ROS | Robot Operating System
+  - 1 · Mapa de ocupación | Occupancy grid {mapa-de-ocupacion}
+    - Mapa de coste | Costmap
+    - Celda ocupada | Occupied cell
+    - Celda desconocida | Unknown cell
+    - Algoritmo A* en cuadrículas | A* search algorithm
+  - 2 · Planificación de rutas | Path planning {planificacion-de-rutas}
+    - D* Lite | D* Lite {d-lite-a43}
+    - Theta* | Theta*
+    - A* híbrido | Hybrid A-star
+    - Campo potencial | Potential field
+    - Planificación de movimiento | Motion planning {planificacion-de-movimiento-movimiento}
+    - Hoja de ruta probabilística | Probabilistic roadmap
+  - 3 · Espacio de configuración | Configuration space {espacio-de-configuracion}
+    - Espacio libre | Free configuration space
+    - Obstáculo de configuración | Configuration space obstacle
+    - Suma de Minkowski | Minkowski sum
+    - Campos de potencial | Potential field method
+    - ROS | Robot Operating System
+  - 4 · RRT y optimización de trayectorias | RRT and trajectory optimization {rrt-y-optimizacion-de-trayectorias}
+    - RRT-Connect | RRT-Connect
+    - RRT* | RRT* {rrt-a43}
+    - PRM | PRM
+    - CHOMP | CHOMP
+    - STOMP | STOMP
+    - OMPL | OMPL
+    - RRT | Rapidly exploring random tree
+    - Optimización de trayectorias | Trajectory optimization
+  - 5 · Comparar éxito y coste de rutas | Path success and cost {comparar-exito-y-coste-de-rutas}
+    - Longitud de trayectoria | Path length
+    - Suavidad de trayectoria | Path smoothness
+    - Separación mínima | Minimum clearance
+    - Evitación de obstáculos | Obstacle avoidance
+    - Vehículo autónomo | Self-driving car
 - Manipulación | Robotic manipulation
-  - 1 · Pinzas y objetos | Grippers and objects
-  - 2 · Poses de agarre | Grasp poses
-  - 3 · Planificación de agarre | Grasp planning
-  - 4 · Control de fuerza | Force control
-  - 5 · Medir robustez a cambios de pose | Robustness to pose changes
-  - Manipulador robótico | Robotic arm
-  - Efector final | Robot end effector
-  - Agarre robótico | Robotic grasping
-  - Cierre de fuerza | Force closure
-  - Control de impedancia | Impedance control
-  - Teleoperación | Teleoperation
-  - Aprendizaje robótico | Robot learning
+  - 1 · Pinzas y objetos | Grippers and objects {pinzas-y-objetos}
+    - Pinza paralela | Parallel jaw gripper
+    - Pinza adaptable | Adaptive gripper
+    - Ventosa | Suction cup
+    - Manipulador robótico | Robotic arm
+    - Efector final | Robot end effector
+  - 2 · Poses de agarre | Grasp poses {poses-de-agarre}
+    - Punto de contacto | Contact point {punto-de-contacto-a43}
+    - Normal de contacto | Contact normal
+    - Apertura de pinza | Gripper aperture
+  - 3 · Planificación de agarre | Grasp planning {planificacion-de-agarre}
+    - Cierre de fuerza | Force closure
+    - Cierre de forma | Form closure
+    - Métrica de Ferrari-Canny | Ferrari–Canny metric
+    - Teleoperación | Teleoperation
+  - 4 · Control de fuerza | Force control {control-de-fuerza}
+    - Control de impedancia | Impedance control
+    - Control de admitancia | Admittance control
+    - Control híbrido de posición y fuerza | Hybrid position-force control
+    - Agarre robótico | Robotic grasping
+    - Aprendizaje robótico | Robot learning
+  - 5 · Medir robustez a cambios de pose | Robustness to pose changes {medir-robustez-a-cambios-de-pose}
+    - Éxito de agarre | Grasp success
+    - Deslizamiento | Slippage
+    - Error de pose | Pose error

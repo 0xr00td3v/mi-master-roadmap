@@ -3,7 +3,7 @@ area: 65
 base: 23, 30, 36
 nota: Empieza por Bases de datos y motores de almacenamiento, Ingeniería y ciencia de datos, Lenguaje, búsqueda y recomendación.
 prueba: Cataloga una colección abierta, conserva sus identificadores al migrar formatos y verifica recuperación por autor y materia.
-materiales: 127, 128, 249, 250
+materiales: 127, 128, 249, 250, 502
 ---
 # Bibliotecas digitales y gestión documental | Digital libraries and records management
 

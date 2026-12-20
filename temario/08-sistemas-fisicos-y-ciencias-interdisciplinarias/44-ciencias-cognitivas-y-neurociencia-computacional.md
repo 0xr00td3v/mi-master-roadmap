@@ -2,85 +2,340 @@
 area: 44
 base: 05, 06, 07
 prueba: Simula una neurona de integración y disparo. Modifica una sola variable por ensayo y explica el cambio en frecuencia de disparo.
-materiales: 54, 180, 181
+materiales: 54, 180, 181, 495, 496, 497, 498, 499
 ---
 # Ciencias cognitivas y neurociencia computacional | Cognitive science and computational neuroscience
 
 - Cognición | Cognition
-  - 1 · Percepción y acción | Perception and action
-  - 2 · Atención y memoria | Attention and memory
-  - 3 · Modelos simbólicos y conexionistas | Symbolic and connectionist models
-  - 4 · Inferencia predictiva | Predictive processing
-  - 5 · Contrastar explicaciones de una tarea | Competing explanations of a task
-  - Ciencia cognitiva | Cognitive science
-  - Niveles de análisis de Marr | David Marr (neuroscientist)
-  - Percepción | Perception
-  - Atención | Attention
-  - Memoria de trabajo | Working memory
-  - Memoria a largo plazo | Long-term memory
-  - Carga cognitiva | Cognitive load
-  - Teoría computacional de la mente | Computational theory of mind
-  - Conexionismo | Connectionism
-  - Procesamiento predictivo | Predictive coding
-  - Principio de energía libre | Free energy principle
-  - Cognición corporizada | Embodied cognition
-  - Sesgo cognitivo | Cognitive bias
-  - Heurísticas y sesgos | Heuristics in judgment and decision-making
+  - 1 · Percepción y acción | Perception and action {percepcion-y-accion}
+    - Percepción activa | Active perception
+    - Integración multisensorial | Multisensory integration
+    - Bucle percepción-acción | Perception–action loop
+    - Psicofísica | Psychophysics
+    - Ciencia cognitiva | Cognitive science
+    - Niveles de análisis de Marr | David Marr (neuroscientist)
+    - Percepción | Perception
+  - 2 · Atención y memoria | Attention and memory {atencion-y-memoria}
+    - Atención selectiva | Selective attention
+    - Atención dividida | Divided attention
+    - Memoria episódica | Episodic memory
+    - Memoria semántica | Semantic memory
+    - Atención | Attention {atencion-cognicion}
+    - Memoria de trabajo | Working memory
+    - Memoria a largo plazo | Long-term memory
+    - Carga cognitiva | Cognitive load {carga-cognitiva-cognicion}
+    - Cognición corporizada | Embodied cognition
+  - 3 · Modelos simbólicos y conexionistas | Symbolic and connectionist models {modelos-simbolicos-y-conexionistas}
+    - ACT-R | ACT-R {act-r-a44}
+    - Soar | Soar {soar-a44}
+    - Procesamiento distribuido paralelo | Parallel distributed processing
+    - Arquitectura cognitiva | Cognitive architecture
+    - Teoría computacional de la mente | Computational theory of mind
+    - Conexionismo | Connectionism
+  - 4 · Inferencia predictiva | Predictive processing {inferencia-predictiva}
+    - Codificación predictiva | Predictive coding
+    - Error de predicción | Prediction error
+    - Inferencia activa | Active inference
+    - Precisión de predicción | Predictive precision
+    - Procesamiento predictivo | Predictive coding
+    - Sesgo cognitivo | Cognitive bias {sesgo-cognitivo-cognicion}
+  - 5 · Contrastar explicaciones de una tarea | Competing explanations of a task {contrastar-explicaciones-de-una-tarea}
+    - Paradigma Stroop | Stroop effect
+    - Tarea n-back | N-back
+    - Tarea de Posner | Posner cueing task
+    - MNE · Statistics | MNE · Statistics
+      - mne.stats.ttest_1samp_no_p … mne.stats.permutation_cluster_test | mne.stats.ttest_1samp_no_p … mne.stats.permutation_cluster_test
+        - mne.stats.ttest_1samp_no_p | mne.stats.ttest_1samp_no_p
+        - mne.stats.ttest_ind_no_p | mne.stats.ttest_ind_no_p
+        - mne.stats.f_oneway | mne.stats.f_oneway
+        - mne.stats.f_mway_rm | mne.stats.f_mway_rm
+        - mne.stats.f_threshold_mway_rm | mne.stats.f_threshold_mway_rm
+        - mne.stats.linear_regression | mne.stats.linear_regression
+        - mne.stats.linear_regression_raw | mne.stats.linear_regression_raw
+        - mne.stats.bonferroni_correction | mne.stats.bonferroni_correction
+        - mne.stats.fdr_correction | mne.stats.fdr_correction
+        - mne.stats.combine_adjacency | mne.stats.combine_adjacency
+        - mne.stats.permutation_cluster_test | mne.stats.permutation_cluster_test
+      - mne.stats.permutation_cluster_1samp_test … mne.stats.erp.compute_sme | mne.stats.permutation_cluster_1samp_test … mne.stats.erp.compute_sme
+        - mne.stats.permutation_cluster_1samp_test | mne.stats.permutation_cluster_1samp_test
+        - mne.stats.permutation_t_test | mne.stats.permutation_t_test
+        - mne.stats.spatio_temporal_cluster_test | mne.stats.spatio_temporal_cluster_test
+        - mne.stats.spatio_temporal_cluster_1samp_test | mne.stats.spatio_temporal_cluster_1samp_test
+        - mne.stats.summarize_clusters_stc | mne.stats.summarize_clusters_stc
+        - mne.stats.bootstrap_confidence_interval | mne.stats.bootstrap_confidence_interval
+        - mne.stats.erp.compute_area | mne.stats.erp.compute_area
+        - mne.stats.erp.compute_frac_area_latency | mne.stats.erp.compute_frac_area_latency
+        - mne.stats.erp.compute_frac_peak_latency | mne.stats.erp.compute_frac_peak_latency
+        - mne.stats.erp.compute_peak | mne.stats.erp.compute_peak
+        - mne.stats.erp.compute_sme | mne.stats.erp.compute_sme
+      - mne.channels.find_ch_adjacency … mne.volume_label_adjacency | mne.channels.find_ch_adjacency … mne.volume_label_adjacency
+        - mne.channels.find_ch_adjacency | mne.channels.find_ch_adjacency
+        - mne.channels.read_ch_adjacency | mne.channels.read_ch_adjacency
+        - mne.label_adjacency | mne.label_adjacency
+        - mne.spatial_dist_adjacency | mne.spatial_dist_adjacency
+        - mne.spatial_src_adjacency | mne.spatial_src_adjacency
+        - mne.spatial_tris_adjacency | mne.spatial_tris_adjacency
+        - mne.spatial_inter_hemi_adjacency | mne.spatial_inter_hemi_adjacency
+        - mne.spatio_temporal_src_adjacency | mne.spatio_temporal_src_adjacency
+        - mne.spatio_temporal_tris_adjacency | mne.spatio_temporal_tris_adjacency
+        - mne.spatio_temporal_dist_adjacency | mne.spatio_temporal_dist_adjacency
+        - mne.volume_label_adjacency | mne.volume_label_adjacency
+    - Principio de energía libre | Free energy principle
+    - Heurísticas y sesgos | Heuristics in judgment and decision-making
 - Neurona | Neuron models
-  - 1 · Potencial de membrana | Membrane potential
-  - 2 · Sinapsis y disparo | Synapses and spiking
-  - 3 · Integración y disparo con fuga | Leaky integrate-and-fire model
-  - 4 · Modelo de Hodgkin-Huxley | Hodgkin-Huxley model
-  - 5 · Comparar fidelidad y coste | Fidelity versus cost
-  - Potencial de acción | Action potential
-  - Potencial de reposo | Resting potential
-  - Canal iónico | Ion channel
-  - Sinapsis química | Chemical synapse
-  - Neurotransmisor | Neurotransmitter
-  - Dendrita | Dendrite
-  - Modelo de integración y disparo | Biological neuron model
-  - Modelo de Izhikevich | Izhikevich model
-  - Teoría del cable | Cable theory
+  - 1 · Potencial de membrana | Membrane potential {potencial-de-membrana}
+    - Potencial de reposo | Resting potential
+    - Capacitancia de membrana | Membrane capacitance
+    - Conductancia de membrana | Membrane conductance
+    - Constante temporal neuronal | Membrane time constant
+    - Canal iónico | Ion channel
+    - Sinapsis química | Chemical synapse
+  - 2 · Sinapsis y disparo | Synapses and spiking {sinapsis-y-disparo}
+    - Sinapsis excitatoria | Excitatory synapse
+    - Sinapsis inhibitoria | Inhibitory synapse
+    - Umbral de potencial | Threshold potential
+    - Refractariedad | Refractory period
+    - Potencial de acción | Action potential
+    - Neurotransmisor | Neurotransmitter
+  - 3 · Integración y disparo con fuga | Leaky integrate-and-fire model {integracion-y-disparo-con-fuga}
+    - IF | IF {if-a44}
+    - LIF | LIF
+    - AdEx | AdEx
+    - Izhikevich | Izhikevich
+    - Modelo de integración y disparo | Biological neuron model
+  - 4 · Modelo de Hodgkin-Huxley | Hodgkin-Huxley model {modelo-de-hodgkin-huxley}
+    - Modelo de conductancias | Conductance model
+    - Variable de compuerta | Gating variable
+    - Corriente de fuga neuronal | Leak current
+    - FitzHugh-Nagumo | FitzHugh-Nagumo
+    - Dendrita | Dendrite
+    - Modelo de Izhikevich | Izhikevich model
+  - 5 · Comparar fidelidad y coste | Fidelity versus cost {comparar-fidelidad-y-coste}
+    - Brian2 | Brian2
+    - NEST | NEST
+    - NEURON | NEURON
+    - Neo | Neo
+      - neo.core.Block … neo.core.ChannelView | neo.core.Block … neo.core.ChannelView
+        - neo.core.Block | neo.core.Block
+        - neo.core.Block.filter | neo.core.Block.filter
+        - neo.core.Segment | neo.core.Segment
+        - neo.core.Segment.filter | neo.core.Segment.filter
+        - neo.core.Group | neo.core.Group
+        - neo.core.AnalogSignal | neo.core.AnalogSignal
+        - neo.core.IrregularlySampledSignal | neo.core.IrregularlySampledSignal
+        - neo.core.ChannelView | neo.core.ChannelView
+      - neo.core.Event … neo.core.PolygonRegionOfInterest | neo.core.Event … neo.core.PolygonRegionOfInterest
+        - neo.core.Event | neo.core.Event
+        - neo.core.Epoch | neo.core.Epoch
+        - neo.core.SpikeTrain | neo.core.SpikeTrain
+        - neo.core.ImageSequence | neo.core.ImageSequence
+        - neo.core.RectangularRegionOfInterest | neo.core.RectangularRegionOfInterest
+        - neo.core.CircularRegionOfInterest | neo.core.CircularRegionOfInterest
+        - neo.core.PolygonRegionOfInterest | neo.core.PolygonRegionOfInterest
+    - Teoría del cable | Cable theory
 - Codificación neural | Neural coding
-  - 1 · Trenes de impulsos | Spike trains
-  - 2 · Tasa de disparo | Firing rate
-  - 3 · Curvas de sintonía | Tuning curves
-  - 4 · Decodificación poblacional | Population decoding
-  - 5 · Estimar información de una respuesta | Information in a neural response
-  - Código de tasa | Rate coding
-  - Código temporal | Temporal coding
-  - Codificación poblacional | Population coding
-  - Curva de sintonía | Tuning curve
-  - Campo receptivo neuronal | Receptive field
-  - Codificación eficiente | Efficient coding hypothesis
-  - Electrofisiología | Electrophysiology
-  - Electroencefalografía | Electroencephalography
-  - Resonancia magnética funcional | Functional magnetic resonance imaging
-  - Interfaz cerebro-computadora | Brain–computer interface
+  - 1 · Trenes de impulsos | Spike trains {trenes-de-impulsos}
+    - Evento neuronal | Spike event
+    - Intervalo entre espigas | Interspike interval
+    - Raster neuronal | Raster plot
+    - MNE · Readers | MNE · Readers
+      - mne.io.anonymize_info … mne.io.read_raw_curry | mne.io.anonymize_info … mne.io.read_raw_curry
+        - mne.io.anonymize_info | mne.io.anonymize_info
+        - mne.io.read_raw | mne.io.read_raw
+        - mne.io.read_raw_ant | mne.io.read_raw_ant
+        - mne.io.read_raw_artemis123 | mne.io.read_raw_artemis123
+        - mne.io.read_raw_bci2k | mne.io.read_raw_bci2k
+        - mne.io.read_raw_bdf | mne.io.read_raw_bdf
+        - mne.io.read_raw_boxy | mne.io.read_raw_boxy
+        - mne.io.read_raw_brainvision | mne.io.read_raw_brainvision
+        - mne.io.read_raw_bti | mne.io.read_raw_bti
+        - mne.io.read_raw_cnt | mne.io.read_raw_cnt
+        - mne.io.read_raw_ctf | mne.io.read_raw_ctf
+        - mne.io.read_raw_curry | mne.io.read_raw_curry
+      - mne.io.read_raw_edf … mne.io.read_raw_mef | mne.io.read_raw_edf … mne.io.read_raw_mef
+        - mne.io.read_raw_edf | mne.io.read_raw_edf
+        - mne.io.read_raw_eeglab | mne.io.read_raw_eeglab
+        - mne.io.read_raw_egi | mne.io.read_raw_egi
+        - mne.io.read_raw_eximia | mne.io.read_raw_eximia
+        - mne.io.read_raw_eyelink | mne.io.read_raw_eyelink
+        - mne.io.read_raw_fieldtrip | mne.io.read_raw_fieldtrip
+        - mne.io.read_raw_fif | mne.io.read_raw_fif
+        - mne.io.read_raw_fil | mne.io.read_raw_fil
+        - mne.io.read_raw_gdf | mne.io.read_raw_gdf
+        - mne.io.read_raw_hitachi | mne.io.read_raw_hitachi
+        - mne.io.read_raw_kit | mne.io.read_raw_kit
+        - mne.io.read_raw_mef | mne.io.read_raw_mef
+      - mne.io.read_raw_nedf … mne.io.kit.read_mrk | mne.io.read_raw_nedf … mne.io.kit.read_mrk
+        - mne.io.read_raw_nedf | mne.io.read_raw_nedf
+        - mne.io.read_raw_nicolet | mne.io.read_raw_nicolet
+        - mne.io.read_raw_nihon | mne.io.read_raw_nihon
+        - mne.io.read_raw_nirx | mne.io.read_raw_nirx
+        - mne.io.read_raw_nsx | mne.io.read_raw_nsx
+        - mne.io.read_raw_neuralynx | mne.io.read_raw_neuralynx
+        - mne.io.read_raw_persyst | mne.io.read_raw_persyst
+        - mne.io.read_raw_snirf | mne.io.read_raw_snirf
+        - mne.io.BaseRaw | mne.io.BaseRaw
+        - mne.io.kit.read_mrk | mne.io.kit.read_mrk
+  - 2 · Tasa de disparo | Firing rate {tasa-de-disparo}
+    - PSTH | PSTH
+    - Factor de Fano | Fano factor
+    - Coeficiente de variación | Coefficient of variation
+    - Proceso puntual | Point process
+    - Código de tasa | Rate coding
+  - 3 · Curvas de sintonía | Tuning curves {curvas-de-sintonia}
+    - Campo receptivo visual | Visual receptive field
+    - Orientación preferida | Preferred orientation
+    - Sintonía coseno | Cosine tuning
+    - Ancho de sintonía | Tuning width
+    - Curva de sintonía | Tuning curve
+    - Codificación eficiente | Efficient coding hypothesis
+    - Electroencefalografía | Electroencephalography
+    - Resonancia magnética funcional | Functional magnetic resonance imaging
+  - 4 · Decodificación poblacional | Population decoding {decodificacion-poblacional}
+    - Vector poblacional | Population vector
+    - Decodificador lineal | Linear decoder
+    - Decodificador bayesiano | Bayesian decoder
+    - MNE · Time frequency | MNE · Time frequency
+      - mne.time_frequency.AverageTFR … mne.time_frequency.EpochsSpectrum | mne.time_frequency.AverageTFR … mne.time_frequency.EpochsSpectrum
+        - mne.time_frequency.AverageTFR | mne.time_frequency.AverageTFR
+        - mne.time_frequency.AverageTFRArray | mne.time_frequency.AverageTFRArray
+        - mne.time_frequency.BaseTFR | mne.time_frequency.BaseTFR
+        - mne.time_frequency.EpochsTFR | mne.time_frequency.EpochsTFR
+        - mne.time_frequency.EpochsTFRArray | mne.time_frequency.EpochsTFRArray
+        - mne.time_frequency.RawTFR | mne.time_frequency.RawTFR
+        - mne.time_frequency.RawTFRArray | mne.time_frequency.RawTFRArray
+        - mne.time_frequency.CrossSpectralDensity | mne.time_frequency.CrossSpectralDensity
+        - mne.time_frequency.Spectrum | mne.time_frequency.Spectrum
+        - mne.time_frequency.SpectrumArray | mne.time_frequency.SpectrumArray
+        - mne.time_frequency.EpochsSpectrum | mne.time_frequency.EpochsSpectrum
+      - mne.time_frequency.EpochsSpectrumArray … mne.time_frequency.tfr_morlet | mne.time_frequency.EpochsSpectrumArray … mne.time_frequency.tfr_morlet
+        - mne.time_frequency.EpochsSpectrumArray | mne.time_frequency.EpochsSpectrumArray
+        - mne.time_frequency.combine_spectrum | mne.time_frequency.combine_spectrum
+        - mne.time_frequency.combine_tfr | mne.time_frequency.combine_tfr
+        - mne.time_frequency.csd_tfr | mne.time_frequency.csd_tfr
+        - mne.time_frequency.csd_fourier | mne.time_frequency.csd_fourier
+        - mne.time_frequency.csd_multitaper | mne.time_frequency.csd_multitaper
+        - mne.time_frequency.csd_morlet | mne.time_frequency.csd_morlet
+        - mne.time_frequency.pick_channels_csd | mne.time_frequency.pick_channels_csd
+        - mne.time_frequency.read_csd | mne.time_frequency.read_csd
+        - mne.time_frequency.fit_iir_model_raw | mne.time_frequency.fit_iir_model_raw
+        - mne.time_frequency.tfr_morlet | mne.time_frequency.tfr_morlet
+      - mne.time_frequency.tfr_multitaper … mne.time_frequency.morlet | mne.time_frequency.tfr_multitaper … mne.time_frequency.morlet
+        - mne.time_frequency.tfr_multitaper | mne.time_frequency.tfr_multitaper
+        - mne.time_frequency.tfr_stockwell | mne.time_frequency.tfr_stockwell
+        - mne.time_frequency.read_tfrs | mne.time_frequency.read_tfrs
+        - mne.time_frequency.write_tfrs | mne.time_frequency.write_tfrs
+        - mne.time_frequency.read_spectrum | mne.time_frequency.read_spectrum
+        - mne.time_frequency.csd_array_fourier | mne.time_frequency.csd_array_fourier
+        - mne.time_frequency.csd_array_multitaper | mne.time_frequency.csd_array_multitaper
+        - mne.time_frequency.csd_array_morlet | mne.time_frequency.csd_array_morlet
+        - mne.time_frequency.dpss_windows | mne.time_frequency.dpss_windows
+        - mne.time_frequency.fwhm | mne.time_frequency.fwhm
+        - mne.time_frequency.morlet | mne.time_frequency.morlet
+      - mne.time_frequency.stft … mne.time_frequency.tfr.morlet | mne.time_frequency.stft … mne.time_frequency.tfr.morlet
+        - mne.time_frequency.stft | mne.time_frequency.stft
+        - mne.time_frequency.istft | mne.time_frequency.istft
+        - mne.time_frequency.stftfreq | mne.time_frequency.stftfreq
+        - mne.time_frequency.psd_array_multitaper | mne.time_frequency.psd_array_multitaper
+        - mne.time_frequency.psd_array_welch | mne.time_frequency.psd_array_welch
+        - mne.time_frequency.tfr_array_morlet | mne.time_frequency.tfr_array_morlet
+        - mne.time_frequency.tfr_array_multitaper | mne.time_frequency.tfr_array_multitaper
+        - mne.time_frequency.tfr_array_stockwell | mne.time_frequency.tfr_array_stockwell
+        - mne.time_frequency.tfr.cwt | mne.time_frequency.tfr.cwt
+        - mne.time_frequency.tfr.morlet | mne.time_frequency.tfr.morlet {mne-time-frequency-tfr-morlet-a44}
+    - Codificación poblacional | Population coding
+  - 5 · Estimar información de una respuesta | Information in a neural response {estimar-informacion-de-una-respuesta}
+    - Entropía de respuesta | Response entropy
+    - Información de estímulo | Stimulus information
+    - Código temporal | Temporal coding
+    - PyNWB | PyNWB
+      - pynwb.load_type_config … pynwb.get_nwbfile_version | pynwb.load_type_config … pynwb.get_nwbfile_version
+        - pynwb.load_type_config | pynwb.load_type_config
+        - pynwb.get_loaded_type_config | pynwb.get_loaded_type_config
+        - pynwb.unload_type_config | pynwb.unload_type_config
+        - pynwb.get_type_map | pynwb.get_type_map
+        - pynwb.get_manager | pynwb.get_manager
+        - pynwb.load_namespaces | pynwb.load_namespaces
+        - pynwb.available_namespaces | pynwb.available_namespaces
+        - pynwb.clear_cache_dir | pynwb.clear_cache_dir
+        - pynwb.register_class | pynwb.register_class
+        - pynwb.get_nwbfile_version | pynwb.get_nwbfile_version
+      - pynwb.register_map … pynwb.read_nwb | pynwb.register_map … pynwb.read_nwb
+        - pynwb.register_map | pynwb.register_map
+        - pynwb.get_class | pynwb.get_class
+        - pynwb.NWBHDF5IO | pynwb.NWBHDF5IO
+        - pynwb.NWBHDF5IO.can_read | pynwb.NWBHDF5IO.can_read
+        - pynwb.NWBHDF5IO.close | pynwb.NWBHDF5IO.close
+        - pynwb.NWBHDF5IO.nwb_version | pynwb.NWBHDF5IO.nwb_version
+        - pynwb.NWBHDF5IO.read | pynwb.NWBHDF5IO.read
+        - pynwb.NWBHDF5IO.export | pynwb.NWBHDF5IO.export
+        - pynwb.NWBHDF5IO.read_nwb | pynwb.NWBHDF5IO.read_nwb
+        - pynwb.read_nwb | pynwb.read_nwb
+    - Campo receptivo neuronal | Receptive field
+    - Electrofisiología | Electrophysiology
+    - Interfaz cerebro-computadora | Brain–computer interface
 - Aprendizaje biológico | Biological learning
-  - 1 · Plasticidad | Synaptic plasticity
-  - 2 · Regla de Hebb | Hebbian learning
-  - 3 · Plasticidad dependiente del tiempo | Spike-timing-dependent plasticity
-  - 4 · Dinámica de redes recurrentes | Recurrent network dynamics
-  - 5 · Contrastar reglas locales | Local learning rules
-  - Plasticidad sináptica | Synaptic plasticity
-  - Teoría hebbiana | Hebbian theory
-  - Potenciación a largo plazo | Long-term potentiation
-  - Plasticidad dependiente del tiempo de disparo | Spike-timing-dependent plasticity
-  - Red de Hopfield | Hopfield network
-  - Atractor | Attractor network
-  - Red neuronal de impulsos | Spiking neural network
-  - Computación neuromórfica | Neuromorphic computing
-  - Aprendizaje por refuerzo y dopamina | Reward prediction error
+  - 1 · Plasticidad | Synaptic plasticity {plasticidad}
+    - Potenciación duradera | Long-term potentiation
+    - Depresión duradera | Long-term depression
+    - Plasticidad homeostática | Homeostatic plasticity
+    - Adaptación neuronal | Neural adaptation
+    - Plasticidad sináptica | Synaptic plasticity
+  - 2 · Regla de Hebb | Hebbian learning {regla-de-hebb}
+    - Regla de Oja | Oja's rule
+    - Regla BCM | BCM theory
+    - Normalización sináptica | Synaptic scaling
+    - Correlación pre-post | Pre-post correlation
+    - Teoría hebbiana | Hebbian theory
+  - 3 · Plasticidad dependiente del tiempo | Spike-timing-dependent plasticity {plasticidad-dependiente-del-tiempo}
+    - Ventana de plasticidad | Plasticity window
+    - Traza de espiga | Spike trace
+    - STDP por pares | Pair-based STDP
+    - STDP de tripletes | Triplet STDP
+    - Potenciación a largo plazo | Long-term potentiation
+    - Plasticidad dependiente del tiempo de disparo | Spike-timing-dependent plasticity
+  - 4 · Dinámica de redes recurrentes | Recurrent network dynamics {dinamica-de-redes-recurrentes}
+    - Red de Hopfield | Hopfield network
+    - Atractor continuo | Continuous attractor
+    - Red de tasa | Rate network
+    - Reservorio dinámico | Reservoir computing
+    - Atractor | Attractor network
+    - Red neuronal de impulsos | Spiking neural network
+    - Computación neuromórfica | Neuromorphic computing
+  - 5 · Contrastar reglas locales | Local learning rules {contrastar-reglas-locales}
+    - Estabilidad sináptica | Synaptic stability
+    - Capacidad asociativa | Associative capacity
+    - Equilibrio excitación-inhibición | Excitation–inhibition balance
+    - Aprendizaje local | Local learning
+    - Aprendizaje por refuerzo y dopamina | Reward prediction error
 - Modelado cognitivo | Cognitive modeling
-  - 1 · Tiempo de reacción | Reaction time
-  - 2 · Elección y error | Choice and error
-  - 3 · Acumulación de evidencia | Drift-diffusion model
-  - 4 · Modelos bayesianos jerárquicos | Hierarchical Bayesian models
-  - 5 · Comprobar identificabilidad | Model identifiability
-  - Modelo de difusión de deriva | Drift-diffusion model
-  - Teoría de detección de señales | Detection theory
-  - Ley de Weber-Fechner | Weber–Fechner law
-  - Cognición bayesiana | Bayesian approaches to brain function
-  - Modelo bayesiano jerárquico | Bayesian hierarchical modeling
-  - Comparación de modelos | Model selection
+  - 1 · Tiempo de reacción | Reaction time {tiempo-de-reaccion}
+    - Latencia de decisión | Decision latency
+    - Tiempo no decisional | Non-decision time
+    - Distribución exgaussiana | Ex-Gaussian distribution
+    - Tiempo de respuesta correcto | Correct response time
+    - Ley de Weber-Fechner | Weber–Fechner law
+  - 2 · Elección y error | Choice and error {eleccion-y-error}
+    - Teoría de detección de señales | Detection theory
+    - Criterio de decisión | Decision criterion
+    - d-prima | D-prime
+    - Curva psicométrica | Psychometric function
+  - 3 · Acumulación de evidencia | Drift-diffusion model {acumulacion-de-evidencia}
+    - Modelo de difusión | Drift diffusion model {modelo-de-difusion-a44}
+    - Tasa de deriva | Drift rate
+    - Umbral de decisión | Decision boundary
+    - Modelo de carrera | Race model
+    - Modelo de difusión de deriva | Drift-diffusion model
+  - 4 · Modelos bayesianos jerárquicos | Hierarchical Bayesian models {modelos-bayesianos-jerarquicos}
+    - Parámetro individual | Individual parameter
+    - Distribución de grupo | Group distribution
+    - Contracción bayesiana | Bayesian shrinkage
+    - Predicción posterior | Posterior prediction
+    - Cognición bayesiana | Bayesian approaches to brain function
+    - Modelo bayesiano jerárquico | Bayesian hierarchical modeling
+  - 5 · Comprobar identificabilidad | Model identifiability {comprobar-identificabilidad}
+    - Recuperación de parámetros | Parameter recovery
+    - Recuperación de modelo | Model recovery
+    - Confusión paramétrica | Parameter confounding
+    - Validación por simulación | Simulation-based calibration
+    - Comparación de modelos | Model selection
