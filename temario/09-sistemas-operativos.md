@@ -1,0 +1,53 @@
+# Sistemas operativos | Operating system
+- Fundamentos | Kernel (operating system)
+  - Núcleo | Kernel (operating system) {nucleo}
+  - Modo usuario y modo núcleo | User space and kernel space
+  - Llamada al sistema | System call
+  - Arranque | Booting
+  - Núcleo monolítico y micronúcleo | Microkernel
+- Procesos | Process (computing)
+  - Bloque de control de proceso | Process control block
+  - Estados de un proceso | Process state
+  - Cambio de contexto | Context switch
+  - Hilos | Thread (computing)
+  - fork y exec | Fork (system call)
+  - Señales de Unix | Signal (IPC)
+  - Comunicación entre procesos | Inter-process communication
+- Planificación | Scheduling (computing)
+  - Planificación por turnos | Round-robin scheduling
+  - Planificación por prioridades | Fixed-priority pre-emptive scheduling
+  - Completely Fair Scheduler
+  - Planificación en tiempo real | Real-time computing {planificacion-tiempo-real}
+- Concurrencia | Concurrency (computer science)
+  - Condición de carrera | Race condition
+  - Sección crítica | Critical section
+  - Exclusión mutua | Mutual exclusion
+  - Semáforo | Semaphore (programming)
+  - Monitor | Monitor (synchronization)
+  - Interbloqueo | Deadlock
+  - Problema de los filósofos | Dining philosophers problem
+  - Estructuras sin bloqueo | Non-blocking algorithm
+- Memoria | Memory management
+  - Espacio de direcciones | Address space
+  - Memoria virtual | Virtual memory
+  - Paginación por demanda | Demand paging
+  - Algoritmos de reemplazo de páginas | Page replacement algorithm
+  - Fragmentación | Fragmentation (computing)
+  - Asignador de memoria | Memory management {asignador-de-memoria}
+- Sistemas de archivos | File system
+  - Inodo | Inode
+  - Directorio | Directory (computing)
+  - Journaling | Journaling file system
+  - ext4
+  - Sistema de archivos virtual | Virtual file system
+- Entrada y salida en el sistema | Device driver
+  - Controlador de dispositivo | Device driver {controlador-de-dispositivo}
+  - Planificación de disco | I/O scheduling
+- Linux | Linux kernel
+  - Proceso de desarrollo del kernel | Linux kernel
+  - Módulos del kernel | Loadable kernel module
+  - cgroups
+  - Espacios de nombres | Linux namespaces
+- Virtualización | Virtualization
+  - Hipervisor | Hypervisor
+  - Contenedores | Containerization (computing)

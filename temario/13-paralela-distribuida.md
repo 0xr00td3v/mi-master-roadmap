@@ -1,0 +1,25 @@
+# Computación paralela y distribuida | Distributed computing
+- Paralelismo | Parallel computing
+  - Taxonomía de Flynn | Flynn's taxonomy
+  - Paralelismo de datos | Data parallelism
+  - Paralelismo de tareas | Task parallelism
+  - Ley de Gustafson | Gustafson's law
+  - OpenMP
+  - MPI | Message Passing Interface
+- Sistemas distribuidos | Distributed computing {sistemas-distribuidos}
+  - Modelos de fallo | Fault tolerance
+  - Relojes lógicos | Lamport timestamp
+  - Relojes vectoriales | Vector clock
+  - Exclusión mutua distribuida | Distributed mutual exclusion
+  - Elección de líder | Leader election
+  - Consenso | Consensus (computer science)
+    - Problema de los generales bizantinos | Byzantine fault
+    - Paxos | Paxos (computer science)
+    - Raft | Raft (algorithm)
+  - Imposibilidad FLP | Consensus (computer science) {flp}
+  - Llamada a procedimiento remoto | Remote procedure call
+  - MapReduce
+- Computación en la nube | Cloud computing
+  - Elasticidad | Elasticity (cloud computing)
+  - Orquestación de contenedores | Kubernetes
+  - Arquitectura de microservicios | Microservices

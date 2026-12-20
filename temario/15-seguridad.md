@@ -1,0 +1,32 @@
+# Seguridad y criptografía | Computer security
+- Principios | Information security
+  - Confidencialidad, integridad y disponibilidad | Information security {triada-cia}
+  - Modelo de amenazas | Threat model
+  - Mínimo privilegio | Principle of least privilege
+  - Defensa en profundidad | Defense in depth (computing)
+- Criptografía | Cryptography
+  - Cifrado simétrico | Symmetric-key algorithm
+    - AES | Advanced Encryption Standard
+    - Modos de operación | Block cipher mode of operation
+  - Criptografía de clave pública | Public-key cryptography
+    - RSA | RSA (cryptosystem)
+    - Intercambio de claves Diffie-Hellman | Diffie–Hellman key exchange
+    - Criptografía de curva elíptica | Elliptic-curve cryptography
+  - Función hash criptográfica | Cryptographic hash function
+  - Firma digital | Digital signature
+  - Infraestructura de clave pública | Public key infrastructure
+  - Criptografía poscuántica | Post-quantum cryptography
+- Seguridad de software | Software security assurance
+  - Vulnerabilidad | Vulnerability (computer security)
+  - Inyección SQL | SQL injection
+  - Cross-site scripting
+  - Corrupción de memoria | Memory corruption
+  - Fuzzing
+- Seguridad de sistemas y redes | Network security
+  - Control de acceso | Access control
+  - Autenticación | Authentication
+  - Cortafuegos | Firewall (computing)
+  - Detección de intrusos | Intrusion detection system
+- Privacidad | Information privacy
+  - Privacidad diferencial | Differential privacy
+  - Anonimización | Data anonymization

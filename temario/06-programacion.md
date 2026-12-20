@@ -1,0 +1,79 @@
+# Programación | Computer programming
+- Conceptos básicos | Programming language
+  - Algoritmo | Algorithm
+  - Pseudocódigo | Pseudocode
+  - Variable | Variable (computer science)
+  - Asignación | Assignment (computer science)
+  - Expresión | Expression (computer science)
+  - Tipo de dato | Data type
+  - Estructuras de control | Control flow
+    - Condicional | Conditional (computer programming)
+    - Bucle | Control flow {bucle}
+    - Recursión | Recursion (computer science)
+  - Función | Function (computer programming) {funcion-programacion}
+    - Parámetro | Parameter (computer programming)
+    - Valor de retorno | Return statement
+    - Ámbito | Scope (computer science)
+  - Depuración | Debugging
+  - Pruebas | Software testing
+- Lenguaje C | C (programming language)
+  - Compilación y enlazado | Compiler {compilacion-c}
+    - Preprocesador | C preprocessor
+    - Archivo objeto | Object file
+    - Enlazador | Linker (computing)
+  - Tipos de C | C data types
+  - Punteros | Pointer (computer programming)
+    - Aritmética de punteros | Pointer (computer programming) {aritmetica-de-punteros}
+    - Puntero nulo | Null pointer
+  - Arreglos | Array (data type)
+  - Cadenas en C | C string handling
+  - Estructuras | Struct (C programming language)
+  - Gestión de memoria | C dynamic memory allocation
+    - Pila y montículo | Stack-based memory allocation
+    - Fuga de memoria | Memory leak
+    - Desbordamiento de búfer | Buffer overflow
+  - Comportamiento indefinido | Undefined behavior
+  - Biblioteca estándar | C standard library
+  - Make | Make (software)
+  - Depurador GDB | GNU Debugger
+  - Valgrind
+- Paradigmas | Programming paradigm
+  - Programación imperativa | Imperative programming
+  - Programación estructurada | Structured programming
+  - Programación orientada a objetos | Object-oriented programming
+    - Clase | Class (computer programming)
+    - Herencia | Inheritance (object-oriented programming)
+    - Polimorfismo | Polymorphism (computer science)
+    - Encapsulamiento | Encapsulation (computer programming)
+  - Programación funcional | Functional programming
+    - Función pura | Pure function
+    - Función de orden superior | Higher-order function
+    - Inmutabilidad | Immutable object
+    - Cálculo lambda | Lambda calculus
+  - Programación lógica | Logic programming
+  - Programación concurrente | Concurrent computing
+  - Programación orientada a eventos | Event-driven programming
+- Lenguajes de programación | Programming language theory
+  - Sintaxis | Syntax (programming languages)
+  - Semántica | Semantics (computer science)
+  - Sistema de tipos | Type system
+    - Tipado estático | Type system {tipado-estatico}
+    - Inferencia de tipos | Type inference
+    - Tipos genéricos | Generic programming
+  - Gestión automática de memoria | Garbage collection (computer science)
+  - Intérprete | Interpreter (computing)
+  - Máquina virtual | Virtual machine
+  - Python | Python (programming language)
+  - Rust | Rust (programming language)
+  - Go | Go (programming language)
+  - Haskell
+  - JavaScript
+- Herramientas del programador | Programming tool
+  - Línea de comandos | Command-line interface
+    - Shell de Unix | Unix shell
+    - Bash | Bash (Unix shell)
+    - Tuberías | Pipeline (Unix)
+  - Control de versiones | Version control
+    - Git
+  - Editor de texto | Text editor
+  - Expresiones regulares | Regular expression

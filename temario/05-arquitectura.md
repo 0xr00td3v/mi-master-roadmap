@@ -1,0 +1,135 @@
+# Arquitectura de computadores | Computer architecture
+- Modelo de von Neumann | Von Neumann architecture
+  - Programa almacenado | Stored-program computer
+  - Cuello de botella de von Neumann | Von Neumann bottleneck
+  - Arquitectura Harvard | Harvard architecture
+- Unidad central de procesamiento | Central processing unit
+  - Ciclo de instrucción | Instruction cycle
+    - Búsqueda de instrucción | Instruction fetch
+    - Decodificación | Instruction decoding
+    - Ejecución | Execution (computing)
+    - Escritura de resultados | Write-back
+  - Ruta de datos | Datapath
+    - Banco de registros | Register file
+      - Registro del procesador | Processor register
+        - Biestable | Flip-flop (electronics)
+          - Latch SR | SR latch
+            - Puerta NAND | NAND gate
+              - Transistor MOSFET | MOSFET
+    - Unidad aritmético-lógica | Arithmetic logic unit
+      - Sumador | Adder (electronics)
+        - Semisumador | Half adder
+        - Sumador completo | Full adder
+        - Sumador con acarreo en cascada | Ripple-carry adder
+        - Sumador con anticipación de acarreo | Carry-lookahead adder
+      - Desplazador de barril | Barrel shifter
+      - Multiplicador binario | Binary multiplier
+      - Banderas de estado | Status register
+    - Unidad de coma flotante | Floating-point unit
+    - Bus | Bus (computing)
+      - Bus de datos | Data bus
+      - Bus de direcciones | Address bus
+      - Bus de control | Control bus
+  - Unidad de control | Control unit
+    - Control cableado | Hardwired control
+    - Microprogramación | Microcode
+    - Contador de programa | Program counter
+    - Registro de instrucción | Instruction register
+  - Reloj | Clock signal
+    - Frecuencia de reloj | Clock rate
+    - Retardo de propagación | Propagation delay
+    - Ruta crítica | Critical path method
+- Conjunto de instrucciones | Instruction set architecture
+  - Instrucción de máquina | Machine code
+  - Lenguaje ensamblador | Assembly language
+  - Modos de direccionamiento | Addressing mode
+  - Formato de instrucción | Instruction format
+  - RISC | Reduced instruction set computer
+  - CISC | Complex instruction set computer
+  - RISC-V
+  - ARM | ARM architecture family
+  - x86-64
+  - Convención de llamada | Calling convention
+  - Pila de llamadas | Call stack
+  - Interrupción | Interrupt
+    - Excepción de hardware | Exception handling
+    - Controlador de interrupciones | Programmable interrupt controller
+- Rendimiento | Computer performance
+  - Ciclos por instrucción | Cycles per instruction
+  - Instrucciones por segundo | Instructions per second
+  - Ley de Amdahl | Amdahl's law
+  - Ley de Moore | Moore's law
+  - Escalado de Dennard | Dennard scaling
+  - Banco de pruebas de rendimiento | Benchmark (computing)
+  - Modelo roofline | Roofline model
+- Segmentación | Instruction pipelining
+  - Etapas del pipeline | Classic RISC pipeline
+  - Riesgos | Hazard (computer architecture)
+    - Riesgo de datos | Data hazard
+    - Riesgo de control | Control hazard
+    - Riesgo estructural | Structural hazard
+  - Adelantamiento | Operand forwarding
+  - Burbuja | Bubble (computing)
+  - Predicción de saltos | Branch predictor
+    - Predictor de dos bits | Saturating counter
+    - Búfer de destinos de salto | Branch target predictor
+  - Ejecución especulativa | Speculative execution
+- Paralelismo a nivel de instrucción | Instruction-level parallelism
+  - Superescalar | Superscalar processor
+  - Ejecución fuera de orden | Out-of-order execution
+    - Algoritmo de Tomasulo | Tomasulo's algorithm
+    - Renombrado de registros | Register renaming
+    - Búfer de reordenamiento | Re-order buffer
+  - VLIW | Very long instruction word
+  - Multihilo simultáneo | Simultaneous multithreading
+- Jerarquía de memoria | Memory hierarchy
+  - Localidad de referencia | Locality of reference
+  - Memoria caché | CPU cache
+    - Línea de caché | Cache line
+    - Asociatividad | Cache placement policies
+    - Políticas de reemplazo | Cache replacement policies
+    - Escritura directa y diferida | Write-through and write-back
+    - Fallos de caché | Cache miss
+    - Coherencia de caché | Cache coherence
+      - Protocolo MESI | MESI protocol
+  - Memoria principal | Computer memory
+    - SRAM | Static random-access memory
+    - DRAM | Dynamic random-access memory
+      - Refresco de memoria | Memory refresh
+      - DDR SDRAM
+    - Controlador de memoria | Memory controller
+  - Memoria virtual en hardware | Memory management unit
+    - Paginación | Paging
+    - TLB | Translation lookaside buffer
+    - Tabla de páginas | Page table
+  - Almacenamiento secundario | Computer data storage
+    - Disco duro | Hard disk drive
+    - Unidad de estado sólido | Solid-state drive
+      - Memoria flash | Flash memory
+- Entrada y salida | Input/output
+  - E/S mapeada en memoria | Memory-mapped I/O
+  - Sondeo | Polling (computer science)
+  - Acceso directo a memoria | Direct memory access
+  - PCI Express
+  - USB
+- Multiprocesadores | Multiprocessing
+  - Procesador multinúcleo | Multi-core processor
+  - Memoria compartida | Shared memory
+  - NUMA | Non-uniform memory access
+  - Modelo de consistencia de memoria | Consistency model
+  - Instrucciones atómicas | Linearizability
+    - Comparar e intercambiar | Compare-and-swap
+- Aceleradores | Hardware acceleration
+  - SIMD | Single instruction, multiple data
+  - GPU | Graphics processing unit
+    - Modelo de ejecución SIMT | Single instruction, multiple threads
+    - CUDA
+  - TPU | Tensor Processing Unit
+  - FPGA | Field-programmable gate array
+- Seguridad del hardware | Hardware security
+  - Ataque de canal lateral | Side-channel attack
+  - Spectre | Spectre (security vulnerability)
+  - Meltdown | Meltdown (security vulnerability)
+- Consumo y energía | Power management
+  - Escalado dinámico de frecuencia | Dynamic frequency scaling
+  - Disipación térmica | Thermal design power

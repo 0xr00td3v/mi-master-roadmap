@@ -1,74 +1,40 @@
-# Mi Master Roadmap · Atlas
+# Atlas · Ciencias de la Computación
 
-Universidad personal de computación, matemáticas, física e ingeniería, de cero hacia arriba. Atlas no escribe un libro por ti: **ordena lo que hay en internet en un árbol de conceptos** y te dice qué investigar antes de qué. Tú investigas, escribes y dibujas.
+Una biblioteca de investigación: el temario completo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Atlas no explica nada. Ordena el campo, te dice dónde investigar cada tema y guarda lo que tú descubres.
 
-- **Tres puertas en la web.** *Empezar desde cero* (doce actividades con tazas, marcas y un primer programa), *Ya sé algo* (diagnóstico de dos casos para saltar lo que dominas) y *Quiero aprender algo concreto* («¿cómo guarda una foto mi celular?», «quiero entender un Transformer»).
-- **Un solo roadmap:** [`Roadmap.md`](Roadmap.md), con el inventario de [Atlas 3](docs/atlas-3/00_EMPEZAR.md): 4 niveles (ciclo básico, pregrado, maestría, doctorado), 89 módulos y 1 175 conceptos, indexados también por 9 áreas y 60 ramas. Cada concepto dice si es **lección**, **ficha de referencia** o **pendiente**; el estado real está en el [registro](docs/atlas-3/REGISTRO.md).
-- **Cada concepto se abre en sus bases:** antes de la CPU, la puerta lógica; antes de la puerta, el álgebra de Boole. Las bases salen del campo `requiere` de cada ficha.
-- **Obsidian es el cuaderno.** Abre esta carpeta como bóveda. En cada ficha escribes tus notas, lo que encontraste fuera (vídeos, cursos, artículos), tus diagramas y lo que hiciste en papel. Así cada página guarda el historial de cómo aprendiste.
-- **La web solo presenta.** Muestra el árbol, la ficha, sus fuentes y el grafo de relaciones. No tiene editor.
+## Cómo se estudia
 
-## Empezar
+Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de Obsidian:
 
-Necesitas Python 3.10+ y, para la web, Node.js 22+ con npm.
+1. **Observar.** Mira el fenómeno antes de la teoría: un diagrama, una demostración o algo en tu propio Linux.
+2. **Cuestionar.** Escribe tus preguntas.
+3. **Investigar.** Busca respuestas en las fuentes enlazadas (Wikipedia, arXiv, MIT OCW, libros abiertos) y anota cuáles usaste.
+4. **Experimentar.** Compruébalo con tus manos: un programa, un circuito simulado o un cálculo en papel.
+5. **Comprender.** Explícalo con tus palabras, sin mirar, y anota lo que todavía no sabes explicar.
+
+## Comandos
 
 ```bash
-python3 estudio.py web servir   # http://127.0.0.1:4321/ · Hoy, lecciones y Python sin conexión; se rehace al guardar en Obsidian
-python3 estudio.py hoy          # un paso por cada rama activa y los repasos que tocan
-python3 estudio.py programa     # el roadmap, rama por rama
-python3 estudio.py listo objeto "Cuaderno 1, p. 3: distingo edición y copia"
+python3 atlas.py web                 # la biblioteca en http://127.0.0.1:4321/
+python3 atlas.py tree                # el árbol completo, como `tree` en Unix
+python3 atlas.py tree "Unidad central de procesamiento" -L 2
+python3 atlas.py validar             # comprueba el temario
+python3 atlas.py construir           # web/dist/index.html, un archivo suelto
 ```
 
-Las ramas activas se eligen en la propiedad `activas` de `Roadmap.md`. Mantén dos o tres a la vez.
+La web necesita Node.js 22+ la primera vez, para instalar sus dos dependencias. Abre esta carpeta en Obsidian como bóveda: tus notas van en `notas/`.
 
-## Una ficha de concepto
-
-```
-conceptos/puntero.md
-├─ propiedades   requiere, área, leido, estado_redaccion, autor_esqueleto…
-├─ Resumen de las fuentes   (callout; si lo hizo la IA, cada frase cita [n] y lo dice)
-├─ Fuentes                  lista numerada: lo que citan los resúmenes
-├─ Mis notas                lo que entendiste, con tus palabras
-├─ Lo que encontré          tabla: fecha · tipo · recurso · qué aporta
-├─ Diagramas                Mermaid, Excalidraw o una foto de tu hoja
-└─ En papel                 qué hiciste a mano y dónde está
-```
-
-Cuando termines de trabajarla, pon `leido: true`. Para demostrar que la dominas, `python3 estudio.py listo <id>` con tu evidencia.
-
-## Tres reglas
-
-1. **Solo cuenta la evidencia.** Un concepto pasa a *Demostrado* con una prueba superada y a *Consolidado* tras repasos en sus fechas (1, 3, 7, 14 y 30 días). Repasar antes de tiempo es práctica.
-2. **Nada sin verificar se hace pasar por verificado.** Un resumen de IA solo vale si cita sus fuentes frase por frase, y se marca como IA. El texto antiguo sin fuentes queda plegado como «Texto anterior (escrito con IA, sin verificar)».
-3. **Tus notas son archivos tuyos.** Viven en Markdown, en esta bóveda o en `ATLAS_HOME/cuaderno`.
-
-## Cómo está organizado
+## Estructura
 
 | Ruta | Qué contiene |
 |---|---|
-| `Roadmap.md` | El único roadmap: niveles → módulos → conceptos |
-| `atlas3/` | Inventario de Atlas 3 (`ATLAS.json`, sin editar, y su validador), `ampliaciones.json` con los cambios propios, diagnóstico y metas |
-| `docs/atlas-3/` | El encargo, el mapa, la biblioteca, CS2023, arXiv y el [registro de avance](docs/atlas-3/REGISTRO.md) |
-| `conceptos/` | Una ficha por concepto (propiedades + secciones de investigación) |
-| `roadmap/` | Temario de referencia: 7 ramas, 55 áreas y 302 unidades (CS2023, SWEBOK, OpenStax) |
-| `aula/` | Bases F1–F7, retos y paneles generados |
-| `biblioteca/` | Fichas de fuentes y `biblioteca.json` (CSL) |
-| `sistema/`, `estudio.py`, `web/` | El motor y el lector |
-| `ATLAS_HOME` (fuera del repo) | Tu progreso (`progreso.db`), cuaderno y respaldos. Por defecto `~/.local/share/atlas` |
+| `temario/NN-rama.md` | Una rama por archivo, como lista anidada: `- Título en español \| English title` |
+| `notas/<id>.md` | Tus notas, una por tema, con las cinco secciones |
+| `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
+| `web/` | La web, al estilo de la documentación del kernel de Linux |
 
-## Comandos útiles
+Para ampliar el temario, edita los archivos de `temario/`: dos espacios por nivel y el nombre en inglés tras `|`, que sirve para buscar las fuentes. Si dos temas comparten título, añade al final un id propio, por ejemplo `{puerta-nand-digital}`. Después ejecuta `python3 atlas.py validar`.
 
-```bash
-python3 estudio.py web construir       # genera web/dist/index.html (un archivo, sin servidor)
-python3 estudio.py respaldo            # copia comprimida de ATLAS_HOME
-python3 estudio.py requisitos derivada --niveles 2
-python3 estudio.py wikipedia derivada  # resumen en caché, con licencia y revisión
-python3 estudio.py arxiv buscar "virtual memory" --categoria cs.OS
-python3 estudio.py indices             # regenera Glosario, Índice por área y Catálogo
-python3 -B sistema/comprobar.py        # pruebas y validaciones antes de integrar
-```
+La versión anterior, con lecciones, actividades y el inventario Atlas 3, se conserva en la rama `feature/HU-archivo-atlas-cursos-01`.
 
-## Más
-
-- [Guía completa](guia/00%20%C2%B7%20Gu%C3%ADa%20completa.md) · [Atlas 2: de la pregunta a la evidencia](guia/Atlas%202.md)
-- [Auditoría de diciembre de 2026](docs/auditoria-2026-12/00-indice.md)
+Tux, el pingüino, es obra de Larry Ewing, creado con The GIMP.

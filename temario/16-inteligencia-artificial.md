@@ -1,0 +1,49 @@
+# Inteligencia artificial | Artificial intelligence
+- Búsqueda y planificación | Automated planning and scheduling
+  - Espacio de estados | State space search
+  - Búsqueda heurística | Heuristic (computer science)
+  - Búsqueda adversaria | Minimax
+  - Satisfacción de restricciones | Constraint satisfaction problem
+- Representación del conocimiento | Knowledge representation and reasoning
+  - Ontología | Ontology (information science)
+  - Redes bayesianas | Bayesian network
+- Aprendizaje automático | Machine learning
+  - Aprendizaje supervisado | Supervised learning
+    - Regresión logística | Logistic regression
+    - Árbol de decisión | Decision tree learning
+    - Máquina de vectores de soporte | Support vector machine
+    - k vecinos más cercanos | K-nearest neighbors algorithm
+  - Aprendizaje no supervisado | Unsupervised learning
+    - Agrupamiento k-medias | K-means clustering
+    - Análisis de componentes principales | Principal component analysis
+  - Generalización | Generalization error
+    - Sobreajuste | Overfitting
+    - Validación cruzada | Cross-validation (statistics)
+    - Compromiso sesgo-varianza | Bias–variance tradeoff
+  - Aprendizaje por refuerzo | Reinforcement learning
+    - Proceso de decisión de Márkov | Markov decision process
+    - Q-learning
+- Aprendizaje profundo | Deep learning
+  - Neurona artificial | Artificial neuron
+  - Perceptrón | Perceptron
+  - Red neuronal prealimentada | Feedforward neural network
+  - Función de activación | Activation function
+  - Retropropagación | Backpropagation
+  - Descenso estocástico del gradiente | Stochastic gradient descent
+  - Red neuronal convolucional | Convolutional neural network
+  - Red neuronal recurrente | Recurrent neural network
+  - Transformer | Transformer (deep learning architecture)
+    - Mecanismo de atención | Attention (machine learning)
+    - Softmax | Softmax function
+    - Incrustación de palabras | Word embedding
+  - Modelo de lenguaje grande | Large language model
+  - Modelos generativos | Generative model
+    - Autocodificador variacional | Variational autoencoder
+    - Red generativa adversaria | Generative adversarial network
+    - Modelo de difusión | Diffusion model
+- Procesamiento del lenguaje natural | Natural language processing
+  - Tokenización | Lexical analysis {tokenizacion-nlp}
+- Ética y seguridad de la IA | AI safety
+  - Alineación | AI alignment
+  - Interpretabilidad | Explainable artificial intelligence
+  - Sesgo algorítmico | Algorithmic bias

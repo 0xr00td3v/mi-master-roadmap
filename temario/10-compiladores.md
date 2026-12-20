@@ -1,0 +1,28 @@
+# Compiladores e intérpretes | Compiler
+- Análisis léxico | Lexical analysis
+  - Token | Lexical analysis {token}
+  - Autómata del analizador léxico | Lexical analysis {automata-lexico}
+- Análisis sintáctico | Parsing
+  - Árbol de sintaxis abstracta | Abstract syntax tree
+  - Analizador descendente recursivo | Recursive descent parser
+  - Analizador LL | LL parser
+  - Analizador LR | LR parser
+- Análisis semántico | Semantic analysis (compilers)
+  - Tabla de símbolos | Symbol table
+  - Comprobación de tipos | Type system {comprobacion-de-tipos}
+- Representación intermedia | Intermediate representation
+  - Código de tres direcciones | Three-address code
+  - Forma SSA | Static single-assignment form
+  - LLVM
+- Optimización de código | Optimizing compiler
+  - Propagación de constantes | Constant folding
+  - Eliminación de código muerto | Dead-code elimination
+  - Optimización de bucles | Loop optimization
+  - Asignación de registros | Register allocation
+- Generación de código | Code generation (compiler)
+  - Selección de instrucciones | Instruction selection
+  - Compilación justo a tiempo | Just-in-time compilation
+- Entorno de ejecución | Runtime system
+  - Registro de activación | Call stack {registro-de-activacion}
+  - Formato ELF | Executable and Linkable Format
+  - Carga dinámica | Dynamic linker
