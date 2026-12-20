@@ -3,43 +3,562 @@ area: 76
 base: 06, 23, 32
 nota: Empieza por Álgebra lineal y geometría, Bases de datos y motores de almacenamiento, Gráficos, simulación y entornos interactivos.
 prueba: Transforma coordenadas de un mapa abierto y mide el error de distancia al cambiar de proyección.
-materiales: 223, 266, 269
+materiales: 223, 266, 269, 513, 514
 ---
 # Información geográfica y computación espacial | Geographic information systems and spatial computing
 
 - Referencia espacial | Spatial reference system
-  - 1 · Latitud y longitud | Geographic coordinate system
-  - 2 · Datum geodésico | Geodetic datum
-  - 3 · Proyecciones cartográficas | Map projection
-  - 4 · Transformación geodésica | Datum transformation
-  - 5 · Cuantificar distorsión espacial | Map distortion
+  - 1 · Latitud y longitud | Geographic coordinate system {latitud-y-longitud}
+    - Ecuador geográfico | Equator
+    - Meridiano cero | Prime meridian
+    - Altitud elipsoidal | Ellipsoidal height
+    - Coordenada angular | Angular coordinate
+  - 2 · Datum geodésico | Geodetic datum {datum-geodesico}
+    - WGS 84 | WGS 84
+    - MAGNA-SIRGAS | MAGNA-SIRGAS
+    - ETRS89 | ETRS89
+    - ITRF | ITRF
+    - PostGIS · Spatial Reference System Functions | PostGIS · Spatial Reference System Functions
+      - ST_InverseTransformPipeline | ST_InverseTransformPipeline
+      - ST_SetSRID | ST_SetSRID
+      - ST_SRID | ST_SRID
+      - ST_Transform | ST_Transform
+      - ST_TransformPipeline | ST_TransformPipeline
+  - 3 · Proyecciones cartográficas | Map projection {proyecciones-cartograficas}
+    - Mercator | Mercator
+    - Lambert conforme | Lambert conformal conic
+    - UTM | UTM
+    - Albers | Albers
+  - 4 · Transformación geodésica | Datum transformation {transformacion-geodesica}
+    - EPSG:4326 | EPSG:4326
+    - EPSG:3857 | EPSG:3857
+    - EPSG:9377 | EPSG:9377
+    - Transformación Helmert | Helmert transformation
+  - 5 · Cuantificar distorsión espacial | Map distortion {cuantificar-distorsion-espacial}
+    - Indicatriz de Tissot | Tissot's indicatrix
+    - Distorsión angular | Angular distortion
+    - Distorsión de área | Area distortion
+    - Factor de escala local | Local scale factor
 - Datos geográficos | Geographic data
-  - 1 · Punto y polígono | Geographic feature
-  - 2 · Modelo ráster | Raster data
-  - 3 · Geometría vectorial | Vector data
-  - 4 · Topología geográfica | Geospatial topology
-  - 5 · Evaluar precisión posicional | Positional accuracy
+  - 1 · Punto y polígono | Geographic feature {punto-y-poligono}
+    - Simple Features | Simple Features
+      - Point | Point
+      - LineString | LineString
+      - Polygon | Polygon {polygon-a76}
+      - MultiPoint | MultiPoint
+      - MultiLineString | MultiLineString
+      - MultiPolygon | MultiPolygon
+      - GeometryCollection | GeometryCollection
+    - PostGIS · Geometry Constructors | PostGIS · Geometry Constructors
+      - ST_Collect … ST_PointM | ST_Collect … ST_PointM
+        - ST_Collect | ST_Collect
+        - ST_LineFromMultiPoint | ST_LineFromMultiPoint
+        - ST_MakeEnvelope | ST_MakeEnvelope
+        - ST_MakeLine | ST_MakeLine
+        - ST_MakePoint | ST_MakePoint
+        - ST_MakePointM | ST_MakePointM
+        - ST_MakePolygon | ST_MakePolygon
+        - ST_Point | ST_Point
+        - ST_PointZ | ST_PointZ
+        - ST_PointM | ST_PointM
+      - ST_PointZM … ST_MakeNurbsCurve | ST_PointZM … ST_MakeNurbsCurve
+        - ST_PointZM | ST_PointZM
+        - ST_Polygon | ST_Polygon
+        - ST_TileEnvelope | ST_TileEnvelope
+        - ST_HexagonGrid | ST_HexagonGrid
+        - ST_Hexagon | ST_Hexagon
+        - ST_SquareGrid | ST_SquareGrid
+        - ST_Square | ST_Square
+        - ST_Letters | ST_Letters
+        - ST_MakeNurbsCurve | ST_MakeNurbsCurve
+    - Anillo interior | Interior ring
+    - Anillo exterior | Exterior ring
+  - 2 · Modelo ráster | Raster data {modelo-raster}
+    - Píxel geográfico | Raster cell
+    - NoData | NoData
+    - Geotransformación | Geotransform
+    - Banda ráster | Raster band
+  - 3 · Geometría vectorial | Vector data {geometria-vectorial}
+    - PostGIS · Geometry Accessors | PostGIS · Geometry Accessors
+      - ST_Boundary … ST_GeometryN | ST_Boundary … ST_GeometryN
+        - ST_Boundary | ST_Boundary
+        - ST_BoundingDiagonal | ST_BoundingDiagonal
+        - ST_CoordDim | ST_CoordDim
+        - ST_Dimension | ST_Dimension
+        - ST_Dump | ST_Dump
+        - ST_DumpPoints | ST_DumpPoints
+        - ST_DumpSegments | ST_DumpSegments
+        - ST_DumpRings | ST_DumpRings
+        - ST_EndPoint | ST_EndPoint
+        - ST_Envelope | ST_Envelope
+        - ST_ExteriorRing | ST_ExteriorRing
+        - ST_GeometryN | ST_GeometryN
+      - ST_GeometryType … ST_IsSimple | ST_GeometryType … ST_IsSimple
+        - ST_GeometryType | ST_GeometryType
+        - ST_HasArc | ST_HasArc
+        - ST_InteriorRingN | ST_InteriorRingN
+        - ST_NumCurves | ST_NumCurves
+        - ST_CurveN | ST_CurveN
+        - ST_IsClosed | ST_IsClosed
+        - ST_IsCollection | ST_IsCollection
+        - ST_IsEmpty | ST_IsEmpty
+        - ST_IsPolygonCCW | ST_IsPolygonCCW
+        - ST_IsPolygonCW | ST_IsPolygonCW
+        - ST_IsRing | ST_IsRing
+        - ST_IsSimple | ST_IsSimple
+      - ST_IsSimpleDetail … ST_PatchN | ST_IsSimpleDetail … ST_PatchN
+        - ST_IsSimpleDetail | ST_IsSimpleDetail
+        - ST_M | ST_M
+        - ST_MemSize | ST_MemSize
+        - ST_NDims | ST_NDims
+        - ST_NPoints | ST_NPoints
+        - ST_NRings | ST_NRings
+        - ST_NumGeometries | ST_NumGeometries
+        - ST_NumInteriorRings | ST_NumInteriorRings
+        - ST_NumInteriorRing | ST_NumInteriorRing
+        - ST_NumPatches | ST_NumPatches
+        - ST_NumPoints | ST_NumPoints
+        - ST_PatchN | ST_PatchN
+      - ST_PointN … ST_ZMFlag | ST_PointN … ST_ZMFlag
+        - ST_PointN | ST_PointN
+        - ST_Points | ST_Points
+        - ST_StartPoint | ST_StartPoint
+        - ST_StartM | ST_StartM
+        - ST_EndM | ST_EndM
+        - ST_SetStartM | ST_SetStartM
+        - ST_SetEndM | ST_SetEndM
+        - ST_Summary | ST_Summary
+        - ST_X | ST_X
+        - ST_Y | ST_Y
+        - ST_Z | ST_Z
+        - ST_ZMFlag | ST_ZMFlag
+      - ST_HasZ … ST_NurbsToLineString | ST_HasZ … ST_NurbsToLineString
+        - ST_HasZ | ST_HasZ
+        - ST_HasM | ST_HasM
+        - ST_ControlPoints | ST_ControlPoints
+        - ST_Degree | ST_Degree
+        - ST_Weights | ST_Weights
+        - ST_Knots | ST_Knots
+        - ST_NumControlPoints | ST_NumControlPoints
+        - ST_NurbsCurveIsRational | ST_NurbsCurveIsRational
+        - ST_IsNurbsCurve | ST_IsNurbsCurve
+        - ST_Evaluate | ST_Evaluate
+        - ST_NurbsToLineString | ST_NurbsToLineString
+    - PostGIS · Geometry Editors | PostGIS · Geometry Editors
+      - ST_AddPoint … ST_ForceCollection | ST_AddPoint … ST_ForceCollection
+        - ST_AddPoint | ST_AddPoint
+        - ST_CollectionExtract | ST_CollectionExtract
+        - ST_CollectionHomogenize | ST_CollectionHomogenize
+        - ST_CurveToLine | ST_CurveToLine
+        - ST_Scroll | ST_Scroll
+        - ST_FlipCoordinates | ST_FlipCoordinates
+        - ST_Force2D | ST_Force2D
+        - ST_Force3D | ST_Force3D
+        - ST_Force3DZ | ST_Force3DZ
+        - ST_Force3DM | ST_Force3DM
+        - ST_Force4D | ST_Force4D
+        - ST_ForceCollection | ST_ForceCollection
+      - ST_ForceCurve … ST_RemovePoint | ST_ForceCurve … ST_RemovePoint
+        - ST_ForceCurve | ST_ForceCurve
+        - ST_ForcePolygonCCW | ST_ForcePolygonCCW
+        - ST_ForcePolygonCW | ST_ForcePolygonCW
+        - ST_ForceSFS | ST_ForceSFS
+        - ST_ForceRHR | ST_ForceRHR
+        - ST_LineExtend | ST_LineExtend
+        - ST_LineToCurve | ST_LineToCurve
+        - ST_Multi | ST_Multi
+        - ST_Normalize | ST_Normalize
+        - ST_Project | ST_Project
+        - ST_QuantizeCoordinates | ST_QuantizeCoordinates
+        - ST_RemovePoint | ST_RemovePoint
+      - ST_RemoveRepeatedPoints … ST_SwapOrdinates | ST_RemoveRepeatedPoints … ST_SwapOrdinates
+        - ST_RemoveRepeatedPoints | ST_RemoveRepeatedPoints
+        - ST_RemoveIrrelevantPointsForView | ST_RemoveIrrelevantPointsForView
+        - ST_RemoveSmallParts | ST_RemoveSmallParts
+        - ST_Reverse | ST_Reverse
+        - ST_Segmentize | ST_Segmentize
+        - ST_SetPoint | ST_SetPoint
+        - ST_ShiftLongitude | ST_ShiftLongitude
+        - ST_WrapX | ST_WrapX
+        - ST_SnapToGrid | ST_SnapToGrid
+        - ST_Snap | ST_Snap
+        - ST_SwapOrdinates | ST_SwapOrdinates
+    - GeoPandas · GeoSeries | GeoPandas · GeoSeries
+      - geopandas.GeoSeries.area … geopandas.GeoSeries.minimum_clearance | geopandas.GeoSeries.area … geopandas.GeoSeries.minimum_clearance
+        - geopandas.GeoSeries.area | geopandas.GeoSeries.area
+        - geopandas.GeoSeries.boundary | geopandas.GeoSeries.boundary
+        - geopandas.GeoSeries.bounds | geopandas.GeoSeries.bounds
+        - geopandas.GeoSeries.total_bounds | geopandas.GeoSeries.total_bounds
+        - geopandas.GeoSeries.length | geopandas.GeoSeries.length
+        - geopandas.GeoSeries.geom_type | geopandas.GeoSeries.geom_type
+        - geopandas.GeoSeries.distance | geopandas.GeoSeries.distance
+        - geopandas.GeoSeries.exterior | geopandas.GeoSeries.exterior
+        - geopandas.GeoSeries.interiors | geopandas.GeoSeries.interiors
+        - geopandas.GeoSeries.minimum_bounding_radius | geopandas.GeoSeries.minimum_bounding_radius
+        - geopandas.GeoSeries.minimum_clearance | geopandas.GeoSeries.minimum_clearance
+      - geopandas.GeoSeries.get_coordinates … geopandas.GeoSeries.is_valid_coverage | geopandas.GeoSeries.get_coordinates … geopandas.GeoSeries.is_valid_coverage
+        - geopandas.GeoSeries.get_coordinates | geopandas.GeoSeries.get_coordinates
+        - geopandas.GeoSeries.set_precision | geopandas.GeoSeries.set_precision
+        - geopandas.GeoSeries.get_precision | geopandas.GeoSeries.get_precision
+        - geopandas.GeoSeries.get_geometry | geopandas.GeoSeries.get_geometry
+        - geopandas.GeoSeries.is_closed | geopandas.GeoSeries.is_closed
+        - geopandas.GeoSeries.is_empty | geopandas.GeoSeries.is_empty
+        - geopandas.GeoSeries.is_ring | geopandas.GeoSeries.is_ring
+        - geopandas.GeoSeries.is_simple | geopandas.GeoSeries.is_simple
+        - geopandas.GeoSeries.is_valid | geopandas.GeoSeries.is_valid
+        - geopandas.GeoSeries.is_valid_reason | geopandas.GeoSeries.is_valid_reason
+        - geopandas.GeoSeries.is_valid_coverage | geopandas.GeoSeries.is_valid_coverage
+      - geopandas.GeoSeries.has_m … geopandas.GeoSeries.geom_equals_identical | geopandas.GeoSeries.has_m … geopandas.GeoSeries.geom_equals_identical
+        - geopandas.GeoSeries.has_m | geopandas.GeoSeries.has_m
+        - geopandas.GeoSeries.has_z | geopandas.GeoSeries.has_z
+        - geopandas.GeoSeries.is_ccw | geopandas.GeoSeries.is_ccw
+        - geopandas.GeoSeries.contains | geopandas.GeoSeries.contains
+        - geopandas.GeoSeries.contains_properly | geopandas.GeoSeries.contains_properly
+        - geopandas.GeoSeries.crosses | geopandas.GeoSeries.crosses
+        - geopandas.GeoSeries.disjoint | geopandas.GeoSeries.disjoint
+        - geopandas.GeoSeries.dwithin | geopandas.GeoSeries.dwithin
+        - geopandas.GeoSeries.geom_equals | geopandas.GeoSeries.geom_equals
+        - geopandas.GeoSeries.geom_equals_exact | geopandas.GeoSeries.geom_equals_exact
+        - geopandas.GeoSeries.geom_equals_identical | geopandas.GeoSeries.geom_equals_identical
+      - geopandas.GeoSeries.intersects … geopandas.GeoSeries.union | geopandas.GeoSeries.intersects … geopandas.GeoSeries.union
+        - geopandas.GeoSeries.intersects | geopandas.GeoSeries.intersects
+        - geopandas.GeoSeries.overlaps | geopandas.GeoSeries.overlaps
+        - geopandas.GeoSeries.touches | geopandas.GeoSeries.touches
+        - geopandas.GeoSeries.within | geopandas.GeoSeries.within
+        - geopandas.GeoSeries.covers | geopandas.GeoSeries.covers
+        - geopandas.GeoSeries.covered_by | geopandas.GeoSeries.covered_by
+        - geopandas.GeoSeries.relate | geopandas.GeoSeries.relate
+        - geopandas.GeoSeries.relate_pattern | geopandas.GeoSeries.relate_pattern
+        - geopandas.GeoSeries.difference | geopandas.GeoSeries.difference
+        - geopandas.GeoSeries.intersection | geopandas.GeoSeries.intersection
+        - geopandas.GeoSeries.union | geopandas.GeoSeries.union
+      - geopandas.GeoSeries.buffer … geopandas.GeoSeries.from_wkt | geopandas.GeoSeries.buffer … geopandas.GeoSeries.from_wkt
+        - geopandas.GeoSeries.buffer | geopandas.GeoSeries.buffer
+        - geopandas.GeoSeries.centroid | geopandas.GeoSeries.centroid
+        - geopandas.GeoSeries.minimum_bounding_circle | geopandas.GeoSeries.minimum_bounding_circle
+        - geopandas.GeoSeries.minimum_clearance_line | geopandas.GeoSeries.minimum_clearance_line
+        - geopandas.GeoSeries.minimum_rotated_rectangle | geopandas.GeoSeries.minimum_rotated_rectangle
+        - geopandas.GeoSeries.intersection_all | geopandas.GeoSeries.intersection_all
+        - geopandas.GeoSeries.union_all | geopandas.GeoSeries.union_all
+        - geopandas.GeoSeries.from_arrow | geopandas.GeoSeries.from_arrow
+        - geopandas.GeoSeries.from_file | geopandas.GeoSeries.from_file
+        - geopandas.GeoSeries.from_wkb | geopandas.GeoSeries.from_wkb
+        - geopandas.GeoSeries.from_wkt | geopandas.GeoSeries.from_wkt
+      - geopandas.GeoSeries.from_xy … geopandas.GeoSeries.has_sindex | geopandas.GeoSeries.from_xy … geopandas.GeoSeries.has_sindex
+        - geopandas.GeoSeries.from_xy | geopandas.GeoSeries.from_xy
+        - geopandas.GeoSeries.to_arrow | geopandas.GeoSeries.to_arrow
+        - geopandas.GeoSeries.to_file | geopandas.GeoSeries.to_file
+        - geopandas.GeoSeries.to_json | geopandas.GeoSeries.to_json
+        - geopandas.GeoSeries.to_wkb | geopandas.GeoSeries.to_wkb
+        - geopandas.GeoSeries.to_wkt | geopandas.GeoSeries.to_wkt
+        - geopandas.GeoSeries.set_crs | geopandas.GeoSeries.set_crs
+        - geopandas.GeoSeries.to_crs | geopandas.GeoSeries.to_crs
+        - geopandas.GeoSeries.has_sindex | geopandas.GeoSeries.has_sindex
+    - Geometría multipartita | Multipart geometry
+  - 4 · Topología geográfica | Geospatial topology {topologia-geografica}
+    - PostGIS · Geometry Validation | PostGIS · Geometry Validation
+      - ST_IsValid | ST_IsValid
+      - ST_IsValidDetail | ST_IsValidDetail
+      - ST_IsValidReason | ST_IsValidReason
+      - ST_MakeValid | ST_MakeValid
+    - PostGIS · Coverages | PostGIS · Coverages
+      - ST_CoverageInvalidEdges | ST_CoverageInvalidEdges
+      - ST_CoverageClean | ST_CoverageClean
+      - ST_CoverageSimplify | ST_CoverageSimplify
+      - ST_CoverageEdges | ST_CoverageEdges
+      - ST_CoverageUnion | ST_CoverageUnion
+    - Validez geométrica | Geometry validity
+    - Coherencia de límites | Boundary consistency
+  - 5 · Evaluar precisión posicional | Positional accuracy {evaluar-precision-posicional}
+    - Error planimétrico | Planimetric error
+    - Error altimétrico | Vertical error
+    - Precisión absoluta | Absolute accuracy
+    - Precisión relativa | Relative accuracy
 - Consultas espaciales | Spatial query
-  - 1 · Caja envolvente | Bounding box
-  - 2 · Intersección espacial | Spatial intersection
-  - 3 · Índice R-tree | R-tree
-  - 4 · Unión espacial | Spatial join
-  - 5 · Comparar planes espaciales | Spatial query optimization
+  - 1 · Caja envolvente | Bounding box {caja-envolvente}
+    - PostGIS · Bounding Box Functions | PostGIS · Bounding Box Functions
+      - ST_EstimatedExtent … ST_YMax | ST_EstimatedExtent … ST_YMax
+        - ST_EstimatedExtent | ST_EstimatedExtent
+        - ST_Expand | ST_Expand
+        - ST_Extent | ST_Extent
+        - ST_3DExtent | ST_3DExtent
+        - ST_MakeBox2D | ST_MakeBox2D
+        - ST_3DMakeBox | ST_3DMakeBox
+        - ST_XMax | ST_XMax
+        - ST_XMin | ST_XMin
+        - ST_YMax | ST_YMax
+      - ST_YMin … ST_MSize | ST_YMin … ST_MSize
+        - ST_YMin | ST_YMin
+        - ST_ZMax | ST_ZMax
+        - ST_ZMin | ST_ZMin
+        - ST_XSize | ST_XSize
+        - ST_YSize | ST_YSize
+        - ST_ZSize | ST_ZSize
+        - ST_MMin | ST_MMin
+        - ST_MMax | ST_MMax
+        - ST_MSize | ST_MSize
+    - Envolvente mínima | Minimum envelope
+    - Rectángulo orientado | Oriented bounding rectangle
+    - Solapamiento de cajas | Bounding box overlap
+  - 2 · Intersección espacial | Spatial intersection {interseccion-espacial}
+    - PostGIS · Spatial Relationships | PostGIS · Spatial Relationships
+      - ST_3DIntersects … ST_OrderingEquals | ST_3DIntersects … ST_OrderingEquals
+        - ST_3DIntersects | ST_3DIntersects
+        - ST_Contains | ST_Contains
+        - ST_ContainsProperly | ST_ContainsProperly
+        - ST_CoveredBy | ST_CoveredBy
+        - ST_Covers | ST_Covers
+        - ST_Crosses | ST_Crosses
+        - ST_Disjoint | ST_Disjoint
+        - ST_Equals | ST_Equals
+        - ST_Intersects | ST_Intersects
+        - ST_LineCrossingDirection | ST_LineCrossingDirection
+        - ST_OrderingEquals | ST_OrderingEquals
+      - ST_Overlaps … ST_PointInsideCircle | ST_Overlaps … ST_PointInsideCircle
+        - ST_Overlaps | ST_Overlaps
+        - ST_Relate | ST_Relate
+        - ST_RelateMatch | ST_RelateMatch
+        - ST_Touches | ST_Touches
+        - ST_Within | ST_Within
+        - ST_3DDWithin | ST_3DDWithin
+        - ST_3DDFullyWithin | ST_3DDFullyWithin
+        - ST_DFullyWithin | ST_DFullyWithin
+        - ST_DWithin | ST_DWithin
+        - ST_PointInsideCircle | ST_PointInsideCircle
+    - PostGIS · Overlay Functions | PostGIS · Overlay Functions
+      - ST_ClipByBox2D | ST_ClipByBox2D
+      - ST_Difference | ST_Difference
+      - ST_Intersection | ST_Intersection
+      - ST_MemUnion | ST_MemUnion
+      - ST_Node | ST_Node
+      - ST_Split | ST_Split
+      - ST_Subdivide | ST_Subdivide
+      - ST_SymDifference | ST_SymDifference
+      - ST_UnaryUnion | ST_UnaryUnion
+      - ST_Union | ST_Union
+    - DE-9IM | DE-9IM
+    - Predicado topológico | Topological predicate
+  - 3 · Índice R-tree | R-tree {indice-r-tree}
+    - R*-tree | R*-tree
+    - GiST espacial | Spatial GiST
+    - SP-GiST espacial | Spatial SP-GiST
+    - BRIN espacial | Spatial BRIN
+  - 4 · Unión espacial | Spatial join {union-espacial}
+    - Unión por distancia | Distance join
+    - Unión por contención | Containment join
+    - Vecino espacial próximo | Spatial nearest neighbor
+    - Semijoin espacial | Spatial semijoin
+  - 5 · Comparar planes espaciales | Spatial query optimization {comparar-planes-espaciales}
+    - Selectividad espacial | Spatial selectivity
+    - Recomprobación de geometría | Geometry recheck
+    - Filtrado de candidatos | Candidate pruning
+    - Coste de índice espacial | Spatial index cost
 - Análisis territorial | Spatial analysis
-  - 1 · Distancia geográfica | Geographical distance
-  - 2 · Vecindad espacial | Spatial neighborhood
-  - 3 · Autocorrelación espacial | Spatial autocorrelation
-  - 4 · Interpolación por kriging | Kriging
-  - 5 · Estimar sesgo espacial | Spatial bias
+  - 1 · Distancia geográfica | Geographical distance {distancia-geografica}
+    - PostGIS · Measurement Functions | PostGIS · Measurement Functions
+      - ST_Area … ST_DistanceSpheroid | ST_Area … ST_DistanceSpheroid
+        - ST_Area | ST_Area
+        - ST_Azimuth | ST_Azimuth
+        - ST_Angle | ST_Angle
+        - ST_ClosestPoint | ST_ClosestPoint
+        - ST_3DClosestPoint | ST_3DClosestPoint
+        - ST_Distance | ST_Distance
+        - ST_3DDistance | ST_3DDistance
+        - ST_DistanceSphere | ST_DistanceSphere
+        - ST_DistanceSpheroid | ST_DistanceSpheroid
+      - ST_FrechetDistance … ST_MaxDistance | ST_FrechetDistance … ST_MaxDistance
+        - ST_FrechetDistance | ST_FrechetDistance
+        - ST_HausdorffDistance | ST_HausdorffDistance
+        - ST_Length | ST_Length
+        - ST_Length2D | ST_Length2D
+        - ST_3DLength | ST_3DLength
+        - ST_LengthSpheroid | ST_LengthSpheroid
+        - ST_LongestLine | ST_LongestLine
+        - ST_3DLongestLine | ST_3DLongestLine
+        - ST_MaxDistance | ST_MaxDistance
+      - ST_3DMaxDistance … ST_3DShortestLine | ST_3DMaxDistance … ST_3DShortestLine
+        - ST_3DMaxDistance | ST_3DMaxDistance
+        - ST_MinimumClearance | ST_MinimumClearance
+        - ST_MinimumClearanceLine | ST_MinimumClearanceLine
+        - ST_Perimeter | ST_Perimeter
+        - ST_Perimeter2D | ST_Perimeter2D
+        - ST_3DPerimeter | ST_3DPerimeter
+        - ST_ShortestLine | ST_ShortestLine
+        - ST_3DShortestLine | ST_3DShortestLine
+    - Distancia ortodrómica | Great-circle distance
+    - Distancia elipsoidal | Ellipsoidal distance
+    - Fórmula de Haversine | Haversine formula
+  - 2 · Vecindad espacial | Spatial neighborhood {vecindad-espacial}
+    - PostGIS · Geometry Processing | PostGIS · Geometry Processing
+      - ST_Buffer … ST_GeneratePoints | ST_Buffer … ST_GeneratePoints
+        - ST_Buffer | ST_Buffer
+        - ST_BuildArea | ST_BuildArea
+        - ST_Centroid | ST_Centroid
+        - ST_ChaikinSmoothing | ST_ChaikinSmoothing
+        - ST_CatmullRomSmoothing | ST_CatmullRomSmoothing
+        - ST_ConcaveHull | ST_ConcaveHull
+        - ST_ConvexHull | ST_ConvexHull
+        - ST_DelaunayTriangles | ST_DelaunayTriangles
+        - ST_FilterByM | ST_FilterByM
+        - ST_GeneratePoints | ST_GeneratePoints
+      - ST_GeometricMedian … ST_Polygonize | ST_GeometricMedian … ST_Polygonize
+        - ST_GeometricMedian | ST_GeometricMedian
+        - ST_LineMerge | ST_LineMerge
+        - ST_MaximumInscribedCircle | ST_MaximumInscribedCircle
+        - ST_LargestEmptyCircle | ST_LargestEmptyCircle
+        - ST_MinimumBoundingCircle | ST_MinimumBoundingCircle
+        - ST_MinimumBoundingRadius | ST_MinimumBoundingRadius
+        - ST_OrientedEnvelope | ST_OrientedEnvelope
+        - ST_OffsetCurve | ST_OffsetCurve
+        - ST_PointOnSurface | ST_PointOnSurface
+        - ST_Polygonize | ST_Polygonize
+      - ST_ReducePrecision … ST_VoronoiPolygons | ST_ReducePrecision … ST_VoronoiPolygons
+        - ST_ReducePrecision | ST_ReducePrecision
+        - ST_SharedPaths | ST_SharedPaths
+        - ST_Simplify | ST_Simplify
+        - ST_SimplifyPreserveTopology | ST_SimplifyPreserveTopology
+        - ST_SimplifyPolygonHull | ST_SimplifyPolygonHull
+        - ST_SimplifyVW | ST_SimplifyVW
+        - ST_SetEffectiveArea | ST_SetEffectiveArea
+        - ST_TriangulatePolygon | ST_TriangulatePolygon
+        - ST_VoronoiLines | ST_VoronoiLines
+        - ST_VoronoiPolygons | ST_VoronoiPolygons
+    - Pesos espaciales | Spatial weights
+    - Contigüidad reina | Queen contiguity
+    - Contigüidad torre | Rook contiguity
+  - 3 · Autocorrelación espacial | Spatial autocorrelation {autocorrelacion-espacial}
+    - I de Moran | Moran's I
+    - C de Geary | Geary's C
+    - Getis-Ord Gi* | Getis-Ord Gi*
+    - PostGIS · Clustering Functions | PostGIS · Clustering Functions
+      - ST_ClusterDBSCAN | ST_ClusterDBSCAN
+      - ST_ClusterIntersecting | ST_ClusterIntersecting
+      - ST_ClusterIntersectingWin | ST_ClusterIntersectingWin
+      - ST_ClusterRelateWin | ST_ClusterRelateWin
+      - ST_MinimumSpanningTree | ST_MinimumSpanningTree
+      - ST_ClusterKMeans | ST_ClusterKMeans
+      - ST_ClusterWithin | ST_ClusterWithin
+      - ST_ClusterWithinWin | ST_ClusterWithinWin
+  - 4 · Interpolación por kriging | Kriging {interpolacion-por-kriging}
+    - Semivariograma | Semivariogram
+    - Kriging ordinario | Ordinary kriging
+    - Kriging universal | Universal kriging
+    - Anisotropía | Anisotropy {anisotropia-a76}
+  - 5 · Estimar sesgo espacial | Spatial bias {estimar-sesgo-espacial}
+    - MAUP | MAUP
+    - Efecto frontera | Edge effect
+    - Falacia ecológica | Ecological fallacy
+    - Validación por bloques espaciales | Spatial block validation
 - Teledetección | Remote sensing
-  - 1 · Bandas espectrales | Spectral bands
-  - 2 · Resolución terrestre | Ground sample distance
-  - 3 · Corrección radiométrica | Radiometric calibration
-  - 4 · Fusión multiespectral | Image fusion
-  - 5 · Evaluar cambio de cobertura | Land cover change
+  - 1 · Bandas espectrales | Spectral bands {bandas-espectrales}
+    - Visible | Visible
+    - NIR | NIR
+    - SWIR | SWIR
+    - TIR | TIR
+    - SAR | SAR {sar-a76}
+  - 2 · Resolución terrestre | Ground sample distance {resolucion-terrestre}
+    - GSD | GSD
+    - Resolución espectral | Spectral resolution
+    - Resolución temporal | Temporal resolution
+    - Resolución radiométrica | Radiometric resolution
+  - 3 · Corrección radiométrica | Radiometric calibration {correccion-radiometrica}
+    - Radiancia | Radiance
+    - Reflectancia | Reflectance
+    - Corrección atmosférica | Atmospheric correction
+    - Ortorrectificación | Orthorectification
+  - 4 · Fusión multiespectral | Image fusion {fusion-multiespectral}
+    - Pansharpening | Pansharpening
+    - NDVI | NDVI
+    - NDWI | NDWI
+    - NBR | NBR
+    - EVI | EVI
+  - 5 · Evaluar cambio de cobertura | Land cover change {evaluar-cambio-de-cobertura}
+    - Clasificación de cobertura | Land cover classification
+    - Detección de cambios | Change detection
+    - Matriz de transición espacial | Land transition matrix
+    - Validación de campo | Ground truth validation
 - Infraestructuras geoespaciales | Spatial data infrastructure
-  - 1 · Capa cartográfica | Map layer
-  - 2 · Teselas digitales | Tile map
-  - 3 · Servicios WMS | Web Map Service
-  - 4 · OGC API Features | OGC API Features
-  - 5 · Comprobar interoperabilidad geográfica | Geospatial interoperability
+  - 1 · Capa cartográfica | Map layer {capa-cartografica}
+    - PostGIS · Geometry Input | PostGIS · Geometry Input
+      - ST_BdPolyFromText … ST_MPointFromText | ST_BdPolyFromText … ST_MPointFromText
+        - ST_BdPolyFromText | ST_BdPolyFromText
+        - ST_BdMPolyFromText | ST_BdMPolyFromText
+        - ST_GeogFromText | ST_GeogFromText
+        - ST_GeographyFromText | ST_GeographyFromText
+        - ST_GeomCollFromText | ST_GeomCollFromText
+        - ST_GeomFromEWKT | ST_GeomFromEWKT
+        - ST_GeomFromMARC21 | ST_GeomFromMARC21
+        - ST_GeometryFromText | ST_GeometryFromText
+        - ST_GeomFromText | ST_GeomFromText
+        - ST_LineFromText | ST_LineFromText
+        - ST_MLineFromText | ST_MLineFromText
+        - ST_MPointFromText | ST_MPointFromText
+      - ST_MPolyFromText … ST_Box2dFromGeoHash | ST_MPolyFromText … ST_Box2dFromGeoHash
+        - ST_MPolyFromText | ST_MPolyFromText
+        - ST_PointFromText | ST_PointFromText
+        - ST_PolygonFromText | ST_PolygonFromText
+        - ST_WKTToSQL | ST_WKTToSQL
+        - ST_GeogFromWKB | ST_GeogFromWKB
+        - ST_GeomFromEWKB | ST_GeomFromEWKB
+        - ST_GeomFromWKB | ST_GeomFromWKB
+        - ST_LineFromWKB | ST_LineFromWKB
+        - ST_LinestringFromWKB | ST_LinestringFromWKB
+        - ST_PointFromWKB | ST_PointFromWKB
+        - ST_WKBToSQL | ST_WKBToSQL
+        - ST_Box2dFromGeoHash | ST_Box2dFromGeoHash
+      - ST_GeomFromGeoHash … ST_FromFlatGeobuf | ST_GeomFromGeoHash … ST_FromFlatGeobuf
+        - ST_GeomFromGeoHash | ST_GeomFromGeoHash
+        - ST_GeomFromGML | ST_GeomFromGML
+        - ST_GeomFromGeoJSON | ST_GeomFromGeoJSON
+        - ST_GeomFromKML | ST_GeomFromKML
+        - ST_GeomFromTWKB | ST_GeomFromTWKB
+        - ST_GMLToSQL | ST_GMLToSQL
+        - ST_LineFromEncodedPolyline | ST_LineFromEncodedPolyline
+        - ST_PointFromGeoHash | ST_PointFromGeoHash
+        - ST_FromFlatGeobufToTable | ST_FromFlatGeobufToTable
+        - ST_FromFlatGeobuf | ST_FromFlatGeobuf
+    - PostGIS · Geometry Output | PostGIS · Geometry Output
+      - ST_AsEWKT … ST_AsGML | ST_AsEWKT … ST_AsGML
+        - ST_AsEWKT | ST_AsEWKT
+        - ST_AsText | ST_AsText
+        - ST_AsBinary | ST_AsBinary
+        - ST_AsEWKB | ST_AsEWKB
+        - ST_AsHEXEWKB | ST_AsHEXEWKB
+        - ST_AsEncodedPolyline | ST_AsEncodedPolyline
+        - ST_AsFlatGeobuf | ST_AsFlatGeobuf
+        - ST_AsGeobuf | ST_AsGeobuf
+        - ST_AsGeoJSON | ST_AsGeoJSON
+        - ST_AsGML | ST_AsGML
+      - ST_AsKML … ST_GeoHash | ST_AsKML … ST_GeoHash
+        - ST_AsKML | ST_AsKML
+        - ST_AsLatLonText | ST_AsLatLonText
+        - ST_AsMARC21 | ST_AsMARC21
+        - ST_AsMVTGeom | ST_AsMVTGeom
+        - ST_AsMVT | ST_AsMVT
+        - ST_AsSVG | ST_AsSVG
+        - ST_AsTWKB | ST_AsTWKB
+        - ST_AsX3D | ST_AsX3D
+        - ST_GeoHash | ST_GeoHash
+    - Metadato espacial | Spatial metadata
+    - Estilo SLD | Styled Layer Descriptor
+  - 2 · Teselas digitales | Tile map {teselas-digitales}
+    - XYZ | XYZ
+    - TMS | TMS
+    - WMTS | WMTS
+    - Mapbox Vector Tiles | Mapbox Vector Tiles
+  - 3 · Servicios WMS | Web Map Service {servicios-wms}
+    - GetCapabilities | GetCapabilities
+    - GetMap | GetMap
+    - GetFeatureInfo | GetFeatureInfo
+    - WFS | WFS
+    - WCS | WCS
+  - 4 · OGC API Features | OGC API Features {ogc-api-features}
+    - Colección espacial | Feature collection
+    - GeoJSON | GeoJSON
+    - GML | GML
+    - GeoPackage | GeoPackage
+  - 5 · Comprobar interoperabilidad geográfica | Geospatial interoperability {comprobar-interoperabilidad-geografica}
+    - Orden de ejes | Axis order
+    - Interoperabilidad de CRS | CRS interoperability
+    - Validación de esquema geográfico | Geographic schema validation
+    - Prueba de conformidad OGC | OGC conformance test

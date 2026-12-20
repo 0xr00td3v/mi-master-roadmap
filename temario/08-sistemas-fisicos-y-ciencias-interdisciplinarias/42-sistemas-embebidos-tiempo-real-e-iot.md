@@ -3,117 +3,548 @@ area: 42
 base: 11, 16, 18
 nota: Para RTOS, añade las filas de planificación y sincronización de 20 y 21.
 prueba: Con un ESP32-S3 o un simulador, registra muestras con marcas de tiempo. Cuenta plazos incumplidos y detecta datos perdidos.
-materiales: 103, 102, 100
+materiales: 103, 102, 100, 488, 489, 490, 491
 ---
 # Sistemas embebidos, tiempo real e IoT | Embedded systems, real-time and IoT
 
 - Microcontroladores | Microcontrollers
-  - 1 · Placa y pines | Board and pins
-  - 2 · GPIO y temporizadores | GPIO and timers
-  - 3 · Interrupciones y DMA | Interrupts and DMA
-  - 4 · Modos de bajo consumo | Low-power modes
-  - 5 · Medir energía por muestra | Energy per sample
-  - Microcontrolador | Microcontroller
-  - Sistema operativo de tiempo real | Real-time operating system
-  - Firmware
-  - Sensores y actuadores | Sensor
-  - Sistema embebido | Embedded system
-  - ESP32
-  - Arduino
-  - STM32
-  - RP2040
-  - ARM Cortex-M
-  - Registros de periféricos | Memory-mapped I/O
-  - Memoria flash | Flash memory
-  - Temporizador de vigilancia | Watchdog timer
-  - Reloj de tiempo real | Real-time clock
-  - Gestión de energía | Power management
-    - Sueño profundo | Sleep mode
-  - Depuración JTAG | JTAG
-  - SWD | Serial Wire Debug
-- Sensores y actuadores | Sensors and actuators
-  - 1 · Unidades y resolución | Units and resolution
-  - 2 · ADC y PWM | ADC and PWM
-  - 3 · Calibración y filtrado | Calibration and filtering
-  - 4 · Fusión de sensores | Sensor fusion
-  - 5 · Estimar incertidumbre de la medida | Measurement uncertainty
-  - Sensor
-  - Convertidor analógico-digital | Analog-to-digital converter
-  - Convertidor digital-analógico | Digital-to-analog converter
-  - Modulación por ancho de pulsos | Pulse-width modulation
-  - Rebote de contactos | Switch debouncing
-  - Unidad de medición inercial | Inertial measurement unit
-    - Acelerómetro | Accelerometer
-    - Giróscopo | Gyroscope
-    - Magnetómetro | Magnetometer
-  - Filtro complementario | Complementary filter
-  - Termistor | Thermistor
-  - Motor de corriente continua | DC motor
-  - Motor paso a paso | Stepper motor
-  - Servomotor
-  - Puente H | H-bridge
-  - Relé | Relay
+  - 1 · Placa y pines | Board and pins {placa-y-pines}
+    - ESP32-S3 | ESP32-S3
+    - ESP-IDF · Peripherals | ESP-IDF · Peripherals
+      - ESP-IDF · Analog to Digital Converter (ADC) … ESP-IDF · Inter-Integrated Circuit (I2C) | ESP-IDF · Analog to Digital Converter (ADC) … ESP-IDF · Inter-Integrated Circuit (I2C)
+        - ESP-IDF · Analog to Digital Converter (ADC) | ESP-IDF · Analog to Digital Converter (ADC)
+        - ESP-IDF · Asynchronous Memory Copy | ESP-IDF · Asynchronous Memory Copy
+        - ESP-IDF · Clock Tree | ESP-IDF · Clock Tree
+        - ESP-IDF · GPIO & RTC GPIO | ESP-IDF · GPIO & RTC GPIO
+        - ESP-IDF · General Purpose Timer (GPTimer) | ESP-IDF · General Purpose Timer (GPTimer)
+        - ESP-IDF · Dedicated GPIO | ESP-IDF · Dedicated GPIO
+        - ESP-IDF · Hash-Based Message Authentication Code (HMAC) | ESP-IDF · Hash-Based Message Authentication Code (HMAC)
+        - ESP-IDF · RSA Digital Signature Peripheral (RSA_DS) | ESP-IDF · RSA Digital Signature Peripheral (RSA_DS)
+        - ESP-IDF · Inter-Integrated Circuit (I2C) | ESP-IDF · Inter-Integrated Circuit (I2C)
+      - ESP-IDF · Inter-IC Sound (I2S) … ESP-IDF · SD SPI Host Driver | ESP-IDF · Inter-IC Sound (I2S) … ESP-IDF · SD SPI Host Driver
+        - ESP-IDF · Inter-IC Sound (I2S) | ESP-IDF · Inter-IC Sound (I2S)
+        - ESP-IDF · LCD | ESP-IDF · LCD
+        - ESP-IDF · LED Control (LEDC) | ESP-IDF · LED Control (LEDC)
+        - ESP-IDF · Motor Control Pulse Width Modulator (MCPWM) | ESP-IDF · Motor Control Pulse Width Modulator (MCPWM)
+        - ESP-IDF · Pulse Counter (PCNT) | ESP-IDF · Pulse Counter (PCNT)
+        - ESP-IDF · Remote Control Transceiver (RMT) | ESP-IDF · Remote Control Transceiver (RMT)
+        - ESP-IDF · SD Pull-up Requirements | ESP-IDF · SD Pull-up Requirements
+        - ESP-IDF · SDMMC Host Driver | ESP-IDF · SDMMC Host Driver
+        - ESP-IDF · SD SPI Host Driver | ESP-IDF · SD SPI Host Driver
+      - ESP-IDF · Sigma-Delta Modulation (SDM) … ESP-IDF · Universal Asynchronous Receiver/Transmitter (UART) | ESP-IDF · Sigma-Delta Modulation (SDM) … ESP-IDF · Universal Asynchronous Receiver/Transmitter (UART)
+        - ESP-IDF · Sigma-Delta Modulation (SDM) | ESP-IDF · Sigma-Delta Modulation (SDM)
+        - ESP-IDF · SPI Flash API | ESP-IDF · SPI Flash API
+        - ESP-IDF · SPI Master Driver | ESP-IDF · SPI Master Driver
+        - ESP-IDF · SPI Slave Driver | ESP-IDF · SPI Slave Driver
+        - ESP-IDF · SPI Slave Half Duplex | ESP-IDF · SPI Slave Half Duplex
+        - ESP-IDF · Temperature Sensor | ESP-IDF · Temperature Sensor
+        - ESP-IDF · Capacitive Touch Sensor | ESP-IDF · Capacitive Touch Sensor
+        - ESP-IDF · Two-Wire Automotive Interface (TWAI) | ESP-IDF · Two-Wire Automotive Interface (TWAI)
+        - ESP-IDF · Universal Asynchronous Receiver/Transmitter (UART) | ESP-IDF · Universal Asynchronous Receiver/Transmitter (UART)
+    - Mapeo de pines | Pin mapping
+      - Pin de alimentación | Power pin
+      - Entrada digital | Digital input
+      - Salida digital | Digital output
+      - Pin de arranque | Strapping pin
+    - Microcontrolador | Microcontroller
+    - Sensores y actuadores | Sensor
+    - Arduino | Arduino
+  - 2 · GPIO y temporizadores | GPIO and timers {gpio-y-temporizadores}
+    - Resistencia de polarización | Pull resistor
+    - Flanco de interrupción | Interrupt edge
+    - FreeRTOS · Timer | FreeRTOS · Timer
+      - xTimerCreate … pcTimerGetName | xTimerCreate … pcTimerGetName
+        - xTimerCreate | xTimerCreate
+        - xTimerCreateStatic | xTimerCreateStatic
+        - pvTimerGetTimerID | pvTimerGetTimerID
+        - vTimerSetTimerID | vTimerSetTimerID
+        - xTimerIsTimerActive | xTimerIsTimerActive
+        - xTimerGetTimerDaemonTaskHandle | xTimerGetTimerDaemonTaskHandle
+        - xTimerPendFunctionCallFromISR | xTimerPendFunctionCallFromISR
+        - xTimerPendFunctionCall | xTimerPendFunctionCall
+        - pcTimerGetName | pcTimerGetName
+      - vTimerSetReloadMode … xTimerStop | vTimerSetReloadMode … xTimerStop
+        - vTimerSetReloadMode | vTimerSetReloadMode
+        - xTimerGetReloadMode | xTimerGetReloadMode
+        - uxTimerGetReloadMode | uxTimerGetReloadMode
+        - xTimerGetPeriod | xTimerGetPeriod
+        - xTimerGetExpiryTime | xTimerGetExpiryTime
+        - xTimerGetStaticBuffer | xTimerGetStaticBuffer
+        - vApplicationGetTimerTaskMemory | vApplicationGetTimerTaskMemory
+        - xTimerStart | xTimerStart
+        - xTimerStop | xTimerStop
+      - xTimerChangePeriod … TimerCallbackFunction_t | xTimerChangePeriod … TimerCallbackFunction_t
+        - xTimerChangePeriod | xTimerChangePeriod
+        - xTimerDelete | xTimerDelete
+        - xTimerReset | xTimerReset
+        - xTimerStartFromISR | xTimerStartFromISR
+        - xTimerStopFromISR | xTimerStopFromISR
+        - xTimerChangePeriodFromISR | xTimerChangePeriodFromISR
+        - xTimerResetFromISR | xTimerResetFromISR
+        - TimerHandle_t | TimerHandle_t
+        - TimerCallbackFunction_t | TimerCallbackFunction_t
+    - API GPIO de ESP-IDF | ESP-IDF GPIO API
+      - gpio_config | gpio_config
+      - gpio_set_direction | gpio_set_direction
+      - gpio_set_level | gpio_set_level
+      - gpio_get_level | gpio_get_level
+      - gpio_reset_pin | gpio_reset_pin
+    - Sistema operativo de tiempo real | Real-time operating system
+    - Firmware | Firmware
+    - ESP32 | ESP32
+    - STM32 | STM32
+    - RP2040 | RP2040
+    - Reloj de tiempo real | Real-time clock
+  - 3 · Interrupciones y DMA | Interrupts and DMA {interrupciones-y-dma}
+    - Rutina de servicio | Interrupt service routine
+    - Prioridad de interrupción | Interrupt priority
+    - Descriptor DMA | DMA descriptor
+    - Gestionador de interrupción | Interrupt allocator
+    - Sistema embebido | Embedded system
+    - ARM Cortex-M | ARM Cortex-M
+    - Registros de periféricos | Memory-mapped I/O
+    - Temporizador de vigilancia | Watchdog timer
+  - 4 · Modos de bajo consumo | Low-power modes {modos-de-bajo-consumo}
+    - Light sleep | Light sleep
+    - Deep sleep | Deep sleep
+    - ULP-FSM | ULP-FSM
+    - ULP RISC-V | ULP RISC-V
+    - RTC memory | RTC memory
+    - Memoria flash | Flash memory {memoria-flash-microcontroladores}
+    - SWD | Serial Wire Debug
+  - 5 · Medir energía por muestra | Energy per sample {medir-energia-por-muestra}
+    - Corriente activa | Active current
+    - Tiempo de despertar | Wake-up time
+    - Presupuesto energético | Energy budget
+    - Factor de actividad del sensor | Sensor duty cycle
+    - Gestión de energía | Power management
+      - Sueño profundo | Sleep mode
+    - Depuración JTAG | JTAG
+- Sensores y actuadores | Sensors and actuators {sensores-y-actuadores-sistemas-embebidos-tiempo-real-e-iot}
+  - 1 · Unidades y resolución | Units and resolution {unidades-y-resolucion}
+    - Resolución del sensor | Sensor resolution
+    - Sensibilidad del sensor | Sensor sensitivity
+    - Error de escala | Scale error
+    - Histéresis de sensor | Sensor hysteresis
+    - Convertidor analógico-digital | Analog-to-digital converter
+    - Convertidor digital-analógico | Digital-to-analog converter
+    - Modulación por ancho de pulsos | Pulse-width modulation
+  - 2 · ADC y PWM | ADC and PWM {adc-y-pwm}
+    - SAR ADC | SAR ADC
+    - LEDC | LEDC
+    - MCPWM | MCPWM
+    - Anchura de pulso | Pulse width
+    - Frecuencia de portadora PWM | PWM frequency
+    - Puente H | H-bridge
+  - 3 · Calibración y filtrado | Calibration and filtering {calibracion-y-filtrado}
+    - Corrección de sesgo | Bias correction
+    - Filtro de mediana | Median filter
+    - Suavizado exponencial | Exponential smoothing {suavizado-exponencial-a42}
+    - Calibración de dos puntos | Two-point calibration
+    - Rebote de contactos | Switch debouncing
+    - Termistor | Thermistor
+  - 4 · Fusión de sensores | Sensor fusion {fusion-de-sensores}
+    - Filtro complementario | Complementary filter
+    - Madgwick | Madgwick
+    - Mahony | Mahony
+    - IMU | IMU
+      - Acelerómetro | Accelerometer {acelerometro-a42}
+      - Giróscopo | Gyroscope {giroscopo-a42}
+      - Magnetómetro | Magnetometer {magnetometro-a42}
+    - Sensor | Sensor
+    - Motor de corriente continua | DC motor
+    - Motor paso a paso | Stepper motor
+    - Servomotor | Servomotor
+  - 5 · Estimar incertidumbre de la medida | Measurement uncertainty {estimar-incertidumbre-de-la-medida}
+    - Ruido de medida | Measurement noise
+    - Desviación de Allan | Allan deviation
+    - Sesgo constante | Constant bias
+    - Unidad de medición inercial | Inertial measurement unit
+      - Acelerómetro | Accelerometer
+      - Giróscopo | Gyroscope
+      - Magnetómetro | Magnetometer
+    - Relé | Relay
 - Buses | Embedded buses
-  - 1 · Señales y reloj | Signals and clock
-  - 2 · UART
-  - 3 · SPI e I²C | SPI and I2C
-  - 4 · Arbitraje y temporización | Arbitration and timing
-  - 5 · Comparar fiabilidad según la carga | Reliability under load
-  - Comunicación serie | Serial communication
-  - SPI | Serial Peripheral Interface
-  - I²C
-  - Bus CAN | CAN bus
-  - 1-Wire
-  - I²S
-  - RS-485
-  - Modbus
-  - Analizador lógico | Logic analyzer
+  - 1 · Señales y reloj | Signals and clock {senales-y-reloj}
+    - Línea de datos | Data line
+    - Reloj de bus | Bus clock
+    - Drenador abierto | Open drain
+    - Comunicación serie | Serial communication
+    - 1-Wire | 1-Wire
+  - 2 · UART | UART {uart}
+    - Baudios | Baud rate
+    - Bit de inicio | Start bit
+    - Bit de parada | Stop bit
+    - 8N1 | 8N1
+    - Bus CAN | CAN bus
+    - Modbus | Modbus
+  - 3 · SPI e I²C | SPI and I2C {spi-e-i2c}
+    - Líneas SPI | SPI signals
+      - SCLK | SCLK
+      - MOSI | MOSI
+      - MISO | MISO
+      - CS | CS
+    - Modo SPI | SPI mode
+      - CPOL | CPOL
+      - CPHA | CPHA
+    - Líneas I2C | I2C lines
+      - SDA | SDA
+      - SCL | SCL
+    - Dirección de dispositivo | Device address
+    - SPI | Serial Peripheral Interface
+    - I²C | I²C
+    - I²S | I²S
+    - RS-485 | RS-485
+  - 4 · Arbitraje y temporización | Arbitration and timing {arbitraje-y-temporizacion}
+    - Clock stretching | Clock stretching
+    - Arbitraje multimáster | Multi-master arbitration
+    - ACK | ACK {ack-a42}
+    - NACK | NACK
+  - 5 · Comparar fiabilidad según la carga | Reliability under load {comparar-fiabilidad-segun-la-carga}
+    - Errores de trama | Framing errors
+    - Desbordamiento FIFO | FIFO overrun
+    - Tasa útil de bus | Effective bus throughput
+    - Analizador lógico | Logic analyzer
 - Tiempo real | Real-time computing
-  - 1 · Periodo y plazo | Period and deadline
-  - 2 · Tareas y colas | Tasks and queues
-  - 3 · Prioridades e inversión | Priorities and priority inversion
-  - 4 · EDF y análisis de planificabilidad | Earliest deadline first and schedulability analysis
-  - 5 · Medir peor tiempo observado | Worst-case execution time
-  - Sistema de tiempo real | Real-time computing
-  - Tiempo real duro y blando | Hard and soft real-time
-  - Análisis del tiempo de ejecución en el peor caso | Worst-case execution time
-  - Planificación de tasa monótona | Rate-monotonic scheduling
-  - Primero el plazo más próximo | Earliest deadline first scheduling
-  - Inversión de prioridades | Priority inversion
-    - Herencia de prioridad | Priority inheritance
-    - Techo de prioridad | Priority ceiling protocol
-  - Latencia de interrupciones | Interrupt latency
-  - Fluctuación | Jitter
-- Firmware
-  - 1 · Bucle principal | Superloop
-  - 2 · Máquinas de estados | State machines
-  - 3 · RTOS y controladores | RTOS and device drivers
-  - 4 · Actualizaciones con reversión | Firmware updates with rollback
-  - 5 · Validar recuperación tras interrupción | Recovery after power loss
-  - Sistema operativo de tiempo real | Real-time operating system
-    - FreeRTOS
-    - Zephyr | Zephyr (operating system)
-  - Cargador de arranque | Bootloader
-  - Actualización por el aire | Over-the-air update
-  - Arranque seguro | Secure boot
-  - Script de enlazado | Linker script
-  - Compilación cruzada | Cross compiler
-  - ESP-IDF
-  - Embedded Rust
+  - 1 · Periodo y plazo | Period and deadline {periodo-y-plazo}
+    - Plazo relativo | Relative deadline
+    - Tarea periódica | Periodic task
+    - Tarea esporádica | Sporadic task
+    - Sistema de tiempo real | Real-time computing
+    - Planificación de tasa monótona | Rate-monotonic scheduling
+    - Primero el plazo más próximo | Earliest deadline first scheduling
+  - 2 · Tareas y colas | Tasks and queues {tareas-y-colas}
+    - FreeRTOS · Task | FreeRTOS · Task
+      - xTaskCreate … vTaskPrioritySet | xTaskCreate … vTaskPrioritySet
+        - xTaskCreate | xTaskCreate
+        - xTaskCreateStatic | xTaskCreateStatic
+        - vTaskAllocateMPURegions | vTaskAllocateMPURegions
+        - vTaskDelete | vTaskDelete
+        - vTaskDelay | vTaskDelay
+        - xTaskDelayUntil | xTaskDelayUntil
+        - xTaskAbortDelay | xTaskAbortDelay
+        - uxTaskPriorityGet | uxTaskPriorityGet
+        - uxTaskPriorityGetFromISR | uxTaskPriorityGetFromISR
+        - eTaskGetState | eTaskGetState
+        - vTaskGetInfo | vTaskGetInfo
+        - vTaskPrioritySet | vTaskPrioritySet
+      - vTaskSuspend … uxTaskGetStackHighWaterMark | vTaskSuspend … uxTaskGetStackHighWaterMark
+        - vTaskSuspend | vTaskSuspend
+        - vTaskResume | vTaskResume
+        - xTaskResumeFromISR | xTaskResumeFromISR
+        - vTaskSuspendAll | vTaskSuspendAll
+        - xTaskResumeAll | xTaskResumeAll
+        - xTaskGetTickCount | xTaskGetTickCount
+        - xTaskGetTickCountFromISR | xTaskGetTickCountFromISR
+        - uxTaskGetNumberOfTasks | uxTaskGetNumberOfTasks
+        - pcTaskGetName | pcTaskGetName
+        - xTaskGetHandle | xTaskGetHandle
+        - xTaskGetStaticBuffers | xTaskGetStaticBuffers
+        - uxTaskGetStackHighWaterMark | uxTaskGetStackHighWaterMark
+      - uxTaskGetStackHighWaterMark2 … vTaskGetRunTimeStats | uxTaskGetStackHighWaterMark2 … vTaskGetRunTimeStats
+        - uxTaskGetStackHighWaterMark2 | uxTaskGetStackHighWaterMark2
+        - vTaskSetApplicationTaskTag | vTaskSetApplicationTaskTag
+        - xTaskGetApplicationTaskTag | xTaskGetApplicationTaskTag
+        - xTaskGetApplicationTaskTagFromISR | xTaskGetApplicationTaskTagFromISR
+        - vTaskSetThreadLocalStoragePointer | vTaskSetThreadLocalStoragePointer
+        - pvTaskGetThreadLocalStoragePointer | pvTaskGetThreadLocalStoragePointer
+        - vApplicationGetIdleTaskMemory | vApplicationGetIdleTaskMemory
+        - xTaskCallApplicationTaskHook | xTaskCallApplicationTaskHook
+        - xTaskGetIdleTaskHandle | xTaskGetIdleTaskHandle
+        - uxTaskGetSystemState | uxTaskGetSystemState
+        - vTaskList | vTaskList
+        - vTaskGetRunTimeStats | vTaskGetRunTimeStats
+      - ulTaskGetIdleRunTimeCounter … xTaskNotifyIndexed | ulTaskGetIdleRunTimeCounter … xTaskNotifyIndexed
+        - ulTaskGetIdleRunTimeCounter | ulTaskGetIdleRunTimeCounter
+        - ulTaskGetIdleRunTimePercent | ulTaskGetIdleRunTimePercent
+        - xTaskGenericNotifyWait | xTaskGenericNotifyWait
+        - vTaskGenericNotifyGiveFromISR | vTaskGenericNotifyGiveFromISR
+        - xTaskGenericNotifyStateClear | xTaskGenericNotifyStateClear
+        - ulTaskGenericNotifyValueClear | ulTaskGenericNotifyValueClear
+        - vTaskSetTimeOutState | vTaskSetTimeOutState
+        - xTaskCheckForTimeOut | xTaskCheckForTimeOut
+        - xTaskCatchUpTicks | xTaskCatchUpTicks
+        - pcTaskName | pcTaskName
+        - xTaskNumber | xTaskNumber
+        - xTaskNotifyIndexed | xTaskNotifyIndexed
+      - xTaskNotifyAndQueryIndexed … ulTaskNotifyValueClear | xTaskNotifyAndQueryIndexed … ulTaskNotifyValueClear
+        - xTaskNotifyAndQueryIndexed | xTaskNotifyAndQueryIndexed
+        - xTaskNotifyIndexedFromISR | xTaskNotifyIndexedFromISR
+        - xTaskNotifyAndQueryIndexedFromISR | xTaskNotifyAndQueryIndexedFromISR
+        - xTaskNotifyWait | xTaskNotifyWait
+        - xTaskNotifyWaitIndexed | xTaskNotifyWaitIndexed
+        - xTaskNotifyGiveIndexed | xTaskNotifyGiveIndexed
+        - vTaskNotifyGiveFromISR | vTaskNotifyGiveFromISR
+        - vTaskNotifyGiveIndexedFromISR | vTaskNotifyGiveIndexedFromISR
+        - ulTaskNotifyTakeIndexed | ulTaskNotifyTakeIndexed
+        - xTaskNotifyStateClear | xTaskNotifyStateClear
+        - xTaskNotifyStateClearIndexed | xTaskNotifyStateClearIndexed
+        - ulTaskNotifyValueClear | ulTaskNotifyValueClear
+      - ulTaskNotifyValueClearIndexed … vApplicationGetTimerTaskMemory | ulTaskNotifyValueClearIndexed … vApplicationGetTimerTaskMemory
+        - ulTaskNotifyValueClearIndexed | ulTaskNotifyValueClearIndexed
+        - TaskHandle_t | TaskHandle_t
+        - TaskHookFunction_t | TaskHookFunction_t
+        - TaskStatus_t | TaskStatus_t
+        - eTaskState | eTaskState
+        - xTimerGetTimerDaemonTaskHandle | xTimerGetTimerDaemonTaskHandle {xtimergettimerdaemontaskhandle-a42}
+        - vApplicationGetTimerTaskMemory | vApplicationGetTimerTaskMemory {vapplicationgettimertaskmemory-a42}
+    - FreeRTOS · Queue | FreeRTOS · Queue
+      - xQueueGenericSend … xQueueIsQueueFullFromISR | xQueueGenericSend … xQueueIsQueueFullFromISR
+        - xQueueGenericSend | xQueueGenericSend
+        - xQueuePeek | xQueuePeek
+        - xQueuePeekFromISR | xQueuePeekFromISR
+        - xQueueReceive | xQueueReceive
+        - uxQueueMessagesWaiting | uxQueueMessagesWaiting
+        - uxQueueSpacesAvailable | uxQueueSpacesAvailable
+        - vQueueDelete | vQueueDelete
+        - xQueueGenericSendFromISR | xQueueGenericSendFromISR
+        - xQueueGiveFromISR | xQueueGiveFromISR
+        - xQueueReceiveFromISR | xQueueReceiveFromISR
+        - xQueueIsQueueEmptyFromISR | xQueueIsQueueEmptyFromISR
+        - xQueueIsQueueFullFromISR | xQueueIsQueueFullFromISR
+      - uxQueueMessagesWaitingFromISR … xQueueGetStaticBuffers | uxQueueMessagesWaitingFromISR … xQueueGetStaticBuffers
+        - uxQueueMessagesWaitingFromISR | uxQueueMessagesWaitingFromISR
+        - vQueueAddToRegistry | vQueueAddToRegistry
+        - vQueueUnregisterQueue | vQueueUnregisterQueue
+        - pcQueueGetName | pcQueueGetName
+        - xQueueCreateSet | xQueueCreateSet
+        - xQueueAddToSet | xQueueAddToSet
+        - xQueueRemoveFromSet | xQueueRemoveFromSet
+        - xQueueSelectFromSet | xQueueSelectFromSet
+        - xQueueSelectFromSetFromISR | xQueueSelectFromSetFromISR
+        - xQueueCreate | xQueueCreate
+        - xQueueCreateStatic | xQueueCreateStatic
+        - xQueueGetStaticBuffers | xQueueGetStaticBuffers
+      - xQueueSendToFront … QueueSetMemberHandle_t | xQueueSendToFront … QueueSetMemberHandle_t
+        - xQueueSendToFront | xQueueSendToFront
+        - xQueueSendToBack | xQueueSendToBack
+        - xQueueSend | xQueueSend
+        - xQueueOverwrite | xQueueOverwrite
+        - xQueueSendToFrontFromISR | xQueueSendToFrontFromISR
+        - xQueueSendToBackFromISR | xQueueSendToBackFromISR
+        - xQueueOverwriteFromISR | xQueueOverwriteFromISR
+        - xQueueSendFromISR | xQueueSendFromISR
+        - xQueueReset | xQueueReset
+        - QueueHandle_t | QueueHandle_t
+        - QueueSetHandle_t | QueueSetHandle_t
+        - QueueSetMemberHandle_t | QueueSetMemberHandle_t
+    - FreeRTOS · EventGroup | FreeRTOS · EventGroup
+      - xEventGroupCreate … xEventGroupGetBitsFromISR | xEventGroupCreate … xEventGroupGetBitsFromISR
+        - xEventGroupCreate | xEventGroupCreate
+        - xEventGroupCreateStatic | xEventGroupCreateStatic
+        - xEventGroupWaitBits | xEventGroupWaitBits
+        - xEventGroupClearBits | xEventGroupClearBits
+        - xEventGroupSetBits | xEventGroupSetBits
+        - xEventGroupSync | xEventGroupSync
+        - xEventGroupGetBitsFromISR | xEventGroupGetBitsFromISR
+      - vEventGroupDelete … EventGroupHandle_t | vEventGroupDelete … EventGroupHandle_t
+        - vEventGroupDelete | vEventGroupDelete
+        - xEventGroupGetStaticBuffer | xEventGroupGetStaticBuffer
+        - xEventGroupClearBitsFromISR | xEventGroupClearBitsFromISR
+        - xEventGroupSetBitsFromISR | xEventGroupSetBitsFromISR
+        - xEventGroupGetBits | xEventGroupGetBits
+        - EventGroupHandle_t | EventGroupHandle_t
+    - Tiempo real duro y blando | Hard and soft real-time
+  - 3 · Prioridades e inversión | Priorities and priority inversion {prioridades-e-inversion}
+    - FreeRTOS · Semaphore | FreeRTOS · Semaphore
+      - vSemaphoreCreateBinary … xSemaphoreCreateMutexStatic | vSemaphoreCreateBinary … xSemaphoreCreateMutexStatic
+        - vSemaphoreCreateBinary | vSemaphoreCreateBinary
+        - xSemaphoreCreateBinary | xSemaphoreCreateBinary
+        - xSemaphoreCreateBinaryStatic | xSemaphoreCreateBinaryStatic
+        - xSemaphoreTake | xSemaphoreTake
+        - xSemaphoreTakeRecursive | xSemaphoreTakeRecursive
+        - xSemaphoreGive | xSemaphoreGive
+        - xSemaphoreGiveRecursive | xSemaphoreGiveRecursive
+        - xSemaphoreGiveFromISR | xSemaphoreGiveFromISR
+        - xSemaphoreTakeFromISR | xSemaphoreTakeFromISR
+        - xSemaphoreCreateMutex | xSemaphoreCreateMutex
+        - xSemaphoreCreateMutexStatic | xSemaphoreCreateMutexStatic
+      - xSemaphoreCreateRecursiveMutex … SemaphoreHandle_t | xSemaphoreCreateRecursiveMutex … SemaphoreHandle_t
+        - xSemaphoreCreateRecursiveMutex | xSemaphoreCreateRecursiveMutex
+        - xSemaphoreCreateRecursiveMutexStatic | xSemaphoreCreateRecursiveMutexStatic
+        - xSemaphoreCreateCounting | xSemaphoreCreateCounting
+        - xSemaphoreCreateCountingStatic | xSemaphoreCreateCountingStatic
+        - vSemaphoreDelete | vSemaphoreDelete
+        - xSemaphoreGetMutexHolder | xSemaphoreGetMutexHolder
+        - xSemaphoreGetMutexHolderFromISR | xSemaphoreGetMutexHolderFromISR
+        - uxSemaphoreGetCount | uxSemaphoreGetCount
+        - uxSemaphoreGetCountFromISR | uxSemaphoreGetCountFromISR
+        - xSemaphoreGetStaticBuffer | xSemaphoreGetStaticBuffer
+        - SemaphoreHandle_t | SemaphoreHandle_t
+    - Herencia de prioridad | Priority inheritance {herencia-de-prioridad-a42}
+    - Techo de prioridad | Priority ceiling {techo-de-prioridad-a42}
+    - Inversión de prioridades | Priority inversion
+      - Herencia de prioridad | Priority inheritance
+      - Techo de prioridad | Priority ceiling protocol
+  - 4 · EDF y análisis de planificabilidad | Earliest deadline first and schedulability analysis {edf-y-analisis-de-planificabilidad}
+    - RMS | RMS
+    - EDF | EDF
+    - Prueba de utilización | Utilization test
+    - Análisis de tiempo de respuesta | Response time analysis
+    - Latencia de interrupciones | Interrupt latency
+  - 5 · Medir peor tiempo observado | Worst-case execution time {medir-peor-tiempo-observado}
+    - WCET | WCET
+    - Latencia de interrupción | Interrupt latency
+    - Variación de activación | Release jitter
+    - Análisis del tiempo de ejecución en el peor caso | Worst-case execution time
+    - Fluctuación | Jitter
+- Firmware | Firmware {firmware-sistemas-embebidos-tiempo-real-e-iot}
+  - 1 · Bucle principal | Superloop {bucle-principal}
+    - Superbucle | Superloop
+    - Inicialización de dispositivo | Device initialization
+    - Bucle no bloqueante | Non-blocking loop
+  - 2 · Máquinas de estados | State machines {maquinas-de-estados-firmware}
+    - Estado de espera | Idle state
+    - Evento de temporizador | Timer event
+    - Guarda de transición | Transition guard
+    - Sistema operativo de tiempo real | Real-time operating system {sistema-operativo-de-tiempo-real-firmware}
+      - FreeRTOS | FreeRTOS
+      - Zephyr | Zephyr (operating system)
+    - Cargador de arranque | Bootloader
+    - Arranque seguro | Secure boot
+  - 3 · RTOS y controladores | RTOS and device drivers {rtos-y-controladores}
+    - ESP-IDF · System | ESP-IDF · System
+      - ESP-IDF · App Image Format … ESP-IDF · FreeRTOS Overview | ESP-IDF · App Image Format … ESP-IDF · FreeRTOS Overview
+        - ESP-IDF · App Image Format | ESP-IDF · App Image Format
+        - ESP-IDF · Bootloader Image Format | ESP-IDF · Bootloader Image Format
+        - ESP-IDF · Application Level Tracing | ESP-IDF · Application Level Tracing
+        - ESP-IDF · ESP Trace | ESP-IDF · ESP Trace
+        - ESP-IDF · Call Function with External Stack | ESP-IDF · Call Function with External Stack
+        - ESP-IDF · Chip Revision | ESP-IDF · Chip Revision
+        - ESP-IDF · Console | ESP-IDF · Console
+        - ESP-IDF · eFuse Manager | ESP-IDF · eFuse Manager
+        - ESP-IDF · Error Code and Helper Functions | ESP-IDF · Error Code and Helper Functions
+        - ESP-IDF · ESP HTTPS OTA | ESP-IDF · ESP HTTPS OTA
+        - ESP-IDF · Event Loop Library | ESP-IDF · Event Loop Library
+        - ESP-IDF · FreeRTOS Overview | ESP-IDF · FreeRTOS Overview
+      - ESP-IDF · FreeRTOS (IDF) … ESP-IDF · Miscellaneous System APIs | ESP-IDF · FreeRTOS (IDF) … ESP-IDF · Miscellaneous System APIs
+        - ESP-IDF · FreeRTOS (IDF) | ESP-IDF · FreeRTOS (IDF)
+        - ESP-IDF · FreeRTOS (Supplemental Features) | ESP-IDF · FreeRTOS (Supplemental Features)
+        - ESP-IDF · Heap Memory Allocation | ESP-IDF · Heap Memory Allocation
+        - ESP-IDF · Memory Management for MMU Supported Memory | ESP-IDF · Memory Management for MMU Supported Memory
+        - ESP-IDF · Memory Synchronization | ESP-IDF · Memory Synchronization
+        - ESP-IDF · Heap Memory Debugging | ESP-IDF · Heap Memory Debugging
+        - ESP-IDF · ESP Timer (High Resolution Timer) | ESP-IDF · ESP Timer (High Resolution Timer)
+        - ESP-IDF · Internal and Unstable APIs | ESP-IDF · Internal and Unstable APIs
+        - ESP-IDF · Inter-Processor Call (IPC) | ESP-IDF · Inter-Processor Call (IPC)
+        - ESP-IDF · Interrupt Allocation | ESP-IDF · Interrupt Allocation
+        - ESP-IDF · Logging library | ESP-IDF · Logging library
+        - ESP-IDF · Miscellaneous System APIs | ESP-IDF · Miscellaneous System APIs
+      - ESP-IDF · Over The Air Updates (OTA) … ESP-IDF · Watchdogs | ESP-IDF · Over The Air Updates (OTA) … ESP-IDF · Watchdogs
+        - ESP-IDF · Over The Air Updates (OTA) | ESP-IDF · Over The Air Updates (OTA)
+        - ESP-IDF · Performance Monitor | ESP-IDF · Performance Monitor
+        - ESP-IDF · Power Management | ESP-IDF · Power Management
+        - ESP-IDF · POSIX Support (Including POSIX Threads Support) | ESP-IDF · POSIX Support (Including POSIX Threads Support)
+        - ESP-IDF · Random Number Generation | ESP-IDF · Random Number Generation
+        - ESP-IDF · Sleep Modes | ESP-IDF · Sleep Modes
+        - ESP-IDF · SoC Capability Macros | ESP-IDF · SoC Capability Macros
+        - ESP-IDF · System Time | ESP-IDF · System Time
+        - ESP-IDF · Ultra Low Power (ULP) coprocessor | ESP-IDF · Ultra Low Power (ULP) coprocessor
+        - ESP-IDF · Watchdogs | ESP-IDF · Watchdogs
+    - FreeRTOS · StreamBuffer | FreeRTOS · StreamBuffer
+      - xStreamBufferGetStaticBuffers … xStreamBufferReset | xStreamBufferGetStaticBuffers … xStreamBufferReset
+        - xStreamBufferGetStaticBuffers | xStreamBufferGetStaticBuffers
+        - xStreamBufferSend | xStreamBufferSend
+        - xStreamBufferSendFromISR | xStreamBufferSendFromISR
+        - xStreamBufferReceive | xStreamBufferReceive
+        - xStreamBufferReceiveFromISR | xStreamBufferReceiveFromISR
+        - vStreamBufferDelete | vStreamBufferDelete
+        - xStreamBufferIsFull | xStreamBufferIsFull
+        - xStreamBufferIsEmpty | xStreamBufferIsEmpty
+        - xStreamBufferReset | xStreamBufferReset
+      - xStreamBufferSpacesAvailable … StreamBufferCallbackFunction_t | xStreamBufferSpacesAvailable … StreamBufferCallbackFunction_t
+        - xStreamBufferSpacesAvailable | xStreamBufferSpacesAvailable
+        - xStreamBufferBytesAvailable | xStreamBufferBytesAvailable
+        - xStreamBufferSetTriggerLevel | xStreamBufferSetTriggerLevel
+        - xStreamBufferSendCompletedFromISR | xStreamBufferSendCompletedFromISR
+        - xStreamBufferReceiveCompletedFromISR | xStreamBufferReceiveCompletedFromISR
+        - xStreamBufferCreateWithCallback | xStreamBufferCreateWithCallback
+        - xStreamBufferCreateStaticWithCallback | xStreamBufferCreateStaticWithCallback
+        - StreamBufferHandle_t | StreamBufferHandle_t
+        - StreamBufferCallbackFunction_t | StreamBufferCallbackFunction_t
+    - FreeRTOS · MessageBuffer | FreeRTOS · MessageBuffer
+      - xMessageBufferCreateWithCallback … xMessageBufferIsFull | xMessageBufferCreateWithCallback … xMessageBufferIsFull
+        - xMessageBufferCreateWithCallback | xMessageBufferCreateWithCallback
+        - xMessageBufferCreateStaticWithCallback | xMessageBufferCreateStaticWithCallback
+        - xMessageBufferGetStaticBuffers | xMessageBufferGetStaticBuffers
+        - xMessageBufferSend | xMessageBufferSend
+        - xMessageBufferSendFromISR | xMessageBufferSendFromISR
+        - xMessageBufferReceive | xMessageBufferReceive
+        - xMessageBufferReceiveFromISR | xMessageBufferReceiveFromISR
+        - vMessageBufferDelete | vMessageBufferDelete
+        - xMessageBufferIsFull | xMessageBufferIsFull
+      - xMessageBufferIsEmpty … MessageBufferHandle_t | xMessageBufferIsEmpty … MessageBufferHandle_t
+        - xMessageBufferIsEmpty | xMessageBufferIsEmpty
+        - xMessageBufferReset | xMessageBufferReset
+        - xMessageBufferSpaceAvailable | xMessageBufferSpaceAvailable
+        - xMessageBufferSpacesAvailable | xMessageBufferSpacesAvailable
+        - xMessageBufferNextLengthBytes | xMessageBufferNextLengthBytes
+        - xMessageBufferSendCompletedFromISR | xMessageBufferSendCompletedFromISR
+        - xMessageBufferReceiveCompletedFromISR | xMessageBufferReceiveCompletedFromISR
+        - MessageBufferHandle_t | MessageBufferHandle_t
+    - Abstracción HAL | Hardware abstraction layer
+    - Script de enlazado | Linker script
+    - ESP-IDF | ESP-IDF
+  - 4 · Actualizaciones con reversión | Firmware updates with rollback {actualizaciones-con-reversion}
+    - Partición OTA | OTA partition
+    - Imagen de respaldo | Fallback image
+    - Confirmación de arranque | Boot confirmation
+    - Actualización por el aire | Over-the-air update
+    - Compilación cruzada | Cross compiler {compilacion-cruzada-firmware}
+  - 5 · Validar recuperación tras interrupción | Recovery after power loss {validar-recuperacion-tras-interrupcion}
+    - Brownout | Brownout
+    - Reinicio por watchdog | Watchdog reset
+    - Recuperación de estado | State restoration
+    - Embedded Rust | Embedded Rust
 - IoT | Internet of things
-  - 1 · Dispositivo y pasarela | Device and gateway
-  - 2 · Telemetría y MQTT | Telemetry and MQTT
-  - 3 · Conectividad intermitente | Intermittent connectivity
-  - 4 · Procesamiento en el borde | Edge computing
-  - 5 · Comparar latencia local y remota | Local versus remote latency
-  - Internet de las cosas | Internet of things
-  - MQTT
-  - CoAP | Constrained Application Protocol
-  - Bluetooth de baja energía | Bluetooth Low Energy
-  - Zigbee
-  - LoRaWAN | LoRa
-  - Thread | Thread (network protocol)
-  - Matter | Matter (standard)
-  - Computación en el borde | Edge computing
-  - TinyML
-  - Seguridad del IoT | Internet of things security
+  - 1 · Dispositivo y pasarela | Device and gateway {dispositivo-y-pasarela}
+    - ESP-IDF · Networking | ESP-IDF · Networking
+      - ESP-IDF · ESP-NOW | ESP-IDF · ESP-NOW
+      - ESP-IDF · ESP-WIFI-MESH Programming Guide | ESP-IDF · ESP-WIFI-MESH Programming Guide
+      - ESP-IDF · SmartConfig | ESP-IDF · SmartConfig
+      - ESP-IDF · Wi-Fi | ESP-IDF · Wi-Fi
+      - ESP-IDF · Wi-Fi Easy ConnectTM (DPP) | ESP-IDF · Wi-Fi Easy ConnectTM (DPP)
+      - ESP-IDF · Ethernet | ESP-IDF · Ethernet
+      - ESP-IDF · Thread | ESP-IDF · Thread
+      - ESP-IDF · ESP-NETIF | ESP-IDF · ESP-NETIF
+    - Pasarela IoT | IoT gateway
+    - Identificador de dispositivo | Device identifier
+    - Internet de las cosas | Internet of things
+    - Zigbee | Zigbee
+    - LoRaWAN | LoRa
+  - 2 · Telemetría y MQTT | Telemetry and MQTT {telemetria-y-mqtt}
+    - Paquetes MQTT | MQTT packets
+      - CONNECT | CONNECT {connect-a42}
+      - CONNACK | CONNACK
+      - PUBLISH | PUBLISH
+      - PUBACK | PUBACK
+      - PUBREC | PUBREC
+      - PUBREL | PUBREL
+      - PUBCOMP | PUBCOMP
+      - SUBSCRIBE | SUBSCRIBE
+      - SUBACK | SUBACK
+      - PINGREQ | PINGREQ
+      - PINGRESP | PINGRESP
+      - DISCONNECT | DISCONNECT
+    - Tema MQTT | MQTT topic
+    - Mensaje retenido | Retained message
+    - Última voluntad | Last Will
+    - MQTT | MQTT
+  - 3 · Conectividad intermitente | Intermittent connectivity {conectividad-intermitente}
+    - Almacenamiento y reenvío | Store and forward
+    - Reconexión adaptativa | Adaptive reconnection
+    - Cola persistente | Persistent queue
+    - CoAP | Constrained Application Protocol
+    - Bluetooth de baja energía | Bluetooth Low Energy
+    - Seguridad del IoT | Internet of things security
+  - 4 · Procesamiento en el borde | Edge computing {procesamiento-en-el-borde}
+    - TinyML | TinyML
+    - Inferencia en dispositivo | On-device inference
+    - Agregación local | Local aggregation
+    - Thread | Thread (network protocol)
+    - Matter | Matter (standard)
+    - Computación en el borde | Edge computing
+  - 5 · Comparar latencia local y remota | Local versus remote latency {comparar-latencia-local-y-remota}
+    - Retardo de pasarela | Gateway delay
+    - Tiempo de subida | Uplink time {tiempo-de-subida-a42}
+    - Tiempo de inferencia | Inference latency

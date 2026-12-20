@@ -2,97 +2,369 @@
 area: 46
 base: 06, 07, 13
 prueba: Simula un par de Bell. Predice las frecuencias de medición en dos bases y compara las predicciones con muestreos repetidos.
-materiales: 177, 178, 179
+materiales: 177, 178, 179, 504, 505
 ---
 # Computación e información cuántica | Quantum computing and quantum information
 
 - Estados | Quantum states
-  - 1 · Bit y cúbit | Bit and qubit
-  - 2 · Amplitud y fase | Amplitude and phase
-  - 3 · Esfera de Bloch | Bloch sphere
-  - 4 · Estados mixtos y matrices de densidad | Mixed states and density matrices
-  - 5 · Comparar representaciones de estados | State representations
-  - Cúbit | Qubit
-  - Superposición | Quantum superposition
-  - Entrelazamiento | Quantum entanglement
-  - Computación cuántica | Quantum computing
-  - Superposición cuántica | Quantum superposition
-  - Notación bra-ket | Bra–ket notation
-  - Estado puro y estado mixto | Quantum state
-  - Matriz de densidad | Density matrix
-  - Espacio de Hilbert | Hilbert space
+  - 1 · Bit y cúbit | Bit and qubit {bit-y-cubit}
+    - Estado base | Computational basis
+    - Ket | Ket
+    - Bra | Bra
+    - Superposición de estados | Quantum superposition
+    - Cúbit | Qubit
+    - Computación cuántica | Quantum computing
+  - 2 · Amplitud y fase | Amplitude and phase {amplitud-y-fase}
+    - Amplitud compleja | Probability amplitude
+    - Fase global | Global phase
+    - Fase relativa | Relative phase
+    - Normalización del estado | State normalization
+    - Superposición | Quantum superposition {superposicion-estados}
+    - Superposición cuántica | Quantum superposition
+  - 3 · Esfera de Bloch | Bloch sphere {esfera-de-bloch}
+    - Polo norte | North pole
+    - Polo sur | South pole
+    - Ángulo polar de Bloch | Bloch polar angle
+    - Ángulo azimutal | Azimuthal angle
+    - Entrelazamiento | Quantum entanglement
+  - 4 · Estados mixtos y matrices de densidad | Mixed states and density matrices {estados-mixtos-y-matrices-de-densidad}
+    - Pureza | Purity
+    - Traza parcial | Partial trace
+    - Estado reducido | Reduced state
+    - Operador densidad | Density operator
+    - Matriz de densidad | Density matrix
+    - Espacio de Hilbert | Hilbert space
+  - 5 · Comparar representaciones de estados | State representations {comparar-representaciones-de-estados}
+    - QuTiP · Qobj | QuTiP · Qobj
+      - Qobj.basis_expansion … Qobj.drop_scalar_dims | Qobj.basis_expansion … Qobj.drop_scalar_dims
+        - Qobj.basis_expansion | Qobj.basis_expansion
+        - Qobj.check_herm | Qobj.check_herm
+        - Qobj.conj | Qobj.conj
+        - Qobj.contract | Qobj.contract
+        - Qobj.copy | Qobj.copy
+        - Qobj.cosm | Qobj.cosm
+        - Qobj.dag | Qobj.dag
+        - Qobj.data_as | Qobj.data_as
+        - Qobj.diag | Qobj.diag
+        - Qobj.dnorm | Qobj.dnorm
+        - Qobj.drop_scalar_dims | Qobj.drop_scalar_dims
+      - Qobj.dual_chan … Qobj.isoper | Qobj.dual_chan … Qobj.isoper
+        - Qobj.dual_chan | Qobj.dual_chan
+        - Qobj.eigenenergies | Qobj.eigenenergies
+        - Qobj.eigenstates | Qobj.eigenstates
+        - Qobj.expm | Qobj.expm
+        - Qobj.full | Qobj.full
+        - Qobj.full_tensor | Qobj.full_tensor
+        - Qobj.groundstate | Qobj.groundstate
+        - Qobj.inv | Qobj.inv
+        - Qobj.isbra | Qobj.isbra
+        - Qobj.isket | Qobj.isket
+        - Qobj.isoper | Qobj.isoper
+      - Qobj.isoperbra … Qobj.purity | Qobj.isoperbra … Qobj.purity
+        - Qobj.isoperbra | Qobj.isoperbra
+        - Qobj.isoperket | Qobj.isoperket
+        - Qobj.issuper | Qobj.issuper
+        - Qobj.logm | Qobj.logm
+        - Qobj.matrix_element | Qobj.matrix_element
+        - Qobj.norm | Qobj.norm
+        - Qobj.overlap | Qobj.overlap
+        - Qobj.permute | Qobj.permute
+        - Qobj.proj | Qobj.proj
+        - Qobj.ptrace | Qobj.ptrace
+        - Qobj.purity | Qobj.purity
+      - Qobj.shape … Qobj.unit | Qobj.shape … Qobj.unit
+        - Qobj.shape | Qobj.shape
+        - Qobj.sinm | Qobj.sinm
+        - Qobj.sqrtm | Qobj.sqrtm
+        - Qobj.tidyup | Qobj.tidyup
+        - Qobj.to | Qobj.to
+        - Qobj.tr | Qobj.tr
+        - Qobj.trans | Qobj.trans
+        - Qobj.transform | Qobj.transform
+        - Qobj.trunc_neg | Qobj.trunc_neg
+        - Qobj.unit | Qobj.unit
+    - PennyLane · Qutrit operators | PennyLane · Qutrit operators
+      - pennylane.TShift … pennylane.TRY | pennylane.TShift … pennylane.TRY
+        - pennylane.TShift | pennylane.TShift
+        - pennylane.TClock | pennylane.TClock
+        - pennylane.THadamard | pennylane.THadamard
+        - pennylane.TAdd | pennylane.TAdd
+        - pennylane.TSWAP | pennylane.TSWAP
+        - pennylane.QutritUnitary | pennylane.QutritUnitary
+        - pennylane.ControlledQutritUnitary | pennylane.ControlledQutritUnitary
+        - pennylane.TRX | pennylane.TRX
+        - pennylane.TRY | pennylane.TRY
+      - pennylane.TRZ … pennylane.GellMann | pennylane.TRZ … pennylane.GellMann
+        - pennylane.TRZ | pennylane.TRZ
+        - pennylane.QutritBasisState | pennylane.QutritBasisState
+        - pennylane.QutritDepolarizingChannel | pennylane.QutritDepolarizingChannel
+        - pennylane.QutritAmplitudeDamping | pennylane.QutritAmplitudeDamping
+        - pennylane.TritFlip | pennylane.TritFlip
+        - pennylane.QutritChannel | pennylane.QutritChannel
+        - pennylane.THermitian | pennylane.THermitian
+        - pennylane.GellMann | pennylane.GellMann
+    - Representación de Pauli | Pauli representation
+    - Vector de Bloch | Bloch vector
+    - Notación bra-ket | Bra–ket notation
+    - Estado puro y estado mixto | Quantum state
 - Circuitos | Quantum circuits
-  - 1 · Puertas X y H | Pauli-X and Hadamard gates
-  - 2 · Composición unitaria | Unitary composition
-  - 3 · Puertas controladas | Controlled gates
-  - 4 · Descomposición y profundidad | Gate decomposition and circuit depth
-  - 5 · Medir coste de una compilación | Quantum compilation cost
-  - Puerta cuántica | Quantum logic gate
-  - Algoritmo de Shor | Shor's algorithm
-  - Algoritmo de Grover | Grover's algorithm
-  - Circuito cuántico | Quantum circuit
-  - Puerta lógica cuántica | Quantum logic gate
-    - Puertas de Pauli | Pauli matrices
-    - Puerta de Hadamard | Hadamard transform
-    - Puerta CNOT | Controlled NOT gate
-    - Puerta de Toffoli | Toffoli gate
-    - Puerta de fase | Phase gate
-  - Conjunto universal de puertas | Universal quantum gate set
-  - Teorema de Solovay-Kitaev | Solovay–Kitaev theorem
-  - Algoritmo de Deutsch-Jozsa | Deutsch–Jozsa algorithm
-  - Algoritmo de Bernstein-Vazirani | Bernstein–Vazirani algorithm
-  - Algoritmo de Simon | Simon's problem
-  - Transformada cuántica de Fourier | Quantum Fourier transform
-  - Estimación de fase cuántica | Quantum phase estimation algorithm
-  - Compilación cuántica | Quantum compiler
-  - Qiskit
+  - 1 · Puertas X y H | Pauli-X and Hadamard gates {puertas-x-y-h}
+    - PennyLane · Qubit gates | PennyLane · Qubit gates
+      - pennylane.Identity … pennylane.SX | pennylane.Identity … pennylane.SX
+        - pennylane.Identity | pennylane.Identity
+        - pennylane.Hadamard | pennylane.Hadamard
+        - pennylane.PauliX | pennylane.PauliX
+        - pennylane.PauliY | pennylane.PauliY
+        - pennylane.PauliZ | pennylane.PauliZ
+        - pennylane.S | pennylane.S
+        - pennylane.T | pennylane.T
+        - pennylane.SX | pennylane.SX
+      - pennylane.SWAP … pennylane.FermionicSWAP | pennylane.SWAP … pennylane.FermionicSWAP
+        - pennylane.SWAP | pennylane.SWAP
+        - pennylane.ISWAP | pennylane.ISWAP
+        - pennylane.ECR | pennylane.ECR
+        - pennylane.SISWAP | pennylane.SISWAP
+        - pennylane.SQISW | pennylane.SQISW
+        - pennylane.CSWAP | pennylane.CSWAP
+        - pennylane.PSWAP | pennylane.PSWAP
+        - pennylane.FermionicSWAP | pennylane.FermionicSWAP
+    - Operador identidad | Identity operator
+    - Involución unitaria | Unitary involution
+    - Puerta cuántica | Quantum logic gate
+    - Algoritmo de Deutsch-Jozsa | Deutsch–Jozsa algorithm
+    - Qiskit | Qiskit
+  - 2 · Composición unitaria | Unitary composition {composicion-unitaria}
+    - PennyLane · Rotations | PennyLane · Rotations
+      - pennylane.Rot … pennylane.U2 | pennylane.Rot … pennylane.U2
+        - pennylane.Rot | pennylane.Rot
+        - pennylane.RX | pennylane.RX
+        - pennylane.RY | pennylane.RY
+        - pennylane.RZ | pennylane.RZ
+        - pennylane.MultiRZ | pennylane.MultiRZ
+        - pennylane.PauliRot | pennylane.PauliRot
+        - pennylane.PhaseShift | pennylane.PhaseShift
+        - pennylane.U1 | pennylane.U1
+        - pennylane.U2 | pennylane.U2
+      - pennylane.U3 … pennylane.ResetError | pennylane.U3 … pennylane.ResetError
+        - pennylane.U3 | pennylane.U3
+        - pennylane.IsingXX | pennylane.IsingXX
+        - pennylane.IsingXY | pennylane.IsingXY
+        - pennylane.IsingYY | pennylane.IsingYY
+        - pennylane.IsingZZ | pennylane.IsingZZ
+        - pennylane.GlobalPhase | pennylane.GlobalPhase
+        - pennylane.PhaseDamping | pennylane.PhaseDamping
+        - pennylane.PhaseFlip | pennylane.PhaseFlip
+        - pennylane.ResetError | pennylane.ResetError
+    - Operador adjunto | Adjoint operator
+    - PennyLane · Operator functions | PennyLane · Operator functions
+      - pennylane.adjoint … pennylane.dot | pennylane.adjoint … pennylane.dot
+        - pennylane.adjoint | pennylane.adjoint
+        - pennylane.ctrl | pennylane.ctrl
+        - pennylane.cond | pennylane.cond
+        - pennylane.exp | pennylane.exp
+        - pennylane.sum | pennylane.sum
+        - pennylane.pow | pennylane.pow
+        - pennylane.prod | pennylane.prod
+        - pennylane.s_prod | pennylane.s_prod
+        - pennylane.generator | pennylane.generator
+        - pennylane.map_wires | pennylane.map_wires
+        - pennylane.dot | pennylane.dot
+      - pennylane.evolve … pennylane.qsvt | pennylane.evolve … pennylane.qsvt
+        - pennylane.evolve | pennylane.evolve
+        - pennylane.simplify | pennylane.simplify
+        - pennylane.matrix | pennylane.matrix
+        - pennylane.eigvals | pennylane.eigvals
+        - pennylane.is_commuting | pennylane.is_commuting
+        - pennylane.is_hermitian | pennylane.is_hermitian
+        - pennylane.is_unitary | pennylane.is_unitary
+        - pennylane.iterative_qpe | pennylane.iterative_qpe
+        - pennylane.pauli_decompose | pennylane.pauli_decompose
+        - pennylane.qsvt | pennylane.qsvt
+    - Algoritmo de Shor | Shor's algorithm
+    - Algoritmo de Grover | Grover's algorithm
+    - Teorema de Solovay-Kitaev | Solovay–Kitaev theorem
+    - Algoritmo de Bernstein-Vazirani | Bernstein–Vazirani algorithm
+  - 3 · Puertas controladas | Controlled gates {puertas-controladas}
+    - PennyLane · Controlled | PennyLane · Controlled
+      - pennylane.CNOT … pennylane.CPhase | pennylane.CNOT … pennylane.CPhase
+        - pennylane.CNOT | pennylane.CNOT
+        - pennylane.CZ | pennylane.CZ
+        - pennylane.CY | pennylane.CY
+        - pennylane.CH | pennylane.CH
+        - pennylane.CSWAP | pennylane.CSWAP {pennylane-cswap-a46}
+        - pennylane.Toffoli | pennylane.Toffoli
+        - pennylane.MultiControlledX | pennylane.MultiControlledX
+        - pennylane.ControlledPhaseShift | pennylane.ControlledPhaseShift
+        - pennylane.CPhase | pennylane.CPhase
+      - pennylane.CPhaseShift00 … pennylane.ControlledQubitUnitary | pennylane.CPhaseShift00 … pennylane.ControlledQubitUnitary
+        - pennylane.CPhaseShift00 | pennylane.CPhaseShift00
+        - pennylane.CPhaseShift01 | pennylane.CPhaseShift01
+        - pennylane.CPhaseShift10 | pennylane.CPhaseShift10
+        - pennylane.CRX | pennylane.CRX
+        - pennylane.CRY | pennylane.CRY
+        - pennylane.CRZ | pennylane.CRZ
+        - pennylane.CRot | pennylane.CRot
+        - pennylane.ControlledQubitUnitary | pennylane.ControlledQubitUnitary
+    - Control positivo | Positive control qubit {control-positivo-a46}
+    - Registro objetivo | Target register
+    - Puerta lógica cuántica | Quantum logic gate
+      - Puertas de Pauli | Pauli matrices
+      - Puerta de Hadamard | Hadamard transform
+      - Puerta CNOT | Controlled NOT gate
+      - Puerta de Toffoli | Toffoli gate
+      - Puerta de fase | Phase gate
+    - Algoritmo de Simon | Simon's problem
+  - 4 · Descomposición y profundidad | Gate decomposition and circuit depth {descomposicion-y-profundidad}
+    - Conjunto universal de puertas | Universal quantum gate set
+    - Descomposición ZYZ | ZYZ decomposition
+    - Profundidad de capa | Circuit layer depth
+    - Conectividad física | Hardware connectivity
+    - Circuito cuántico | Quantum circuit
+    - Transformada cuántica de Fourier | Quantum Fourier transform
+  - 5 · Medir coste de una compilación | Quantum compilation cost {medir-coste-de-una-compilacion}
+    - Conteo de puertas de dos cúbits | Two-qubit gate count
+    - SWAP de enrutamiento | Routing SWAP
+    - Duración de circuito | Circuit duration
+    - Estimación de fase cuántica | Quantum phase estimation algorithm
+    - Compilación cuántica | Quantum compiler
 - Información cuántica | Quantum information
-  - 1 · Medición | Quantum measurement
-  - 2 · Producto tensorial | Tensor product
-  - 3 · Entrelazamiento | Quantum entanglement
-  - 4 · Teleportación y canales | Quantum teleportation and quantum channels
-  - 5 · Estimar fidelidad bajo ruido | Fidelity under noise
-  - Teoría de la información cuántica | Quantum information
-  - Medición cuántica | Measurement in quantum mechanics
-  - Entrelazamiento cuántico | Quantum entanglement
-  - Estados de Bell | Bell state
-  - Desigualdad de Bell | Bell's theorem
-  - Teorema de no clonación | No-cloning theorem
-  - Teleportación cuántica | Quantum teleportation
-  - Codificación superdensa | Superdense coding
-  - Distribución cuántica de claves | Quantum key distribution
-    - BB84
-  - Entropía de von Neumann | Von Neumann entropy
-- Ruido | Quantum noise
-  - 1 · Resultados aleatorios | Random outcomes
-  - 2 · Descoherencia | Decoherence
-  - 3 · Modelos de error | Quantum error models
-  - 4 · Corrección cuántica de errores | Quantum error correction
+  - 1 · Medición | Quantum measurement {medicion}
+    - Regla de Born | Born rule
+    - Medición proyectiva | Projective measurement
+    - POVM | POVM
+    - Teoría de la información cuántica | Quantum information
+    - Medición cuántica | Measurement in quantum mechanics
+  - 2 · Producto tensorial | Tensor product {producto-tensorial}
+    - Estado producto | Product state
+    - Espacio compuesto | Composite Hilbert space
+    - Orden de cúbits | Qubit ordering
+    - Desigualdad de Bell | Bell's theorem
+    - Entropía de von Neumann | Von Neumann entropy
+  - 3 · Entrelazamiento | Quantum entanglement {entrelazamiento-informacion-cuantica}
+    - Estados de Bell | Bell state
+    - Estado GHZ | GHZ state
+    - Estado W | W state
+    - Descomposición de Schmidt | Schmidt decomposition
+    - Entrelazamiento cuántico | Quantum entanglement
+    - Teorema de no clonación | No-cloning theorem
+  - 4 · Teleportación y canales | Quantum teleportation and quantum channels {teleportacion-y-canales}
+    - Canal cuántico | Quantum channel {canal-cuantico-a46}
+    - Representación de Kraus | Kraus representation
+    - Mapa completamente positivo | Completely positive map
+    - Codificación superdensa | Superdense coding
+    - Teleportación cuántica | Quantum teleportation
+    - Distribución cuántica de claves | Quantum key distribution
+      - BB84 | BB84
+  - 5 · Estimar fidelidad bajo ruido | Fidelity under noise {estimar-fidelidad-bajo-ruido}
+    - Fidelidad de estado | Quantum state fidelity
+    - Distancia de traza | Trace distance
+    - Fidelidad de proceso | Process fidelity
+- Ruido | Quantum noise {ruido-computacion-e-informacion-cuantica}
+  - 1 · Resultados aleatorios | Random outcomes {resultados-aleatorios}
+    - Distribución de medición | Measurement distribution
+    - Repeticiones de circuito | Shots
+    - Error de lectura | Readout error
+  - 2 · Descoherencia | Decoherence {descoherencia}
+    - Tiempo T1 | Energy relaxation time
+    - Tiempo T2 | Dephasing time
+    - Desfase puro | Pure dephasing
+    - Decoherencia cuántica | Quantum decoherence
+    - Canal cuántico | Quantum channel
+  - 3 · Modelos de error | Quantum error models {modelos-de-error}
+    - PennyLane · Noise | PennyLane · Noise
+      - pennylane.AmplitudeDamping | pennylane.AmplitudeDamping
+      - pennylane.GeneralizedAmplitudeDamping | pennylane.GeneralizedAmplitudeDamping
+      - pennylane.PhaseDamping | pennylane.PhaseDamping {pennylane-phasedamping-a46}
+      - pennylane.DepolarizingChannel | pennylane.DepolarizingChannel
+      - pennylane.BitFlip | pennylane.BitFlip
+      - pennylane.PhaseFlip | pennylane.PhaseFlip {pennylane-phaseflip-a46}
+      - pennylane.ResetError | pennylane.ResetError {pennylane-reseterror-a46}
+      - pennylane.PauliError | pennylane.PauliError
+      - pennylane.QubitChannel | pennylane.QubitChannel
+      - pennylane.ThermalRelaxationError | pennylane.ThermalRelaxationError
+    - Canal despolarizante | Quantum depolarizing channel
+    - Canal de inversión de fase | Phase flip channel
+    - NISQ | Noisy intermediate-scale quantum era
+    - Plataformas físicas | Physical implementations of quantum computers
+      - Cúbits superconductores | Superconducting quantum computing
+      - Iones atrapados | Trapped-ion quantum computer
+      - Fotónica | Linear optical quantum computing
+  - 4 · Corrección cuántica de errores | Quantum error correction {correccion-cuantica-de-errores}
     - Código de Shor | Shor code
     - Código de superficie | Surface code
     - Umbral de tolerancia a fallos | Threshold theorem
-  - 5 · Evaluar un código didáctico | Toy error-correcting codes
-  - Decoherencia cuántica | Quantum decoherence
-  - Canal cuántico | Quantum channel
-  - Canal despolarizante | Quantum depolarizing channel
-  - Computación cuántica tolerante a fallos | Fault-tolerant quantum computation
-  - NISQ | Noisy intermediate-scale quantum era
-  - Mitigación de errores | Quantum error mitigation
-  - Plataformas físicas | Physical implementations of quantum computers
-    - Cúbits superconductores | Superconducting quantum computing
-    - Iones atrapados | Trapped-ion quantum computer
-    - Fotónica | Linear optical quantum computing
+    - Estabilizador de código | Code stabilizer
+    - Síndrome de error | Error syndrome
+    - Cúbit lógico | Logical qubit
+    - Computación cuántica tolerante a fallos | Fault-tolerant quantum computation
+    - Mitigación de errores | Quantum error mitigation
+  - 5 · Evaluar un código didáctico | Toy error-correcting codes {evaluar-un-codigo-didactico}
+    - Código de repetición cuántico | Quantum repetition code
+    - Error lógico | Logical error rate
+    - Distancia de código | Code distance
 - Simulación cuántica | Quantum simulation
-  - 1 · Vector de estado | State vector simulation
-  - 2 · Circuitos pequeños | Small circuits
-  - 3 · Observables
-  - 4 · Métodos variacionales | Variational quantum algorithms
-  - 5 · Contrastar simulación y predicción | Simulation versus prediction
-  - Simulación de vector de estado | Quantum circuit simulation
-  - Redes tensoriales | Tensor network
-  - Algoritmo variacional cuántico | Variational quantum eigensolver
-  - QAOA | Quantum approximate optimization algorithm
-  - Recocido cuántico | Quantum annealing
-  - Ventaja cuántica | Quantum supremacy
-  - Clase BQP | BQP
-  - Aprendizaje automático cuántico | Quantum machine learning
+  - 1 · Vector de estado | State vector simulation {vector-de-estado}
+    - Simulador exacto | Exact simulator
+    - Índice de amplitud | Amplitude index
+    - Memoria exponencial | Exponential memory
+    - Simulación de vector de estado | Quantum circuit simulation
+    - Redes tensoriales | Tensor network
+  - 2 · Circuitos pequeños | Small circuits {circuitos-pequenos}
+    - Circuito de Bell | Bell circuit
+    - Interferencia de un fotón | Single-photon interference
+    - PennyLane · Continuous-Variable (CV) operators | PennyLane · Continuous-Variable (CV) operators
+      - pennylane.Identity … pennylane.QuadraticPhase | pennylane.Identity … pennylane.QuadraticPhase
+        - pennylane.Identity | pennylane.Identity {pennylane-identity-a46}
+        - pennylane.Beamsplitter | pennylane.Beamsplitter
+        - pennylane.ControlledAddition | pennylane.ControlledAddition
+        - pennylane.ControlledPhase | pennylane.ControlledPhase
+        - pennylane.CrossKerr | pennylane.CrossKerr
+        - pennylane.CubicPhase | pennylane.CubicPhase
+        - pennylane.Displacement | pennylane.Displacement
+        - pennylane.InterferometerUnitary | pennylane.InterferometerUnitary
+        - pennylane.Kerr | pennylane.Kerr
+        - pennylane.QuadraticPhase | pennylane.QuadraticPhase
+      - pennylane.Rotation … pennylane.GaussianState | pennylane.Rotation … pennylane.GaussianState
+        - pennylane.Rotation | pennylane.Rotation
+        - pennylane.Squeezing | pennylane.Squeezing
+        - pennylane.TwoModeSqueezing | pennylane.TwoModeSqueezing
+        - pennylane.CatState | pennylane.CatState
+        - pennylane.CoherentState | pennylane.CoherentState
+        - pennylane.DisplacedSqueezedState | pennylane.DisplacedSqueezedState
+        - pennylane.FockDensityMatrix | pennylane.FockDensityMatrix
+        - pennylane.FockState | pennylane.FockState
+        - pennylane.FockStateVector | pennylane.FockStateVector
+        - pennylane.GaussianState | pennylane.GaussianState
+      - pennylane.SqueezedState … pennylane.QuadX | pennylane.SqueezedState … pennylane.QuadX
+        - pennylane.SqueezedState | pennylane.SqueezedState
+        - pennylane.ThermalState | pennylane.ThermalState
+        - pennylane.FockStateProjector | pennylane.FockStateProjector
+        - pennylane.NumberOperator | pennylane.NumberOperator
+        - pennylane.TensorN | pennylane.TensorN
+        - pennylane.QuadP | pennylane.QuadP
+        - pennylane.PolyXP | pennylane.PolyXP
+        - pennylane.QuadOperator | pennylane.QuadOperator
+        - pennylane.QuadX | pennylane.QuadX
+  - 3 · Observables | Observables {observables}
+    - PennyLane · Observables | PennyLane · Observables
+      - pennylane.Hermitian | pennylane.Hermitian
+      - pennylane.Projector | pennylane.Projector
+      - pennylane.Hamiltonian | pennylane.Hamiltonian
+      - pennylane.SparseHamiltonian | pennylane.SparseHamiltonian
+    - Valor esperado cuántico | Quantum expectation value
+    - Operador hermítico | Hermitian operator
+    - Recocido cuántico | Quantum annealing
+    - Clase BQP | BQP
+  - 4 · Métodos variacionales | Variational quantum algorithms {metodos-variacionales}
+    - VQE | VQE
+    - Ansatz parametrizado | Parameterized ansatz
+    - Regla de desplazamiento | Parameter-shift rule
+    - Meseta estéril | Barren plateau
+    - Algoritmo variacional cuántico | Variational quantum eigensolver
+    - QAOA | Quantum approximate optimization algorithm
+    - Ventaja cuántica | Quantum supremacy
+  - 5 · Contrastar simulación y predicción | Simulation versus prediction {contrastar-simulacion-y-prediccion}
+    - Simulación de ruido | Noise simulation
+    - Error de muestreo cuántico | Quantum sampling error
+    - Fidelidad experimental | Experimental fidelity
+    - Aprendizaje automático cuántico | Quantum machine learning

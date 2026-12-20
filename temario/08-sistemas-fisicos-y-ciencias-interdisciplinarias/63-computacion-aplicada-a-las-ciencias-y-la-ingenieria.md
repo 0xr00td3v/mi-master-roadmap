@@ -3,49 +3,369 @@ area: 63
 base: 08, 21
 nota: Empieza por Optimización y computación científica, Concurrencia, paralelismo y HPC.
 prueba: Entrega una simulación reproducible con condiciones iniciales, unidades, error de discretización y contraste con una solución conocida.
-materiales: 86, 228, 269, 284
+materiales: 86, 228, 269, 284, 506, 507, 508
 ---
 # Computación aplicada a las ciencias y la ingeniería | Computational science and engineering
 
 - Física computacional | Computational physics
-  - 1 · Estado físico | Physical state
-  - 2 · Discretización temporal | Time discretization
-  - 3 · Simulación de partículas | Particle simulation
-  - 4 · Integradores simplécticos | Symplectic integrator
-  - 5 · Medir conservación de energía | Energy conservation
+  - 1 · Estado físico | Physical state {estado-fisico}
+    - Posición generalizada | Generalized coordinate
+    - Momento conjugado | Conjugate momentum
+    - Espacio de fases | Phase space
+    - Hamiltoniano clásico | Classical Hamiltonian
+  - 2 · Discretización temporal | Time discretization {discretizacion-temporal}
+    - Paso de tiempo | Time step
+    - Esquema explícito | Explicit scheme {esquema-explicito-a63}
+    - Esquema implícito | Implicit scheme
+    - Estabilidad de paso | Step stability
+  - 3 · Simulación de partículas | Particle simulation {simulacion-de-particulas}
+    - Partícula puntual | Point particle
+    - Potencial de pares | Pair potential
+    - Lista de vecinos | Neighbor list
+    - Condiciones periódicas | Periodic boundary conditions
+  - 4 · Integradores simplécticos | Symplectic integrator {integradores-simplecticos}
+    - Leapfrog | Leapfrog
+    - Velocity Verlet | Velocity Verlet
+    - Störmer-Verlet | Störmer-Verlet
+    - Yoshida | Yoshida
+  - 5 · Medir conservación de energía | Energy conservation {medir-conservacion-de-energia}
+    - Energía total | Total energy
+    - Deriva energética | Energy drift
+    - Conservación de momento | Momentum conservation
+    - Conservación de volumen | Volume preservation
 - Química computacional | Computational chemistry
-  - 1 · Coordenadas moleculares | Molecular geometry
+  - 1 · Coordenadas moleculares | Molecular geometry {coordenadas-moleculares}
+    - Coordenadas cartesianas | Cartesian coordinates
+    - Coordenadas internas | Internal coordinates
+    - Longitud de enlace | Bond length
+    - Ángulo diedro | Dihedral angle
   - 2 · Energía potencial | Potential energy {energia-potencial-a63}
-  - 3 · Representaciones orbitales | Molecular orbital
-  - 4 · Aproximaciones electrónicas | Electronic structure
-  - 5 · Comparar errores de representación | Representation error
+    - Superficie de energía | Potential energy surface
+    - Mínimo energético | Energy minimum
+    - Coordenada normal | Normal coordinate
+    - Modo vibracional | Vibrational mode
+  - 3 · Representaciones orbitales | Molecular orbital {representaciones-orbitales}
+    - Orbital atómico | Atomic orbital
+    - Orbital molecular | Molecular orbital
+    - Conjunto de base | Basis set
+    - Orbital gaussiano | Gaussian orbital
+  - 4 · Aproximaciones electrónicas | Electronic structure {aproximaciones-electronicas}
+    - Born-Oppenheimer | Born-Oppenheimer
+    - Hartree-Fock | Hartree-Fock
+    - Teoría del funcional de la densidad | Density functional theory
+    - Kohn-Sham | Kohn-Sham
+  - 5 · Comparar errores de representación | Representation error {comparar-errores-de-representacion}
+    - Error de base | Basis set error
+    - Error de discretización | Discretization error
+    - Convergencia de energía | Energy convergence
+    - Comparación de geometría | Geometry comparison
 - Ciencia computacional de materiales | Computational materials science
-  - 1 · Red cristalina | Crystal lattice
-  - 2 · Simetrías cristalinas | Crystal symmetry
-  - 3 · Campos de fase | Phase-field models
-  - 4 · Modelos multiescala | Multiscale modeling
-  - 5 · Contrastar propiedades elásticas | Elastic moduli
+  - 1 · Red cristalina | Crystal lattice {red-cristalina}
+    - Celda unidad | Unit cell
+    - Red de Bravais | Bravais lattice
+    - Parámetro de red | Lattice constant
+    - Red recíproca | Reciprocal lattice
+  - 2 · Simetrías cristalinas | Crystal symmetry {simetrias-cristalinas}
+    - Grupo espacial | Space group
+    - Grupo puntual | Point group
+    - Índices de Miller | Miller index
+    - Zona de Brillouin | Brillouin zone
+  - 3 · Campos de fase | Phase-field models {campos-de-fase}
+    - Parámetro de orden de fase | Phase order parameter
+    - Energía libre | Free energy
+    - Cahn-Hilliard | Cahn-Hilliard
+    - Allen-Cahn | Allen-Cahn
+  - 4 · Modelos multiescala | Multiscale modeling {modelos-multiescala}
+    - Homogeneización | Homogenization
+    - Escala atomística | Atomistic scale
+    - Escala continua | Continuum scale
+    - Acoplamiento multiescala | Multiscale coupling
+  - 5 · Contrastar propiedades elásticas | Elastic moduli {contrastar-propiedades-elasticas}
+    - Tensor de rigidez | Stiffness tensor
+    - Módulo de Young | Young's modulus
+    - Módulo de corte | Shear modulus
+    - Coeficiente de Poisson | Poisson's ratio
 - Clima y atmósfera | Climate modeling
-  - 1 · Variables meteorológicas | Weather variables
-  - 2 · Malla atmosférica | Atmospheric grid
-  - 3 · Balance radiativo | Radiative balance
-  - 4 · Modelos de circulación general | General circulation model
-  - 5 · Estimar incertidumbre climática | Climate uncertainty
+  - 1 · Variables meteorológicas | Weather variables {variables-meteorologicas}
+    - Temperatura del aire | Air temperature
+    - Presión superficial | Surface pressure
+    - Humedad específica | Specific humidity
+    - Velocidad del viento | Wind speed
+  - 2 · Malla atmosférica | Atmospheric grid {malla-atmosferica}
+    - Malla latitud-longitud | Latitude-longitude grid
+    - Esfera cúbica | Cubed sphere
+    - Coordenada sigma | Sigma coordinate
+    - xarray · DataArray | xarray · DataArray
+      - xarray.DataArray.assign_attrs … xarray.DataArray.drop_indexes | xarray.DataArray.assign_attrs … xarray.DataArray.drop_indexes
+        - xarray.DataArray.assign_attrs | xarray.DataArray.assign_attrs
+        - xarray.DataArray.assign_coords | xarray.DataArray.assign_coords
+        - xarray.DataArray.broadcast_equals | xarray.DataArray.broadcast_equals
+        - xarray.DataArray.broadcast_like | xarray.DataArray.broadcast_like
+        - xarray.DataArray.chunk | xarray.DataArray.chunk
+        - xarray.DataArray.coarsen | xarray.DataArray.coarsen
+        - xarray.DataArray.combine_first | xarray.DataArray.combine_first
+        - xarray.DataArray.drop | xarray.DataArray.drop
+        - xarray.DataArray.drop_attrs | xarray.DataArray.drop_attrs
+        - xarray.DataArray.drop_duplicates | xarray.DataArray.drop_duplicates
+        - xarray.DataArray.drop_encoding | xarray.DataArray.drop_encoding
+        - xarray.DataArray.drop_indexes | xarray.DataArray.drop_indexes
+      - xarray.DataArray.drop_isel … xarray.DataArray.reindex_like | xarray.DataArray.drop_isel … xarray.DataArray.reindex_like
+        - xarray.DataArray.drop_isel | xarray.DataArray.drop_isel
+        - xarray.DataArray.drop_sel | xarray.DataArray.drop_sel
+        - xarray.DataArray.drop_vars | xarray.DataArray.drop_vars
+        - xarray.DataArray.dropna | xarray.DataArray.dropna
+        - xarray.DataArray.expand_dims | xarray.DataArray.expand_dims
+        - xarray.DataArray.groupby | xarray.DataArray.groupby
+        - xarray.DataArray.groupby_bins | xarray.DataArray.groupby_bins
+        - xarray.DataArray.interpolate_na | xarray.DataArray.interpolate_na
+        - xarray.DataArray.isel | xarray.DataArray.isel
+        - xarray.DataArray.reduce | xarray.DataArray.reduce
+        - xarray.DataArray.reindex | xarray.DataArray.reindex
+        - xarray.DataArray.reindex_like | xarray.DataArray.reindex_like
+      - xarray.DataArray.resample … xarray.DataArray.to_dataset | xarray.DataArray.resample … xarray.DataArray.to_dataset
+        - xarray.DataArray.resample | xarray.DataArray.resample
+        - xarray.DataArray.roll | xarray.DataArray.roll
+        - xarray.DataArray.rolling | xarray.DataArray.rolling
+        - xarray.DataArray.rolling_exp | xarray.DataArray.rolling_exp
+        - xarray.DataArray.sel | xarray.DataArray.sel
+        - xarray.DataArray.shift | xarray.DataArray.shift
+        - xarray.DataArray.sortby | xarray.DataArray.sortby
+        - xarray.DataArray.squeeze | xarray.DataArray.squeeze
+        - xarray.DataArray.stack | xarray.DataArray.stack
+        - xarray.DataArray.to_dask_dataframe | xarray.DataArray.to_dask_dataframe
+        - xarray.DataArray.to_dataframe | xarray.DataArray.to_dataframe
+        - xarray.DataArray.to_dataset | xarray.DataArray.to_dataset
+      - xarray.DataArray.to_dict … xarray.DataArray.weighted | xarray.DataArray.to_dict … xarray.DataArray.weighted
+        - xarray.DataArray.to_dict | xarray.DataArray.to_dict
+        - xarray.DataArray.to_index | xarray.DataArray.to_index
+        - xarray.DataArray.to_iris | xarray.DataArray.to_iris
+        - xarray.DataArray.to_masked_array | xarray.DataArray.to_masked_array
+        - xarray.DataArray.to_netcdf | xarray.DataArray.to_netcdf
+        - xarray.DataArray.to_numpy | xarray.DataArray.to_numpy
+        - xarray.DataArray.to_pandas | xarray.DataArray.to_pandas
+        - xarray.DataArray.to_series | xarray.DataArray.to_series
+        - xarray.DataArray.to_unstacked_dataset | xarray.DataArray.to_unstacked_dataset
+        - xarray.DataArray.to_zarr | xarray.DataArray.to_zarr
+        - xarray.DataArray.transpose | xarray.DataArray.transpose
+        - xarray.DataArray.weighted | xarray.DataArray.weighted
+      - xarray.DataArray.where … xarray.DataArray.name | xarray.DataArray.where … xarray.DataArray.name
+        - xarray.DataArray.where | xarray.DataArray.where
+        - xarray.DataArray.attrs | xarray.DataArray.attrs
+        - xarray.DataArray.chunks | xarray.DataArray.chunks
+        - xarray.DataArray.chunksizes | xarray.DataArray.chunksizes
+        - xarray.DataArray.coords | xarray.DataArray.coords
+        - xarray.DataArray.dims | xarray.DataArray.dims
+        - xarray.DataArray.indexes | xarray.DataArray.indexes
+        - xarray.DataArray.name | xarray.DataArray.name
+  - 3 · Balance radiativo | Radiative balance {balance-radiativo}
+    - Albedo | Albedo
+    - Flujo de onda corta | Shortwave flux
+    - Flujo de onda larga | Longwave flux
+    - Forzamiento radiativo | Radiative forcing
+  - 4 · Modelos de circulación general | General circulation model {modelos-de-circulacion-general}
+    - Modelo acoplado | Coupled model
+    - Parametrización de nubes | Cloud parameterization
+    - Asimilación de datos | Data assimilation
+    - CMIP6 | CMIP6
+  - 5 · Estimar incertidumbre climática | Climate uncertainty {estimar-incertidumbre-climatica}
+    - Conjunto multimodelo | Multimodel ensemble
+    - Dispersión del conjunto | Ensemble spread
+    - Variabilidad interna | Internal variability
+    - Escenario climático | Climate scenario
 - Astronomía computacional | Computational astronomy
-  - 1 · Coordenadas celestes | Celestial coordinate system
-  - 2 · Catálogos estelares | Star catalogue
-  - 3 · Fotometría | Photometry (astronomy)
-  - 4 · Simulación de N cuerpos | N-body simulation
-  - 5 · Comparar órbitas simuladas | Orbital integration
+  - 1 · Coordenadas celestes | Celestial coordinate system {coordenadas-celestes}
+    - Ascensión recta | Right ascension
+    - Declinación | Declination
+    - Astropy · Coordinates | Astropy · Coordinates
+      - astropy.coordinates.ICRS … astropy.coordinates.GCRS | astropy.coordinates.ICRS … astropy.coordinates.GCRS
+        - astropy.coordinates.ICRS | astropy.coordinates.ICRS
+        - astropy.coordinates.FK5 | astropy.coordinates.FK5
+        - astropy.coordinates.FK4 | astropy.coordinates.FK4
+        - astropy.coordinates.FK4NoETerms | astropy.coordinates.FK4NoETerms
+        - astropy.coordinates.Galactic | astropy.coordinates.Galactic
+        - astropy.coordinates.Galactocentric | astropy.coordinates.Galactocentric
+        - astropy.coordinates.Supergalactic | astropy.coordinates.Supergalactic
+        - astropy.coordinates.AltAz | astropy.coordinates.AltAz
+        - astropy.coordinates.HADec | astropy.coordinates.HADec
+        - astropy.coordinates.GCRS | astropy.coordinates.GCRS
+      - astropy.coordinates.CIRS … astropy.coordinates.GeocentricTrueEcliptic | astropy.coordinates.CIRS … astropy.coordinates.GeocentricTrueEcliptic
+        - astropy.coordinates.CIRS | astropy.coordinates.CIRS
+        - astropy.coordinates.ITRS | astropy.coordinates.ITRS
+        - astropy.coordinates.HCRS | astropy.coordinates.HCRS
+        - astropy.coordinates.TEME | astropy.coordinates.TEME
+        - astropy.coordinates.TETE | astropy.coordinates.TETE
+        - astropy.coordinates.PrecessedGeocentric | astropy.coordinates.PrecessedGeocentric
+        - astropy.coordinates.GeocentricMeanEcliptic | astropy.coordinates.GeocentricMeanEcliptic
+        - astropy.coordinates.BarycentricMeanEcliptic | astropy.coordinates.BarycentricMeanEcliptic
+        - astropy.coordinates.HeliocentricMeanEcliptic | astropy.coordinates.HeliocentricMeanEcliptic
+        - astropy.coordinates.GeocentricTrueEcliptic | astropy.coordinates.GeocentricTrueEcliptic
+      - astropy.coordinates.BarycentricTrueEcliptic … astropy.coordinates.GalacticLSR | astropy.coordinates.BarycentricTrueEcliptic … astropy.coordinates.GalacticLSR
+        - astropy.coordinates.BarycentricTrueEcliptic | astropy.coordinates.BarycentricTrueEcliptic
+        - astropy.coordinates.HeliocentricTrueEcliptic | astropy.coordinates.HeliocentricTrueEcliptic
+        - astropy.coordinates.HeliocentricEclipticIAU76 | astropy.coordinates.HeliocentricEclipticIAU76
+        - astropy.coordinates.CustomBarycentricEcliptic | astropy.coordinates.CustomBarycentricEcliptic
+        - astropy.coordinates.LSR | astropy.coordinates.LSR
+        - astropy.coordinates.LSRK | astropy.coordinates.LSRK
+        - astropy.coordinates.LSRD | astropy.coordinates.LSRD
+        - astropy.coordinates.GalacticLSR | astropy.coordinates.GalacticLSR
+    - Astropy · Units | Astropy · Units
+      - astropy.units.add_enabled_aliases … astropy.units.doppler_redshift | astropy.units.add_enabled_aliases … astropy.units.doppler_redshift
+        - astropy.units.add_enabled_aliases | astropy.units.add_enabled_aliases
+        - astropy.units.add_enabled_equivalencies | astropy.units.add_enabled_equivalencies
+        - astropy.units.add_enabled_units | astropy.units.add_enabled_units
+        - astropy.units.allclose | astropy.units.allclose
+        - astropy.units.beam_angular_area | astropy.units.beam_angular_area
+        - astropy.units.brightness_temperature | astropy.units.brightness_temperature
+        - astropy.units.def_physical_type | astropy.units.def_physical_type
+        - astropy.units.def_unit | astropy.units.def_unit
+        - astropy.units.dimensionless_angles | astropy.units.dimensionless_angles
+        - astropy.units.doppler_optical | astropy.units.doppler_optical
+        - astropy.units.doppler_radio | astropy.units.doppler_radio
+        - astropy.units.doppler_redshift | astropy.units.doppler_redshift
+      - astropy.units.doppler_relativistic … astropy.units.quantity_input | astropy.units.doppler_relativistic … astropy.units.quantity_input
+        - astropy.units.doppler_relativistic | astropy.units.doppler_relativistic
+        - astropy.units.get_current_unit_registry | astropy.units.get_current_unit_registry
+        - astropy.units.get_physical_type | astropy.units.get_physical_type
+        - astropy.units.isclose | astropy.units.isclose
+        - astropy.units.logarithmic | astropy.units.logarithmic
+        - astropy.units.magnetic_flux_field | astropy.units.magnetic_flux_field
+        - astropy.units.mass_energy | astropy.units.mass_energy
+        - astropy.units.molar_mass_amu | astropy.units.molar_mass_amu
+        - astropy.units.parallax | astropy.units.parallax
+        - astropy.units.pixel_scale | astropy.units.pixel_scale
+        - astropy.units.plate_scale | astropy.units.plate_scale
+        - astropy.units.quantity_input | astropy.units.quantity_input
+      - astropy.units.set_enabled_aliases … astropy.units.DecibelUnit | astropy.units.set_enabled_aliases … astropy.units.DecibelUnit
+        - astropy.units.set_enabled_aliases | astropy.units.set_enabled_aliases
+        - astropy.units.set_enabled_equivalencies | astropy.units.set_enabled_equivalencies
+        - astropy.units.set_enabled_units | astropy.units.set_enabled_units
+        - astropy.units.spectral | astropy.units.spectral
+        - astropy.units.spectral_density | astropy.units.spectral_density
+        - astropy.units.temperature | astropy.units.temperature
+        - astropy.units.temperature_energy | astropy.units.temperature_energy
+        - astropy.units.thermodynamic_temperature | astropy.units.thermodynamic_temperature
+        - astropy.units.zero_point_flux | astropy.units.zero_point_flux
+        - astropy.units.CompositeUnit | astropy.units.CompositeUnit
+        - astropy.units.Decibel | astropy.units.Decibel
+        - astropy.units.DecibelUnit | astropy.units.DecibelUnit
+      - astropy.units.Dex … astropy.units.PhysicalType | astropy.units.Dex … astropy.units.PhysicalType
+        - astropy.units.Dex | astropy.units.Dex
+        - astropy.units.DexUnit | astropy.units.DexUnit
+        - astropy.units.Equivalency | astropy.units.Equivalency
+        - astropy.units.FunctionQuantity | astropy.units.FunctionQuantity
+        - astropy.units.FunctionUnitBase | astropy.units.FunctionUnitBase
+        - astropy.units.IrreducibleUnit | astropy.units.IrreducibleUnit
+        - astropy.units.LogQuantity | astropy.units.LogQuantity
+        - astropy.units.LogUnit | astropy.units.LogUnit
+        - astropy.units.MagUnit | astropy.units.MagUnit
+        - astropy.units.Magnitude | astropy.units.Magnitude
+        - astropy.units.NamedUnit | astropy.units.NamedUnit
+        - astropy.units.PhysicalType | astropy.units.PhysicalType
+      - astropy.units.PrefixUnit … astropy.units.UnitScaleError | astropy.units.PrefixUnit … astropy.units.UnitScaleError
+        - astropy.units.PrefixUnit | astropy.units.PrefixUnit
+        - astropy.units.Quantity | astropy.units.Quantity
+        - astropy.units.QuantityInfo | astropy.units.QuantityInfo
+        - astropy.units.QuantityInfoBase | astropy.units.QuantityInfoBase
+        - astropy.units.SpecificTypeQuantity | astropy.units.SpecificTypeQuantity
+        - astropy.units.StructuredUnit | astropy.units.StructuredUnit
+        - astropy.units.Unit | astropy.units.Unit
+        - astropy.units.UnitBase | astropy.units.UnitBase
+        - astropy.units.UnitConversionError | astropy.units.UnitConversionError
+        - astropy.units.UnitParserWarning | astropy.units.UnitParserWarning
+        - astropy.units.UnitPrefix | astropy.units.UnitPrefix
+        - astropy.units.UnitScaleError | astropy.units.UnitScaleError
+      - astropy.units.UnitTypeError … astropy.units.format.FITS | astropy.units.UnitTypeError … astropy.units.format.FITS
+        - astropy.units.UnitTypeError | astropy.units.UnitTypeError
+        - astropy.units.UnitsError | astropy.units.UnitsError
+        - astropy.units.UnitsWarning | astropy.units.UnitsWarning
+        - astropy.units.UnrecognizedUnit | astropy.units.UnrecognizedUnit
+        - astropy.units.imperial.enable | astropy.units.imperial.enable
+        - astropy.units.cds.enable | astropy.units.cds.enable
+        - astropy.units.physical.def_physical_type | astropy.units.physical.def_physical_type
+        - astropy.units.physical.get_physical_type | astropy.units.physical.get_physical_type
+        - astropy.units.physical.PhysicalType | astropy.units.physical.PhysicalType
+        - astropy.units.format.get_format | astropy.units.format.get_format
+        - astropy.units.format.CDS | astropy.units.format.CDS
+        - astropy.units.format.FITS | astropy.units.format.FITS
+      - astropy.units.format.OGIP … astropy.units.format.VOUnit | astropy.units.format.OGIP … astropy.units.format.VOUnit
+        - astropy.units.format.OGIP | astropy.units.format.OGIP
+        - astropy.units.format.Base | astropy.units.format.Base
+        - astropy.units.format.Console | astropy.units.format.Console
+        - astropy.units.format.Generic | astropy.units.format.Generic
+        - astropy.units.format.Latex | astropy.units.format.Latex
+        - astropy.units.format.LatexInline | astropy.units.format.LatexInline
+        - astropy.units.format.Unicode | astropy.units.format.Unicode
+        - astropy.units.format.VOUnit | astropy.units.format.VOUnit
+  - 2 · Catálogos estelares | Star catalogue {catalogos-estelares}
+    - Gaia DR3 | Gaia DR3
+    - Hipparcos | Hipparcos
+    - SDSS | SDSS
+    - FITS | FITS
+    - VOtable | VOtable
+  - 3 · Fotometría | Photometry (astronomy) {fotometria}
+    - Magnitud aparente | Apparent magnitude
+    - Magnitud absoluta | Absolute magnitude
+    - Flujo fotométrico | Photometric flux
+    - Curva de luz | Light curve
+  - 4 · Simulación de N cuerpos | N-body simulation {simulacion-de-n-cuerpos}
+    - Barnes-Hut | Barnes-Hut
+    - Multipolos rápidos | Fast multipole method
+    - Suavizado gravitatorio | Gravitational softening
+    - Tiempo dinámico | Dynamical time
+  - 5 · Comparar órbitas simuladas | Orbital integration {comparar-orbitas-simuladas}
+    - Elementos orbitales | Orbital elements
+    - Anomalía excéntrica | Eccentric anomaly
+    - Error de periastro | Periapsis error
+    - Conservación angular | Angular momentum conservation
 - Economía y finanzas computacionales | Computational finance
-  - 1 · Series económicas | Economic time series
-  - 2 · Flujos descontados | Discounted cash flow
-  - 3 · Simulación de escenarios | Scenario analysis
-  - 4 · Modelos basados en agentes | Agent-based computational economics
-  - 5 · Evaluar sensibilidad paramétrica | Parameter sensitivity
+  - 1 · Series económicas | Economic time series {series-economicas}
+    - Serie nominal | Nominal series
+    - Serie real | Real series
+    - Deflactor | Deflator
+    - Desestacionalización | Seasonal adjustment
+  - 2 · Flujos descontados | Discounted cash flow {flujos-descontados}
+    - Valor presente | Present value
+    - Factor de descuento financiero | Discount factor
+    - Tasa interna de retorno | Internal rate of return
+    - Flujo neto | Net cash flow
+  - 3 · Simulación de escenarios | Scenario analysis {simulacion-de-escenarios}
+    - Proceso de Wiener | Wiener process
+    - Movimiento browniano geométrico | Geometric Brownian motion
+    - Trayectoria simulada | Simulated path
+    - Simulación histórica | Historical simulation
+  - 4 · Modelos basados en agentes | Agent-based computational economics {modelos-basados-en-agentes}
+    - Agente heterogéneo | Heterogeneous agent
+    - Preferencia adaptativa | Adaptive preference
+    - Mercado artificial | Artificial market
+    - Modelo de Schelling | Schelling model
+  - 5 · Evaluar sensibilidad paramétrica | Parameter sensitivity {evaluar-sensibilidad-parametrica}
+    - Duración de Macaulay | Macaulay duration
+    - Convexidad de bono | Bond convexity
+    - Elasticidad cruzada | Cross elasticity
+    - Escenario de sensibilidad | Sensitivity scenario
 - Mecánica y gemelos digitales | Computational mechanics
-  - 1 · Geometría de dominio | Domain geometry
-  - 2 · Mallas numéricas | Mesh generation
-  - 3 · Mecánica de sólidos computacional | Computational solid mechanics
-  - 4 · Gemelos digitales | Digital twin
-  - 5 · Contrastar modelo y telemetría | Model validation
+  - 1 · Geometría de dominio | Domain geometry {geometria-de-dominio}
+    - Contorno geométrico | Geometric boundary
+    - Dominio sólido | Solid domain
+    - Representación B-rep | Boundary representation
+    - CAD | CAD
+  - 2 · Mallas numéricas | Mesh generation {mallas-numericas}
+    - Malla estructurada | Structured mesh
+    - Malla no estructurada | Unstructured mesh
+    - Tetraedro | Tetrahedron
+    - Hexaedro | Hexahedron
+  - 3 · Mecánica de sólidos computacional | Computational solid mechanics {mecanica-de-solidos-computacional}
+    - Ley constitutiva | Constitutive equation
+    - Tensor de deformación | Strain tensor
+    - Tensión de von Mises | Von Mises stress
+    - Condición de apoyo | Support condition
+  - 4 · Gemelos digitales | Digital twin {gemelos-digitales}
+    - Modelo sustituto de planta | Plant surrogate
+    - Sincronización de estado físico | Physical state synchronization
+    - Sombra digital | Digital shadow
+    - Fidelidad de gemelo | Twin fidelity
+  - 5 · Contrastar modelo y telemetría | Model validation {contrastar-modelo-y-telemetria}
+    - Error de seguimiento | Tracking error
+    - Desalineación temporal | Temporal misalignment
+    - Datos de referencia | Reference data
+    - Validación de planta | Plant validation
