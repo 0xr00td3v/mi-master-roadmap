@@ -3,89 +3,314 @@ area: 41
 base: 07, 33
 nota: Para refuerzo profundo, incorpora 35 antes de la cuarta fila.
 prueba: Entrena un agente tabular en una cuadrícula y compáralo con una política aleatoria durante varias semillas. Separa recompensa y tasa de éxito.
-materiales: 172, 173, 158
+materiales: 172, 173, 158, 467, 468, 470, 338
 ---
 # Aprendizaje por refuerzo y decisiones | Reinforcement learning and decision making
 
 - Decisiones | Sequential decision making
-  - 1 · Acciones y recompensa | Actions and reward
-  - 2 · Retorno descontado | Discounted return
-  - 3 · Procesos de decisión de Markov | Markov decision process
-  - 4 · Observabilidad parcial | Partially observable Markov decision process
-  - 5 · Medir el valor de información adicional | Value of information
-  - Teoría de la decisión | Decision theory
-  - Utilidad esperada | Expected utility hypothesis
-  - Proceso de decisión de Markov | Markov decision process
-  - POMDP | Partially observable Markov decision process
-  - Estado de creencia | Belief state
-  - Factor de descuento | Discount factor
-  - Diseño de recompensas | Reward shaping
+  - 1 · Acciones y recompensa | Actions and reward {acciones-y-recompensa}
+    - Gymnasium | Gymnasium {gymnasium-a41}
+      - Gymnasium · Acrobot … Gymnasium · Frozen Lake | Gymnasium · Acrobot … Gymnasium · Frozen Lake
+        - Gymnasium · Acrobot | Gymnasium · Acrobot
+        - Gymnasium · Cart Pole | Gymnasium · Cart Pole
+        - Gymnasium · Mountain Car Continuous | Gymnasium · Mountain Car Continuous
+        - Gymnasium · Mountain Car | Gymnasium · Mountain Car
+        - Gymnasium · Pendulum | Gymnasium · Pendulum
+        - Gymnasium · Bipedal Walker | Gymnasium · Bipedal Walker
+        - Gymnasium · Car Racing | Gymnasium · Car Racing
+        - Gymnasium · Lunar Lander | Gymnasium · Lunar Lander
+        - Gymnasium · Blackjack | Gymnasium · Blackjack
+        - Gymnasium · Taxi | Gymnasium · Taxi
+        - Gymnasium · Cliff Walking | Gymnasium · Cliff Walking
+        - Gymnasium · Frozen Lake | Gymnasium · Frozen Lake
+      - Gymnasium · Ant … Gymnasium · Walker2D | Gymnasium · Ant … Gymnasium · Walker2D
+        - Gymnasium · Ant | Gymnasium · Ant
+        - Gymnasium · Half Cheetah | Gymnasium · Half Cheetah
+        - Gymnasium · Hopper | Gymnasium · Hopper
+        - Gymnasium · Humanoid | Gymnasium · Humanoid
+        - Gymnasium · Humanoid Standup | Gymnasium · Humanoid Standup
+        - Gymnasium · Inverted Double Pendulum | Gymnasium · Inverted Double Pendulum
+        - Gymnasium · Inverted Pendulum | Gymnasium · Inverted Pendulum
+        - Gymnasium · Pusher | Gymnasium · Pusher
+        - Gymnasium · Reacher | Gymnasium · Reacher
+        - Gymnasium · Swimmer | Gymnasium · Swimmer
+        - Gymnasium · Walker2D | Gymnasium · Walker2D
+    - Espacio de acciones | Action space
+    - Recompensa inmediata | Immediate reward
+    - Trayectoria episódica | Episodic trajectory
+    - Diseño de recompensas | Reward shaping
+  - 2 · Retorno descontado | Discounted return {retorno-descontado}
+    - Factor de descuento | Discount factor
+    - Retorno finito | Finite-horizon return
+    - Retorno medio | Average reward
+    - Utilidad esperada | Expected utility hypothesis
+  - 3 · Procesos de decisión de Markov | Markov decision process {procesos-de-decision-de-markov}
+    - Núcleo de transición | Transition kernel
+    - Política estacionaria | Stationary policy
+    - Estado absorbente terminal | Terminal absorbing state
+    - Teoría de la decisión | Decision theory
+    - Proceso de decisión de Markov | Markov decision process
+  - 4 · Observabilidad parcial | Partially observable Markov decision process {observabilidad-parcial-decisiones}
+    - POMDP | Partially observable Markov decision process
+    - Actualización de creencia | Belief update
+    - Política sobre creencias | Belief policy
+    - Estado de creencia | Belief state
+  - 5 · Medir el valor de información adicional | Value of information {medir-el-valor-de-informacion-adicional}
+    - Ganancia de información | Information gain {ganancia-de-informacion-a41}
+    - Coste de observación | Observation cost
+    - Observación activa | Active sensing
 - Planificación dinámica | Dynamic programming
-  - 1 · Valor de un estado | State value
-  - 2 · Ecuaciones de Bellman | Bellman equation
-  - 3 · Iteración de valor y política | Value iteration and policy iteration
-  - 4 · Aproximación de valor | Value function approximation
-  - 5 · Comparar velocidad de convergencia | Convergence speed
-  - Programación dinámica | Dynamic programming
-  - Ecuación de Bellman | Bellman equation
-  - Iteración de valor | Value iteration
-  - Iteración de política | Policy iteration
-  - Función de valor | Value function
-  - Función Q | Q-function
+  - 1 · Valor de un estado | State value {valor-de-un-estado}
+    - Valor de acción | Action value
+    - Ventaja | Advantage function
+    - Distribución de ocupación | Occupancy measure
+    - Programación dinámica | Dynamic programming {programacion-dinamica-planificacion-dinamica}
+  - 2 · Ecuaciones de Bellman | Bellman equation {ecuaciones-de-bellman}
+    - Operador de Bellman | Bellman operator
+    - Ecuación de optimalidad | Bellman optimality equation
+    - Contracción de Bellman | Bellman contraction
+    - Ecuación de Bellman | Bellman equation
+  - 3 · Iteración de valor y política | Value iteration and policy iteration {iteracion-de-valor-y-politica}
+    - Evaluación de política | Policy evaluation
+    - Mejora de política | Policy improvement
+    - Iteración modificada | Modified policy iteration
+    - Iteración de valor | Value iteration
+    - Iteración de política | Policy iteration
+  - 4 · Aproximación de valor | Value function approximation {aproximacion-de-valor}
+    - Aproximación lineal | Linear function approximation
+    - Codificación por teselas | Tile coding
+    - Fitted Q iteration | Fitted Q iteration
+    - Función de valor | Value function
+    - Función Q | Q-function
+  - 5 · Comparar velocidad de convergencia | Convergence speed {comparar-velocidad-de-convergencia}
+    - Residuo de Bellman | Bellman residual
+    - Error de valor | Value error
+    - Propagación priorizada | Prioritized sweeping
 - Aprendizaje | Reinforcement learning
-  - 1 · Exploración y explotación | Exploration and exploitation
-  - 2 · Bandidos | Multi-armed bandit
-  - 3 · Monte Carlo y diferencias temporales | Monte Carlo and temporal-difference learning
-  - 4 · SARSA y Q-learning | SARSA and Q-learning
-  - 5 · Medir sensibilidad a la exploración | Sensitivity to exploration
-  - Aprendizaje por refuerzo | Reinforcement learning
-    - Proceso de decisión de Márkov | Markov decision process
-    - Q-learning
-  - Dilema exploración-explotación | Exploration–exploitation dilemma
-  - Bandido multibrazo | Multi-armed bandit
-    - Épsilon-voraz | Epsilon-greedy strategy
-    - Cota superior de confianza | Upper confidence bound
-    - Muestreo de Thompson | Thompson sampling
-  - Aprendizaje por diferencias temporales | Temporal difference learning
-    - TD(λ) | TD-lambda
-  - Q-learning
-  - SARSA | State–action–reward–state–action
-  - Aprendizaje fuera de política | Off-policy learning
-  - Aprendizaje basado en modelos | Model-based reinforcement learning
-    - Dyna | Dyna-Q
-  - Aprendizaje por imitación | Imitation learning
-  - Aprendizaje por refuerzo inverso | Inverse reinforcement learning
-  - Aprendizaje por refuerzo fuera de línea | Offline reinforcement learning
+  - 1 · Exploración y explotación | Exploration and exploitation {exploracion-y-explotacion}
+    - Épsilon voraz | Epsilon-greedy {epsilon-voraz-a41}
+    - Exploración Boltzmann | Boltzmann exploration
+    - Inicialización optimista | Optimistic initialization
+    - Aprendizaje por refuerzo | Reinforcement learning
+      - Proceso de decisión de Márkov | Markov decision process {proceso-de-decision-de-markov-aprendizaje-por-refuerzo}
+      - Q-learning | Q-learning
+    - Dilema exploración-explotación | Exploration–exploitation dilemma
+  - 2 · Bandidos | Multi-armed bandit {bandidos}
+    - UCB1 | UCB1
+    - LinUCB | LinUCB
+    - Thompson sampling | Thompson sampling
+    - EXP3 | EXP3
+    - Bandido multibrazo | Multi-armed bandit
+      - Épsilon-voraz | Epsilon-greedy strategy
+      - Cota superior de confianza | Upper confidence bound
+      - Muestreo de Thompson | Thompson sampling
+  - 3 · Monte Carlo y diferencias temporales | Monte Carlo and temporal-difference learning {monte-carlo-y-diferencias-temporales}
+    - Primer encuentro | First-visit Monte Carlo
+    - TD(0) | TD(0)
+    - TD lambda | TD lambda
+    - Traza de elegibilidad | Eligibility trace
+    - Aprendizaje por diferencias temporales | Temporal difference learning
+      - TD(λ) | TD-lambda
+  - 4 · SARSA y Q-learning | SARSA and Q-learning {sarsa-y-q-learning}
+    - Expected SARSA | Expected SARSA
+    - Double Q-learning | Double Q-learning
+    - N-step SARSA | N-step SARSA
+    - Q-learning | Q-learning {q-learning-aprendizaje}
+    - SARSA | State–action–reward–state–action
+    - Aprendizaje fuera de política | Off-policy learning
+    - Aprendizaje basado en modelos | Model-based reinforcement learning
+      - Dyna | Dyna-Q
+    - Aprendizaje por imitación | Imitation learning
+  - 5 · Medir sensibilidad a la exploración | Sensitivity to exploration {medir-sensibilidad-a-la-exploracion}
+    - Arrepentimiento por episodio | Episodic regret
+    - Entropía de política | Policy entropy
+    - Cobertura de estados | State coverage
+    - Aprendizaje por refuerzo inverso | Inverse reinforcement learning
+    - Aprendizaje por refuerzo fuera de línea | Offline reinforcement learning
 - Refuerzo profundo | Deep reinforcement learning
-  - 1 · Política parametrizada | Parameterized policy
-  - 2 · DQN | Deep Q-network
-  - 3 · Gradiente de política | Policy gradient
-  - 4 · Actor-crítico y PPO | Actor-critic and proximal policy optimization
-  - 5 · Evaluar estabilidad entre semillas | Stability across random seeds
-  - Aprendizaje por refuerzo profundo | Deep reinforcement learning
-  - Red Q profunda | Deep Q-network
-    - Repetición de experiencias | Experience replay
-    - Red objetivo | Target network
-  - REINFORCE | REINFORCE algorithm
-  - Teorema del gradiente de política | Policy gradient theorem
-  - Actor-crítico | Actor-critic algorithm
-    - A2C | Advantage actor critic
-    - Estimación de ventaja generalizada | Generalized advantage estimation
-  - Optimización de política proximal | Proximal policy optimization
-  - TRPO | Trust region policy optimization
-  - SAC | Soft actor-critic
-  - MuZero
-  - Gymnasium | Gymnasium (OpenAI Gym)
+  - 1 · Política parametrizada | Parameterized policy {politica-parametrizada}
+    - Política gaussiana | Gaussian policy
+    - Política categórica | Categorical policy
+    - Red de acción | Policy network
+  - 2 · DQN | Deep Q-network {dqn}
+    - Replay buffer | Replay buffer
+    - Red objetivo | Target network {red-objetivo-a41}
+    - Variantes DQN | DQN variants
+      - Double DQN | Double DQN
+      - Dueling DQN | Dueling DQN
+      - NoisyNet | NoisyNet
+      - C51 | C51
+      - QR-DQN | QR-DQN
+      - Rainbow | Rainbow
+    - Repetición priorizada | Prioritized replay
+    - Aprendizaje por refuerzo profundo | Deep reinforcement learning
+    - Red Q profunda | Deep Q-network
+      - Repetición de experiencias | Experience replay
+      - Red objetivo | Target network
+    - MuZero | MuZero
+  - 3 · Gradiente de política | Policy gradient {gradiente-de-politica}
+    - REINFORCE | REINFORCE algorithm
+    - Gradiente natural | Natural policy gradient
+    - TRPO | Trust region policy optimization
+    - Teorema del gradiente de política | Policy gradient theorem
+    - Optimización de política proximal | Proximal policy optimization
+  - 4 · Actor-crítico y PPO | Actor-critic and proximal policy optimization {actor-critico-y-ppo}
+    - A2C | A2C {a2c-a41}
+    - A3C | A3C
+    - PPO-Clip | PPO-Clip
+    - GAE | GAE
+    - SAC | Soft actor-critic
+    - DDPG | DDPG
+    - TD3 | TD3
+    - Actor-crítico | Actor-critic algorithm
+      - A2C | Advantage actor critic
+      - Estimación de ventaja generalizada | Generalized advantage estimation
+  - 5 · Evaluar estabilidad entre semillas | Stability across random seeds {evaluar-estabilidad-entre-semillas}
+    - Arcade Learning Environment | Arcade Learning Environment
+      - ALE · Adventure … ALE · BattleZone | ALE · Adventure … ALE · BattleZone
+        - ALE · Adventure | ALE · Adventure
+        - ALE · AirRaid | ALE · AirRaid
+        - ALE · Alien | ALE · Alien
+        - ALE · Amidar | ALE · Amidar
+        - ALE · Assault | ALE · Assault
+        - ALE · Asterix | ALE · Asterix
+        - ALE · Asteroids | ALE · Asteroids
+        - ALE · Atlantis | ALE · Atlantis
+        - ALE · Backgammon | ALE · Backgammon
+        - ALE · BankHeist | ALE · BankHeist
+        - ALE · BasicMath | ALE · BasicMath
+        - ALE · BattleZone | ALE · BattleZone
+      - ALE · BeamRider … ALE · Crossbow | ALE · BeamRider … ALE · Crossbow
+        - ALE · BeamRider | ALE · BeamRider
+        - ALE · Berzerk | ALE · Berzerk
+        - ALE · Blackjack | ALE · Blackjack
+        - ALE · Bowling | ALE · Bowling
+        - ALE · Boxing | ALE · Boxing
+        - ALE · Breakout | ALE · Breakout
+        - ALE · Carnival | ALE · Carnival
+        - ALE · Casino | ALE · Casino
+        - ALE · Centipede | ALE · Centipede
+        - ALE · ChopperCommand | ALE · ChopperCommand
+        - ALE · CrazyClimber | ALE · CrazyClimber
+        - ALE · Crossbow | ALE · Crossbow
+      - ALE · Darkchambers … ALE · FlagCapture | ALE · Darkchambers … ALE · FlagCapture
+        - ALE · Darkchambers | ALE · Darkchambers
+        - ALE · Defender | ALE · Defender
+        - ALE · DemonAttack | ALE · DemonAttack
+        - ALE · DonkeyKong | ALE · DonkeyKong
+        - ALE · DoubleDunk | ALE · DoubleDunk
+        - ALE · Earthworld | ALE · Earthworld
+        - ALE · ElevatorAction | ALE · ElevatorAction
+        - ALE · Enduro | ALE · Enduro
+        - ALE · Entombed | ALE · Entombed
+        - ALE · Et | ALE · Et
+        - ALE · FishingDerby | ALE · FishingDerby
+        - ALE · FlagCapture | ALE · FlagCapture
+      - ALE · Freeway … ALE · Jamesbond | ALE · Freeway … ALE · Jamesbond
+        - ALE · Freeway | ALE · Freeway
+        - ALE · Frogger | ALE · Frogger
+        - ALE · Frostbite | ALE · Frostbite
+        - ALE · Galaxian | ALE · Galaxian
+        - ALE · Gopher | ALE · Gopher
+        - ALE · Gravitar | ALE · Gravitar
+        - ALE · Hangman | ALE · Hangman
+        - ALE · HauntedHouse | ALE · HauntedHouse
+        - ALE · Hero | ALE · Hero
+        - ALE · HumanCannonball | ALE · HumanCannonball
+        - ALE · IceHockey | ALE · IceHockey
+        - ALE · Jamesbond | ALE · Jamesbond
+      - ALE · JourneyEscape … ALE · MarioBros | ALE · JourneyEscape … ALE · MarioBros
+        - ALE · JourneyEscape | ALE · JourneyEscape
+        - ALE · Kaboom | ALE · Kaboom
+        - ALE · Kangaroo | ALE · Kangaroo
+        - ALE · KeystoneKapers | ALE · KeystoneKapers
+        - ALE · KingKong | ALE · KingKong
+        - ALE · Klax | ALE · Klax
+        - ALE · Koolaid | ALE · Koolaid
+        - ALE · Krull | ALE · Krull
+        - ALE · KungFuMaster | ALE · KungFuMaster
+        - ALE · LaserGates | ALE · LaserGates
+        - ALE · LostLuggage | ALE · LostLuggage
+        - ALE · MarioBros | ALE · MarioBros
+      - ALE · MiniatureGolf … ALE · PrivateEye | ALE · MiniatureGolf … ALE · PrivateEye
+        - ALE · MiniatureGolf | ALE · MiniatureGolf
+        - ALE · MontezumaRevenge | ALE · MontezumaRevenge
+        - ALE · MrDo | ALE · MrDo
+        - ALE · MsPacman | ALE · MsPacman
+        - ALE · NameThisGame | ALE · NameThisGame
+        - ALE · Othello | ALE · Othello
+        - ALE · Pacman | ALE · Pacman
+        - ALE · Phoenix | ALE · Phoenix
+        - ALE · Pitfall | ALE · Pitfall
+        - ALE · Pong | ALE · Pong
+        - ALE · Pooyan | ALE · Pooyan
+        - ALE · PrivateEye | ALE · PrivateEye
+      - ALE · Qbert … ALE · Superman | ALE · Qbert … ALE · Superman
+        - ALE · Qbert | ALE · Qbert
+        - ALE · Riverraid | ALE · Riverraid
+        - ALE · RoadRunner | ALE · RoadRunner
+        - ALE · Robotank | ALE · Robotank
+        - ALE · Seaquest | ALE · Seaquest
+        - ALE · SirLancelot | ALE · SirLancelot
+        - ALE · Skiing | ALE · Skiing
+        - ALE · Solaris | ALE · Solaris
+        - ALE · SpaceInvaders | ALE · SpaceInvaders
+        - ALE · SpaceWar | ALE · SpaceWar
+        - ALE · StarGunner | ALE · StarGunner
+        - ALE · Superman | ALE · Superman
+      - ALE · Surround … ALE · VideoCube | ALE · Surround … ALE · VideoCube
+        - ALE · Surround | ALE · Surround
+        - ALE · Tennis | ALE · Tennis
+        - ALE · Tetris | ALE · Tetris
+        - ALE · TimePilot | ALE · TimePilot
+        - ALE · Trondead | ALE · Trondead
+        - ALE · Turmoil | ALE · Turmoil
+        - ALE · Tutankham | ALE · Tutankham
+        - ALE · UpNDown | ALE · UpNDown
+        - ALE · Venture | ALE · Venture
+        - ALE · VideoCheckers | ALE · VideoCheckers
+        - ALE · VideoChess | ALE · VideoChess
+        - ALE · VideoCube | ALE · VideoCube
+      - ALE · VideoPinball … ALE · Zaxxon | ALE · VideoPinball … ALE · Zaxxon
+        - ALE · VideoPinball | ALE · VideoPinball
+        - ALE · WizardOfWor | ALE · WizardOfWor
+        - ALE · WordZapper | ALE · WordZapper
+        - ALE · YarsRevenge | ALE · YarsRevenge
+        - ALE · Zaxxon | ALE · Zaxxon
+    - Retorno intercuartílico | Interquartile mean return
+    - Perfil de rendimiento | Performance profile
+    - Probabilidad de mejora | Probability of improvement {probabilidad-de-mejora-a41}
+    - Gymnasium | Gymnasium (OpenAI Gym)
 - Sistemas multiagente | Multi-agent systems
-  - 1 · Cooperación y competencia | Cooperation and competition
-  - 2 · Juegos matriciales | Matrix games
-  - 3 · Equilibrio de Nash | Nash equilibrium
-  - 4 · Aprendizaje descentralizado | Decentralized learning
-  - 5 · Estudiar coordinación emergente | Emergent coordination
-  - Sistema multiagente | Multi-agent system
-  - Teoría de juegos | Game theory
-  - Dilema del prisionero | Prisoner's dilemma
-  - Juego de suma cero | Zero-sum game
-  - Aprendizaje por refuerzo multiagente | Multi-agent reinforcement learning
-  - Autojuego | Self-play
-  - Subastas | Auction theory
+  - 1 · Cooperación y competencia | Cooperation and competition {cooperacion-y-competencia}
+    - Equipo cooperativo | Cooperative team
+    - Juego de suma cero | Zero-sum game
+    - Juego de suma general | General-sum game
+    - Sistema multiagente | Multi-agent system
+  - 2 · Juegos matriciales | Matrix games {juegos-matriciales}
+    - Matching pennies | Matching pennies
+    - Stag hunt | Stag hunt
+    - Chicken | Chicken
+    - Rock-paper-scissors | Rock-paper-scissors
+    - Teoría de juegos | Game theory
+    - Dilema del prisionero | Prisoner's dilemma
+    - Autojuego | Self-play
+  - 3 · Equilibrio de Nash | Nash equilibrium {equilibrio-de-nash}
+    - Estrategia ficticia | Fictitious play
+    - Nash-Q | Nash-Q
+    - Minimax-Q | Minimax-Q
+  - 4 · Aprendizaje descentralizado | Decentralized learning {aprendizaje-descentralizado}
+    - CTDE | CTDE
+    - Independent Q-learning | Independent Q-learning
+    - VDN | VDN
+    - QMIX | QMIX
+    - MAPPO | MAPPO
+    - MADDPG | MADDPG
+    - Aprendizaje por refuerzo multiagente | Multi-agent reinforcement learning
+  - 5 · Estudiar coordinación emergente | Emergent coordination {estudiar-coordinacion-emergente}
+    - PettingZoo | PettingZoo
+    - SMAC | SMAC
+    - Hanabi | Hanabi
+    - Overcooked-AI | Overcooked-AI
+    - Comunicación emergente | Emergent communication
+    - Subastas | Auction theory

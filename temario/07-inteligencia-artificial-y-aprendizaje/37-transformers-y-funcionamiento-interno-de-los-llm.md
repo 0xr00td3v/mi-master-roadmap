@@ -2,177 +2,580 @@
 area: 37
 base: 35, 36
 prueba: Traza un ejemplo de cuatro tokens. Anota las formas de Q, K, V, la máscara, la salida y los logits. Comprueba que un token futuro no cambie una salida anterior.
-materiales: 156, 215, 166, 161, 160
+materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479, 480, 482, 483, 485
 ---
 # Transformers y funcionamiento interno de los LLM | Transformers and the internals of large language models
 
-- Tokenización | Tokenization
-  - 1 · Texto y bytes | Text and bytes
-  - 2 · Vocabulario y tokens especiales | Vocabulary and special tokens
-  - 3 · BPE y unigramas | Byte-pair encoding and unigram language model
-  - 4 · Normalización y segmentación multilingüe | Multilingual normalization and segmentation
-  - 5 · Comparar tokens por palabra en español e inglés | Tokens per word in Spanish and English
-  - Unicode
-    - Punto de código | Code point
-    - UTF-8
-    - Normalización Unicode | Unicode equivalence
-    - Grafema | Grapheme
-  - Tokenización por bytes | Byte-level tokenization
-  - Codificación por pares de bytes | Byte pair encoding
-    - Fusiones | BPE merges
-    - BPE a nivel de byte | Byte-level BPE
-  - WordPiece
-  - Modelo de lenguaje unigrama | Unigram language model tokenization
-  - SentencePiece
-  - Tokens especiales | Special tokens
-    - Inicio y fin de secuencia | Beginning and end of sequence tokens
-    - Relleno | Padding token
-    - Plantilla de chat | Chat template
-  - Tamaño del vocabulario | Vocabulary size
-  - Fertilidad del tokenizador | Tokenizer fertility
-  - Tokens fuera de vocabulario | Out-of-vocabulary words
-- Representación | Token representation
-  - 1 · Índices de tokens | Token indices
-  - 2 · Matriz de embeddings | Embedding matrix
-  - 3 · Posiciones sinusoidales | Sinusoidal positional encoding
-  - 4 · RoPE y posiciones relativas | Rotary position embedding and relative positions
-  - 5 · Probar extrapolación de contexto | Context length extrapolation
-  - Embedding de palabras | Word embedding
-    - Word2vec
-    - GloVe
-  - Tabla de embeddings | Embedding lookup table
-  - Pesos atados | Weight tying
-  - Codificación posicional | Positional encoding
-    - Posiciones absolutas aprendidas | Learned absolute positional embedding
-    - Codificación sinusoidal | Sinusoidal positional encoding
-    - RoPE | Rotary positional embedding
-    - ALiBi | Attention with linear biases
-    - Escalado de RoPE | RoPE scaling
-  - Espacio de embeddings | Embedding space
-    - Similitud del coseno | Cosine similarity
-    - Anisotropía | Embedding anisotropy
+- Tokenización | Tokenization {tokenizacion-transformers-y-funcionamiento-interno-de-los-llm}
+  - 1 · Texto y bytes | Text and bytes {texto-y-bytes}
+    - Punto de código | Code point {punto-de-codigo-a37}
+    - Unidad UTF-8 | UTF-8 code unit
+    - Secuencia de bytes | Byte sequence
+    - Presegmentación | Pre-tokenization
+      - Separación por espacios | Whitespace splitting
+      - Separación por puntuación | Punctuation splitting
+      - Patrón léxico | Tokenization pattern
+    - Unicode | Unicode {unicode-tokenizacion}
+      - Punto de código | Code point
+      - UTF-8 | UTF-8 {utf-8-unicode}
+      - Normalización Unicode | Unicode equivalence
+      - Grafema | Grapheme
+    - Tokenización por bytes | Byte-level tokenization
+  - 2 · Vocabulario y tokens especiales | Vocabulary and special tokens {vocabulario-y-tokens-especiales}
+    - Símbolos de control | Control tokens
+      - BOS | BOS
+      - EOS | EOS
+      - PAD | PAD
+      - UNK | UNK
+      - MASK | MASK {mask-a37}
+      - SEP | SEP
+      - CLS | CLS {cls-a37}
+    - Diccionario inverso | Inverse vocabulary
+    - Plantilla de conversación | Chat template
+    - Tokens especiales | Special tokens
+      - Inicio y fin de secuencia | Beginning and end of sequence tokens
+      - Relleno | Padding token
+      - Plantilla de chat | Chat template
+    - Tamaño del vocabulario | Vocabulary size
+    - Tokens fuera de vocabulario | Out-of-vocabulary words
+  - 3 · BPE y unigramas | Byte-pair encoding and unigram language model {bpe-y-unigramas}
+    - Tabla de fusiones | Merge table
+    - Prioridad del par | Merge rank
+    - BPE por bytes | Byte-level BPE
+    - Segmentación de Viterbi | Viterbi segmentation
+    - Regularización de subpalabras | Subword regularization
+    - Codificación por pares de bytes | Byte pair encoding
+      - Fusiones | BPE merges
+      - BPE a nivel de byte | Byte-level BPE
+    - WordPiece | WordPiece
+    - Modelo de lenguaje unigrama | Unigram language model tokenization
+    - SentencePiece | SentencePiece
+  - 4 · Normalización y segmentación multilingüe | Multilingual normalization and segmentation {normalizacion-y-segmentacion-multilingue}
+    - Normalizador de texto | Text normalizer
+    - Byte fallback | Byte fallback
+    - Indicador de espacio | Whitespace marker
+    - Preservación de acentos | Accent preservation
+  - 5 · Comparar tokens por palabra en español e inglés | Tokens per word in Spanish and English {comparar-tokens-por-palabra-en-espanol-e-ingles}
+    - Bytes por token | Bytes per token
+    - Tokens por carácter | Tokens per character
+    - Proporción de fragmentación | Subword fragmentation ratio
+    - Reversibilidad del tokenizador | Tokenizer reversibility
+    - Fertilidad del tokenizador | Tokenizer fertility
+- Representación | Token representation {representacion-transformers-y-funcionamiento-interno-de-los-llm}
+  - 1 · Índices de tokens | Token indices {indices-de-tokens}
+    - Ejes del lote | Batch axes
+      - Tamaño de lote | Batch size {tamano-de-lote-a37}
+      - Longitud de secuencia | Sequence length
+    - Índice de relleno | Padding index
+    - Orden de posiciones | Position IDs
+    - Embedding de palabras | Word embedding
+      - Word2vec | Word2vec
+      - GloVe | GloVe
+  - 2 · Matriz de embeddings | Embedding matrix {matriz-de-embeddings}
+    - Fila del vocabulario | Vocabulary row
+    - Dimensión oculta | Hidden size
+    - Proyección de entrada | Input projection
+    - Escala de incrustación | Embedding scaling
+    - Tabla de embeddings | Embedding lookup table
+    - Pesos atados | Weight tying
+    - Espacio de embeddings | Embedding space
+      - Similitud del coseno | Cosine similarity
+      - Anisotropía | Embedding anisotropy
+  - 3 · Posiciones sinusoidales | Sinusoidal positional encoding {posiciones-sinusoidales}
+    - Pares seno-coseno | Sine–cosine pairs
+    - Frecuencias geométricas | Geometric frequencies
+    - Posición absoluta aprendida | Learned absolute position
+    - Codificación posicional | Positional encoding
+      - Posiciones absolutas aprendidas | Learned absolute positional embedding
+      - Codificación sinusoidal | Sinusoidal positional encoding
+      - RoPE | Rotary positional embedding
+      - ALiBi | Attention with linear biases
+      - Escalado de RoPE | RoPE scaling
+  - 4 · RoPE y posiciones relativas | Rotary position embedding and relative positions {rope-y-posiciones-relativas}
+    - Rotación por pares | Pairwise rotation
+    - Frecuencia inversa | Inverse frequency
+    - Distancia relativa | Relative distance
+    - ALiBi | ALiBi {alibi-a37}
+    - Componentes RoPE | RoPE parameters
+      - rope_theta | rope_theta
+      - rotary_dim | rotary_dim
+      - original_max_position_embeddings | original_max_position_embeddings
+  - 5 · Probar extrapolación de contexto | Context length extrapolation {probar-extrapolacion-de-contexto}
+    - Interpolación posicional | Position interpolation
+    - YaRN | YaRN
+    - LongRoPE | LongRoPE
+    - Escalado NTK | NTK-aware scaling
+    - Longitud efectiva | Effective context length
 - Atención | Attention mechanism
-  - 1 · Similitud entre vectores | Vector similarity
-  - 2 · Consultas, claves y valores | Queries, keys and values
-  - 3 · Producto escalado y softmax | Scaled dot-product attention and softmax
-  - 4 · Múltiples cabezas, GQA y MQA | Multi-head, grouped-query and multi-query attention
-  - 5 · Medir especialización de cabezas | Attention head specialization
-  - Mecanismo de atención | Attention mechanism
-    - Atención aditiva | Additive attention
-    - Atención por producto escalar | Dot-product attention
-  - Autoatención | Self-attention
-  - Softmax | Softmax function
-    - Estabilidad numérica del softmax | Log-sum-exp trick
-  - Matrices de proyección | Query key value projections
-  - Patrón de atención | Attention pattern
-  - Atención multicabeza | Multi-head attention
-  - Atención de consulta múltiple | Multi-query attention
-  - Atención de consultas agrupadas | Grouped-query attention
-  - Atención latente multicabeza | Multi-head latent attention
-  - Complejidad cuadrática de la atención | Quadratic complexity of attention
-  - Atención lineal | Linear attention
-  - FlashAttention
-  - Sumideros de atención | Attention sink
-- Causalidad | Causal language modeling
-  - 1 · Predicción del siguiente token | Next-token prediction
-  - 2 · Desplazamiento de objetivos | Target shifting
-  - 3 · Máscara triangular | Causal mask
-  - 4 · Atención local y dispersa | Local and sparse attention
-  - 5 · Medir uso efectivo de contexto distante | Effective use of long context
-  - Modelo de lenguaje | Language model
-  - Modelado causal del lenguaje | Causal language modeling
-  - Modelado de lenguaje enmascarado | Masked language modeling
-  - Forzado del profesor | Teacher forcing
-  - Máscara causal | Causal attention mask
-  - Ventana de contexto | Context window
-  - Atención de ventana deslizante | Sliding window attention
-  - Atención dispersa | Sparse attention
-  - Aguja en un pajar | Needle in a haystack test
-  - Perdido en el medio | Lost in the middle
-- Bloque Transformer | Transformer block
-  - 1 · Entrada y salida | Input and output
-  - 2 · Conexiones residuales | Residual stream
-  - 3 · LayerNorm y RMSNorm | LayerNorm and RMSNorm
-  - 4 · MLP, SwiGLU y expertos dispersos | MLP, SwiGLU and mixture of experts
-  - 5 · Aislar el aporte de una subcapa | Isolating a sublayer contribution
-  - Transformer | Transformer (deep learning architecture)
-    - Mecanismo de atención | Attention (machine learning)
+  - 1 · Similitud entre vectores | Vector similarity {similitud-entre-vectores}
+    - Producto escalar de atención | Attention dot product
+    - Norma de consulta | Query norm
+    - Norma de clave | Key norm
+    - Mecanismo de atención | Attention mechanism
+      - Atención aditiva | Additive attention
+      - Atención por producto escalar | Dot-product attention
+    - Autoatención | Self-attention
+  - 2 · Consultas, claves y valores | Queries, keys and values {consultas-claves-y-valores}
+    - Proyecciones de atención | Attention projections
+      - W_Q | W_Q
+      - W_K | W_K
+      - W_V | W_V
+      - W_O | W_O
+    - Dimensión de cabeza | Head dimension
+    - Tensor de claves | Key tensor
+    - Tensor de valores | Value tensor
+    - Matrices de proyección | Query key value projections
+    - Patrón de atención | Attention pattern
+  - 3 · Producto escalado y softmax | Scaled dot-product attention and softmax {producto-escalado-y-softmax}
+    - Escala inversa de raíz | Inverse square root scaling
+    - Logits de atención | Attention logits
+    - Softmax por fila | Row-wise softmax
+    - Promedio ponderado | Weighted sum
+    - Estabilización numérica | Numerical stabilization
     - Softmax | Softmax function
-    - Incrustación de palabras | Word embedding
-    - Attention Is All You Need
-  - Flujo residual | Residual stream
-  - Prenormalización y posnormalización | Pre-LN and Post-LN transformer
-  - Normalización por capa | Layer normalization
-  - RMSNorm | Root mean square layer normalization
-  - Red prealimentada del bloque | Position-wise feed-forward network
-  - Funciones de activación del MLP | Activation functions in transformers
-    - GELU | Gaussian error linear unit
-    - SiLU | Sigmoid linear unit
-    - SwiGLU | Gated linear unit
-  - Mezcla de expertos | Mixture of experts
-    - Enrutador | Gating network
-    - Top-k de expertos | Top-k routing
-    - Pérdida de balance de carga | Load balancing loss
-    - Expertos compartidos | Shared experts
-  - Recuento de parámetros | Parameter count of transformers
+      - Estabilidad numérica del softmax | Log-sum-exp trick
+  - 4 · Múltiples cabezas, GQA y MQA | Multi-head, grouped-query and multi-query attention {multiples-cabezas-gqa-y-mqa}
+    - Concatenación de cabezas | Head concatenation
+    - Compartición de claves | Key sharing
+    - Relación de agrupación | Grouping ratio
+    - Proyección de salida | Output projection
+    - Atención multicabeza | Multi-head attention
+    - Atención de consulta múltiple | Multi-query attention
+    - Atención de consultas agrupadas | Grouped-query attention
+    - Atención latente multicabeza | Multi-head latent attention
+    - Atención lineal | Linear attention
+    - FlashAttention | FlashAttention
+  - 5 · Medir especialización de cabezas | Attention head specialization {medir-especializacion-de-cabezas}
+    - Entropía de atención | Attention entropy
+    - Cabeza de inducción | Induction head
+    - Cabeza de copia | Copy head
+    - Ablación de cabeza | Head ablation
+    - Complejidad cuadrática de la atención | Quadratic complexity of attention
+    - Sumideros de atención | Attention sink
+- Causalidad | Causal language modeling {causalidad-transformers-y-funcionamiento-interno-de-los-llm}
+  - 1 · Predicción del siguiente token | Next-token prediction {prediccion-del-siguiente-token}
+    - Factorización causal | Causal factorization
+    - Prefijo de entrada | Input prefix
+    - Distribución condicional del token | Next-token distribution
+    - Modelo de lenguaje | Language model
+    - Modelado causal del lenguaje | Causal language modeling
+    - Modelado de lenguaje enmascarado | Masked language modeling
+  - 2 · Desplazamiento de objetivos | Target shifting {desplazamiento-de-objetivos}
+    - Etiquetas desplazadas | Shifted labels
+    - Posición final sin objetivo | Unlabeled final position
+    - Índice ignorado | Ignore index
+    - Máscara de pérdida | Loss mask
+    - Forzado del profesor | Teacher forcing
+  - 3 · Máscara triangular | Causal mask {mascara-triangular}
+    - Diagonal causal | Causal diagonal
+    - Posición futura | Future position
+    - Máscara aditiva | Additive mask
+    - Máscara de relleno | Padding mask
+    - Máscara causal | Causal attention mask
+    - Ventana de contexto | Context window
+  - 4 · Atención local y dispersa | Local and sparse attention {atencion-local-y-dispersa}
+    - Atención por bloques | Block-sparse attention
+    - Atención dilatada | Dilated attention
+    - Tokens globales | Global tokens
+    - Longformer | Longformer
+    - BigBird | BigBird
+    - Atención de ventana deslizante | Sliding window attention
+    - Atención dispersa | Sparse attention
+  - 5 · Medir uso efectivo de contexto distante | Effective use of long context {medir-uso-efectivo-de-contexto-distante}
+    - Recuperación multipasaje | Multi-document retrieval
+    - LongBench | LongBench
+    - RULER | RULER
+    - Prueba de claves sintéticas | Synthetic key-value retrieval
+    - Aguja en un pajar | Needle in a haystack test
+    - Perdido en el medio | Lost in the middle
+- Bloque Transformer | Transformer block
+  - 1 · Entrada y salida | Input and output {entrada-y-salida-bloque-transformer}
+    - Estado oculto de entrada | Input hidden state
+    - Estado oculto de salida | Output hidden state
+    - Dimensiones de bloque | Block dimensions
+    - LlamaConfig | LlamaConfig
+      - LlamaConfig.vocab_size … LlamaConfig.use_cache | LlamaConfig.vocab_size … LlamaConfig.use_cache
+        - LlamaConfig.vocab_size | LlamaConfig.vocab_size
+        - LlamaConfig.hidden_size | LlamaConfig.hidden_size
+        - LlamaConfig.intermediate_size | LlamaConfig.intermediate_size
+        - LlamaConfig.num_hidden_layers | LlamaConfig.num_hidden_layers
+        - LlamaConfig.num_attention_heads | LlamaConfig.num_attention_heads
+        - LlamaConfig.num_key_value_heads | LlamaConfig.num_key_value_heads
+        - LlamaConfig.hidden_act | LlamaConfig.hidden_act
+        - LlamaConfig.max_position_embeddings | LlamaConfig.max_position_embeddings
+        - LlamaConfig.initializer_range | LlamaConfig.initializer_range
+        - LlamaConfig.rms_norm_eps | LlamaConfig.rms_norm_eps
+        - LlamaConfig.use_cache | LlamaConfig.use_cache
+      - LlamaConfig.pad_token_id … LlamaConfig.example | LlamaConfig.pad_token_id … LlamaConfig.example
+        - LlamaConfig.pad_token_id | LlamaConfig.pad_token_id
+        - LlamaConfig.bos_token_id | LlamaConfig.bos_token_id
+        - LlamaConfig.eos_token_id | LlamaConfig.eos_token_id
+        - LlamaConfig.pretraining_tp | LlamaConfig.pretraining_tp
+        - LlamaConfig.tie_word_embeddings | LlamaConfig.tie_word_embeddings
+        - LlamaConfig.rope_parameters | LlamaConfig.rope_parameters
+        - LlamaConfig.attention_bias | LlamaConfig.attention_bias
+        - LlamaConfig.attention_dropout | LlamaConfig.attention_dropout
+        - LlamaConfig.mlp_bias | LlamaConfig.mlp_bias
+        - LlamaConfig.head_dim | LlamaConfig.head_dim
+        - LlamaConfig.example | LlamaConfig.example
+    - Transformer | Transformer (deep learning architecture)
+      - Mecanismo de atención | Attention (machine learning) {mecanismo-de-atencion-transformer}
+      - Softmax | Softmax function {softmax-transformer}
+      - Incrustación de palabras | Word embedding
+      - Attention Is All You Need | Attention Is All You Need
+  - 2 · Conexiones residuales | Residual stream {conexiones-residuales}
+    - Suma residual | Residual addition
+    - Rama de atención | Attention branch
+    - Rama de avance | Feed-forward branch
+    - Profundidad efectiva | Effective depth
+    - Flujo residual | Residual stream
+  - 3 · LayerNorm y RMSNorm | LayerNorm and RMSNorm {layernorm-y-rmsnorm}
+    - Media por token | Per-token mean
+    - Varianza por token | Per-token variance
+    - Escala aprendida | Learned scale
+    - Estabilizador épsilon | Normalization epsilon
+    - Prenormalización y posnormalización | Pre-LN and Post-LN transformer
+    - Normalización por capa | Layer normalization
+    - RMSNorm | Root mean square layer normalization
+  - 4 · MLP, SwiGLU y expertos dispersos | MLP, SwiGLU and mixture of experts {mlp-swiglu-y-expertos-dispersos}
+    - Pesos de MLP | MLP weights
+      - gate_proj | gate_proj
+      - up_proj | up_proj
+      - down_proj | down_proj
+    - Producto de compuerta | Gated product
+    - Enrutador de expertos | Expert router
+      - Capacidad de experto | Expert capacity
+      - Pérdida de balanceo | Load balancing loss
+      - Selección top-k de expertos | Top-k routing
+      - Token descartado | Dropped token
+    - Switch Transformer | Switch Transformer
+    - Mixtral | Mixtral
+    - Red prealimentada del bloque | Position-wise feed-forward network
+    - Funciones de activación del MLP | Activation functions in transformers
+      - GELU | Gaussian error linear unit
+      - SiLU | Sigmoid linear unit
+      - SwiGLU | Gated linear unit
+    - Mezcla de expertos | Mixture of experts
+      - Enrutador | Gating network
+      - Top-k de expertos | Top-k routing
+      - Pérdida de balance de carga | Load balancing loss
+      - Expertos compartidos | Shared experts
+  - 5 · Aislar el aporte de una subcapa | Isolating a sublayer contribution {aislar-el-aporte-de-una-subcapa}
+    - Ablación de capa | Layer ablation
+    - Salto de subcapa | Sublayer skipping
+    - Contribución al logit | Logit contribution
+    - Norma residual | Residual norm
+    - Recuento de parámetros | Parameter count of transformers
 - Variantes | Transformer variants
-  - 1 · Codificador y decodificador | Encoder and decoder
-  - 2 · Atención cruzada | Cross-attention
-  - 3 · BERT y GPT | BERT and GPT
-  - 4 · Arquitecturas híbridas y de estado | Hybrid and state-space architectures
-  - 5 · Comparar coste con secuencias largas | Cost on long sequences
-  - Arquitectura codificador-decodificador | Encoder-decoder architecture
-  - Solo codificador | Encoder-only transformer
-  - Solo decodificador | Decoder-only transformer
-  - BERT | BERT (language model)
-  - GPT | Generative pre-trained transformer
-  - T5 | T5 (language model)
-  - Llama | Llama (language model)
-  - Modelos de espacio de estados | State space model
-    - Mamba | Mamba (deep learning architecture)
-    - S4 | Structured state space sequence model
-  - RWKV
-  - Arquitectura híbrida | Hybrid transformer architecture
-  - Transformer de visión | Vision transformer
+  - 1 · Codificador y decodificador | Encoder and decoder {codificador-y-decodificador}
+    - Atención bidireccional | Bidirectional attention
+    - Objetivo de reconstrucción | Denoising objective
+    - Prefijo bidireccional | Prefix language model
+    - Arquitectura codificador-decodificador | Encoder-decoder architecture
+    - Solo codificador | Encoder-only transformer
+    - Solo decodificador | Decoder-only transformer
+  - 2 · Atención cruzada | Cross-attention {atencion-cruzada}
+    - Consulta del decodificador | Decoder query
+    - Memoria del codificador | Encoder memory
+    - Puente multimodal | Multimodal connector
+  - 3 · BERT y GPT | BERT and GPT {bert-y-gpt}
+    - Familia codificadora | Encoder models
+      - RoBERTa | RoBERTa
+      - ALBERT | ALBERT
+      - DeBERTa | DeBERTa
+      - ELECTRA | ELECTRA
+      - DistilBERT | DistilBERT
+    - Familia generativa | Decoder models
+      - GPT-2 | GPT-2
+      - GPT-3 | GPT-3
+      - OPT | OPT {opt-a37}
+      - BLOOM | BLOOM
+      - Falcon | Falcon
+      - Gemma | Gemma
+      - Qwen | Qwen
+      - Mistral | Mistral
+    - Familia texto a texto | Text-to-text models
+      - BART | BART
+      - mT5 | mT5
+      - UL2 | UL2
+      - Pegasus | Pegasus
+    - Transformers · Lenguaje | Transformers · Language
+      - transformers.AutoModelForPreTraining … transformers.AutoModelForQuestionAnswering | transformers.AutoModelForPreTraining … transformers.AutoModelForQuestionAnswering
+        - transformers.AutoModelForPreTraining | transformers.AutoModelForPreTraining
+        - transformers.AutoModelForCausalLM | transformers.AutoModelForCausalLM
+        - transformers.AutoModelForMaskedLM | transformers.AutoModelForMaskedLM
+        - transformers.AutoModelForSeq2SeqLM | transformers.AutoModelForSeq2SeqLM
+        - transformers.AutoModelForSequenceClassification | transformers.AutoModelForSequenceClassification
+        - transformers.AutoModelForMultipleChoice | transformers.AutoModelForMultipleChoice
+        - transformers.AutoModelForNextSentencePrediction | transformers.AutoModelForNextSentencePrediction
+        - transformers.AutoModelForTokenClassification | transformers.AutoModelForTokenClassification
+        - transformers.AutoModelForQuestionAnswering | transformers.AutoModelForQuestionAnswering
+      - transformers.AutoModelForTextEncoding … transformers.AutoModelForVisualQuestionAnswering | transformers.AutoModelForTextEncoding … transformers.AutoModelForVisualQuestionAnswering
+        - transformers.AutoModelForTextEncoding | transformers.AutoModelForTextEncoding
+        - transformers.AutoModelForTextRecognition | transformers.AutoModelForTextRecognition
+        - transformers.AutoModelForTextToSpectrogram | transformers.AutoModelForTextToSpectrogram
+        - transformers.AutoModelForTextToWaveform | transformers.AutoModelForTextToWaveform
+        - transformers.AutoModelForMultimodalLM | transformers.AutoModelForMultimodalLM
+        - transformers.AutoModelForTableQuestionAnswering | transformers.AutoModelForTableQuestionAnswering
+        - transformers.AutoModelForDocumentQuestionAnswering | transformers.AutoModelForDocumentQuestionAnswering
+        - transformers.AutoModelForVisualQuestionAnswering | transformers.AutoModelForVisualQuestionAnswering
+    - BERT | BERT (language model)
+    - GPT | Generative pre-trained transformer
+    - T5 | T5 (language model)
+    - Llama | Llama (language model)
+  - 4 · Arquitecturas híbridas y de estado | Hybrid and state-space architectures {arquitecturas-hibridas-y-de-estado}
+    - Mamba | Mamba {mamba-a37}
+    - Mamba-2 | Mamba-2
+    - S4 | S4 {s4-a37}
+    - Hyena | Hyena
+    - Jamba | Jamba
+    - RetNet | RetNet
+    - TransformerLens · comp | TransformerLens · comp
+      - transformer_lens.model_bridge.generalized_components.alibi_joint_qkv_attention … transformer_lens.model_bridge.generalized_components.clip_vision_encoder | transformer_lens.model_bridge.generalized_components.alibi_joint_qkv_attention … transformer_lens.model_bridge.generalized_components.clip_vision_encoder
+        - transformer_lens.model_bridge.generalized_components.alibi_joint_qkv_attention | transformer_lens.model_bridge.generalized_components.alibi_joint_qkv_attention
+        - transformer_lens.model_bridge.generalized_components.alibi_utils | transformer_lens.model_bridge.generalized_components.alibi_utils
+        - transformer_lens.model_bridge.generalized_components.altup_block | transformer_lens.model_bridge.generalized_components.altup_block
+        - transformer_lens.model_bridge.generalized_components.attention | transformer_lens.model_bridge.generalized_components.attention
+        - transformer_lens.model_bridge.generalized_components.audio_feature_extractor | transformer_lens.model_bridge.generalized_components.audio_feature_extractor
+        - transformer_lens.model_bridge.generalized_components.base | transformer_lens.model_bridge.generalized_components.base
+        - transformer_lens.model_bridge.generalized_components.block | transformer_lens.model_bridge.generalized_components.block
+        - transformer_lens.model_bridge.generalized_components.bloom_attention | transformer_lens.model_bridge.generalized_components.bloom_attention
+        - transformer_lens.model_bridge.generalized_components.bloom_block | transformer_lens.model_bridge.generalized_components.bloom_block
+        - transformer_lens.model_bridge.generalized_components.bloom_mlp | transformer_lens.model_bridge.generalized_components.bloom_mlp
+        - transformer_lens.model_bridge.generalized_components.clip_vision_encoder | transformer_lens.model_bridge.generalized_components.clip_vision_encoder
+      - transformer_lens.model_bridge.generalized_components.codegen_attention … transformer_lens.model_bridge.generalized_components.joint_qkv_attention | transformer_lens.model_bridge.generalized_components.codegen_attention … transformer_lens.model_bridge.generalized_components.joint_qkv_attention
+        - transformer_lens.model_bridge.generalized_components.codegen_attention | transformer_lens.model_bridge.generalized_components.codegen_attention
+        - transformer_lens.model_bridge.generalized_components.conv1d | transformer_lens.model_bridge.generalized_components.conv1d
+        - transformer_lens.model_bridge.generalized_components.conv_pos_embed | transformer_lens.model_bridge.generalized_components.conv_pos_embed
+        - transformer_lens.model_bridge.generalized_components.depthwise_conv1d | transformer_lens.model_bridge.generalized_components.depthwise_conv1d
+        - transformer_lens.model_bridge.generalized_components.embedding | transformer_lens.model_bridge.generalized_components.embedding
+        - transformer_lens.model_bridge.generalized_components.gated_delta_net | transformer_lens.model_bridge.generalized_components.gated_delta_net
+        - transformer_lens.model_bridge.generalized_components.gated_mlp | transformer_lens.model_bridge.generalized_components.gated_mlp
+        - transformer_lens.model_bridge.generalized_components.gated_rms_norm | transformer_lens.model_bridge.generalized_components.gated_rms_norm
+        - transformer_lens.model_bridge.generalized_components.glm_moe_dsa_attention | transformer_lens.model_bridge.generalized_components.glm_moe_dsa_attention
+        - transformer_lens.model_bridge.generalized_components.joint_gate_up_mlp | transformer_lens.model_bridge.generalized_components.joint_gate_up_mlp
+        - transformer_lens.model_bridge.generalized_components.joint_qkv_attention | transformer_lens.model_bridge.generalized_components.joint_qkv_attention
+      - transformer_lens.model_bridge.generalized_components.joint_qkv_position_embeddings_attention … transformer_lens.model_bridge.generalized_components.pos_embed | transformer_lens.model_bridge.generalized_components.joint_qkv_position_embeddings_attention … transformer_lens.model_bridge.generalized_components.pos_embed
+        - transformer_lens.model_bridge.generalized_components.joint_qkv_position_embeddings_attention | transformer_lens.model_bridge.generalized_components.joint_qkv_position_embeddings_attention
+        - transformer_lens.model_bridge.generalized_components.lfm2_gated_short_conv | transformer_lens.model_bridge.generalized_components.lfm2_gated_short_conv
+        - transformer_lens.model_bridge.generalized_components.linear | transformer_lens.model_bridge.generalized_components.linear
+        - transformer_lens.model_bridge.generalized_components.mla_attention | transformer_lens.model_bridge.generalized_components.mla_attention
+        - transformer_lens.model_bridge.generalized_components.mlp | transformer_lens.model_bridge.generalized_components.mlp
+        - transformer_lens.model_bridge.generalized_components.moe | transformer_lens.model_bridge.generalized_components.moe
+        - transformer_lens.model_bridge.generalized_components.mpt_alibi_attention | transformer_lens.model_bridge.generalized_components.mpt_alibi_attention
+        - transformer_lens.model_bridge.generalized_components.normalization | transformer_lens.model_bridge.generalized_components.normalization
+        - transformer_lens.model_bridge.generalized_components.opaque_block | transformer_lens.model_bridge.generalized_components.opaque_block
+        - transformer_lens.model_bridge.generalized_components.pooler | transformer_lens.model_bridge.generalized_components.pooler
+        - transformer_lens.model_bridge.generalized_components.pos_embed | transformer_lens.model_bridge.generalized_components.pos_embed
+      - transformer_lens.model_bridge.generalized_components.position_embedding_hooks_mixin … transformer_lens.model_bridge.generalized_components.symbolic | transformer_lens.model_bridge.generalized_components.position_embedding_hooks_mixin … transformer_lens.model_bridge.generalized_components.symbolic
+        - transformer_lens.model_bridge.generalized_components.position_embedding_hooks_mixin | transformer_lens.model_bridge.generalized_components.position_embedding_hooks_mixin
+        - transformer_lens.model_bridge.generalized_components.position_embeddings_attention | transformer_lens.model_bridge.generalized_components.position_embeddings_attention
+        - transformer_lens.model_bridge.generalized_components.qwen3_5_vision_encoder | transformer_lens.model_bridge.generalized_components.qwen3_5_vision_encoder
+        - transformer_lens.model_bridge.generalized_components.rms_normalization | transformer_lens.model_bridge.generalized_components.rms_normalization
+        - transformer_lens.model_bridge.generalized_components.rotary_embedding | transformer_lens.model_bridge.generalized_components.rotary_embedding
+        - transformer_lens.model_bridge.generalized_components.siglip_vision_encoder | transformer_lens.model_bridge.generalized_components.siglip_vision_encoder
+        - transformer_lens.model_bridge.generalized_components.ssm2_mixer | transformer_lens.model_bridge.generalized_components.ssm2_mixer
+        - transformer_lens.model_bridge.generalized_components.ssm_block | transformer_lens.model_bridge.generalized_components.ssm_block
+        - transformer_lens.model_bridge.generalized_components.ssm_mixer | transformer_lens.model_bridge.generalized_components.ssm_mixer
+        - transformer_lens.model_bridge.generalized_components.ssm_protocol | transformer_lens.model_bridge.generalized_components.ssm_protocol
+        - transformer_lens.model_bridge.generalized_components.symbolic | transformer_lens.model_bridge.generalized_components.symbolic
+      - transformer_lens.model_bridge.generalized_components.t5_block … transformer_lens.model_bridge.generalized_components.vision_projection | transformer_lens.model_bridge.generalized_components.t5_block … transformer_lens.model_bridge.generalized_components.vision_projection
+        - transformer_lens.model_bridge.generalized_components.t5_block | transformer_lens.model_bridge.generalized_components.t5_block
+        - transformer_lens.model_bridge.generalized_components.t5gemma2_decoder_block | transformer_lens.model_bridge.generalized_components.t5gemma2_decoder_block
+        - transformer_lens.model_bridge.generalized_components.t5gemma2_merged_attention | transformer_lens.model_bridge.generalized_components.t5gemma2_merged_attention
+        - transformer_lens.model_bridge.generalized_components.t5gemma_decoder_block | transformer_lens.model_bridge.generalized_components.t5gemma_decoder_block
+        - transformer_lens.model_bridge.generalized_components.unembedding | transformer_lens.model_bridge.generalized_components.unembedding
+        - transformer_lens.model_bridge.generalized_components.vision_classifier_head | transformer_lens.model_bridge.generalized_components.vision_classifier_head
+        - transformer_lens.model_bridge.generalized_components.vision_embeddings | transformer_lens.model_bridge.generalized_components.vision_embeddings
+        - transformer_lens.model_bridge.generalized_components.vision_encoder | transformer_lens.model_bridge.generalized_components.vision_encoder
+        - transformer_lens.model_bridge.generalized_components.vision_projection | transformer_lens.model_bridge.generalized_components.vision_projection
+    - Modelos de espacio de estados | State space model {modelos-de-espacio-de-estados-variantes}
+      - Mamba | Mamba (deep learning architecture)
+      - S4 | Structured state space sequence model
+    - RWKV | RWKV
+    - Arquitectura híbrida | Hybrid transformer architecture
+    - Transformer de visión | Vision transformer
+  - 5 · Comparar coste con secuencias largas | Cost on long sequences {comparar-coste-con-secuencias-largas}
+    - Escaneo selectivo | Selective scan
+    - Memoria de estado fijo | Fixed-size state
+    - Coste por posición | Cost per position
+    - Complejidad de prellenado | Prefill complexity
 - Salida | Output layer
-  - 1 · Logits
-  - 2 · Distribución de probabilidad | Probability distribution
-  - 3 · Entropía cruzada y perplejidad | Cross-entropy and perplexity
-  - 4 · Temperatura, top-k y top-p | Temperature, top-k and top-p sampling
-  - 5 · Medir calibración y diversidad | Calibration and diversity
-  - Capa de desembedding | Unembedding matrix
-  - Logit
-  - Entropía cruzada | Cross-entropy
-  - Perplejidad | Perplexity
-  - Bits por byte | Bits per byte
-  - Estrategias de decodificación | Decoding methods
-    - Decodificación voraz | Greedy decoding
-    - Búsqueda en haz | Beam search
-    - Muestreo con temperatura | Temperature sampling
-    - Muestreo top-k | Top-k sampling
-    - Muestreo de núcleo | Top-p sampling
-    - Min-p | Min-p sampling
-    - Penalización por repetición | Repetition penalty
-  - Generación restringida | Constrained decoding
-  - Calibración del modelo | Model calibration
-  - Lente de logits | Logit lens
-- Inferencia | LLM inference
-  - 1 · Autoregresión | Autoregressive generation
-  - 2 · Prefill y decodificación | Prefill and decode
-  - 3 · Caché KV | KV cache
-  - 4 · Decodificación especulativa | Speculative decoding
+  - 1 · Logits | Logits {logits}
+    - Proyección al vocabulario | Vocabulary projection
+    - Vector de puntuaciones | Score vector
+    - Sesgo de salida | Output bias
+    - Transformers · outputs | Transformers · outputs
+      - GenerateDecoderOnlyOutput | GenerateDecoderOnlyOutput
+      - GenerateEncoderDecoderOutput | GenerateEncoderDecoderOutput
+      - GenerateBeamDecoderOnlyOutput | GenerateBeamDecoderOnlyOutput
+      - GenerateBeamEncoderDecoderOutput | GenerateBeamEncoderDecoderOutput
+    - Capa de desembedding | Unembedding matrix
+    - Logit | Logit
+  - 2 · Distribución de probabilidad | Probability distribution {distribucion-de-probabilidad}
+    - Normalización logarítmica | Log normalization
+    - LogSumExp | LogSumExp
+    - Logprobabilidad | Log probability
+    - Masa acumulada | Cumulative mass
+  - 3 · Entropía cruzada y perplejidad | Cross-entropy and perplexity {entropia-cruzada-y-perplejidad}
+    - Pérdida por token | Per-token loss
+    - Verosimilitud negativa | Negative log likelihood
+    - Perplejidad por ventana | Sliding-window perplexity
+    - Entropía cruzada | Cross-entropy {entropia-cruzada-salida}
+    - Perplejidad | Perplexity
+    - Bits por byte | Bits per byte
+  - 4 · Temperatura, top-k y top-p | Temperature, top-k and top-p sampling {temperatura-top-k-y-top-p}
+    - Muestreo voraz | Greedy decoding
+    - Búsqueda en haz | Beam search {busqueda-en-haz-a37}
+    - Muestreo típico | Typical sampling
+    - Min-p | Min-p {min-p-a37}
+    - GenerationConfig · sample | GenerationConfig · sample
+      - GenerationConfig.do_sample … GenerationConfig.epsilon_cutoff | GenerationConfig.do_sample … GenerationConfig.epsilon_cutoff
+        - GenerationConfig.do_sample | GenerationConfig.do_sample
+        - GenerationConfig.num_beams | GenerationConfig.num_beams
+        - GenerationConfig.temperature | GenerationConfig.temperature
+        - GenerationConfig.top_k | GenerationConfig.top_k
+        - GenerationConfig.top_p | GenerationConfig.top_p
+        - GenerationConfig.min_p | GenerationConfig.min_p
+        - GenerationConfig.top_h | GenerationConfig.top_h
+        - GenerationConfig.typical_p | GenerationConfig.typical_p
+        - GenerationConfig.epsilon_cutoff | GenerationConfig.epsilon_cutoff
+      - GenerationConfig.eta_cutoff … GenerationConfig.output_scores | GenerationConfig.eta_cutoff … GenerationConfig.output_scores
+        - GenerationConfig.eta_cutoff | GenerationConfig.eta_cutoff
+        - GenerationConfig.repetition_penalty | GenerationConfig.repetition_penalty
+        - GenerationConfig.encoder_repetition_penalty | GenerationConfig.encoder_repetition_penalty
+        - GenerationConfig.renormalize_logits | GenerationConfig.renormalize_logits
+        - GenerationConfig.sequence_bias | GenerationConfig.sequence_bias
+        - GenerationConfig.guidance_scale | GenerationConfig.guidance_scale
+        - GenerationConfig.watermarking_config | GenerationConfig.watermarking_config
+        - GenerationConfig.output_scores | GenerationConfig.output_scores
+    - Transformers · lg | Transformers · lg
+      - AlternatingCodebooksLogitsProcessor … MinLengthLogitsProcessor | AlternatingCodebooksLogitsProcessor … MinLengthLogitsProcessor
+        - AlternatingCodebooksLogitsProcessor | AlternatingCodebooksLogitsProcessor
+        - ClassifierFreeGuidanceLogitsProcessor | ClassifierFreeGuidanceLogitsProcessor
+        - EncoderNoRepeatNGramLogitsProcessor | EncoderNoRepeatNGramLogitsProcessor
+        - EncoderRepetitionPenaltyLogitsProcessor | EncoderRepetitionPenaltyLogitsProcessor
+        - EpsilonLogitsWarper | EpsilonLogitsWarper
+        - EtaLogitsWarper | EtaLogitsWarper
+        - ForcedBOSTokenLogitsProcessor | ForcedBOSTokenLogitsProcessor
+        - ForcedEOSTokenLogitsProcessor | ForcedEOSTokenLogitsProcessor
+        - InfNanRemoveLogitsProcessor | InfNanRemoveLogitsProcessor
+        - MinLengthLogitsProcessor | MinLengthLogitsProcessor
+      - MinNewTokensLengthLogitsProcessor … SynthIDTextWatermarkLogitsProcessor | MinNewTokensLengthLogitsProcessor … SynthIDTextWatermarkLogitsProcessor
+        - MinNewTokensLengthLogitsProcessor | MinNewTokensLengthLogitsProcessor
+        - MinPLogitsWarper | MinPLogitsWarper
+        - NoBadWordsLogitsProcessor | NoBadWordsLogitsProcessor
+        - NoRepeatNGramLogitsProcessor | NoRepeatNGramLogitsProcessor
+        - PrefixConstrainedLogitsProcessor | PrefixConstrainedLogitsProcessor
+        - RepetitionPenaltyLogitsProcessor | RepetitionPenaltyLogitsProcessor
+        - SequenceBiasLogitsProcessor | SequenceBiasLogitsProcessor
+        - SuppressTokensAtBeginLogitsProcessor | SuppressTokensAtBeginLogitsProcessor
+        - SuppressTokensLogitsProcessor | SuppressTokensLogitsProcessor
+        - SynthIDTextWatermarkLogitsProcessor | SynthIDTextWatermarkLogitsProcessor
+      - TemperatureLogitsWarper … WatermarkLogitsProcessor | TemperatureLogitsWarper … WatermarkLogitsProcessor
+        - TemperatureLogitsWarper | TemperatureLogitsWarper
+        - TopHLogitsWarper | TopHLogitsWarper
+        - TopKLogitsWarper | TopKLogitsWarper
+        - TopPLogitsWarper | TopPLogitsWarper
+        - TypicalLogitsWarper | TypicalLogitsWarper
+        - UnbatchedClassifierFreeGuidanceLogitsProcessor | UnbatchedClassifierFreeGuidanceLogitsProcessor
+        - WhisperTimeStampLogitsProcessor | WhisperTimeStampLogitsProcessor
+        - WatermarkLogitsProcessor | WatermarkLogitsProcessor
+    - Estrategias de decodificación | Decoding methods
+      - Decodificación voraz | Greedy decoding
+      - Búsqueda en haz | Beam search
+      - Muestreo con temperatura | Temperature sampling
+      - Muestreo top-k | Top-k sampling
+      - Muestreo de núcleo | Top-p sampling
+      - Min-p | Min-p sampling
+      - Penalización por repetición | Repetition penalty
+    - Generación restringida | Constrained decoding
+  - 5 · Medir calibración y diversidad | Calibration and diversity {medir-calibracion-y-diversidad}
+    - Diversidad léxica | Lexical diversity
+    - Distinct-n | Distinct-n
+    - Self-BLEU | Self-BLEU
+    - ECE | ECE {ece-a37}
+    - Brier score | Brier score
+    - Calibración del modelo | Model calibration
+    - Lente de logits | Logit lens
+- Inferencia | LLM inference {inferencia-transformers-y-funcionamiento-interno-de-los-llm}
+  - 1 · Autoregresión | Autoregressive generation {autoregresion}
+    - Bucle de generación | Generation loop
+    - Parada por secuencia | Stop sequence
+    - Parada por longitud | Length stopping
+    - GenerationConfig · time | GenerationConfig · time
+      - GenerationConfig.max_length … GenerationConfig.length_penalty | GenerationConfig.max_length … GenerationConfig.length_penalty
+        - GenerationConfig.max_length | GenerationConfig.max_length
+        - GenerationConfig.max_new_tokens | GenerationConfig.max_new_tokens
+        - GenerationConfig.min_length | GenerationConfig.min_length
+        - GenerationConfig.min_new_tokens | GenerationConfig.min_new_tokens
+        - GenerationConfig.early_stopping | GenerationConfig.early_stopping
+        - GenerationConfig.max_time | GenerationConfig.max_time
+        - GenerationConfig.stop_strings | GenerationConfig.stop_strings
+        - GenerationConfig.length_penalty | GenerationConfig.length_penalty
+      - GenerationConfig.forced_bos_token_id … GenerationConfig.eos_token_id | GenerationConfig.forced_bos_token_id … GenerationConfig.eos_token_id
+        - GenerationConfig.forced_bos_token_id | GenerationConfig.forced_bos_token_id
+        - GenerationConfig.forced_eos_token_id | GenerationConfig.forced_eos_token_id
+        - GenerationConfig.exponential_decay_length_penalty | GenerationConfig.exponential_decay_length_penalty
+        - GenerationConfig.suppress_tokens | GenerationConfig.suppress_tokens
+        - GenerationConfig.begin_suppress_tokens | GenerationConfig.begin_suppress_tokens
+        - GenerationConfig.pad_token_id | GenerationConfig.pad_token_id
+        - GenerationConfig.bos_token_id | GenerationConfig.bos_token_id
+        - GenerationConfig.eos_token_id | GenerationConfig.eos_token_id
+    - Transformers · stp | Transformers · stp
+      - StoppingCriteria | StoppingCriteria
+      - MaxLengthCriteria | MaxLengthCriteria
+      - MaxTimeCriteria | MaxTimeCriteria
+      - StopStringCriteria | StopStringCriteria
+      - EosTokenCriteria | EosTokenCriteria
+    - Generación autorregresiva | Autoregressive generation
+  - 2 · Prefill y decodificación | Prefill and decode {prefill-y-decodificacion}
+    - Procesamiento de prefijo | Prompt processing
+    - Token incremental | Incremental token
+    - Prellenado fragmentado | Chunked prefill
+    - Fase de prellenado | Prefill phase
+    - Fase de decodificación | Decode phase
+  - 3 · Caché KV | KV cache {cache-kv}
+    - Caché por capa | Per-layer cache
+    - Longitud almacenada | Cached sequence length
+    - Bytes por entrada KV | KV bytes per entry
+    - GenerationConfig · kv | GenerationConfig · kv
+      - GenerationConfig.use_cache | GenerationConfig.use_cache
+      - GenerationConfig.cache_implementation | GenerationConfig.cache_implementation
+      - GenerationConfig.cache_config | GenerationConfig.cache_config
+      - GenerationConfig.max_cache_len | GenerationConfig.max_cache_len
+    - Transformers · cch | Transformers · cch
+      - DynamicCache | DynamicCache
+      - StaticCache | StaticCache
+      - QuantizedCache | QuantizedCache
+      - EncoderDecoderCache | EncoderDecoderCache
+    - Caché de claves y valores | KV cache
+      - Tamaño de la caché KV | KV cache size
+      - Cuantización de la caché KV | KV cache quantization
+    - Atención paginada | PagedAttention
+  - 4 · Decodificación especulativa | Speculative decoding {decodificacion-especulativa}
     - Modelo borrador | Draft model
     - Medusa | Medusa decoding
-  - 5 · Comparar latencia por token y memoria | Latency per token and memory
-  - Generación autorregresiva | Autoregressive generation
-  - Fase de prellenado | Prefill phase
-  - Fase de decodificación | Decode phase
-  - Caché de claves y valores | KV cache
-    - Tamaño de la caché KV | KV cache size
-    - Cuantización de la caché KV | KV cache quantization
-  - Atención paginada | PagedAttention
-  - Tiempo hasta el primer token | Time to first token
-  - Tokens por segundo | Tokens per second
-  - Intensidad aritmética de la decodificación | Memory-bound inference
-  - llama.cpp
-  - GGUF
+    - Verificación paralela | Parallel verification
+    - Probabilidad de aceptación | Acceptance probability
+    - Muestreo residual | Residual sampling
+    - GenerationConfig · draft | GenerationConfig · draft
+      - GenerationConfig.no_repeat_ngram_size | GenerationConfig.no_repeat_ngram_size
+      - GenerationConfig.encoder_no_repeat_ngram_size | GenerationConfig.encoder_no_repeat_ngram_size
+      - GenerationConfig.is_assistant | GenerationConfig.is_assistant
+      - GenerationConfig.num_assistant_tokens | GenerationConfig.num_assistant_tokens
+      - GenerationConfig.num_assistant_tokens_schedule | GenerationConfig.num_assistant_tokens_schedule
+      - GenerationConfig.assistant_confidence_threshold | GenerationConfig.assistant_confidence_threshold
+      - GenerationConfig.prompt_lookup_num_tokens | GenerationConfig.prompt_lookup_num_tokens
+      - GenerationConfig.max_matching_ngram_size | GenerationConfig.max_matching_ngram_size
+      - GenerationConfig.assistant_ensemble_weight | GenerationConfig.assistant_ensemble_weight
+  - 5 · Comparar latencia por token y memoria | Latency per token and memory {comparar-latencia-por-token-y-memoria}
+    - TTFT | TTFT
+    - TPOT | TPOT
+    - ITL | ITL
+    - Latencia completa | End-to-end latency
+    - Tiempo hasta el primer token | Time to first token
+    - Tokens por segundo | Tokens per second
+    - Intensidad aritmética de la decodificación | Memory-bound inference
+    - llama.cpp | llama.cpp
+    - GGUF | GGUF

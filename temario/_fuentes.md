@@ -441,3 +441,47 @@
 441. [W3C · WebRTC](https://www.w3.org/TR/webrtc/) — web · Inglés
 442. [D3 · API index](https://d3js.org/api) — web · Inglés
 443. [W3C · Web of Things](https://www.w3.org/TR/wot-thing-description11/) — web · Inglés
+444. [Russell y Norvig · Artificial Intelligence, A Modern Approach](https://aima.cs.berkeley.edu/) — web · Inglés
+445. [scikit-learn · API reference](https://scikit-learn.org/stable/api/index.html) — web · Inglés
+446. [scikit-learn · Metrics](https://scikit-learn.org/stable/api/sklearn.metrics.html) — web · Inglés
+447. [PyTorch · Neural networks](https://docs.pytorch.org/docs/2.16/nn.html) — web · Inglés
+448. [PyTorch · Optimizers and schedules](https://docs.pytorch.org/docs/2.16/optim.html) — web · Inglés
+449. [PyTorch · Distributed communication](https://docs.pytorch.org/docs/2.16/distributed.html) — web · Inglés
+450. [TorchVision · Models and weights](https://docs.pytorch.org/vision/stable/models.html) — web · Inglés
+451. [spaCy · API](https://spacy.io/api) — web · Inglés
+452. [NLTK · API](https://www.nltk.org/api/nltk.html) — web · Inglés
+453. [Transformers · Auto classes](https://huggingface.co/docs/transformers/en/model_doc/auto) — web · Inglés
+454. [Transformers · Llama](https://huggingface.co/docs/transformers/en/model_doc/llama) — web · Inglés
+455. [Transformers · Generation](https://huggingface.co/docs/transformers/en/main_classes/text_generation) — web · Inglés
+456. [Transformers · Generation utilities](https://huggingface.co/docs/transformers/en/internal/generation_utils) — web · Inglés
+457. [Transformers · KV cache strategies](https://huggingface.co/docs/transformers/en/kv_cache) — web · Inglés
+458. [Transformers · Trainer](https://huggingface.co/docs/transformers/en/main_classes/trainer) — web · Inglés
+459. [PEFT · LoRA](https://huggingface.co/docs/peft/en/package_reference/lora) — web · Inglés
+460. [TRL · SFTTrainer](https://huggingface.co/docs/trl/en/sft_trainer) — web · Inglés
+461. [TRL · DPOTrainer](https://huggingface.co/docs/trl/en/dpo_trainer) — web · Inglés
+462. [TRL · Trainer catalog](https://huggingface.co/docs/trl/en/index) — web · Inglés
+463. [TransformerLens · API](https://transformerlensorg.github.io/TransformerLens/) — web · Inglés
+464. [Captum · Attribution methods](https://captum.ai/api/index.html) — web · Inglés
+465. [scikit-image · Feature extraction](https://scikit-image.org/docs/stable/api/skimage.feature.html) — web · Inglés
+466. [scikit-image · Image segmentation](https://scikit-image.org/docs/stable/api/skimage.segmentation.html) — web · Inglés
+467. [Arcade Learning Environment · Environments](https://ale.farama.org/environments/) — web · Inglés
+468. [Gymnasium · Environments](https://gymnasium.farama.org/) — web · Inglés
+469. [Farama · MiniGrid](https://minigrid.farama.org/) — web · Inglés
+470. [Stable-Baselines3 · Reinforcement learning](https://stable-baselines3.readthedocs.io/en/master/) — web · Inglés
+471. [DEAP · Evolutionary tools](https://deap.readthedocs.io/en/master/api/tools.html) — web · Inglés
+472. [pymoo · Multi-objective optimization](https://pymoo.org/) — web · Inglés
+473. [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html) — web · Inglés
+474. [In-context Learning and Induction Heads](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html) — web · Inglés
+475. [Towards Monosemanticity](https://transformer-circuits.pub/2023/monosemantic-features/index.html) — web · Inglés
+476. [Scaling Monosemanticity](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html) — web · Inglés
+477. [Circuit Tracing · Attribution Graphs](https://transformer-circuits.pub/2025/attribution-graphs/methods.html) — web · Inglés
+478. [RoFormer · Rotary Position Embedding](https://arxiv.org/abs/2104.09864) — web · Inglés
+479. [GQA · Training Generalized Multi-Query Transformer Models](https://arxiv.org/abs/2305.13245) — web · Inglés
+480. [Mamba · Selective State Spaces](https://arxiv.org/abs/2312.00752) — web · Inglés
+481. [PagedAttention · Efficient Memory Management for LLM Serving](https://arxiv.org/abs/2309.06180) — web · Inglés
+482. [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) — web · Inglés
+483. [Lost in the Middle](https://arxiv.org/abs/2307.03172) — web · Inglés
+484. [QLoRA · Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — web · Inglés
+485. [Switch Transformers](https://arxiv.org/abs/2101.03961) — web · Inglés
+486. [Machine Learning Systems](https://mlsysbook.ai/) — web · Inglés
+487. [vLLM · Inference and serving](https://docs.vllm.ai/en/latest/) — web · Inglés

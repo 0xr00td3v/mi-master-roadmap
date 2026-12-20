@@ -2,127 +2,299 @@
 area: 33
 base: 07, 12
 prueba: Resuelve un laberinto con búsqueda en anchura, coste uniforme y A*. Justifica la heurística y compara nodos expandidos.
-materiales: 158, 15, 53
+materiales: 158, 15, 53, 444, 469
 ---
 # Inteligencia artificial y razonamiento | Artificial intelligence and reasoning
 
 - Agentes | Intelligent agents
-  - 1 · Estado y acción | State and action
-  - 2 · Entorno y recompensa | Environment and reward
-  - 3 · Observabilidad parcial | Partial observability
-  - 4 · Decisiones bajo incertidumbre | Decisions under uncertainty
-  - 5 · Evaluar robustez a cambios del entorno | Robustness to environment changes
-  - Agente inteligente | Intelligent agent
-    - Agente reactivo | Reactive agent
-    - Agente basado en modelos | Model-based agent
-    - Agente basado en objetivos | Goal-based agent
-    - Agente basado en utilidad | Utility-based agent
-  - Entorno de tareas | Task environment
-  - Arquitectura BDI | Belief–desire–intention software model
-  - Arquitectura de subsunción | Subsumption architecture
-  - Arquitecturas cognitivas | Cognitive architecture
-    - SOAR | Soar (cognitive architecture)
-    - ACT-R
+  - 1 · Estado y acción | State and action {estado-y-accion}
+    - Percepción | Percept {percepcion-a33}
+    - Actuador | Actuator
+    - Función de agente | Agent function
+    - PEAS | PEAS
+    - Agente inteligente | Intelligent agent
+      - Agente reactivo | Reactive agent
+      - Agente basado en modelos | Model-based agent
+      - Agente basado en objetivos | Goal-based agent
+      - Agente basado en utilidad | Utility-based agent
+  - 2 · Entorno y recompensa | Environment and reward {entorno-y-recompensa}
+    - Agente reflejo | Simple reflex agent
+    - Agente basado en modelo | Model-based agent
+    - Agente de utilidad | Utility-based agent
+    - Entorno episódico | Episodic environment
+    - Entorno de tareas | Task environment
+  - 3 · Observabilidad parcial | Partial observability {observabilidad-parcial}
+    - Estado de creencia | Belief state {estado-de-creencia-a33}
+    - Modelo de observación | Observation model
+    - Historial perceptivo | Percept sequence
+    - MiniGrid | MiniGrid
+      - MiniGrid · Blocked Unlock Pickup … MiniGrid · Key Corridor | MiniGrid · Blocked Unlock Pickup … MiniGrid · Key Corridor
+        - MiniGrid · Blocked Unlock Pickup | MiniGrid · Blocked Unlock Pickup
+        - MiniGrid · Crossing | MiniGrid · Crossing
+        - MiniGrid · Dist Shift | MiniGrid · Dist Shift
+        - MiniGrid · Door Key | MiniGrid · Door Key
+        - MiniGrid · Dynamic Obstacles | MiniGrid · Dynamic Obstacles
+        - MiniGrid · Empty | MiniGrid · Empty
+        - MiniGrid · Fetch | MiniGrid · Fetch
+        - MiniGrid · Four Rooms | MiniGrid · Four Rooms
+        - MiniGrid · Go To Door | MiniGrid · Go To Door
+        - MiniGrid · Go To Object | MiniGrid · Go To Object
+        - MiniGrid · Key Corridor | MiniGrid · Key Corridor
+      - MiniGrid · Lava Gap … MiniGrid · Unlock Pickup | MiniGrid · Lava Gap … MiniGrid · Unlock Pickup
+        - MiniGrid · Lava Gap | MiniGrid · Lava Gap
+        - MiniGrid · Locked Room | MiniGrid · Locked Room
+        - MiniGrid · Memory | MiniGrid · Memory
+        - MiniGrid · Multi Room | MiniGrid · Multi Room
+        - MiniGrid · Obstructed Maze Dlhb | MiniGrid · Obstructed Maze Dlhb
+        - MiniGrid · Obstructed Maze Full | MiniGrid · Obstructed Maze Full
+        - MiniGrid · Playground | MiniGrid · Playground
+        - MiniGrid · Put Near | MiniGrid · Put Near
+        - MiniGrid · Red Blue Door | MiniGrid · Red Blue Door
+        - MiniGrid · Unlock | MiniGrid · Unlock
+        - MiniGrid · Unlock Pickup | MiniGrid · Unlock Pickup
+    - Arquitectura BDI | Belief–desire–intention software model
+    - Arquitectura de subsunción | Subsumption architecture
+    - Arquitecturas cognitivas | Cognitive architecture
+      - SOAR | Soar (cognitive architecture)
+      - ACT-R | ACT-R
+  - 4 · Decisiones bajo incertidumbre | Decisions under uncertainty {decisiones-bajo-incertidumbre}
+    - Utilidad esperada máxima | Maximum expected utility
+    - Diagrama de influencia | Influence diagram
+    - Valor de observación | Value of observation
+  - 5 · Evaluar robustez a cambios del entorno | Robustness to environment changes {evaluar-robustez-a-cambios-del-entorno}
+    - Cambio de dinámica | Dynamics shift
+    - Ruido sensorial | Sensor noise
+    - Variación de metas | Goal variation
+    - Evaluación fuera de distribución | Out-of-distribution evaluation
 - Búsqueda | State-space search
-  - 1 · Espacio de estados | State space
-  - 2 · Coste uniforme | Uniform-cost search
-  - 3 · Heurísticas y A* | Heuristics and A* search
-  - 4 · Búsqueda bidireccional | Bidirectional search
-  - 5 · Comparar admisibilidad y eficiencia | Admissibility versus efficiency
-  - Búsqueda heurística | Heuristic (computer science)
-  - Búsqueda adversaria | Minimax
-  - Satisfacción de restricciones | Constraint satisfaction problem
-  - Búsqueda no informada | Uninformed search
-    - Búsqueda en profundidad iterativa | Iterative deepening depth-first search
-    - Búsqueda de coste uniforme | Uniform-cost search
-  - Búsqueda informada | Informed search
-    - Búsqueda voraz primero el mejor | Best-first search
-    - Heurística admisible | Admissible heuristic
-    - Heurística consistente | Consistent heuristic
-    - IDA* | Iterative deepening A*
-  - Búsqueda local | Local search (optimization)
-    - Ascenso de colinas | Hill climbing
-    - Recocido simulado | Simulated annealing
-    - Búsqueda tabú | Tabu search
-    - Algoritmo genético | Genetic algorithm
-  - Búsqueda en haz local | Beam search
+  - 1 · Espacio de estados | State space {espacio-de-estados}
+    - Frontera de búsqueda | Search frontier
+    - Conjunto explorado | Explored set
+    - Estado sucesor | Successor state
+    - Prueba de meta | Goal test
+  - 2 · Coste uniforme | Uniform-cost search {coste-uniforme}
+    - Coste acumulado | Path cost
+    - Profundización iterativa | Iterative deepening
+    - Desempate de frontera | Frontier tie-breaking
+    - Búsqueda adversaria | Minimax
+  - 3 · Heurísticas y A* | Heuristics and A* search {heuristicas-y-a}
+    - Heurística admisible | Admissible heuristic {heuristica-admisible-a33}
+    - Heurística consistente | Consistent heuristic {heuristica-consistente-a33}
+    - Variantes A* | A-star variants
+      - IDA* | IDA* {ida-a33}
+      - SMA* | SMA*
+      - RBFS | RBFS
+      - ARA* | ARA*
+    - Búsqueda heurística | Heuristic (computer science)
+  - 4 · Búsqueda bidireccional | Bidirectional search {busqueda-bidireccional}
+    - Búsqueda inversa | Backward search
+    - Encuentro de fronteras | Frontier meeting
+    - Condición de parada | Stopping criterion
+    - Búsqueda no informada | Uninformed search
+      - Búsqueda en profundidad iterativa | Iterative deepening depth-first search
+      - Búsqueda de coste uniforme | Uniform-cost search
+    - Búsqueda informada | Informed search
+      - Búsqueda voraz primero el mejor | Best-first search
+      - Heurística admisible | Admissible heuristic
+      - Heurística consistente | Consistent heuristic
+      - IDA* | Iterative deepening A*
+    - Búsqueda local | Local search (optimization)
+      - Ascenso de colinas | Hill climbing
+      - Recocido simulado | Simulated annealing
+      - Búsqueda tabú | Tabu search
+      - Algoritmo genético | Genetic algorithm
+    - Búsqueda en haz local | Beam search
+  - 5 · Comparar admisibilidad y eficiencia | Admissibility versus efficiency {comparar-admisibilidad-y-eficiencia}
+    - Nodos expandidos | Expanded nodes
+    - Factor de ramificación efectivo | Effective branching factor
+    - Base de patrones | Pattern database
+    - Satisfacción de restricciones | Constraint satisfaction problem
 - Juegos | Game playing
-  - 1 · Árbol de juego | Game tree
-  - 2 · Minimax
-  - 3 · Poda alfa-beta | Alpha-beta pruning
-  - 4 · Monte Carlo en árboles | Monte Carlo tree search
-  - 5 · Medir fuerza con presupuesto fijo | Playing strength under fixed budget
-  - Teoría de juegos combinatorios | Combinatorial game theory
-  - Función de evaluación | Evaluation function
-  - Profundización iterativa en juegos | Iterative deepening in game search
-  - Tablas de transposición | Transposition table
-  - Expectiminimax
-  - AlphaGo
-  - AlphaZero
-  - Stockfish | Stockfish (chess)
+  - 1 · Árbol de juego | Game tree {arbol-de-juego}
+    - Nodo MAX | Max node
+    - Nodo MIN | Min node
+    - Estado final de juego | Terminal game state
+    - Teoría de juegos combinatorios | Combinatorial game theory
+    - Profundización iterativa en juegos | Iterative deepening in game search
+    - Stockfish | Stockfish (chess)
+  - 2 · Minimax | Minimax {minimax}
+    - Negamax | Negamax
+    - Función de evaluación | Evaluation function
+    - Profundidad de corte | Cutoff depth
+    - Expectiminimax | Expectiminimax
+  - 3 · Poda alfa-beta | Alpha-beta pruning {poda-alfa-beta}
+    - Ventana de aspiración | Aspiration window
+    - Orden de movimientos | Move ordering
+    - Tabla de transposición | Transposition table
+    - AlphaGo | AlphaGo
+    - AlphaZero | AlphaZero
+  - 4 · Monte Carlo en árboles | Monte Carlo tree search {monte-carlo-en-arboles}
+    - Fases MCTS | MCTS stages
+      - Selección de nodo | Node selection
+      - Expansión de hoja | Leaf expansion
+      - Simulación de partida | Rollout
+      - Retropropagación de valor | Value backup
+    - UCT | UCT
+    - PUCT | PUCT
+    - RAVE | RAVE
+    - Tablas de transposición | Transposition table
+  - 5 · Medir fuerza con presupuesto fijo | Playing strength under fixed budget {medir-fuerza-con-presupuesto-fijo}
+    - Elo | Elo
+    - Glicko | Glicko
+    - TrueSkill | TrueSkill
+    - Tasa de victorias | Win rate
 - Restricciones | Constraint satisfaction
-  - 1 · Variables y dominios | Variables and domains
-  - 2 · Vuelta atrás | Backtracking
-  - 3 · Consistencia de arcos | Arc consistency
-  - 4 · Propagación y optimización | Constraint propagation and optimization
-  - 5 · Comparar órdenes de variables | Variable ordering heuristics
-  - Problema de satisfacción de restricciones | Constraint satisfaction problem
-  - AC-3 | AC-3 algorithm
-  - Comprobación hacia delante | Forward checking
-  - Heurística de valores mínimos restantes | Minimum remaining values heuristic
-  - Satisfacibilidad booleana | Boolean satisfiability problem
-    - DPLL | DPLL algorithm
-    - CDCL | Conflict-driven clause learning
-  - Satisfacibilidad módulo teorías | Satisfiability modulo theories
-  - Programación con restricciones | Constraint programming
-- Conocimiento | Knowledge representation
-  - 1 · Hechos y reglas | Facts and rules
-  - 2 · Inferencia simbólica | Symbolic inference
-  - 3 · Ontologías y grafos | Ontologies and knowledge graphs
-  - 4 · Razonamiento no monótono | Non-monotonic reasoning
-  - 5 · Comprobar consistencia de una base | Knowledge base consistency
-  - Ontología | Ontology (information science)
-  - Redes bayesianas | Bayesian network
-  - Lógica de descripción | Description logic
-  - OWL | Web Ontology Language
-  - Encadenamiento hacia delante | Forward chaining
-  - Encadenamiento hacia atrás | Backward chaining
-  - Prolog
-  - Datalog
-  - Sistema experto | Expert system
-  - Marcos y redes semánticas | Frame (artificial intelligence)
-  - Razonamiento de sentido común | Commonsense reasoning
-  - Lógica difusa | Fuzzy logic
-  - IA neurosimbólica | Neuro-symbolic AI
-- Planificación | Automated planning
-  - 1 · Metas y operadores | Goals and operators
-  - 2 · Planificación clásica | Classical planning
-  - 3 · Planes jerárquicos | Hierarchical task network
-  - 4 · Planificación temporal | Temporal planning
-  - 5 · Replanificar ante un cambio | Replanning
-  - STRIPS | Stanford Research Institute Problem Solver
-  - PDDL | Planning Domain Definition Language
-  - Planificación de orden parcial | Partial-order planning
-  - Graphplan
-  - Planificación como satisfacibilidad | Satplan
-  - Red jerárquica de tareas | Hierarchical task network
-  - Planificación de movimiento | Motion planning
+  - 1 · Variables y dominios | Variables and domains {variables-y-dominios}
+    - Dominio de variable | Variable domain
+    - Restricción de tabla | Table constraint
+    - Grafo de restricciones | Constraint graph
+  - 2 · Vuelta atrás | Backtracking {vuelta-atras-restricciones}
+    - Asignación parcial | Partial assignment
+    - Comprobación anticipada | Forward checking
+    - Backjumping | Backjumping
+    - Comprobación hacia delante | Forward checking
+  - 3 · Consistencia de arcos | Arc consistency {consistencia-de-arcos}
+    - Consistencia generalizada | Generalized arc consistency
+    - Soporte de valor | Value support
+    - AC-2001 | AC-2001
+    - AC-3 | AC-3 algorithm
+    - Heurística de valores mínimos restantes | Minimum remaining values heuristic
+  - 4 · Propagación y optimización | Constraint propagation and optimization {propagacion-y-optimizacion}
+    - Propagador global | Global propagator
+    - Consistencia mantenida | Maintaining arc consistency
+    - Min-conflicts | Min-conflicts
+    - Problema de satisfacción de restricciones | Constraint satisfaction problem
+    - Satisfacibilidad booleana | Boolean satisfiability problem
+      - DPLL | DPLL algorithm
+      - CDCL | Conflict-driven clause learning
+    - Satisfacibilidad módulo teorías | Satisfiability modulo theories
+    - Programación con restricciones | Constraint programming
+  - 5 · Comparar órdenes de variables | Variable ordering heuristics {comparar-ordenes-de-variables}
+    - MRV | MRV
+    - Heurística de grado | Degree heuristic
+    - Valor menos restrictivo | Least constraining value
+    - dom/wdeg | dom/wdeg
+- Conocimiento | Knowledge representation {conocimiento-inteligencia-artificial-y-razonamiento}
+  - 1 · Hechos y reglas | Facts and rules {hechos-y-reglas}
+    - Base de hechos | Fact base
+    - Regla de producción | Production rule
+    - Encadenamiento hacia adelante | Forward chaining
+    - Ontología | Ontology (information science)
+    - Redes bayesianas | Bayesian network
+    - Encadenamiento hacia delante | Forward chaining
+  - 2 · Inferencia simbólica | Symbolic inference {inferencia-simbolica}
+    - Encadenamiento hacia atrás | Backward chaining
+    - Motor Rete | Rete algorithm
+    - NLTK · inference | NLTK · inference
+      - nltk.inference.api … nltk.sem.drt | nltk.inference.api … nltk.sem.drt
+        - nltk.inference.api | nltk.inference.api
+        - nltk.inference.discourse | nltk.inference.discourse
+        - nltk.inference.mace | nltk.inference.mace
+        - nltk.inference.nonmonotonic | nltk.inference.nonmonotonic
+        - nltk.inference.prover9 | nltk.inference.prover9
+        - nltk.inference.resolution | nltk.inference.resolution
+        - nltk.inference.tableau | nltk.inference.tableau
+        - nltk.sem.boxer | nltk.sem.boxer
+        - nltk.sem.chat80 | nltk.sem.chat80
+        - nltk.sem.cooper_storage | nltk.sem.cooper_storage
+        - nltk.sem.drt | nltk.sem.drt
+      - nltk.sem.drt_glue_demo … nltk.sem.util | nltk.sem.drt_glue_demo … nltk.sem.util
+        - nltk.sem.drt_glue_demo | nltk.sem.drt_glue_demo
+        - nltk.sem.evaluate | nltk.sem.evaluate
+        - nltk.sem.glue | nltk.sem.glue
+        - nltk.sem.hole | nltk.sem.hole
+        - nltk.sem.lfg | nltk.sem.lfg
+        - nltk.sem.linearlogic | nltk.sem.linearlogic
+        - nltk.sem.logic | nltk.sem.logic
+        - nltk.sem.relextract | nltk.sem.relextract
+        - nltk.sem.skolemize | nltk.sem.skolemize
+        - nltk.sem.util | nltk.sem.util
+    - Lógica de descripción | Description logic
+    - Prolog | Prolog
+    - IA neurosimbólica | Neuro-symbolic AI
+  - 3 · Ontologías y grafos | Ontologies and knowledge graphs {ontologias-y-grafos}
+    - Lógica descriptiva | Description logic
+    - TBox | TBox
+    - ABox | ABox
+    - RBox | RBox
+    - Ontologías OWL | OWL profiles
+      - OWL-EL | OWL-EL
+      - OWL-QL | OWL-QL
+      - OWL-RL | OWL-RL
+    - OWL | Web Ontology Language
+    - Datalog | Datalog
+    - Marcos y redes semánticas | Frame (artificial intelligence)
+  - 4 · Razonamiento no monótono | Non-monotonic reasoning {razonamiento-no-monotono}
+    - Lógica por defecto | Default logic
+    - Circunscripción | Circumscription
+    - Negación como fallo | Negation as failure
+    - Answer set programming | Answer set programming
+    - Razonamiento de sentido común | Commonsense reasoning
+    - Lógica difusa | Fuzzy logic
+  - 5 · Comprobar consistencia de una base | Knowledge base consistency {comprobar-consistencia-de-una-base}
+    - HermiT | HermiT
+    - Pellet | Pellet
+    - FaCT++ | FaCT++
+    - clingo | clingo
+    - Sistema experto | Expert system
+- Planificación | Automated planning {planificacion-inteligencia-artificial-y-razonamiento}
+  - 1 · Metas y operadores | Goals and operators {metas-y-operadores}
+    - Fluente | Fluent
+    - Literal de meta | Goal literal
+    - Efecto de acción | Action effect
+  - 2 · Planificación clásica | Classical planning {planificacion-clasica}
+    - STRIPS | Stanford Research Institute Problem Solver
+    - PDDL | Planning Domain Definition Language
+    - Graphplan | Graphplan
+    - SATPlan | SATPlan
+    - Fast Downward | Fast Downward
+    - Planificación de orden parcial | Partial-order planning
+    - Planificación como satisfacibilidad | Satplan
+  - 3 · Planes jerárquicos | Hierarchical task network {planes-jerarquicos}
+    - HTN | HTN
+    - Método de descomposición | Decomposition method
+    - Tarea compuesta | Compound task
+    - Red jerárquica de tareas | Hierarchical task network
+  - 4 · Planificación temporal | Temporal planning {planificacion-temporal}
+    - Acción durativa | Durative action
+    - Red temporal simple | Simple temporal network
+    - Plan parcialmente ordenado | Partial-order plan
+    - Planificación de movimiento | Motion planning
+  - 5 · Replanificar ante un cambio | Replanning {replanificar-ante-un-cambio}
+    - Reparación de planes | Plan repair
+    - Planificación contingente | Contingent planning
+    - Monitor de ejecución | Execution monitor
+    - D* Lite | D* Lite
 - IA probabilística | Probabilistic AI
-  - 1 · Incertidumbre | Uncertainty
-  - 2 · Redes bayesianas | Bayesian networks
-  - 3 · Eliminación de variables | Variable elimination
-  - 4 · Inferencia aproximada | Approximate inference
-  - 5 · Comparar error y tiempo de inferencia | Inference error versus time
-  - Razonamiento probabilístico | Probabilistic reasoning
-  - Red bayesiana | Bayesian network
-    - d-separación | D-separation
-    - Manto de Markov | Markov blanket
-  - Campo aleatorio de Markov | Markov random field
-  - Modelo oculto de Markov | Hidden Markov model
-    - Algoritmo de Viterbi | Viterbi algorithm
-    - Algoritmo hacia delante y atrás | Forward–backward algorithm
-  - Propagación de creencias | Belief propagation
-  - Muestreo de Gibbs | Gibbs sampling
-  - Inferencia variacional | Variational Bayesian methods
-  - Programación probabilística | Probabilistic programming
-  - Filtro de partículas | Particle filter
+  - 1 · Incertidumbre | Uncertainty {incertidumbre}
+    - Variable oculta | Latent variable
+    - Evidencia observada | Observed evidence
+    - Factor probabilístico | Probability factor
+  - 2 · Redes bayesianas | Bayesian networks {redes-bayesianas-ia-probabilistica}
+    - Tabla de probabilidad condicional | Conditional probability table
+    - Manta de Markov | Markov blanket
+    - V-estructura | V-structure
+    - Red bayesiana | Bayesian network
+      - d-separación | D-separation
+      - Manto de Markov | Markov blanket
+    - Campo aleatorio de Markov | Markov random field
+    - Modelo oculto de Markov | Hidden Markov model
+      - Algoritmo de Viterbi | Viterbi algorithm
+      - Algoritmo hacia delante y atrás | Forward–backward algorithm
+  - 3 · Eliminación de variables | Variable elimination {eliminacion-de-variables}
+    - Orden de eliminación | Elimination ordering
+    - Ancho inducido | Induced width
+    - Árbol de unión | Junction tree
+    - Filtro de partículas | Particle filter
+  - 4 · Inferencia aproximada | Approximate inference {inferencia-aproximada}
+    - Propagación de creencias | Belief propagation
+    - Ponderación por verosimilitud | Likelihood weighting
+    - Inferencia variacional | Variational Bayesian methods
+    - Razonamiento probabilístico | Probabilistic reasoning
+    - Muestreo de Gibbs | Gibbs sampling
+    - Programación probabilística | Probabilistic programming
+  - 5 · Comparar error y tiempo de inferencia | Inference error versus time {comparar-error-y-tiempo-de-inferencia}
+    - Error de marginal | Marginal error
+    - Cota de evidencia | Evidence lower bound
+    - Tiempo por consulta | Time per query
+    - pgmpy | pgmpy
