@@ -3,43 +3,599 @@ area: 75
 base: 01, 48
 nota: Empieza por Filosofía e historia de la computación, Investigación y comunicación científica.
 prueba: Documenta la genealogía de una tecnología y verifica personas, instituciones, fechas y atribuciones con fuentes primarias.
-materiales: 61, 223, 258, 274
+materiales: 61, 223, 258, 274, 538, 539, 540, 541, 542, 543, 544, 545, 546
 ---
 # Personas, organizaciones y tecnologías | People, organizations and technologies
 
 - Pioneros de la computación | Computing pioneers
-  - 1 · Cálculo mecánico | Mechanical computation
-  - 2 · Computación humana | Human computer
-  - 3 · Fundadores de la computabilidad | Computability pioneers
-  - 4 · Escuelas de programación | Programming schools
-  - 5 · Verificar atribuciones históricas | Historical attribution
+  - 1 · Cálculo mecánico | Mechanical computation {calculo-mecanico}
+    - Instrumentos logarítmicos | Logarithmic instruments
+      - John Napier | John Napier
+      - Edmund Gunter | Edmund Gunter
+      - William Oughtred | William Oughtred
+    - Calculadoras de engranajes | Gear-driven calculators
+      - Wilhelm Schickard | Wilhelm Schickard
+      - Blaise Pascal | Blaise Pascal
+      - Gottfried Wilhelm Leibniz | Gottfried Wilhelm Leibniz
+      - Thomas de Colmar | Thomas de Colmar
+      - Willgodt Theophil Odhner | Willgodt Theophil Odhner
+    - Tabulación mecánica | Mechanical tabulation
+      - Charles Babbage | Charles Babbage {charles-babbage-a75}
+      - Georg Scheutz | Georg Scheutz
+      - Edvard Scheutz | Edvard Scheutz
+      - Herman Hollerith | Herman Hollerith
+    - Control por tarjetas perforadas | Punched card control
+      - Basile Bouchon | Basile Bouchon
+      - Jacques de Vaucanson | Jacques de Vaucanson
+      - Joseph Marie Jacquard | Joseph Marie Jacquard
+  - 2 · Computación humana | Human computer {computacion-humana}
+    - Tablas matemáticas | Mathematical tables
+      - Gaspard de Prony | Gaspard de Prony
+      - Mary Edwards | Mary Edwards
+      - Gertrude Blanch | Gertrude Blanch
+    - Computadoras de Harvard | Harvard Computers
+      - Williamina Fleming | Williamina Fleming
+      - Annie Jump Cannon | Annie Jump Cannon
+      - Henrietta Swan Leavitt | Henrietta Swan Leavitt
+      - Antonia Maury | Antonia Maury
+    - West Area Computers | West Area Computers
+      - Dorothy Vaughan | Dorothy Vaughan
+      - Katherine Johnson | Katherine Johnson
+      - Mary Jackson | Mary Jackson
+    - Programadoras de ENIAC | ENIAC programmers
+      - Jean Bartik | Jean Bartik
+      - Betty Holberton | Betty Holberton
+      - Kathleen Antonelli | Kathleen Antonelli
+      - Marlyn Meltzer | Marlyn Meltzer
+      - Frances Spence | Frances Spence
+      - Ruth Teitelbaum | Ruth Teitelbaum
+  - 3 · Fundadores de la computabilidad | Computability pioneers {fundadores-de-la-computabilidad}
+    - Fundamentos de la lógica | Foundations of logic
+      - George Boole | George Boole
+      - Gottlob Frege | Gottlob Frege
+      - Giuseppe Peano | Giuseppe Peano
+      - David Hilbert | David Hilbert
+    - Funciones recursivas | Recursive function theory {funciones-recursivas-a75}
+      - Kurt Gödel | Kurt Gödel
+      - Stephen Cole Kleene | Stephen Cole Kleene
+      - Rózsa Péter | Rózsa Péter
+      - Jacques Herbrand | Jacques Herbrand
+    - Modelos de cómputo | Models of computation
+      - Alan Turing | Alan Turing {alan-turing-a75}
+      - Alonzo Church | Alonzo Church
+      - Emil Post | Emil Post
+      - Moses Schönfinkel | Moses Schönfinkel
+    - Autómatas y circuitos | Automata and circuits
+      - Claude Shannon | Claude Shannon {claude-shannon-a75}
+      - John von Neumann | John von Neumann
+      - Warren McCulloch | Warren McCulloch
+      - Walter Pitts | Walter Pitts
+  - 4 · Escuelas de programación | Programming schools {escuelas-de-programacion}
+    - Primeros programas | Early computer programs
+      - Ada Lovelace | Ada Lovelace {ada-lovelace-a75}
+      - Konrad Zuse | Konrad Zuse
+      - Kathleen Booth | Kathleen Booth
+      - David Wheeler | David Wheeler
+    - Compilación inicial | Early compilers
+      - Grace Hopper | Grace Hopper {grace-hopper-a75}
+      - Alick Glennie | Alick Glennie
+      - Corrado Böhm | Corrado Böhm
+    - Programación de sistemas | Systems programming pioneers
+      - Margaret Hamilton | Margaret Hamilton
+      - Mary Allen Wilkes | Mary Allen Wilkes
+      - Jean E. Sammet | Jean E. Sammet
+    - Lenguajes y enseñanza | Programming language education
+      - John G. Kemeny | John G. Kemeny
+      - Thomas E. Kurtz | Thomas E. Kurtz
+      - Seymour Papert | Seymour Papert
+      - Cynthia Solomon | Cynthia Solomon
+  - 5 · Verificar atribuciones históricas | Historical attribution {verificar-atribuciones-historicas}
+    - Historiografía de la informática | Historiography of computing
+    - Historia oral | Oral history
+    - Correspondencia científica | Scientific correspondence
+    - Cuadernos de laboratorio históricos | Historical laboratory notebooks
+    - Patentes históricas | Historical patents
+    - Archivos de software | Software archives
+    - Ediciones anotadas | Annotated editions
 - Premio Turing por décadas | Turing Award by decade
-  - 1 · Premios de 1966 a 1969 | Turing Awards of the 1960s
-  - 2 · Décadas de 1970 y 1980 | 1970s and 1980s laureates
-  - 3 · Décadas de 1990 y 2000 | 1990s and 2000s laureates
-  - 4 · Décadas de 2010 y 2020 | 2010s and 2020s laureates
-  - 5 · Comparar campos premiados | Research area distribution
+  - 1 · Premios de 1966 a 1969 | Turing Awards of the 1960s {premios-de-1966-a-1969}
+    - 1966 · Alan Perlis | 1966 · Alan Perlis
+    - 1967 · Maurice Wilkes | 1967 · Maurice Wilkes
+    - 1968 · Richard Hamming | 1968 · Richard Hamming
+    - 1969 · Marvin Minsky | 1969 · Marvin Minsky
+  - 2 · Décadas de 1970 y 1980 | 1970s and 1980s laureates {decadas-de-1970-y-1980}
+    - Premio Turing · 1970–1974 | Turing Award · 1970–1974
+      - 1970 · James H. Wilkinson | 1970 · James H. Wilkinson
+      - 1971 · John McCarthy | 1971 · John McCarthy
+      - 1972 · Edsger W. Dijkstra | 1972 · Edsger W. Dijkstra
+      - 1973 · Charles Bachman | 1973 · Charles Bachman
+      - 1974 · Donald Knuth | 1974 · Donald Knuth
+    - Premio Turing · 1975–1979 | Turing Award · 1975–1979
+      - 1975 · Allen Newell | 1975 · Allen Newell
+      - 1975 · Herbert A. Simon | 1975 · Herbert A. Simon
+      - 1976 · Michael O. Rabin | 1976 · Michael O. Rabin
+      - 1976 · Dana Scott | 1976 · Dana Scott
+      - 1977 · John Backus | 1977 · John Backus
+      - 1978 · Robert W. Floyd | 1978 · Robert W. Floyd
+      - 1979 · Kenneth E. Iverson | 1979 · Kenneth E. Iverson
+    - Premio Turing · 1980–1984 | Turing Award · 1980–1984
+      - 1980 · Tony Hoare | 1980 · Tony Hoare
+      - 1981 · Edgar F. Codd | 1981 · Edgar F. Codd
+      - 1982 · Stephen Cook | 1982 · Stephen Cook
+      - 1983 · Dennis Ritchie | 1983 · Dennis Ritchie
+      - 1983 · Ken Thompson | 1983 · Ken Thompson
+      - 1984 · Niklaus Wirth | 1984 · Niklaus Wirth
+    - Premio Turing · 1985–1989 | Turing Award · 1985–1989
+      - 1985 · Richard M. Karp | 1985 · Richard M. Karp
+      - 1986 · John Hopcroft | 1986 · John Hopcroft
+      - 1986 · Robert Tarjan | 1986 · Robert Tarjan
+      - 1987 · John Cocke | 1987 · John Cocke
+      - 1988 · Ivan Sutherland | 1988 · Ivan Sutherland
+      - 1989 · William Kahan | 1989 · William Kahan
+  - 3 · Décadas de 1990 y 2000 | 1990s and 2000s laureates {decadas-de-1990-y-2000}
+    - Premio Turing · 1990–1994 | Turing Award · 1990–1994
+      - 1990 · Fernando J. Corbató | 1990 · Fernando J. Corbató
+      - 1991 · Robin Milner | 1991 · Robin Milner
+      - 1992 · Butler Lampson | 1992 · Butler Lampson
+      - 1993 · Juris Hartmanis | 1993 · Juris Hartmanis
+      - 1993 · Richard E. Stearns | 1993 · Richard E. Stearns
+      - 1994 · Edward Feigenbaum | 1994 · Edward Feigenbaum
+      - 1994 · Raj Reddy | 1994 · Raj Reddy
+    - Premio Turing · 1995–1999 | Turing Award · 1995–1999
+      - 1995 · Manuel Blum | 1995 · Manuel Blum
+      - 1996 · Amir Pnueli | 1996 · Amir Pnueli
+      - 1997 · Douglas Engelbart | 1997 · Douglas Engelbart
+      - 1998 · Jim Gray | 1998 · Jim Gray
+      - 1999 · Fred Brooks | 1999 · Fred Brooks
+    - Premio Turing · 2000–2004 | Turing Award · 2000–2004
+      - 2000 · Andrew Yao | 2000 · Andrew Yao
+      - 2001 · Ole-Johan Dahl | 2001 · Ole-Johan Dahl
+      - 2001 · Kristen Nygaard | 2001 · Kristen Nygaard
+      - 2002 · Leonard Adleman | 2002 · Leonard Adleman
+      - 2002 · Ron Rivest | 2002 · Ron Rivest
+      - 2002 · Adi Shamir | 2002 · Adi Shamir
+      - 2003 · Alan Kay | 2003 · Alan Kay
+      - 2004 · Vint Cerf | 2004 · Vint Cerf
+      - 2004 · Robert Kahn | 2004 · Robert Kahn
+    - Premio Turing · 2005–2009 | Turing Award · 2005–2009
+      - 2005 · Peter Naur | 2005 · Peter Naur
+      - 2006 · Frances Allen | 2006 · Frances Allen
+      - 2007 · Edmund M. Clarke | 2007 · Edmund M. Clarke
+      - 2007 · E. Allen Emerson | 2007 · E. Allen Emerson
+      - 2007 · Joseph Sifakis | 2007 · Joseph Sifakis
+      - 2008 · Barbara Liskov | 2008 · Barbara Liskov
+      - 2009 · Charles P. Thacker | 2009 · Charles P. Thacker
+  - 4 · Décadas de 2010 y 2020 | 2010s and 2020s laureates {decadas-de-2010-y-2020}
+    - Premio Turing · 2010–2014 | Turing Award · 2010–2014
+      - 2010 · Leslie Valiant | 2010 · Leslie Valiant
+      - 2011 · Judea Pearl | 2011 · Judea Pearl
+      - 2012 · Shafi Goldwasser | 2012 · Shafi Goldwasser
+      - 2012 · Silvio Micali | 2012 · Silvio Micali
+      - 2013 · Leslie Lamport | 2013 · Leslie Lamport
+      - 2014 · Michael Stonebraker | 2014 · Michael Stonebraker
+    - Premio Turing · 2015–2019 | Turing Award · 2015–2019
+      - 2015 · Whitfield Diffie | 2015 · Whitfield Diffie
+      - 2015 · Martin Hellman | 2015 · Martin Hellman
+      - 2016 · Tim Berners-Lee | 2016 · Tim Berners-Lee
+      - 2017 · John L. Hennessy | 2017 · John L. Hennessy
+      - 2017 · David Patterson | 2017 · David Patterson
+      - 2018 · Yoshua Bengio | 2018 · Yoshua Bengio
+      - 2018 · Geoffrey Hinton | 2018 · Geoffrey Hinton
+      - 2018 · Yann LeCun | 2018 · Yann LeCun
+      - 2019 · Edwin Catmull | 2019 · Edwin Catmull
+      - 2019 · Pat Hanrahan | 2019 · Pat Hanrahan
+    - Premio Turing · 2020–2024 | Turing Award · 2020–2024
+      - 2020 · Alfred Aho | 2020 · Alfred Aho
+      - 2020 · Jeffrey Ullman | 2020 · Jeffrey Ullman
+      - 2021 · Jack Dongarra | 2021 · Jack Dongarra
+      - 2022 · Robert Metcalfe | 2022 · Robert Metcalfe
+      - 2023 · Avi Wigderson | 2023 · Avi Wigderson
+      - 2024 · Andrew Barto | 2024 · Andrew Barto
+      - 2024 · Richard S. Sutton | 2024 · Richard S. Sutton
+    - Premio Turing · 2025–2025 | Turing Award · 2025–2025
+      - 2025 · Charles H. Bennett | 2025 · Charles H. Bennett
+      - 2025 · Gilles Brassard | 2025 · Gilles Brassard
+  - 5 · Comparar campos premiados | Research area distribution {comparar-campos-premiados}
+    - Premios compartidos | Joint awards
+    - Discursos de aceptación | Turing Award lectures
+    - Red de colaboraciones científicas | Scientific collaboration network
+    - Análisis de trayectorias académicas | Academic career analysis
+    - Demora del reconocimiento científico | Recognition lag
 - Laboratorios de investigación | Research laboratories
-  - 1 · Laboratorios universitarios | University laboratories
-  - 2 · Bell Labs | Bell Labs
-  - 3 · Xerox PARC | Xerox PARC
-  - 4 · Redes de laboratorios públicos | Public research laboratories
-  - 5 · Rastrear transferencia tecnológica | Technology transfer
+  - 1 · Laboratorios universitarios | University laboratories {laboratorios-universitarios}
+    - Laboratorios del MIT | MIT laboratories
+      - MIT Lincoln Laboratory | MIT Lincoln Laboratory
+      - Project MAC | Project MAC
+      - MIT Artificial Intelligence Laboratory | MIT Artificial Intelligence Laboratory
+      - MIT Laboratory for Computer Science | MIT Laboratory for Computer Science
+      - MIT CSAIL | MIT CSAIL
+      - MIT Media Lab | MIT Media Lab
+    - Investigación en Stanford | Stanford research
+      - Stanford Artificial Intelligence Laboratory | Stanford Artificial Intelligence Laboratory
+      - Stanford Research Institute | Stanford Research Institute
+      - Augmentation Research Center | Augmentation Research Center
+      - Stanford Graphics Laboratory | Stanford Graphics Laboratory
+    - Grupos de Berkeley | Berkeley research groups
+      - Computer Systems Research Group | Computer Systems Research Group
+      - Berkeley RISC | Berkeley RISC
+      - Berkeley AMPLab | Berkeley AMPLab
+      - Berkeley RISELab | Berkeley RISELab
+    - Laboratorios europeos | European laboratories
+      - Cambridge Computer Laboratory | Cambridge Computer Laboratory
+      - University of Manchester Department of Computer Science | University of Manchester Department of Computer Science
+      - ETH Zurich Department of Computer Science | ETH Zurich Department of Computer Science
+      - Oxford University Computing Laboratory | Oxford University Computing Laboratory
+    - Laboratorios latinoamericanos | Latin American laboratories
+      - Instituto de Cálculo de la UBA | Instituto de Cálculo
+      - Centro de Cálculo Electrónico de la UNAM | UNAM Electronic Computing Center
+      - Laboratório Nacional de Computação Científica | Laboratório Nacional de Computação Científica
+  - 2 · Bell Labs | Bell Labs {bell-labs}
+    - Electrónica de Bell | Bell Labs electronics
+      - John Bardeen | John Bardeen
+      - Walter Brattain | Walter Brattain
+      - William Shockley | William Shockley
+      - Mohamed Atalla | Mohamed Atalla
+      - Dawon Kahng | Dawon Kahng
+    - Investigación en sistemas Unix | Unix research
+      - Research Unix | Research Unix
+      - Programmer’s Workbench | Programmer’s Workbench
+      - UNIX System III | UNIX System III
+      - UNIX System V | UNIX System V
+    - Sistemas experimentales de Bell | Bell Labs experimental systems
+      - Plan 9 from Bell Labs | Plan 9 from Bell Labs
+      - Inferno (operating system) | Inferno (operating system)
+      - Blit (computer terminal) | Blit (computer terminal)
+      - Bell Labs Model I | Bell Labs Model I
+    - Investigación en lenguajes de Bell | Bell Labs language research
+      - Bjarne Stroustrup | Bjarne Stroustrup
+      - Brian Kernighan | Brian Kernighan
+      - Peter J. Weinberger | Peter J. Weinberger
+      - Rob Pike | Rob Pike
+  - 3 · Xerox PARC | Xerox PARC {xerox-parc}
+    - Computer Science Laboratory | Computer Science Laboratory
+      - Alto Operating System | Alto Operating System
+      - Bravo (software) | Bravo (software)
+      - Gypsy (software) | Gypsy (software)
+      - Xerox PARC Universal Packet | Xerox PARC Universal Packet
+    - Systems Science Laboratory | Systems Science Laboratory
+      - Learning Research Group | Learning Research Group
+      - Dynabook | Dynabook
+      - Smalltalk-72 | Smalltalk-72 {smalltalk-72-a75}
+      - Smalltalk-80 | Smalltalk-80 {smalltalk-80-a75}
+    - Impresión láser en PARC | PARC laser printing
+      - Gary Starkweather | Gary Starkweather
+      - Interpress | Interpress
+    - Interfaces gráficas de PARC | PARC graphical user interfaces
+      - Dan Ingalls | Dan Ingalls
+      - Adele Goldberg (computer scientist) | Adele Goldberg (computer scientist)
+      - Larry Tesler | Larry Tesler
+      - Tim Mott | Tim Mott
+  - 4 · Redes de laboratorios públicos | Public research laboratories {redes-de-laboratorios-publicos}
+    - Laboratorios estadounidenses | United States national laboratories
+      - Los Alamos National Laboratory | Los Alamos National Laboratory
+      - Oak Ridge National Laboratory | Oak Ridge National Laboratory
+      - Argonne National Laboratory | Argonne National Laboratory
+      - Lawrence Berkeley National Laboratory | Lawrence Berkeley National Laboratory
+      - Sandia National Laboratories | Sandia National Laboratories
+    - Investigación europea en redes | European networking research
+      - National Physical Laboratory (United Kingdom) | National Physical Laboratory (United Kingdom)
+      - Inria | Inria
+      - CERN | CERN
+      - European Informatics Network | European Informatics Network
+    - Centros de supercomputación | Supercomputing centers
+      - Barcelona Supercomputing Center | Barcelona Supercomputing Center
+      - Jülich Supercomputing Centre | Jülich Supercomputing Centre
+      - RIKEN Center for Computational Science | RIKEN Center for Computational Science
+      - National Center for Supercomputing Applications | National Center for Supercomputing Applications
+      - Leibniz Supercomputing Centre | Leibniz Supercomputing Centre
+    - Redes académicas de investigación | Research and education networks
+      - NSFNET | NSFNET
+      - GÉANT | GÉANT
+      - RedCLARA | RedCLARA
+      - Internet2 | Internet2
+      - JANET | JANET
+  - 5 · Rastrear transferencia tecnológica | Technology transfer {rastrear-transferencia-tecnologica}
+    - Licencia de tecnología | Technology licensing
+    - Empresa derivada universitaria | University spin-off
+    - Divulgación de invenciones | Invention disclosure
+    - Transferencia de personal | Personnel mobility
+    - Citación de patentes | Patent citation
 - Organizaciones industriales | Computing industry
-  - 1 · Fabricantes de equipos | Computer manufacturers
-  - 2 · Industria del semiconductor | Semiconductor industry
-  - 3 · Empresas de software | Software companies
-  - 4 · Consorcios tecnológicos | Technology consortia
-  - 5 · Contrastar genealogías empresariales | Corporate genealogy
+  - 1 · Fabricantes de equipos | Computer manufacturers {fabricantes-de-equipos}
+    - Equipos centrales | Mainframe manufacturers
+      - IBM | IBM
+      - Remington Rand | Remington Rand
+      - Burroughs Corporation | Burroughs Corporation
+      - Control Data Corporation | Control Data Corporation
+    - Minicomputadores y estaciones | Minicomputer and workstation vendors
+      - Digital Equipment Corporation | Digital Equipment Corporation
+      - Data General | Data General
+      - Hewlett-Packard | Hewlett-Packard
+      - Sun Microsystems | Sun Microsystems
+      - Silicon Graphics | Silicon Graphics
+      - NeXT | NeXT {next-a75}
+    - Microinformática | Microcomputer companies
+      - Apple Computer | Apple Computer
+      - Commodore International | Commodore International
+      - Atari | Atari
+      - Acorn Computers | Acorn Computers
+      - Sinclair Research | Sinclair Research
+      - Tandy Corporation | Tandy Corporation
+      - Compaq | Compaq
+    - Fabricantes europeos y japoneses | European and Japanese manufacturers
+      - Olivetti | Olivetti
+      - Groupe Bull | Groupe Bull
+      - Ferranti | Ferranti
+      - International Computers Limited | International Computers Limited
+      - Fujitsu | Fujitsu
+      - NEC | NEC
+  - 2 · Industria del semiconductor | Semiconductor industry {industria-del-semiconductor}
+    - Primeros semiconductores | Early semiconductor companies
+      - Shockley Semiconductor Laboratory | Shockley Semiconductor Laboratory
+      - Fairchild Semiconductor | Fairchild Semiconductor
+      - Texas Instruments | Texas Instruments
+    - Microprocesadores comerciales | Commercial microprocessor companies
+      - Intel | Intel
+      - Advanced Micro Devices | Advanced Micro Devices
+      - Zilog | Zilog
+      - MOS Technology | MOS Technology
+      - Arm Holdings | Arm Holdings
+      - MIPS Technologies | MIPS Technologies
+    - Fundiciones de chips | Semiconductor foundries
+      - TSMC | TSMC
+      - GlobalFoundries | GlobalFoundries
+      - UMC | UMC
+      - Samsung Foundry | Samsung Foundry
+    - Procesadores gráficos | Graphics chip companies
+      - Nvidia | Nvidia
+      - ATI Technologies | ATI Technologies
+      - 3dfx Interactive | 3dfx Interactive
+    - Equipamiento de fabricación | Semiconductor equipment companies
+      - ASML | ASML
+      - Lam Research | Lam Research
+  - 3 · Empresas de software | Software companies {empresas-de-software}
+    - Software empresarial | Enterprise software companies
+      - Oracle Corporation | Oracle Corporation
+      - SAP SE | SAP SE
+      - Salesforce | Salesforce
+    - Software de escritorio | Desktop software companies
+      - Microsoft | Microsoft
+      - Adobe Inc. | Adobe Inc.
+      - Lotus Development Corporation | Lotus Development Corporation
+      - Borland | Borland
+      - WordPerfect Corporation | WordPerfect Corporation
+    - Servicios de Internet | Internet companies
+      - Netscape | Netscape
+      - Yahoo! | Yahoo!
+      - Google | Google
+      - Amazon (company) | Amazon (company)
+    - Empresas de código abierto | Open-source software companies
+      - Red Hat | Red Hat
+      - Canonical (company) | Canonical (company)
+      - Cygnus Solutions | Cygnus Solutions
+  - 4 · Consorcios tecnológicos | Technology consortia {consorcios-tecnologicos}
+    - Consorcios de interconexión | Interconnect consortia
+      - PCI-SIG | PCI-SIG
+      - USB Implementers Forum | USB Implementers Forum
+      - Bluetooth SIG | Bluetooth SIG
+      - Wi-Fi Alliance | Wi-Fi Alliance
+    - Fundaciones de software libre | Free software foundations
+      - Free Software Foundation | Free Software Foundation
+      - Apache Software Foundation | Apache Software Foundation
+      - Linux Foundation | Linux Foundation
+      - Eclipse Foundation | Eclipse Foundation
+    - Alianzas de infraestructura | Infrastructure alliances
+      - Open Compute Project | Open Compute Project
+      - Cloud Native Computing Foundation | Cloud Native Computing Foundation
+      - RISC-V International | RISC-V International
+    - Consorcios de medios | Media consortia
+      - Khronos Group | Khronos Group
+      - Alliance for Open Media | Alliance for Open Media
+  - 5 · Contrastar genealogías empresariales | Corporate genealogy {contrastar-genealogias-empresariales}
+    - Escisión empresarial | Corporate spin-off
+    - Fusión por absorción | Merger
+    - Adquisición de activos | Asset acquisition
+    - Historia de marcas | Trademark history
+    - Linaje de productos | Product lineage
 - Normalización de tecnologías | Standards organizations
-  - 1 · Organismos de normalización | Standards bodies
-  - 2 · IEEE e ISO | IEEE and ISO
-  - 3 · IETF y RFC | Internet Engineering Task Force
-  - 4 · W3C y recomendaciones | World Wide Web Consortium
-  - 5 · Rastrear adopción de estándares | Standards adoption
+  - 1 · Organismos de normalización | Standards bodies {organismos-de-normalizacion}
+    - Organismos internacionales | International standards organizations
+      - International Organization for Standardization | International Organization for Standardization
+      - International Electrotechnical Commission | International Electrotechnical Commission
+      - International Telecommunication Union | International Telecommunication Union
+    - Entidades nacionales | National standards bodies
+      - ANSI | ANSI
+      - British Standards Institution | British Standards Institution
+      - DIN | DIN
+      - AFNOR | AFNOR
+      - UNE (standardization body) | UNE (standardization body)
+      - ICONTEC | ICONTEC
+      - IRAM | IRAM
+      - ABNT | ABNT
+    - Entidades regionales | Regional standards organizations
+      - CEN | CEN
+      - CENELEC | CENELEC
+      - ETSI | ETSI
+      - COPANT | COPANT
+    - Estándares de industria | Industry standards organizations
+      - Ecma International | Ecma International
+      - OASIS Open | OASIS Open
+      - Object Management Group | Object Management Group
+      - Unicode Consortium | Unicode Consortium
+      - JEDEC | JEDEC
+  - 2 · IEEE e ISO | IEEE and ISO {ieee-e-iso}
+    - IEEE Standards Association | IEEE Standards Association
+      - IEEE 802.1 | IEEE 802.1
+      - IEEE 802.3 | IEEE 802.3
+      - IEEE 802.11 | IEEE 802.11 {ieee-802-11-a75}
+      - IEEE 802.15 | IEEE 802.15
+      - IEEE 802.16 | IEEE 802.16
+      - IEEE 754 | IEEE 754 {ieee-754-a75}
+      - IEEE 1003.1 | IEEE 1003.1
+    - ISO/IEC JTC 1 | ISO/IEC JTC 1
+      - ISO/IEC JTC 1/SC 7 | ISO/IEC JTC 1/SC 7
+      - ISO/IEC JTC 1/SC 22 | ISO/IEC JTC 1/SC 22
+      - ISO/IEC JTC 1/SC 27 | ISO/IEC JTC 1/SC 27
+      - ISO/IEC JTC 1/SC 29 | ISO/IEC JTC 1/SC 29
+      - ISO/IEC JTC 1/SC 32 | ISO/IEC JTC 1/SC 32
+      - ISO/IEC JTC 1/SC 42 | ISO/IEC JTC 1/SC 42
+    - Etapas ISO | ISO development stages
+      - New work item proposal | New work item proposal
+      - Working draft | Working draft
+      - Committee draft | Committee draft
+      - Draft International Standard | Draft International Standard
+      - Final Draft International Standard | Final Draft International Standard
+      - International Standard | International Standard
+  - 3 · IETF y RFC | Internet Engineering Task Force {ietf-y-rfc}
+    - Organización de Internet | Internet standards bodies
+      - Internet Engineering Task Force | Internet Engineering Task Force
+      - Internet Architecture Board | Internet Architecture Board
+      - Internet Engineering Steering Group | Internet Engineering Steering Group
+      - Internet Research Task Force | Internet Research Task Force
+      - RFC Editor | RFC Editor
+    - Flujo editorial RFC | RFC publication process
+      - Internet-Draft | Internet-Draft
+      - Working group last call | Working group last call
+      - IETF Last Call | IETF Last Call
+      - IESG review | IESG review
+      - AUTH48 | AUTH48
+    - Categorías RFC | RFC categories
+      - Standards Track | Standards Track
+      - Best Current Practice | Best Current Practice
+      - Informational RFC | Informational RFC
+      - Experimental RFC | Experimental RFC
+      - Historic RFC | Historic RFC
+    - Proceso IETF | Internet standards process
+      - RFC 2026 | RFC 2026
+      - RFC 6410 | RFC 6410
+      - RFC 7282 | RFC 7282
+      - RFC 9280 | RFC 9280
+  - 4 · W3C y recomendaciones | World Wide Web Consortium {w3c-y-recomendaciones}
+    - World Wide Web Consortium | World Wide Web Consortium
+      - W3C Advisory Committee | W3C Advisory Committee
+      - W3C Advisory Board | W3C Advisory Board
+      - Technical Architecture Group | Technical Architecture Group
+      - W3C Working Group | W3C Working Group
+    - Proceso de recomendaciones | W3C recommendation track
+      - W3C Working Draft | W3C Working Draft
+      - W3C Candidate Recommendation | W3C Candidate Recommendation
+      - W3C Recommendation | W3C Recommendation
+    - Estándares de la web | Web standards
+      - XML 1.0 | XML 1.0
+      - RDF 1.1 | RDF 1.1
+      - OWL 2 | OWL 2
+      - WCAG 2.2 | WCAG 2.2
+      - Web Annotation Data Model | Web Annotation Data Model
+    - Grupos de trabajo web | W3C working groups
+      - CSS Working Group | CSS Working Group
+      - Web Applications Working Group | Web Applications Working Group
+      - Web Accessibility Initiative | Web Accessibility Initiative
+  - 5 · Rastrear adopción de estándares | Standards adoption {rastrear-adopcion-de-estandares}
+    - Implementaciones de referencia | Reference implementation
+    - Pruebas de conformidad | Conformance testing
+    - Eventos de interoperabilidad | Plugfest
+    - Estándar de facto | De facto standard
+    - Obsolescencia normativa | Standards obsolescence
 - Productos históricos | History of computing hardware
-  - 1 · Calculadoras mecánicas | Mechanical calculators
-  - 2 · Grandes sistemas | Mainframe computer
-  - 3 · Ordenadores personales | Personal computer
-  - 4 · Dispositivos conectados | Connected devices
-  - 5 · Documentar linajes tecnológicos | Technology lineage
+  - 1 · Calculadoras mecánicas | Mechanical calculators {calculadoras-mecanicas}
+    - Ábacos históricos | Historical abaci
+      - Suanpan | Suanpan
+      - Soroban | Soroban
+      - Schoty | Schoty
+    - Calculadoras de sobremesa | Mechanical desktop calculators
+      - Pascaline | Pascaline
+      - Stepped reckoner | Stepped reckoner
+      - Arithmometer | Arithmometer
+      - Comptometer | Comptometer
+      - Curta | Curta
+    - Tabulación y tarjetas | Tabulating machinery
+      - Hollerith tabulator | Hollerith tabulator
+      - IBM 80-column punched card | IBM 80-column punched card
+    - Proyectos mecánicos | Mechanical computer designs
+      - Difference engine | Difference engine
+      - Analytical engine | Analytical engine
+  - 2 · Grandes sistemas | Mainframe computer {grandes-sistemas}
+    - Primeras máquinas electrónicas | Early electronic computers
+      - Atanasoff–Berry computer | Atanasoff–Berry computer
+      - Colossus computer | Colossus computer
+      - ENIAC | ENIAC {eniac-a75}
+      - EDVAC | EDVAC {edvac-a75}
+      - Manchester Baby | Manchester Baby {manchester-baby-a75}
+      - Manchester Mark 1 | Manchester Mark 1
+      - Ferranti Mark 1 | Ferranti Mark 1
+      - UNIVAC I | UNIVAC I
+    - Grandes sistemas IBM | IBM mainframes
+      - IBM 701 | IBM 701
+      - IBM 704 | IBM 704
+      - IBM 1401 | IBM 1401
+      - IBM System/360 | IBM System/360
+      - IBM System/370 | IBM System/370
+      - IBM zSeries | IBM zSeries
+    - Supercomputadores históricos | Historical supercomputers
+      - CDC 6600 | CDC 6600
+      - CDC 7600 | CDC 7600
+      - Cray-1 | Cray-1
+      - Cray-2 | Cray-2
+      - Connection Machine CM-2 | Connection Machine CM-2
+      - ASCI Red | ASCI Red
+      - Blue Gene | Blue Gene
+    - Minicomputadores históricos | Historical minicomputers
+      - PDP-1 | PDP-1
+      - PDP-8 | PDP-8
+      - PDP-11 | PDP-11
+      - VAX-11/780 | VAX-11/780
+      - Data General Nova | Data General Nova
+  - 3 · Ordenadores personales | Personal computer {ordenadores-personales}
+    - Primeros microordenadores | Early microcomputers
+      - Kenbak-1 | Kenbak-1
+      - Micral N | Micral N
+      - Altair 8800 | Altair 8800
+      - Apple I | Apple I
+      - Apple II | Apple II
+      - Commodore PET | Commodore PET
+      - TRS-80 | TRS-80
+    - Ordenadores domésticos | Home computers
+      - BBC Micro | BBC Micro
+      - Sinclair ZX81 | Sinclair ZX81
+      - ZX Spectrum | ZX Spectrum
+      - Commodore 64 | Commodore 64
+      - MSX | MSX
+      - Amiga 1000 | Amiga 1000
+      - Atari ST | Atari ST
+    - Ordenadores de oficina | Office computers
+      - Xerox Alto | Xerox Alto
+      - Xerox Star | Xerox Star
+      - IBM Personal Computer | IBM Personal Computer
+      - IBM Personal Computer AT | IBM Personal Computer AT
+      - Apple Lisa | Apple Lisa
+      - Macintosh 128K | Macintosh 128K
+      - NeXT Computer | NeXT Computer
+    - Portátiles históricos | Early portable computers
+      - Osborne 1 | Osborne 1
+      - GRiD Compass | GRiD Compass
+      - Compaq Portable | Compaq Portable
+      - ThinkPad 700C | ThinkPad 700C
+      - PowerBook 100 | PowerBook 100
+  - 4 · Dispositivos conectados | Connected devices {dispositivos-conectados}
+    - Asistentes personales | Personal digital assistants
+      - Psion Organiser | Psion Organiser
+      - Apple Newton | Apple Newton
+      - PalmPilot | PalmPilot
+    - Telefonía inteligente | Early smartphones
+      - IBM Simon | IBM Simon
+      - Nokia 9000 Communicator | Nokia 9000 Communicator
+      - iPhone (1st generation) | iPhone (1st generation)
+      - HTC Dream | HTC Dream
+    - Redes domésticas | Home networking devices
+      - Hayes Smartmodem | Hayes Smartmodem
+      - Linksys WRT54G | Linksys WRT54G
+    - Placas de desarrollo | Single-board computing platforms
+      - Arduino Uno | Arduino Uno
+      - Raspberry Pi Model B | Raspberry Pi Model B
+      - BBC micro:bit | BBC micro:bit
+  - 5 · Documentar linajes tecnológicos | Technology lineage {documentar-linajes-tecnologicos}
+    - Compatibilidad binaria histórica | Historical binary compatibility
+    - Manual de servicio | Service manual
+    - Catálogos comerciales | Trade literature
+    - Microcódigo archivado | Archived microcode
+    - Conservación de hardware | Hardware preservation

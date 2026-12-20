@@ -573,11 +573,11 @@
 | 74 | Privacidad y derechos en línea | — | 26 |
 | 74 | Factores humanos en seguridad | — | 26 |
 | 74 | Cultura de seguridad | — | 26 |
-| Grupo | **Tecnología y personas** | — | 38 |
-| 75 | **Personas, organizaciones y tecnologías** | — | 37 |
-| 75 | Pioneros de la computación | — | 6 |
-| 75 | Premio Turing por décadas | — | 6 |
-| 75 | Laboratorios de investigación | — | 6 |
-| 75 | Organizaciones industriales | — | 6 |
-| 75 | Normalización de tecnologías | — | 6 |
-| 75 | Productos históricos | — | 6 |
+| Grupo | **Tecnología y personas** | — | 594 |
+| 75 | **Personas, organizaciones y tecnologías** | — | 593 |
+| 75 | Pioneros de la computación | — | 90 |
+| 75 | Premio Turing por décadas | — | 104 |
+| 75 | Laboratorios de investigación | — | 99 |
+| 75 | Organizaciones industriales | — | 97 |
+| 75 | Normalización de tecnologías | — | 99 |
+| 75 | Productos históricos | — | 103 |

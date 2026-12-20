@@ -535,3 +535,12 @@
 535. [DCMI · Learning Resource Metadata Initiative 1.1](https://www.dublincore.org/specifications/lrmi/1.1/) — web · Inglés
 536. [W3C · Data Catalog Vocabulary 3](https://www.w3.org/TR/vocab-dcat-3/) — web · Inglés
 537. [W3C · Organization Ontology](https://www.w3.org/TR/vocab-org/) — web · Inglés
+538. [Computer History Museum · Revolution](https://www.computerhistory.org/revolution/) — web · Inglés
+539. [Computer History Museum · Oral Histories](https://computerhistory.org/oral-histories/) — web · Inglés
+540. [Computer History Museum · Xerox Alto Source Code](https://computerhistory.org/press-releases/xerox-alto/) — web · Inglés
+541. [Computer History Museum · Personal Computers](https://www.computerhistory.org/revolution/personal-computers/17) — web · Inglés
+542. [University of St Andrews · MacTutor Biographies](https://mathshistory.st-andrews.ac.uk/Biographies/) — web · Inglés
+543. [W3C · Process Document](https://www.w3.org/policies/process/) — web · Inglés
+544. [RFC 2026 · The Internet Standards Process](https://www.rfc-editor.org/rfc/rfc2026.html) — web · Inglés
+545. [RFC 6410 · Reducing the Standards Track to Two Maturity Levels](https://www.rfc-editor.org/rfc/rfc6410.html) — web · Inglés
+546. [ETSI · Standards](https://www.etsi.org/standards/) — web · Inglés
