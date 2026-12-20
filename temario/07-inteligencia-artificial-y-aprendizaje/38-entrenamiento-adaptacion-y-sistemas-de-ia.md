@@ -3,179 +3,568 @@ area: 38
 base: 21, 37, 24
 nota: Para desplegar en varios equipos, añade 28.
 prueba: Entrena un modelo diminuto en texto de uso permitido. Publica configuración, curva de pérdida, memoria máxima y una comparación con n-gramas.
-materiales: 156, 221, 218, 220, 219
+materiales: 156, 221, 218, 220, 219, 449, 458, 459, 460, 481, 484, 486, 487
 ---
 # Entrenamiento, adaptación y sistemas de IA | Training, adaptation and AI systems
 
 - Corpus | Training corpus
-  - 1 · Procedencia y licencia | Provenance and licensing
-  - 2 · Limpieza y deduplicación | Cleaning and deduplication
-  - 3 · Separación de evaluación | Evaluation split
-  - 4 · Mezcla y ponderación de fuentes | Data mixture and source weighting
-  - 5 · Medir contaminación entre particiones | Train-test contamination
-  - Common Crawl
-  - Extracción de texto web | Web text extraction
-  - Filtrado de calidad | Data quality filtering
-    - Clasificador de calidad | Quality classifier
-    - Heurísticas de filtrado | Heuristic filtering
-  - Deduplicación | Data deduplication
-    - MinHash
-    - Hash sensible a la localidad | Locality-sensitive hashing
-    - Deduplicación exacta por sufijos | Exact substring deduplication
-  - Identificación de idioma | Language identification
-  - Eliminación de datos personales | PII removal
-  - Contaminación de datos | Data contamination
-  - Datos sintéticos | Synthetic data
-  - Conjuntos de datos abiertos | Open datasets for language models
-    - The Pile | The Pile (dataset)
-    - FineWeb
-    - RedPajama
+  - 1 · Procedencia y licencia | Provenance and licensing {procedencia-y-licencia}
+    - Ficha de datos | Datasheet for datasets
+    - Registro de origen | Source record
+    - Permiso de reutilización | Reuse permission
+    - Licencia de corpus | Dataset license
+    - Extracción de texto web | Web text extraction
+  - 2 · Limpieza y deduplicación | Cleaning and deduplication {limpieza-y-deduplicacion}
+    - Detección de idioma | Language identification
+    - Deduplicación exacta | Exact deduplication
+    - Duplicado aproximado | Near duplicate
+    - MinHash | MinHash {minhash-a38}
+    - SimHash | SimHash
+    - Common Crawl | Common Crawl
+    - Deduplicación | Data deduplication
+      - MinHash | MinHash
+      - Hash sensible a la localidad | Locality-sensitive hashing
+      - Deduplicación exacta por sufijos | Exact substring deduplication
+  - 3 · Separación de evaluación | Evaluation split {separacion-de-evaluacion}
+    - Separación temporal | Temporal split
+    - Separación por documento | Document split
+    - Grupo de duplicados | Duplicate group
+    - Filtrado de calidad | Data quality filtering
+      - Clasificador de calidad | Quality classifier
+      - Heurísticas de filtrado | Heuristic filtering
+    - Identificación de idioma | Language identification
+    - Eliminación de datos personales | PII removal
+  - 4 · Mezcla y ponderación de fuentes | Data mixture and source weighting {mezcla-y-ponderacion-de-fuentes}
+    - Muestreo por temperatura | Temperature sampling
+    - Mezcla por dominio | Domain mixture
+    - Repetición de fuentes | Data repetition
+    - DoReMi | DoReMi
+    - Datos sintéticos | Synthetic data
+    - Conjuntos de datos abiertos | Open datasets for language models
+      - The Pile | The Pile (dataset)
+      - FineWeb | FineWeb
+      - RedPajama | RedPajama
+  - 5 · Medir contaminación entre particiones | Train-test contamination {medir-contaminacion-entre-particiones}
+    - Solapamiento de n-gramas | N-gram overlap
+    - Contaminación de referencia | Benchmark contamination
+    - Deduplicación entre conjuntos | Cross-split deduplication
+    - Contaminación de datos | Data contamination
 - Preentrenamiento | Pretraining
-  - 1 · Objetivo y lote | Objective and batch
-  - 2 · Paso de optimización | Optimization step
-  - 3 · Calentamiento y checkpoints | Warmup and checkpoints
-  - 4 · Leyes de escala y presupuesto | Scaling laws and compute budget
-  - 5 · Ajustar curvas a varias escalas pequeñas | Fitting scaling curves at small scales
-  - Modelo de lenguaje grande | Large language model
-  - Pérdida de entrenamiento | Training loss
-  - Tamaño de lote | Batch size
-    - Tamaño de lote crítico | Critical batch size
-  - Programación de la tasa de aprendizaje | Learning rate schedule
-    - Calentamiento | Learning rate warmup
-    - Decaimiento coseno | Cosine annealing
-    - Programación WSD | Warmup-stable-decay schedule
-  - AdamW
-  - Recorte de gradiente | Gradient clipping
-  - Picos de pérdida | Loss spike
-  - Leyes de escalado | Neural scaling law
-    - Leyes de Kaplan | Kaplan scaling laws
-    - Chinchilla | Chinchilla (language model)
-    - Cómputo óptimo | Compute-optimal training
-  - FLOP de entrenamiento | Training compute
-  - µP | Maximal update parametrization
-  - Habilidades emergentes | Emergent abilities
-  - Puntos de control | Checkpointing
+  - 1 · Objetivo y lote | Objective and batch {objetivo-y-lote}
+    - Pérdida causal | Causal loss
+    - Objetivo de enmascaramiento | Masked language modeling objective
+    - Relleno de huecos | Span corruption
+    - Empaquetado de secuencias | Sequence packing
+    - Modelo de lenguaje grande | Large language model
+    - Tamaño de lote | Batch size
+      - Tamaño de lote crítico | Critical batch size
+    - AdamW | AdamW
+  - 2 · Paso de optimización | Optimization step {paso-de-optimizacion}
+    - Paso global | Global step
+    - Acumulador de momentos | Moment estimate
+    - Norma global del gradiente | Global gradient norm
+    - TrainingArguments · sgd | TrainingArguments · sgd
+      - TrainingArguments.per_device_train_batch_size … TrainingArguments.adam_beta1 | TrainingArguments.per_device_train_batch_size … TrainingArguments.adam_beta1
+        - TrainingArguments.per_device_train_batch_size | TrainingArguments.per_device_train_batch_size
+        - TrainingArguments.max_steps | TrainingArguments.max_steps
+        - TrainingArguments.learning_rate | TrainingArguments.learning_rate
+        - TrainingArguments.lr_scheduler_type | TrainingArguments.lr_scheduler_type
+        - TrainingArguments.lr_scheduler_kwargs | TrainingArguments.lr_scheduler_kwargs
+        - TrainingArguments.warmup_steps | TrainingArguments.warmup_steps
+        - TrainingArguments.optim | TrainingArguments.optim
+        - TrainingArguments.optim_args | TrainingArguments.optim_args
+        - TrainingArguments.weight_decay | TrainingArguments.weight_decay
+        - TrainingArguments.adam_beta1 | TrainingArguments.adam_beta1
+      - TrainingArguments.adam_beta2 … TrainingArguments.set_optimizer | TrainingArguments.adam_beta2 … TrainingArguments.set_optimizer
+        - TrainingArguments.adam_beta2 | TrainingArguments.adam_beta2
+        - TrainingArguments.adam_epsilon | TrainingArguments.adam_epsilon
+        - TrainingArguments.optim_target_modules | TrainingArguments.optim_target_modules
+        - TrainingArguments.gradient_accumulation_steps | TrainingArguments.gradient_accumulation_steps
+        - TrainingArguments.torch_empty_cache_steps | TrainingArguments.torch_empty_cache_steps
+        - TrainingArguments.auto_find_batch_size | TrainingArguments.auto_find_batch_size
+        - TrainingArguments.get_warmup_steps | TrainingArguments.get_warmup_steps
+        - TrainingArguments.set_lr_scheduler | TrainingArguments.set_lr_scheduler
+        - TrainingArguments.set_optimizer | TrainingArguments.set_optimizer
+    - Programación de la tasa de aprendizaje | Learning rate schedule
+      - Calentamiento | Learning rate warmup
+      - Decaimiento coseno | Cosine annealing
+      - Programación WSD | Warmup-stable-decay schedule
+    - Recorte de gradiente | Gradient clipping
+    - Habilidades emergentes | Emergent abilities
+  - 3 · Calentamiento y checkpoints | Warmup and checkpoints {calentamiento-y-checkpoints}
+    - Calentamiento lineal | Linear warmup
+    - Decaimiento coseno | Cosine decay {decaimiento-coseno-a38}
+    - Reanudación de estado | State resumption
+    - TrainingArguments · save | TrainingArguments · save
+      - TrainingArguments.output_dir … TrainingArguments.enable_jit_checkpoint | TrainingArguments.output_dir … TrainingArguments.enable_jit_checkpoint
+        - TrainingArguments.output_dir | TrainingArguments.output_dir
+        - TrainingArguments.activation_checkpointing | TrainingArguments.activation_checkpointing
+        - TrainingArguments.activation_checkpointing_kwargs | TrainingArguments.activation_checkpointing_kwargs
+        - TrainingArguments.gradient_checkpointing | TrainingArguments.gradient_checkpointing
+        - TrainingArguments.gradient_checkpointing_kwargs | TrainingArguments.gradient_checkpointing_kwargs
+        - TrainingArguments.save_only_model | TrainingArguments.save_only_model
+        - TrainingArguments.save_strategy | TrainingArguments.save_strategy
+        - TrainingArguments.save_steps | TrainingArguments.save_steps
+        - TrainingArguments.save_on_each_node | TrainingArguments.save_on_each_node
+        - TrainingArguments.save_total_limit | TrainingArguments.save_total_limit
+        - TrainingArguments.enable_jit_checkpoint | TrainingArguments.enable_jit_checkpoint
+      - TrainingArguments.push_to_hub … TrainingArguments.set_save | TrainingArguments.push_to_hub … TrainingArguments.set_save
+        - TrainingArguments.push_to_hub | TrainingArguments.push_to_hub
+        - TrainingArguments.hub_token | TrainingArguments.hub_token
+        - TrainingArguments.hub_private_repo | TrainingArguments.hub_private_repo
+        - TrainingArguments.hub_model_id | TrainingArguments.hub_model_id
+        - TrainingArguments.hub_strategy | TrainingArguments.hub_strategy
+        - TrainingArguments.hub_always_push | TrainingArguments.hub_always_push
+        - TrainingArguments.hub_revision | TrainingArguments.hub_revision
+        - TrainingArguments.restore_callback_states_from_checkpoint | TrainingArguments.restore_callback_states_from_checkpoint
+        - TrainingArguments.resume_from_checkpoint | TrainingArguments.resume_from_checkpoint
+        - TrainingArguments.set_push_to_hub | TrainingArguments.set_push_to_hub
+        - TrainingArguments.set_save | TrainingArguments.set_save
+    - Pérdida de entrenamiento | Training loss
+    - Picos de pérdida | Loss spike
+    - Puntos de control | Checkpointing
+  - 4 · Leyes de escala y presupuesto | Scaling laws and compute budget {leyes-de-escala-y-presupuesto}
+    - Leyes de Kaplan | Kaplan scaling laws {leyes-de-kaplan-a38}
+    - Escalado Chinchilla | Chinchilla scaling laws
+    - FLOP de entrenamiento | Training compute
+    - Frontera isocómputo | IsoFLOP curve
+    - Leyes de escalado | Neural scaling law
+      - Leyes de Kaplan | Kaplan scaling laws
+      - Chinchilla | Chinchilla (language model)
+      - Cómputo óptimo | Compute-optimal training
+    - µP | Maximal update parametrization
+  - 5 · Ajustar curvas a varias escalas pequeñas | Fitting scaling curves at small scales {ajustar-curvas-a-varias-escalas-pequenas}
+    - Exponente de datos | Data exponent
+    - Exponente de parámetros | Parameter exponent
+    - Pérdida irreducible | Irreducible loss
+    - Intervalo de predicción | Prediction interval
 - Paralelismo de modelos | Model parallelism
-  - 1 · Presupuesto de memoria | Memory budget
-  - 2 · Acumulación de gradiente | Gradient accumulation
-  - 3 · Paralelismo de datos | Data parallelism
-  - 4 · Partición tensorial, de etapas y de estados | Tensor, pipeline and optimizer state sharding
-  - 5 · Medir tiempo de comunicación | Communication time
-  - Memoria de entrenamiento | Training memory footprint
-    - Pesos, gradientes y estados del optimizador | Optimizer state memory
-    - Activaciones | Activation memory
-  - Paralelismo de datos distribuido | Distributed data parallel
-  - All-reduce
-    - All-reduce en anillo | Ring all-reduce
-  - ZeRO | Zero redundancy optimizer
-  - FSDP | Fully sharded data parallel
-  - Paralelismo tensorial | Tensor parallelism
-  - Paralelismo de canalización | Pipeline parallelism
-    - Burbuja de canalización | Pipeline bubble
-    - GPipe
-    - 1F1B | One-forward-one-backward schedule
-  - Paralelismo de secuencia | Sequence parallelism
-  - Paralelismo de expertos | Expert parallelism
-  - NCCL | NVIDIA Collective Communications Library
-  - NVLink
-  - Megatron-LM
-  - DeepSpeed
+  - 1 · Presupuesto de memoria | Memory budget {presupuesto-de-memoria}
+    - Memoria de pesos | Parameter memory
+    - Memoria de gradiente | Gradient memory
+    - Memoria de optimizador | Optimizer state memory
+    - Memoria de activaciones | Activation memory
+    - Memoria de entrenamiento | Training memory footprint
+      - Pesos, gradientes y estados del optimizador | Optimizer state memory
+      - Activaciones | Activation memory
+  - 2 · Acumulación de gradiente | Gradient accumulation {acumulacion-de-gradiente}
+    - Microlote | Microbatch
+    - Lote global efectivo | Effective global batch
+    - Sincronización diferida | Deferred synchronization {sincronizacion-diferida-a38}
+    - All-reduce | All-reduce
+      - All-reduce en anillo | Ring all-reduce
+  - 3 · Paralelismo de datos | Data parallelism {paralelismo-de-datos-paralelismo-de-modelos}
+    - DDP | DDP
+    - Anillo all-reduce | Ring all-reduce
+    - Agrupación de gradientes | Gradient bucketing
+    - TrainingArguments · dist | TrainingArguments · dist
+      - TrainingArguments.torch_compile_backend | TrainingArguments.torch_compile_backend
+      - TrainingArguments.parallelism_config | TrainingArguments.parallelism_config
+      - TrainingArguments.ddp_find_unused_parameters | TrainingArguments.ddp_find_unused_parameters
+      - TrainingArguments.ddp_bucket_cap_mb | TrainingArguments.ddp_bucket_cap_mb
+      - TrainingArguments.ddp_broadcast_buffers | TrainingArguments.ddp_broadcast_buffers
+      - TrainingArguments.ddp_static_graph | TrainingArguments.ddp_static_graph
+      - TrainingArguments.ddp_backend | TrainingArguments.ddp_backend
+      - TrainingArguments.ddp_timeout | TrainingArguments.ddp_timeout
+      - TrainingArguments.fsdp | TrainingArguments.fsdp
+      - TrainingArguments.fsdp_config | TrainingArguments.fsdp_config
+      - TrainingArguments.deepspeed | TrainingArguments.deepspeed
+    - Paralelismo de datos distribuido | Distributed data parallel
+    - Paralelismo tensorial | Tensor parallelism
+    - Paralelismo de canalización | Pipeline parallelism
+      - Burbuja de canalización | Pipeline bubble
+      - GPipe | GPipe
+      - 1F1B | One-forward-one-backward schedule
+    - Paralelismo de secuencia | Sequence parallelism
+    - Paralelismo de expertos | Expert parallelism
+  - 4 · Partición tensorial, de etapas y de estados | Tensor, pipeline and optimizer state sharding {particion-tensorial-de-etapas-y-de-estados}
+    - ZeRO | Zero redundancy optimizer
+      - ZeRO-1 | ZeRO-1
+      - ZeRO-2 | ZeRO-2
+      - ZeRO-3 | ZeRO-3
+    - FSDP | Fully sharded data parallel
+    - Partición por columnas | Column parallelism
+    - Partición por filas | Row parallelism
+    - GPipe | GPipe {gpipe-a38}
+    - 1F1B | 1F1B {1f1b-a38}
+    - Sequence parallelism | Sequence parallelism
+    - Megatron-LM | Megatron-LM
+  - 5 · Medir tiempo de comunicación | Communication time {medir-tiempo-de-comunicacion}
+    - torch.distributed | torch.distributed
+      - torch.distributed.is_available … torch.distributed.get_rank | torch.distributed.is_available … torch.distributed.get_rank
+        - torch.distributed.is_available | torch.distributed.is_available
+        - torch.distributed.init_process_group | torch.distributed.init_process_group
+        - torch.distributed.is_initialized | torch.distributed.is_initialized
+        - torch.distributed.is_mpi_available | torch.distributed.is_mpi_available
+        - torch.distributed.is_nccl_available | torch.distributed.is_nccl_available
+        - torch.distributed.is_gloo_available | torch.distributed.is_gloo_available
+        - torch.distributed.is_torchelastic_launched | torch.distributed.is_torchelastic_launched
+        - torch.distributed.get_default_backend_for_device | torch.distributed.get_default_backend_for_device
+        - torch.distributed.get_backend | torch.distributed.get_backend
+        - torch.distributed.get_backend_impl | torch.distributed.get_backend_impl
+        - torch.distributed.get_backend_config | torch.distributed.get_backend_config
+        - torch.distributed.get_rank | torch.distributed.get_rank
+      - torch.distributed.get_world_size … torch.distributed.get_group_rank | torch.distributed.get_world_size … torch.distributed.get_group_rank
+        - torch.distributed.get_world_size | torch.distributed.get_world_size
+        - torch.distributed.get_debug_level | torch.distributed.get_debug_level
+        - torch.distributed.set_debug_level | torch.distributed.set_debug_level
+        - torch.distributed.set_debug_level_from_env | torch.distributed.set_debug_level_from_env
+        - torch.distributed.get_node_local_rank | torch.distributed.get_node_local_rank
+        - torch.distributed.get_pg_count | torch.distributed.get_pg_count
+        - torch.distributed.set_timeout | torch.distributed.set_timeout
+        - torch.distributed.group | torch.distributed.group
+        - torch.distributed.new_group | torch.distributed.new_group
+        - torch.distributed.new_subgroups | torch.distributed.new_subgroups
+        - torch.distributed.new_subgroups_by_enumeration | torch.distributed.new_subgroups_by_enumeration
+        - torch.distributed.get_group_rank | torch.distributed.get_group_rank
+      - torch.distributed.get_global_rank … torch.distributed.broadcast_object_list | torch.distributed.get_global_rank … torch.distributed.broadcast_object_list
+        - torch.distributed.get_global_rank | torch.distributed.get_global_rank
+        - torch.distributed.get_process_group_ranks | torch.distributed.get_process_group_ranks
+        - torch.distributed.split_group | torch.distributed.split_group
+        - torch.distributed.send | torch.distributed.send
+        - torch.distributed.recv | torch.distributed.recv
+        - torch.distributed.isend | torch.distributed.isend
+        - torch.distributed.irecv | torch.distributed.irecv
+        - torch.distributed.send_object_list | torch.distributed.send_object_list
+        - torch.distributed.recv_object_list | torch.distributed.recv_object_list
+        - torch.distributed.batch_isend_irecv | torch.distributed.batch_isend_irecv
+        - torch.distributed.broadcast | torch.distributed.broadcast
+        - torch.distributed.broadcast_object_list | torch.distributed.broadcast_object_list
+      - torch.distributed.all_reduce … torch.distributed.scatter_object_list | torch.distributed.all_reduce … torch.distributed.scatter_object_list
+        - torch.distributed.all_reduce | torch.distributed.all_reduce
+        - torch.distributed.all_reduce_coalesced | torch.distributed.all_reduce_coalesced
+        - torch.distributed.reduce | torch.distributed.reduce
+        - torch.distributed.all_gather | torch.distributed.all_gather
+        - torch.distributed.all_gather_single | torch.distributed.all_gather_single
+        - torch.distributed.all_gather_object | torch.distributed.all_gather_object
+        - torch.distributed.all_gather_coalesced | torch.distributed.all_gather_coalesced
+        - torch.distributed.gather | torch.distributed.gather
+        - torch.distributed.gather_single | torch.distributed.gather_single
+        - torch.distributed.gather_object | torch.distributed.gather_object
+        - torch.distributed.scatter | torch.distributed.scatter
+        - torch.distributed.scatter_object_list | torch.distributed.scatter_object_list
+      - torch.distributed.reduce_scatter … torch.distributed.breakpoint | torch.distributed.reduce_scatter … torch.distributed.breakpoint
+        - torch.distributed.reduce_scatter | torch.distributed.reduce_scatter
+        - torch.distributed.reduce_scatter_single | torch.distributed.reduce_scatter_single
+        - torch.distributed.all_to_all_single | torch.distributed.all_to_all_single
+        - torch.distributed.all_to_all | torch.distributed.all_to_all
+        - torch.distributed.barrier | torch.distributed.barrier
+        - torch.distributed.monitored_barrier | torch.distributed.monitored_barrier
+        - torch.distributed.reduce_op | torch.distributed.reduce_op
+        - torch.distributed.breakpoint | torch.distributed.breakpoint
+    - NCCL | NVIDIA Collective Communications Library
+    - Gloo | Gloo
+    - Burbuja de cauce | Pipeline bubble
+    - Solapamiento de comunicación | Communication overlap
+    - NVLink | NVLink
+    - DeepSpeed | DeepSpeed
 - Eficiencia | Training efficiency
-  - 1 · Precisión numérica | Numerical precision
-  - 2 · Precisión mixta | Mixed-precision training
-  - 3 · Recomputación de activaciones | Activation recomputation
-  - 4 · FlashAttention y fusión | FlashAttention and kernel fusion
-  - 5 · Contrastar E/S y memoria pico | I/O and peak memory
-  - Formatos numéricos | Floating-point formats for deep learning
-    - FP32 | Single-precision floating-point format
-    - FP16 | Half-precision floating-point format
-    - BF16 | Bfloat16 floating-point format
-    - FP8
-  - Escalado de la pérdida | Loss scaling
-  - Puntos de control de activaciones | Gradient checkpointing
-  - Fusión de núcleos | Kernel fusion
-  - Triton | Triton (programming language)
-  - Utilización de FLOP del modelo | Model FLOPs utilization
-  - Compilación de grafos | Graph compilation
-    - torch.compile | PyTorch 2 compiler
-    - XLA | XLA (compiler)
+  - 1 · Precisión numérica | Numerical precision {precision-numerica}
+    - FP32 | FP32 {fp32-a38}
+    - TF32 | TF32 {tf32-a38}
+    - BF16 | BF16 {bf16-a38}
+    - FP16 | FP16 {fp16-a38}
+    - FP8 | FP8 {fp8-a38}
+    - Formatos FP8 | FP8 formats
+      - E4M3 | E4M3
+      - E5M2 | E5M2
+    - Formatos numéricos | Floating-point formats for deep learning
+      - FP32 | Single-precision floating-point format
+      - FP16 | Half-precision floating-point format
+      - BF16 | Bfloat16 floating-point format
+      - FP8 | FP8
+  - 2 · Precisión mixta | Mixed-precision training {precision-mixta}
+    - Autocast | Autocast
+    - Escalado dinámico de pérdida | Dynamic loss scaling
+    - Pesos maestros | Master weights
+    - TrainingArguments · prec | TrainingArguments · prec
+      - TrainingArguments.bf16 | TrainingArguments.bf16
+      - TrainingArguments.fp16 | TrainingArguments.fp16
+      - TrainingArguments.tf32 | TrainingArguments.tf32
+    - Triton | Triton (programming language)
+  - 3 · Recomputación de activaciones | Activation recomputation {recomputacion-de-activaciones}
+    - Recomputación por segmento | Segment checkpointing
+    - Recomputación selectiva | Selective recomputation
+    - Offload de activaciones | Activation offloading
+    - Escalado de la pérdida | Loss scaling
+    - Puntos de control de activaciones | Gradient checkpointing
+  - 4 · FlashAttention y fusión | FlashAttention and kernel fusion {flashattention-y-fusion}
+    - Softmax en línea | Online softmax
+    - Partición por teselas | Tiling
+    - FlashAttention-2 | FlashAttention-2
+    - FlashAttention-3 | FlashAttention-3
+    - Fusión de operadores | Kernel fusion
+    - Fusión de núcleos | Kernel fusion
+  - 5 · Contrastar E/S y memoria pico | I/O and peak memory {contrastar-e-s-y-memoria-pico}
+    - Ancho HBM | HBM bandwidth
+    - Memoria SRAM local | On-chip SRAM
+    - Memoria reservada | Reserved memory
+    - Memoria asignada | Allocated memory
+    - Utilización de FLOP del modelo | Model FLOPs utilization
+    - Compilación de grafos | Graph compilation
+      - torch.compile | PyTorch 2 compiler
+      - XLA | XLA (compiler)
 - Adaptación | Model adaptation
-  - 1 · Ejemplos de tarea | Task examples
-  - 2 · Ajuste supervisado | Supervised fine-tuning
-  - 3 · Adaptadores y LoRA | Adapters and LoRA
-  - 4 · Cuantización y QLoRA | Quantization and QLoRA
-  - 5 · Comparar olvido y coste | Catastrophic forgetting versus cost
-  - Ajuste fino | Fine-tuning (deep learning)
-  - Ajuste por instrucciones | Instruction tuning
-  - Aprendizaje en contexto | In-context learning
-    - Pocos ejemplos | Few-shot learning
-    - Cadena de pensamiento | Chain-of-thought prompting
-  - Ingeniería de prompts | Prompt engineering
-  - Ajuste fino eficiente en parámetros | Parameter-efficient fine-tuning
-    - LoRA | Low-rank adaptation
-    - QLoRA
-    - Prefix tuning
-    - Adaptadores | Adapter modules
-  - Destilación del conocimiento | Knowledge distillation
-  - Olvido catastrófico | Catastrophic interference
-  - Fusión de modelos | Model merging
-  - Cuantización | Quantization (machine learning)
-    - Cuantización posentrenamiento | Post-training quantization
-    - GPTQ
-    - AWQ | Activation-aware weight quantization
-    - Entrenamiento consciente de la cuantización | Quantization-aware training
-  - Poda | Pruning (artificial neural network)
+  - 1 · Ejemplos de tarea | Task examples {ejemplos-de-tarea}
+    - Par instrucción-respuesta | Instruction–response pair
+    - Conversación multivuelta | Multi-turn dialogue
+    - Formato de mensajes | Message format
+    - Aprendizaje en contexto | In-context learning
+      - Pocos ejemplos | Few-shot learning
+      - Cadena de pensamiento | Chain-of-thought prompting
+    - Ingeniería de prompts | Prompt engineering
+  - 2 · Ajuste supervisado | Supervised fine-tuning {ajuste-supervisado}
+    - Pérdida solo en respuesta | Completion-only loss
+    - Pérdida solo en asistente | Assistant-only loss
+    - Mezcla de instrucciones | Instruction mixture
+    - SFTConfig | SFTConfig
+      - SFTConfig.model_init_kwargs … SFTConfig.shuffle_dataset | SFTConfig.model_init_kwargs … SFTConfig.shuffle_dataset
+        - SFTConfig.model_init_kwargs | SFTConfig.model_init_kwargs
+        - SFTConfig.trust_remote_code | SFTConfig.trust_remote_code
+        - SFTConfig.router_aux_loss_coef | SFTConfig.router_aux_loss_coef
+        - SFTConfig.chat_template_path | SFTConfig.chat_template_path
+        - SFTConfig.dataset_text_field | SFTConfig.dataset_text_field
+        - SFTConfig.dataset_kwargs | SFTConfig.dataset_kwargs
+        - SFTConfig.dataset_num_proc | SFTConfig.dataset_num_proc
+        - SFTConfig.eos_token | SFTConfig.eos_token
+        - SFTConfig.max_length | SFTConfig.max_length
+        - SFTConfig.truncation_mode | SFTConfig.truncation_mode
+        - SFTConfig.shuffle_dataset | SFTConfig.shuffle_dataset
+      - SFTConfig.packing … SFTConfig.pad_token | SFTConfig.packing … SFTConfig.pad_token
+        - SFTConfig.packing | SFTConfig.packing
+        - SFTConfig.packing_strategy | SFTConfig.packing_strategy
+        - SFTConfig.padding_free | SFTConfig.padding_free
+        - SFTConfig.pad_to_multiple_of | SFTConfig.pad_to_multiple_of
+        - SFTConfig.eval_packing | SFTConfig.eval_packing
+        - SFTConfig.completion_only_loss | SFTConfig.completion_only_loss
+        - SFTConfig.assistant_only_loss | SFTConfig.assistant_only_loss
+        - SFTConfig.loss_type | SFTConfig.loss_type
+        - SFTConfig.activation_offloading | SFTConfig.activation_offloading
+        - SFTConfig.pad_token | SFTConfig.pad_token
+    - Ajuste fino | Fine-tuning (deep learning)
+    - Ajuste por instrucciones | Instruction tuning
+    - Ajuste fino eficiente en parámetros | Parameter-efficient fine-tuning
+      - LoRA | Low-rank adaptation
+      - QLoRA | QLoRA
+      - Prefix tuning | Prefix tuning
+      - Adaptadores | Adapter modules
+    - Destilación del conocimiento | Knowledge distillation
+  - 3 · Adaptadores y LoRA | Adapters and LoRA {adaptadores-y-lora}
+    - Matrices de bajo rango | Low-rank factors
+      - Factor A | LoRA A
+      - Factor B | LoRA B
+      - Rango de adaptación | Adapter rank
+      - Factor alfa LoRA | LoRA scaling
+    - Prefix tuning | Prefix tuning {prefix-tuning-a38}
+    - Prompt tuning | Prompt tuning
+    - IA3 | IA3
+    - DoRA | DoRA
+    - AdaLoRA | AdaLoRA
+    - LoraConfig | LoraConfig
+      - LoraConfig.target_modules … LoraConfig.rank_pattern | LoraConfig.target_modules … LoraConfig.rank_pattern
+        - LoraConfig.target_modules | LoraConfig.target_modules
+        - LoraConfig.exclude_modules | LoraConfig.exclude_modules
+        - LoraConfig.lora_alpha | LoraConfig.lora_alpha
+        - LoraConfig.lora_dropout | LoraConfig.lora_dropout
+        - LoraConfig.fan_in_fan_out | LoraConfig.fan_in_fan_out
+        - LoraConfig.bias | LoraConfig.bias
+        - LoraConfig.use_rslora | LoraConfig.use_rslora
+        - LoraConfig.modules_to_save | LoraConfig.modules_to_save
+        - LoraConfig.init_lora_weights | LoraConfig.init_lora_weights
+        - LoraConfig.layers_to_transform | LoraConfig.layers_to_transform
+        - LoraConfig.layers_pattern | LoraConfig.layers_pattern
+        - LoraConfig.rank_pattern | LoraConfig.rank_pattern
+      - LoraConfig.alpha_pattern … LoraConfig.kasa_config | LoraConfig.alpha_pattern … LoraConfig.kasa_config
+        - LoraConfig.alpha_pattern | LoraConfig.alpha_pattern
+        - LoraConfig.megatron_config | LoraConfig.megatron_config
+        - LoraConfig.megatron_core | LoraConfig.megatron_core
+        - LoraConfig.trainable_token_indices | LoraConfig.trainable_token_indices
+        - LoraConfig.loftq_config | LoraConfig.loftq_config
+        - LoraConfig.eva_config | LoraConfig.eva_config
+        - LoraConfig.corda_config | LoraConfig.corda_config
+        - LoraConfig.astra_config | LoraConfig.astra_config
+        - LoraConfig.lora_ga_config | LoraConfig.lora_ga_config
+        - LoraConfig.use_dora | LoraConfig.use_dora
+        - LoraConfig.velora_config | LoraConfig.velora_config
+        - LoraConfig.kasa_config | LoraConfig.kasa_config
+      - LoraConfig.alora_invocation_tokens … LoraConfig.to_dict | LoraConfig.alora_invocation_tokens … LoraConfig.to_dict
+        - LoraConfig.alora_invocation_tokens | LoraConfig.alora_invocation_tokens
+        - LoraConfig.use_qalora | LoraConfig.use_qalora
+        - LoraConfig.qalora_group_size | LoraConfig.qalora_group_size
+        - LoraConfig.monteclora_config | LoraConfig.monteclora_config
+        - LoraConfig.layer_replication | LoraConfig.layer_replication
+        - LoraConfig.runtime_config | LoraConfig.runtime_config
+        - LoraConfig.lora_bias | LoraConfig.lora_bias
+        - LoraConfig.target_parameters | LoraConfig.target_parameters
+        - LoraConfig.use_bdlora | LoraConfig.use_bdlora
+        - LoraConfig.arrow_config | LoraConfig.arrow_config
+        - LoraConfig.ensure_weight_tying | LoraConfig.ensure_weight_tying
+        - LoraConfig.to_dict | LoraConfig.to_dict
+  - 4 · Cuantización y QLoRA | Quantization and QLoRA {cuantizacion-y-qlora}
+    - NF4 | NF4
+    - Cuantización doble | Double quantization
+    - Optimizador paginado | Paged optimizer
+    - Cuantización por bloque | Blockwise quantization
+    - Fusión de modelos | Model merging
+    - Cuantización | Quantization (machine learning) {cuantizacion-adaptacion}
+      - Cuantización posentrenamiento | Post-training quantization
+      - GPTQ | GPTQ
+      - AWQ | Activation-aware weight quantization
+      - Entrenamiento consciente de la cuantización | Quantization-aware training
+  - 5 · Comparar olvido y coste | Catastrophic forgetting versus cost {comparar-olvido-y-coste}
+    - Olvido catastrófico | Catastrophic interference
+    - Transferencia hacia atrás | Backward transfer
+    - Porcentaje entrenable | Trainable parameter ratio
+    - Memoria de adaptación | Adapter memory
+    - Poda | Pruning (artificial neural network)
 - Servicio | Model serving
-  - 1 · Petición de generación | Generation request
-  - 2 · Procesamiento por lotes | Batching
-  - 3 · Cuantización de pesos | Weight quantization
-  - 4 · Caché paginada y lotes continuos | Paged KV cache and continuous batching
-  - 5 · Estimar coste por token útil | Cost per useful token
-  - Servidor de inferencia | Inference server
-    - vLLM
-    - Text Generation Inference
-  - Procesamiento continuo por lotes | Continuous batching
-  - Prellenado por trozos | Chunked prefill
-  - Caché de prefijos | Prefix caching
-  - Desagregación de prellenado y decodificación | Prefill-decode disaggregation
-  - Latencia y caudal | Latency and throughput trade-off
-  - Coste por token | Cost per token
-  - Enrutamiento entre modelos | Model routing
+  - 1 · Petición de generación | Generation request {peticion-de-generacion}
+    - Identificador de solicitud | Request ID
+    - Presupuesto de tokens | Token budget
+    - Flujo de respuesta | Streaming response
+    - Servidor de inferencia | Inference server
+      - vLLM | vLLM
+      - Text Generation Inference | Text Generation Inference
+  - 2 · Procesamiento por lotes | Batching {procesamiento-por-lotes}
+    - Batch estático | Static batching
+    - Batch dinámico | Dynamic batching
+    - Relleno izquierdo | Left padding
+    - Procesamiento continuo por lotes | Continuous batching
+    - Prellenado por trozos | Chunked prefill
+    - Caché de prefijos | Prefix caching
+    - Enrutamiento entre modelos | Model routing
+  - 3 · Cuantización de pesos | Weight quantization {cuantizacion-de-pesos}
+    - GPTQ | GPTQ {gptq-a38}
+    - AWQ | AWQ {awq-a38}
+    - SmoothQuant | SmoothQuant
+    - INT8 | INT8
+    - INT4 | INT4
+    - Escala por canal | Per-channel scale
+  - 4 · Caché paginada y lotes continuos | Paged KV cache and continuous batching {cache-paginada-y-lotes-continuos}
+    - PagedAttention | PagedAttention
+    - Tabla de bloques | Block table
+    - Reutilización de prefijos | Prefix caching
+    - Planificación por iteración | Iteration-level scheduling
+    - vLLM | vLLM {vllm-a38}
+    - TGI | TGI
+    - SGLang | SGLang
+    - Desagregación de prellenado y decodificación | Prefill-decode disaggregation
+    - Latencia y caudal | Latency and throughput trade-off
+  - 5 · Estimar coste por token útil | Cost per useful token {estimar-coste-por-token-util}
+    - Tokens facturables | Billable tokens
+    - Utilización del servidor | Server utilization
+    - Coste por respuesta válida | Cost per successful response
+    - Coste por token | Cost per token
 - RAG y herramientas | Retrieval-augmented generation and tools
-  - 1 · Contexto y fuentes | Context and sources
-  - 2 · Fragmentos y embeddings | Chunking and embeddings
-  - 3 · Recuperación y reranking | Retrieval and reranking
-  - 4 · Herramientas y estado de agente | Tool use and agent state
-  - 5 · Aislar fallos de búsqueda y generación | Isolating retrieval versus generation failures
-  - Generación aumentada por recuperación | Retrieval-augmented generation
-  - Base de datos vectorial | Vector database
-  - Búsqueda aproximada de vecinos | Approximate nearest neighbor search
-    - HNSW | Hierarchical navigable small world
-    - IVF | Inverted file index
-    - Cuantización de producto | Product quantization
-  - Fragmentación de documentos | Document chunking
-  - Embeddings de oraciones | Sentence embedding
-  - Reordenamiento | Reranking
-    - Codificador cruzado | Cross-encoder
-  - Búsqueda híbrida | Hybrid search
-  - Llamada a funciones | Function calling
-  - Agente de IA | AI agent
-    - ReAct | ReAct (prompting)
-    - Memoria del agente | Agent memory
-    - Planificación del agente | Agent planning
-  - Model Context Protocol
-  - Salida estructurada | Structured output
-- MLOps
-  - 1 · Versión de modelo | Model versioning
-  - 2 · Registro de experimentos | Experiment tracking
-  - 3 · Validación antes de publicar | Pre-release validation
-  - 4 · Deriva y reversión | Model drift and rollback
-  - 5 · Reproducir una degradación observada | Reproducing an observed degradation
-  - Seguimiento de experimentos | Experiment tracking
-  - Registro de modelos | Model registry
-  - Linaje de modelos | Model lineage
-  - Pruebas A/B de modelos | A/B testing
-  - Despliegue en sombra | Shadow deployment
-  - Deriva de datos | Concept drift
-  - Monitorización de modelos | Model monitoring
-  - Evaluación continua | Continuous evaluation
+  - 1 · Contexto y fuentes | Context and sources {contexto-y-fuentes}
+    - Documento fuente | Source document
+    - Cita de pasaje | Passage citation
+    - Contexto recuperado | Retrieved context
+    - Base de datos vectorial | Vector database {base-de-datos-vectorial-rag-y-herramientas}
+    - Model Context Protocol | Model Context Protocol
+  - 2 · Fragmentos y embeddings | Chunking and embeddings {fragmentos-y-embeddings}
+    - Ventana de fragmentación | Chunk window
+    - Solapamiento de fragmentos | Chunk overlap
+    - Fragmentación semántica | Semantic chunking
+    - Fragmentación de documentos | Document chunking
+    - Embeddings de oraciones | Sentence embedding
+    - Salida estructurada | Structured output
+  - 3 · Recuperación y reranking | Retrieval and reranking {recuperacion-y-reranking}
+    - Búsqueda aproximada | Approximate search
+    - Cross-encoder | Cross-encoder
+    - Bi-encoder | Bi-encoder
+    - Query rewriting | Query rewriting
+    - Multi-query retrieval | Multi-query retrieval
+    - Generación aumentada por recuperación | Retrieval-augmented generation
+    - Búsqueda aproximada de vecinos | Approximate nearest neighbor search
+      - HNSW | Hierarchical navigable small world
+      - IVF | Inverted file index
+      - Cuantización de producto | Product quantization
+    - Reordenamiento | Reranking
+      - Codificador cruzado | Cross-encoder
+  - 4 · Herramientas y estado de agente | Tool use and agent state {herramientas-y-estado-de-agente}
+    - Contrato de herramienta | Tool schema
+    - Memoria de sesión | Session memory
+    - Autorización de herramienta | Tool authorization
+    - Límite de pasos | Step limit
+    - Llamada a funciones | Function calling
+    - Agente de IA | AI agent
+      - ReAct | ReAct (prompting) {react-agente-de-ia}
+      - Memoria del agente | Agent memory
+      - Planificación del agente | Agent planning
+  - 5 · Aislar fallos de búsqueda y generación | Isolating retrieval versus generation failures {aislar-fallos-de-busqueda-y-generacion}
+    - Precisión de contexto | Context precision
+    - Exhaustividad de contexto | Context recall
+    - Fidelidad al pasaje | Groundedness
+    - RAGAS | RAGAS
+    - Búsqueda híbrida | Hybrid search
+- MLOps | MLOps
+  - 1 · Versión de modelo | Model versioning {version-de-modelo}
+    - Versión de pesos | Weight revision
+    - Versión de tokenizador | Tokenizer revision
+    - Registro de modelos | Model registry
+    - Linaje de modelos | Model lineage
+    - Pruebas A/B de modelos | A/B testing
+  - 2 · Registro de experimentos | Experiment tracking {registro-de-experimentos}
+    - MLflow | MLflow
+    - Weights and Biases | Weights and Biases
+    - TensorBoard | TensorBoard
+    - TrainingArguments · log | TrainingArguments · log
+      - TrainingArguments.logging_strategy … TrainingArguments.report_to | TrainingArguments.logging_strategy … TrainingArguments.report_to
+        - TrainingArguments.logging_strategy | TrainingArguments.logging_strategy
+        - TrainingArguments.logging_steps | TrainingArguments.logging_steps
+        - TrainingArguments.logging_first_step | TrainingArguments.logging_first_step
+        - TrainingArguments.log_on_each_node | TrainingArguments.log_on_each_node
+        - TrainingArguments.logging_nan_inf_filter | TrainingArguments.logging_nan_inf_filter
+        - TrainingArguments.log_level | TrainingArguments.log_level
+        - TrainingArguments.log_level_replica | TrainingArguments.log_level_replica
+        - TrainingArguments.report_to | TrainingArguments.report_to
+      - TrainingArguments.run_name … TrainingArguments.set_logging | TrainingArguments.run_name … TrainingArguments.set_logging
+        - TrainingArguments.run_name | TrainingArguments.run_name
+        - TrainingArguments.project | TrainingArguments.project
+        - TrainingArguments.trackio_space_id | TrainingArguments.trackio_space_id
+        - TrainingArguments.trackio_bucket_id | TrainingArguments.trackio_bucket_id
+        - TrainingArguments.trackio_static_space_id | TrainingArguments.trackio_static_space_id
+        - TrainingArguments.debug | TrainingArguments.debug
+        - TrainingArguments.get_process_log_level | TrainingArguments.get_process_log_level
+        - TrainingArguments.set_logging | TrainingArguments.set_logging
+    - Seguimiento de experimentos | Experiment tracking
+    - Monitorización de modelos | Model monitoring
+  - 3 · Validación antes de publicar | Pre-release validation {validacion-antes-de-publicar}
+    - Pruebas de regresión de modelo | Model regression tests
+    - Conjunto dorado | Golden set
+    - TrainingArguments · eval | TrainingArguments · eval
+      - TrainingArguments.label_smoothing_factor … TrainingArguments.eval_use_gather_object | TrainingArguments.label_smoothing_factor … TrainingArguments.eval_use_gather_object
+        - TrainingArguments.label_smoothing_factor | TrainingArguments.label_smoothing_factor
+        - TrainingArguments.bf16_full_eval | TrainingArguments.bf16_full_eval
+        - TrainingArguments.fp16_full_eval | TrainingArguments.fp16_full_eval
+        - TrainingArguments.eval_strategy | TrainingArguments.eval_strategy
+        - TrainingArguments.eval_steps | TrainingArguments.eval_steps
+        - TrainingArguments.eval_delay | TrainingArguments.eval_delay
+        - TrainingArguments.per_device_eval_batch_size | TrainingArguments.per_device_eval_batch_size
+        - TrainingArguments.prediction_loss_only | TrainingArguments.prediction_loss_only
+        - TrainingArguments.eval_on_start | TrainingArguments.eval_on_start
+        - TrainingArguments.eval_do_concat_batches | TrainingArguments.eval_do_concat_batches
+        - TrainingArguments.eval_use_gather_object | TrainingArguments.eval_use_gather_object
+      - TrainingArguments.eval_accumulation_steps … TrainingArguments.set_testing | TrainingArguments.eval_accumulation_steps … TrainingArguments.set_testing
+        - TrainingArguments.eval_accumulation_steps | TrainingArguments.eval_accumulation_steps
+        - TrainingArguments.include_for_metrics | TrainingArguments.include_for_metrics
+        - TrainingArguments.batch_eval_metrics | TrainingArguments.batch_eval_metrics
+        - TrainingArguments.metric_for_best_model | TrainingArguments.metric_for_best_model
+        - TrainingArguments.label_names | TrainingArguments.label_names
+        - TrainingArguments.skip_memory_metrics | TrainingArguments.skip_memory_metrics
+        - TrainingArguments.do_eval | TrainingArguments.do_eval
+        - TrainingArguments.do_predict | TrainingArguments.do_predict
+        - TrainingArguments.set_evaluate | TrainingArguments.set_evaluate
+        - TrainingArguments.set_testing | TrainingArguments.set_testing
+  - 4 · Deriva y reversión | Model drift and rollback {deriva-y-reversion}
+    - Detección de deriva | Drift detection
+    - Despliegue en sombra | Shadow deployment
+    - Modelo de respaldo | Fallback model
+    - Deriva de datos | Concept drift
+  - 5 · Reproducir una degradación observada | Reproducing an observed degradation {reproducir-una-degradacion-observada}
+    - Instantánea de datos | Data snapshot
+    - Semilla del ensayo | Run seed
+    - Registro de predicción | Prediction log
+    - Comparación de versiones | Version comparison
+    - Evaluación continua | Continuous evaluation

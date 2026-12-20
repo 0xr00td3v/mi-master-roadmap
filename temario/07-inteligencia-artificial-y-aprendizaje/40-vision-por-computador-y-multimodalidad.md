@@ -2,99 +2,441 @@
 area: 40
 base: 32, 35
 prueba: Compara un clasificador de imágenes con una referencia simple y mide cómo cambia al variar luz, recorte y fondo.
-materiales: 153, 154, 163
+materiales: 153, 154, 163, 450, 465, 466
 ---
 # Visión por computador y multimodalidad | Computer vision and multimodality
 
 - Visión clásica | Classical computer vision
-  - 1 · Intensidad e histograma | Intensity and histogram
-  - 2 · Filtros y bordes | Filters and edge detection
-  - 3 · Puntos clave y descriptores | Keypoints and descriptors
-  - 4 · Correspondencias robustas | Robust matching and RANSAC
-  - 5 · Medir invariancia a iluminación | Illumination invariance
-  - Convolución | Convolution
-  - Detección de bordes | Edge detection
-    - Operador de Sobel | Sobel operator
-    - Detector de Canny | Canny edge detector
-  - Segmentación de imágenes | Image segmentation
-  - Detección de objetos | Object detection
-  - Visión por computador | Computer vision
-  - Procesamiento digital de imágenes | Digital image processing
-  - Ecualización del histograma | Histogram equalization
-  - Umbralización | Thresholding (image processing)
-    - Método de Otsu | Otsu's method
-  - Filtro gaussiano | Gaussian blur
-  - Transformada de Hough | Hough transform
-  - Morfología matemática | Mathematical morphology
-  - Detector de esquinas de Harris | Harris corner detector
-  - SIFT | Scale-invariant feature transform
-  - ORB | Oriented FAST and rotated BRIEF
-  - RANSAC | Random sample consensus
-  - Pirámide de imágenes | Pyramid (image processing)
-  - OpenCV
+  - 1 · Intensidad e histograma | Intensity and histogram {intensidad-e-histograma}
+    - Imagen en gris | Grayscale image
+    - Histograma de intensidad | Intensity histogram
+    - Umbral de Otsu | Otsu's method
+    - Convolución | Convolution {convolucion-vision-clasica}
+    - Ecualización del histograma | Histogram equalization
+  - 2 · Filtros y bordes | Filters and edge detection {filtros-y-bordes}
+    - Detectores de borde | Edge operators
+      - Sobel | Sobel
+      - Prewitt | Prewitt
+      - Roberts | Roberts
+      - Canny | Canny
+      - Scharr | Scharr
+      - LoG | LoG {log-a40}
+    - Suavizado gaussiano | Gaussian smoothing
+    - Filtrado bilateral | Bilateral filtering
+    - Detección de bordes | Edge detection
+      - Operador de Sobel | Sobel operator
+      - Detector de Canny | Canny edge detector
+    - Segmentación de imágenes | Image segmentation
+    - Detección de objetos | Object detection
+    - Procesamiento digital de imágenes | Digital image processing
+    - Detector de esquinas de Harris | Harris corner detector
+  - 3 · Puntos clave y descriptores | Keypoints and descriptors {puntos-clave-y-descriptores}
+    - skimage.feature | skimage.feature
+      - skimage.feature.blob_dog … skimage.feature.corner_peaks | skimage.feature.blob_dog … skimage.feature.corner_peaks
+        - skimage.feature.blob_dog | skimage.feature.blob_dog
+        - skimage.feature.blob_doh | skimage.feature.blob_doh
+        - skimage.feature.blob_log | skimage.feature.blob_log
+        - skimage.feature.canny | skimage.feature.canny
+        - skimage.feature.corner_fast | skimage.feature.corner_fast
+        - skimage.feature.corner_foerstner | skimage.feature.corner_foerstner
+        - skimage.feature.corner_harris | skimage.feature.corner_harris
+        - skimage.feature.corner_kitchen_rosenfeld | skimage.feature.corner_kitchen_rosenfeld
+        - skimage.feature.corner_moravec | skimage.feature.corner_moravec
+        - skimage.feature.corner_orientations | skimage.feature.corner_orientations
+        - skimage.feature.corner_peaks | skimage.feature.corner_peaks
+      - skimage.feature.corner_shi_tomasi … skimage.feature.hessian_matrix | skimage.feature.corner_shi_tomasi … skimage.feature.hessian_matrix
+        - skimage.feature.corner_shi_tomasi | skimage.feature.corner_shi_tomasi
+        - skimage.feature.corner_subpix | skimage.feature.corner_subpix
+        - skimage.feature.daisy | skimage.feature.daisy
+        - skimage.feature.draw_haar_like_feature | skimage.feature.draw_haar_like_feature
+        - skimage.feature.draw_multiblock_lbp | skimage.feature.draw_multiblock_lbp
+        - skimage.feature.fisher_vector | skimage.feature.fisher_vector
+        - skimage.feature.graycomatrix | skimage.feature.graycomatrix
+        - skimage.feature.graycoprops | skimage.feature.graycoprops
+        - skimage.feature.haar_like_feature | skimage.feature.haar_like_feature
+        - skimage.feature.haar_like_feature_coord | skimage.feature.haar_like_feature_coord
+        - skimage.feature.hessian_matrix | skimage.feature.hessian_matrix
+      - skimage.feature.hessian_matrix_det … skimage.feature.plot_matched_features | skimage.feature.hessian_matrix_det … skimage.feature.plot_matched_features
+        - skimage.feature.hessian_matrix_det | skimage.feature.hessian_matrix_det
+        - skimage.feature.hessian_matrix_eigvals | skimage.feature.hessian_matrix_eigvals
+        - skimage.feature.hog | skimage.feature.hog
+        - skimage.feature.learn_gmm | skimage.feature.learn_gmm
+        - skimage.feature.local_binary_pattern | skimage.feature.local_binary_pattern
+        - skimage.feature.match_descriptors | skimage.feature.match_descriptors
+        - skimage.feature.match_template | skimage.feature.match_template
+        - skimage.feature.multiblock_lbp | skimage.feature.multiblock_lbp
+        - skimage.feature.multiscale_basic_features | skimage.feature.multiscale_basic_features
+        - skimage.feature.peak_local_max | skimage.feature.peak_local_max
+        - skimage.feature.plot_matched_features | skimage.feature.plot_matched_features
+      - skimage.feature.shape_index … skimage.feature.SIFT | skimage.feature.shape_index … skimage.feature.SIFT
+        - skimage.feature.shape_index | skimage.feature.shape_index
+        - skimage.feature.structure_tensor | skimage.feature.structure_tensor
+        - skimage.feature.structure_tensor_eigenvalues | skimage.feature.structure_tensor_eigenvalues
+        - skimage.feature.BRIEF | skimage.feature.BRIEF
+        - skimage.feature.CENSURE | skimage.feature.CENSURE
+        - skimage.feature.Cascade | skimage.feature.Cascade
+        - skimage.feature.ORB | skimage.feature.ORB
+        - skimage.feature.SIFT | skimage.feature.SIFT
+    - Detectores locales | Local detectors
+      - Harris | Harris
+      - FAST | FAST
+      - DoG | DoG
+      - Shi-Tomasi | Shi-Tomasi
+    - Descriptores locales | Local descriptors
+      - SIFT | SIFT {sift-a40}
+      - SURF | SURF
+      - ORB | ORB {orb-a40}
+      - BRIEF | BRIEF
+      - HOG | HOG
+    - Umbralización | Thresholding (image processing)
+      - Método de Otsu | Otsu's method
+    - Transformada de Hough | Hough transform
+    - Morfología matemática | Mathematical morphology
+  - 4 · Correspondencias robustas | Robust matching and RANSAC {correspondencias-robustas}
+    - RANSAC | Random sample consensus
+    - PROSAC | PROSAC
+    - M-estimación | M-estimator
+    - Prueba de razón | Ratio test
+    - SIFT | Scale-invariant feature transform
+    - ORB | Oriented FAST and rotated BRIEF
+    - OpenCV | OpenCV
+  - 5 · Medir invariancia a iluminación | Illumination invariance {medir-invariancia-a-iluminacion}
+    - Repetibilidad de puntos | Keypoint repeatability
+    - Constancia de color | Color constancy
+    - Invariancia fotométrica | Photometric invariance
+    - Visión por computador | Computer vision
+    - Filtro gaussiano | Gaussian blur
+    - Pirámide de imágenes | Pyramid (image processing)
 - Geometría visual | Geometric computer vision
-  - 1 · Proyección | Projection
-  - 2 · Calibración de cámara | Camera calibration
-  - 3 · Estéreo y profundidad | Stereo vision and depth
-  - 4 · Estructura a partir del movimiento | Structure from motion
-  - 5 · Medir error de reproyección | Reprojection error
-  - Modelo de cámara estenopeica | Pinhole camera model
-  - Parámetros intrínsecos y extrínsecos | Camera resectioning
-  - Distorsión de lente | Distortion (optics)
-  - Homografía | Homography (computer vision)
-  - Geometría epipolar | Epipolar geometry
-    - Matriz fundamental | Fundamental matrix (computer vision)
-    - Matriz esencial | Essential matrix
-  - Visión estéreo | Computer stereo vision
-  - Triangulación | Triangulation (computer vision)
-  - Ajuste de haces | Bundle adjustment
-  - Odometría visual | Visual odometry
-  - Campos de radiancia neuronales | Neural radiance field
-  - Gaussian splatting
+  - 1 · Proyección | Projection {proyeccion}
+    - Modelo estenopeico | Pinhole camera model
+    - Punto principal | Principal point
+    - Distancia focal | Focal length
+    - Coordenadas de imagen | Image coordinates
+  - 2 · Calibración de cámara | Camera calibration {calibracion-de-camara}
+    - Matriz intrínseca | Intrinsic matrix
+    - Parámetros extrínsecos | Extrinsic parameters
+    - Distorsión radial | Radial distortion
+    - Distorsión tangencial | Tangential distortion
+    - Zhang | Zhang
+    - Modelo de cámara estenopeica | Pinhole camera model
+    - Parámetros intrínsecos y extrínsecos | Camera resectioning
+    - Distorsión de lente | Distortion (optics)
+  - 3 · Estéreo y profundidad | Stereo vision and depth {estereo-y-profundidad}
+    - Geometría epipolar | Epipolar geometry
+      - Matriz fundamental | Fundamental matrix (computer vision)
+      - Matriz esencial | Essential matrix
+      - Epipolo | Epipole
+      - Rectificación estéreo | Stereo rectification
+    - Mapa de disparidad | Disparity map
+    - Triangulación multivista | Triangulation
+    - Homografía | Homography (computer vision)
+    - Visión estéreo | Computer stereo vision
+    - Odometría visual | Visual odometry
+  - 4 · Estructura a partir del movimiento | Structure from motion {estructura-a-partir-del-movimiento}
+    - Ajuste de haces | Bundle adjustment
+    - PnP | PnP {pnp-a40}
+    - SLAM visual | Visual SLAM
+    - COLMAP | COLMAP
+    - Triangulación | Triangulation (computer vision)
+  - 5 · Medir error de reproyección | Reprojection error {medir-error-de-reproyeccion}
+    - RMSE de píxeles | Pixel RMSE
+    - Distancia de Sampson | Sampson distance
+    - Error de transferencia simétrica | Symmetric transfer error
+    - Campos de radiancia neuronales | Neural radiance field
+    - Gaussian splatting | Gaussian splatting
 - Reconocimiento | Visual recognition
-  - 1 · Clases de imagen | Image classification
-  - 2 · CNN y transferencia | CNN and transfer learning
-  - 3 · Detección y segmentación | Object detection and image segmentation
-  - 4 · Transformers visuales | Vision transformer
-  - 5 · Evaluar generalización entre dominios | Domain generalization
-  - ImageNet
-  - Clasificación de imágenes | Image classification
-  - Detección de objetos | Object detection
-    - R-CNN | Region Based Convolutional Neural Networks
-    - YOLO | You Only Look Once
-    - Supresión de no máximos | Non-maximum suppression
-    - Intersección sobre unión | Jaccard index
-  - Segmentación de imágenes | Image segmentation
-    - Segmentación semántica | Semantic segmentation
-    - Segmentación de instancias | Instance segmentation
-    - Segment Anything | Segment Anything Model
-  - Reconocimiento facial | Facial recognition system
-  - Estimación de pose humana | Pose estimation
+  - 1 · Clases de imagen | Image classification {clases-de-imagen}
+    - ImageNet | ImageNet
+    - CIFAR-10 | CIFAR-10
+    - CIFAR-100 | CIFAR-100
+    - COCO | COCO
+    - Pascal VOC | Pascal VOC
+    - Clasificación de imágenes | Image classification
+    - Estimación de pose humana | Pose estimation
+  - 2 · CNN y transferencia | CNN and transfer learning {cnn-y-transferencia}
+    - TorchVision · Classification | TorchVision · Classification
+      - torchvision.models.AlexNet_Weights … torchvision.models.EfficientNet_B2_Weights | torchvision.models.AlexNet_Weights … torchvision.models.EfficientNet_B2_Weights
+        - torchvision.models.AlexNet_Weights | torchvision.models.AlexNet_Weights
+        - torchvision.models.ConvNeXt_Base_Weights | torchvision.models.ConvNeXt_Base_Weights
+        - torchvision.models.ConvNeXt_Large_Weights | torchvision.models.ConvNeXt_Large_Weights
+        - torchvision.models.ConvNeXt_Small_Weights | torchvision.models.ConvNeXt_Small_Weights
+        - torchvision.models.ConvNeXt_Tiny_Weights | torchvision.models.ConvNeXt_Tiny_Weights
+        - torchvision.models.DenseNet121_Weights | torchvision.models.DenseNet121_Weights
+        - torchvision.models.DenseNet161_Weights | torchvision.models.DenseNet161_Weights
+        - torchvision.models.DenseNet169_Weights | torchvision.models.DenseNet169_Weights
+        - torchvision.models.DenseNet201_Weights | torchvision.models.DenseNet201_Weights
+        - torchvision.models.EfficientNet_B0_Weights | torchvision.models.EfficientNet_B0_Weights
+        - torchvision.models.EfficientNet_B1_Weights | torchvision.models.EfficientNet_B1_Weights
+        - torchvision.models.EfficientNet_B2_Weights | torchvision.models.EfficientNet_B2_Weights
+      - torchvision.models.EfficientNet_B3_Weights … torchvision.models.MNASNet0_75_Weights | torchvision.models.EfficientNet_B3_Weights … torchvision.models.MNASNet0_75_Weights
+        - torchvision.models.EfficientNet_B3_Weights | torchvision.models.EfficientNet_B3_Weights
+        - torchvision.models.EfficientNet_B4_Weights | torchvision.models.EfficientNet_B4_Weights
+        - torchvision.models.EfficientNet_B5_Weights | torchvision.models.EfficientNet_B5_Weights
+        - torchvision.models.EfficientNet_B6_Weights | torchvision.models.EfficientNet_B6_Weights
+        - torchvision.models.EfficientNet_B7_Weights | torchvision.models.EfficientNet_B7_Weights
+        - torchvision.models.EfficientNet_V2_L_Weights | torchvision.models.EfficientNet_V2_L_Weights
+        - torchvision.models.EfficientNet_V2_M_Weights | torchvision.models.EfficientNet_V2_M_Weights
+        - torchvision.models.EfficientNet_V2_S_Weights | torchvision.models.EfficientNet_V2_S_Weights
+        - torchvision.models.GoogLeNet_Weights | torchvision.models.GoogLeNet_Weights
+        - torchvision.models.Inception_V3_Weights | torchvision.models.Inception_V3_Weights
+        - torchvision.models.MNASNet0_5_Weights | torchvision.models.MNASNet0_5_Weights
+        - torchvision.models.MNASNet0_75_Weights | torchvision.models.MNASNet0_75_Weights
+      - torchvision.models.MNASNet1_0_Weights … torchvision.models.RegNet_X_800MF_Weights | torchvision.models.MNASNet1_0_Weights … torchvision.models.RegNet_X_800MF_Weights
+        - torchvision.models.MNASNet1_0_Weights | torchvision.models.MNASNet1_0_Weights
+        - torchvision.models.MNASNet1_3_Weights | torchvision.models.MNASNet1_3_Weights
+        - torchvision.models.MaxVit_T_Weights | torchvision.models.MaxVit_T_Weights
+        - torchvision.models.MobileNet_V2_Weights | torchvision.models.MobileNet_V2_Weights
+        - torchvision.models.MobileNet_V3_Large_Weights | torchvision.models.MobileNet_V3_Large_Weights
+        - torchvision.models.MobileNet_V3_Small_Weights | torchvision.models.MobileNet_V3_Small_Weights
+        - torchvision.models.RegNet_X_16GF_Weights | torchvision.models.RegNet_X_16GF_Weights
+        - torchvision.models.RegNet_X_1_6GF_Weights | torchvision.models.RegNet_X_1_6GF_Weights
+        - torchvision.models.RegNet_X_32GF_Weights | torchvision.models.RegNet_X_32GF_Weights
+        - torchvision.models.RegNet_X_3_2GF_Weights | torchvision.models.RegNet_X_3_2GF_Weights
+        - torchvision.models.RegNet_X_400MF_Weights | torchvision.models.RegNet_X_400MF_Weights
+        - torchvision.models.RegNet_X_800MF_Weights | torchvision.models.RegNet_X_800MF_Weights
+      - torchvision.models.RegNet_X_8GF_Weights … torchvision.models.ResNeXt50_32X4D_Weights | torchvision.models.RegNet_X_8GF_Weights … torchvision.models.ResNeXt50_32X4D_Weights
+        - torchvision.models.RegNet_X_8GF_Weights | torchvision.models.RegNet_X_8GF_Weights
+        - torchvision.models.RegNet_Y_128GF_Weights | torchvision.models.RegNet_Y_128GF_Weights
+        - torchvision.models.RegNet_Y_16GF_Weights | torchvision.models.RegNet_Y_16GF_Weights
+        - torchvision.models.RegNet_Y_1_6GF_Weights | torchvision.models.RegNet_Y_1_6GF_Weights
+        - torchvision.models.RegNet_Y_32GF_Weights | torchvision.models.RegNet_Y_32GF_Weights
+        - torchvision.models.RegNet_Y_3_2GF_Weights | torchvision.models.RegNet_Y_3_2GF_Weights
+        - torchvision.models.RegNet_Y_400MF_Weights | torchvision.models.RegNet_Y_400MF_Weights
+        - torchvision.models.RegNet_Y_800MF_Weights | torchvision.models.RegNet_Y_800MF_Weights
+        - torchvision.models.RegNet_Y_8GF_Weights | torchvision.models.RegNet_Y_8GF_Weights
+        - torchvision.models.ResNeXt101_32X8D_Weights | torchvision.models.ResNeXt101_32X8D_Weights
+        - torchvision.models.ResNeXt101_64X4D_Weights | torchvision.models.ResNeXt101_64X4D_Weights
+        - torchvision.models.ResNeXt50_32X4D_Weights | torchvision.models.ResNeXt50_32X4D_Weights
+      - torchvision.models.ResNet101_Weights … torchvision.models.Swin_B_Weights | torchvision.models.ResNet101_Weights … torchvision.models.Swin_B_Weights
+        - torchvision.models.ResNet101_Weights | torchvision.models.ResNet101_Weights
+        - torchvision.models.ResNet152_Weights | torchvision.models.ResNet152_Weights
+        - torchvision.models.ResNet18_Weights | torchvision.models.ResNet18_Weights
+        - torchvision.models.ResNet34_Weights | torchvision.models.ResNet34_Weights
+        - torchvision.models.ResNet50_Weights | torchvision.models.ResNet50_Weights
+        - torchvision.models.ShuffleNet_V2_X0_5_Weights | torchvision.models.ShuffleNet_V2_X0_5_Weights
+        - torchvision.models.ShuffleNet_V2_X1_0_Weights | torchvision.models.ShuffleNet_V2_X1_0_Weights
+        - torchvision.models.ShuffleNet_V2_X1_5_Weights | torchvision.models.ShuffleNet_V2_X1_5_Weights
+        - torchvision.models.ShuffleNet_V2_X2_0_Weights | torchvision.models.ShuffleNet_V2_X2_0_Weights
+        - torchvision.models.SqueezeNet1_0_Weights | torchvision.models.SqueezeNet1_0_Weights
+        - torchvision.models.SqueezeNet1_1_Weights | torchvision.models.SqueezeNet1_1_Weights
+        - torchvision.models.Swin_B_Weights | torchvision.models.Swin_B_Weights
+      - torchvision.models.Swin_S_Weights … torchvision.models.VGG19_BN_Weights | torchvision.models.Swin_S_Weights … torchvision.models.VGG19_BN_Weights
+        - torchvision.models.Swin_S_Weights | torchvision.models.Swin_S_Weights
+        - torchvision.models.Swin_T_Weights | torchvision.models.Swin_T_Weights
+        - torchvision.models.Swin_V2_B_Weights | torchvision.models.Swin_V2_B_Weights
+        - torchvision.models.Swin_V2_S_Weights | torchvision.models.Swin_V2_S_Weights
+        - torchvision.models.Swin_V2_T_Weights | torchvision.models.Swin_V2_T_Weights
+        - torchvision.models.VGG11_BN_Weights | torchvision.models.VGG11_BN_Weights
+        - torchvision.models.VGG11_Weights | torchvision.models.VGG11_Weights
+        - torchvision.models.VGG13_BN_Weights | torchvision.models.VGG13_BN_Weights
+        - torchvision.models.VGG13_Weights | torchvision.models.VGG13_Weights
+        - torchvision.models.VGG16_BN_Weights | torchvision.models.VGG16_BN_Weights
+        - torchvision.models.VGG16_Weights | torchvision.models.VGG16_Weights
+        - torchvision.models.VGG19_BN_Weights | torchvision.models.VGG19_BN_Weights
+      - torchvision.models.VGG19_Weights … torchvision.models.quantization.MobileNet_V3_Large_QuantizedWeights | torchvision.models.VGG19_Weights … torchvision.models.quantization.MobileNet_V3_Large_QuantizedWeights
+        - torchvision.models.VGG19_Weights | torchvision.models.VGG19_Weights
+        - torchvision.models.ViT_B_16_Weights | torchvision.models.ViT_B_16_Weights
+        - torchvision.models.ViT_B_32_Weights | torchvision.models.ViT_B_32_Weights
+        - torchvision.models.ViT_H_14_Weights | torchvision.models.ViT_H_14_Weights
+        - torchvision.models.ViT_L_16_Weights | torchvision.models.ViT_L_16_Weights
+        - torchvision.models.ViT_L_32_Weights | torchvision.models.ViT_L_32_Weights
+        - torchvision.models.Wide_ResNet101_2_Weights | torchvision.models.Wide_ResNet101_2_Weights
+        - torchvision.models.Wide_ResNet50_2_Weights | torchvision.models.Wide_ResNet50_2_Weights
+        - torchvision.models.quantization.GoogLeNet_QuantizedWeights | torchvision.models.quantization.GoogLeNet_QuantizedWeights
+        - torchvision.models.quantization.Inception_V3_QuantizedWeights | torchvision.models.quantization.Inception_V3_QuantizedWeights
+        - torchvision.models.quantization.MobileNet_V2_QuantizedWeights | torchvision.models.quantization.MobileNet_V2_QuantizedWeights
+        - torchvision.models.quantization.MobileNet_V3_Large_QuantizedWeights | torchvision.models.quantization.MobileNet_V3_Large_QuantizedWeights
+      - torchvision.models.quantization.ResNeXt101_32X8D_QuantizedWeights … torchvision.models.quantization.ShuffleNet_V2_X2_0_QuantizedWeights | torchvision.models.quantization.ResNeXt101_32X8D_QuantizedWeights … torchvision.models.quantization.ShuffleNet_V2_X2_0_QuantizedWeights
+        - torchvision.models.quantization.ResNeXt101_32X8D_QuantizedWeights | torchvision.models.quantization.ResNeXt101_32X8D_QuantizedWeights
+        - torchvision.models.quantization.ResNeXt101_64X4D_QuantizedWeights | torchvision.models.quantization.ResNeXt101_64X4D_QuantizedWeights
+        - torchvision.models.quantization.ResNet18_QuantizedWeights | torchvision.models.quantization.ResNet18_QuantizedWeights
+        - torchvision.models.quantization.ResNet50_QuantizedWeights | torchvision.models.quantization.ResNet50_QuantizedWeights
+        - torchvision.models.quantization.ShuffleNet_V2_X0_5_QuantizedWeights | torchvision.models.quantization.ShuffleNet_V2_X0_5_QuantizedWeights
+        - torchvision.models.quantization.ShuffleNet_V2_X1_0_QuantizedWeights | torchvision.models.quantization.ShuffleNet_V2_X1_0_QuantizedWeights
+        - torchvision.models.quantization.ShuffleNet_V2_X1_5_QuantizedWeights | torchvision.models.quantization.ShuffleNet_V2_X1_5_QuantizedWeights
+        - torchvision.models.quantization.ShuffleNet_V2_X2_0_QuantizedWeights | torchvision.models.quantization.ShuffleNet_V2_X2_0_QuantizedWeights
+    - Extracción congelada | Frozen feature extraction
+    - Ajuste de última capa | Last-layer fine-tuning
+  - 3 · Detección y segmentación | Object detection and image segmentation {deteccion-y-segmentacion}
+    - TorchVision · Semantic Segmentation | TorchVision · Semantic Segmentation
+      - torchvision.models.segmentation.DeepLabV3_MobileNet_V3_Large_Weights | torchvision.models.segmentation.DeepLabV3_MobileNet_V3_Large_Weights
+      - torchvision.models.segmentation.DeepLabV3_ResNet101_Weights | torchvision.models.segmentation.DeepLabV3_ResNet101_Weights
+      - torchvision.models.segmentation.DeepLabV3_ResNet50_Weights | torchvision.models.segmentation.DeepLabV3_ResNet50_Weights
+      - torchvision.models.segmentation.FCN_ResNet101_Weights | torchvision.models.segmentation.FCN_ResNet101_Weights
+      - torchvision.models.segmentation.FCN_ResNet50_Weights | torchvision.models.segmentation.FCN_ResNet50_Weights
+      - torchvision.models.segmentation.LRASPP_MobileNet_V3_Large_Weights | torchvision.models.segmentation.LRASPP_MobileNet_V3_Large_Weights
+    - TorchVision · Object Detection, Instance Segmentation and Person Keypoint Detection | TorchVision · Object Detection, Instance Segmentation and Person Keypoint Detection
+      - torchvision.models.detection.FCOS_ResNet50_FPN_Weights | torchvision.models.detection.FCOS_ResNet50_FPN_Weights
+      - torchvision.models.detection.FasterRCNN_MobileNet_V3_Large_320_FPN_Weights | torchvision.models.detection.FasterRCNN_MobileNet_V3_Large_320_FPN_Weights
+      - torchvision.models.detection.FasterRCNN_MobileNet_V3_Large_FPN_Weights | torchvision.models.detection.FasterRCNN_MobileNet_V3_Large_FPN_Weights
+      - torchvision.models.detection.FasterRCNN_ResNet50_FPN_V2_Weights | torchvision.models.detection.FasterRCNN_ResNet50_FPN_V2_Weights
+      - torchvision.models.detection.FasterRCNN_ResNet50_FPN_Weights | torchvision.models.detection.FasterRCNN_ResNet50_FPN_Weights
+      - torchvision.models.detection.RetinaNet_ResNet50_FPN_V2_Weights | torchvision.models.detection.RetinaNet_ResNet50_FPN_V2_Weights
+      - torchvision.models.detection.RetinaNet_ResNet50_FPN_Weights | torchvision.models.detection.RetinaNet_ResNet50_FPN_Weights
+      - torchvision.models.detection.SSD300_VGG16_Weights | torchvision.models.detection.SSD300_VGG16_Weights
+      - torchvision.models.detection.SSDLite320_MobileNet_V3_Large_Weights | torchvision.models.detection.SSDLite320_MobileNet_V3_Large_Weights
+      - torchvision.models.detection.MaskRCNN_ResNet50_FPN_V2_Weights | torchvision.models.detection.MaskRCNN_ResNet50_FPN_V2_Weights
+      - torchvision.models.detection.MaskRCNN_ResNet50_FPN_Weights | torchvision.models.detection.MaskRCNN_ResNet50_FPN_Weights
+      - torchvision.models.detection.KeypointRCNN_ResNet50_FPN_Weights | torchvision.models.detection.KeypointRCNN_ResNet50_FPN_Weights
+    - skimage.segmentation | skimage.segmentation
+      - skimage.segmentation.active_contour … skimage.segmentation.flood_fill | skimage.segmentation.active_contour … skimage.segmentation.flood_fill
+        - skimage.segmentation.active_contour | skimage.segmentation.active_contour
+        - skimage.segmentation.chan_vese | skimage.segmentation.chan_vese
+        - skimage.segmentation.checkerboard_level_set | skimage.segmentation.checkerboard_level_set
+        - skimage.segmentation.clear_border | skimage.segmentation.clear_border
+        - skimage.segmentation.disk_level_set | skimage.segmentation.disk_level_set
+        - skimage.segmentation.expand_labels | skimage.segmentation.expand_labels
+        - skimage.segmentation.felzenszwalb | skimage.segmentation.felzenszwalb
+        - skimage.segmentation.find_boundaries | skimage.segmentation.find_boundaries
+        - skimage.segmentation.flood | skimage.segmentation.flood
+        - skimage.segmentation.flood_fill | skimage.segmentation.flood_fill
+      - skimage.segmentation.inverse_gaussian_gradient … skimage.segmentation.watershed | skimage.segmentation.inverse_gaussian_gradient … skimage.segmentation.watershed
+        - skimage.segmentation.inverse_gaussian_gradient | skimage.segmentation.inverse_gaussian_gradient
+        - skimage.segmentation.join_segmentations | skimage.segmentation.join_segmentations
+        - skimage.segmentation.mark_boundaries | skimage.segmentation.mark_boundaries
+        - skimage.segmentation.morphological_chan_vese | skimage.segmentation.morphological_chan_vese
+        - skimage.segmentation.morphological_geodesic_active_contour | skimage.segmentation.morphological_geodesic_active_contour
+        - skimage.segmentation.quickshift | skimage.segmentation.quickshift
+        - skimage.segmentation.random_walker | skimage.segmentation.random_walker
+        - skimage.segmentation.relabel_sequential | skimage.segmentation.relabel_sequential
+        - skimage.segmentation.slic | skimage.segmentation.slic
+        - skimage.segmentation.watershed | skimage.segmentation.watershed
+    - Detectores de objetos | Object detectors
+      - R-CNN | R-CNN {r-cnn-a40}
+      - Faster R-CNN | Faster R-CNN
+      - SSD | SSD
+      - YOLO | YOLO {yolo-a40}
+      - RetinaNet | RetinaNet
+      - DETR | DETR
+    - Segmentadores | Segmentation models
+      - U-Net | U-Net {u-net-a40}
+      - Mask R-CNN | Mask R-CNN
+      - DeepLab | DeepLab
+      - SAM | SAM
+    - Detección de objetos | Object detection {deteccion-de-objetos-reconocimiento}
+      - R-CNN | Region Based Convolutional Neural Networks
+      - YOLO | You Only Look Once
+      - Supresión de no máximos | Non-maximum suppression
+      - Intersección sobre unión | Jaccard index
+    - Segmentación de imágenes | Image segmentation {segmentacion-de-imagenes-reconocimiento}
+      - Segmentación semántica | Semantic segmentation
+      - Segmentación de instancias | Instance segmentation
+      - Segment Anything | Segment Anything Model
+  - 4 · Transformers visuales | Vision transformer {transformers-visuales}
+    - Transformers · Visión | Transformers · Vision
+      - transformers.AutoModelForMaskGeneration … transformers.AutoModelForMaskedImageModeling | transformers.AutoModelForMaskGeneration … transformers.AutoModelForMaskedImageModeling
+        - transformers.AutoModelForMaskGeneration | transformers.AutoModelForMaskGeneration
+        - transformers.AutoModelForDepthEstimation | transformers.AutoModelForDepthEstimation
+        - transformers.AutoModelForNormalEstimation | transformers.AutoModelForNormalEstimation
+        - transformers.AutoModelForPointmapEstimation | transformers.AutoModelForPointmapEstimation
+        - transformers.AutoModelForImageMatting | transformers.AutoModelForImageMatting
+        - transformers.AutoModelForImageClassification | transformers.AutoModelForImageClassification
+        - transformers.AutoModelForVideoClassification | transformers.AutoModelForVideoClassification
+        - transformers.AutoModelForPoseEstimation | transformers.AutoModelForPoseEstimation
+        - transformers.AutoModelForKeypointDetection | transformers.AutoModelForKeypointDetection
+        - transformers.AutoModelForKeypointMatching | transformers.AutoModelForKeypointMatching
+        - transformers.AutoModelForMaskedImageModeling | transformers.AutoModelForMaskedImageModeling
+      - transformers.AutoModelForObjectDetection … transformers.AutoModelForImageTextToText | transformers.AutoModelForObjectDetection … transformers.AutoModelForImageTextToText
+        - transformers.AutoModelForObjectDetection | transformers.AutoModelForObjectDetection
+        - transformers.AutoModelForImageSegmentation | transformers.AutoModelForImageSegmentation
+        - transformers.AutoModelForImageToImage | transformers.AutoModelForImageToImage
+        - transformers.AutoModelForSemanticSegmentation | transformers.AutoModelForSemanticSegmentation
+        - transformers.AutoModelForInstanceSegmentation | transformers.AutoModelForInstanceSegmentation
+        - transformers.AutoModelForUniversalSegmentation | transformers.AutoModelForUniversalSegmentation
+        - transformers.AutoModelForZeroShotImageClassification | transformers.AutoModelForZeroShotImageClassification
+        - transformers.AutoModelForZeroShotObjectDetection | transformers.AutoModelForZeroShotObjectDetection
+        - transformers.AutoModelForVisualQuestionAnswering | transformers.AutoModelForVisualQuestionAnswering {transformers-automodelforvisualquestionanswering-a40}
+        - transformers.AutoModelForImageTextToText | transformers.AutoModelForImageTextToText
+    - ViT | ViT
+    - Swin Transformer | Swin Transformer
+    - DeiT | DeiT
+    - BEiT | BEiT
+    - DINOv2 | DINOv2
+    - Reconocimiento facial | Facial recognition system
+  - 5 · Evaluar generalización entre dominios | Domain generalization {evaluar-generalizacion-entre-dominios}
+    - ImageNet-C | ImageNet-C
+    - ImageNet-R | ImageNet-R
+    - ImageNet-A | ImageNet-A
+    - mIoU | mIoU
+    - mAP | mAP {map-a40}
+    - AUROC | AUROC
 - Vídeo | Video analysis
-  - 1 · Cuadros y movimiento | Frames and motion
-  - 2 · Flujo óptico | Optical flow
+  - 1 · Cuadros y movimiento | Frames and motion {cuadros-y-movimiento}
+    - Diferencia de cuadros | Frame differencing
+    - Estimación de movimiento | Motion estimation
+    - Trayectoria de punto | Point track
+    - Sustracción de fondo | Foreground detection
+  - 2 · Flujo óptico | Optical flow {flujo-optico}
     - Método de Lucas-Kanade | Lucas–Kanade method
-  - 3 · Seguimiento de objetos | Object tracking
-  - 4 · Modelos espaciotemporales | Spatiotemporal models
-  - 5 · Medir consistencia de trayectorias | Trajectory consistency
-  - Sustracción de fondo | Foreground detection
-  - Seguimiento de vídeo | Video tracking
-    - Filtro de Kalman en seguimiento | Kalman filter tracking
-    - SORT | Simple online and realtime tracking
-  - Reconocimiento de acciones | Activity recognition
-  - Convoluciones 3D | 3D convolutional neural network
-  - Compresión de vídeo | Video compression
+    - Horn-Schunck | Horn-Schunck
+    - Farnebäck | Farnebäck
+    - RAFT | RAFT {raft-a40}
+    - PWC-Net | PWC-Net
+  - 3 · Seguimiento de objetos | Object tracking {seguimiento-de-objetos}
+    - SORT | SORT {sort-a40}
+    - DeepSORT | DeepSORT
+    - ByteTrack | ByteTrack
+    - BoT-SORT | BoT-SORT
+    - Seguimiento de vídeo | Video tracking
+      - Filtro de Kalman en seguimiento | Kalman filter tracking
+      - SORT | Simple online and realtime tracking
+    - Reconocimiento de acciones | Activity recognition
+  - 4 · Modelos espaciotemporales | Spatiotemporal models {modelos-espaciotemporales}
+    - TorchVision · Video Classification | TorchVision · Video Classification
+      - torchvision.models.video.MC3_18_Weights | torchvision.models.video.MC3_18_Weights
+      - torchvision.models.video.MViT_V1_B_Weights | torchvision.models.video.MViT_V1_B_Weights
+      - torchvision.models.video.MViT_V2_S_Weights | torchvision.models.video.MViT_V2_S_Weights
+      - torchvision.models.video.R2Plus1D_18_Weights | torchvision.models.video.R2Plus1D_18_Weights
+      - torchvision.models.video.R3D_18_Weights | torchvision.models.video.R3D_18_Weights
+      - torchvision.models.video.S3D_Weights | torchvision.models.video.S3D_Weights
+      - torchvision.models.video.Swin3D_B_Weights | torchvision.models.video.Swin3D_B_Weights
+      - torchvision.models.video.Swin3D_S_Weights | torchvision.models.video.Swin3D_S_Weights
+      - torchvision.models.video.Swin3D_T_Weights | torchvision.models.video.Swin3D_T_Weights
+    - C3D | C3D
+    - I3D | I3D
+    - SlowFast | SlowFast
+    - TimeSformer | TimeSformer
+    - Convoluciones 3D | 3D convolutional neural network
+  - 5 · Medir consistencia de trayectorias | Trajectory consistency {medir-consistencia-de-trayectorias}
+    - MOTA | MOTA
+    - MOTP | MOTP
+    - IDF1 | IDF1
+    - HOTA | HOTA
+    - ID switches | ID switches
+    - Compresión de vídeo | Video compression
 - Multimodalidad | Multimodal learning
-  - 1 · Pares imagen-texto | Image-text pairs
-  - 2 · Representación conjunta | Joint embedding
-  - 3 · Aprendizaje contrastivo | Contrastive language-image pretraining
-  - 4 · Fusión y atención cruzada | Fusion and cross-attention
-  - 5 · Evaluar dependencia de cada modalidad | Modality dependence
-  - Aprendizaje multimodal | Multimodal learning
-  - CLIP | Contrastive Language-Image Pre-training
-  - Descripción de imágenes | Image captioning
-  - Respuesta visual a preguntas | Visual question answering
-  - Modelo de lenguaje visual | Vision-language model
-  - Generación de imágenes a partir de texto | Text-to-image model
-  - Reconocimiento óptico de caracteres | Optical character recognition
-  - Modelos de audio y texto | Speech-to-text model
+  - 1 · Pares imagen-texto | Image-text pairs {pares-imagen-texto}
+    - Descripción de imagen | Image caption
+    - Texto alternativo | Alt text
+    - Negativo difícil | Hard negative
+    - Par débil | Weak pair
+    - Descripción de imágenes | Image captioning
+    - Respuesta visual a preguntas | Visual question answering
+    - Generación de imágenes a partir de texto | Text-to-image model
+  - 2 · Representación conjunta | Joint embedding {representacion-conjunta}
+    - CLIP | Contrastive Language-Image Pre-training
+    - ALIGN | ALIGN
+    - SigLIP | SigLIP
+    - LiT | LiT
+  - 3 · Aprendizaje contrastivo | Contrastive language-image pretraining {aprendizaje-contrastivo-multimodalidad}
+    - Pérdida simétrica | Symmetric loss
+    - Bancos de negativos | Negative queues
+    - Temperatura aprendida | Learned temperature
+    - Aprendizaje multimodal | Multimodal learning
+    - Modelo de lenguaje visual | Vision-language model
+    - Reconocimiento óptico de caracteres | Optical character recognition
+    - Modelos de audio y texto | Speech-to-text model
+  - 4 · Fusión y atención cruzada | Fusion and cross-attention {fusion-y-atencion-cruzada}
+    - Fusión temprana | Early fusion
+    - Fusión tardía | Late fusion
+    - BLIP-2 | BLIP-2
+    - LLaVA | LLaVA
+    - Flamingo | Flamingo
+    - Q-Former | Q-Former
+  - 5 · Evaluar dependencia de cada modalidad | Modality dependence {evaluar-dependencia-de-cada-modalidad}
+    - Ablación de modalidad | Modality ablation
+    - Modalidad ausente | Missing modality
+    - VQAv2 | VQAv2
+    - Winoground | Winoground
+    - POPE | POPE

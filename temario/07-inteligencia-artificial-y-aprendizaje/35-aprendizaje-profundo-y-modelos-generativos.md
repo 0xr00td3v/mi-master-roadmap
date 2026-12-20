@@ -2,136 +2,472 @@
 area: 35
 base: 08, 34
 prueba: Implementa una red pequeña y verifica su gradiente por diferencias finitas. Registra qué cambia al retirar la normalización.
-materiales: 163, 164, 170, 165
+materiales: 163, 164, 170, 165, 447, 448
 ---
 # Aprendizaje profundo y modelos generativos | Deep learning and generative models
 
 - Redes neuronales | Neural networks
-  - 1 · Perceptrón | Perceptron
-  - 2 · Capas y activaciones | Layers and activation functions
-  - 3 · Retropropagación | Backpropagation
-  - 4 · Propagación de gradientes profundos | Vanishing and exploding gradients
-  - 5 · Medir saturación entre capas | Saturation across layers
-  - Neurona artificial | Artificial neuron
-  - Red neuronal prealimentada | Feedforward neural network
-  - Función de activación | Activation function
-  - Red neuronal artificial | Artificial neural network
-  - Teorema de aproximación universal | Universal approximation theorem
-  - Funciones de activación | Activation function
-    - Sigmoide | Sigmoid function
-    - Tangente hiperbólica | Hyperbolic functions
-    - ReLU | Rectifier (neural networks)
-    - Leaky ReLU
-  - Problema del gradiente que se desvanece | Vanishing gradient problem
-  - Gradiente explosivo | Exploding gradient problem
-  - Abandono | Dropout (neural networks)
+  - 1 · Perceptrón | Perceptron {perceptron}
+    - Umbral de activación | Activation threshold
+    - Separabilidad lineal | Linear separability
+    - Actualización perceptrón | Perceptron update
+    - Abandono | Dropout (neural networks)
+  - 2 · Capas y activaciones | Layers and activation functions {capas-y-activaciones}
+    - torch.nn · Non-linear Activations (weighted sum, nonlinearity) | torch.nn · Non-linear Activations (weighted sum, nonlinearity)
+      - torch.nn.ELU … torch.nn.PReLU | torch.nn.ELU … torch.nn.PReLU
+        - torch.nn.ELU | torch.nn.ELU
+        - torch.nn.Hardshrink | torch.nn.Hardshrink
+        - torch.nn.Hardsigmoid | torch.nn.Hardsigmoid
+        - torch.nn.Hardtanh | torch.nn.Hardtanh
+        - torch.nn.Hardswish | torch.nn.Hardswish
+        - torch.nn.LeakyReLU | torch.nn.LeakyReLU
+        - torch.nn.LogSigmoid | torch.nn.LogSigmoid
+        - torch.nn.MultiheadAttention | torch.nn.MultiheadAttention
+        - torch.nn.PReLU | torch.nn.PReLU
+      - torch.nn.ReLU … torch.nn.Mish | torch.nn.ReLU … torch.nn.Mish
+        - torch.nn.ReLU | torch.nn.ReLU
+        - torch.nn.ReLU6 | torch.nn.ReLU6
+        - torch.nn.RReLU | torch.nn.RReLU
+        - torch.nn.SELU | torch.nn.SELU
+        - torch.nn.CELU | torch.nn.CELU
+        - torch.nn.GELU | torch.nn.GELU
+        - torch.nn.Sigmoid | torch.nn.Sigmoid
+        - torch.nn.SiLU | torch.nn.SiLU
+        - torch.nn.Mish | torch.nn.Mish
+      - torch.nn.Softplus … torch.nn.GLU | torch.nn.Softplus … torch.nn.GLU
+        - torch.nn.Softplus | torch.nn.Softplus
+        - torch.nn.Softshrink | torch.nn.Softshrink
+        - torch.nn.Softsign | torch.nn.Softsign
+        - torch.nn.Tanh | torch.nn.Tanh
+        - torch.nn.Tanhshrink | torch.nn.Tanhshrink
+        - torch.nn.Threshold | torch.nn.Threshold
+        - torch.nn.GLU | torch.nn.GLU
+    - torch.nn · Non-linear Activations (other) | torch.nn · Non-linear Activations (other)
+      - torch.nn.Softmin | torch.nn.Softmin
+      - torch.nn.Softmax | torch.nn.Softmax
+      - torch.nn.Softmax2d | torch.nn.Softmax2d
+      - torch.nn.LogSoftmax | torch.nn.LogSoftmax
+      - torch.nn.AdaptiveLogSoftmaxWithLoss | torch.nn.AdaptiveLogSoftmaxWithLoss
+    - torch.nn · Containers | torch.nn · Containers
+      - torch.nn.Module … torch.nn.modules.module.register_module_forward_pre_hook | torch.nn.Module … torch.nn.modules.module.register_module_forward_pre_hook
+        - torch.nn.Module | torch.nn.Module
+        - torch.nn.Sequential | torch.nn.Sequential
+        - torch.nn.ModuleList | torch.nn.ModuleList
+        - torch.nn.ModuleDict | torch.nn.ModuleDict
+        - torch.nn.ParameterList | torch.nn.ParameterList
+        - torch.nn.ParameterDict | torch.nn.ParameterDict
+        - torch.nn.modules.module.register_module_forward_pre_hook | torch.nn.modules.module.register_module_forward_pre_hook
+      - torch.nn.modules.module.register_module_forward_hook … torch.nn.modules.module.register_module_parameter_registration_hook | torch.nn.modules.module.register_module_forward_hook … torch.nn.modules.module.register_module_parameter_registration_hook
+        - torch.nn.modules.module.register_module_forward_hook | torch.nn.modules.module.register_module_forward_hook
+        - torch.nn.modules.module.register_module_backward_hook | torch.nn.modules.module.register_module_backward_hook
+        - torch.nn.modules.module.register_module_full_backward_pre_hook | torch.nn.modules.module.register_module_full_backward_pre_hook
+        - torch.nn.modules.module.register_module_full_backward_hook | torch.nn.modules.module.register_module_full_backward_hook
+        - torch.nn.modules.module.register_module_buffer_registration_hook | torch.nn.modules.module.register_module_buffer_registration_hook
+        - torch.nn.modules.module.register_module_module_registration_hook | torch.nn.modules.module.register_module_module_registration_hook
+        - torch.nn.modules.module.register_module_parameter_registration_hook | torch.nn.modules.module.register_module_parameter_registration_hook
+    - Funciones rectificadas | Rectifiers
+      - ReLU | ReLU {relu-a35}
+      - PReLU | PReLU
+      - GELU | GELU {gelu-a35}
+      - SiLU | SiLU {silu-a35}
+    - Neurona artificial | Artificial neuron
+    - Red neuronal prealimentada | Feedforward neural network
+    - Función de activación | Activation function
+    - Red neuronal artificial | Artificial neural network
+    - Funciones de activación | Activation function
+      - Sigmoide | Sigmoid function
+      - Tangente hiperbólica | Hyperbolic functions
+      - ReLU | Rectifier (neural networks)
+      - Leaky ReLU | Leaky ReLU
+  - 3 · Retropropagación | Backpropagation {retropropagacion}
+    - Regla de cadena vectorial | Vector chain rule
+    - Gradiente de pesos | Weight gradient
+    - Gradiente de sesgo | Bias gradient
+    - torch.nn · Loss Functions | torch.nn · Loss Functions
+      - torch.nn.L1Loss … torch.nn.BCEWithLogitsLoss | torch.nn.L1Loss … torch.nn.BCEWithLogitsLoss
+        - torch.nn.L1Loss | torch.nn.L1Loss
+        - torch.nn.MSELoss | torch.nn.MSELoss
+        - torch.nn.CrossEntropyLoss | torch.nn.CrossEntropyLoss
+        - torch.nn.LinearCrossEntropyLoss | torch.nn.LinearCrossEntropyLoss
+        - torch.nn.LinearCrossEntropyOptions | torch.nn.LinearCrossEntropyOptions
+        - torch.nn.CTCLoss | torch.nn.CTCLoss
+        - torch.nn.NLLLoss | torch.nn.NLLLoss
+        - torch.nn.PoissonNLLLoss | torch.nn.PoissonNLLLoss
+        - torch.nn.GaussianNLLLoss | torch.nn.GaussianNLLLoss
+        - torch.nn.KLDivLoss | torch.nn.KLDivLoss
+        - torch.nn.BCELoss | torch.nn.BCELoss
+        - torch.nn.BCEWithLogitsLoss | torch.nn.BCEWithLogitsLoss
+      - torch.nn.MarginRankingLoss … torch.nn.TripletMarginWithDistanceLoss | torch.nn.MarginRankingLoss … torch.nn.TripletMarginWithDistanceLoss
+        - torch.nn.MarginRankingLoss | torch.nn.MarginRankingLoss
+        - torch.nn.HingeEmbeddingLoss | torch.nn.HingeEmbeddingLoss
+        - torch.nn.MultiLabelMarginLoss | torch.nn.MultiLabelMarginLoss
+        - torch.nn.HuberLoss | torch.nn.HuberLoss
+        - torch.nn.SmoothL1Loss | torch.nn.SmoothL1Loss
+        - torch.nn.SoftMarginLoss | torch.nn.SoftMarginLoss
+        - torch.nn.MultiLabelSoftMarginLoss | torch.nn.MultiLabelSoftMarginLoss
+        - torch.nn.CosineEmbeddingLoss | torch.nn.CosineEmbeddingLoss
+        - torch.nn.MultiMarginLoss | torch.nn.MultiMarginLoss
+        - torch.nn.TripletMarginLoss | torch.nn.TripletMarginLoss
+        - torch.nn.TripletMarginWithDistanceLoss | torch.nn.TripletMarginWithDistanceLoss
+  - 4 · Propagación de gradientes profundos | Vanishing and exploding gradients {propagacion-de-gradientes-profundos}
+    - Gradiente desvanecido | Vanishing gradient
+    - Gradiente explosivo | Exploding gradient problem
+    - Recorte de norma | Gradient norm clipping
+    - Teorema de aproximación universal | Universal approximation theorem
+    - Problema del gradiente que se desvanece | Vanishing gradient problem
+  - 5 · Medir saturación entre capas | Saturation across layers {medir-saturacion-entre-capas}
+    - ReLU inactiva | Dying ReLU
+    - Histograma de activación | Activation histogram
+    - Saturación sigmoide | Sigmoid saturation
 - Diferenciación | Automatic differentiation
-  - 1 · Derivada local | Local derivative
-  - 2 · Grafo computacional | Computational graph
-  - 3 · Modo inverso | Reverse-mode differentiation
-  - 4 · Productos jacobiano-vector | Jacobian-vector products
-  - 5 · Comparar memoria de estrategias de autodiferenciación | Memory of autodiff strategies
-  - Retropropagación | Backpropagation
-  - Diferenciación automática | Automatic differentiation
-    - Modo directo | Forward accumulation
-    - Modo inverso | Reverse accumulation
-  - Regla de la cadena | Chain rule
-  - Números duales | Dual number
-  - PyTorch
-  - JAX | JAX (software)
-  - micrograd | Micrograd
+  - 1 · Derivada local | Local derivative {derivada-local}
+    - Operación elemental | Elementary operation
+    - Derivada de activación | Activation derivative
+    - Diferencia finita central | Central finite difference
+    - Retropropagación | Backpropagation {retropropagacion-diferenciacion}
+  - 2 · Grafo computacional | Computational graph {grafo-computacional}
+    - Nodo hoja | Leaf tensor
+    - Grafo dinámico | Dynamic graph
+    - Tensor guardado | Saved tensor
+    - Regla de la cadena | Chain rule {regla-de-la-cadena-diferenciacion}
+  - 3 · Modo inverso | Reverse-mode differentiation {modo-inverso}
+    - Cinta de operaciones | Gradient tape
+    - Acumulador adjunto | Adjoint accumulator
+    - Vector cotangente | Cotangent vector
+    - Diferenciación automática | Automatic differentiation
+      - Modo directo | Forward accumulation
+      - Modo inverso | Reverse accumulation {modo-inverso-diferenciacion-automatica}
+    - Números duales | Dual number
+    - PyTorch | PyTorch
+  - 4 · Productos jacobiano-vector | Jacobian-vector products {productos-jacobiano-vector}
+    - JVP | JVP
+    - VJP | VJP
+    - HVP | HVP
+    - torch.func | torch.func
+      - torch.func.grad | torch.func.grad
+      - torch.func.vjp | torch.func.vjp
+      - torch.func.jvp | torch.func.jvp
+      - torch.func.jacrev | torch.func.jacrev
+      - torch.func.jacfwd | torch.func.jacfwd
+      - torch.func.hessian | torch.func.hessian
+      - torch.func.vmap | torch.func.vmap
+    - JAX | JAX (software)
+    - micrograd | Micrograd
+  - 5 · Comparar memoria de estrategias de autodiferenciación | Memory of autodiff strategies {comparar-memoria-de-estrategias-de-autodiferenciacion}
+    - Checkpointing selectivo | Selective checkpointing
+    - Recomputación completa | Full recomputation
+    - Retención de grafo | Graph retention
 - Entrenamiento | Training neural networks
-  - 1 · Lotes y épocas | Batches and epochs
-  - 2 · SGD y momento | SGD and momentum
-  - 3 · Adam y programación de tasa | Adam and learning rate schedules
-  - 4 · Inicialización y normalización | Initialization and normalization
-  - 5 · Contrastar estabilidad entre semillas | Stability across random seeds
-  - Descenso estocástico del gradiente | Stochastic gradient descent
-  - Descenso de gradiente estocástico | Stochastic gradient descent
-  - Minilotes | Mini-batch gradient descent
-  - Momento | Momentum (optimization)
-  - Nesterov | Nesterov accelerated gradient
-  - RMSProp | RMSprop
-  - Adam | Adam (optimization algorithm)
-  - Inicialización de pesos | Weight initialization
-    - Inicialización de Xavier | Xavier initialization
-    - Inicialización de He | He initialization
-  - Normalización por lotes | Batch normalization
-  - Paisaje de pérdida | Loss landscape
-  - Mínimos planos | Flat minima
-  - Aumento de datos | Data augmentation
+  - 1 · Lotes y épocas | Batches and epochs {lotes-y-epocas}
+    - Minilote | Minibatch
+    - Barajado | Shuffling
+    - DataLoader | DataLoader
+  - 2 · SGD y momento | SGD and momentum {sgd-y-momento}
+    - torch.optim | torch.optim
+      - torch.optim.Adadelta … torch.optim.ASGD | torch.optim.Adadelta … torch.optim.ASGD
+        - torch.optim.Adadelta | torch.optim.Adadelta
+        - torch.optim.Adafactor | torch.optim.Adafactor
+        - torch.optim.Adagrad | torch.optim.Adagrad
+        - torch.optim.Adam | torch.optim.Adam
+        - torch.optim.AdamW | torch.optim.AdamW
+        - torch.optim.SparseAdam | torch.optim.SparseAdam
+        - torch.optim.Adamax | torch.optim.Adamax
+        - torch.optim.ASGD | torch.optim.ASGD
+      - torch.optim.LBFGS … torch.optim.SGD | torch.optim.LBFGS … torch.optim.SGD
+        - torch.optim.LBFGS | torch.optim.LBFGS
+        - torch.optim.Muon | torch.optim.Muon
+        - torch.optim.NAdam | torch.optim.NAdam
+        - torch.optim.RAdam | torch.optim.RAdam
+        - torch.optim.RMSprop | torch.optim.RMSprop
+        - torch.optim.Rprop | torch.optim.Rprop
+        - torch.optim.SGD | torch.optim.SGD
+    - Momento clásico | Classical momentum
+    - Momento de Nesterov | Nesterov momentum
+    - Descenso estocástico del gradiente | Stochastic gradient descent
+    - Descenso de gradiente estocástico | Stochastic gradient descent
+    - Minilotes | Mini-batch gradient descent
+    - Momento | Momentum (optimization)
+    - RMSProp | RMSprop
+  - 3 · Adam y programación de tasa | Adam and learning rate schedules {adam-y-programacion-de-tasa}
+    - torch.optim.lr_scheduler | torch.optim.lr_scheduler
+      - torch.optim.lr_scheduler.LRScheduler … torch.optim.lr_scheduler.ExponentialLR | torch.optim.lr_scheduler.LRScheduler … torch.optim.lr_scheduler.ExponentialLR
+        - torch.optim.lr_scheduler.LRScheduler | torch.optim.lr_scheduler.LRScheduler
+        - torch.optim.lr_scheduler.LambdaLR | torch.optim.lr_scheduler.LambdaLR
+        - torch.optim.lr_scheduler.MultiplicativeLR | torch.optim.lr_scheduler.MultiplicativeLR
+        - torch.optim.lr_scheduler.StepLR | torch.optim.lr_scheduler.StepLR
+        - torch.optim.lr_scheduler.MultiStepLR | torch.optim.lr_scheduler.MultiStepLR
+        - torch.optim.lr_scheduler.ConstantLR | torch.optim.lr_scheduler.ConstantLR
+        - torch.optim.lr_scheduler.LinearLR | torch.optim.lr_scheduler.LinearLR
+        - torch.optim.lr_scheduler.ExponentialLR | torch.optim.lr_scheduler.ExponentialLR
+      - torch.optim.lr_scheduler.PolynomialLR … torch.optim.lr_scheduler.CosineAnnealingWarmRestarts | torch.optim.lr_scheduler.PolynomialLR … torch.optim.lr_scheduler.CosineAnnealingWarmRestarts
+        - torch.optim.lr_scheduler.PolynomialLR | torch.optim.lr_scheduler.PolynomialLR
+        - torch.optim.lr_scheduler.CosineAnnealingLR | torch.optim.lr_scheduler.CosineAnnealingLR
+        - torch.optim.lr_scheduler.ChainedScheduler | torch.optim.lr_scheduler.ChainedScheduler
+        - torch.optim.lr_scheduler.SequentialLR | torch.optim.lr_scheduler.SequentialLR
+        - torch.optim.lr_scheduler.ReduceLROnPlateau | torch.optim.lr_scheduler.ReduceLROnPlateau
+        - torch.optim.lr_scheduler.CyclicLR | torch.optim.lr_scheduler.CyclicLR
+        - torch.optim.lr_scheduler.OneCycleLR | torch.optim.lr_scheduler.OneCycleLR
+        - torch.optim.lr_scheduler.CosineAnnealingWarmRestarts | torch.optim.lr_scheduler.CosineAnnealingWarmRestarts
+    - Corrección de sesgo de Adam | Adam bias correction
+    - AdamW | AdamW {adamw-a35}
+    - Adam | Adam (optimization algorithm)
+    - Paisaje de pérdida | Loss landscape
+  - 4 · Inicialización y normalización | Initialization and normalization {inicializacion-y-normalizacion}
+    - torch.nn · Normalization Layers | torch.nn · Normalization Layers
+      - torch.nn.BatchNorm1d … torch.nn.InstanceNorm1d | torch.nn.BatchNorm1d … torch.nn.InstanceNorm1d
+        - torch.nn.BatchNorm1d | torch.nn.BatchNorm1d
+        - torch.nn.BatchNorm2d | torch.nn.BatchNorm2d
+        - torch.nn.BatchNorm3d | torch.nn.BatchNorm3d
+        - torch.nn.LazyBatchNorm1d | torch.nn.LazyBatchNorm1d
+        - torch.nn.LazyBatchNorm2d | torch.nn.LazyBatchNorm2d
+        - torch.nn.LazyBatchNorm3d | torch.nn.LazyBatchNorm3d
+        - torch.nn.GroupNorm | torch.nn.GroupNorm
+        - torch.nn.SyncBatchNorm | torch.nn.SyncBatchNorm
+        - torch.nn.InstanceNorm1d | torch.nn.InstanceNorm1d
+      - torch.nn.InstanceNorm2d … torch.nn.RMSNorm | torch.nn.InstanceNorm2d … torch.nn.RMSNorm
+        - torch.nn.InstanceNorm2d | torch.nn.InstanceNorm2d
+        - torch.nn.InstanceNorm3d | torch.nn.InstanceNorm3d
+        - torch.nn.LazyInstanceNorm1d | torch.nn.LazyInstanceNorm1d
+        - torch.nn.LazyInstanceNorm2d | torch.nn.LazyInstanceNorm2d
+        - torch.nn.LazyInstanceNorm3d | torch.nn.LazyInstanceNorm3d
+        - torch.nn.LayerNorm | torch.nn.LayerNorm
+        - torch.nn.LocalResponseNorm | torch.nn.LocalResponseNorm
+        - torch.nn.RMSNorm | torch.nn.RMSNorm
+    - Inicialización de Xavier | Xavier initialization {inicializacion-de-xavier-a35}
+    - Inicialización de He | He initialization {inicializacion-de-he-a35}
+    - torch.nn · Dropout Layers | torch.nn · Dropout Layers
+      - torch.nn.Dropout | torch.nn.Dropout
+      - torch.nn.Dropout1d | torch.nn.Dropout1d
+      - torch.nn.Dropout2d | torch.nn.Dropout2d
+      - torch.nn.Dropout3d | torch.nn.Dropout3d
+      - torch.nn.AlphaDropout | torch.nn.AlphaDropout
+      - torch.nn.FeatureAlphaDropout | torch.nn.FeatureAlphaDropout
+    - Inicialización de pesos | Weight initialization
+      - Inicialización de Xavier | Xavier initialization
+      - Inicialización de He | He initialization
+    - Normalización por lotes | Batch normalization
+    - Aumento de datos | Data augmentation
+  - 5 · Contrastar estabilidad entre semillas | Stability across random seeds {contrastar-estabilidad-entre-semillas}
+    - Varianza entre semillas | Between-seed variance
+    - Operador determinista | Deterministic operator
+    - Semilla de inicialización | Initialization seed
+    - Nesterov | Nesterov accelerated gradient
+    - Mínimos planos | Flat minima
 - Arquitecturas | Neural network architectures
-  - 1 · MLP | Multilayer perceptron
-  - 2 · Convoluciones | Convolutions
-  - 3 · RNN, LSTM y GRU | RNN, LSTM and GRU
-  - 4 · Conexiones residuales y atención | Residual connections and attention
-  - 5 · Comparar sesgos inductivos | Inductive biases
-  - Red neuronal convolucional | Convolutional neural network
-    - Convolución | Convolution
-    - Agrupamiento máximo | Max pooling
-    - Campo receptivo | Receptive field
-    - LeNet
-    - AlexNet
-    - ResNet | Residual neural network
-    - U-Net
-  - Red neuronal recurrente | Recurrent neural network
-    - Retropropagación en el tiempo | Backpropagation through time
-    - LSTM | Long short-term memory
-    - GRU | Gated recurrent unit
-  - Perceptrón multicapa | Multilayer perceptron
-  - Seq2seq
-  - Conexión residual | Residual connection
+  - 1 · MLP | Multilayer perceptron {mlp}
+    - torch.nn · Linear Layers | torch.nn · Linear Layers
+      - torch.nn.Identity | torch.nn.Identity
+      - torch.nn.Linear | torch.nn.Linear
+      - torch.nn.Bilinear | torch.nn.Bilinear
+      - torch.nn.LazyLinear | torch.nn.LazyLinear
+    - Capa oculta | Hidden layer
+    - Ancho de capa | Layer width
+    - Perceptrón multicapa | Multilayer perceptron
+  - 2 · Convoluciones | Convolutions {convoluciones}
+    - torch.nn · Convolution Layers | torch.nn · Convolution Layers
+      - torch.nn.Conv1d … torch.nn.LazyConv1d | torch.nn.Conv1d … torch.nn.LazyConv1d
+        - torch.nn.Conv1d | torch.nn.Conv1d
+        - torch.nn.Conv2d | torch.nn.Conv2d
+        - torch.nn.Conv3d | torch.nn.Conv3d
+        - torch.nn.ConvTranspose1d | torch.nn.ConvTranspose1d
+        - torch.nn.ConvTranspose2d | torch.nn.ConvTranspose2d
+        - torch.nn.ConvTranspose3d | torch.nn.ConvTranspose3d
+        - torch.nn.LazyConv1d | torch.nn.LazyConv1d
+      - torch.nn.LazyConv2d … torch.nn.Fold | torch.nn.LazyConv2d … torch.nn.Fold
+        - torch.nn.LazyConv2d | torch.nn.LazyConv2d
+        - torch.nn.LazyConv3d | torch.nn.LazyConv3d
+        - torch.nn.LazyConvTranspose1d | torch.nn.LazyConvTranspose1d
+        - torch.nn.LazyConvTranspose2d | torch.nn.LazyConvTranspose2d
+        - torch.nn.LazyConvTranspose3d | torch.nn.LazyConvTranspose3d
+        - torch.nn.Unfold | torch.nn.Unfold
+        - torch.nn.Fold | torch.nn.Fold
+    - torch.nn · Pooling layers | torch.nn · Pooling layers
+      - torch.nn.MaxPool1d … torch.nn.FractionalMaxPool2d | torch.nn.MaxPool1d … torch.nn.FractionalMaxPool2d
+        - torch.nn.MaxPool1d | torch.nn.MaxPool1d
+        - torch.nn.MaxPool2d | torch.nn.MaxPool2d
+        - torch.nn.MaxPool3d | torch.nn.MaxPool3d
+        - torch.nn.MaxUnpool1d | torch.nn.MaxUnpool1d
+        - torch.nn.MaxUnpool2d | torch.nn.MaxUnpool2d
+        - torch.nn.MaxUnpool3d | torch.nn.MaxUnpool3d
+        - torch.nn.AvgPool1d | torch.nn.AvgPool1d
+        - torch.nn.AvgPool2d | torch.nn.AvgPool2d
+        - torch.nn.AvgPool3d | torch.nn.AvgPool3d
+        - torch.nn.FractionalMaxPool2d | torch.nn.FractionalMaxPool2d
+      - torch.nn.FractionalMaxPool3d … torch.nn.AdaptiveAvgPool3d | torch.nn.FractionalMaxPool3d … torch.nn.AdaptiveAvgPool3d
+        - torch.nn.FractionalMaxPool3d | torch.nn.FractionalMaxPool3d
+        - torch.nn.LPPool1d | torch.nn.LPPool1d
+        - torch.nn.LPPool2d | torch.nn.LPPool2d
+        - torch.nn.LPPool3d | torch.nn.LPPool3d
+        - torch.nn.AdaptiveMaxPool1d | torch.nn.AdaptiveMaxPool1d
+        - torch.nn.AdaptiveMaxPool2d | torch.nn.AdaptiveMaxPool2d
+        - torch.nn.AdaptiveMaxPool3d | torch.nn.AdaptiveMaxPool3d
+        - torch.nn.AdaptiveAvgPool1d | torch.nn.AdaptiveAvgPool1d
+        - torch.nn.AdaptiveAvgPool2d | torch.nn.AdaptiveAvgPool2d
+        - torch.nn.AdaptiveAvgPool3d | torch.nn.AdaptiveAvgPool3d
+    - torch.nn · Padding Layers | torch.nn · Padding Layers
+      - torch.nn.ReflectionPad1d … torch.nn.ZeroPad2d | torch.nn.ReflectionPad1d … torch.nn.ZeroPad2d
+        - torch.nn.ReflectionPad1d | torch.nn.ReflectionPad1d
+        - torch.nn.ReflectionPad2d | torch.nn.ReflectionPad2d
+        - torch.nn.ReflectionPad3d | torch.nn.ReflectionPad3d
+        - torch.nn.ReplicationPad1d | torch.nn.ReplicationPad1d
+        - torch.nn.ReplicationPad2d | torch.nn.ReplicationPad2d
+        - torch.nn.ReplicationPad3d | torch.nn.ReplicationPad3d
+        - torch.nn.ZeroPad1d | torch.nn.ZeroPad1d
+        - torch.nn.ZeroPad2d | torch.nn.ZeroPad2d
+      - torch.nn.ZeroPad3d … torch.nn.CircularPad3d | torch.nn.ZeroPad3d … torch.nn.CircularPad3d
+        - torch.nn.ZeroPad3d | torch.nn.ZeroPad3d
+        - torch.nn.ConstantPad1d | torch.nn.ConstantPad1d
+        - torch.nn.ConstantPad2d | torch.nn.ConstantPad2d
+        - torch.nn.ConstantPad3d | torch.nn.ConstantPad3d
+        - torch.nn.CircularPad1d | torch.nn.CircularPad1d
+        - torch.nn.CircularPad2d | torch.nn.CircularPad2d
+        - torch.nn.CircularPad3d | torch.nn.CircularPad3d
+    - Campo receptivo | Receptive field {campo-receptivo-a35}
+    - Red neuronal convolucional | Convolutional neural network
+      - Convolución | Convolution {convolucion-red-neuronal-convolucional}
+      - Agrupamiento máximo | Max pooling
+      - Campo receptivo | Receptive field
+      - LeNet | LeNet
+      - AlexNet | AlexNet
+      - ResNet | Residual neural network
+      - U-Net | U-Net
+  - 3 · RNN, LSTM y GRU | RNN, LSTM and GRU {rnn-lstm-y-gru}
+    - torch.nn · Recurrent Layers | torch.nn · Recurrent Layers
+      - torch.nn.RNNBase | torch.nn.RNNBase
+      - torch.nn.RNN | torch.nn.RNN
+      - torch.nn.LSTM | torch.nn.LSTM
+      - torch.nn.GRU | torch.nn.GRU
+      - torch.nn.RNNCell | torch.nn.RNNCell
+      - torch.nn.LSTMCell | torch.nn.LSTMCell
+      - torch.nn.GRUCell | torch.nn.GRUCell
+    - BPTT | BPTT
+    - Puertas LSTM | LSTM gates
+      - Entrada LSTM | Input gate
+      - Olvido | Forget gate
+      - Salida LSTM | Output gate
+    - Seq2seq | Seq2seq
+  - 4 · Conexiones residuales y atención | Residual connections and attention {conexiones-residuales-y-atencion}
+    - torch.nn · Transformer Layers | torch.nn · Transformer Layers
+      - torch.nn.Transformer | torch.nn.Transformer
+      - torch.nn.TransformerEncoder | torch.nn.TransformerEncoder
+      - torch.nn.TransformerDecoder | torch.nn.TransformerDecoder
+      - torch.nn.TransformerEncoderLayer | torch.nn.TransformerEncoderLayer
+      - torch.nn.TransformerDecoderLayer | torch.nn.TransformerDecoderLayer
+    - Bloque residual | Residual block
+    - Bloque de cuello de botella | Bottleneck block
+    - Red neuronal recurrente | Recurrent neural network
+      - Retropropagación en el tiempo | Backpropagation through time
+      - LSTM | Long short-term memory
+      - GRU | Gated recurrent unit
+    - Conexión residual | Residual connection
+  - 5 · Comparar sesgos inductivos | Inductive biases {comparar-sesgos-inductivos}
+    - Invariancia traslacional | Translation invariance
+    - Dependencia de largo alcance | Long-range dependency
+    - Sesgo local | Locality bias
 - Representaciones | Representation learning
-  - 1 · Vectores aprendidos | Learned embeddings
-  - 2 · Autoencoders
-  - 3 · Aprendizaje contrastivo | Contrastive learning
-    - SimCLR
+  - 1 · Vectores aprendidos | Learned embeddings {vectores-aprendidos}
+    - torch.nn · Sparse Layers | torch.nn · Sparse Layers
+      - torch.nn.Embedding | torch.nn.Embedding
+      - torch.nn.EmbeddingBag | torch.nn.EmbeddingBag
+    - Espacio latente | Latent space
+    - Vecindad latente | Latent neighborhood
+    - Aprendizaje de representaciones | Feature learning
+  - 2 · Autoencoders | Autoencoders {autoencoders}
+    - Autoencoder subcompleto | Undercomplete autoencoder
+    - Autoencoder contractivo | Contractive autoencoder
+    - Autoencoder convolucional | Convolutional autoencoder
+    - Autoencoder | Autoencoder
+      - Autoencoder de eliminación de ruido | Denoising autoencoder
+  - 3 · Aprendizaje contrastivo | Contrastive learning {aprendizaje-contrastivo}
+    - SimCLR | SimCLR
     - Pérdida InfoNCE | InfoNCE
-  - 4 · Autosupervisión y transferencia | Self-supervised learning and transfer learning
-  - 5 · Evaluar transferencia con pocas etiquetas | Few-shot transfer evaluation
-  - Aprendizaje de representaciones | Feature learning
-  - Autoencoder
-    - Autoencoder de eliminación de ruido | Denoising autoencoder
-  - Aprendizaje autosupervisado | Self-supervised learning
-  - Aprendizaje por transferencia | Transfer learning
-  - Modelo fundacional | Foundation model
-  - Hipótesis de la variedad | Manifold hypothesis
-- Generación | Generative models
-  - 1 · Muestreo | Sampling
-  - 2 · Modelo autorregresivo | Autoregressive model
-  - 3 · VAE y GAN | VAE and GAN
-  - 4 · Difusión y flujos normalizantes | Diffusion models and normalizing flows
-  - 5 · Comparar cobertura y diversidad | Mode coverage and diversity
-  - Modelos generativos | Generative model
-    - Autocodificador variacional | Variational autoencoder
-    - Red generativa adversaria | Generative adversarial network
-    - Modelo de difusión | Diffusion model
-  - Modelo generativo | Generative model
-  - Autoencoder variacional | Variational autoencoder
-    - Cota inferior de la evidencia | Evidence lower bound
-    - Truco de reparametrización | Reparameterization trick
-  - Red generativa antagónica | Generative adversarial network
-    - Colapso de modos | Mode collapse
-    - StyleGAN
-  - Modelo de difusión | Diffusion model
-    - DDPM | Denoising diffusion probabilistic model
-    - Coincidencia de puntuaciones | Score matching
-    - Guía sin clasificador | Classifier-free guidance
-    - Difusión latente | Latent diffusion model
-  - Flujo normalizante | Normalizing flow
-  - Coincidencia de flujo | Flow matching
-  - Modelo basado en energía | Energy-based model
-  - Fréchet Inception Distance | Fréchet inception distance
+    - MoCo | MoCo
+    - Triplet loss | Triplet loss
+    - Hipótesis de la variedad | Manifold hypothesis
+  - 4 · Autosupervisión y transferencia | Self-supervised learning and transfer learning {autosupervision-y-transferencia}
+    - BYOL | BYOL
+    - SimSiam | SimSiam
+    - DINO | DINO
+    - MAE visual | Masked autoencoder
+    - Aprendizaje autosupervisado | Self-supervised learning
+    - Aprendizaje por transferencia | Transfer learning
+    - Modelo fundacional | Foundation model
+  - 5 · Evaluar transferencia con pocas etiquetas | Few-shot transfer evaluation {evaluar-transferencia-con-pocas-etiquetas}
+    - Evaluación lineal | Linear evaluation
+    - Few-shot | Few-shot
+    - Zero-shot | Zero-shot
+- Generación | Generative models {generacion-aprendizaje-profundo-y-modelos-generativos}
+  - 1 · Muestreo | Sampling {muestreo-generacion}
+    - Muestreo ancestral | Ancestral sampling
+    - Variable de ruido | Noise variable
+    - Distribución latente | Latent distribution
+    - Red generativa antagónica | Generative adversarial network
+      - Colapso de modos | Mode collapse
+      - StyleGAN | StyleGAN
+  - 2 · Modelo autorregresivo | Autoregressive model {modelo-autorregresivo}
+    - PixelCNN | PixelCNN
+    - PixelRNN | PixelRNN
+    - WaveNet | WaveNet
+    - Modelos generativos | Generative model
+      - Autocodificador variacional | Variational autoencoder
+      - Red generativa adversaria | Generative adversarial network
+      - Modelo de difusión | Diffusion model
+    - Modelo generativo | Generative model
+    - Autoencoder variacional | Variational autoencoder
+      - Cota inferior de la evidencia | Evidence lower bound
+      - Truco de reparametrización | Reparameterization trick
+    - Modelo basado en energía | Energy-based model
+  - 3 · VAE y GAN | VAE and GAN {vae-y-gan}
+    - Reparametrización | Reparameterization trick
+    - WGAN | WGAN
+    - DCGAN | DCGAN
+    - StyleGAN | StyleGAN {stylegan-a35}
+    - VQ-VAE | VQ-VAE
+  - 4 · Difusión y flujos normalizantes | Diffusion models and normalizing flows {difusion-y-flujos-normalizantes}
+    - DDPM | DDPM {ddpm-a35}
+    - DDIM | DDIM
+    - Score matching | Score matching
+    - RealNVP | RealNVP
+    - Glow | Glow
+    - Flow matching | Flow matching
+    - Modelo de difusión | Diffusion model {modelo-de-difusion-generacion}
+      - DDPM | Denoising diffusion probabilistic model
+      - Coincidencia de puntuaciones | Score matching
+      - Guía sin clasificador | Classifier-free guidance
+      - Difusión latente | Latent diffusion model
+    - Flujo normalizante | Normalizing flow
+    - Coincidencia de flujo | Flow matching
+  - 5 · Comparar cobertura y diversidad | Mode coverage and diversity {comparar-cobertura-y-diversidad}
+    - FID | FID
+    - KID | KID
+    - Inception Score | Inception Score
+    - Colapso modal | Mode collapse
+    - Fréchet Inception Distance | Fréchet inception distance
 - Redes de grafos | Graph neural networks
-  - 1 · Nodos con atributos | Nodes with features
-  - 2 · Agregación de vecinos | Neighbor aggregation
-  - 3 · Paso de mensajes | Message passing
-  - 4 · Equivarianza y sobresuavizado | Equivariance and oversmoothing
-  - 5 · Examinar límites de expresividad | Expressive power of GNNs
-  - Red neuronal de grafos | Graph neural network
-  - Red convolucional de grafos | Graph convolutional network
-  - GraphSAGE
-  - Red de atención de grafos | Graph attention network
-  - Prueba de Weisfeiler-Lehman | Weisfeiler–Lehman graph isomorphism test
-  - Redes equivariantes | Equivariant neural network
-  - Embeddings de nodos | Node embedding
+  - 1 · Nodos con atributos | Nodes with features {nodos-con-atributos}
+    - Atributo de nodo | Node feature
+    - Atributo de arista | Edge feature
+    - Atributo global | Global feature
+    - Red neuronal de grafos | Graph neural network
+    - Red convolucional de grafos | Graph convolutional network
+    - Embeddings de nodos | Node embedding
+  - 2 · Agregación de vecinos | Neighbor aggregation {agregacion-de-vecinos}
+    - GraphSAGE | GraphSAGE
+    - GCN | GCN
+    - GAT | GAT
+    - Red de atención de grafos | Graph attention network
+  - 3 · Paso de mensajes | Message passing {paso-de-mensajes}
+    - MPNN | MPNN
+    - Función de mensaje | Message function
+    - Actualización de nodo | Node update
+    - Readout | Readout
+  - 4 · Equivarianza y sobresuavizado | Equivariance and oversmoothing {equivarianza-y-sobresuavizado}
+    - Equivarianza a permutaciones | Permutation equivariance
+    - Compresión excesiva | Oversquashing
+    - Conexiones de salto | Skip connections
+    - Prueba de Weisfeiler-Lehman | Weisfeiler–Lehman graph isomorphism test
+    - Redes equivariantes | Equivariant neural network
+  - 5 · Examinar límites de expresividad | Expressive power of GNNs {examinar-limites-de-expresividad}
+    - Weisfeiler-Lehman | Weisfeiler-Lehman
+    - GIN | GIN {gin-a35}
+    - Red de orden superior | Higher-order graph neural network

@@ -347,82 +347,82 @@
 | 61 | Computación ubicua | — | 34 |
 | 61 | Informática vestible | — | 67 |
 | 61 | Contexto computacional | — | 26 |
-| Grupo | **Inteligencia artificial y aprendizaje** | 1118 | 1155 |
-| 33 | **Inteligencia artificial y razonamiento** | 121 | 121 |
-| 33 | Agentes | 17 | 17 |
-| 33 | Búsqueda | 23 | 23 |
-| 33 | Juegos | 14 | 14 |
-| 33 | Restricciones | 15 | 15 |
-| 33 | Conocimiento | 19 | 19 |
-| 33 | Planificación | 13 | 13 |
-| 33 | IA probabilística | 19 | 19 |
-| 34 | **Aprendizaje automático** | 121 | 121 |
-| 34 | Fundamentos | 20 | 20 |
-| 34 | Supervisado | 31 | 31 |
-| 34 | No supervisado | 23 | 23 |
-| 34 | Evaluación | 21 | 21 |
-| 34 | Representación | 12 | 12 |
-| 34 | Teoría del aprendizaje | 13 | 13 |
-| 35 | **Aprendizaje profundo y modelos generativos** | 130 | 130 |
-| 35 | Redes neuronales | 19 | 19 |
-| 35 | Diferenciación | 15 | 15 |
-| 35 | Entrenamiento | 20 | 20 |
-| 35 | Arquitecturas | 21 | 21 |
-| 35 | Representaciones | 15 | 15 |
-| 35 | Generación | 26 | 26 |
-| 35 | Redes de grafos | 13 | 13 |
-| 36 | **Lenguaje, búsqueda y recomendación** | 101 | 101 |
-| 36 | Lingüística computacional | 19 | 19 |
-| 36 | Texto | 15 | 15 |
-| 36 | Tareas lingüísticas | 18 | 18 |
-| 36 | Recuperación | 20 | 20 |
-| 36 | Recomendación | 14 | 14 |
-| 36 | Web semántica | 14 | 14 |
-| 37 | **Transformers y funcionamiento interno de los LLM** | 171 | 171 |
-| 37 | Tokenización | 25 | 25 |
-| 37 | Representación | 20 | 20 |
-| 37 | Atención | 22 | 22 |
-| 37 | Causalidad | 16 | 16 |
-| 37 | Bloque Transformer | 26 | 26 |
-| 37 | Variantes | 19 | 19 |
-| 37 | Salida | 22 | 22 |
-| 37 | Inferencia | 20 | 20 |
-| 38 | **Entrenamiento, adaptación y sistemas de IA** | 173 | 173 |
-| 38 | Corpus | 23 | 23 |
-| 38 | Preentrenamiento | 25 | 25 |
-| 38 | Paralelismo de modelos | 25 | 25 |
-| 38 | Eficiencia | 19 | 19 |
-| 38 | Adaptación | 26 | 26 |
-| 38 | Servicio | 16 | 16 |
-| 38 | RAG y herramientas | 24 | 24 |
-| 38 | MLOps | 14 | 14 |
-| 39 | **Interpretabilidad, alineación y seguridad de IA** | 124 | 124 |
-| 39 | Interpretabilidad | 16 | 16 |
-| 39 | Mecanismos internos | 19 | 19 |
-| 39 | Representaciones internas | 15 | 15 |
-| 39 | Alineación | 24 | 24 |
-| 39 | Evaluación | 18 | 18 |
-| 39 | Seguridad de modelos | 17 | 17 |
-| 39 | Gobernanza | 14 | 14 |
-| 40 | **Visión por computador y multimodalidad** | 93 | 93 |
-| 40 | Visión clásica | 26 | 26 |
-| 40 | Geometría visual | 19 | 19 |
-| 40 | Reconocimiento | 19 | 19 |
-| 40 | Vídeo | 14 | 14 |
-| 40 | Multimodalidad | 14 | 14 |
-| 41 | **Aprendizaje por refuerzo y decisiones** | 83 | 83 |
-| 41 | Decisiones | 13 | 13 |
-| 41 | Planificación dinámica | 12 | 12 |
-| 41 | Aprendizaje | 24 | 24 |
-| 41 | Refuerzo profundo | 20 | 20 |
-| 41 | Sistemas multiagente | 13 | 13 |
-| 62 | **Computación evolutiva y bioinspirada** | — | 37 |
-| 62 | Algoritmos genéticos | — | 6 |
-| 62 | Programación genética | — | 6 |
-| 62 | Estrategias evolutivas | — | 6 |
-| 62 | Inteligencia de enjambre | — | 6 |
-| 62 | Vida artificial | — | 6 |
-| 62 | Computación flexible | — | 6 |
+| Grupo | **Inteligencia artificial y aprendizaje** | 1118 | 4317 |
+| 33 | **Inteligencia artificial y razonamiento** | 121 | 293 |
+| 33 | Agentes | 17 | 60 |
+| 33 | Búsqueda | 23 | 43 |
+| 33 | Juegos | 14 | 34 |
+| 33 | Restricciones | 15 | 31 |
+| 33 | Conocimiento | 19 | 63 |
+| 33 | Planificación | 13 | 28 |
+| 33 | IA probabilística | 19 | 33 |
+| 34 | **Aprendizaje automático** | 121 | 569 |
+| 34 | Fundamentos | 20 | 33 |
+| 34 | Supervisado | 31 | 147 |
+| 34 | No supervisado | 23 | 143 |
+| 34 | Evaluación | 21 | 134 |
+| 34 | Representación | 12 | 83 |
+| 34 | Teoría del aprendizaje | 13 | 28 |
+| 35 | **Aprendizaje profundo y modelos generativos** | 130 | 466 |
+| 35 | Redes neuronales | 19 | 113 |
+| 35 | Diferenciación | 15 | 38 |
+| 35 | Entrenamiento | 20 | 96 |
+| 35 | Arquitecturas | 21 | 111 |
+| 35 | Representaciones | 15 | 32 |
+| 35 | Generación | 26 | 47 |
+| 35 | Redes de grafos | 13 | 28 |
+| 36 | **Lenguaje, búsqueda y recomendación** | 101 | 402 |
+| 36 | Lingüística computacional | 19 | 85 |
+| 36 | Texto | 15 | 84 |
+| 36 | Tareas lingüísticas | 18 | 106 |
+| 36 | Recuperación | 20 | 57 |
+| 36 | Recomendación | 14 | 31 |
+| 36 | Web semántica | 14 | 38 |
+| 37 | **Transformers y funcionamiento interno de los LLM** | 171 | 574 |
+| 37 | Tokenización | 25 | 55 |
+| 37 | Representación | 20 | 45 |
+| 37 | Atención | 22 | 46 |
+| 37 | Causalidad | 16 | 36 |
+| 37 | Bloque Transformer | 26 | 78 |
+| 37 | Variantes | 19 | 134 |
+| 37 | Salida | 22 | 98 |
+| 37 | Inferencia | 20 | 81 |
+| 38 | **Entrenamiento, adaptación y sistemas de IA** | 173 | 562 |
+| 38 | Corpus | 23 | 42 |
+| 38 | Preentrenamiento | 25 | 89 |
+| 38 | Paralelismo de modelos | 25 | 120 |
+| 38 | Eficiencia | 19 | 46 |
+| 38 | Adaptación | 26 | 113 |
+| 38 | Servicio | 16 | 38 |
+| 38 | RAG y herramientas | 24 | 43 |
+| 38 | MLOps | 14 | 70 |
+| 39 | **Interpretabilidad, alineación y seguridad de IA** | 124 | 425 |
+| 39 | Interpretabilidad | 16 | 93 |
+| 39 | Mecanismos internos | 19 | 70 |
+| 39 | Representaciones internas | 15 | 41 |
+| 39 | Alineación | 24 | 96 |
+| 39 | Evaluación | 18 | 53 |
+| 39 | Seguridad de modelos | 17 | 37 |
+| 39 | Gobernanza | 14 | 34 |
+| 40 | **Visión por computador y multimodalidad** | 93 | 435 |
+| 40 | Visión clásica | 26 | 101 |
+| 40 | Geometría visual | 19 | 38 |
+| 40 | Reconocimiento | 19 | 216 |
+| 40 | Vídeo | 14 | 44 |
+| 40 | Multimodalidad | 14 | 35 |
+| 41 | **Aprendizaje por refuerzo y decisiones** | 83 | 308 |
+| 41 | Decisiones | 13 | 52 |
+| 41 | Planificación dinámica | 12 | 27 |
+| 41 | Aprendizaje | 24 | 41 |
+| 41 | Refuerzo profundo | 20 | 154 |
+| 41 | Sistemas multiagente | 13 | 33 |
+| 62 | **Computación evolutiva y bioinspirada** | — | 282 |
+| 62 | Algoritmos genéticos | — | 110 |
+| 62 | Programación genética | — | 42 |
+| 62 | Estrategias evolutivas | — | 47 |
+| 62 | Inteligencia de enjambre | — | 26 |
+| 62 | Vida artificial | — | 30 |
+| 62 | Computación flexible | — | 26 |
 | Grupo | **Sistemas físicos y ciencias interdisciplinarias** | 468 | 585 |
 | 42 | **Sistemas embebidos, tiempo real e IoT** | 111 | 111 |
 | 42 | Microcontroladores | 24 | 24 |

@@ -3,130 +3,431 @@ area: 39
 base: 29, 37
 nota: Para contrastar RLHF y DPO, consulta también 41.
 prueba: Diseña una evaluación con ejemplos reservados. Compara dos variantes, separa fallos de formato y de contenido y documenta casos ambiguos.
-materiales: 174, 166, 167, 216, 217, 176, 175, 169
+materiales: 174, 166, 167, 216, 217, 176, 175, 169, 461, 462, 463, 464, 473, 474, 475, 476, 477
 ---
 # Interpretabilidad, alineación y seguridad de IA | Interpretability, alignment and AI safety
 
 - Interpretabilidad | Interpretability
-  - 1 · Predicción y explicación | Prediction and explanation
-  - 2 · Importancia por permutación | Permutation importance
-  - 3 · SHAP y atribución por gradientes | SHAP and gradient attribution
-  - 4 · Fidelidad de explicaciones | Faithfulness of explanations
-  - 5 · Validar estabilidad de atribuciones | Attribution stability
-  - Inteligencia artificial explicable | Explainable artificial intelligence
-  - Interpretabilidad intrínseca y post hoc | Intrinsic and post-hoc interpretability
-  - Importancia de características | Feature importance
-  - Gráficos de dependencia parcial | Partial dependence plot
-  - LIME | Local interpretable model-agnostic explanations
-  - Valor de Shapley | Shapley value
-  - Mapas de saliencia | Saliency map
-  - Gradientes integrados | Integrated gradients
-  - Grad-CAM
-  - Explicaciones contrafactuales | Counterfactual explanation
+  - 1 · Predicción y explicación | Prediction and explanation {prediccion-y-explicacion}
+    - Explicación local | Local explanation
+    - Explicación global | Global explanation
+    - Modelo sustituto | Surrogate model
+    - Explicación contrafactual | Counterfactual explanation
+    - Inteligencia artificial explicable | Explainable artificial intelligence
+  - 2 · Importancia por permutación | Permutation importance {importancia-por-permutacion}
+    - Permutación condicional | Conditional permutation
+    - Importancia agrupada | Grouped importance
+    - Dependencia condicional individual | Individual conditional expectation
+    - ALE de efectos | Accumulated local effects
+    - Importancia de características | Feature importance
+    - Gráficos de dependencia parcial | Partial dependence plot
+  - 3 · SHAP y atribución por gradientes | SHAP and gradient attribution {shap-y-atribucion-por-gradientes}
+    - Captum · att | Captum · att
+      - Captum Integrated Gradients … Captum Feature Ablation | Captum Integrated Gradients … Captum Feature Ablation
+        - Captum Integrated Gradients | Captum Integrated Gradients
+        - Captum Saliency | Captum Saliency
+        - Captum DeepLift | Captum DeepLift
+        - Captum DeepLiftShap | Captum DeepLiftShap
+        - Captum GradientShap | Captum GradientShap
+        - Captum Input X Gradient | Captum Input X Gradient
+        - Captum Guided Backprop | Captum Guided Backprop
+        - Captum Guided GradCAM | Captum Guided GradCAM
+        - Captum Deconvolution | Captum Deconvolution
+        - Captum Feature Ablation | Captum Feature Ablation
+      - Captum Occlusion … Captum NoiseTunnel | Captum Occlusion … Captum NoiseTunnel
+        - Captum Occlusion | Captum Occlusion
+        - Captum Feature Permutation | Captum Feature Permutation
+        - Captum Shapley Value Sampling | Captum Shapley Value Sampling
+        - Captum Lime | Captum Lime
+        - Captum KernelShap | Captum KernelShap
+        - Captum BaselineKernelShap | Captum BaselineKernelShap
+        - Captum RandomBaselineKernelShap | Captum RandomBaselineKernelShap
+        - Captum LRP | Captum LRP
+        - Captum LLMAttributionResult | Captum LLMAttributionResult
+        - Captum NoiseTunnel | Captum NoiseTunnel
+    - Captum · layer | Captum · layer
+      - Captum Layer Conductance … Captum Layer Feature Permutation | Captum Layer Conductance … Captum Layer Feature Permutation
+        - Captum Layer Conductance | Captum Layer Conductance
+        - Captum Layer Activation | Captum Layer Activation
+        - Captum Internal Influence | Captum Internal Influence
+        - Captum Layer Gradient X Activation | Captum Layer Gradient X Activation
+        - Captum GradCAM | Captum GradCAM
+        - Captum Layer DeepLift | Captum Layer DeepLift
+        - Captum Layer DeepLiftShap | Captum Layer DeepLiftShap
+        - Captum Layer GradientShap | Captum Layer GradientShap
+        - Captum Layer Integrated Gradients | Captum Layer Integrated Gradients
+        - Captum Layer Feature Ablation | Captum Layer Feature Ablation
+        - Captum Layer Feature Permutation | Captum Layer Feature Permutation
+      - Captum Layer LRP … Captum Neuron Feature Ablation | Captum Layer LRP … Captum Neuron Feature Ablation
+        - Captum Layer LRP | Captum Layer LRP
+        - Captum Neuron Gradient | Captum Neuron Gradient
+        - Captum Neuron Integrated Gradients | Captum Neuron Integrated Gradients
+        - Captum Neuron Conductance | Captum Neuron Conductance
+        - Captum Neuron DeepLift | Captum Neuron DeepLift
+        - Captum Neuron DeepLiftShap | Captum Neuron DeepLiftShap
+        - Captum Neuron GradientShap | Captum Neuron GradientShap
+        - Captum Neuron Guided Backprop | Captum Neuron Guided Backprop
+        - Captum Neuron Deconvolution | Captum Neuron Deconvolution
+        - Captum Neuron Feature Ablation | Captum Neuron Feature Ablation
+    - Valores de Shapley | Shapley values
+    - Gradientes integrados | Integrated gradients
+    - Referencia de atribución | Attribution baseline
+    - Valor de Shapley | Shapley value
+    - Mapas de saliencia | Saliency map
+  - 4 · Fidelidad de explicaciones | Faithfulness of explanations {fidelidad-de-explicaciones}
+    - Captum · eg | Captum · eg
+      - Captum ConceptInterpreter | Captum ConceptInterpreter
+      - Captum Concept | Captum Concept
+      - Captum Classifier | Captum Classifier
+      - Captum Influential Examples | Captum Influential Examples
+      - Captum DataInfluence | Captum DataInfluence
+      - Captum SimilarityInfluence | Captum SimilarityInfluence
+      - Captum TracInCPBase | Captum TracInCPBase
+      - Captum TracInCP | Captum TracInCP
+      - Captum TracInCPFast | Captum TracInCPFast
+      - Captum TracInCPFastRandProj | Captum TracInCPFastRandProj
+      - Captum BinaryConcreteStochasticGates | Captum BinaryConcreteStochasticGates
+      - Captum GaussianStochasticGates | Captum GaussianStochasticGates
+    - Completitud de atribución | Attribution completeness
+    - Prueba de eliminación | Deletion test
+    - Prueba de inserción | Insertion test
+    - Interpretabilidad intrínseca y post hoc | Intrinsic and post-hoc interpretability
+    - LIME | Local interpretable model-agnostic explanations
+    - Explicaciones contrafactuales | Counterfactual explanation
+  - 5 · Validar estabilidad de atribuciones | Attribution stability {validar-estabilidad-de-atribuciones}
+    - Prueba de aleatorización de parámetros | Parameter randomization test
+    - Sensibilidad máxima | Maximum sensitivity
+    - Correlación de rankings | Rank correlation
+    - Varianza de atribución | Attribution variance
+    - Grad-CAM | Grad-CAM
 - Mecanismos internos | Mechanistic interpretability
-  - 1 · Activaciones por capa | Activations per layer
-  - 2 · Sondas lineales | Linear probes
-  - 3 · Ablación y parcheo de activaciones | Ablation and activation patching
-  - 4 · Circuitos y superposición | Circuits and superposition
-  - 5 · Contrastar una hipótesis causal con controles | Causal hypothesis testing with controls
-  - Interpretabilidad mecanicista | Mechanistic interpretability
-  - Sondeo de representaciones | Probing (machine learning)
-  - Parcheo de activaciones | Activation patching
-  - Mediación causal | Causal mediation analysis
-  - Ablación | Ablation (artificial intelligence)
-  - Cabezas de inducción | Induction head
-  - Circuito de un modelo | Neural circuit (interpretability)
-  - Superposición | Superposition (neural networks)
-  - Polisemanticidad | Polysemantic neuron
-  - Edición de modelos | Model editing
-    - ROME | Rank-one model editing
-  - Dirección de activación | Activation steering
-  - Transformers de juguete | Toy models of superposition
+  - 1 · Activaciones por capa | Activations per layer {activaciones-por-capa}
+    - TransformerLens · hooks | TransformerLens · hooks
+      - transformer_lens.cache.key_value_cache … transformer_lens.tools.analysis.jacobian_lens_coordinate_patch | transformer_lens.cache.key_value_cache … transformer_lens.tools.analysis.jacobian_lens_coordinate_patch
+        - transformer_lens.cache.key_value_cache | transformer_lens.cache.key_value_cache
+        - transformer_lens.cache.key_value_cache_entry | transformer_lens.cache.key_value_cache_entry
+        - transformer_lens.conversion_utils.hook_conversion_utils | transformer_lens.conversion_utils.hook_conversion_utils
+        - transformer_lens.factories.activation_function_factory | transformer_lens.factories.activation_function_factory
+        - transformer_lens.model_bridge.generalized_components.position_embedding_hooks_mixin | transformer_lens.model_bridge.generalized_components.position_embedding_hooks_mixin {transformer-lens-model-bridge-generalized-components-position-embedding-hooks-mixin-a39}
+        - transformer_lens.model_bridge.sources.inspect.hooks | transformer_lens.model_bridge.sources.inspect.hooks
+        - transformer_lens.tools.analysis.attribution_patching | transformer_lens.tools.analysis.attribution_patching
+        - transformer_lens.tools.analysis.direct_logit_attribution | transformer_lens.tools.analysis.direct_logit_attribution
+        - transformer_lens.tools.analysis.direct_path_patching | transformer_lens.tools.analysis.direct_path_patching
+        - transformer_lens.tools.analysis.interchange | transformer_lens.tools.analysis.interchange
+        - transformer_lens.tools.analysis.jacobian_lens | transformer_lens.tools.analysis.jacobian_lens
+        - transformer_lens.tools.analysis.jacobian_lens_coordinate_patch | transformer_lens.tools.analysis.jacobian_lens_coordinate_patch
+      - transformer_lens.tools.analysis.jacobian_lens_decomposition … transformer_lens.patching | transformer_lens.tools.analysis.jacobian_lens_decomposition … transformer_lens.patching
+        - transformer_lens.tools.analysis.jacobian_lens_decomposition | transformer_lens.tools.analysis.jacobian_lens_decomposition
+        - transformer_lens.tools.analysis.logit_lens | transformer_lens.tools.analysis.logit_lens
+        - transformer_lens.tools.analysis.projection_kernel | transformer_lens.tools.analysis.projection_kernel
+        - transformer_lens.tools.analysis.sparse_probing | transformer_lens.tools.analysis.sparse_probing
+        - transformer_lens.utilities.activation_functions | transformer_lens.utilities.activation_functions
+        - transformer_lens.utilities.activation_quantiles | transformer_lens.utilities.activation_quantiles
+        - transformer_lens.utilities.cache | transformer_lens.utilities.cache
+        - transformer_lens.utilities.logits_utils | transformer_lens.utilities.logits_utils
+        - transformer_lens.HookedRootModule | transformer_lens.HookedRootModule
+        - transformer_lens.hook_points | transformer_lens.hook_points
+        - transformer_lens.patching | transformer_lens.patching
+    - Activación previa a MLP | Pre-MLP activation
+    - Activación posterior a MLP | Post-MLP activation
+    - Flujo de atención | Attention output
+    - Estado residual por posición | Per-position residual state
+    - Interpretabilidad mecanicista | Mechanistic interpretability
+  - 2 · Sondas lineales | Linear probes {sondas-lineales}
+    - Sonda de diagnóstico | Diagnostic probe
+    - Sonda de rango bajo | Low-rank probe
+    - Selectividad de sonda | Probe selectivity
+    - Tarea de control | Control task
+    - Sondeo de representaciones | Probing (machine learning)
+    - Edición de modelos | Model editing
+      - ROME | Rank-one model editing
+  - 3 · Ablación y parcheo de activaciones | Ablation and activation patching {ablacion-y-parcheo-de-activaciones}
+    - Ablación media | Mean ablation
+    - Ablación por remuestreo | Resample ablation
+    - Parcheo de caminos | Path patching
+    - Transporte de activaciones | Activation transport
+    - Parcheo de activaciones | Activation patching
+    - Ablación | Ablation (artificial intelligence)
+    - Cabezas de inducción | Induction head
+    - Dirección de activación | Activation steering
+  - 4 · Circuitos y superposición | Circuits and superposition {circuitos-y-superposicion}
+    - Circuito QK | QK circuit
+    - Circuito OV | OV circuit
+    - Composición de cabezas | Head composition
+      - Composición por consultas | Q-composition
+      - Composición por claves | K-composition
+      - Composición por valores | V-composition
+    - Circuito IOI | Indirect object identification circuit
+    - Grafo de atribución | Attribution graph
+    - Circuito de un modelo | Neural circuit (interpretability)
+    - Superposición | Superposition (neural networks)
+    - Polisemanticidad | Polysemantic neuron
+    - Transformers de juguete | Toy models of superposition
+  - 5 · Contrastar una hipótesis causal con controles | Causal hypothesis testing with controls {contrastar-una-hipotesis-causal-con-controles}
+    - Efecto directo | Direct effect
+    - Efecto indirecto | Indirect effect
+    - Corrupción controlada | Controlled corruption
+    - Recuperación de diferencia de logits | Logit difference recovery
+    - Control nulo | Null control
+    - Mediación causal | Causal mediation analysis
 - Representaciones internas | Internal representations
-  - 1 · Neurona y característica | Neuron and feature
-  - 2 · Direcciones del espacio residual | Directions in the residual stream
-  - 3 · Autoencoders dispersos | Sparse autoencoders
-  - 4 · Diccionarios y representaciones distribuidas | Dictionary learning and distributed representations
-  - 5 · Medir cobertura y errores de reconstrucción | Reconstruction coverage and error
-  - Hipótesis de representación lineal | Linear representation hypothesis
-  - Codificación dispersa | Sparse coding
-  - Autoencoder disperso | Sparse autoencoder
-  - Aprendizaje de diccionario | Dictionary learning
-  - Transcodificador | Transcoder (interpretability)
-  - Característica monosemántica | Monosemanticity
-  - Atribución de circuitos | Attribution graph
-  - Geometría de las representaciones | Representational geometry
-  - Análisis de similitud de representaciones | Representational similarity analysis
+  - 1 · Neurona y característica | Neuron and feature {neurona-y-caracteristica}
+    - Monosemanticidad | Monosemanticity
+    - Polisemia neuronal | Neuron polysemanticity
+    - Neurona simulada | Toy neuron
+    - Activación máxima | Maximum activation
+    - Atribución de circuitos | Attribution graph
+  - 2 · Direcciones del espacio residual | Directions in the residual stream {direcciones-del-espacio-residual}
+    - Vector de concepto | Concept vector
+    - Producto con desembedding | Unembedding projection
+    - Ortogonalidad de características | Feature orthogonality
+    - Interferencia de características | Feature interference
+    - Hipótesis de representación lineal | Linear representation hypothesis
+  - 3 · Autoencoders dispersos | Sparse autoencoders {autoencoders-dispersos}
+    - Codificador disperso | Sparse encoder
+    - Diccionario sobrecompleto | Overcomplete dictionary
+    - Penalización de activación | Activation penalty
+    - Variantes SAE | SAE architectures
+      - TopK SAE | TopK SAE
+      - JumpReLU SAE | JumpReLU SAE
+      - Gated SAE | Gated SAE
+      - BatchTopK SAE | BatchTopK SAE
+    - Codificación dispersa | Sparse coding
+    - Autoencoder disperso | Sparse autoencoder
+    - Transcodificador | Transcoder (interpretability)
+  - 4 · Diccionarios y representaciones distribuidas | Dictionary learning and distributed representations {diccionarios-y-representaciones-distribuidas}
+    - Aprendizaje de bases | Basis learning
+    - Coactivación | Coactivation
+    - Característica muerta | Dead feature
+    - División de características | Feature splitting
+    - Crosscoder | Crosscoder
+    - Aprendizaje de diccionario | Dictionary learning
+    - Característica monosemántica | Monosemanticity
+    - Análisis de similitud de representaciones | Representational similarity analysis
+  - 5 · Medir cobertura y errores de reconstrucción | Reconstruction coverage and error {medir-cobertura-y-errores-de-reconstruccion}
+    - Varianza explicada | Explained variance
+    - Error de reconstrucción relativo | Relative reconstruction error
+    - Frecuencia de activación | Activation frequency
+    - Densidad L0 | L0 density
+    - Recuperación de pérdida | Loss recovered
+    - Geometría de las representaciones | Representational geometry
 - Alineación | AI alignment
-  - 1 · Preferencias humanas | Human preferences
-  - 2 · Demostraciones e instrucciones | Demonstrations and instruction following
-  - 3 · Modelos de recompensa y RLHF | Reward models and RLHF
-  - 4 · DPO y sesgos de preferencia | Direct preference optimization and preference biases
-  - 5 · Comparar desacuerdo entre evaluadores | Inter-annotator disagreement
-  - Interpretabilidad | Explainable artificial intelligence
-  - Sesgo algorítmico | Algorithmic bias
-  - Alineación de la IA | AI alignment
-  - Especificación de objetivos | Specification gaming
-  - Hackeo de recompensa | Reward hacking
-  - Ley de Goodhart | Goodhart's law
-  - Aprendizaje por refuerzo con retroalimentación humana | Reinforcement learning from human feedback
-    - Modelo de recompensa | Reward model
-    - Modelo de Bradley-Terry | Bradley–Terry model
-    - Penalización KL | KL divergence penalty
-  - Optimización directa de preferencias | Direct preference optimization
-  - IA constitucional | Constitutional AI
-  - Retroalimentación de IA | Reinforcement learning from AI feedback
-  - Supervisión escalable | Scalable oversight
-  - Generalización débil a fuerte | Weak-to-strong generalization
-  - Adulación | Sycophancy (artificial intelligence)
-  - Generalización errónea de objetivos | Goal misgeneralization
-  - Alucinación | Hallucination (artificial intelligence)
-- Evaluación | AI evaluation
-  - 1 · Referencia y rúbrica | Benchmark and rubric
-  - 2 · Casos reservados | Held-out test cases
-  - 3 · Robustez y calibración | Robustness and calibration
-  - 4 · Evaluación humana y automática | Human and automated evaluation
-  - 5 · Medir acuerdo y contaminación | Agreement and contamination
-  - Banco de pruebas | Benchmark (computing)
-    - MMLU
-    - HumanEval
-    - GSM8K
-    - SWE-bench
-  - Evaluación por modelo juez | LLM-as-a-judge
-  - Arena de chatbots | Chatbot Arena
-  - Sistema Elo | Elo rating system
-  - Pruebas de capacidades peligrosas | Dangerous capability evaluation
-  - Equipo rojo | Red team
-  - Robustez adversaria | Adversarial machine learning
-  - Saturación de bancos de pruebas | Benchmark saturation
+  - 1 · Preferencias humanas | Human preferences {preferencias-humanas}
+    - Preferencia pareada | Pairwise preference
+    - Comparación ordinal | Ordinal comparison
+    - Preferencia empatada | Tied preference
+    - Modelo Bradley-Terry | Bradley–Terry model
+    - Interpretabilidad | Explainable artificial intelligence {interpretabilidad-alineacion}
+    - Sesgo algorítmico | Algorithmic bias
+    - Ley de Goodhart | Goodhart's law
+  - 2 · Demostraciones e instrucciones | Demonstrations and instruction following {demostraciones-e-instrucciones}
+    - Datos de demostración | Demonstration data
+    - Rúbrica de instrucciones | Instruction rubric
+    - Aprendizaje por imitación | Imitation learning {aprendizaje-por-imitacion-a39}
+    - Rechazo de muestras | Rejection sampling
+    - Alineación de la IA | AI alignment
+    - Especificación de objetivos | Specification gaming
+    - Aprendizaje por refuerzo con retroalimentación humana | Reinforcement learning from human feedback
+      - Modelo de recompensa | Reward model
+      - Modelo de Bradley-Terry | Bradley–Terry model
+      - Penalización KL | KL divergence penalty
+    - IA constitucional | Constitutional AI
+  - 3 · Modelos de recompensa y RLHF | Reward models and RLHF {modelos-de-recompensa-y-rlhf}
+    - Recompensa de resultado | Outcome reward
+    - Recompensa de proceso | Process reward
+    - Penalización KL | KL penalty {penalizacion-kl-a39}
+    - Política de referencia | Reference policy
+    - TRL | TRL
+      - AsyncGRPOTrainer … GMPOTrainer | AsyncGRPOTrainer … GMPOTrainer
+        - AsyncGRPOTrainer | AsyncGRPOTrainer
+        - GRPOTrainer | GRPOTrainer
+        - RLOOTrainer | RLOOTrainer
+        - RewardTrainer | RewardTrainer
+        - SFTTrainer | SFTTrainer
+        - DPOTrainer | DPOTrainer
+        - KTOTrainer | KTOTrainer
+        - DistillationTrainer | DistillationTrainer
+        - GMPOTrainer | GMPOTrainer
+      - OnlineDPOTrainer … SDPOTrainer | OnlineDPOTrainer … SDPOTrainer
+        - OnlineDPOTrainer | OnlineDPOTrainer
+        - CPOTrainer | CPOTrainer
+        - ORPOTrainer | ORPOTrainer
+        - AsyncDistillationTrainer | AsyncDistillationTrainer
+        - GKDTrainer | GKDTrainer
+        - GOLDTrainer | GOLDTrainer
+        - IWOPDTrainer | IWOPDTrainer
+        - SDFTTrainer | SDFTTrainer
+        - SDPOTrainer | SDPOTrainer
+    - Hackeo de recompensa | Reward hacking
+    - Retroalimentación de IA | Reinforcement learning from AI feedback
+  - 4 · DPO y sesgos de preferencia | Direct preference optimization and preference biases {dpo-y-sesgos-de-preferencia}
+    - DPOConfig | DPOConfig
+      - DPOConfig.model_init_kwargs … DPOConfig.pad_to_multiple_of | DPOConfig.model_init_kwargs … DPOConfig.pad_to_multiple_of
+        - DPOConfig.model_init_kwargs | DPOConfig.model_init_kwargs
+        - DPOConfig.trust_remote_code | DPOConfig.trust_remote_code
+        - DPOConfig.router_aux_loss_coef | DPOConfig.router_aux_loss_coef
+        - DPOConfig.disable_dropout | DPOConfig.disable_dropout
+        - DPOConfig.dataset_num_proc | DPOConfig.dataset_num_proc
+        - DPOConfig.max_length | DPOConfig.max_length
+        - DPOConfig.truncation_mode | DPOConfig.truncation_mode
+        - DPOConfig.padding_free | DPOConfig.padding_free
+        - DPOConfig.pad_to_multiple_of | DPOConfig.pad_to_multiple_of
+      - DPOConfig.precompute_ref_log_probs … DPOConfig.beta | DPOConfig.precompute_ref_log_probs … DPOConfig.beta
+        - DPOConfig.precompute_ref_log_probs | DPOConfig.precompute_ref_log_probs
+        - DPOConfig.precompute_ref_batch_size | DPOConfig.precompute_ref_batch_size
+        - DPOConfig.loss_type | DPOConfig.loss_type
+        - DPOConfig.loss_weights | DPOConfig.loss_weights
+        - DPOConfig.ld_alpha | DPOConfig.ld_alpha
+        - DPOConfig.f_divergence_type | DPOConfig.f_divergence_type
+        - DPOConfig.f_alpha_divergence_coef | DPOConfig.f_alpha_divergence_coef
+        - DPOConfig.label_smoothing | DPOConfig.label_smoothing
+        - DPOConfig.beta | DPOConfig.beta
+      - DPOConfig.use_weighting … DPOConfig.pad_token | DPOConfig.use_weighting … DPOConfig.pad_token
+        - DPOConfig.use_weighting | DPOConfig.use_weighting
+        - DPOConfig.discopop_tau | DPOConfig.discopop_tau
+        - DPOConfig.activation_offloading | DPOConfig.activation_offloading
+        - DPOConfig.sync_ref_model | DPOConfig.sync_ref_model
+        - DPOConfig.ref_model_mixup_alpha | DPOConfig.ref_model_mixup_alpha
+        - DPOConfig.ref_model_sync_steps | DPOConfig.ref_model_sync_steps
+        - DPOConfig.pad_token | DPOConfig.pad_token
+    - IPO | IPO
+    - KTO | KTO
+    - ORPO | ORPO
+    - SimPO | SimPO
+    - Sesgo de longitud | Length bias
+    - Sesgo de orden | Order bias
+    - Optimización directa de preferencias | Direct preference optimization
+    - Generalización débil a fuerte | Weak-to-strong generalization
+  - 5 · Comparar desacuerdo entre evaluadores | Inter-annotator disagreement {comparar-desacuerdo-entre-evaluadores}
+    - Kappa de Cohen | Cohen's kappa
+    - Alfa de Krippendorff | Krippendorff's alpha
+    - Desacuerdo sistemático | Systematic disagreement
+    - Incertidumbre del anotador | Annotator uncertainty
+    - Supervisión escalable | Scalable oversight
+    - Adulación | Sycophancy (artificial intelligence)
+    - Generalización errónea de objetivos | Goal misgeneralization
+    - Alucinación | Hallucination (artificial intelligence)
+- Evaluación | AI evaluation {evaluacion-interpretabilidad-alineacion-y-seguridad-de-ia}
+  - 1 · Referencia y rúbrica | Benchmark and rubric {referencia-y-rubrica}
+    - Unidad evaluada | Evaluation unit
+    - Criterios de rúbrica | Rubric criteria
+    - Respuesta de referencia | Reference response
+    - Escala de puntuación | Rating scale
+    - Banco de pruebas | Benchmark (computing)
+      - MMLU | MMLU
+      - HumanEval | HumanEval
+      - GSM8K | GSM8K
+      - SWE-bench | SWE-bench
+    - Arena de chatbots | Chatbot Arena
+    - Saturación de bancos de pruebas | Benchmark saturation
+  - 2 · Casos reservados | Held-out test cases {casos-reservados}
+    - Evaluaciones de lenguaje | Language benchmarks
+      - GLUE | GLUE
+      - SuperGLUE | SuperGLUE
+      - HellaSwag | HellaSwag
+      - WinoGrande | WinoGrande
+      - BIG-bench | BIG-bench
+      - MMLU | MMLU {mmlu-a39}
+      - MMLU-Pro | MMLU-Pro
+      - GSM8K | GSM8K {gsm8k-a39}
+      - ARC-Challenge | ARC-Challenge
+    - Evaluación de código | Code benchmarks
+      - HumanEval | HumanEval {humaneval-a39}
+      - MBPP | MBPP
+      - SWE-bench | SWE-bench {swe-bench-a39}
+    - Evaluación multilingüe | Multilingual benchmarks
+      - XNLI | XNLI
+      - FLORES-200 | FLORES-200
+      - MGSM | MGSM
+      - Belebele | Belebele
+    - Evaluación por modelo juez | LLM-as-a-judge
+  - 3 · Robustez y calibración | Robustness and calibration {robustez-y-calibracion}
+    - Calibración por temperatura | Temperature scaling
+    - Abstención selectiva | Selective abstention
+    - Riesgo-cobertura | Risk–coverage curve
+    - Consistencia de paráfrasis | Paraphrase consistency
+    - Pruebas de capacidades peligrosas | Dangerous capability evaluation
+  - 4 · Evaluación humana y automática | Human and automated evaluation {evaluacion-humana-y-automatica}
+    - Comparación ciega | Blind comparison
+    - Evaluación por pares | Pairwise evaluation
+    - Acuerdo humano-juez | Human–judge agreement
+    - Evaluación inclusiva | Inclusive evaluation
+    - Sistema Elo | Elo rating system
+    - Equipo rojo | Red team
+    - Robustez adversaria | Adversarial machine learning
+  - 5 · Medir acuerdo y contaminación | Agreement and contamination {medir-acuerdo-y-contaminacion}
+    - Solapamiento semántico | Semantic overlap
+    - Contaminación temporal | Temporal contamination
+    - Inversión de orden | Order reversal
+    - Prueba de consistencia interna | Internal consistency
 - Seguridad de modelos | AI safety
-  - 1 · Riesgo y uso previsto | Risk and intended use
-  - 2 · Limitaciones y supervisión | Limitations and oversight
-  - 3 · Privacidad y permisos de herramientas | Privacy and tool permissions
-  - 4 · Evaluación de riesgos y trazabilidad | Risk assessment and traceability
-  - 5 · Evaluar fallos de supervisión en simulación | Oversight failures in simulation
-  - Seguridad de la IA | AI safety
-  - Jailbreak | Jailbreak (artificial intelligence)
-  - Inyección de prompts | Prompt injection
-  - Envenenamiento de datos | Data poisoning
-  - Puertas traseras en modelos | Backdoor (machine learning)
-  - Ataque de inferencia de pertenencia | Membership inference attack
-  - Extracción de datos de entrenamiento | Training data extraction
-  - Filtros de entrada y salida | Content moderation classifiers
-  - Marcas de agua en texto generado | Watermarking of AI-generated content
-  - Control de la IA | AI control
-  - Engaño estratégico | Deceptive alignment
+  - 1 · Riesgo y uso previsto | Risk and intended use {riesgo-y-uso-previsto}
+    - Dominio de operación | Operational domain
+    - Usuario previsto | Intended user
+    - Límite de autonomía | Autonomy boundary
+    - Riesgo de dependencia | Overreliance
+    - Seguridad de la IA | AI safety
+    - Envenenamiento de datos | Data poisoning
+  - 2 · Limitaciones y supervisión | Limitations and oversight {limitaciones-y-supervision}
+    - Abstención de respuesta | Model abstention
+    - Revisión humana | Human review
+    - Escalado a operador | Human escalation
+    - Respuesta de reserva | Fallback response
+    - Jailbreak | Jailbreak (artificial intelligence)
+    - Inyección de prompts | Prompt injection
+    - Ataque de inferencia de pertenencia | Membership inference attack
+  - 3 · Privacidad y permisos de herramientas | Privacy and tool permissions {privacidad-y-permisos-de-herramientas}
+    - Minimización de contexto | Context minimization
+    - Permiso por herramienta | Per-tool permissions
+    - Separación de datos e instrucciones | Instruction-data separation
+    - Aprobación de acciones | Action approval
+    - Filtros de entrada y salida | Content moderation classifiers
+  - 4 · Evaluación de riesgos y trazabilidad | Risk assessment and traceability {evaluacion-de-riesgos-y-trazabilidad}
+    - Registro de decisiones | Decision logging {registro-de-decisiones-a39}
+    - Proveniencia de salida | Output provenance
+    - Evaluación previa al despliegue | Pre-deployment evaluation
+    - Controles de acceso a modelo | Model access controls
+    - Extracción de datos de entrenamiento | Training data extraction
+    - Marcas de agua en texto generado | Watermarking of AI-generated content
+  - 5 · Evaluar fallos de supervisión en simulación | Oversight failures in simulation {evaluar-fallos-de-supervision-en-simulacion}
+    - Falso rechazo | False refusal {falso-rechazo-a39}
+    - Falsa aceptación | False acceptance {falsa-aceptacion-a39}
+    - Latencia de intervención | Intervention latency
+    - Caso de fallo simulado | Simulated failure case
+    - Puertas traseras en modelos | Backdoor (machine learning)
+    - Control de la IA | AI control
+    - Engaño estratégico | Deceptive alignment
 - Gobernanza | AI governance
-  - 1 · Ficha del modelo | Model card
-  - 2 · Procedencia de datos | Data provenance
-  - 3 · Umbrales de despliegue | Deployment thresholds
-  - 4 · Auditoría y seguimiento | Audit and monitoring
-  - 5 · Comprobar eficacia de controles | Effectiveness of controls
-  - Gobernanza de la IA | Regulation of artificial intelligence
-  - Ley de IA de la Unión Europea | Artificial Intelligence Act
-  - Marco de gestión de riesgos del NIST | NIST AI Risk Management Framework
-  - ISO/IEC 42001
-  - Política de escalado responsable | Responsible scaling policy
-  - Fichas de modelos | Model card
-  - Hojas de datos | Datasheets for datasets
-  - Auditoría algorítmica | Algorithmic audit
+  - 1 · Ficha del modelo | Model card {ficha-del-modelo}
+    - Identificador de modelo | Model identifier
+    - Limitaciones declaradas | Declared limitations
+    - Métrica por grupo | Subgroup metric
+    - Uso excluido | Excluded use
+    - Gobernanza de la IA | Regulation of artificial intelligence
+    - Fichas de modelos | Model card
+  - 2 · Procedencia de datos | Data provenance {procedencia-de-datos}
+    - Consentimiento de datos | Data consent
+    - Origen documentado | Documented origin
+    - Registro de transformaciones | Transformation history
+    - Política de retirada | Removal policy
+    - Ley de IA de la Unión Europea | Artificial Intelligence Act
+    - Marco de gestión de riesgos del NIST | NIST AI Risk Management Framework
+    - Hojas de datos | Datasheets for datasets
+  - 3 · Umbrales de despliegue | Deployment thresholds {umbrales-de-despliegue}
+    - Criterio de liberación | Release criterion
+    - Umbral de reversión | Rollback threshold
+    - Validación independiente | Independent validation
+    - Despliegue limitado | Limited release
+    - ISO/IEC 42001 | ISO/IEC 42001
+  - 4 · Auditoría y seguimiento | Audit and monitoring {auditoria-y-seguimiento}
+    - Inventario de IA | AI inventory
+    - Seguimiento posdespliegue | Post-deployment monitoring
+    - Registro de incidentes de IA | AI incident registry
+    - Revisión periódica | Periodic review {revision-periodica-a39}
+    - Auditoría algorítmica | Algorithmic audit
+  - 5 · Comprobar eficacia de controles | Effectiveness of controls {comprobar-eficacia-de-controles}
+    - Cobertura de control | Control coverage
+    - Tasa de excepciones | Exception rate
+    - Evidencia de cumplimiento | Compliance evidence
+    - Riesgo remanente | Residual model risk {riesgo-remanente-a39}
+    - Política de escalado responsable | Responsible scaling policy

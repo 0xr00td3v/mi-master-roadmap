@@ -3,127 +3,575 @@ area: 34
 base: 05, 06, 07, 10
 nota: Para las pruebas sobre generalización, añade 04 y 12.
 prueba: Entrena una referencia simple y dos clasificadores sobre el mismo corte de datos. Informa resultados por clase y detecta posibles fugas.
-materiales: 157, 74, 76, 174
+materiales: 157, 74, 76, 174, 445, 446, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 343, 344
 ---
 # Aprendizaje automático | Machine learning
 
-- Fundamentos | Machine learning fundamentals
-  - 1 · Ejemplos y etiquetas | Examples and labels
-  - 2 · Entrenamiento y validación | Training and validation
-  - 3 · Sesgo, varianza y regularización | Bias, variance and regularization
-  - 4 · Generalización y capacidad | Generalization and model capacity
-  - 5 · Estudiar curvas de aprendizaje | Learning curves
-  - Aprendizaje automático | Machine learning
-  - Conjunto de entrenamiento, validación y prueba | Training, validation, and test data sets
-  - Sobreajuste | Overfitting
-  - Subajuste | Underfitting
-  - Compromiso sesgo-varianza | Bias–variance tradeoff
-  - Regularización | Regularization (mathematics)
-    - Regularización L2 | Ridge regression
-    - Regularización L1 | Lasso (statistics)
-    - Red elástica | Elastic net regularization
-    - Parada temprana | Early stopping
-  - Función de pérdida | Loss function
-  - Hiperparámetro | Hyperparameter (machine learning)
-  - Doble descenso | Double descent
-  - Teorema de no hay almuerzo gratis | No free lunch theorem
-- Supervisado | Supervised learning
-  - 1 · Vecinos próximos | k-nearest neighbors
-  - 2 · Regresión lineal y logística | Linear and logistic regression
-  - 3 · Árboles y bosques | Decision trees and random forests
-  - 4 · Kernels y boosting | Kernel methods and boosting
-  - 5 · Comparar familias con igual presupuesto | Model families under equal budget
-  - Aprendizaje supervisado | Supervised learning
-    - Regresión logística | Logistic regression
-    - Árbol de decisión | Decision tree learning
-    - Máquina de vectores de soporte | Support vector machine
-    - k vecinos más cercanos | K-nearest neighbors algorithm
-  - Clasificación | Statistical classification
-  - Regresión | Regression analysis
-  - k vecinos más próximos | K-nearest neighbors algorithm
-  - Clasificador bayesiano ingenuo | Naive Bayes classifier
-  - Regresión logística | Logistic regression
-  - Análisis discriminante lineal | Linear discriminant analysis
-  - Máquina de vectores de soporte | Support vector machine
-    - Truco del núcleo | Kernel method
-    - Margen máximo | Margin (machine learning)
-  - Árbol de decisión | Decision tree learning
-    - Ganancia de información | Information gain (decision tree)
-    - Impureza de Gini | Gini impurity
-  - Métodos de conjunto | Ensemble learning
-    - Bagging | Bootstrap aggregating
-    - Bosque aleatorio | Random forest
-    - Boosting | Boosting (machine learning)
-    - AdaBoost
-    - Gradient boosting
-    - XGBoost
-  - Procesos gaussianos | Gaussian process
-- No supervisado | Unsupervised learning
-  - 1 · Similitud | Similarity measures
-  - 2 · K-medias | k-means clustering
-  - 3 · PCA y mezclas gaussianas | PCA and Gaussian mixture models
-  - 4 · Métodos espectrales | Spectral methods
-  - 5 · Evaluar estabilidad de grupos | Cluster stability
-  - Aprendizaje no supervisado | Unsupervised learning
-    - Agrupamiento k-medias | K-means clustering
-    - Análisis de componentes principales | Principal component analysis
-  - Agrupamiento | Cluster analysis
-    - k-medias | K-means clustering
-    - Agrupamiento jerárquico | Hierarchical clustering
-    - DBSCAN
-  - Modelo de mezcla gaussiana | Mixture model
-  - Algoritmo EM | Expectation–maximization algorithm
-  - Reducción de dimensionalidad | Dimensionality reduction
-    - Análisis de componentes principales | Principal component analysis
-    - t-SNE | T-distributed stochastic neighbor embedding
-    - UMAP | Uniform manifold approximation and projection
-    - Análisis de componentes independientes | Independent component analysis
-  - Detección de anomalías | Anomaly detection
-  - Estimación de densidad por núcleos | Kernel density estimation
-  - Reglas de asociación | Association rule learning
-- Evaluación | Model evaluation
-  - 1 · Aciertos y errores | Correct and incorrect predictions
-  - 2 · Precisión, exhaustividad y F1 | Precision, recall and F1 score
-  - 3 · ROC, PR y calibración | ROC, PR curves and calibration
-  - 4 · Validación cruzada anidada | Nested cross-validation
-  - 5 · Cuantificar incertidumbre de una comparación | Uncertainty in model comparison
-  - Generalización | Generalization error
-    - Sobreajuste | Overfitting
-    - Validación cruzada | Cross-validation (statistics)
+- Fundamentos | Machine learning fundamentals {fundamentos-aprendizaje-automatico}
+  - 1 · Ejemplos y etiquetas | Examples and labels {ejemplos-y-etiquetas}
+    - Instancia etiquetada | Labeled instance
+    - Variable objetivo | Target variable
+    - Característica predictora | Predictor variable
+  - 2 · Entrenamiento y validación | Training and validation {entrenamiento-y-validacion}
+    - Partición de prueba | Test split
+    - Conjunto de desarrollo | Development set
+    - Fuga de información | Data leakage
+    - Aprendizaje automático | Machine learning {aprendizaje-automatico-fundamentos}
+    - Conjunto de entrenamiento, validación y prueba | Training, validation, and test data sets
+  - 3 · Sesgo, varianza y regularización | Bias, variance and regularization {sesgo-varianza-y-regularizacion}
+    - Penalización L1 | L1 penalty
+    - Penalización L2 | L2 penalty
+    - Elastic net | Elastic net
     - Compromiso sesgo-varianza | Bias–variance tradeoff
-  - Matriz de confusión | Confusion matrix
-  - Exactitud | Accuracy and precision
-  - Precisión y exhaustividad | Precision and recall
-  - Puntuación F | F-score
-  - Curva ROC | Receiver operating characteristic
-  - Área bajo la curva | Area under the curve
-  - Validación cruzada | Cross-validation (statistics)
-  - Fuga de datos | Leakage (machine learning)
-  - Desbalance de clases | Imbalanced data
-  - Error cuadrático medio | Mean squared error
-  - Puntuación de Brier | Brier score
-- Representación | Feature representation
-  - 1 · Variables categóricas | Categorical variables
-  - 2 · Escalado e imputación | Scaling and imputation
-  - 3 · Selección de características | Feature selection
-  - 4 · Aprendizaje de métricas | Metric learning
-  - 5 · Medir estabilidad ante cambio de dominio | Robustness to domain shift
-  - Ingeniería de características | Feature engineering
-  - Codificación one-hot | One-hot
-  - Normalización de características | Feature scaling
-  - Imputación de datos | Imputation (statistics)
-  - Maldición de la dimensionalidad | Curse of dimensionality
-  - Cambio de dominio | Domain adaptation
+    - Regularización | Regularization (mathematics)
+      - Regularización L2 | Ridge regression
+      - Regularización L1 | Lasso (statistics)
+      - Red elástica | Elastic net regularization
+      - Parada temprana | Early stopping
+  - 4 · Generalización y capacidad | Generalization and model capacity {generalizacion-y-capacidad}
+    - Sobreajuste | Overfitting
+    - Subajuste | Underfitting
+    - Descenso doble | Double descent
+    - Función de pérdida | Loss function
+  - 5 · Estudiar curvas de aprendizaje | Learning curves {estudiar-curvas-de-aprendizaje}
+    - Curva de validación | Validation curve
+    - Curva de escalado | Scaling curve
+    - Complejidad muestral | Sample complexity
+    - Hiperparámetro | Hyperparameter (machine learning)
+    - Doble descenso | Double descent
+    - Teorema de no hay almuerzo gratis | No free lunch theorem
+- Supervisado | Supervised learning
+  - 1 · Vecinos próximos | k-nearest neighbors {vecinos-proximos}
+    - sklearn.neighbors | sklearn.neighbors
+      - sklearn.neighbors.BallTree … sklearn.neighbors.NearestCentroid | sklearn.neighbors.BallTree … sklearn.neighbors.NearestCentroid
+        - sklearn.neighbors.BallTree | sklearn.neighbors.BallTree
+        - sklearn.neighbors.KDTree | sklearn.neighbors.KDTree
+        - sklearn.neighbors.KNeighborsClassifier | sklearn.neighbors.KNeighborsClassifier
+        - sklearn.neighbors.KNeighborsRegressor | sklearn.neighbors.KNeighborsRegressor
+        - sklearn.neighbors.KNeighborsTransformer | sklearn.neighbors.KNeighborsTransformer
+        - sklearn.neighbors.KernelDensity | sklearn.neighbors.KernelDensity
+        - sklearn.neighbors.LocalOutlierFactor | sklearn.neighbors.LocalOutlierFactor
+        - sklearn.neighbors.NearestCentroid | sklearn.neighbors.NearestCentroid
+      - sklearn.neighbors.NearestNeighbors … sklearn.neighbors.sort_graph_by_row_values | sklearn.neighbors.NearestNeighbors … sklearn.neighbors.sort_graph_by_row_values
+        - sklearn.neighbors.NearestNeighbors | sklearn.neighbors.NearestNeighbors
+        - sklearn.neighbors.NeighborhoodComponentsAnalysis | sklearn.neighbors.NeighborhoodComponentsAnalysis
+        - sklearn.neighbors.RadiusNeighborsClassifier | sklearn.neighbors.RadiusNeighborsClassifier
+        - sklearn.neighbors.RadiusNeighborsRegressor | sklearn.neighbors.RadiusNeighborsRegressor
+        - sklearn.neighbors.RadiusNeighborsTransformer | sklearn.neighbors.RadiusNeighborsTransformer
+        - sklearn.neighbors.kneighbors_graph | sklearn.neighbors.kneighbors_graph
+        - sklearn.neighbors.radius_neighbors_graph | sklearn.neighbors.radius_neighbors_graph
+        - sklearn.neighbors.sort_graph_by_row_values | sklearn.neighbors.sort_graph_by_row_values
+    - Distancia ponderada | Weighted distance
+    - Voto mayoritario | Majority voting
+    - Aprendizaje supervisado | Supervised learning
+      - Regresión logística | Logistic regression
+      - Árbol de decisión | Decision tree learning
+      - Máquina de vectores de soporte | Support vector machine
+      - k vecinos más cercanos | K-nearest neighbors algorithm
+    - k vecinos más próximos | K-nearest neighbors algorithm
+  - 2 · Regresión lineal y logística | Linear and logistic regression {regresion-lineal-y-logistica}
+    - sklearn.linear_model | sklearn.linear_model
+      - sklearn.linear_model.LogisticRegression … sklearn.linear_model.SGDRegressor | sklearn.linear_model.LogisticRegression … sklearn.linear_model.SGDRegressor
+        - sklearn.linear_model.LogisticRegression | sklearn.linear_model.LogisticRegression
+        - sklearn.linear_model.LogisticRegressionCV | sklearn.linear_model.LogisticRegressionCV
+        - sklearn.linear_model.Perceptron | sklearn.linear_model.Perceptron
+        - sklearn.linear_model.RidgeClassifier | sklearn.linear_model.RidgeClassifier
+        - sklearn.linear_model.RidgeClassifierCV | sklearn.linear_model.RidgeClassifierCV
+        - sklearn.linear_model.SGDClassifier | sklearn.linear_model.SGDClassifier
+        - sklearn.linear_model.SGDOneClassSVM | sklearn.linear_model.SGDOneClassSVM
+        - sklearn.linear_model.LinearRegression | sklearn.linear_model.LinearRegression
+        - sklearn.linear_model.Ridge | sklearn.linear_model.Ridge
+        - sklearn.linear_model.RidgeCV | sklearn.linear_model.RidgeCV
+        - sklearn.linear_model.SGDRegressor | sklearn.linear_model.SGDRegressor
+      - sklearn.linear_model.ElasticNet … sklearn.linear_model.OrthogonalMatchingPursuitCV | sklearn.linear_model.ElasticNet … sklearn.linear_model.OrthogonalMatchingPursuitCV
+        - sklearn.linear_model.ElasticNet | sklearn.linear_model.ElasticNet
+        - sklearn.linear_model.ElasticNetCV | sklearn.linear_model.ElasticNetCV
+        - sklearn.linear_model.Lars | sklearn.linear_model.Lars
+        - sklearn.linear_model.LarsCV | sklearn.linear_model.LarsCV
+        - sklearn.linear_model.Lasso | sklearn.linear_model.Lasso
+        - sklearn.linear_model.LassoCV | sklearn.linear_model.LassoCV
+        - sklearn.linear_model.LassoLars | sklearn.linear_model.LassoLars
+        - sklearn.linear_model.LassoLarsCV | sklearn.linear_model.LassoLarsCV
+        - sklearn.linear_model.LassoLarsIC | sklearn.linear_model.LassoLarsIC
+        - sklearn.linear_model.OrthogonalMatchingPursuit | sklearn.linear_model.OrthogonalMatchingPursuit
+        - sklearn.linear_model.OrthogonalMatchingPursuitCV | sklearn.linear_model.OrthogonalMatchingPursuitCV
+      - sklearn.linear_model.ARDRegression … sklearn.linear_model.GammaRegressor | sklearn.linear_model.ARDRegression … sklearn.linear_model.GammaRegressor
+        - sklearn.linear_model.ARDRegression | sklearn.linear_model.ARDRegression
+        - sklearn.linear_model.BayesianRidge | sklearn.linear_model.BayesianRidge
+        - sklearn.linear_model.MultiTaskElasticNet | sklearn.linear_model.MultiTaskElasticNet
+        - sklearn.linear_model.MultiTaskElasticNetCV | sklearn.linear_model.MultiTaskElasticNetCV
+        - sklearn.linear_model.MultiTaskLasso | sklearn.linear_model.MultiTaskLasso
+        - sklearn.linear_model.MultiTaskLassoCV | sklearn.linear_model.MultiTaskLassoCV
+        - sklearn.linear_model.HuberRegressor | sklearn.linear_model.HuberRegressor
+        - sklearn.linear_model.QuantileRegressor | sklearn.linear_model.QuantileRegressor
+        - sklearn.linear_model.RANSACRegressor | sklearn.linear_model.RANSACRegressor
+        - sklearn.linear_model.TheilSenRegressor | sklearn.linear_model.TheilSenRegressor
+        - sklearn.linear_model.GammaRegressor | sklearn.linear_model.GammaRegressor
+      - sklearn.linear_model.PoissonRegressor … sklearn.linear_model.ridge_regression | sklearn.linear_model.PoissonRegressor … sklearn.linear_model.ridge_regression
+        - sklearn.linear_model.PoissonRegressor | sklearn.linear_model.PoissonRegressor
+        - sklearn.linear_model.TweedieRegressor | sklearn.linear_model.TweedieRegressor
+        - sklearn.linear_model.enet_path | sklearn.linear_model.enet_path
+        - sklearn.linear_model.lars_path | sklearn.linear_model.lars_path
+        - sklearn.linear_model.lars_path_gram | sklearn.linear_model.lars_path_gram
+        - sklearn.linear_model.lasso_path | sklearn.linear_model.lasso_path
+        - sklearn.linear_model.orthogonal_mp | sklearn.linear_model.orthogonal_mp
+        - sklearn.linear_model.orthogonal_mp_gram | sklearn.linear_model.orthogonal_mp_gram
+        - sklearn.linear_model.ridge_regression | sklearn.linear_model.ridge_regression
+    - Enlace logit | Logit link
+    - Regresión multinomial | Multinomial regression
+    - Clasificación | Statistical classification
+    - Regresión | Regression analysis
+    - Regresión logística | Logistic regression {regresion-logistica-supervisado}
+    - Análisis discriminante lineal | Linear discriminant analysis
+    - Procesos gaussianos | Gaussian process
+  - 3 · Árboles y bosques | Decision trees and random forests {arboles-y-bosques}
+    - sklearn.tree | sklearn.tree
+      - sklearn.tree.DecisionTreeClassifier | sklearn.tree.DecisionTreeClassifier
+      - sklearn.tree.DecisionTreeRegressor | sklearn.tree.DecisionTreeRegressor
+      - sklearn.tree.ExtraTreeClassifier | sklearn.tree.ExtraTreeClassifier
+      - sklearn.tree.ExtraTreeRegressor | sklearn.tree.ExtraTreeRegressor
+      - sklearn.tree.export_graphviz | sklearn.tree.export_graphviz
+      - sklearn.tree.export_text | sklearn.tree.export_text
+      - sklearn.tree.plot_tree | sklearn.tree.plot_tree
+    - sklearn.ensemble | sklearn.ensemble
+      - sklearn.ensemble.AdaBoostClassifier … sklearn.ensemble.HistGradientBoostingClassifier | sklearn.ensemble.AdaBoostClassifier … sklearn.ensemble.HistGradientBoostingClassifier
+        - sklearn.ensemble.AdaBoostClassifier | sklearn.ensemble.AdaBoostClassifier
+        - sklearn.ensemble.AdaBoostRegressor | sklearn.ensemble.AdaBoostRegressor
+        - sklearn.ensemble.BaggingClassifier | sklearn.ensemble.BaggingClassifier
+        - sklearn.ensemble.BaggingRegressor | sklearn.ensemble.BaggingRegressor
+        - sklearn.ensemble.ExtraTreesClassifier | sklearn.ensemble.ExtraTreesClassifier
+        - sklearn.ensemble.ExtraTreesRegressor | sklearn.ensemble.ExtraTreesRegressor
+        - sklearn.ensemble.GradientBoostingClassifier | sklearn.ensemble.GradientBoostingClassifier
+        - sklearn.ensemble.GradientBoostingRegressor | sklearn.ensemble.GradientBoostingRegressor
+        - sklearn.ensemble.HistGradientBoostingClassifier | sklearn.ensemble.HistGradientBoostingClassifier
+      - sklearn.ensemble.HistGradientBoostingRegressor … sklearn.ensemble.VotingRegressor | sklearn.ensemble.HistGradientBoostingRegressor … sklearn.ensemble.VotingRegressor
+        - sklearn.ensemble.HistGradientBoostingRegressor | sklearn.ensemble.HistGradientBoostingRegressor
+        - sklearn.ensemble.IsolationForest | sklearn.ensemble.IsolationForest
+        - sklearn.ensemble.RandomForestClassifier | sklearn.ensemble.RandomForestClassifier
+        - sklearn.ensemble.RandomForestRegressor | sklearn.ensemble.RandomForestRegressor
+        - sklearn.ensemble.RandomTreesEmbedding | sklearn.ensemble.RandomTreesEmbedding
+        - sklearn.ensemble.StackingClassifier | sklearn.ensemble.StackingClassifier
+        - sklearn.ensemble.StackingRegressor | sklearn.ensemble.StackingRegressor
+        - sklearn.ensemble.VotingClassifier | sklearn.ensemble.VotingClassifier
+        - sklearn.ensemble.VotingRegressor | sklearn.ensemble.VotingRegressor
+    - Impureza Gini | Gini impurity
+    - Estimación fuera de bolsa | Out-of-bag error
+    - Clasificador bayesiano ingenuo | Naive Bayes classifier
+    - Árbol de decisión | Decision tree learning {arbol-de-decision-supervisado}
+      - Ganancia de información | Information gain (decision tree)
+      - Impureza de Gini | Gini impurity
+  - 4 · Kernels y boosting | Kernel methods and boosting {kernels-y-boosting}
+    - sklearn.svm | sklearn.svm
+      - sklearn.svm.LinearSVC | sklearn.svm.LinearSVC
+      - sklearn.svm.LinearSVR | sklearn.svm.LinearSVR
+      - sklearn.svm.NuSVC | sklearn.svm.NuSVC
+      - sklearn.svm.NuSVR | sklearn.svm.NuSVR
+      - sklearn.svm.OneClassSVM | sklearn.svm.OneClassSVM
+      - sklearn.svm.SVC | sklearn.svm.SVC
+      - sklearn.svm.SVR | sklearn.svm.SVR
+      - sklearn.svm.l1_min_c | sklearn.svm.l1_min_c
+    - XGBoost | XGBoost {xgboost-a34}
+    - LightGBM | LightGBM
+    - CatBoost | CatBoost
+    - Máquina de vectores de soporte | Support vector machine {maquina-de-vectores-de-soporte-supervisado}
+      - Truco del núcleo | Kernel method
+      - Margen máximo | Margin (machine learning)
+    - Métodos de conjunto | Ensemble learning
+      - Bagging | Bootstrap aggregating
+      - Bosque aleatorio | Random forest
+      - Boosting | Boosting (machine learning)
+      - AdaBoost | AdaBoost
+      - Gradient boosting | Gradient boosting
+      - XGBoost | XGBoost
+  - 5 · Comparar familias con igual presupuesto | Model families under equal budget {comparar-familias-con-igual-presupuesto}
+    - Búsqueda exhaustiva de modelo | Exhaustive model search
+    - Presupuesto de ensayos | Trial budget
+    - Referencia ingenua | Dummy baseline
+- No supervisado | Unsupervised learning
+  - 1 · Similitud | Similarity measures {similitud}
+    - sklearn · Pairwise metrics | sklearn · Pairwise metrics
+      - sklearn.metrics.pairwise.additive_chi2_kernel … sklearn.metrics.pairwise.nan_euclidean_distances | sklearn.metrics.pairwise.additive_chi2_kernel … sklearn.metrics.pairwise.nan_euclidean_distances
+        - sklearn.metrics.pairwise.additive_chi2_kernel | sklearn.metrics.pairwise.additive_chi2_kernel
+        - sklearn.metrics.pairwise.chi2_kernel | sklearn.metrics.pairwise.chi2_kernel
+        - sklearn.metrics.pairwise.cosine_distances | sklearn.metrics.pairwise.cosine_distances
+        - sklearn.metrics.pairwise.cosine_similarity | sklearn.metrics.pairwise.cosine_similarity
+        - sklearn.metrics.pairwise.distance_metrics | sklearn.metrics.pairwise.distance_metrics
+        - sklearn.metrics.pairwise.euclidean_distances | sklearn.metrics.pairwise.euclidean_distances
+        - sklearn.metrics.pairwise.haversine_distances | sklearn.metrics.pairwise.haversine_distances
+        - sklearn.metrics.pairwise.kernel_metrics | sklearn.metrics.pairwise.kernel_metrics
+        - sklearn.metrics.pairwise.laplacian_kernel | sklearn.metrics.pairwise.laplacian_kernel
+        - sklearn.metrics.pairwise.linear_kernel | sklearn.metrics.pairwise.linear_kernel
+        - sklearn.metrics.pairwise.manhattan_distances | sklearn.metrics.pairwise.manhattan_distances
+        - sklearn.metrics.pairwise.nan_euclidean_distances | sklearn.metrics.pairwise.nan_euclidean_distances
+      - sklearn.metrics.pairwise.paired_cosine_distances … sklearn.metrics.pairwise_distances_chunked | sklearn.metrics.pairwise.paired_cosine_distances … sklearn.metrics.pairwise_distances_chunked
+        - sklearn.metrics.pairwise.paired_cosine_distances | sklearn.metrics.pairwise.paired_cosine_distances
+        - sklearn.metrics.pairwise.paired_distances | sklearn.metrics.pairwise.paired_distances
+        - sklearn.metrics.pairwise.paired_euclidean_distances | sklearn.metrics.pairwise.paired_euclidean_distances
+        - sklearn.metrics.pairwise.paired_manhattan_distances | sklearn.metrics.pairwise.paired_manhattan_distances
+        - sklearn.metrics.pairwise.pairwise_kernels | sklearn.metrics.pairwise.pairwise_kernels
+        - sklearn.metrics.pairwise.polynomial_kernel | sklearn.metrics.pairwise.polynomial_kernel
+        - sklearn.metrics.pairwise.rbf_kernel | sklearn.metrics.pairwise.rbf_kernel
+        - sklearn.metrics.pairwise.sigmoid_kernel | sklearn.metrics.pairwise.sigmoid_kernel
+        - sklearn.metrics.pairwise_distances | sklearn.metrics.pairwise_distances
+        - sklearn.metrics.pairwise_distances_argmin | sklearn.metrics.pairwise_distances_argmin
+        - sklearn.metrics.pairwise_distances_argmin_min | sklearn.metrics.pairwise_distances_argmin_min
+        - sklearn.metrics.pairwise_distances_chunked | sklearn.metrics.pairwise_distances_chunked
+    - Distancia de Jaccard | Jaccard distance
+    - Similitud de coseno | Cosine similarity
+    - Aprendizaje no supervisado | Unsupervised learning
+      - Agrupamiento k-medias | K-means clustering
+      - Análisis de componentes principales | Principal component analysis
+  - 2 · K-medias | k-means clustering {k-medias}
+    - sklearn.cluster | sklearn.cluster
+      - sklearn.cluster.AffinityPropagation … sklearn.cluster.MeanShift | sklearn.cluster.AffinityPropagation … sklearn.cluster.MeanShift
+        - sklearn.cluster.AffinityPropagation | sklearn.cluster.AffinityPropagation
+        - sklearn.cluster.AgglomerativeClustering | sklearn.cluster.AgglomerativeClustering
+        - sklearn.cluster.Birch | sklearn.cluster.Birch
+        - sklearn.cluster.BisectingKMeans | sklearn.cluster.BisectingKMeans
+        - sklearn.cluster.DBSCAN | sklearn.cluster.DBSCAN
+        - sklearn.cluster.FeatureAgglomeration | sklearn.cluster.FeatureAgglomeration
+        - sklearn.cluster.HDBSCAN | sklearn.cluster.HDBSCAN
+        - sklearn.cluster.KMeans | sklearn.cluster.KMeans
+        - sklearn.cluster.MeanShift | sklearn.cluster.MeanShift
+      - sklearn.cluster.MiniBatchKMeans … sklearn.cluster.compute_optics_graph | sklearn.cluster.MiniBatchKMeans … sklearn.cluster.compute_optics_graph
+        - sklearn.cluster.MiniBatchKMeans | sklearn.cluster.MiniBatchKMeans
+        - sklearn.cluster.OPTICS | sklearn.cluster.OPTICS
+        - sklearn.cluster.SpectralBiclustering | sklearn.cluster.SpectralBiclustering
+        - sklearn.cluster.SpectralClustering | sklearn.cluster.SpectralClustering
+        - sklearn.cluster.SpectralCoclustering | sklearn.cluster.SpectralCoclustering
+        - sklearn.cluster.affinity_propagation | sklearn.cluster.affinity_propagation
+        - sklearn.cluster.cluster_optics_dbscan | sklearn.cluster.cluster_optics_dbscan
+        - sklearn.cluster.cluster_optics_xi | sklearn.cluster.cluster_optics_xi
+        - sklearn.cluster.compute_optics_graph | sklearn.cluster.compute_optics_graph
+      - sklearn.cluster.dbscan … sklearn.cluster.ward_tree | sklearn.cluster.dbscan … sklearn.cluster.ward_tree
+        - sklearn.cluster.dbscan | sklearn.cluster.dbscan {sklearn-cluster-dbscan-a34}
+        - sklearn.cluster.estimate_bandwidth | sklearn.cluster.estimate_bandwidth
+        - sklearn.cluster.k_means | sklearn.cluster.k_means
+        - sklearn.cluster.kmeans_plusplus | sklearn.cluster.kmeans_plusplus
+        - sklearn.cluster.mean_shift | sklearn.cluster.mean_shift
+        - sklearn.cluster.spectral_clustering | sklearn.cluster.spectral_clustering
+        - sklearn.cluster.ward_tree | sklearn.cluster.ward_tree
+    - Inicialización k-means++ | K-means++ initialization
+    - Inercia de grupo | Within-cluster sum of squares
+  - 3 · PCA y mezclas gaussianas | PCA and Gaussian mixture models {pca-y-mezclas-gaussianas}
+    - sklearn.decomposition | sklearn.decomposition
+      - sklearn.decomposition.DictionaryLearning … sklearn.decomposition.NMF | sklearn.decomposition.DictionaryLearning … sklearn.decomposition.NMF
+        - sklearn.decomposition.DictionaryLearning | sklearn.decomposition.DictionaryLearning
+        - sklearn.decomposition.FactorAnalysis | sklearn.decomposition.FactorAnalysis
+        - sklearn.decomposition.FastICA | sklearn.decomposition.FastICA
+        - sklearn.decomposition.IncrementalPCA | sklearn.decomposition.IncrementalPCA
+        - sklearn.decomposition.KernelPCA | sklearn.decomposition.KernelPCA
+        - sklearn.decomposition.LatentDirichletAllocation | sklearn.decomposition.LatentDirichletAllocation
+        - sklearn.decomposition.MiniBatchDictionaryLearning | sklearn.decomposition.MiniBatchDictionaryLearning
+        - sklearn.decomposition.MiniBatchNMF | sklearn.decomposition.MiniBatchNMF
+        - sklearn.decomposition.MiniBatchSparsePCA | sklearn.decomposition.MiniBatchSparsePCA
+        - sklearn.decomposition.NMF | sklearn.decomposition.NMF
+      - sklearn.decomposition.PCA … sklearn.decomposition.sparse_encode | sklearn.decomposition.PCA … sklearn.decomposition.sparse_encode
+        - sklearn.decomposition.PCA | sklearn.decomposition.PCA
+        - sklearn.decomposition.SparseCoder | sklearn.decomposition.SparseCoder
+        - sklearn.decomposition.SparsePCA | sklearn.decomposition.SparsePCA
+        - sklearn.decomposition.TruncatedSVD | sklearn.decomposition.TruncatedSVD
+        - sklearn.decomposition.dict_learning | sklearn.decomposition.dict_learning
+        - sklearn.decomposition.dict_learning_online | sklearn.decomposition.dict_learning_online
+        - sklearn.decomposition.fastica | sklearn.decomposition.fastica {sklearn-decomposition-fastica-a34}
+        - sklearn.decomposition.non_negative_factorization | sklearn.decomposition.non_negative_factorization
+        - sklearn.decomposition.sparse_encode | sklearn.decomposition.sparse_encode
+    - sklearn.mixture | sklearn.mixture
+      - sklearn.mixture.BayesianGaussianMixture | sklearn.mixture.BayesianGaussianMixture
+      - sklearn.mixture.GaussianMixture | sklearn.mixture.GaussianMixture
+    - Esperanza-maximización | Expectation–maximization algorithm
+    - Modelo de mezcla gaussiana | Mixture model
+    - Algoritmo EM | Expectation–maximization algorithm
+    - Estimación de densidad por núcleos | Kernel density estimation
+  - 4 · Métodos espectrales | Spectral methods {metodos-espectrales}
+    - sklearn.manifold | sklearn.manifold
+      - sklearn.manifold.ClassicalMDS | sklearn.manifold.ClassicalMDS
+      - sklearn.manifold.Isomap | sklearn.manifold.Isomap
+      - sklearn.manifold.LocallyLinearEmbedding | sklearn.manifold.LocallyLinearEmbedding
+      - sklearn.manifold.MDS | sklearn.manifold.MDS
+      - sklearn.manifold.SpectralEmbedding | sklearn.manifold.SpectralEmbedding
+      - sklearn.manifold.TSNE | sklearn.manifold.TSNE
+      - sklearn.manifold.locally_linear_embedding | sklearn.manifold.locally_linear_embedding
+      - sklearn.manifold.smacof | sklearn.manifold.smacof
+      - sklearn.manifold.spectral_embedding | sklearn.manifold.spectral_embedding
+      - sklearn.manifold.trustworthiness | sklearn.manifold.trustworthiness
+    - Laplaciano normalizado | Normalized Laplacian
+    - Clustering espectral | Spectral clustering
+    - Reducción de dimensionalidad | Dimensionality reduction
+      - Análisis de componentes principales | Principal component analysis {analisis-de-componentes-principales-reduccion-de-dimensionalidad}
+      - t-SNE | T-distributed stochastic neighbor embedding
+      - UMAP | Uniform manifold approximation and projection
+      - Análisis de componentes independientes | Independent component analysis
+    - Detección de anomalías | Anomaly detection
+  - 5 · Evaluar estabilidad de grupos | Cluster stability {evaluar-estabilidad-de-grupos}
+    - sklearn · Clustering metrics | sklearn · Clustering metrics
+      - sklearn.metrics.adjusted_mutual_info_score … sklearn.metrics.fowlkes_mallows_score | sklearn.metrics.adjusted_mutual_info_score … sklearn.metrics.fowlkes_mallows_score
+        - sklearn.metrics.adjusted_mutual_info_score | sklearn.metrics.adjusted_mutual_info_score
+        - sklearn.metrics.adjusted_rand_score | sklearn.metrics.adjusted_rand_score
+        - sklearn.metrics.calinski_harabasz_score | sklearn.metrics.calinski_harabasz_score
+        - sklearn.metrics.cluster.contingency_matrix | sklearn.metrics.cluster.contingency_matrix
+        - sklearn.metrics.cluster.pair_confusion_matrix | sklearn.metrics.cluster.pair_confusion_matrix
+        - sklearn.metrics.completeness_score | sklearn.metrics.completeness_score
+        - sklearn.metrics.davies_bouldin_score | sklearn.metrics.davies_bouldin_score
+        - sklearn.metrics.fowlkes_mallows_score | sklearn.metrics.fowlkes_mallows_score
+      - sklearn.metrics.homogeneity_completeness_v_measure … sklearn.metrics.v_measure_score | sklearn.metrics.homogeneity_completeness_v_measure … sklearn.metrics.v_measure_score
+        - sklearn.metrics.homogeneity_completeness_v_measure | sklearn.metrics.homogeneity_completeness_v_measure
+        - sklearn.metrics.homogeneity_score | sklearn.metrics.homogeneity_score
+        - sklearn.metrics.mutual_info_score | sklearn.metrics.mutual_info_score
+        - sklearn.metrics.normalized_mutual_info_score | sklearn.metrics.normalized_mutual_info_score
+        - sklearn.metrics.rand_score | sklearn.metrics.rand_score
+        - sklearn.metrics.silhouette_samples | sklearn.metrics.silhouette_samples
+        - sklearn.metrics.silhouette_score | sklearn.metrics.silhouette_score
+        - sklearn.metrics.v_measure_score | sklearn.metrics.v_measure_score
+    - Índice de Rand ajustado | Adjusted Rand index
+    - Estabilidad por remuestreo | Resampling stability
+    - Agrupamiento | Cluster analysis
+      - k-medias | K-means clustering {k-medias-agrupamiento}
+      - Agrupamiento jerárquico | Hierarchical clustering
+      - DBSCAN | DBSCAN
+    - Reglas de asociación | Association rule learning
+- Evaluación | Model evaluation
+  - 1 · Aciertos y errores | Correct and incorrect predictions {aciertos-y-errores}
+    - Matriz de confusión | Confusion matrix
+      - Verdadero positivo | True positive
+      - Falso positivo | False positive
+      - Verdadero negativo | True negative
+      - Falso negativo | False negative
+    - Exactitud balanceada | Balanced accuracy
+    - sklearn · Regression metrics | sklearn · Regression metrics
+      - sklearn.metrics.d2_absolute_error_score … sklearn.metrics.mean_pinball_loss | sklearn.metrics.d2_absolute_error_score … sklearn.metrics.mean_pinball_loss
+        - sklearn.metrics.d2_absolute_error_score | sklearn.metrics.d2_absolute_error_score
+        - sklearn.metrics.d2_pinball_score | sklearn.metrics.d2_pinball_score
+        - sklearn.metrics.d2_tweedie_score | sklearn.metrics.d2_tweedie_score
+        - sklearn.metrics.explained_variance_score | sklearn.metrics.explained_variance_score
+        - sklearn.metrics.max_error | sklearn.metrics.max_error
+        - sklearn.metrics.mean_absolute_error | sklearn.metrics.mean_absolute_error
+        - sklearn.metrics.mean_absolute_percentage_error | sklearn.metrics.mean_absolute_percentage_error
+        - sklearn.metrics.mean_gamma_deviance | sklearn.metrics.mean_gamma_deviance
+        - sklearn.metrics.mean_pinball_loss | sklearn.metrics.mean_pinball_loss
+      - sklearn.metrics.mean_poisson_deviance … sklearn.metrics.root_mean_squared_log_error | sklearn.metrics.mean_poisson_deviance … sklearn.metrics.root_mean_squared_log_error
+        - sklearn.metrics.mean_poisson_deviance | sklearn.metrics.mean_poisson_deviance
+        - sklearn.metrics.mean_squared_error | sklearn.metrics.mean_squared_error
+        - sklearn.metrics.mean_squared_log_error | sklearn.metrics.mean_squared_log_error
+        - sklearn.metrics.mean_tweedie_deviance | sklearn.metrics.mean_tweedie_deviance
+        - sklearn.metrics.median_absolute_error | sklearn.metrics.median_absolute_error
+        - sklearn.metrics.r2_score | sklearn.metrics.r2_score
+        - sklearn.metrics.root_mean_squared_error | sklearn.metrics.root_mean_squared_error
+        - sklearn.metrics.root_mean_squared_log_error | sklearn.metrics.root_mean_squared_log_error
+    - Generalización | Generalization error
+      - Sobreajuste | Overfitting {sobreajuste-generalizacion}
+      - Validación cruzada | Cross-validation (statistics)
+      - Compromiso sesgo-varianza | Bias–variance tradeoff {compromiso-sesgo-varianza-generalizacion}
+  - 2 · Precisión, exhaustividad y F1 | Precision, recall and F1 score {precision-exhaustividad-y-f1}
+    - sklearn · Classification metrics | sklearn · Classification metrics
+      - sklearn.metrics.accuracy_score … sklearn.metrics.d2_brier_score | sklearn.metrics.accuracy_score … sklearn.metrics.d2_brier_score
+        - sklearn.metrics.accuracy_score | sklearn.metrics.accuracy_score
+        - sklearn.metrics.auc | sklearn.metrics.auc
+        - sklearn.metrics.average_precision_score | sklearn.metrics.average_precision_score
+        - sklearn.metrics.balanced_accuracy_score | sklearn.metrics.balanced_accuracy_score
+        - sklearn.metrics.brier_score_loss | sklearn.metrics.brier_score_loss
+        - sklearn.metrics.class_likelihood_ratios | sklearn.metrics.class_likelihood_ratios
+        - sklearn.metrics.classification_report | sklearn.metrics.classification_report
+        - sklearn.metrics.cohen_kappa_score | sklearn.metrics.cohen_kappa_score
+        - sklearn.metrics.confusion_matrix | sklearn.metrics.confusion_matrix
+        - sklearn.metrics.confusion_matrix_at_thresholds | sklearn.metrics.confusion_matrix_at_thresholds
+        - sklearn.metrics.d2_brier_score | sklearn.metrics.d2_brier_score
+      - sklearn.metrics.d2_log_loss_score … sklearn.metrics.metric_at_thresholds | sklearn.metrics.d2_log_loss_score … sklearn.metrics.metric_at_thresholds
+        - sklearn.metrics.d2_log_loss_score | sklearn.metrics.d2_log_loss_score
+        - sklearn.metrics.dcg_score | sklearn.metrics.dcg_score
+        - sklearn.metrics.det_curve | sklearn.metrics.det_curve
+        - sklearn.metrics.f1_score | sklearn.metrics.f1_score
+        - sklearn.metrics.fbeta_score | sklearn.metrics.fbeta_score
+        - sklearn.metrics.hamming_loss | sklearn.metrics.hamming_loss
+        - sklearn.metrics.hinge_loss | sklearn.metrics.hinge_loss
+        - sklearn.metrics.jaccard_score | sklearn.metrics.jaccard_score
+        - sklearn.metrics.log_loss | sklearn.metrics.log_loss
+        - sklearn.metrics.matthews_corrcoef | sklearn.metrics.matthews_corrcoef
+        - sklearn.metrics.metric_at_thresholds | sklearn.metrics.metric_at_thresholds
+      - sklearn.metrics.multilabel_confusion_matrix … sklearn.metrics.zero_one_loss | sklearn.metrics.multilabel_confusion_matrix … sklearn.metrics.zero_one_loss
+        - sklearn.metrics.multilabel_confusion_matrix | sklearn.metrics.multilabel_confusion_matrix
+        - sklearn.metrics.ndcg_score | sklearn.metrics.ndcg_score
+        - sklearn.metrics.precision_recall_curve | sklearn.metrics.precision_recall_curve
+        - sklearn.metrics.precision_recall_fscore_support | sklearn.metrics.precision_recall_fscore_support
+        - sklearn.metrics.precision_score | sklearn.metrics.precision_score
+        - sklearn.metrics.recall_score | sklearn.metrics.recall_score
+        - sklearn.metrics.roc_auc_score | sklearn.metrics.roc_auc_score
+        - sklearn.metrics.roc_curve | sklearn.metrics.roc_curve
+        - sklearn.metrics.top_k_accuracy_score | sklearn.metrics.top_k_accuracy_score
+        - sklearn.metrics.zero_one_loss | sklearn.metrics.zero_one_loss
+    - Promedio macro | Macro averaging
+    - Promedio micro | Micro averaging
+    - Exactitud | Accuracy and precision
+    - Precisión y exhaustividad | Precision and recall
+  - 3 · ROC, PR y calibración | ROC, PR curves and calibration {roc-pr-y-calibracion}
+    - sklearn · Plotting | sklearn · Plotting
+      - sklearn.metrics.ConfusionMatrixDisplay | sklearn.metrics.ConfusionMatrixDisplay
+      - sklearn.metrics.DetCurveDisplay | sklearn.metrics.DetCurveDisplay
+      - sklearn.metrics.PrecisionRecallDisplay | sklearn.metrics.PrecisionRecallDisplay
+      - sklearn.metrics.PredictionErrorDisplay | sklearn.metrics.PredictionErrorDisplay
+      - sklearn.metrics.RocCurveDisplay | sklearn.metrics.RocCurveDisplay
+    - Calibración isotónica | Isotonic calibration
+    - Escalado de Platt | Platt scaling
+    - Puntuación F | F-score
+    - Curva ROC | Receiver operating characteristic
+    - Área bajo la curva | Area under the curve
+  - 4 · Validación cruzada anidada | Nested cross-validation {validacion-cruzada-anidada}
+    - sklearn.model_selection | sklearn.model_selection
+      - sklearn.model_selection.GroupKFold … sklearn.model_selection.ShuffleSplit | sklearn.model_selection.GroupKFold … sklearn.model_selection.ShuffleSplit
+        - sklearn.model_selection.GroupKFold | sklearn.model_selection.GroupKFold
+        - sklearn.model_selection.GroupShuffleSplit | sklearn.model_selection.GroupShuffleSplit
+        - sklearn.model_selection.KFold | sklearn.model_selection.KFold
+        - sklearn.model_selection.LeaveOneGroupOut | sklearn.model_selection.LeaveOneGroupOut
+        - sklearn.model_selection.LeaveOneOut | sklearn.model_selection.LeaveOneOut
+        - sklearn.model_selection.LeavePGroupsOut | sklearn.model_selection.LeavePGroupsOut
+        - sklearn.model_selection.LeavePOut | sklearn.model_selection.LeavePOut
+        - sklearn.model_selection.PredefinedSplit | sklearn.model_selection.PredefinedSplit
+        - sklearn.model_selection.RepeatedKFold | sklearn.model_selection.RepeatedKFold
+        - sklearn.model_selection.RepeatedStratifiedKFold | sklearn.model_selection.RepeatedStratifiedKFold
+        - sklearn.model_selection.ShuffleSplit | sklearn.model_selection.ShuffleSplit
+      - sklearn.model_selection.StratifiedGroupKFold … sklearn.model_selection.ParameterSampler | sklearn.model_selection.StratifiedGroupKFold … sklearn.model_selection.ParameterSampler
+        - sklearn.model_selection.StratifiedGroupKFold | sklearn.model_selection.StratifiedGroupKFold
+        - sklearn.model_selection.StratifiedKFold | sklearn.model_selection.StratifiedKFold
+        - sklearn.model_selection.StratifiedShuffleSplit | sklearn.model_selection.StratifiedShuffleSplit
+        - sklearn.model_selection.TimeSeriesSplit | sklearn.model_selection.TimeSeriesSplit
+        - sklearn.model_selection.check_cv | sklearn.model_selection.check_cv
+        - sklearn.model_selection.train_test_split | sklearn.model_selection.train_test_split
+        - sklearn.model_selection.GridSearchCV | sklearn.model_selection.GridSearchCV
+        - sklearn.model_selection.HalvingGridSearchCV | sklearn.model_selection.HalvingGridSearchCV
+        - sklearn.model_selection.HalvingRandomSearchCV | sklearn.model_selection.HalvingRandomSearchCV
+        - sklearn.model_selection.ParameterGrid | sklearn.model_selection.ParameterGrid
+        - sklearn.model_selection.ParameterSampler | sklearn.model_selection.ParameterSampler
+      - sklearn.model_selection.RandomizedSearchCV … sklearn.model_selection.ValidationCurveDisplay | sklearn.model_selection.RandomizedSearchCV … sklearn.model_selection.ValidationCurveDisplay
+        - sklearn.model_selection.RandomizedSearchCV | sklearn.model_selection.RandomizedSearchCV
+        - sklearn.model_selection.FixedThresholdClassifier | sklearn.model_selection.FixedThresholdClassifier
+        - sklearn.model_selection.TunedThresholdClassifierCV | sklearn.model_selection.TunedThresholdClassifierCV
+        - sklearn.model_selection.cross_val_predict | sklearn.model_selection.cross_val_predict
+        - sklearn.model_selection.cross_val_score | sklearn.model_selection.cross_val_score
+        - sklearn.model_selection.cross_validate | sklearn.model_selection.cross_validate
+        - sklearn.model_selection.learning_curve | sklearn.model_selection.learning_curve
+        - sklearn.model_selection.permutation_test_score | sklearn.model_selection.permutation_test_score
+        - sklearn.model_selection.validation_curve | sklearn.model_selection.validation_curve
+        - sklearn.model_selection.LearningCurveDisplay | sklearn.model_selection.LearningCurveDisplay
+        - sklearn.model_selection.ValidationCurveDisplay | sklearn.model_selection.ValidationCurveDisplay
+    - Pliegue interno | Inner fold
+    - Pliegue externo | Outer fold
+    - Validación cruzada | Cross-validation (statistics) {validacion-cruzada-evaluacion}
+    - Fuga de datos | Leakage (machine learning)
+  - 5 · Cuantificar incertidumbre de una comparación | Uncertainty in model comparison {cuantificar-incertidumbre-de-una-comparacion}
+    - McNemar | McNemar
+    - DeLong | DeLong
+    - Prueba de permutación | Permutation test
+    - Desbalance de clases | Imbalanced data
+    - Error cuadrático medio | Mean squared error
+    - Puntuación de Brier | Brier score
+- Representación | Feature representation {representacion-aprendizaje-automatico}
+  - 1 · Variables categóricas | Categorical variables {variables-categoricas}
+    - Codificación indicadora | One-hot encoding
+    - Codificación ordinal | Ordinal encoding
+    - Codificación por objetivo | Target encoding
+  - 2 · Escalado e imputación | Scaling and imputation {escalado-e-imputacion}
+    - sklearn.preprocessing | sklearn.preprocessing
+      - sklearn.preprocessing.Binarizer … sklearn.preprocessing.Normalizer | sklearn.preprocessing.Binarizer … sklearn.preprocessing.Normalizer
+        - sklearn.preprocessing.Binarizer | sklearn.preprocessing.Binarizer
+        - sklearn.preprocessing.FunctionTransformer | sklearn.preprocessing.FunctionTransformer
+        - sklearn.preprocessing.KBinsDiscretizer | sklearn.preprocessing.KBinsDiscretizer
+        - sklearn.preprocessing.KernelCenterer | sklearn.preprocessing.KernelCenterer
+        - sklearn.preprocessing.LabelBinarizer | sklearn.preprocessing.LabelBinarizer
+        - sklearn.preprocessing.LabelEncoder | sklearn.preprocessing.LabelEncoder
+        - sklearn.preprocessing.MaxAbsScaler | sklearn.preprocessing.MaxAbsScaler
+        - sklearn.preprocessing.MinMaxScaler | sklearn.preprocessing.MinMaxScaler
+        - sklearn.preprocessing.MultiLabelBinarizer | sklearn.preprocessing.MultiLabelBinarizer
+        - sklearn.preprocessing.Normalizer | sklearn.preprocessing.Normalizer
+      - sklearn.preprocessing.OneHotEncoder … sklearn.preprocessing.add_dummy_feature | sklearn.preprocessing.OneHotEncoder … sklearn.preprocessing.add_dummy_feature
+        - sklearn.preprocessing.OneHotEncoder | sklearn.preprocessing.OneHotEncoder
+        - sklearn.preprocessing.OrdinalEncoder | sklearn.preprocessing.OrdinalEncoder
+        - sklearn.preprocessing.PolynomialFeatures | sklearn.preprocessing.PolynomialFeatures
+        - sklearn.preprocessing.PowerTransformer | sklearn.preprocessing.PowerTransformer
+        - sklearn.preprocessing.QuantileTransformer | sklearn.preprocessing.QuantileTransformer
+        - sklearn.preprocessing.RobustScaler | sklearn.preprocessing.RobustScaler
+        - sklearn.preprocessing.SplineTransformer | sklearn.preprocessing.SplineTransformer
+        - sklearn.preprocessing.StandardScaler | sklearn.preprocessing.StandardScaler
+        - sklearn.preprocessing.TargetEncoder | sklearn.preprocessing.TargetEncoder
+        - sklearn.preprocessing.add_dummy_feature | sklearn.preprocessing.add_dummy_feature
+      - sklearn.preprocessing.binarize … sklearn.preprocessing.scale | sklearn.preprocessing.binarize … sklearn.preprocessing.scale
+        - sklearn.preprocessing.binarize | sklearn.preprocessing.binarize
+        - sklearn.preprocessing.label_binarize | sklearn.preprocessing.label_binarize
+        - sklearn.preprocessing.maxabs_scale | sklearn.preprocessing.maxabs_scale
+        - sklearn.preprocessing.minmax_scale | sklearn.preprocessing.minmax_scale
+        - sklearn.preprocessing.normalize | sklearn.preprocessing.normalize
+        - sklearn.preprocessing.power_transform | sklearn.preprocessing.power_transform
+        - sklearn.preprocessing.quantile_transform | sklearn.preprocessing.quantile_transform
+        - sklearn.preprocessing.robust_scale | sklearn.preprocessing.robust_scale
+        - sklearn.preprocessing.scale | sklearn.preprocessing.scale
+    - sklearn.impute | sklearn.impute
+      - sklearn.impute.IterativeImputer | sklearn.impute.IterativeImputer
+      - sklearn.impute.KNNImputer | sklearn.impute.KNNImputer
+      - sklearn.impute.MissingIndicator | sklearn.impute.MissingIndicator
+      - sklearn.impute.SimpleImputer | sklearn.impute.SimpleImputer
+    - Imputación múltiple | Multiple imputation
+    - Codificación one-hot | One-hot
+    - Imputación de datos | Imputation (statistics)
+  - 3 · Selección de características | Feature selection {seleccion-de-caracteristicas}
+    - sklearn.feature_selection | sklearn.feature_selection
+      - sklearn.feature_selection.GenericUnivariateSelect … sklearn.feature_selection.SelectPercentile | sklearn.feature_selection.GenericUnivariateSelect … sklearn.feature_selection.SelectPercentile
+        - sklearn.feature_selection.GenericUnivariateSelect | sklearn.feature_selection.GenericUnivariateSelect
+        - sklearn.feature_selection.RFE | sklearn.feature_selection.RFE
+        - sklearn.feature_selection.RFECV | sklearn.feature_selection.RFECV
+        - sklearn.feature_selection.SelectFdr | sklearn.feature_selection.SelectFdr
+        - sklearn.feature_selection.SelectFpr | sklearn.feature_selection.SelectFpr
+        - sklearn.feature_selection.SelectFromModel | sklearn.feature_selection.SelectFromModel
+        - sklearn.feature_selection.SelectFwe | sklearn.feature_selection.SelectFwe
+        - sklearn.feature_selection.SelectKBest | sklearn.feature_selection.SelectKBest
+        - sklearn.feature_selection.SelectPercentile | sklearn.feature_selection.SelectPercentile
+      - sklearn.feature_selection.SelectorMixin … sklearn.feature_selection.r_regression | sklearn.feature_selection.SelectorMixin … sklearn.feature_selection.r_regression
+        - sklearn.feature_selection.SelectorMixin | sklearn.feature_selection.SelectorMixin
+        - sklearn.feature_selection.SequentialFeatureSelector | sklearn.feature_selection.SequentialFeatureSelector
+        - sklearn.feature_selection.VarianceThreshold | sklearn.feature_selection.VarianceThreshold
+        - sklearn.feature_selection.chi2 | sklearn.feature_selection.chi2
+        - sklearn.feature_selection.f_classif | sklearn.feature_selection.f_classif
+        - sklearn.feature_selection.f_regression | sklearn.feature_selection.f_regression
+        - sklearn.feature_selection.mutual_info_classif | sklearn.feature_selection.mutual_info_classif
+        - sklearn.feature_selection.mutual_info_regression | sklearn.feature_selection.mutual_info_regression
+        - sklearn.feature_selection.r_regression | sklearn.feature_selection.r_regression
+    - Selección por filtro | Filter method
+    - Eliminación recursiva | Recursive feature elimination
+    - Ingeniería de características | Feature engineering
+    - Normalización de características | Feature scaling
+  - 4 · Aprendizaje de métricas | Metric learning {aprendizaje-de-metricas}
+    - NCA | NCA
+    - LMNN | LMNN
+    - ITML | ITML
+    - Maldición de la dimensionalidad | Curse of dimensionality
+  - 5 · Medir estabilidad ante cambio de dominio | Robustness to domain shift {medir-estabilidad-ante-cambio-de-dominio}
+    - Cambio de covariables | Covariate shift
+    - Cambio de etiquetas | Label shift
+    - Cambio de concepto | Concept drift
+    - Cambio de dominio | Domain adaptation
 - Teoría del aprendizaje | Statistical learning theory
-  - 1 · Pérdida y riesgo | Loss and risk
-  - 2 · Riesgo empírico | Empirical risk minimization
-  - 3 · Aprendizaje PAC | PAC learning
-  - 4 · Dimensión VC y complejidad de Rademacher | VC dimension and Rademacher complexity
-  - 5 · Contrastar cotas con error observado | Generalization bounds versus observed error
-  - Teoría del aprendizaje estadístico | Statistical learning theory
-  - Minimización del riesgo empírico | Empirical risk minimization
-  - Dimensión VC | Vapnik–Chervonenkis dimension
-  - Complejidad de Rademacher | Rademacher complexity
-  - Teoría PAC-bayesiana | PAC-Bayesian theory
-  - Sesgo inductivo | Inductive bias
-  - Navaja de Occam | Occam's razor
+  - 1 · Pérdida y riesgo | Loss and risk {perdida-y-riesgo}
+    - Riesgo poblacional | Population risk
+    - Pérdida cero-uno | Zero-one loss
+    - Pérdida convexa sustituta | Convex surrogate loss
+  - 2 · Riesgo empírico | Empirical risk minimization {riesgo-empirico}
+    - ERM | ERM
+    - SRM | SRM
+    - Descomposición de exceso de riesgo | Excess risk decomposition
+    - Minimización del riesgo empírico | Empirical risk minimization
+    - Sesgo inductivo | Inductive bias
+  - 3 · Aprendizaje PAC | PAC learning {aprendizaje-pac}
+    - PAC agnóstico | Agnostic PAC learning
+    - Desigualdad de Hoeffding | Hoeffding's inequality {desigualdad-de-hoeffding-a34}
+    - Convergencia uniforme de riesgos | Uniform convergence of risks
+    - Teoría del aprendizaje estadístico | Statistical learning theory
+    - Teoría PAC-bayesiana | PAC-Bayesian theory
+  - 4 · Dimensión VC y complejidad de Rademacher | VC dimension and Rademacher complexity {dimension-vc-y-complejidad-de-rademacher}
+    - Conjunto fragmentado | Shattered set
+    - Función de crecimiento | Growth function
+    - Lema de Sauer-Shelah | Sauer–Shelah lemma
+    - Dimensión VC | Vapnik–Chervonenkis dimension
+    - Complejidad de Rademacher | Rademacher complexity
+  - 5 · Contrastar cotas con error observado | Generalization bounds versus observed error {contrastar-cotas-con-error-observado}
+    - Cota PAC-Bayes | PAC-Bayes bound
+    - Cota por margen | Margin bound
+    - Brecha de generalización | Generalization gap
+    - Navaja de Occam | Occam's razor {navaja-de-occam-teoria-del-aprendizaje}

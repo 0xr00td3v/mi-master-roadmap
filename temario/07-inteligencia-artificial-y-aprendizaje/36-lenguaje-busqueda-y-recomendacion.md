@@ -3,107 +3,408 @@ area: 36
 base: 12, 34
 nota: Para modelos neuronales de lenguaje, añade 35.
 prueba: Construye un buscador de tus apuntes. Prepara consultas con respuestas relevantes y mide si una búsqueda semántica mejora a BM25.
-materiales: 159, 155, 161, 191, 129
+materiales: 159, 155, 161, 191, 129, 451, 452
 ---
 # Lenguaje, búsqueda y recomendación | Language, search and recommendation
 
 - Lingüística computacional | Computational linguistics
-  - 1 · Palabras y morfología | Words and morphology
-  - 2 · Sintaxis y dependencias | Syntax and dependency parsing
-  - 3 · Semántica y ambigüedad | Semantics and ambiguity
-  - 4 · Discurso y pragmática | Discourse and pragmatics
-  - 5 · Contrastar errores entre lenguas | Cross-lingual error analysis
-  - Morfología | Morphology (linguistics)
-    - Lematización | Lemmatisation
-    - Derivación de raíces | Stemming
-  - Etiquetado gramatical | Part-of-speech tagging
-  - Análisis sintáctico de constituyentes | Constituency parsing
-  - Análisis de dependencias | Dependency grammar
-  - Universal Dependencies
-  - Semántica léxica | Lexical semantics
-    - WordNet
-    - Desambiguación del sentido | Word-sense disambiguation
-  - Etiquetado de roles semánticos | Semantic role labeling
-  - Resolución de correferencias | Coreference
-  - Hipótesis distribucional | Distributional semantics
+  - 1 · Palabras y morfología | Words and morphology {palabras-y-morfologia}
+    - Lexema lingüístico | Lexeme
+    - Morfema | Morpheme
+    - Lematización | Lemmatization {lematizacion-a36}
+    - spaCy · Pipeline | spaCy · Pipeline
+      - spaCy AttributeRuler … spaCy SentenceRecognizer | spaCy AttributeRuler … spaCy SentenceRecognizer
+        - spaCy AttributeRuler | spaCy AttributeRuler
+        - spaCy CoreferenceResolver | spaCy CoreferenceResolver
+        - spaCy CuratedTransformer | spaCy CuratedTransformer
+        - spaCy DependencyParser | spaCy DependencyParser
+        - spaCy EditTreeLemmatizer | spaCy EditTreeLemmatizer
+        - spaCy EntityLinker | spaCy EntityLinker
+        - spaCy EntityRecognizer | spaCy EntityRecognizer
+        - spaCy EntityRuler | spaCy EntityRuler
+        - spaCy Lemmatizer | spaCy Lemmatizer
+        - spaCy Morphologizer | spaCy Morphologizer
+        - spaCy SentenceRecognizer | spaCy SentenceRecognizer
+      - spaCy Sentencizer … spaCy TrainablePipe | spaCy Sentencizer … spaCy TrainablePipe
+        - spaCy Sentencizer | spaCy Sentencizer
+        - spaCy SpanCategorizer | spaCy SpanCategorizer
+        - spaCy SpanFinder | spaCy SpanFinder
+        - spaCy SpanResolver | spaCy SpanResolver
+        - spaCy SpanRuler | spaCy SpanRuler
+        - spaCy Tagger | spaCy Tagger
+        - spaCy TextCategorizer | spaCy TextCategorizer
+        - spaCy Tok2Vec | spaCy Tok2Vec
+        - spaCy Tokenizer | spaCy Tokenizer
+        - spaCy TrainablePipe | spaCy TrainablePipe
+    - Morfología | Morphology (linguistics)
+      - Lematización | Lemmatisation
+      - Derivación de raíces | Stemming
+    - Etiquetado gramatical | Part-of-speech tagging
+  - 2 · Sintaxis y dependencias | Syntax and dependency parsing {sintaxis-y-dependencias}
+    - NLTK · parse | NLTK · parse
+      - nltk.ccg.api … nltk.parse.corenlp | nltk.ccg.api … nltk.parse.corenlp
+        - nltk.ccg.api | nltk.ccg.api
+        - nltk.ccg.chart | nltk.ccg.chart
+        - nltk.ccg.combinator | nltk.ccg.combinator
+        - nltk.ccg.lexicon | nltk.ccg.lexicon
+        - nltk.ccg.logic | nltk.ccg.logic
+        - nltk.parse.api | nltk.parse.api
+        - nltk.parse.bllip | nltk.parse.bllip
+        - nltk.parse.chart | nltk.parse.chart
+        - nltk.parse.corenlp | nltk.parse.corenlp
+      - nltk.parse.dependencygraph … nltk.parse.projectivedependencyparser | nltk.parse.dependencygraph … nltk.parse.projectivedependencyparser
+        - nltk.parse.dependencygraph | nltk.parse.dependencygraph
+        - nltk.parse.earleychart | nltk.parse.earleychart
+        - nltk.parse.evaluate | nltk.parse.evaluate
+        - nltk.parse.featurechart | nltk.parse.featurechart
+        - nltk.parse.generate | nltk.parse.generate
+        - nltk.parse.malt | nltk.parse.malt
+        - nltk.parse.nonprojectivedependencyparser | nltk.parse.nonprojectivedependencyparser
+        - nltk.parse.pchart | nltk.parse.pchart
+        - nltk.parse.projectivedependencyparser | nltk.parse.projectivedependencyparser
+      - nltk.parse.recursivedescent … nltk.grammar | nltk.parse.recursivedescent … nltk.grammar
+        - nltk.parse.recursivedescent | nltk.parse.recursivedescent
+        - nltk.parse.shiftreduce | nltk.parse.shiftreduce
+        - nltk.parse.stanford | nltk.parse.stanford
+        - nltk.parse.transitionparser | nltk.parse.transitionparser
+        - nltk.parse.util | nltk.parse.util
+        - nltk.parse.viterbi | nltk.parse.viterbi
+        - nltk.grammar | nltk.grammar
+    - Análisis de constituyentes | Constituency parsing
+    - Universal Dependencies | Universal Dependencies
+    - Análisis sintáctico de constituyentes | Constituency parsing
+    - Análisis de dependencias | Dependency grammar
+  - 3 · Semántica y ambigüedad | Semantics and ambiguity {semantica-y-ambiguedad}
+    - Polisemia | Polysemy
+    - Desambiguación léxica | Word-sense disambiguation
+    - Roles semánticos | Semantic roles
+    - Semántica léxica | Lexical semantics
+      - WordNet | WordNet
+      - Desambiguación del sentido | Word-sense disambiguation
+    - Etiquetado de roles semánticos | Semantic role labeling
+    - Hipótesis distribucional | Distributional semantics
+  - 4 · Discurso y pragmática | Discourse and pragmatics {discurso-y-pragmatica}
+    - Correferencia | Coreference
+    - Anáfora | Anaphora
+    - Implicatura | Implicature
+    - Resolución de correferencias | Coreference
+  - 5 · Contrastar errores entre lenguas | Cross-lingual error analysis {contrastar-errores-entre-lenguas}
+    - Lengua de bajos recursos | Low-resource language
+    - Transferencia interlingüística | Cross-lingual transfer
+    - Alternancia de código | Code-switching
 - Texto | Text processing
-  - 1 · Unicode y normalización | Unicode and normalization
-  - 2 · Tokens y vocabulario | Tokens and vocabulary
-  - 3 · N-gramas y suavizado | N-grams and smoothing
-  - 4 · Representaciones contextuales | Contextual representations
-  - 5 · Medir sensibilidad a variantes dialectales | Sensitivity to dialectal variation
-  - Tokenización | Lexical analysis
-  - Procesamiento del lenguaje natural | Natural language processing
-  - Segmentación de oraciones | Sentence boundary disambiguation
-  - Bolsa de palabras | Bag-of-words model
-  - Modelo de n-gramas | Word n-gram language model
-  - Suavizado de Kneser-Ney | Kneser–Ney smoothing
-  - Ley de Zipf | Zipf's law
-  - Embeddings contextuales | Contextual embedding
-  - ELMo
+  - 1 · Unicode y normalización | Unicode and normalization {unicode-y-normalizacion}
+    - Normalización canónica | Canonical normalization
+    - NFKC | NFKC
+    - NFKD | NFKD
+    - Case folding | Case folding
+    - Procesamiento del lenguaje natural | Natural language processing
+  - 2 · Tokens y vocabulario | Tokens and vocabulary {tokens-y-vocabulario}
+    - NLTK · tokenize | NLTK · tokenize
+      - nltk.stem.api … nltk.stem.snowball | nltk.stem.api … nltk.stem.snowball
+        - nltk.stem.api | nltk.stem.api
+        - nltk.stem.arlstem | nltk.stem.arlstem
+        - nltk.stem.arlstem2 | nltk.stem.arlstem2
+        - nltk.stem.cistem | nltk.stem.cistem
+        - nltk.stem.isri | nltk.stem.isri
+        - nltk.stem.lancaster | nltk.stem.lancaster
+        - nltk.stem.porter | nltk.stem.porter
+        - nltk.stem.regexp | nltk.stem.regexp
+        - nltk.stem.rslp | nltk.stem.rslp
+        - nltk.stem.snowball | nltk.stem.snowball
+      - nltk.stem.util … nltk.tokenize.regexp | nltk.stem.util … nltk.tokenize.regexp
+        - nltk.stem.util | nltk.stem.util
+        - nltk.stem.wordnet | nltk.stem.wordnet
+        - nltk.tokenize.api | nltk.tokenize.api
+        - nltk.tokenize.casual | nltk.tokenize.casual
+        - nltk.tokenize.destructive | nltk.tokenize.destructive
+        - nltk.tokenize.legality_principle | nltk.tokenize.legality_principle
+        - nltk.tokenize.mwe | nltk.tokenize.mwe
+        - nltk.tokenize.nist | nltk.tokenize.nist
+        - nltk.tokenize.punkt | nltk.tokenize.punkt
+        - nltk.tokenize.regexp | nltk.tokenize.regexp
+      - nltk.tokenize.repp … nltk.tokenize.util | nltk.tokenize.repp … nltk.tokenize.util
+        - nltk.tokenize.repp | nltk.tokenize.repp
+        - nltk.tokenize.sexpr | nltk.tokenize.sexpr
+        - nltk.tokenize.simple | nltk.tokenize.simple
+        - nltk.tokenize.sonority_sequencing | nltk.tokenize.sonority_sequencing
+        - nltk.tokenize.stanford | nltk.tokenize.stanford
+        - nltk.tokenize.stanford_segmenter | nltk.tokenize.stanford_segmenter
+        - nltk.tokenize.texttiling | nltk.tokenize.texttiling
+        - nltk.tokenize.toktok | nltk.tokenize.toktok
+        - nltk.tokenize.treebank | nltk.tokenize.treebank
+        - nltk.tokenize.util | nltk.tokenize.util
+    - Palabra desconocida | Out-of-vocabulary word
+    - Segmentación de oración | Sentence segmentation
+    - Tokenización | Lexical analysis
+    - Segmentación de oraciones | Sentence boundary disambiguation
+    - Bolsa de palabras | Bag-of-words model
+  - 3 · N-gramas y suavizado | N-grams and smoothing {n-gramas-y-suavizado}
+    - NLTK · lm | NLTK · lm
+      - nltk.lm.api | nltk.lm.api
+      - nltk.lm.counter | nltk.lm.counter
+      - nltk.lm.models | nltk.lm.models
+      - nltk.lm.preprocessing | nltk.lm.preprocessing
+      - nltk.lm.smoothing | nltk.lm.smoothing
+      - nltk.lm.util | nltk.lm.util
+      - nltk.lm.vocabulary | nltk.lm.vocabulary
+      - nltk.collocations | nltk.collocations
+      - nltk.probability | nltk.probability
+    - Kneser-Ney | Kneser-Ney
+    - Good-Turing | Good-Turing
+    - sklearn.feature_extraction | sklearn.feature_extraction
+      - sklearn.feature_extraction.DictVectorizer | sklearn.feature_extraction.DictVectorizer
+      - sklearn.feature_extraction.FeatureHasher | sklearn.feature_extraction.FeatureHasher
+      - sklearn.feature_extraction.image.PatchExtractor | sklearn.feature_extraction.image.PatchExtractor
+      - sklearn.feature_extraction.image.extract_patches_2d | sklearn.feature_extraction.image.extract_patches_2d
+      - sklearn.feature_extraction.image.grid_to_graph | sklearn.feature_extraction.image.grid_to_graph
+      - sklearn.feature_extraction.image.img_to_graph | sklearn.feature_extraction.image.img_to_graph
+      - sklearn.feature_extraction.image.reconstruct_from_patches_2d | sklearn.feature_extraction.image.reconstruct_from_patches_2d
+      - sklearn.feature_extraction.text.CountVectorizer | sklearn.feature_extraction.text.CountVectorizer
+      - sklearn.feature_extraction.text.HashingVectorizer | sklearn.feature_extraction.text.HashingVectorizer
+      - sklearn.feature_extraction.text.TfidfTransformer | sklearn.feature_extraction.text.TfidfTransformer
+      - sklearn.feature_extraction.text.TfidfVectorizer | sklearn.feature_extraction.text.TfidfVectorizer
+    - Modelo de n-gramas | Word n-gram language model
+    - Suavizado de Kneser-Ney | Kneser–Ney smoothing
+  - 4 · Representaciones contextuales | Contextual representations {representaciones-contextuales}
+    - ELMo | ELMo
+    - Flair | Flair
+    - Sentence-BERT | Sentence-BERT
+    - Ley de Zipf | Zipf's law
+    - Embeddings contextuales | Contextual embedding
+  - 5 · Medir sensibilidad a variantes dialectales | Sensitivity to dialectal variation {medir-sensibilidad-a-variantes-dialectales}
+    - Variación ortográfica | Spelling variation
+    - Sociolecto | Sociolect
+    - Par mínimo | Minimal pair
 - Tareas lingüísticas | NLP tasks
-  - 1 · Clasificación | Text classification
-  - 2 · Entidades y etiquetado | Named entities and sequence labeling
-  - 3 · Traducción y resumen | Machine translation and summarization
-  - 4 · Extracción de relaciones | Relation extraction
-  - 5 · Comparar familias de errores | Error taxonomies
-  - Análisis de sentimiento | Sentiment analysis
-  - Reconocimiento de entidades nombradas | Named-entity recognition
-  - Campo aleatorio condicional | Conditional random field
-  - Traducción automática | Machine translation
-    - Traducción automática neuronal | Neural machine translation
-    - BLEU
-  - Resumen automático | Automatic summarization
-    - ROUGE | ROUGE (metric)
-  - Respuesta a preguntas | Question answering
-  - Extracción de información | Information extraction
-  - Inferencia en lenguaje natural | Textual entailment
-  - Reconocimiento automático del habla | Speech recognition
+  - 1 · Clasificación | Text classification {clasificacion-tareas-linguisticas}
+    - Clasificación multietiqueta | Multilabel classification
+    - Análisis de sentimiento | Sentiment analysis
+    - sklearn.naive_bayes | sklearn.naive_bayes
+      - sklearn.naive_bayes.BernoulliNB | sklearn.naive_bayes.BernoulliNB
+      - sklearn.naive_bayes.CategoricalNB | sklearn.naive_bayes.CategoricalNB
+      - sklearn.naive_bayes.ComplementNB | sklearn.naive_bayes.ComplementNB
+      - sklearn.naive_bayes.GaussianNB | sklearn.naive_bayes.GaussianNB
+      - sklearn.naive_bayes.MultinomialNB | sklearn.naive_bayes.MultinomialNB
+    - Campo aleatorio condicional | Conditional random field
+    - Respuesta a preguntas | Question answering
+  - 2 · Entidades y etiquetado | Named entities and sequence labeling {entidades-y-etiquetado}
+    - NLTK · classify | NLTK · classify
+      - nltk.chunk.api … nltk.classify.rte_classify | nltk.chunk.api … nltk.classify.rte_classify
+        - nltk.chunk.api | nltk.chunk.api
+        - nltk.chunk.named_entity | nltk.chunk.named_entity
+        - nltk.chunk.regexp | nltk.chunk.regexp
+        - nltk.chunk.util | nltk.chunk.util
+        - nltk.classify.api | nltk.classify.api
+        - nltk.classify.decisiontree | nltk.classify.decisiontree
+        - nltk.classify.maxent | nltk.classify.maxent
+        - nltk.classify.megam | nltk.classify.megam
+        - nltk.classify.naivebayes | nltk.classify.naivebayes
+        - nltk.classify.positivenaivebayes | nltk.classify.positivenaivebayes
+        - nltk.classify.rte_classify | nltk.classify.rte_classify
+      - nltk.classify.scikitlearn … nltk.tag.crf | nltk.classify.scikitlearn … nltk.tag.crf
+        - nltk.classify.scikitlearn | nltk.classify.scikitlearn
+        - nltk.classify.senna | nltk.classify.senna
+        - nltk.classify.svm | nltk.classify.svm
+        - nltk.classify.tadm | nltk.classify.tadm
+        - nltk.classify.textcat | nltk.classify.textcat
+        - nltk.classify.util | nltk.classify.util
+        - nltk.classify.weka | nltk.classify.weka
+        - nltk.tag.api | nltk.tag.api
+        - nltk.tag.brill | nltk.tag.brill
+        - nltk.tag.brill_trainer | nltk.tag.brill_trainer
+        - nltk.tag.crf | nltk.tag.crf
+      - nltk.tag.hmm … nltk.tag.util | nltk.tag.hmm … nltk.tag.util
+        - nltk.tag.hmm | nltk.tag.hmm
+        - nltk.tag.hunpos | nltk.tag.hunpos
+        - nltk.tag.mapping | nltk.tag.mapping
+        - nltk.tag.perceptron | nltk.tag.perceptron
+        - nltk.tag.senna | nltk.tag.senna
+        - nltk.tag.sequential | nltk.tag.sequential
+        - nltk.tag.stanford | nltk.tag.stanford
+        - nltk.tag.tnt | nltk.tag.tnt
+        - nltk.tag.util | nltk.tag.util
+    - BIO | BIO
+    - BILOU | BILOU
+    - CRF | CRF {crf-a36}
+    - Reconocimiento de entidades nombradas | Named-entity recognition
+  - 3 · Traducción y resumen | Machine translation and summarization {traduccion-y-resumen}
+    - NLTK · translate | NLTK · translate
+      - nltk.metrics.agreement … nltk.translate.api | nltk.metrics.agreement … nltk.translate.api
+        - nltk.metrics.agreement | nltk.metrics.agreement
+        - nltk.metrics.aline | nltk.metrics.aline
+        - nltk.metrics.association | nltk.metrics.association
+        - nltk.metrics.confusionmatrix | nltk.metrics.confusionmatrix
+        - nltk.metrics.distance | nltk.metrics.distance
+        - nltk.metrics.paice | nltk.metrics.paice
+        - nltk.metrics.scores | nltk.metrics.scores
+        - nltk.metrics.segmentation | nltk.metrics.segmentation
+        - nltk.metrics.spearman | nltk.metrics.spearman
+        - nltk.translate.api | nltk.translate.api
+      - nltk.translate.bleu_score … nltk.translate.ibm5 | nltk.translate.bleu_score … nltk.translate.ibm5
+        - nltk.translate.bleu_score | nltk.translate.bleu_score
+        - nltk.translate.chrf_score | nltk.translate.chrf_score
+        - nltk.translate.gale_church | nltk.translate.gale_church
+        - nltk.translate.gdfa | nltk.translate.gdfa
+        - nltk.translate.gleu_score | nltk.translate.gleu_score
+        - nltk.translate.ibm1 | nltk.translate.ibm1
+        - nltk.translate.ibm2 | nltk.translate.ibm2
+        - nltk.translate.ibm3 | nltk.translate.ibm3
+        - nltk.translate.ibm4 | nltk.translate.ibm4
+        - nltk.translate.ibm5 | nltk.translate.ibm5
+      - nltk.translate.ibm_model … nltk.translate.stack_decoder | nltk.translate.ibm_model … nltk.translate.stack_decoder
+        - nltk.translate.ibm_model | nltk.translate.ibm_model
+        - nltk.translate.lepor | nltk.translate.lepor
+        - nltk.translate.meteor_score | nltk.translate.meteor_score
+        - nltk.translate.metrics | nltk.translate.metrics
+        - nltk.translate.nist_score | nltk.translate.nist_score
+        - nltk.translate.phrase_based | nltk.translate.phrase_based
+        - nltk.translate.ribes_score | nltk.translate.ribes_score
+        - nltk.translate.stack_decoder | nltk.translate.stack_decoder
+    - BLEU | BLEU {bleu-a36}
+    - ROUGE | ROUGE {rouge-a36}
+    - METEOR | METEOR
+    - COMET | COMET
+    - Traducción automática | Machine translation
+      - Traducción automática neuronal | Neural machine translation
+      - BLEU | BLEU
+    - Resumen automático | Automatic summarization
+      - ROUGE | ROUGE (metric)
+    - Inferencia en lenguaje natural | Textual entailment
+  - 4 · Extracción de relaciones | Relation extraction {extraccion-de-relaciones}
+    - Extracción de eventos | Event extraction
+    - OpenIE | OpenIE
+    - Enlace de entidades | Entity linking
+    - Extracción de información | Information extraction
+    - Reconocimiento automático del habla | Speech recognition
+  - 5 · Comparar familias de errores | Error taxonomies {comparar-familias-de-errores}
+    - Error de omisión | Omission error {error-de-omision-a36}
+    - Error de adición | Addition error
+    - Error de concordancia | Agreement error
+    - MQM | MQM
 - Recuperación | Information retrieval
-  - 1 · Documentos y consultas | Documents and queries
-  - 2 · Índice invertido y TF-IDF | Inverted index and TF-IDF
-  - 3 · BM25 y ranking | BM25 and ranking
-  - 4 · Recuperación densa e híbrida | Dense and hybrid retrieval
-  - 5 · Medir MRR y nDCG por consulta | MRR and nDCG
-  - Recuperación de información | Information retrieval
-  - Índice invertido | Inverted index
-  - TF-IDF | Tf–idf
-  - Okapi BM25
-  - Modelo de espacio vectorial | Vector space model
-  - PageRank
-  - Aprendizaje de ranking | Learning to rank
-  - Recuperación densa | Dense retrieval
-  - ColBERT
-  - Métricas de recuperación | Evaluation measures (information retrieval)
-    - Precisión en k | Precision at k
-    - Rango recíproco medio | Mean reciprocal rank
-    - nDCG | Discounted cumulative gain
-  - Lucene | Apache Lucene
+  - 1 · Documentos y consultas | Documents and queries {documentos-y-consultas}
+    - Colección documental | Document collection
+    - Juicios de relevancia | Relevance judgments
+    - NLTK · text | NLTK · text
+      - nltk.cluster.api | nltk.cluster.api
+      - nltk.cluster.em | nltk.cluster.em
+      - nltk.cluster.gaac | nltk.cluster.gaac
+      - nltk.cluster.kmeans | nltk.cluster.kmeans
+      - nltk.cluster.util | nltk.cluster.util
+      - nltk.tbl.api | nltk.tbl.api
+      - nltk.tbl.demo | nltk.tbl.demo
+      - nltk.tbl.erroranalysis | nltk.tbl.erroranalysis
+      - nltk.tbl.feature | nltk.tbl.feature
+      - nltk.tbl.rule | nltk.tbl.rule
+      - nltk.tbl.template | nltk.tbl.template
+      - nltk.text | nltk.text {nltk-text-a36}
+    - Recuperación de información | Information retrieval
+  - 2 · Índice invertido y TF-IDF | Inverted index and TF-IDF {indice-invertido-y-tf-idf}
+    - Lista de publicaciones | Postings list
+    - Frecuencia documental | Document frequency
+    - Índice posicional | Positional index
+    - Índice invertido | Inverted index
+    - TF-IDF | Tf–idf
+    - Modelo de espacio vectorial | Vector space model
+  - 3 · BM25 y ranking | BM25 and ranking {bm25-y-ranking}
+    - TF-IDF sublineal | Sublinear TF scaling
+    - BM25F | BM25F
+    - Learning to rank | Learning to rank
+      - RankNet | RankNet
+      - LambdaMART | LambdaMART
+      - ListNet | ListNet
+    - Okapi BM25 | Okapi BM25
+    - PageRank | PageRank
+    - Aprendizaje de ranking | Learning to rank
+  - 4 · Recuperación densa e híbrida | Dense and hybrid retrieval {recuperacion-densa-e-hibrida}
+    - DPR | DPR
+    - ColBERT | ColBERT
+    - HNSW | HNSW {hnsw-a36}
+    - IVF-PQ | IVF-PQ
+    - Reciprocal rank fusion | Reciprocal rank fusion
+    - Recuperación densa | Dense retrieval
+    - Métricas de recuperación | Evaluation measures (information retrieval)
+      - Precisión en k | Precision at k
+      - Rango recíproco medio | Mean reciprocal rank
+      - nDCG | Discounted cumulative gain
+  - 5 · Medir MRR y nDCG por consulta | MRR and nDCG {medir-mrr-y-ndcg-por-consulta}
+    - sklearn · Multilabel ranking metrics | sklearn · Multilabel ranking metrics
+      - sklearn.metrics.coverage_error | sklearn.metrics.coverage_error
+      - sklearn.metrics.label_ranking_average_precision_score | sklearn.metrics.label_ranking_average_precision_score
+      - sklearn.metrics.label_ranking_loss | sklearn.metrics.label_ranking_loss
+    - MAP | MAP
+    - Recall at K | Recall at K
+    - BEIR | BEIR
+    - MS MARCO | MS MARCO
+    - TREC | TREC
+    - Lucene | Apache Lucene
 - Recomendación | Recommender systems
-  - 1 · Popularidad | Popularity baseline
-  - 2 · Filtrado colaborativo | Collaborative filtering
-  - 3 · Factorización matricial | Matrix factorization
-  - 4 · Ranking personalizado | Personalized ranking
-  - 5 · Evaluar diversidad y sesgo de exposición | Diversity and exposure bias
-  - Sistema de recomendación | Recommender system
-  - Filtrado basado en contenido | Content-based filtering
-  - Factorización de matrices | Matrix factorization (recommender systems)
-  - Mínimos cuadrados alternos | Alternating least squares
-  - Problema del arranque en frío | Cold start (recommender systems)
-  - Retroalimentación implícita | Implicit feedback
-  - Modelos de dos torres | Two-tower model
-  - Burbuja de filtros | Filter bubble
+  - 1 · Popularidad | Popularity baseline {popularidad}
+    - Más popular | Most popular baseline
+    - Popularidad temporal | Time-decayed popularity
+    - Arranque en frío | Cold start problem
+    - Sistema de recomendación | Recommender system
+  - 2 · Filtrado colaborativo | Collaborative filtering {filtrado-colaborativo}
+    - Vecindad de usuarios | User-based collaborative filtering
+    - Vecindad de ítems | Item-based collaborative filtering
+    - Retroalimentación implícita | Implicit feedback
+    - Filtrado basado en contenido | Content-based filtering
+    - Problema del arranque en frío | Cold start (recommender systems)
+  - 3 · Factorización matricial | Matrix factorization {factorizacion-matricial}
+    - ALS | ALS
+    - SVD++ | SVD++
+    - Factorización no negativa | Non-negative matrix factorization
+    - Factorización de matrices | Matrix factorization (recommender systems)
+    - Mínimos cuadrados alternos | Alternating least squares
+  - 4 · Ranking personalizado | Personalized ranking {ranking-personalizado}
+    - BPR | BPR
+    - Wide and Deep | Wide and Deep
+    - DeepFM | DeepFM
+    - SASRec | SASRec
+    - LightGCN | LightGCN
+    - Modelos de dos torres | Two-tower model
+  - 5 · Evaluar diversidad y sesgo de exposición | Diversity and exposure bias {evaluar-diversidad-y-sesgo-de-exposicion}
+    - Cobertura del catálogo | Catalog coverage
+    - Serendipia | Serendipity
+    - Sesgo de posición | Position bias
+    - Diversidad intralista | Intra-list diversity
+    - Burbuja de filtros | Filter bubble
 - Web semántica | Semantic web
-  - 1 · Entidades y enlaces | Entities and links
-  - 2 · Tripletas RDF | RDF triples
-  - 3 · Consultas SPARQL | SPARQL queries
-  - 4 · Alineación de ontologías | Ontology alignment
-  - 5 · Medir calidad de enlaces entre entidades | Entity linking quality
-  - RDF | Resource Description Framework
-  - SPARQL
-  - Datos enlazados | Linked data
-  - Wikidata
-  - DBpedia
-  - Grafo de conocimiento | Knowledge graph
-  - Embeddings de grafos de conocimiento | Knowledge graph embedding
-  - Enlazado de entidades | Entity linking
+  - 1 · Entidades y enlaces | Entities and links {entidades-y-enlaces}
+    - IRI | IRI
+    - URI desreferenciable | Dereferenceable URI
+    - Datos enlazados | Linked data
+    - RDF | Resource Description Framework
+    - Wikidata | Wikidata
+  - 2 · Tripletas RDF | RDF triples {tripletas-rdf}
+    - Nodo en blanco | Blank node
+    - Grafo nombrado | Named graph
+    - Serializaciones RDF | RDF serializations
+      - Turtle | Turtle
+      - N-Triples | N-Triples
+      - JSON-LD | JSON-LD
+      - RDF/XML | RDF/XML
+      - TriG | TriG
+  - 3 · Consultas SPARQL | SPARQL queries {consultas-sparql}
+    - Formas SPARQL | SPARQL query forms
+      - SELECT | SELECT {select-a36}
+      - ASK | ASK
+      - CONSTRUCT | CONSTRUCT
+      - DESCRIBE | DESCRIBE
+    - Patrón básico de grafo | Basic graph pattern
+    - Ruta de propiedad | Property path
+    - SPARQL | SPARQL
+    - DBpedia | DBpedia
+  - 4 · Alineación de ontologías | Ontology alignment {alineacion-de-ontologias}
+    - owl:sameAs | owl:sameAs
+    - skos:exactMatch | skos:exactMatch
+    - skos:closeMatch | skos:closeMatch
+    - SHACL | SHACL
+    - Grafo de conocimiento | Knowledge graph
+    - Embeddings de grafos de conocimiento | Knowledge graph embedding
+  - 5 · Medir calidad de enlaces entre entidades | Entity linking quality {medir-calidad-de-enlaces-entre-entidades}
+    - Identidad de entidad | Entity resolution
+    - Validación de enlace | Link validation
+    - Restricción de cardinalidad | Cardinality constraint
+    - Enlazado de entidades | Entity linking

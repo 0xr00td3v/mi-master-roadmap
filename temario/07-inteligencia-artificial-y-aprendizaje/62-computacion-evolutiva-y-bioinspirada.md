@@ -3,43 +3,288 @@ area: 62
 base: 07, 08, 33
 nota: Empieza por Probabilidad, estadística y causalidad, Optimización y computación científica, Inteligencia artificial y razonamiento.
 prueba: Compara dos métodos de búsqueda sobre funciones de referencia con semillas públicas e igual número de evaluaciones.
-materiales: 224, 252, 268
+materiales: 224, 252, 268, 471, 472
 ---
 # Computación evolutiva y bioinspirada | Evolutionary and bio-inspired computation
 
 - Algoritmos genéticos | Genetic algorithm
-  - 1 · Población y aptitud | Fitness function
-  - 2 · Selección por torneo | Tournament selection
-  - 3 · Cruce y mutación | Genetic operators
-  - 4 · Optimización multiobjetivo | Multi-objective optimization
-  - 5 · Medir diversidad poblacional | Population diversity
+  - 1 · Población y aptitud | Fitness function {poblacion-y-aptitud}
+    - Cromosoma | Chromosome
+    - Genotipo | Genotype
+    - Fenotipo | Phenotype
+    - Inicialización aleatoria | Random initialization
+  - 2 · Selección por torneo | Tournament selection {seleccion-por-torneo}
+    - DEAP · sel | DEAP · sel
+      - deap.tools.selTournament … deap.tools.selBest | deap.tools.selTournament … deap.tools.selBest
+        - deap.tools.selTournament | deap.tools.selTournament
+        - deap.tools.selRoulette | deap.tools.selRoulette
+        - deap.tools.selNSGA2 | deap.tools.selNSGA2
+        - deap.tools.selNSGA3 | deap.tools.selNSGA3
+        - deap.tools.selNSGA3WithMemory | deap.tools.selNSGA3WithMemory
+        - deap.tools.selSPEA2 | deap.tools.selSPEA2
+        - deap.tools.selRandom | deap.tools.selRandom
+        - deap.tools.selBest | deap.tools.selBest
+      - deap.tools.selWorst … deap.tools.selAutomaticEpsilonLexicase | deap.tools.selWorst … deap.tools.selAutomaticEpsilonLexicase
+        - deap.tools.selWorst | deap.tools.selWorst
+        - deap.tools.selDoubleTournament | deap.tools.selDoubleTournament
+        - deap.tools.selStochasticUniversalSampling | deap.tools.selStochasticUniversalSampling
+        - deap.tools.selTournamentDCD | deap.tools.selTournamentDCD
+        - deap.tools.selLexicase | deap.tools.selLexicase
+        - deap.tools.selEpsilonLexicase | deap.tools.selEpsilonLexicase
+        - deap.tools.selAutomaticEpsilonLexicase | deap.tools.selAutomaticEpsilonLexicase
+    - Tamaño de torneo | Tournament size
+    - Elitismo | Elitism
+    - Presión selectiva | Selection pressure
+  - 3 · Cruce y mutación | Genetic operators {cruce-y-mutacion}
+    - DEAP · cx | DEAP · cx
+      - deap.tools.cxOnePoint … deap.tools.cxOrdered | deap.tools.cxOnePoint … deap.tools.cxOrdered
+        - deap.tools.cxOnePoint | deap.tools.cxOnePoint
+        - deap.tools.cxTwoPoint | deap.tools.cxTwoPoint
+        - deap.tools.cxTwoPoints | deap.tools.cxTwoPoints
+        - deap.tools.cxUniform | deap.tools.cxUniform
+        - deap.tools.cxPartialyMatched | deap.tools.cxPartialyMatched
+        - deap.tools.cxUniformPartialyMatched | deap.tools.cxUniformPartialyMatched
+        - deap.tools.cxOrdered | deap.tools.cxOrdered
+      - deap.tools.cxBlend … deap.tools.cxMessyOnePoint | deap.tools.cxBlend … deap.tools.cxMessyOnePoint
+        - deap.tools.cxBlend | deap.tools.cxBlend
+        - deap.tools.cxESBlend | deap.tools.cxESBlend
+        - deap.tools.cxESTwoPoint | deap.tools.cxESTwoPoint
+        - deap.tools.cxESTwoPoints | deap.tools.cxESTwoPoints
+        - deap.tools.cxSimulatedBinary | deap.tools.cxSimulatedBinary
+        - deap.tools.cxSimulatedBinaryBounded | deap.tools.cxSimulatedBinaryBounded
+        - deap.tools.cxMessyOnePoint | deap.tools.cxMessyOnePoint
+    - DEAP · mut | DEAP · mut
+      - deap.tools.mutGaussian | deap.tools.mutGaussian
+      - deap.tools.mutShuffleIndexes | deap.tools.mutShuffleIndexes
+      - deap.tools.mutFlipBit | deap.tools.mutFlipBit
+      - deap.tools.mutUniformInt | deap.tools.mutUniformInt
+      - deap.tools.mutPolynomialBounded | deap.tools.mutPolynomialBounded
+      - deap.tools.mutESLogNormal | deap.tools.mutESLogNormal
+    - Cruce uniforme | Uniform crossover
+    - Mutación de bit | Bit-flip mutation
+  - 4 · Optimización multiobjetivo | Multi-objective optimization {optimizacion-multiobjetivo}
+    - Pareto óptimo | Pareto optimum
+    - Distancia de hacinamiento | Crowding distance
+    - Algoritmos de Pareto | Pareto algorithms
+      - NSGA-II | NSGA-II
+      - NSGA-III | NSGA-III
+      - SPEA2 | SPEA2
+      - MOEA/D | MOEA/D
+      - SMS-EMOA | SMS-EMOA
+      - R-NSGA-II | R-NSGA-II
+    - Indicadores de frente | Front indicators
+      - GD | GD
+      - IGD | IGD
+      - IGD+ | IGD+ {igd-a62}
+      - Hypervolume | Hypervolume
+  - 5 · Medir diversidad poblacional | Population diversity {medir-diversidad-poblacional}
+    - DEAP · evo | DEAP · evo
+      - deap.tools.initRepeat … deap.tools.MultiStatistics | deap.tools.initRepeat … deap.tools.MultiStatistics
+        - deap.tools.initRepeat | deap.tools.initRepeat
+        - deap.tools.initIterate | deap.tools.initIterate
+        - deap.tools.initCycle | deap.tools.initCycle
+        - deap.tools.uniform_reference_points | deap.tools.uniform_reference_points
+        - deap.tools.sortNondominated | deap.tools.sortNondominated
+        - deap.tools.sortLogNondominated | deap.tools.sortLogNondominated
+        - deap.tools.migRing | deap.tools.migRing
+        - deap.tools.Statistics | deap.tools.Statistics
+        - deap.tools.Statistics.compile | deap.tools.Statistics.compile
+        - deap.tools.Statistics.register | deap.tools.Statistics.register
+        - deap.tools.MultiStatistics | deap.tools.MultiStatistics
+      - deap.tools.MultiStatistics.compile … deap.tools.HallOfFame | deap.tools.MultiStatistics.compile … deap.tools.HallOfFame
+        - deap.tools.MultiStatistics.compile | deap.tools.MultiStatistics.compile
+        - deap.tools.MultiStatistics.register | deap.tools.MultiStatistics.register
+        - deap.tools.Logbook | deap.tools.Logbook
+        - deap.tools.Logbook.chapters | deap.tools.Logbook.chapters
+        - deap.tools.Logbook.header | deap.tools.Logbook.header
+        - deap.tools.Logbook.log_header | deap.tools.Logbook.log_header
+        - deap.tools.Logbook.pop | deap.tools.Logbook.pop
+        - deap.tools.Logbook.record | deap.tools.Logbook.record
+        - deap.tools.Logbook.select | deap.tools.Logbook.select
+        - deap.tools.Logbook.stream | deap.tools.Logbook.stream
+        - deap.tools.HallOfFame | deap.tools.HallOfFame
+      - deap.tools.HallOfFame.update … deap.tools.History.getGenealogy | deap.tools.HallOfFame.update … deap.tools.History.getGenealogy
+        - deap.tools.HallOfFame.update | deap.tools.HallOfFame.update
+        - deap.tools.HallOfFame.insert | deap.tools.HallOfFame.insert
+        - deap.tools.HallOfFame.remove | deap.tools.HallOfFame.remove
+        - deap.tools.HallOfFame.clear | deap.tools.HallOfFame.clear
+        - deap.tools.ParetoFront | deap.tools.ParetoFront
+        - deap.tools.ParetoFront.update | deap.tools.ParetoFront.update
+        - deap.tools.History | deap.tools.History
+        - deap.tools.History.update | deap.tools.History.update
+        - deap.tools.History.decorator | deap.tools.History.decorator
+        - deap.tools.History.getGenealogy | deap.tools.History.getGenealogy
+    - Diversidad genotípica | Genotypic diversity
+    - Diversidad fenotípica | Phenotypic diversity
+    - Distancia entre individuos | Population distance
 - Programación genética | Genetic programming
-  - 1 · Árbol de expresión | Expression tree
-  - 2 · Gramática de programas | Program grammar
-  - 3 · Cruce de subárboles | Subtree crossover
-  - 4 · Control de crecimiento | Bloat control
-  - 5 · Evaluar regresión simbólica | Symbolic regression
+  - 1 · Árbol de expresión | Expression tree {arbol-de-expresion}
+    - Terminal de programa | Program terminal
+    - Primitiva funcional | Function primitive
+    - Aridad fija | Fixed arity
+    - Constante efímera | Ephemeral random constant
+  - 2 · Gramática de programas | Program grammar {gramatica-de-programas}
+    - Programación genética tipada | Strongly typed genetic programming
+    - Evolución gramatical | Grammatical evolution
+    - Gramática de árboles | Tree grammar
+    - DEAP · gp | DEAP · gp
+      - deap.gp.genFull … deap.gp.cxSemantic | deap.gp.genFull … deap.gp.cxSemantic
+        - deap.gp.genFull | deap.gp.genFull
+        - deap.gp.genGrow | deap.gp.genGrow
+        - deap.gp.genHalfAndHalf | deap.gp.genHalfAndHalf
+        - deap.gp.genRamped | deap.gp.genRamped
+        - deap.gp.cxOnePoint | deap.gp.cxOnePoint
+        - deap.gp.cxOnePointLeafBiased | deap.gp.cxOnePointLeafBiased
+        - deap.gp.cxSemantic | deap.gp.cxSemantic
+      - deap.gp.mutShrink … deap.gp.staticLimit | deap.gp.mutShrink … deap.gp.staticLimit
+        - deap.gp.mutShrink | deap.gp.mutShrink
+        - deap.gp.mutUniform | deap.gp.mutUniform
+        - deap.gp.mutNodeReplacement | deap.gp.mutNodeReplacement
+        - deap.gp.mutEphemeral | deap.gp.mutEphemeral
+        - deap.gp.mutInsert | deap.gp.mutInsert
+        - deap.gp.mutSemantic | deap.gp.mutSemantic
+        - deap.gp.staticLimit | deap.gp.staticLimit
+  - 3 · Cruce de subárboles | Subtree crossover {cruce-de-subarboles}
+    - Subárbol donante | Donor subtree
+    - Selección de punto | Point selection
+    - Mutación de subárbol | Subtree mutation
+    - Cruce semántico | Semantic crossover
+  - 4 · Control de crecimiento | Bloat control {control-de-crecimiento}
+    - Bloat | Bloat
+    - Presión de parsimonia | Parsimony pressure
+    - Límite de profundidad | Depth limit
+    - Doble torneo | Double tournament
+  - 5 · Evaluar regresión simbólica | Symbolic regression {evaluar-regresion-simbolica}
+    - Nguyen benchmarks | Nguyen benchmarks
+    - Keijzer benchmarks | Keijzer benchmarks
+    - Complejidad de expresión | Expression complexity
+    - Exactitud simbólica | Symbolic accuracy
 - Estrategias evolutivas | Evolution strategy
-  - 1 · Vector candidato | Candidate solution
-  - 2 · Perturbación gaussiana | Gaussian mutation
-  - 3 · Autoadaptación | Self-adaptation
-  - 4 · CMA-ES | Covariance matrix adaptation evolution strategy
-  - 5 · Comparar convergencia estocástica | Stochastic convergence
+  - 1 · Vector candidato | Candidate solution {vector-candidato}
+    - Vector real | Real-valued vector
+    - Tamaño de paso evolutivo | Evolutionary step size
+    - Recombinación intermedia | Intermediate recombination
+    - Recombinación discreta | Discrete recombination
+  - 2 · Perturbación gaussiana | Gaussian mutation {perturbacion-gaussiana}
+    - Mutación isotrópica | Isotropic mutation
+    - Mutación correlacionada | Correlated mutation
+    - Regla de un quinto | One-fifth success rule
+    - Distribución lognormal | Log-normal distribution
+  - 3 · Autoadaptación | Self-adaptation {autoadaptacion}
+    - Estrategia (1+1) | (1+1)-ES
+    - Estrategia más | Plus selection
+    - Estrategia coma | Comma selection
+    - Parámetro endógeno | Endogenous parameter
+  - 4 · CMA-ES | Covariance matrix adaptation evolution strategy {cma-es}
+    - Camino evolutivo | Evolution path
+    - Actualización de rango uno | Rank-one update
+    - Adaptación acumulativa | Cumulative step-size adaptation
+    - IPOP-CMA-ES | IPOP-CMA-ES
+    - BIPOP-CMA-ES | BIPOP-CMA-ES
+  - 5 · Comparar convergencia estocástica | Stochastic convergence {comparar-convergencia-estocastica}
+    - pymoo · Benchmarks | pymoo · Benchmarks
+      - pymoo · Ackley … pymoo · TNK | pymoo · Ackley … pymoo · TNK
+        - pymoo · Ackley | pymoo · Ackley
+        - pymoo · Griewank | pymoo · Griewank
+        - pymoo · Zakharov | pymoo · Zakharov
+        - pymoo · Rastrigin | pymoo · Rastrigin
+        - pymoo · Rosenbrock | pymoo · Rosenbrock
+        - pymoo · BNH | pymoo · BNH
+        - pymoo · ZDT | pymoo · ZDT
+        - pymoo · OSY | pymoo · OSY
+        - pymoo · TNK | pymoo · TNK
+      - pymoo · Truss2D … pymoo · MODAct | pymoo · Truss2D … pymoo · MODAct
+        - pymoo · Truss2D | pymoo · Truss2D
+        - pymoo · Welded Beam | pymoo · Welded Beam
+        - pymoo · Omni-test | pymoo · Omni-test
+        - pymoo · SYM-PART | pymoo · SYM-PART
+        - pymoo · DTLZ | pymoo · DTLZ
+        - pymoo · WFG | pymoo · WFG
+        - pymoo · MW | pymoo · MW
+        - pymoo · DAS-CMOP | pymoo · DAS-CMOP
+        - pymoo · MODAct | pymoo · MODAct
+    - BBOB | BBOB
+    - COCO de optimización | Comparing Continuous Optimizers
+    - Tiempo esperado de ejecución | Expected running time
 - Inteligencia de enjambre | Swarm intelligence
-  - 1 · Agente local | Local agent
-  - 2 · Optimización por partículas | Particle swarm optimization
-  - 3 · Colonias de hormigas | Ant colony optimization algorithms
-  - 4 · Topologías de enjambre | Swarm topology
-  - 5 · Medir estancamiento de búsqueda | Search stagnation
+  - 1 · Agente local | Local agent {agente-local}
+    - Vecino más cercano | Nearest neighbor
+    - Interacción local | Local interaction
+    - Estigmergia | Stigmergy
+    - Comunicación indirecta | Indirect communication
+  - 2 · Optimización por partículas | Particle swarm optimization {optimizacion-por-particulas}
+    - Inercia de partícula | Inertia weight
+    - Mejor personal | Personal best
+    - Mejor global | Global best
+    - Factor de constricción | Constriction factor
+  - 3 · Colonias de hormigas | Ant colony optimization algorithms {colonias-de-hormigas}
+    - Ant System | Ant System
+    - Ant Colony System | Ant Colony System
+    - MAX-MIN Ant System | MAX-MIN Ant System
+    - Evaporación de feromona | Pheromone evaporation
+  - 4 · Topologías de enjambre | Swarm topology {topologias-de-enjambre}
+    - Grafo de anillo | Ring topology
+    - Vecindario de von Neumann | Von Neumann neighborhood
+    - Topología estrella | Star topology
+    - Topología adaptativa | Adaptive topology
+  - 5 · Medir estancamiento de búsqueda | Search stagnation {medir-estancamiento-de-busqueda}
+    - Radio de enjambre | Swarm radius
+    - Diversidad de velocidades | Velocity diversity
+    - Convergencia prematura | Premature convergence
+    - Reinicio de enjambre | Swarm restart
 - Vida artificial | Artificial life
-  - 1 · Reglas locales | Local rules
-  - 2 · Autómatas celulares | Cellular automaton
-  - 3 · Comportamiento emergente | Emergence
-  - 4 · Sistemas inmunes artificiales | Artificial immune system
-  - 5 · Estudiar autoorganización | Self-organization
+  - 1 · Reglas locales | Local rules {reglas-locales}
+    - Vecindad de Moore | Moore neighborhood
+    - Radio local | Neighborhood radius
+    - Estado de celda | Cell state
+    - Regla de transición | Transition rule
+  - 2 · Autómatas celulares | Cellular automaton {automatas-celulares}
+    - Regla 30 | Rule 30
+    - Regla 90 | Rule 90
+    - Regla 110 | Rule 110
+    - Juego de la vida de Conway | Conway's Game of Life
+    - Hormiga de Langton | Langton's ant
+  - 3 · Comportamiento emergente | Emergence {comportamiento-emergente}
+    - Boids | Boids
+      - Separación | Separation
+      - Alineación | Alignment {alineacion-a62}
+      - Cohesión | Cohesion
+    - Planeador | Glider
+    - Oscilador celular | Cellular oscillator
+    - Patrón estable | Still life
+  - 4 · Sistemas inmunes artificiales | Artificial immune system {sistemas-inmunes-artificiales}
+    - Selección clonal | Clonal selection
+    - Selección negativa | Negative selection
+    - Red inmune artificial | Artificial immune network
+    - CLONALG | CLONALG
+  - 5 · Estudiar autoorganización | Self-organization {estudiar-autoorganizacion}
+    - Criticidad autoorganizada | Self-organized criticality
+    - Parámetro de orden | Order parameter
+    - Emergencia colectiva | Collective emergence
+    - Entropía espacial | Spatial entropy
 - Computación flexible | Soft computing
-  - 1 · Pertenencia difusa | Fuzzy set
-  - 2 · Reglas difusas | Fuzzy logic
-  - 3 · Inferencia de Mamdani | Mamdani fuzzy inference
-  - 4 · Sistemas neurodifusos | Neuro-fuzzy
-  - 5 · Comparar superficies de respuesta | Response surface
+  - 1 · Pertenencia difusa | Fuzzy set {pertenencia-difusa}
+    - Conjunto difuso | Fuzzy set
+    - Corte alfa | Alpha cut
+    - Número difuso | Fuzzy number
+    - Pertenencia triangular | Triangular membership
+  - 2 · Reglas difusas | Fuzzy logic {reglas-difusas}
+    - Variable lingüística | Linguistic variable
+    - Antecedente difuso | Fuzzy antecedent
+    - Consecuente difuso | Fuzzy consequent
+    - Norma triangular | T-norm
+  - 3 · Inferencia de Mamdani | Mamdani fuzzy inference {inferencia-de-mamdani}
+    - Fusificación | Fuzzification
+    - Agregación max-min | Max-min composition
+    - Centroide difuso | Centroid defuzzification
+    - Media de máximos | Mean of maxima
+  - 4 · Sistemas neurodifusos | Neuro-fuzzy {sistemas-neurodifusos}
+    - Takagi-Sugeno | Takagi-Sugeno
+    - ANFIS | ANFIS
+    - Regla adaptativa | Adaptive rule
+    - Aprendizaje híbrido | Hybrid learning
+  - 5 · Comparar superficies de respuesta | Response surface {comparar-superficies-de-respuesta}
+    - Cobertura de reglas | Rule coverage
+    - Continuidad de salida | Output continuity
+    - Monotonicidad difusa | Fuzzy monotonicity
+    - Error de aproximación | Approximation error
