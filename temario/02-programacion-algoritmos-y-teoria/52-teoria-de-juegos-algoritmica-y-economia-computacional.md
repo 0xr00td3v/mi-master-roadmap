@@ -8,38 +8,158 @@ materiales: 84, 224, 273
 # Teoría de juegos algorítmica y economía computacional | Algorithmic game theory and computational economics
 
 - Juegos estratégicos | Strategic games
-  - 1 · Jugadores y pagos | Payoff matrix
-  - 2 · Estrategias dominantes | Dominant strategy
-  - 3 · Juegos extensivos | Extensive-form game
-  - 4 · Información incompleta | Bayesian game
-  - 5 · Contrastar modelos de información | Information structures
+  - 1 · Jugadores y pagos | Payoff matrix {jugadores-y-pagos}
+    - Jugador racional | Rational agent
+    - Acción disponible | Available action
+    - Perfil estratégico | Strategy profile
+    - Matriz de pagos | Payoff matrix
+  - 2 · Estrategias dominantes | Dominant strategy {estrategias-dominantes}
+    - Dominancia estricta | Strict dominance
+    - Dominancia débil | Weak dominance
+    - Eliminación iterada | Iterated elimination
+    - Dilema del prisionero | Prisoner's dilemma {dilema-del-prisionero-a52}
+  - 3 · Juegos extensivos | Extensive-form game {juegos-extensivos}
+    - Árbol de juego | Game tree {arbol-de-juego-a52}
+    - Subjuego | Subgame
+    - Historia terminal | Terminal history
+    - Información perfecta | Perfect information
+  - 4 · Información incompleta | Bayesian game {informacion-incompleta}
+    - Tipo privado | Private type
+    - Creencia previa | Prior belief
+    - Juego bayesiano | Bayesian game
+    - Transformación de Harsanyi | Harsanyi transformation
+  - 5 · Contrastar modelos de información | Information structures {contrastar-modelos-de-informacion}
+    - Conocimiento común | Common knowledge
+    - Recuerdo perfecto | Perfect recall
+    - Señal pública | Public signal
+    - Señal privada | Private signal
 - Equilibrios | Game equilibria
-  - 1 · Mejor respuesta | Best response
+  - 1 · Mejor respuesta | Best response {mejor-respuesta}
+    - Correspondencia de respuesta | Best response correspondence
+    - Desviación unilateral | Unilateral deviation
+    - Curva de reacción | Reaction function
+    - Dinámica de respuesta | Best-response dynamics
   - 2 · Equilibrio de Nash | Nash equilibrium {equilibrio-de-nash-a52}
-  - 3 · Estrategias mixtas | Mixed strategy
-  - 4 · Equilibrio correlacionado | Correlated equilibrium
-  - 5 · Medir precio de la anarquía | Price of anarchy
+    - Equilibrio puro | Pure equilibrium
+    - Equilibrio estricto | Strict equilibrium
+    - Equilibrio perfecto en subjuegos | Subgame perfect equilibrium
+    - Equilibrio de Bayes-Nash | Bayesian Nash equilibrium
+  - 3 · Estrategias mixtas | Mixed strategy {estrategias-mixtas}
+    - Soporte mixto | Mixed support
+    - Condición de indiferencia | Indifference condition
+    - Teorema minimax | Minimax theorem
+    - Lemke-Howson | Lemke-Howson
+  - 4 · Equilibrio correlacionado | Correlated equilibrium {equilibrio-correlacionado}
+    - Dispositivo de correlación | Correlation device
+    - Equilibrio correlacionado grueso | Coarse correlated equilibrium
+    - Arrepentimiento interno | Internal regret
+    - Arrepentimiento externo | External regret
+  - 5 · Medir precio de la anarquía | Price of anarchy {medir-precio-de-la-anarquia}
+    - Precio de estabilidad | Price of stability
+    - Paradoja de Braess | Braess's paradox
+    - Juego de congestión | Congestion game
+    - Equilibrio de Wardrop | Wardrop equilibrium
 - Mecanismos | Mechanism design
-  - 1 · Preferencias | Preference
-  - 2 · Incentivos | Incentive
-  - 3 · Principio de revelación | Revelation principle
-  - 4 · Mecanismo VCG | Vickrey–Clarke–Groves mechanism
-  - 5 · Evaluar compatibilidad de incentivos | Incentive compatibility
+  - 1 · Preferencias | Preference {preferencias}
+    - Orden débil | Weak order
+    - Preferencia estricta | Strict preference
+    - Utilidad cuasilineal | Quasilinear utility
+    - Valoración privada | Private valuation
+  - 2 · Incentivos | Incentive {incentivos}
+    - Racionalidad individual | Individual rationality
+    - Balance presupuestario | Budget balance
+    - Eficiencia asignativa | Allocative efficiency
+    - Veracidad | Truthfulness
+  - 3 · Principio de revelación | Revelation principle {principio-de-revelacion}
+    - Mecanismo directo | Direct mechanism
+    - Mecanismo indirecto | Indirect mechanism
+    - Implementación en estrategias dominantes | Dominant strategy implementation
+    - Implementación bayesiana | Bayesian implementation
+  - 4 · Mecanismo VCG | Vickrey–Clarke–Groves mechanism {mecanismo-vcg}
+    - Pago de Clarke | Clarke pivot payment
+    - Externalidad marginal | Marginal externality
+    - Mecanismos de Groves | Groves mechanisms
+    - Subasta de Vickrey | Vickrey auction
+  - 5 · Evaluar compatibilidad de incentivos | Incentive compatibility {evaluar-compatibilidad-de-incentivos}
+    - DSIC | DSIC
+    - BIC | BIC
+    - Monotonicidad cíclica | Cyclic monotonicity
+    - Lema de Myerson | Myerson's lemma
 - Subastas | Auction theory {subastas-a52}
-  - 1 · Pujas y reservas | Reserve price
-  - 2 · Primer precio | First-price auction
-  - 3 · Segundo precio | Vickrey auction
-  - 4 · Subastas combinatorias | Combinatorial auction
-  - 5 · Comparar ingresos esperados | Revenue equivalence
+  - 1 · Pujas y reservas | Reserve price {pujas-y-reservas}
+    - Oferta sellada | Sealed bid
+    - Precio de reserva | Reserve price
+    - Valor común | Common value
+    - Valor privado independiente | Independent private value
+  - 2 · Primer precio | First-price auction {primer-precio}
+    - Sombreado de puja | Bid shading
+    - Subasta holandesa | Dutch auction
+    - Equilibrio simétrico | Symmetric equilibrium
+    - Maldición del ganador | Winner's curse
+  - 3 · Segundo precio | Vickrey auction {segundo-precio}
+    - Subasta inglesa | English auction
+    - Pago del segundo precio | Second-price payment
+    - Reserva óptima | Optimal reserve
+    - Segundo precio generalizado | Generalized second-price auction
+  - 4 · Subastas combinatorias | Combinatorial auction {subastas-combinatorias}
+    - Puja por paquete | Package bid
+    - Determinación del ganador | Winner determination
+    - Valoraciones aditivas | Additive valuations
+    - Sustitutos brutos | Gross substitutes
+  - 5 · Comparar ingresos esperados | Revenue equivalence {comparar-ingresos-esperados}
+    - Equivalencia de ingresos | Revenue equivalence
+    - Valor virtual | Virtual valuation
+    - Subasta óptima | Optimal auction
+    - Teorema de Bulow-Klemperer | Bulow–Klemperer theorem
 - Elección social | Social choice theory
-  - 1 · Perfiles de voto | Voting profiles
-  - 2 · Votación por mayoría | Majority rule
-  - 3 · Método de Condorcet | Condorcet method
-  - 4 · Teorema de Arrow | Arrow's impossibility theorem
-  - 5 · Evaluar reglas de agregación | Preference aggregation
+  - 1 · Perfiles de voto | Voting profiles {perfiles-de-voto}
+    - Papeleta ordinal | Ranked ballot
+    - Papeleta aprobatoria | Approval ballot
+    - Perfil anónimo | Anonymous profile
+    - Electorado | Electorate
+  - 2 · Votación por mayoría | Majority rule {votacion-por-mayoria}
+    - Mayoría simple | Plurality
+    - Mayoría absoluta | Absolute majority
+    - Segunda vuelta | Runoff voting
+    - Voto alternativo | Instant-runoff voting
+  - 3 · Método de Condorcet | Condorcet method {metodo-de-condorcet}
+    - Ganador de Condorcet | Condorcet winner
+    - Ciclo de Condorcet | Condorcet paradox
+    - Copeland | Copeland
+    - Schulze | Schulze
+  - 4 · Teorema de Arrow | Arrow's impossibility theorem {teorema-de-arrow}
+    - Unanimidad | Unanimity
+    - Independencia de alternativas irrelevantes | Independence of irrelevant alternatives
+    - No dictadura | Non-dictatorship
+    - Dominio universal | Unrestricted domain
+  - 5 · Evaluar reglas de agregación | Preference aggregation {evaluar-reglas-de-agregacion}
+    - Borda | Borda
+    - Kemeny-Young | Kemeny-Young
+    - Ranked pairs | Ranked pairs
+    - Gibbard-Satterthwaite | Gibbard-Satterthwaite
 - Mercados computacionales | Market design
-  - 1 · Oferta y demanda | Supply and demand
-  - 2 · Asignación bilateral | Two-sided matching
-  - 3 · Emparejamiento estable | Stable matching
-  - 4 · Equilibrio competitivo | Competitive equilibrium
-  - 5 · Comparar bienestar social | Social welfare function
+  - 1 · Oferta y demanda | Supply and demand {oferta-y-demanda}
+    - Curva de oferta | Supply curve
+    - Curva de demanda | Demand curve
+    - Precio de equilibrio | Market clearing price
+    - Excedente del consumidor | Consumer surplus
+  - 2 · Asignación bilateral | Two-sided matching {asignacion-bilateral}
+    - Mercado bilateral | Two-sided market
+    - Preferencia incompleta | Incomplete preference
+    - Cuota de admisión | Admission quota
+    - Par bloqueante | Blocking pair
+  - 3 · Emparejamiento estable | Stable matching {emparejamiento-estable}
+    - Gale-Shapley | Gale-Shapley
+    - Aceptación diferida | Deferred acceptance
+    - Óptimo de proponentes | Proposer optimality
+    - Teorema de hospitales rurales | Rural hospitals theorem
+  - 4 · Equilibrio competitivo | Competitive equilibrium {equilibrio-competitivo}
+    - Mercado de Fisher | Fisher market
+    - Modelo de Arrow-Debreu | Arrow–Debreu model
+    - Programa de Eisenberg-Gale | Eisenberg–Gale program
+    - Tanteo walrasiano | Walrasian tâtonnement
+  - 5 · Comparar bienestar social | Social welfare function {comparar-bienestar-social}
+    - Bienestar utilitario | Utilitarian welfare
+    - Bienestar de Nash | Nash social welfare
+    - Bienestar igualitario | Egalitarian welfare
+    - Frontera de Pareto | Pareto frontier
