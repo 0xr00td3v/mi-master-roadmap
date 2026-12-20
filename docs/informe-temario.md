@@ -1,4 +1,4 @@
-# Informe del temario · Sociedad e investigación
+# Informe del temario · Tecnología y personas
 
 Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluyen su nodo de cabecera. Las fuentes se cuentan por separado. El punto de partida es el commit `baddd98`.
 
@@ -8,24 +8,24 @@ Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluye
 | Áreas | 48 | 77 |
 | Subtemas | 309 | 491 |
 | Niveles | 1545 | 2455 |
-| Conceptos | 3589 | 21585 |
-| Temas | 5501 | 24620 |
+| Conceptos | 3589 | 22141 |
+| Temas | 5501 | 25176 |
 | Profundidad desde la raíz | 10 | 11 |
-| Niveles sin hijos | 1537 | 30 |
-| Niveles con menos de tres hijos | 1542 | 30 |
-| Subtemas con menos de 25 temas | 283 | 10 |
+| Niveles sin hijos | 1537 | 0 |
+| Niveles con menos de tres hijos | 1542 | 0 |
+| Subtemas con menos de 25 temas | 283 | 4 |
 | Nodos con más de doce hijos | 231 | 0 |
 | Conceptos directamente bajo subtema | 3038 | 0 |
-| Títulos de concepto en varias áreas | 79 | 354 |
-| Fuentes | 221 | 537 |
+| Títulos de concepto en varias áreas | 79 | 367 |
+| Fuentes | 221 | 546 |
 
 ## Distribución por unidad
 
 | Unidad | Mínimo anterior / actual | Mediana anterior / actual | Máximo anterior / actual |
 | --- | --- | --- | --- |
-| grupo | 183 / 38 | 648 / 2055 | 1118 / 4317 |
-| area | 52 / 37 | 111.0 / 293 | 212 / 599 |
-| subtema | 8 / 6 | 17 / 34 | 41 / 361 |
+| grupo | 183 / 594 | 648 / 2055 | 1118 / 4317 |
+| area | 52 / 150 | 111.0 / 308 | 212 / 599 |
+| subtema | 8 / 21 | 17 / 34 | 41 / 361 |
 
 [Desglose completo por grupo, área y subtema](conteos.md) · [Matriz de cobertura y criterios de asignación](cobertura.md) · [Lenguajes y formatos](lenguajes.md).
 
@@ -66,7 +66,9 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Acoplamiento bibliográfico | 48, 64 | Hoja en contextos distintos, revisar sinonimia |
 | Active | 20, 22 | Hoja en contextos distintos, revisar sinonimia |
 | Acuerdo uniforme | 24, 70 | Hoja en contextos distintos, revisar sinonimia |
+| Ada Lovelace | 01, 75 | Hoja en contextos distintos, revisar sinonimia |
 | AdamW | 35, 38 | Hoja en contextos distintos, revisar sinonimia |
+| Alan Turing | 01, 75 | Hoja en contextos distintos, revisar sinonimia |
 | Alfabeto | 01, 13 | Hoja en contextos distintos, revisar sinonimia |
 | Algoritmo | 01, 10 | Hoja en contextos distintos, revisar sinonimia |
 | Algoritmo de Euclides | 04, 12 | Hoja en contextos distintos, revisar sinonimia |
@@ -106,10 +108,12 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Canal confidencial | 69, 74 | Hoja en contextos distintos, revisar sinonimia |
 | Canal de comunicación | 09, 67, 72 | Hoja en contextos distintos, revisar sinonimia |
 | Carga cognitiva | 44, 47 | Hoja en contextos distintos, revisar sinonimia |
+| Charles Babbage | 01, 75 | Hoja en contextos distintos, revisar sinonimia |
 | Ciclo hamiltoniano | 04, 12 | Hoja en contextos distintos, revisar sinonimia |
 | Cinemática inversa | 32, 43 | Hoja en contextos distintos, revisar sinonimia |
 | Circuito integrado | 01, 18 | Desarrollo en 18 y referencias locales |
 | Clang | 11, 15 | Hoja en contextos distintos, revisar sinonimia |
+| Claude Shannon | 09, 75 | Hoja en contextos distintos, revisar sinonimia |
 | Cláusula de Horn | 03, 51 | Hoja en contextos distintos, revisar sinonimia |
 | Coloreado de grafos | 13, 15 | Hoja en contextos distintos, revisar sinonimia |
 | Comparar e intercambiar | 19, 21 | Hoja en contextos distintos, revisar sinonimia |
@@ -157,6 +161,8 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Distribución uniforme | 07, 67 | Hoja en contextos distintos, revisar sinonimia |
 | ECE | 22, 37 | Hoja en contextos distintos, revisar sinonimia |
 | EDSAC | 01, 19 | Hoja en contextos distintos, revisar sinonimia |
+| EDVAC | 19, 75 | Hoja en contextos distintos, revisar sinonimia |
+| ENIAC | 01, 75 | Hoja en contextos distintos, revisar sinonimia |
 | Elasticidad | 02, 28 | Hoja en contextos distintos, revisar sinonimia |
 | Enlazador | 11, 15 | Hoja en contextos distintos, revisar sinonimia |
 | Entropía conjunta | 09, 67 | Hoja en contextos distintos, revisar sinonimia |
@@ -186,6 +192,7 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Fragmentación | 20, 24 | Hoja en contextos distintos, revisar sinonimia |
 | Frecuencia de reporte | 61, 74 | Hoja en contextos distintos, revisar sinonimia |
 | Fuente primaria | 45, 73 | Hoja en contextos distintos, revisar sinonimia |
+| Funciones recursivas | 13, 75 | Desarrollo en 75 y referencias locales |
 | Función | 02, 10 | Revisar desarrollo múltiple |
 | Función inyectiva | 02, 04 | Hoja en contextos distintos, revisar sinonimia |
 | Función sobreyectiva | 02, 04 | Hoja en contextos distintos, revisar sinonimia |
@@ -198,6 +205,7 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Ganancia de información | 34, 41 | Hoja en contextos distintos, revisar sinonimia |
 | Gestión de incidentes | 28, 59 | Hoja en contextos distintos, revisar sinonimia |
 | Go | 14, 51 | Desarrollo en 51 y referencias locales |
+| Grace Hopper | 01, 75 | Hoja en contextos distintos, revisar sinonimia |
 | GraphQL | 27, 51 | Desarrollo en 51 y referencias locales |
 | HLS | 53, 60 | Hoja en contextos distintos, revisar sinonimia |
 | HNSW | 36, 38 | Hoja en contextos distintos, revisar sinonimia |
@@ -205,6 +213,8 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Haskell | 14, 51 | Desarrollo en 51 y referencias locales |
 | Homofilia | 47, 61 | Hoja en contextos distintos, revisar sinonimia |
 | I | 19, 20 | Hoja en contextos distintos, revisar sinonimia |
+| IEEE 754 | 18, 75 | Hoja en contextos distintos, revisar sinonimia |
+| IEEE 802.11 | 22, 75 | Hoja en contextos distintos, revisar sinonimia |
 | IF | 19, 44 | Hoja en contextos distintos, revisar sinonimia |
 | IRI | 36, 65 | Hoja en contextos distintos, revisar sinonimia |
 | Idempotencia | 06, 27 | Hoja en contextos distintos, revisar sinonimia |
@@ -228,6 +238,7 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Ley de potencias | 47, 64 | Hoja en contextos distintos, revisar sinonimia |
 | Leyes de De Morgan | 03, 18 | Hoja en contextos distintos, revisar sinonimia |
 | Make | 11, 25 | Hoja en contextos distintos, revisar sinonimia |
+| Manchester Baby | 01, 75 | Hoja en contextos distintos, revisar sinonimia |
 | Mapa de calor | 31, 45 | Hoja en contextos distintos, revisar sinonimia |
 | Marco muestral | 07, 48 | Hoja en contextos distintos, revisar sinonimia |
 | Masa crítica | 47, 64 | Hoja en contextos distintos, revisar sinonimia |
@@ -327,6 +338,8 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Sincronización diferida | 27, 38 | Hoja en contextos distintos, revisar sinonimia |
 | Sintaxis | 01, 14 | Hoja en contextos distintos, revisar sinonimia |
 | Sistema autónomo | 22, 69 | Hoja en contextos distintos, revisar sinonimia |
+| Smalltalk-72 | 51, 75 | Hoja en contextos distintos, revisar sinonimia |
+| Smalltalk-80 | 51, 75 | Hoja en contextos distintos, revisar sinonimia |
 | Stub | 22, 25 | Hoja en contextos distintos, revisar sinonimia |
 | Suavizado exponencial | 30, 42 | Hoja en contextos distintos, revisar sinonimia |
 | Subasta de Vickrey | 47, 52 | Hoja en contextos distintos, revisar sinonimia |
