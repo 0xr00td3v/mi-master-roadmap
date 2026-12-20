@@ -3,147 +3,425 @@ area: 11
 base: 02, 10
 nota: Para estudiar los contadores de Linux, alterna con las primeras filas de 20.
 prueba: Construye Syswatch con módulos de memoria y CPU. Comprueba unidades, dos muestras, contadores sin cambio y archivos incompletos.
-materiales: 142, 93, 96, 97, 98, 95
+materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
 ---
 # C y programación de sistemas | C and systems programming
 
 - Lenguaje C | C language
-  - 1 · Tipos y formatos | Types and format specifiers
-  - 2 · Funciones y alcance | Functions and scope
-  - 3 · Cabeceras y unidades de traducción | Headers and translation units
-  - 4 · Enlace y símbolos | Linkage and symbols
-  - 5 · Comparar interfaces binarias | Application binary interfaces
-  - Compilación y enlazado | Compiler
-    - Preprocesador | C preprocessor
-    - Archivo objeto | Object file
-    - Enlazador | Linker (computing)
-  - Tipos de C | C data types
-  - Estructuras | Struct (C programming language)
-  - Make | Make (software)
-  - C | C (programming language)
-  - Estándares de C | ANSI C
-    - C99
-    - C11 | C11 (C standard revision)
-    - C23 | C23 (C standard revision)
-  - Preprocesador de C | C preprocessor
-    - #include | Include directive
-    - Macros del preprocesador | C preprocessor
-    - Guardas de inclusión | Include guard
-  - Tipos enteros de C | C data types
-    - stdint.h | C data types
-    - size_t | C data types
-  - Calificadores de tipo | Type qualifier
-    - const | Const (computer programming)
-    - volatile | Volatile (computer programming)
-  - Clases de almacenamiento | Static (keyword)
-  - Enumeraciones | Enumerated type
-  - Uniones | Union type
-  - Campos de bits | Bit field
-  - Puntero a función | Function pointer
-  - Funciones variádicas | Variadic function
-  - Proceso de compilación | Compiler
-    - Preprocesado | C preprocessor
-    - Archivo objeto | Object file
-    - Enlace estático y dinámico | Static library
-    - Biblioteca compartida | Shared library
-  - Interfaz binaria de aplicación | Application binary interface
-  - Convención de llamada System V | X86 calling conventions
+  - 1 · Tipos y formatos | Types and format specifiers {tipos-y-formatos}
+    - Tipos enteros | Integral types
+      - char | char
+      - short | short
+      - int | int {int-a11}
+      - long | long
+      - size_t | size_t {size-t-a11}
+      - ptrdiff_t | ptrdiff_t
+      - intmax_t | intmax_t
+    - Tipos reales | Real floating types
+      - float | float {float-a11}
+      - double | double
+      - long double | long double
+    - Especificadores de formato | Format specifiers
+      - %d | %d
+      - %u | %u
+      - %zu | %zu
+      - %p | %p {p-a11}
+      - %s | %s
+      - %f | %f {f-a11}
+      - %x | %x {x-a11}
+    - Tipos de C | C data types
+    - Estructuras | Struct (C programming language)
+    - Make | Make (software)
+    - Tipos enteros de C | C data types
+      - stdint.h | C data types
+      - size_t | C data types
+    - Calificadores de tipo | Type qualifier
+      - const | Const (computer programming)
+      - volatile | Volatile (computer programming)
+  - 2 · Funciones y alcance | Functions and scope {funciones-y-alcance}
+    - Prototipo de función | Function prototype
+    - Lista variádica | Variadic argument list
+      - va_list | va_list
+      - va_start | va_start
+      - va_arg | va_arg
+      - va_copy | va_copy
+      - va_end | va_end
+    - Ámbitos de C | C scopes
+      - File scope | File scope
+      - Block scope | Block scope
+      - Function scope | Function scope
+      - Function prototype scope | Function prototype scope
+    - Compilación y enlazado | Compiler
+      - Preprocesador | C preprocessor
+      - Archivo objeto | Object file
+      - Enlazador | Linker (computing)
+    - C | C (programming language)
+    - Estándares de C | ANSI C
+      - C99 | C99
+      - C11 | C11 (C standard revision)
+      - C23 | C23 (C standard revision)
+    - Preprocesador de C | C preprocessor
+      - #include | Include directive
+      - Macros del preprocesador | C preprocessor
+      - Guardas de inclusión | Include guard
+    - Puntero a función | Function pointer
+    - Funciones variádicas | Variadic function
+  - 3 · Cabeceras y unidades de traducción | Headers and translation units {cabeceras-y-unidades-de-traduccion}
+    - Directivas del preprocesador | Preprocessor directives
+      - #include | #include {include-a11}
+      - #define | #define
+      - #undef | #undef
+      - #if | #if
+      - #ifdef | #ifdef
+      - #ifndef | #ifndef
+      - #elif | #elif
+      - #else | #else
+      - #endif | #endif
+      - #pragma | #pragma
+    - Cabeceras de C | C headers
+      - stddef.h | stddef.h
+      - stdint.h | stdint.h {stdint-h-a11}
+      - inttypes.h | inttypes.h
+      - limits.h | limits.h
+      - float.h | float.h
+      - stdbool.h | stdbool.h
+    - Macros predefinidas | Predefined macros
+      - __FILE__ | __FILE__
+      - __LINE__ | __LINE__
+      - __STDC__ | __STDC__
+      - __STDC_VERSION__ | __STDC_VERSION__
+    - Clases de almacenamiento | Static (keyword)
+    - Enumeraciones | Enumerated type
+  - 4 · Enlace y símbolos | Linkage and symbols {enlace-y-simbolos}
+    - Enlace interno | Internal linkage
+    - Enlace externo | External linkage
+    - Herramientas ELF | ELF tools
+      - nm | nm
+      - readelf | readelf
+      - objdump | objdump
+      - ar | ar
+      - ranlib | ranlib
+    - Uniones | Union type
+    - Campos de bits | Bit field
+    - Convención de llamada System V | X86 calling conventions
+  - 5 · Comparar interfaces binarias | Application binary interfaces {comparar-interfaces-binarias}
+    - System V ABI | System V ABI
+    - AAPCS64 | AAPCS64 {aapcs64-a11}
+    - LLP64 | LLP64
+    - LP64 | LP64
+    - ILP32 | ILP32
+    - Proceso de compilación | Compiler
+      - Preprocesado | C preprocessor
+      - Archivo objeto | Object file {archivo-objeto-proceso-de-compilacion}
+      - Enlace estático y dinámico | Static library
+      - Biblioteca compartida | Shared library
+    - Interfaz binaria de aplicación | Application binary interface
 - Memoria | Memory in C
-  - 1 · Dirección y objeto | Address and object
-  - 2 · Punteros y arreglos | Pointers and arrays
-  - 3 · Duración de almacenamiento | Storage duration
-  - 4 · Alineación y aliasing | Alignment and strict aliasing
-  - 5 · Medir coste de distintas disposiciones | Cost of data layouts
-  - Punteros | Pointer (computer programming)
-    - Aritmética de punteros | Pointer (computer programming)
-    - Puntero nulo | Null pointer
-  - Arreglos | Array (data type)
-  - Puntero | Pointer (computer programming)
-  - Aritmética de punteros | Pointer arithmetic
-  - Puntero nulo | Null pointer
-  - Decaimiento de arreglos | Array-to-pointer decay
-  - Arreglos multidimensionales | Array (data type)
-  - Disposición de estructuras | Data structure alignment
-  - Relleno de estructuras | Data structure alignment
-  - Regla de alias estricto | Aliasing (computing)
-  - restrict | Restrict
-  - Diseño de memoria de un proceso | Data segment
-    - Segmento de texto | Code segment
-    - Segmento BSS | .bss
+  - 1 · Dirección y objeto | Address and object {direccion-y-objeto}
+    - lvalue | lvalue
+    - Operador de dirección | Address-of operator
+    - Indirección | Indirection
+    - Arreglos | Array (data type)
+  - 2 · Punteros y arreglos | Pointers and arrays {punteros-y-arreglos}
+    - Aritmética de punteros | Pointer arithmetic {aritmetica-de-punteros-memoria}
+    - Puntero al último límite | One-past pointer
+    - Puntero a función | Function pointer {puntero-a-funcion-a11}
+    - Parámetros VLA | Variable length array parameters
+    - Punteros | Pointer (computer programming)
+      - Aritmética de punteros | Pointer (computer programming)
+      - Puntero nulo | Null pointer
+    - Puntero | Pointer (computer programming)
+    - Puntero nulo | Null pointer {puntero-nulo-memoria}
+    - Arreglos multidimensionales | Array (data type)
+  - 3 · Duración de almacenamiento | Storage duration {duracion-de-almacenamiento}
+    - Duraciones de C | C storage durations
+      - Automática | Automatic storage
+      - Estática | Static storage
+      - Asignada | Allocated storage
+      - Por hilo | Thread storage
+    - static | static
+    - extern | extern
+    - _Thread_local | _Thread_local
+    - Decaimiento de arreglos | Array-to-pointer decay
+  - 4 · Alineación y aliasing | Alignment and strict aliasing {alineacion-y-aliasing}
+    - Tipo efectivo | Effective type
+    - restrict | Restrict
+    - Herramientas de alineación | Alignment facilities
+      - _Alignas | _Alignas
+      - _Alignof | _Alignof
+      - max_align_t | max_align_t
+      - aligned_alloc | aligned_alloc
+    - Disposición de estructuras | Data structure alignment
+    - Relleno de estructuras | Data structure alignment
+    - Regla de alias estricto | Aliasing (computing)
+  - 5 · Medir coste de distintas disposiciones | Cost of data layouts {medir-coste-de-distintas-disposiciones}
+    - offsetof | offsetof
+    - Relleno estructural | Structure padding
+    - Bit-field | Bit-field
+    - AoS | AoS
+    - SoA | SoA
+    - AoSoA | AoSoA
+    - Diseño de memoria de un proceso | Data segment
+      - Segmento de texto | Code segment
+      - Segmento BSS | .bss
 - Texto y números | Text and numbers in C
-  - 1 · Caracteres y terminador | Characters and null terminator
-  - 2 · Lectura acotada de líneas | Bounded line reading
-  - 3 · Conversión numérica, rangos y errores | Numeric conversion, ranges and errors
-  - 4 · Aritmética con desbordamiento controlado | Overflow-checked arithmetic
-  - 5 · Probar analizadores con datos generados | Fuzzing parsers with generated data
-  - Codificación de caracteres | Character encoding
-    - ASCII
-    - Unicode
-    - UTF-8
-  - Cadenas en C | C string handling
-  - Cadena terminada en nulo | Null-terminated string
-  - string.h | C string handling
-  - printf | Printf
-  - scanf | Scanf
-  - fgets | C file input/output
-  - strtol | C string handling
-  - Desbordamiento de entero | Integer overflow
-  - Promoción de enteros | Type conversion
-  - Errno | Errno.h
-  - Locale | Locale (computer software)
+  - 1 · Caracteres y terminador | Characters and null terminator {caracteres-y-terminador}
+    - NUL | NUL
+    - Clasificación de caracteres | Character classification
+      - isalpha | isalpha
+      - isdigit | isdigit
+      - isspace | isspace
+      - isprint | isprint
+      - isblank | isblank
+      - isxdigit | isxdigit
+      - iscntrl | iscntrl
+      - toupper | toupper
+      - tolower | tolower
+    - Cadenas terminadas en cero | Null-terminated strings
+      - strlen | strlen
+      - strcmp | strcmp
+      - strncmp | strncmp
+      - strchr | strchr
+      - strrchr | strrchr
+      - strstr | strstr
+      - strspn | strspn
+      - strcspn | strcspn
+    - Codificación de caracteres | Character encoding
+      - ASCII | ASCII
+      - Unicode | Unicode
+      - UTF-8 | UTF-8
+    - Cadenas en C | C string handling
+    - Cadena terminada en nulo | Null-terminated string
+  - 2 · Lectura acotada de líneas | Bounded line reading {lectura-acotada-de-lineas}
+    - fgets | C file input/output
+    - getline | getline
+    - getdelim | getdelim
+    - Indicadores de flujo | Stream indicators
+      - feof | feof
+      - ferror | ferror
+      - clearerr | clearerr
+    - string.h | C string handling
+    - strtol | C string handling
+  - 3 · Conversión numérica, rangos y errores | Numeric conversion, ranges and errors {conversion-numerica-rangos-y-errores}
+    - Conversiones de stdlib | Stdlib conversions
+      - strtol | strtol {strtol-a11}
+      - strtoul | strtoul
+      - strtoll | strtoll
+      - strtoull | strtoull
+      - strtod | strtod
+      - strtof | strtof
+      - strtoimax | strtoimax
+      - strtoumax | strtoumax
+    - Errores numéricos | Numeric errors
+      - ERANGE | ERANGE
+      - EDOM | EDOM
+      - EINVAL | EINVAL
+    - Límites de enteros | Integer limits
+      - INT_MIN | INT_MIN
+      - INT_MAX | INT_MAX
+      - LONG_MIN | LONG_MIN
+      - LONG_MAX | LONG_MAX
+      - UINT_MAX | UINT_MAX
+      - SIZE_MAX | SIZE_MAX
+    - printf | Printf
+    - Promoción de enteros | Type conversion
+  - 4 · Aritmética con desbordamiento controlado | Overflow-checked arithmetic {aritmetica-con-desbordamiento-controlado}
+    - stdckdint.h | stdckdint.h
+      - ckd_add | ckd_add
+      - ckd_sub | ckd_sub
+      - ckd_mul | ckd_mul
+    - Promoción entera | Integer promotion
+    - Conversiones aritméticas usuales | Usual arithmetic conversions
+    - Desbordamiento de entero | Integer overflow
+    - Errno | Errno.h
+  - 5 · Probar analizadores con datos generados | Fuzzing parsers with generated data {probar-analizadores-con-datos-generados}
+    - Pruebas de ida y vuelta | Round-trip testing
+    - Clases límite de entradas | Boundary input classes
+      - Línea vacía | Empty line
+      - EOF prematuro | Premature EOF
+      - Dígitos residuales | Trailing digits
+      - Signo aislado | Isolated sign
+    - Oráculo diferencial | Differential oracle
+    - scanf | Scanf
+    - Locale | Locale (computer software)
 - Memoria dinámica | Dynamic memory
-  - 1 · Pila y almacenamiento dinámico | Stack and heap
-  - 2 · Reserva y liberación | Allocation and deallocation
-  - 3 · Propiedad y rutas de error | Ownership and error paths
-  - 4 · Arenas y fragmentación | Arena allocation and fragmentation
-  - 5 · Comparar asignadores con trazas | Comparing allocators with traces
-  - Gestión de memoria | C dynamic memory allocation
-    - Pila y montículo | Stack-based memory allocation
-    - Fuga de memoria | Memory leak
-    - Desbordamiento de búfer | Buffer overflow
-  - Asignación dinámica de memoria | C dynamic memory allocation
-    - malloc | C dynamic memory allocation
-    - calloc y realloc | C dynamic memory allocation
-    - free | C dynamic memory allocation
-  - Fuga de memoria | Memory leak
-  - Doble liberación | Double free
-  - Puntero colgante | Dangling pointer
-  - Asignador por regiones | Region-based memory management
-  - Grupo de memoria | Memory pool
-  - Fragmentación de memoria | Fragmentation (computing)
-  - glibc malloc | GNU C Library
+  - 1 · Pila y almacenamiento dinámico | Stack and heap {pila-y-almacenamiento-dinamico}
+    - Marco de pila | Stack frame
+    - Tamaño de objeto | Object size
+    - Segmento de datos | Data segment
+    - Gestión de memoria | C dynamic memory allocation
+      - Pila y montículo | Stack-based memory allocation
+      - Fuga de memoria | Memory leak
+      - Desbordamiento de búfer | Buffer overflow
+    - Asignación dinámica de memoria | C dynamic memory allocation
+      - malloc | C dynamic memory allocation
+      - calloc y realloc | C dynamic memory allocation
+      - free | C dynamic memory allocation
+    - Puntero colgante | Dangling pointer
+  - 2 · Reserva y liberación | Allocation and deallocation {reserva-y-liberacion}
+    - Reserva en C | C allocation
+      - malloc | malloc {malloc-a11}
+      - calloc | calloc
+      - realloc | realloc
+      - free | free {free-a11}
+    - Inicialización de bloques | Block initialization
+      - memset | memset
+      - memcpy | memcpy
+      - memmove | memmove
+    - Reserva POSIX | POSIX allocation
+      - posix_memalign | posix_memalign
+      - strdup | strdup
+      - strndup | strndup
+    - Fuga de memoria | Memory leak {fuga-de-memoria-memoria-dinamica}
+    - Doble liberación | Double free
+  - 3 · Propiedad y rutas de error | Ownership and error paths {propiedad-y-rutas-de-error}
+    - Transferencia de propiedad | Ownership transfer
+    - Liberación en orden inverso | Reverse-order cleanup
+    - Salida única de limpieza | Single cleanup path
+  - 4 · Arenas y fragmentación | Arena allocation and fragmentation {arenas-y-fragmentacion}
+    - Lista libre segregada | Segregated free list
+    - Coalescencia de bloques | Block coalescing
+    - Algoritmo de compañeros | Buddy memory allocation
+    - Asignador por regiones | Region-based memory management
+    - Grupo de memoria | Memory pool
+    - Fragmentación de memoria | Fragmentation (computing)
+  - 5 · Comparar asignadores con trazas | Comparing allocators with traces {comparar-asignadores-con-trazas}
+    - jemalloc | jemalloc
+    - mimalloc | mimalloc
+    - TCMalloc | TCMalloc
+    - ptmalloc | ptmalloc
+    - Massif | Massif
+    - heaptrack | heaptrack
+    - glibc malloc | GNU C Library
 - Interfaces del sistema | System interfaces
-  - 1 · Flujos estándar | Standard streams
-  - 2 · Descriptores y llamadas al sistema | File descriptors and system calls
-  - 3 · Lecturas parciales y señales | Partial reads and signals
-  - 4 · E/S multiplexada | Multiplexed I/O
-  - 5 · Medir costes de cruce al núcleo | Cost of kernel crossings
-  - Biblioteca estándar | C standard library
-  - Biblioteca estándar de C | C standard library
-  - stdio | C file input/output
-  - open, read y write | File descriptor
-  - mmap | Mmap
-  - fork | Fork (system call)
-  - exec | Exec (system call)
-  - waitpid | Wait (system call)
-  - Señales POSIX | Signal (IPC)
-  - errno y códigos de error | Errno.h
-  - Sockets en C | Berkeley sockets
-  - Hilos POSIX | Pthreads
+  - 1 · Flujos estándar | Standard streams {flujos-estandar}
+    - Entrada formateada | Formatted input
+      - scanf | scanf {scanf-a11}
+      - fscanf | fscanf
+      - sscanf | sscanf
+    - Salida formateada | Formatted output
+      - printf | printf {printf-a11}
+      - fprintf | fprintf
+      - snprintf | snprintf
+      - vfprintf | vfprintf
+      - vsnprintf | vsnprintf
+    - Archivos de C | C streams
+      - fopen | fopen
+      - fclose | fclose
+      - fread | fread
+      - fwrite | fwrite
+      - fseek | fseek
+      - ftell | ftell
+      - rewind | rewind
+      - fflush | fflush
+      - setvbuf | setvbuf
+    - Biblioteca estándar | C standard library
+    - Biblioteca estándar de C | C standard library
+  - 2 · Descriptores y llamadas al sistema | File descriptors and system calls {descriptores-y-llamadas-al-sistema}
+    - Descriptores POSIX | POSIX file descriptors
+      - openat | openat
+      - close | close
+      - dup | dup
+      - dup2 | dup2
+      - fcntl | fcntl
+      - lseek | lseek
+      - fstat | fstat
+      - fsync | fsync {fsync-a11}
+    - Canales POSIX | POSIX pipes
+      - pipe | pipe
+      - pipe2 | pipe2
+      - mkfifo | mkfifo
+    - stdio | C file input/output
+    - open, read y write | File descriptor
+    - fork | Fork (system call)
+    - exec | Exec (system call)
+    - waitpid | Wait (system call)
+  - 3 · Lecturas parciales y señales | Partial reads and signals {lecturas-parciales-y-senales}
+    - EINTR | EINTR
+    - EAGAIN | EAGAIN
+    - Gestión de señales | Signal management
+      - sigaction | sigaction
+      - sigemptyset | sigemptyset
+      - sigaddset | sigaddset
+      - sigprocmask | sigprocmask
+      - sigpending | sigpending
+      - sigsuspend | sigsuspend
+    - Transferencia vectorial | Vectored IO
+      - readv | readv
+      - writev | writev
+      - pread | pread
+      - pwrite | pwrite
+    - mmap | Mmap
+    - Señales POSIX | Signal (IPC)
+    - Sockets en C | Berkeley sockets
+  - 4 · E/S multiplexada | Multiplexed I/O {e-s-multiplexada}
+    - select | select {select-a11}
+    - pselect | pselect
+    - poll | poll
+    - ppoll | ppoll
+    - epoll | epoll {epoll-a11}
+      - epoll_create1 | epoll_create1
+      - epoll_ctl | epoll_ctl
+      - epoll_wait | epoll_wait
+      - EPOLLIN | EPOLLIN
+      - EPOLLOUT | EPOLLOUT
+    - errno y códigos de error | Errno.h
+    - Hilos POSIX | Pthreads
+  - 5 · Medir costes de cruce al núcleo | Cost of kernel crossings {medir-costes-de-cruce-al-nucleo}
+    - vDSO | vDSO {vdso-a11}
+    - strace | strace {strace-a11}
+    - perf stat | perf stat
+    - clock_gettime | clock_gettime
+    - gettimeofday | gettimeofday
 - Calidad en C | Code quality in C
-  - 1 · Avisos del compilador | Compiler warnings
-  - 2 · Aserciones y pruebas | Assertions and tests
-  - 3 · Depurador y sanitizadores | Debugger and sanitizers
-  - 4 · Comportamiento indefinido | Undefined behavior
-  - 5 · Reproducir fallos entre compiladores | Reproducing bugs across compilers
-  - Valgrind
-  - Depurador GDB | GNU Debugger
-  - Comportamiento definido por la implementación | Unspecified behavior
-  - Opciones de aviso del compilador | GNU Compiler Collection
-  - AddressSanitizer
-  - UndefinedBehaviorSanitizer
-  - GDB | GNU Debugger
-  - clang-tidy | Clang
-  - MISRA C
-  - SEI CERT C | CERT C Coding Standard
-  - Pruebas unitarias en C | List of unit testing frameworks
+  - 1 · Avisos del compilador | Compiler warnings {avisos-del-compilador}
+    - Avisos de conversión | Conversion warnings
+      - -Wconversion | -Wconversion
+      - -Wsign-conversion | -Wsign-conversion
+      - -Wfloat-conversion | -Wfloat-conversion
+    - Avisos de formato | Format warnings
+      - -Wformat | -Wformat
+      - -Wformat-security | -Wformat-security
+      - -Wformat-nonliteral | -Wformat-nonliteral
+    - Avisos de variables | Variable diagnostics
+      - -Wshadow | -Wshadow
+      - -Wunused-variable | -Wunused-variable
+      - -Wuninitialized | -Wuninitialized
+    - Depurador GDB | GNU Debugger
+    - Opciones de aviso del compilador | GNU Compiler Collection
+    - GDB | GNU Debugger
+  - 2 · Aserciones y pruebas | Assertions and tests {aserciones-y-pruebas}
+    - assert.h | assert.h
+      - assert | assert
+      - NDEBUG | NDEBUG
+    - _Static_assert | _Static_assert
+    - cmocka | cmocka
+    - Unity | Unity
+    - Valgrind | Valgrind
+    - Comportamiento definido por la implementación | Unspecified behavior
+  - 3 · Depurador y sanitizadores | Debugger and sanitizers {depurador-y-sanitizadores}
+    - AddressSanitizer | AddressSanitizer
+    - UndefinedBehaviorSanitizer | UndefinedBehaviorSanitizer
+    - LeakSanitizer | LeakSanitizer
+    - MemorySanitizer | MemorySanitizer
+    - ThreadSanitizer | ThreadSanitizer {threadsanitizer-a11}
+    - Valgrind Memcheck | Valgrind Memcheck
+  - 4 · Comportamiento indefinido | Undefined behavior {comportamiento-indefinido}
+    - Lectura indeterminada | Indeterminate read
+    - Desbordamiento con signo | Signed overflow
+    - Modificaciones no secuenciadas | Unsequenced modifications
+    - clang-tidy | Clang
+    - MISRA C | MISRA C
+  - 5 · Reproducir fallos entre compiladores | Reproducing bugs across compilers {reproducir-fallos-entre-compiladores}
+    - GCC | GCC {gcc-a11}
+    - Clang | Clang {clang-a11}
+    - TinyCC | TinyCC
+    - Modos de optimización | Optimization flags
+      - -O0 | -O0
+      - -O1 | -O1
+      - -O2 | -O2
+      - -O3 | -O3
+      - -Os | -Os
+      - -Og | -Og
+    - SEI CERT C | CERT C Coding Standard
+    - Pruebas unitarias en C | List of unit testing frameworks

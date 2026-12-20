@@ -2,218 +2,387 @@
 area: 12
 base: 03, 04, 10
 prueba: Implementa un índice de palabras con dos estructuras. Justifica la complejidad y mide búsquedas con datos ordenados, aleatorios y repetidos.
-materiales: 81, 58, 82, 83
+materiales: 81, 58, 82, 83, 394, 301, 304, 311
 ---
 # Estructuras de datos y algoritmos | Data structures and algorithms
 
 - Análisis | Analysis of algorithms
-  - 1 · Conteo de operaciones | Counting operations
-  - 2 · O, Ω y Θ | Big O, Omega and Theta notation
-  - 3 · Recurrencias y coste amortizado | Recurrences and amortized cost
-  - 4 · Cotas inferiores | Lower bounds
-  - 5 · Contrastar modelo y rendimiento real | Model versus real performance
-  - Notación O grande | Big O notation
-  - Complejidad temporal | Time complexity
-  - Complejidad espacial | Space complexity
-  - Peor caso y caso medio | Best, worst and average case
-  - Análisis amortizado | Amortized analysis
-  - Teorema maestro | Master theorem (analysis of algorithms)
-  - Corrección de algoritmos | Correctness (computer science)
-    - Invariante de bucle | Loop invariant
-  - Análisis de algoritmos | Analysis of algorithms
-  - Modelo de costo | Model of computation
-  - Método de Akra-Bazzi | Akra–Bazzi method
-  - Método del potencial | Potential method
-  - Análisis suavizado | Smoothed analysis
-  - Modelo de memoria externa | External memory algorithm
+  - 1 · Conteo de operaciones | Counting operations {conteo-de-operaciones}
+    - Modelo RAM de palabra | Word RAM
+    - Coste unitario | Unit cost
+    - Complejidad temporal | Time complexity
+    - Complejidad espacial | Space complexity
+    - Análisis de algoritmos | Analysis of algorithms
+  - 2 · O, Ω y Θ | Big O, Omega and Theta notation {o-y}
+    - Órdenes de crecimiento | Orders of growth
+      - Constante | Constant time {constante-a12}
+      - Logarítmico | Logarithmic time
+      - Cuasilineal | Quasilinear time
+      - Cuadrático | Quadratic time
+    - Notación o pequeña | Little-o notation
+    - Notación O grande | Big O notation
+    - Teorema maestro | Master theorem (analysis of algorithms)
+  - 3 · Recurrencias y coste amortizado | Recurrences and amortized cost {recurrencias-y-coste-amortizado}
+    - Método del potencial | Potential method
+    - Método contable | Accounting method
+    - Método agregado | Aggregate analysis
+    - Análisis amortizado | Amortized analysis
+    - Corrección de algoritmos | Correctness (computer science)
+      - Invariante de bucle | Loop invariant
+  - 4 · Cotas inferiores | Lower bounds {cotas-inferiores}
+    - Árbol de comparaciones | Comparison tree
+    - Argumento adversario | Adversary argument
+    - Argumento de información | Information-theoretic lower bound
+    - Peor caso y caso medio | Best, worst and average case
+    - Análisis suavizado | Smoothed analysis
+  - 5 · Contrastar modelo y rendimiento real | Model versus real performance {contrastar-modelo-y-rendimiento-real}
+    - Coste de caché | Cache complexity
+    - Coste de comunicación | Communication complexity
+    - Constante oculta | Hidden constant
+    - Modelo de costo | Model of computation
+    - Método de Akra-Bazzi | Akra–Bazzi method
+    - Modelo de memoria externa | External memory algorithm
 - Secuencias | Sequences
-  - 1 · Arreglos y listas | Arrays and linked lists
-  - 2 · Pilas, colas y deques | Stacks, queues and deques
-  - 3 · Vectores dinámicos | Dynamic arrays
-  - 4 · Listas por bloques | Unrolled linked lists
-  - 5 · Medir influencia de la localidad | Influence of locality
-  - Arreglo dinámico | Dynamic array
-  - Lista enlazada | Linked list
-  - Pila | Stack (abstract data type)
-  - Cola | Queue (abstract data type)
-  - Lista doblemente enlazada | Doubly linked list
-  - Búfer circular | Circular buffer
-  - Cola doble | Double-ended queue
-  - Lista por saltos | Skip list
-  - Cuerda | Rope (data structure)
-  - Búfer de huecos | Gap buffer
+  - 1 · Arreglos y listas | Arrays and linked lists {arreglos-y-listas}
+    - Recorrido secuencial | Sequential traversal
+    - Indexación directa | Direct indexing
+    - Lista enlazada | Linked list
+    - Pila | Stack (abstract data type)
+    - Lista doblemente enlazada | Doubly linked list
+  - 2 · Pilas, colas y deques | Stacks, queues and deques {pilas-colas-y-deques}
+    - Operaciones de pila | Stack operations
+      - push | push
+      - pop | pop
+      - peek | peek
+    - Operaciones de cola | Queue operations
+      - enqueue | enqueue
+      - dequeue | dequeue
+      - front | front
+    - Cola | Queue (abstract data type)
+    - Cola doble | Double-ended queue
+    - Cuerda | Rope (data structure)
+  - 3 · Vectores dinámicos | Dynamic arrays {vectores-dinamicos}
+    - Reserva geométrica | Geometric growth
+    - Reducción con histéresis | Hysteretic resizing
+    - Capacidad sobrante | Spare capacity
+    - Arreglo dinámico | Dynamic array
+    - Búfer circular | Circular buffer
+  - 4 · Listas por bloques | Unrolled linked lists {listas-por-bloques}
+    - SEList | SEList
+    - VList | VList
+    - Lista desenrollada | Unrolled linked list
+    - Árbol de dedos | Finger tree
+    - Lista por saltos | Skip list
+  - 5 · Medir influencia de la localidad | Influence of locality {medir-influencia-de-la-localidad}
+    - Localidad temporal | Temporal locality
+    - Localidad espacial | Spatial locality
+    - Distancia de reutilización | Reuse distance
+    - Búfer de huecos | Gap buffer
 - Diccionarios | Dictionaries
-  - 1 · Búsqueda por clave | Lookup by key
-  - 2 · Tablas de dispersión | Hash tables
-  - 3 · Colisiones y redimensionamiento | Collisions and resizing
-  - 4 · Filtros de Bloom | Bloom filters
-  - 5 · Estimar falsos positivos | False positive rate
-  - Tabla hash | Hash table
-    - Función hash | Hash function
-    - Colisión hash | Hash collision
-  - Filtro de Bloom | Bloom filter
-  - Conjuntos disjuntos | Disjoint-set data structure
-  - Función hash | Hash function
-  - Direccionamiento abierto | Open addressing
-  - Encadenamiento separado | Hash table
-  - Hashing de cuco | Cuckoo hashing
-  - Hashing de Robin Hood | Hash table
-  - Hashing universal | Universal hashing
-  - Hashing perfecto | Perfect hash function
-  - Filtro de cuco | Cuckoo filter
-  - HyperLogLog
+  - 1 · Búsqueda por clave | Lookup by key {busqueda-por-clave}
+    - Búsqueda secuencial | Linear search
+    - Búsqueda por interpolación | Interpolation search
+    - Direccionamiento abierto | Open addressing
+  - 2 · Tablas de dispersión | Hash tables {tablas-de-dispersion}
+    - Factor de carga | Load factor
+    - Dispersión perfecta | Perfect hashing
+    - Tabla hash | Hash table
+      - Función hash | Hash function
+      - Colisión hash | Hash collision
+    - Función hash | Hash function {funcion-hash-diccionarios}
+    - Encadenamiento separado | Hash table
+    - Hashing de Robin Hood | Hash table
+    - Hashing universal | Universal hashing
+    - Hashing perfecto | Perfect hash function
+  - 3 · Colisiones y redimensionamiento | Collisions and resizing {colisiones-y-redimensionamiento}
+    - Sondeo lineal | Linear probing
+    - Sondeo cuadrático | Quadratic probing
+    - Robin Hood hashing | Robin Hood hashing
+    - Rehash incremental | Incremental rehashing
+    - Conjuntos disjuntos | Disjoint-set data structure
+  - 4 · Filtros de Bloom | Bloom filters {filtros-de-bloom}
+    - Filtro de conteo | Counting Bloom filter
+    - Filtro de cociente | Quotient filter
+    - Filtro de cuco | Cuckoo filter
+    - Filtro de Bloom | Bloom filter
+    - Hashing de cuco | Cuckoo hashing
+  - 5 · Estimar falsos positivos | False positive rate {estimar-falsos-positivos}
+    - Ocupación de bits | Bit occupancy
+    - Tasa de falso positivo | False positive rate
+    - Consultas negativas | Negative lookups
+    - HyperLogLog | HyperLogLog
 - Árboles | Trees
-  - 1 · Recorridos | Tree traversals
-  - 2 · Árbol binario de búsqueda | Binary search tree
-  - 3 · AVL y rojinegros | AVL and red-black trees
-  - 4 · Árboles persistentes | Persistent data structures
-  - 5 · Comparar políticas de equilibrio | Tree balancing policies
-  - Cola de prioridad | Priority queue
-  - Montículo | Heap (data structure)
-  - Árbol binario | Binary tree
-  - Árbol AVL | AVL tree
-  - Árbol rojo-negro | Red–black tree
-  - Árbol B | B-tree
-  - Trie
-  - Árbol de segmentos | Segment tree
-  - Árbol rojinegro | Red–black tree
-  - Árbol biselado | Splay tree
-  - Treap
-  - Árbol B en memoria | B-tree
-  - Árbol de Fenwick | Fenwick tree
-  - Árbol k-d | K-d tree
-  - Árbol R | R-tree
-  - Montículo de Fibonacci | Fibonacci heap
+  - 1 · Recorridos | Tree traversals {recorridos}
+    - Preorden | Preorder traversal
+    - Inorden | Inorder traversal
+    - Postorden | Postorder traversal
+    - Recorrido de Morris | Morris traversal
+    - Cola de prioridad | Priority queue
+    - Árbol B | B-tree
+    - Trie | Trie
+    - Árbol biselado | Splay tree
+  - 2 · Árbol binario de búsqueda | Binary search tree {arbol-binario-de-busqueda}
+    - Sucesor en orden | Inorder successor
+    - Predecesor en orden | Inorder predecessor
+    - Árbol de estadísticas de orden | Order statistic tree
+    - Montículo | Heap (data structure)
+    - Árbol binario | Binary tree
+  - 3 · AVL y rojinegros | AVL and red-black trees {avl-y-rojinegros}
+    - Rotaciones de árbol | Tree rotations
+      - LL | LL
+      - RR | RR
+      - LR | LR
+      - RL | RL
+    - Altura negra | Black height
+    - Árbol AVL | AVL tree
+    - Árbol rojo-negro | Red–black tree
+    - Árbol de segmentos | Segment tree
+    - Árbol rojinegro | Red–black tree
+    - Árbol de Fenwick | Fenwick tree
+    - Árbol k-d | K-d tree
+  - 4 · Árboles persistentes | Persistent data structures {arboles-persistentes}
+    - Copia de caminos | Path copying
+    - Nodo grueso | Fat node
+    - Persistencia confluente | Confluent persistence
+    - Árbol B en memoria | B-tree
+    - Montículo de Fibonacci | Fibonacci heap
+  - 5 · Comparar políticas de equilibrio | Tree balancing policies {comparar-politicas-de-equilibrio}
+    - Treap | Treap
+    - Splay tree | Splay tree
+    - Scapegoat tree | Scapegoat tree
+    - Árbol AA | AA tree
+    - Árbol R | R-tree
 - Ordenamiento | Sorting
-  - 1 · Selección e inserción | Selection sort and insertion sort
-  - 2 · Mezcla y partición | Merge sort and partitioning
-  - 3 · Montículos y selección | Heaps and selection algorithms
-  - 4 · Ordenamiento externo y radix | External sorting and radix sort
-  - 5 · Estudiar distribuciones adversas | Adversarial input distributions
-  - Búsqueda binaria | Binary search
-  - Ordenamiento por inserción | Insertion sort
-  - Ordenamiento por mezcla | Merge sort
-  - Quicksort
-  - Heapsort
-  - Ordenamiento por conteo | Counting sort
-  - Cota inferior de comparación | Comparison sort
-  - Algoritmo de ordenamiento | Sorting algorithm
-  - Estabilidad del ordenamiento | Sorting algorithm
-  - Timsort
-  - Introsort
-  - Ordenamiento radix | Radix sort
-  - Ordenamiento por cubetas | Bucket sort
-  - Algoritmo de selección rápida | Quickselect
-  - Mediana de medianas | Median of medians
-  - Ordenamiento externo | External sorting
+  - 1 · Selección e inserción | Selection sort and insertion sort {seleccion-e-insercion}
+    - Insertion sort binario | Binary insertion sort
+    - Shellsort | Shellsort
+    - Búsqueda binaria | Binary search
+    - Ordenamiento por inserción | Insertion sort
+    - Ordenamiento por conteo | Counting sort
+  - 2 · Mezcla y partición | Merge sort and partitioning {mezcla-y-particion}
+    - Partición de Hoare | Hoare partition
+    - Partición de Lomuto | Lomuto partition
+    - Partición ternaria | Three-way partition
+    - Ordenamiento por mezcla | Merge sort
+    - Heapsort | Heapsort
+  - 3 · Montículos y selección | Heaps and selection algorithms {monticulos-y-seleccion}
+    - Quickselect | Quickselect
+    - Mediana de medianas | Median of medians
+    - Introselect | Introselect
+    - Quicksort | Quicksort
+    - Cota inferior de comparación | Comparison sort
+    - Algoritmo de ordenamiento | Sorting algorithm
+    - Estabilidad del ordenamiento | Sorting algorithm
+    - Algoritmo de selección rápida | Quickselect
+  - 4 · Ordenamiento externo y radix | External sorting and radix sort {ordenamiento-externo-y-radix}
+    - Mezcla multivía | K-way merge
+    - Selección por reemplazo | Replacement selection
+    - Radix LSD | Radix LSD
+    - Radix MSD | Radix MSD
+    - Ordenamiento radix | Radix sort
+    - Ordenamiento por cubetas | Bucket sort
+    - Ordenamiento externo | External sorting
+  - 5 · Estudiar distribuciones adversas | Adversarial input distributions {estudiar-distribuciones-adversas}
+    - Timsort | Timsort
+    - Introsort | Introsort
+    - PDQsort | PDQsort
+    - Smoothsort | Smoothsort
 - Diseño | Algorithm design
-  - 1 · Fuerza bruta | Brute force
-  - 2 · Divide y vencerás | Divide and conquer
-  - 3 · Voraces y programación dinámica | Greedy algorithms and dynamic programming
-  - 4 · Ramificación y poda | Branch and bound
-  - 5 · Demostrar corrección o hallar contraejemplo | Correctness proof or counterexample
-  - Algoritmo voraz | Greedy algorithm
-  - Programación dinámica | Dynamic programming
-  - Vuelta atrás | Backtracking
-  - Algoritmo aleatorizado | Randomized algorithm
-  - Memorización | Memoization
-  - Problema de la mochila | Knapsack problem
-  - Subsecuencia común más larga | Longest common subsequence
-  - Distancia de edición | Levenshtein distance
-  - Algoritmo de Huffman como voraz | Huffman coding
-  - Matroide | Matroid
-  - Problema de las n reinas | Eight queens puzzle
-  - Técnica de dos punteros | Two-pointer technique
-  - Ventana deslizante | Sliding window protocol
-- Grafos | Graph algorithms
-  - 1 · Listas y matrices | Adjacency lists and matrices
-  - 2 · BFS y DFS | Breadth-first and depth-first search
-  - 3 · Dijkstra y árboles de expansión | Dijkstra algorithm and spanning trees
-  - 4 · Flujo máximo y emparejamiento | Maximum flow and matching
-  - 5 · Comparar algoritmos en grafos dispersos | Algorithms on sparse graphs
-  - Representación de grafos | Graph (abstract data type)
-  - Búsqueda en anchura | Breadth-first search
-  - Búsqueda en profundidad | Depth-first search
-  - Ordenamiento topológico | Topological sorting
-  - Componentes fuertemente conexas | Strongly connected component
-  - Algoritmo de Dijkstra | Dijkstra's algorithm
-  - Algoritmo de Bellman-Ford | Bellman–Ford algorithm
-  - Algoritmo de Floyd-Warshall | Floyd–Warshall algorithm
-  - Algoritmo A* | A* search algorithm
-  - Árbol de expansión mínima | Minimum spanning tree
-    - Algoritmo de Kruskal | Kruskal's algorithm
-    - Algoritmo de Prim | Prim's algorithm
-  - Flujo máximo | Maximum flow problem
-  - Grafo dirigido acíclico | Directed acyclic graph
-  - Algoritmo de Kruskal | Kruskal's algorithm
-  - Algoritmo de Prim | Prim's algorithm
-  - Algoritmo de Tarjan | Tarjan's strongly connected components algorithm
-  - Algoritmo de Ford-Fulkerson | Ford–Fulkerson algorithm
-  - Algoritmo de Edmonds-Karp | Edmonds–Karp algorithm
-  - Emparejamiento bipartito | Matching (graph theory)
-  - Algoritmo húngaro | Hungarian algorithm
-  - Corte mínimo | Minimum cut
-  - Ciclo euleriano | Eulerian path
-  - Ciclo hamiltoniano | Hamiltonian path
+  - 1 · Fuerza bruta | Brute force {fuerza-bruta}
+    - Enumeración exhaustiva | Exhaustive enumeration
+    - Generación de subconjuntos | Subset generation
+    - Problema de la mochila | Knapsack problem
+  - 2 · Divide y vencerás | Divide and conquer {divide-y-venceras}
+    - Búsqueda ternaria | Ternary search
+    - Par más cercano | Closest pair of points
+    - Selección por división | Divide-and-conquer selection
+    - Vuelta atrás | Backtracking
+    - Subsecuencia común más larga | Longest common subsequence
+    - Distancia de edición | Levenshtein distance
+  - 3 · Voraces y programación dinámica | Greedy algorithms and dynamic programming {voraces-y-programacion-dinamica}
+    - Principio de Bellman | Bellman's principle
+    - Tabulación | Tabulation
+    - Subestructura óptima | Optimal substructure
+    - Algoritmo voraz | Greedy algorithm
+    - Programación dinámica | Dynamic programming
+    - Algoritmo aleatorizado | Randomized algorithm
+    - Algoritmo de Huffman como voraz | Huffman coding
+  - 4 · Ramificación y poda | Branch and bound {ramificacion-y-poda}
+    - Poda por dominancia | Dominance pruning
+    - Poda por cotas | Bound pruning
+    - Relajación de restricciones | Constraint relaxation
+    - Memorización | Memoization
+    - Matroide | Matroid
+    - Problema de las n reinas | Eight queens puzzle
+    - Ventana deslizante | Sliding window protocol
+  - 5 · Demostrar corrección o hallar contraejemplo | Correctness proof or counterexample {demostrar-correccion-o-hallar-contraejemplo}
+    - Argumento de intercambio | Exchange argument
+    - Propiedad de corte | Cut property
+    - Contraejemplo mínimo | Minimal counterexample
+    - Técnica de dos punteros | Two-pointer technique
+- Grafos | Graph algorithms {grafos-estructuras-de-datos-y-algoritmos}
+  - 1 · Listas y matrices | Adjacency lists and matrices {listas-y-matrices}
+    - Matriz de incidencia | Incidence matrix
+    - Lista de aristas | Edge list
+    - Representación de grafos | Graph (abstract data type)
+    - Ordenamiento topológico | Topological sorting
+    - Algoritmo de Bellman-Ford | Bellman–Ford algorithm
+  - 2 · BFS y DFS | Breadth-first and depth-first search {bfs-y-dfs}
+    - Tiempos de descubrimiento | Discovery times
+    - Aristas de retroceso | Back edges
+    - Búsqueda en anchura | Breadth-first search
+    - Búsqueda en profundidad | Depth-first search
+    - Componentes fuertemente conexas | Strongly connected component
+    - Algoritmo A* | A* search algorithm
+  - 3 · Dijkstra y árboles de expansión | Dijkstra algorithm and spanning trees {dijkstra-y-arboles-de-expansion}
+    - Prim | Prim
+    - Kruskal | Kruskal
+    - Borůvka | Borůvka
+    - Bellman-Ford | Bellman-Ford
+    - Algoritmo de Dijkstra | Dijkstra's algorithm
+    - Algoritmo de Floyd-Warshall | Floyd–Warshall algorithm
+    - Árbol de expansión mínima | Minimum spanning tree
+      - Algoritmo de Kruskal | Kruskal's algorithm
+      - Algoritmo de Prim | Prim's algorithm
+    - Algoritmo de Ford-Fulkerson | Ford–Fulkerson algorithm
+    - Ciclo hamiltoniano | Hamiltonian path
+  - 4 · Flujo máximo y emparejamiento | Maximum flow and matching {flujo-maximo-y-emparejamiento}
+    - Dinic | Dinic
+    - Edmonds-Karp | Edmonds-Karp
+    - Hopcroft-Karp | Hopcroft-Karp
+    - Blossom | Blossom
+    - Push-relabel | Push-relabel
+    - Flujo máximo | Maximum flow problem
+    - Emparejamiento bipartito | Matching (graph theory)
+    - Corte mínimo | Minimum cut
+    - Ciclo euleriano | Eulerian path
+  - 5 · Comparar algoritmos en grafos dispersos | Algorithms on sparse graphs {comparar-algoritmos-en-grafos-dispersos}
+    - Johnson | Johnson
+    - Delta-stepping | Delta-stepping
+    - Floyd-Warshall | Floyd-Warshall
+    - A* | A*
+    - Grafo dirigido acíclico | Directed acyclic graph
+    - Algoritmo de Kruskal | Kruskal's algorithm {algoritmo-de-kruskal-grafos}
+    - Algoritmo de Prim | Prim's algorithm {algoritmo-de-prim-grafos}
+    - Algoritmo de Tarjan | Tarjan's strongly connected components algorithm
+    - Algoritmo de Edmonds-Karp | Edmonds–Karp algorithm
+    - Algoritmo húngaro | Hungarian algorithm
 - Cadenas | String algorithms
-  - 1 · Búsqueda directa | Naive string search
-  - 2 · Tries y prefijos | Tries and prefixes
-  - 3 · KMP y arreglo de sufijos | KMP algorithm and suffix array
-  - 4 · Índices comprimidos | Compressed indexes
-  - 5 · Medir búsquedas sobre corpus multilingües | Search over multilingual corpora
-  - Algoritmo KMP | Knuth–Morris–Pratt algorithm
-  - Algoritmo de Rabin-Karp | Rabin–Karp algorithm
-  - Distancia de edición | Edit distance
-  - Árbol de sufijos | Suffix tree
-  - Algoritmo de Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm
-  - Algoritmo de Boyer-Moore | Boyer–Moore string-search algorithm
-  - Algoritmo de Aho-Corasick | Aho–Corasick algorithm
-  - Arreglo de sufijos | Suffix array
-  - Índice FM | FM-index
-  - Algoritmo Z | Z-algorithm
+  - 1 · Búsqueda directa | Naive string search {busqueda-directa}
+    - Ventana de comparación | Comparison window
+    - Prefijo propio | Proper prefix
+    - Algoritmo de Boyer-Moore | Boyer–Moore string-search algorithm
+  - 2 · Tries y prefijos | Tries and prefixes {tries-y-prefijos}
+    - Trie compacto | Radix tree
+    - Trie ternario | Ternary search tree
+    - Aho-Corasick | Aho-Corasick
+    - Distancia de edición | Edit distance {distancia-de-edicion-cadenas}
+    - Árbol de sufijos | Suffix tree
+  - 3 · KMP y arreglo de sufijos | KMP algorithm and suffix array {kmp-y-arreglo-de-sufijos}
+    - Algoritmo Z | Z-algorithm
+    - Kasai | Kasai
+    - SA-IS | SA-IS
+    - Algoritmo KMP | Knuth–Morris–Pratt algorithm
+    - Algoritmo de Rabin-Karp | Rabin–Karp algorithm
+    - Algoritmo de Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm
+    - Algoritmo de Aho-Corasick | Aho–Corasick algorithm
+  - 4 · Índices comprimidos | Compressed indexes {indices-comprimidos}
+    - FM-index | FM-index
+    - Wavelet tree | Wavelet tree
+    - Compressed suffix array | Compressed suffix array
+    - Arreglo de sufijos | Suffix array
+  - 5 · Medir búsquedas sobre corpus multilingües | Search over multilingual corpora {medir-busquedas-sobre-corpus-multilingues}
+    - NFC | NFC
+    - NFD | NFD
+    - Segmentación de grafemas | Grapheme segmentation
+    - Unicode case folding | Unicode case folding
+    - Índice FM | FM-index
 - Algoritmos algebraicos | Algebraic algorithms
-  - 1 · Evaluación de polinomios | Polynomial evaluation
-  - 2 · Regla de Horner | Horner method
-  - 3 · Convolución y FFT | Convolution and fast Fourier transform
-  - 4 · Multiplicación rápida de matrices | Fast matrix multiplication
-  - 5 · Medir el umbral entre métodos | Crossover point between algorithms
-  - Exponenciación rápida | Exponentiation by squaring
-  - Transformada rápida de Fourier | Fast Fourier transform
-  - Multiplicación de Karatsuba | Karatsuba algorithm
-  - Algoritmo de Euclides | Euclidean algorithm
-  - Algoritmo de Karatsuba | Karatsuba algorithm
-  - Algoritmo de Strassen | Strassen algorithm
-  - Criba de Eratóstenes | Sieve of Eratosthenes
-  - Prueba de primalidad de Miller-Rabin | Miller–Rabin primality test
-  - Teorema chino del resto | Chinese remainder theorem
+  - 1 · Evaluación de polinomios | Polynomial evaluation {evaluacion-de-polinomios}
+    - Forma expandida | Expanded form
+    - Representación densa | Dense representation
+    - Representación dispersa | Sparse representation
+    - Exponenciación rápida | Exponentiation by squaring
+    - Algoritmo de Euclides | Euclidean algorithm {algoritmo-de-euclides-algoritmos-algebraicos}
+  - 2 · Regla de Horner | Horner method {regla-de-horner}
+    - Horner anidado | Nested multiplication
+    - Horner compensado | Compensated Horner scheme
+    - Esquema de Estrin | Estrin's scheme
+    - Multiplicación de Karatsuba | Karatsuba algorithm
+    - Criba de Eratóstenes | Sieve of Eratosthenes
+    - Prueba de primalidad de Miller-Rabin | Miller–Rabin primality test
+  - 3 · Convolución y FFT | Convolution and fast Fourier transform {convolucion-y-fft}
+    - Cooley-Tukey | Cooley-Tukey
+    - Bluestein | Bluestein
+    - Cooley-Tukey de base mixta | Mixed-radix FFT
+    - Transformada rápida de Fourier | Fast Fourier transform
+    - Teorema chino del resto | Chinese remainder theorem {teorema-chino-del-resto-algoritmos-algebraicos}
+  - 4 · Multiplicación rápida de matrices | Fast matrix multiplication {multiplicacion-rapida-de-matrices}
+    - Strassen | Strassen
+    - Strassen-Winograd | Strassen-Winograd
+    - Coppersmith-Winograd | Coppersmith-Winograd
+  - 5 · Medir el umbral entre métodos | Crossover point between algorithms {medir-el-umbral-entre-metodos}
+    - BLAS GEMM | BLAS GEMM
+    - Tamaño de bloque óptimo | Optimal block size
+    - Umbral de recursión | Recursion cutoff
+    - Algoritmo de Karatsuba | Karatsuba algorithm
+    - Algoritmo de Strassen | Strassen algorithm
 - Geometría algorítmica | Computational geometry
-  - 1 · Orientación de puntos | Point orientation
-  - 2 · Intersección de segmentos | Segment intersection
-  - 3 · Envolvente convexa | Convex hull
-  - 4 · Voronoi y Delaunay | Voronoi diagram and Delaunay triangulation
-  - 5 · Evaluar robustez ante redondeo | Robustness under rounding
-  - Geometría computacional | Computational geometry
-    - Envolvente convexa | Convex hull
-  - Escaneo de Graham | Graham scan
-  - Algoritmo de Andrew | Convex hull algorithms
-  - Algoritmo de barrido | Sweep line algorithm
-  - Diagrama de Voronoi | Voronoi diagram
-  - Triangulación de Delaunay | Delaunay triangulation
-  - Punto en polígono | Point in polygon
-  - Par de puntos más cercano | Closest pair of points problem
+  - 1 · Orientación de puntos | Point orientation {orientacion-de-puntos}
+    - Área con signo | Signed area
+    - Test de giro | Turn test
+    - Colinealidad | Collinearity
+    - Geometría computacional | Computational geometry
+      - Envolvente convexa | Convex hull {envolvente-convexa-geometria-computacional}
+    - Escaneo de Graham | Graham scan
+    - Par de puntos más cercano | Closest pair of points problem
+  - 2 · Intersección de segmentos | Segment intersection {interseccion-de-segmentos}
+    - Barrido de Bentley-Ottmann | Bentley–Ottmann algorithm
+    - Segmentos degenerados | Degenerate segments
+    - Orden de eventos | Event ordering
+    - Algoritmo de barrido | Sweep line algorithm
+    - Punto en polígono | Point in polygon
+  - 3 · Envolvente convexa | Convex hull {envolvente-convexa}
+    - Jarvis march | Jarvis march
+    - Quickhull | Quickhull
+    - Chan | Chan
+    - Algoritmo de Andrew | Convex hull algorithms
+  - 4 · Voronoi y Delaunay | Voronoi diagram and Delaunay triangulation {voronoi-y-delaunay}
+    - Algoritmo de Fortune | Fortune's algorithm
+    - Bowyer-Watson | Bowyer-Watson
+    - Predicado incircle | In-circle test
+    - Diagrama de Voronoi | Voronoi diagram
+    - Triangulación de Delaunay | Delaunay triangulation
+  - 5 · Evaluar robustez ante redondeo | Robustness under rounding {evaluar-robustez-ante-redondeo}
+    - Predicados adaptativos | Adaptive predicates
+    - Aritmética exacta | Exact arithmetic
+    - Perturbación simbólica | Symbolic perturbation
 - Algoritmos avanzados | Advanced algorithms
-  - 1 · Aleatorización | Randomized algorithms
-  - 2 · Aproximación | Approximation algorithms
-  - 3 · Algoritmos en línea | Online algorithms
-  - 4 · Flujos de datos y resúmenes | Streaming algorithms and sketches
-  - 5 · Evaluar garantías con memoria limitada | Guarantees under limited memory
-  - Algoritmos de aproximación | Approximation algorithm
-  - Algoritmos de flujo de datos | Streaming algorithm
-  - Algoritmos paralelos | Parallel algorithm
-  - Algoritmo de Las Vegas | Las Vegas algorithm
-  - Algoritmo de Monte Carlo | Monte Carlo algorithm
-  - Count-min sketch | Count–min sketch
-  - Muestreo de reservorio | Reservoir sampling
-  - Análisis competitivo | Competitive analysis (online algorithm)
-  - Problema de paginación en línea | Page replacement algorithm
-  - Esquema de aproximación en tiempo polinómico | Polynomial-time approximation scheme
+  - 1 · Aleatorización | Randomized algorithms {aleatorizacion-algoritmos-avanzados}
+    - Muestreo de reservorio | Reservoir sampling
+    - Fisher-Yates | Fisher-Yates
+    - Algoritmo de Monte Carlo | Monte Carlo algorithm
+  - 2 · Aproximación | Approximation algorithms {aproximacion}
+    - PTAS | PTAS
+    - FPTAS | FPTAS
+    - APX | APX
+    - Algoritmos de aproximación | Approximation algorithm
+    - Esquema de aproximación en tiempo polinómico | Polynomial-time approximation scheme
+  - 3 · Algoritmos en línea | Online algorithms {algoritmos-en-linea}
+    - Esquí de alquiler | Ski rental problem
+    - Análisis competitivo | Competitive analysis (online algorithm)
+    - Move-to-front | Move-to-front
+    - Algoritmos paralelos | Parallel algorithm
+    - Algoritmo de Las Vegas | Las Vegas algorithm
+    - Problema de paginación en línea | Page replacement algorithm
+  - 4 · Flujos de datos y resúmenes | Streaming algorithms and sketches {flujos-de-datos-y-resumenes}
+    - Count-min sketch | Count–min sketch
+    - CountSketch | CountSketch
+    - HyperLogLog | HyperLogLog {hyperloglog-a12}
+    - Misra-Gries | Misra-Gries
+    - KLL | KLL
+    - Algoritmos de flujo de datos | Streaming algorithm
+  - 5 · Evaluar garantías con memoria limitada | Guarantees under limited memory {evaluar-garantias-con-memoria-limitada}
+    - Error aditivo | Additive error
+    - Error multiplicativo | Multiplicative error
+    - Probabilidad de fallo | Failure probability

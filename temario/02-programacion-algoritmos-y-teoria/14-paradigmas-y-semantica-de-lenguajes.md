@@ -2,100 +2,174 @@
 area: 14
 base: 03, 10
 prueba: Implementa el mismo evaluador con objetos y con funciones puras. Documenta mutabilidad, errores y facilidad de extensión.
-materiales: 116, 117, 141, 138
+materiales: 116, 117, 141, 138, 305, 317
 ---
 # Paradigmas y semántica de lenguajes | Programming paradigms and semantics
 
 - Paradigmas | Programming paradigms
-  - 1 · Procedimientos | Procedures
-  - 2 · Objetos y composición | Objects and composition
-  - 3 · Funciones de orden superior | Higher-order functions
-  - 4 · Programación lógica y declarativa | Logic and declarative programming
-  - 5 · Comparar expresividad con un caso común | Expressiveness comparison
-  - Programación imperativa | Imperative programming
-  - Programación estructurada | Structured programming
-  - Programación orientada a objetos | Object-oriented programming
-    - Clase | Class (computer programming)
-    - Herencia | Inheritance (object-oriented programming)
-    - Polimorfismo | Polymorphism (computer science)
-    - Encapsulamiento | Encapsulation (computer programming)
-  - Programación funcional | Functional programming
-    - Función pura | Pure function
-    - Función de orden superior | Higher-order function
-    - Inmutabilidad | Immutable object
-    - Cálculo lambda | Lambda calculus
-  - Programación lógica | Logic programming
-  - Programación orientada a eventos | Event-driven programming
-  - Python | Python (programming language)
-  - Rust | Rust (programming language)
-  - Go | Go (programming language)
-  - Haskell
-  - JavaScript
-  - Paradigma de programación | Programming paradigm
-  - Programación declarativa | Declarative programming
-  - Programación reactiva | Reactive programming
-  - Programación orientada a datos | Data-oriented design
-  - Metaprogramación | Metaprogramming
-  - Macros | Macro (computer science)
-  - Lisp | Lisp (programming language)
-  - Scheme | Scheme (programming language)
-  - OCaml
-  - Erlang | Erlang (programming language)
-  - Zig | Zig (programming language)
+  - 1 · Procedimientos | Procedures {procedimientos}
+    - Paso por valor | Pass by value
+    - Paso por referencia | Pass by reference
+    - Programación imperativa | Imperative programming
+    - Programación funcional | Functional programming
+      - Función pura | Pure function
+      - Función de orden superior | Higher-order function
+      - Inmutabilidad | Immutable object
+      - Cálculo lambda | Lambda calculus {calculo-lambda-programacion-funcional}
+    - Programación orientada a eventos | Event-driven programming
+    - Go | Go (programming language)
+    - OCaml | OCaml
+  - 2 · Objetos y composición | Objects and composition {objetos-y-composicion}
+    - Delegación | Delegation
+    - Despacho dinámico | Dynamic dispatch
+    - Mixin | Mixin
+    - Programación estructurada | Structured programming {programacion-estructurada-paradigmas}
+    - Programación orientada a objetos | Object-oriented programming
+      - Clase | Class (computer programming)
+      - Herencia | Inheritance (object-oriented programming)
+      - Polimorfismo | Polymorphism (computer science)
+      - Encapsulamiento | Encapsulation (computer programming)
+    - Python | Python (programming language) {python-paradigmas}
+    - Rust | Rust (programming language)
+  - 3 · Funciones de orden superior | Higher-order functions {funciones-de-orden-superior}
+    - Currificación | Currying
+    - Aplicación parcial | Partial application
+    - Combinador de punto fijo | Fixed-point combinator
+    - Haskell | Haskell
+    - JavaScript | JavaScript
+    - Macros | Macro (computer science)
+  - 4 · Programación lógica y declarativa | Logic and declarative programming {programacion-logica-y-declarativa}
+    - Resolución SLD | SLD resolution
+    - Programación relacional | Relational programming
+    - Semántica de punto fijo | Fixed-point semantics
+    - Programación lógica | Logic programming
+    - Paradigma de programación | Programming paradigm
+    - Programación declarativa | Declarative programming
+    - Programación reactiva | Reactive programming
+    - Programación orientada a datos | Data-oriented design
+    - Metaprogramación | Metaprogramming
+    - Scheme | Scheme (programming language)
+  - 5 · Comparar expresividad con un caso común | Expressiveness comparison {comparar-expresividad-con-un-caso-comun}
+    - Codificación de visitantes | Visitor encoding
+    - Problema de la expresión | Expression problem
+    - Tagless final | Tagless final
+    - Lisp | Lisp (programming language)
+    - Erlang | Erlang (programming language)
+    - Zig | Zig (programming language)
 - Tipos | Type systems
-  - 1 · Tipos básicos | Basic types
-  - 2 · Suma y producto | Sum and product types
-  - 3 · Polimorfismo e inferencia | Polymorphism and type inference
-  - 4 · Tipos dependientes y lineales | Dependent and linear types
-  - 5 · Probar preservación de tipos | Type preservation proof
-  - Sistema de tipos | Type system
-    - Tipado estático | Type system
-    - Inferencia de tipos | Type inference
-    - Tipos genéricos | Generic programming
-  - Tipado estático y dinámico | Type system
-  - Tipado fuerte y débil | Strong and weak typing
-  - Tipo de dato algebraico | Algebraic data type
-  - Coincidencia de patrones | Pattern matching
-  - Polimorfismo paramétrico | Parametric polymorphism
-  - Subtipado | Subtyping
-  - Clases de tipos | Type class
-  - Tipos dependientes | Dependent type
-  - Tipos lineales y afines | Substructural type system
-  - Tipado gradual | Gradual typing
-- Semántica | Programming language semantics
-  - 1 · Expresión y valor | Expression and value
-  - 2 · Alcance y clausuras | Scope and closures
-  - 3 · Semántica operacional | Operational semantics
-  - 4 · Semántica denotacional | Denotational semantics
-  - 5 · Probar equivalencia observacional | Observational equivalence
-  - Sintaxis | Syntax (programming languages)
-  - Semántica axiomática | Axiomatic semantics
-  - Cálculo lambda | Lambda calculus
-  - Clausura | Closure (computer programming)
-  - Ámbito léxico | Scope (computer science)
-  - Evaluación estricta y perezosa | Evaluation strategy
-  - Transparencia referencial | Referential transparency
+  - 1 · Tipos básicos | Basic types {tipos-basicos}
+    - Tipo unidad | Unit type
+    - Tipo vacío | Empty type
+    - Tipo primitivo | Primitive data type {tipo-primitivo-a14}
+    - Sistema de tipos | Type system
+      - Tipado estático | Type system
+      - Inferencia de tipos | Type inference
+      - Tipos genéricos | Generic programming
+    - Tipado estático y dinámico | Type system
+    - Tipado fuerte y débil | Strong and weak typing
+  - 2 · Suma y producto | Sum and product types {suma-y-producto-tipos}
+    - Unión etiquetada | Tagged union
+    - Tupla | Tuple
+    - Registro extensible | Extensible record
+    - Subtipado | Subtyping
+  - 3 · Polimorfismo e inferencia | Polymorphism and type inference {polimorfismo-e-inferencia}
+    - Sistema F | System F
+    - Algoritmo W | Algorithm W
+    - Generalización de let | Let polymorphism
+    - Tipo de dato algebraico | Algebraic data type
+    - Coincidencia de patrones | Pattern matching
+    - Polimorfismo paramétrico | Parametric polymorphism
+  - 4 · Tipos dependientes y lineales | Dependent and linear types {tipos-dependientes-y-lineales}
+    - Tipo Pi | Dependent function type
+    - Tipo Sigma | Dependent pair type
+    - Tipo afín | Affine type
+    - Tipos dependientes | Dependent type
+    - Tipos lineales y afines | Substructural type system
+  - 5 · Probar preservación de tipos | Type preservation proof {probar-preservacion-de-tipos}
+    - Lema de sustitución | Substitution lemma
+    - Teorema de progreso | Progress theorem
+    - Reducción de sujeto | Subject reduction
+    - Clases de tipos | Type class
+    - Tipado gradual | Gradual typing
+- Semántica | Programming language semantics {semantica-paradigmas-y-semantica-de-lenguajes}
+  - 1 · Expresión y valor | Expression and value {expresion-y-valor}
+    - Redex | Redex
+    - Forma normal débil | Weak normal form
+    - Forma canónica | Canonical form {forma-canonica-a14}
+    - Sintaxis | Syntax (programming languages) {sintaxis-semantica}
+  - 2 · Alcance y clausuras | Scope and closures {alcance-y-clausuras}
+    - Ambiente léxico | Lexical environment
+    - Captura de variable | Variable capture
+    - Sombreado de nombres | Name shadowing
+    - Cálculo lambda | Lambda calculus {calculo-lambda-semantica}
+    - Clausura | Closure (computer programming)
+  - 3 · Semántica operacional | Operational semantics {semantica-operacional}
+    - Paso pequeño | Small-step semantics
+    - Paso grande | Big-step semantics
+    - Contexto de evaluación | Evaluation context
+    - Ámbito léxico | Scope (computer science)
+  - 4 · Semántica denotacional | Denotational semantics {semantica-denotacional}
+    - Dominio de Scott | Scott domain
+    - Orden parcial completo | Complete partial order
+    - Punto fijo mínimo | Least fixed point
+    - Semántica axiomática | Axiomatic semantics
+  - 5 · Probar equivalencia observacional | Observational equivalence {probar-equivalencia-observacional}
+    - Bisimulación | Bisimulation
+    - Relaciones lógicas | Logical relations
+    - Abstracción plena | Full abstraction
+    - Evaluación estricta y perezosa | Evaluation strategy
+    - Transparencia referencial | Referential transparency
 - Efectos | Computational effects
-  - 1 · Estado mutable | Mutable state
-  - 2 · Excepciones y resultados | Exceptions and result types
-  - 3 · Evaluación perezosa | Lazy evaluation
-  - 4 · Continuaciones y efectos algebraicos | Continuations and algebraic effects
-  - 5 · Comparar manejadores de efectos | Effect handlers
-  - Efecto secundario | Side effect (computer science)
-  - Mónada | Monad (functional programming)
-  - Manejo de excepciones | Exception handling
-  - Tipo opción | Option type
-  - Estilo de paso de continuaciones | Continuation-passing style
-  - Efectos algebraicos | Effect system
+  - 1 · Estado mutable | Mutable state {estado-mutable}
+    - Celda mutable | Mutable cell
+    - Almacén semántico | Store semantics
+    - Actualización destructiva | Destructive update
+    - Mónada | Monad (functional programming)
+  - 2 · Excepciones y resultados | Exceptions and result types {excepciones-y-resultados}
+    - Desenrollado de pila | Stack unwinding
+    - Either | Either
+    - Try | Try
+    - Efecto secundario | Side effect (computer science)
+    - Manejo de excepciones | Exception handling
+    - Tipo opción | Option type
+  - 3 · Evaluación perezosa | Lazy evaluation {evaluacion-perezosa}
+    - Suspensión diferida | Thunk
+    - Evaluación por necesidad | Call by need
+    - Compartición de resultados | Result sharing
+  - 4 · Continuaciones y efectos algebraicos | Continuations and algebraic effects {continuaciones-y-efectos-algebraicos}
+    - call/cc | call/cc
+    - shift/reset | shift/reset
+    - Continuación delimitada | Delimited continuation
+    - Estilo de paso de continuaciones | Continuation-passing style
+  - 5 · Comparar manejadores de efectos | Effect handlers {comparar-manejadores-de-efectos}
+    - Manejador profundo | Deep handler
+    - Manejador superficial | Shallow handler
+    - Continuación de un solo uso | One-shot continuation
+    - Efectos algebraicos | Effect system
 - Gestión de recursos | Resource management
-  - 1 · Referencias | References
-  - 2 · Copia y movimiento | Copy and move semantics
-  - 3 · Préstamos y tiempos de vida | Borrowing and lifetimes
-  - 4 · Tipos de sesión | Session types
-  - 5 · Modelar propiedad de recursos compartidos | Ownership of shared resources
-  - Gestión automática de memoria | Garbage collection (computer science)
-  - RAII | Resource acquisition is initialization
-  - Puntero inteligente | Smart pointer
-  - Semántica de movimiento | C++11
-  - Sistema de préstamos de Rust | Rust (programming language)
-  - Inmutabilidad | Immutable object
+  - 1 · Referencias | References {referencias}
+    - Referencia fuerte | Strong reference
+    - Referencia débil | Weak reference
+    - Referencia compartida | Shared reference
+    - Gestión automática de memoria | Garbage collection (computer science)
+    - RAII | Resource acquisition is initialization
+    - Puntero inteligente | Smart pointer
+  - 2 · Copia y movimiento | Copy and move semantics {copia-y-movimiento}
+    - Copia superficial | Shallow copy
+    - Copia profunda | Deep copy
+    - Movimiento destructivo | Destructive move
+    - Semántica de movimiento | C++11
+  - 3 · Préstamos y tiempos de vida | Borrowing and lifetimes {prestamos-y-tiempos-de-vida}
+    - Préstamo exclusivo | Exclusive borrow {prestamo-exclusivo-a14}
+    - Préstamo compartido | Shared borrow {prestamo-compartido-a14}
+    - Tiempo de vida no léxico | Non-lexical lifetime
+    - Sistema de préstamos de Rust | Rust (programming language)
+  - 4 · Tipos de sesión | Session types {tipos-de-sesion}
+    - Sesión binaria | Binary session type
+    - Dualidad de sesiones | Session duality
+    - Sesión multipartita | Multiparty session type
+  - 5 · Modelar propiedad de recursos compartidos | Ownership of shared resources {modelar-propiedad-de-recursos-compartidos}
+    - Permisos fraccionarios | Fractional permissions
+    - Tipos de unicidad | Uniqueness type
+    - Regiones de memoria | Region-based memory management
+    - Inmutabilidad | Immutable object {inmutabilidad-gestion-de-recursos}

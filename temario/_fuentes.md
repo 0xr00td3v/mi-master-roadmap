@@ -385,3 +385,10 @@
 385. [EE364B · Localization and cutting planes](https://see.stanford.edu/materials/lsocoee364b/05-localization_methods_notes.pdf) — PDF · Inglés
 386. [EE364B · Analytic center cutting planes](https://see.stanford.edu/materials/lsocoee364b/06-accpm_notes.pdf) — PDF · Inglés
 387. [EE364B · Decomposition methods](https://see.stanford.edu/materials/lsocoee364b/08-decomposition_notes.pdf) — PDF · Inglés
+388. [GNU C Library · Manual](https://sourceware.org/glibc/manual/latest/html_node/index.html) — web · Inglés
+389. [Biblioteca estándar de Python](https://docs.python.org/es/3/library/index.html) — web · Español
+390. [Clang · Diagnostics Reference](https://clang.llvm.org/docs/DiagnosticsReference.html) — web · Inglés
+391. [Git · Reference](https://git-scm.com/docs) — web · Inglés
+392. [Debugging with GDB](https://sourceware.org/gdb/current/onlinedocs/gdb.html/) — web · Inglés
+393. [The Open Group · POSIX.1-2024 System Interfaces](https://pubs.opengroup.org/onlinepubs/9799919799/functions/contents.html) — web · Inglés
+394. [⭐ Algorithms for Competitive Programming](https://cp-algorithms.com/) — web · Inglés

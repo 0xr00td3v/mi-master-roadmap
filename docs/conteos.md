@@ -84,54 +84,54 @@
 | 77 | Rutas de vehículos | — | 26 |
 | 77 | Inventarios | — | 26 |
 | 77 | Optimización con restricciones | — | 26 |
-| Grupo | **Programación, algoritmos y teoría** | 785 | 1418 |
-| 10 | **Programación y herramientas** | 112 | 112 |
-| 10 | Control de flujo | 27 | 27 |
-| 10 | Datos | 15 | 15 |
-| 10 | Entrada y salida | 13 | 13 |
-| 10 | Depuración | 14 | 14 |
-| 10 | Herramientas | 21 | 21 |
-| 10 | Scripting | 21 | 21 |
-| 11 | **C y programación de sistemas** | 141 | 141 |
-| 11 | Lenguaje C | 41 | 41 |
-| 11 | Memoria | 22 | 22 |
-| 11 | Texto y números | 21 | 21 |
-| 11 | Memoria dinámica | 21 | 21 |
-| 11 | Interfaces del sistema | 18 | 18 |
-| 11 | Calidad en C | 17 | 17 |
-| 12 | **Estructuras de datos y algoritmos** | 212 | 212 |
-| 12 | Análisis | 20 | 20 |
-| 12 | Secuencias | 16 | 16 |
-| 12 | Diccionarios | 20 | 20 |
-| 12 | Árboles | 22 | 22 |
-| 12 | Ordenamiento | 22 | 22 |
-| 12 | Diseño | 19 | 19 |
-| 12 | Grafos | 30 | 30 |
-| 12 | Cadenas | 16 | 16 |
-| 12 | Algoritmos algebraicos | 15 | 15 |
-| 12 | Geometría algorítmica | 15 | 15 |
-| 12 | Algoritmos avanzados | 16 | 16 |
-| 13 | **Teoría de la computación** | 113 | 113 |
-| 13 | Lenguajes formales | 14 | 14 |
-| 13 | Autómatas | 20 | 20 |
-| 13 | Computabilidad | 20 | 20 |
-| 13 | Complejidad | 31 | 31 |
-| 13 | Modelos de cálculo | 16 | 16 |
-| 13 | Información algorítmica | 11 | 11 |
-| 14 | **Paradigmas y semántica de lenguajes** | 94 | 94 |
-| 14 | Paradigmas | 36 | 36 |
-| 14 | Tipos | 20 | 20 |
-| 14 | Semántica | 13 | 13 |
-| 14 | Efectos | 12 | 12 |
-| 14 | Gestión de recursos | 12 | 12 |
-| 15 | **Compiladores, intérpretes y entornos de ejecución** | 112 | 112 |
-| 15 | Análisis léxico | 12 | 12 |
-| 15 | Sintaxis | 19 | 19 |
-| 15 | Análisis semántico | 9 | 9 |
-| 15 | Representación intermedia | 14 | 14 |
-| 15 | Optimización | 18 | 18 |
-| 15 | Generación | 18 | 18 |
-| 15 | Ejecución | 21 | 21 |
+| Grupo | **Programación, algoritmos y teoría** | 785 | 2570 |
+| 10 | **Programación y herramientas** | 112 | 398 |
+| 10 | Control de flujo | 27 | 72 |
+| 10 | Datos | 15 | 67 |
+| 10 | Entrada y salida | 13 | 73 |
+| 10 | Depuración | 14 | 48 |
+| 10 | Herramientas | 21 | 63 |
+| 10 | Scripting | 21 | 74 |
+| 11 | **C y programación de sistemas** | 141 | 419 |
+| 11 | Lenguaje C | 41 | 109 |
+| 11 | Memoria | 22 | 48 |
+| 11 | Texto y números | 21 | 80 |
+| 11 | Memoria dinámica | 21 | 49 |
+| 11 | Interfaces del sistema | 18 | 80 |
+| 11 | Calidad en C | 17 | 52 |
+| 12 | **Estructuras de datos y algoritmos** | 212 | 381 |
+| 12 | Análisis | 20 | 36 |
+| 12 | Secuencias | 16 | 36 |
+| 12 | Diccionarios | 20 | 33 |
+| 12 | Árboles | 22 | 41 |
+| 12 | Ordenamiento | 22 | 35 |
+| 12 | Diseño | 19 | 33 |
+| 12 | Grafos | 30 | 47 |
+| 12 | Cadenas | 16 | 30 |
+| 12 | Algoritmos algebraicos | 15 | 30 |
+| 12 | Geometría algorítmica | 15 | 30 |
+| 12 | Algoritmos avanzados | 16 | 29 |
+| 13 | **Teoría de la computación** | 113 | 201 |
+| 13 | Lenguajes formales | 14 | 29 |
+| 13 | Autómatas | 20 | 32 |
+| 13 | Computabilidad | 20 | 35 |
+| 13 | Complejidad | 31 | 47 |
+| 13 | Modelos de cálculo | 16 | 31 |
+| 13 | Información algorítmica | 11 | 26 |
+| 14 | **Paradigmas y semántica de lenguajes** | 94 | 168 |
+| 14 | Paradigmas | 36 | 50 |
+| 14 | Tipos | 20 | 35 |
+| 14 | Semántica | 13 | 28 |
+| 14 | Efectos | 12 | 27 |
+| 14 | Gestión de recursos | 12 | 27 |
+| 15 | **Compiladores, intérpretes y entornos de ejecución** | 112 | 249 |
+| 15 | Análisis léxico | 12 | 28 |
+| 15 | Sintaxis | 19 | 36 |
+| 15 | Análisis semántico | 9 | 25 |
+| 15 | Representación intermedia | 14 | 43 |
+| 15 | Optimización | 18 | 39 |
+| 15 | Generación | 18 | 41 |
+| 15 | Ejecución | 21 | 36 |
 | 51 | **Lenguajes de programación** | — | 596 |
 | 51 | Ensamblador | — | 45 |
 | 51 | Familia C y sistemas | — | 57 |
@@ -144,13 +144,13 @@
 | 51 | Descripción de hardware | — | 42 |
 | 51 | Marcado y configuración | — | 63 |
 | 51 | Genealogía e historia de los lenguajes | — | 31 |
-| 52 | **Teoría de juegos algorítmica y economía computacional** | — | 37 |
-| 52 | Juegos estratégicos | — | 6 |
-| 52 | Equilibrios | — | 6 |
-| 52 | Mecanismos | — | 6 |
-| 52 | Subastas | — | 6 |
-| 52 | Elección social | — | 6 |
-| 52 | Mercados computacionales | — | 6 |
+| 52 | **Teoría de juegos algorítmica y economía computacional** | — | 157 |
+| 52 | Juegos estratégicos | — | 26 |
+| 52 | Equilibrios | — | 26 |
+| 52 | Mecanismos | — | 26 |
+| 52 | Subastas | — | 26 |
+| 52 | Elección social | — | 26 |
+| 52 | Mercados computacionales | — | 26 |
 | Grupo | **Física, electrónica y arquitectura** | 547 | 633 |
 | 16 | **Física, electricidad y electrónica** | 121 | 121 |
 | 16 | Mecánica y unidades | 16 | 16 |
