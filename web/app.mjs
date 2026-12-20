@@ -1,6 +1,7 @@
 // Atlas · biblioteca de investigación. El temario es un árbol; cada tema se estudia en cinco
 // pasos (observar, cuestionar, investigar, experimentar, comprender) y tus notas viven en Obsidian.
-import { grafo } from './grafo.mjs'
+import { grafo, colorDe } from './grafo.mjs'
+import { mapa } from './mapa.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
 const T = D.temas
@@ -259,11 +260,60 @@ function portada() {
       Cada subtema sube por cinco niveles: ${[1, 2, 3, 4, 5].map((n) => `<span class="niv n${n}">${n}</span> ${esc(NIV[n])}`).join(' · ')}. Lee <a href="#/-/itinerario">el itinerario</a> para ver qué evidencia pide cada nivel, los proyectos y las rutas.</div>
     ${grupos.map((g) => `<h2>${esc(T[g].t)} <span class="cuenta">· ${total(g)} temas</span></h2>
       <ul class="ramas-portada">${T[g].h.map((a) => `<li>${enlace(a)} <span class="cuenta">· ${total(a)}</span><br><small class="en">${esc(T[a].en)}</small></li>`).join('')}</ul>`).join('')}
-    <p><a href="#/-/itinerario">Itinerario, proyectos y rutas</a> · <a href="#/-/fuentes">Las ${Object.keys(F).length} fuentes</a></p>`
+    <p><a href="#/-/mapa">Mapa completo de los temas</a> · <a href="#/-/itinerario">Itinerario, proyectos y rutas</a> · <a href="#/-/fuentes">Las ${Object.keys(F).length} fuentes</a></p>`
   relacionesDe(D.raiz)
 }
 
+let vistaMapa = null
+function paginaMapa() {
+  pagina.innerHTML = `<div class="mapa-barra">
+      <strong>Mapa completo</strong>
+      <span class="cuenta">${Object.keys(T).length - 1} temas · rueda o doble clic para acercar · arrastra para moverte · clic para abrir</span>
+      <form id="mapa-buscar"><input type="search" placeholder="Resaltar en el mapa…" aria-label="Resaltar en el mapa" autocomplete="off"></form>
+      <span class="mapa-botones"><button data-z="1.6" title="Acercar">+</button><button data-z="0.625" title="Alejar">−</button><button data-z="0" title="Ver todo">Ver todo</button></span>
+    </div>
+    <div class="mapa-lienzo"><canvas aria-label="Mapa de todos los temas"></canvas><div class="mapa-ficha" hidden></div></div>
+    <p class="mapa-leyenda">${T[D.raiz].h.map((g, i) => `<span><i style="background:${colorDe(i)}"></i>${esc(T[g].t)}</span>`).join('')}</p>`
+  const ficha = pagina.querySelector('.mapa-ficha')
+  vistaMapa?.destruir()
+  vistaMapa = mapa(pagina.querySelector('canvas'), {
+    T, raiz: D.raiz, notas: N, colorDe,
+    alAbrir: (k) => (location.hash = '#/' + k),
+    alPasar: (k, x, y) => {
+      if (!k) return (ficha.hidden = true)
+      const ruta = camino(k).slice(1).map((x) => T[x].t)
+      ficha.innerHTML = `<strong>${etiqueta(k)}</strong><br><small>${esc(ruta.slice(0, -1).join(' › '))}</small>${T[k].h.length ? `<br><small>${total(k)} temas dentro</small>` : ''}`
+      ficha.hidden = false
+      ficha.style.left = Math.min(x + 16, ficha.parentElement.clientWidth - ficha.offsetWidth - 8) + 'px'
+      ficha.style.top = y + 16 + 'px'
+    },
+  })
+  pagina.querySelector('.mapa-botones').addEventListener('click', (ev) => {
+    const z = ev.target.closest('button')?.dataset.z
+    if (z === undefined) return
+    Number(z) ? vistaMapa.zoom(Number(z)) : vistaMapa.ajustar()
+  })
+  const campo = pagina.querySelector('#mapa-buscar input')
+  pagina.querySelector('#mapa-buscar').addEventListener('submit', (ev) => ev.preventDefault())
+  campo.addEventListener('input', () => {
+    const q = norm(campo.value.trim())
+    if (q.length < 2) return vistaMapa.resaltar([])
+    const hits = indice.filter(([, txt]) => txt.includes(q)).map(([k]) => k)
+    vistaMapa.resaltar(hits)
+  })
+  campo.addEventListener('keydown', (ev) => {
+    if (ev.key !== 'Enter') return
+    const q = norm(campo.value.trim())
+    const peso = (k) => { const t = norm(T[k].t); return (t === q ? 0 : t.startsWith(q) ? 1 : 2) * 100 + T[k].d }
+    const k = indice.filter(([, txt]) => txt.includes(q)).map(([k]) => k).sort((a, b) => peso(a) - peso(b))[0]
+    if (k) vistaMapa.centrar(k)
+  })
+  relaciones.innerHTML = ''
+}
+
 function paginaFija(nombre) {
+  document.body.classList.toggle('modo-mapa', nombre === 'mapa')
+  if (nombre === 'mapa') return paginaMapa()
   if (nombre === 'fuentes') {
     pagina.innerHTML = `<div class="ruta">/-/fuentes</div><h1>Fuentes</h1>
       <p class="en">Planes de estudio, cursos abiertos, libros, enciclopedias y artículos. ⭐ marca los recursos de acceso abierto destacados.</p>
@@ -339,6 +389,8 @@ function mostrar() {
     window.scrollTo(0, 0)
     return
   }
+  document.body.classList.remove('modo-mapa')
+  vistaMapa?.destruir(); vistaMapa = null
   const k = actualId()
   k === D.raiz ? portada() : tema(k)
   document.title = (k === D.raiz ? '' : T[k].t + ' · ') + 'Atlas'
