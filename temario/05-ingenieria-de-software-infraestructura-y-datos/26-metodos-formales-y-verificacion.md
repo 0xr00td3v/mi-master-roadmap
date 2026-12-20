@@ -2,84 +2,196 @@
 area: 26
 base: 03, 13, 14
 prueba: Especifica una cola acotada, prueba el invariante de tamaño y busca un contraejemplo al retirar una precondición.
-materiales: 116, 117, 79, 27
+materiales: 116, 117, 79, 27, 430
 ---
 # Métodos formales y verificación | Formal methods and verification
 
 - Especificación | Formal specification
-  - 1 · Aserciones | Assertions
-  - 2 · Contratos | Design by contract
-  - 3 · Modelo de estados | State-based models
-  - 4 · Refinamiento | Refinement
-  - 5 · Comparar dos especificaciones | Comparing specifications
-  - Diseño por contrato | Design by contract
-  - Métodos formales | Formal methods
-  - Especificación formal | Formal specification
-  - Notación Z | Z notation
-  - Método B | B-Method
-  - TLA+
-  - Alloy | Alloy (specification language)
-  - Refinamiento de programas | Program refinement
+  - 1 · Aserciones | Assertions {aserciones}
+    - Predicado de estado | State predicate
+    - Aserción local | Local assertion
+    - Aserción global | Global assertion
+    - Métodos formales | Formal methods
+    - Notación Z | Z notation
+  - 2 · Contratos | Design by contract {contratos}
+    - Cláusula de marco | Frame condition
+    - Contrato de comportamiento | Behavioral contract
+    - Invariante de clase | Class invariant
+    - Diseño por contrato | Design by contract
+    - Especificación formal | Formal specification
+  - 3 · Modelo de estados | State-based models {modelo-de-estados}
+    - Estado de arranque | Initial state
+    - Relación de transición | Transition relation
+    - Estado terminal | Terminal state
+    - Sistemas de especificación | Specification languages
+      - Alloy | Alloy {alloy-a26}
+      - TLA+ | TLA+ {tla-a26}
+      - Z | Z {z-a26}
+      - VDM | VDM
+      - Event-B | Event-B
+  - 4 · Refinamiento | Refinement {refinamiento}
+    - Simulación hacia adelante | Forward simulation
+    - Simulación hacia atrás | Backward simulation
+    - Función de abstracción | Abstraction function
+    - Método B | B-Method
+    - TLA+ | TLA+
+    - Refinamiento de programas | Program refinement
+  - 5 · Comparar dos especificaciones | Comparing specifications {comparar-dos-especificaciones}
+    - Equivalencia de trazas | Trace equivalence
+    - Refinamiento de datos | Data refinement
+    - Simulación débil | Weak simulation
+    - Alloy | Alloy (specification language)
 - Prueba de programas | Program proof
-  - 1 · Pre y poscondición | Precondition and postcondition
-  - 2 · Invariantes de bucle | Loop invariants
-  - 3 · Terminación | Termination analysis
-  - 4 · Lógica de separación | Separation logic
-  - 5 · Verificar una estructura mutable | Verifying a mutable data structure
-  - Corrección de programas | Correctness (computer science)
-  - Lógica de Hoare | Hoare logic
-  - Precondición más débil | Predicate transformer semantics
-  - Invariante de bucle | Loop invariant
-  - Función de variante | Loop variant
-  - Verificación deductiva | Deductive verification
-  - Dafny
-  - Frama-C
-  - Why3
-- Verificación de modelos | Model checking
-  - 1 · Estados alcanzables | Reachable states
-  - 2 · Seguridad y progreso | Safety and liveness
-  - 3 · LTL y CTL | LTL and CTL
-  - 4 · Reducción del espacio de estados | State space reduction
-  - 5 · Analizar explosión combinatoria | State explosion
-  - Verificación formal | Formal verification
-  - Estructura de Kripke | Kripke structure (model checking)
-  - Lógica temporal lineal | Linear temporal logic
-  - Lógica de árbol de computación | Computation tree logic
-  - Propiedad de seguridad y vivacidad | Safety and liveness properties
-  - Explosión del espacio de estados | Combinatorial explosion
-  - Verificación acotada | Bounded model checking
-  - Diagrama de decisión binario | Binary decision diagram
-  - SPIN | SPIN model checker
-  - Reducción de orden parcial | Partial order reduction
+  - 1 · Pre y poscondición | Precondition and postcondition {pre-y-poscondicion}
+    - Precondición más débil | Predicate transformer semantics
+    - Postcondición más fuerte | Strongest postcondition
+    - Regla de consecuencia | Rule of consequence
+    - Corrección de programas | Correctness (computer science)
+    - Lógica de Hoare | Hoare logic {logica-de-hoare-prueba-de-programas}
+  - 2 · Invariantes de bucle | Loop invariants {invariantes-de-bucle}
+    - Inicialización de invariante | Invariant establishment
+    - Preservación de invariante | Invariant maintenance
+    - Condición de salida | Exit condition
+    - Invariante de bucle | Loop invariant {invariante-de-bucle-prueba-de-programas}
+    - Función de variante | Loop variant
+  - 3 · Terminación | Termination analysis {terminacion}
+    - Medida decreciente | Decreasing measure
+    - Orden lexicográfico bien fundado | Lexicographic ranking
+    - Terminación por tamaño | Size-change termination
+    - Dafny | Dafny
+  - 4 · Lógica de separación | Separation logic {logica-de-separacion-prueba-de-programas}
+    - Conjunción separadora | Separating conjunction
+    - Varita mágica | Magic wand
+    - Regla de marco | Frame rule
+    - Frama-C | Frama-C
+    - Why3 | Why3
+  - 5 · Verificar una estructura mutable | Verifying a mutable data structure {verificar-una-estructura-mutable}
+    - Predicado de lista | List predicate
+    - Segmento de lista | List segment
+    - Permiso de escritura | Write permission
+    - VeriFast | VeriFast
+    - Verificación deductiva | Deductive verification
+- Verificación de modelos | Model checking {verificacion-de-modelos-metodos-formales-y-verificacion}
+  - 1 · Estados alcanzables | Reachable states {estados-alcanzables}
+    - Estado accesible | Reachable state
+    - Clausura de estados | State closure
+    - Estado sumidero | Sink state
+    - Verificación formal | Formal verification
+    - Lógica de árbol de computación | Computation tree logic
+  - 2 · Seguridad y progreso | Safety and liveness {seguridad-y-progreso}
+    - Invariante de seguridad | Safety invariant
+    - Ausencia de bloqueo | Deadlock freedom
+    - Respuesta eventual | Eventual response
+    - Estructura de Kripke | Kripke structure (model checking)
+    - Propiedad de seguridad y vivacidad | Safety and liveness properties
+  - 3 · LTL y CTL | LTL and CTL {ltl-y-ctl}
+    - Operadores LTL | LTL operators
+      - Next | Next {next-a26}
+      - Until | Until
+      - Release | Release {release-a26}
+      - Always | Always
+      - Eventually | Eventually
+    - Cuantificadores CTL | CTL quantifiers
+      - All paths | All paths
+      - Exists path | Exists path
+    - CTL* | CTL* {ctl-a26}
+    - Lógica temporal lineal | Linear temporal logic
+    - Verificación acotada | Bounded model checking
+  - 4 · Reducción del espacio de estados | State space reduction {reduccion-del-espacio-de-estados}
+    - Reducción de orden parcial | Partial order reduction
+    - Reducción por simetría | Symmetry reduction
+    - Abstracción de predicados | Predicate abstraction
+    - CEGAR | CEGAR
+  - 5 · Analizar explosión combinatoria | State explosion {analizar-explosion-combinatoria}
+    - SPIN | SPIN model checker
+    - NuSMV | NuSMV
+    - TLC | TLC
+    - UPPAAL | UPPAAL
+    - PRISM | PRISM
+    - Explosión del espacio de estados | Combinatorial explosion
+    - Diagrama de decisión binario | Binary decision diagram
 - Análisis estático | Static program analysis
-  - 1 · Tipos y avisos | Types and warnings
-  - 2 · Flujo de control | Control-flow analysis
-  - 3 · Dominios abstractos | Abstract interpretation domains
-  - 4 · Puntos fijos y ensanchamiento | Fixed points and widening
-  - 5 · Medir precisión frente a coste | Precision versus cost
-  - Análisis estático de programas | Static program analysis
-  - Interpretación abstracta | Abstract interpretation
-  - Retículo | Lattice (order)
-  - Punto fijo | Fixed point (mathematics)
-  - Análisis de alias | Alias analysis
-  - Ejecución simbólica | Symbolic execution
-  - Ejecución concólica | Concolic testing
-  - Linter | Lint (software)
-  - Teorema de Rice en la práctica | Rice's theorem
+  - 1 · Tipos y avisos | Types and warnings {tipos-y-avisos}
+    - Análisis de nulabilidad | Nullness analysis
+    - Variable sin inicializar | Uninitialized variable
+    - Código inalcanzable | Unreachable code
+    - Análisis estático de programas | Static program analysis
+  - 2 · Flujo de control | Control-flow analysis {flujo-de-control}
+    - Bloque de entrada de función | Function entry block
+    - Sucesor de control | Control successor
+    - Arista excepcional | Exceptional edge
+    - Retículo | Lattice (order) {reticulo-analisis-estatico}
+  - 3 · Dominios abstractos | Abstract interpretation domains {dominios-abstractos}
+    - Dominio de signos | Sign domain
+    - Dominio de intervalos | Interval domain
+    - Octógonos abstractos | Octagon abstract domain
+    - Poliedros convexos | Convex polyhedra
+    - Interpretación abstracta | Abstract interpretation
+    - Análisis de alias | Alias analysis
+    - Ejecución simbólica | Symbolic execution
+  - 4 · Puntos fijos y ensanchamiento | Fixed points and widening {puntos-fijos-y-ensanchamiento}
+    - Iteración de Kleene | Kleene iteration
+    - Ensanchamiento | Widening
+    - Estrechamiento | Narrowing
+    - Punto fijo | Fixed point (mathematics)
+    - Ejecución concólica | Concolic testing
+    - Linter | Lint (software)
+  - 5 · Medir precisión frente a coste | Precision versus cost {medir-precision-frente-a-coste}
+    - Sensibilidad al contexto | Context sensitivity
+    - Sensibilidad al flujo | Flow sensitivity
+    - Sensibilidad a caminos | Path sensitivity
+    - Frama-C | Frama-C {frama-c-a26}
+    - Infer | Infer
+    - Teorema de Rice en la práctica | Rice's theorem
 - Demostración asistida | Interactive theorem proving
-  - 1 · Términos y objetivos | Terms and goals
-  - 2 · Tácticas | Proof tactics
-  - 3 · Inducción mecanizada | Mechanized induction
-  - 4 · Extracción de programas | Program extraction
-  - 5 · Revisar supuestos de una prueba | Assumptions of a formal proof
-  - Asistente de demostración | Proof assistant
-  - Coq | Rocq
-  - Lean | Lean (proof assistant)
-  - Isabelle | Isabelle (proof assistant)
-  - Agda | Agda (programming language)
-  - Teoría de tipos | Type theory
-  - Cálculo de construcciones | Calculus of constructions
-  - Correspondencia de Curry-Howard | Curry–Howard correspondence
-  - CompCert
-  - seL4 | L4 microkernel family
-  - Mathlib
+  - 1 · Términos y objetivos | Terms and goals {terminos-y-objetivos}
+    - Meta local | Local goal
+    - Término de prueba | Proof term
+    - Contexto de hipótesis | Hypothesis context
+  - 2 · Tácticas | Proof tactics {tacticas}
+    - Tácticas de Lean | Lean tactics
+      - intro | intro
+      - apply | apply
+      - exact | exact
+      - simp | simp
+      - rw | rw
+      - cases | cases
+      - constructor | constructor
+      - rfl | rfl
+      - omega | omega
+      - aesop | aesop
+      - ring | ring
+      - linarith | linarith
+    - Unificación de metas | Goal unification
+    - Submeta | Subgoal
+    - Asistente de demostración | Proof assistant
+    - Coq | Rocq {coq-demostracion-asistida}
+    - Lean | Lean (proof assistant) {lean-demostracion-asistida}
+    - Isabelle | Isabelle (proof assistant)
+    - Correspondencia de Curry-Howard | Curry–Howard correspondence {correspondencia-de-curry-howard-demostracion-asistida}
+  - 3 · Inducción mecanizada | Mechanized induction {induccion-mecanizada}
+    - Inducción en listas | List induction
+    - Inducción en árboles | Tree induction
+    - Recursión bien fundada | Well-founded recursion
+    - Teoría de tipos | Type theory
+    - Cálculo de construcciones | Calculus of constructions
+    - seL4 | L4 microkernel family
+  - 4 · Extracción de programas | Program extraction {extraccion-de-programas}
+    - Extracción a OCaml | OCaml extraction
+    - Extracción a Haskell | Haskell extraction
+    - Eliminación de pruebas | Proof erasure
+    - Agda | Agda (programming language)
+    - CompCert | CompCert
+  - 5 · Revisar supuestos de una prueba | Assumptions of a formal proof {revisar-supuestos-de-una-prueba}
+    - Axiomas importados | Imported axioms
+    - Núcleo de confianza | Trusted kernel
+    - Consistencia relativa | Relative consistency
+    - Z3 | Z3
+      - Bool | Bool {bool-a26}
+      - Int | Int {int-a26}
+      - Real | Real
+      - BitVec | BitVec
+      - Array | Array {array-a26}
+      - Solver | Solver
+      - Optimize | Optimize
+    - Mathlib | Mathlib

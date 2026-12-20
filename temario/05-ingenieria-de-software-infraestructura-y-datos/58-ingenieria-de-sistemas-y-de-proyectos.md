@@ -9,37 +9,171 @@ materiales: 3, 4, 238, 264, 284
 
 - Ciclo de vida de sistemas | System life cycle
   - 1 · Partes interesadas | Stakeholder {partes-interesadas-a58}
-  - 2 · Concepto de operaciones | Concept of operations
-  - 3 · Modelo en V | V-model
-  - 4 · Sistemas de sistemas | System of systems
-  - 5 · Evaluar alternativas de ciclo | Life cycle assessment
+    - Cliente | Customer
+    - Operador | Operator
+    - Mantenedor | Maintainer
+    - Autoridad de adquisición | Acquirer
+  - 2 · Concepto de operaciones | Concept of operations {concepto-de-operaciones}
+    - ConOps | ConOps
+    - Escenario operativo | Operational scenario
+    - Entorno de misión | Mission environment
+    - Perfil de utilización previsto | Intended usage profile
+  - 3 · Modelo en V | V-model {modelo-en-v}
+    - Definición de sistema | System definition
+    - Realización del sistema | System realization
+    - Transición a operación | Transition to operations
+    - Retirada de sistema | System disposal
+  - 4 · Sistemas de sistemas | System of systems {sistemas-de-sistemas}
+    - SoS dirigido | Directed SoS
+    - SoS reconocido | Acknowledged SoS
+    - SoS colaborativo | Collaborative SoS
+    - SoS virtual | Virtual SoS
+  - 5 · Evaluar alternativas de ciclo | Life cycle assessment {evaluar-alternativas-de-ciclo}
+    - Desarrollo concurrente | Concurrent engineering
+    - Modelo espiral | Spiral model
+    - Adquisición evolutiva | Evolutionary acquisition
+    - Prototipo de riesgo | Risk prototype
 - Requisitos de sistema | Systems requirements
-  - 1 · Necesidades operativas | Operational needs
-  - 2 · Especificación de interfaces | Interface specification
-  - 3 · Asignación de requisitos | Requirements allocation
-  - 4 · Trazabilidad bidireccional | Bidirectional traceability
-  - 5 · Detectar requisitos huérfanos | Requirements coverage
+  - 1 · Necesidades operativas | Operational needs {necesidades-operativas}
+    - Necesidad de misión | Mission need
+    - Capacidad requerida | Required capability
+    - Medida de eficacia | Measure of effectiveness
+    - Medida de desempeño | Measure of performance
+  - 2 · Especificación de interfaces | Interface specification {especificacion-de-interfaces}
+    - ICD | ICD
+    - Interfaz física | Physical interface
+    - Interfaz lógica | Logical interface
+    - Interfaz ambiental | Environmental interface
+  - 3 · Asignación de requisitos | Requirements allocation {asignacion-de-requisitos}
+    - Asignación funcional | Functional allocation
+    - Descomposición de requisito | Requirement decomposition
+    - Requisito de componente | Component requirement
+    - Requisito transversal | Cross-cutting requirement
+  - 4 · Trazabilidad bidireccional | Bidirectional traceability {trazabilidad-bidireccional}
+    - Relación de derivación | Derivation link
+    - Relación de satisfacción | Satisfaction link
+    - Relación de verificación | Verification link
+    - Relación de refinamiento | Refinement link
+  - 5 · Detectar requisitos huérfanos | Requirements coverage {detectar-requisitos-huerfanos}
+    - Cobertura ascendente | Upward coverage
+    - Cobertura descendente | Downward coverage
+    - Requisito sin prueba | Untested requirement
+    - Prueba sin requisito | Untraced test
 - Ingeniería basada en modelos | Model-based systems engineering
-  - 1 · Bloques de sistema | System blocks
-  - 2 · Diagramas SysML | SysML diagrams
-  - 3 · Modelos paramétricos | Parametric models
-  - 4 · Cosimulación | Co-simulation
-  - 5 · Validar coherencia entre vistas | Model consistency
+  - 1 · Bloques de sistema | System blocks {bloques-de-sistema}
+    - Bloque SysML | SysML block
+    - Propiedad de parte | Part property
+    - Propiedad de valor | Value property
+    - Puerto de bloque | Block port
+  - 2 · Diagramas SysML | SysML diagrams {diagramas-sysml}
+    - Diagramas estructurales SysML | SysML structure diagrams
+      - BDD | BDD
+      - IBD | IBD
+      - PKG | PKG
+      - PAR | PAR
+    - Diagramas de comportamiento SysML | SysML behavior diagrams
+      - ACT | ACT
+      - SD | SD {sd-a58}
+      - STM | STM
+      - UC | UC
+    - Diagrama de requisitos | Requirement diagram
+    - Asignación SysML | SysML allocation
+  - 3 · Modelos paramétricos | Parametric models {modelos-parametricos}
+    - Bloque de restricciones | Constraint block
+    - Parámetro de restricción | Constraint parameter
+    - Conector de enlace | Binding connector
+    - Librería de unidades | Unit library
+  - 4 · Cosimulación | Co-simulation {cosimulacion}
+    - FMI | FMI
+    - FMU | FMU
+    - Modelica | Modelica
+    - Simulink | Simulink
+    - SystemC | SystemC
+  - 5 · Validar coherencia entre vistas | Model consistency {validar-coherencia-entre-vistas}
+    - Regla de consistencia | Consistency rule
+    - Correspondencia de vistas | View correspondence
+    - Control dimensional | Dimensional checking
+    - OCL | OCL
 - Integración de sistemas | System integration {integracion-de-sistemas-a58}
-  - 1 · Subsistemas | Subsystem
-  - 2 · Contratos de interfaz | Interface contracts
-  - 3 · Integración incremental | Incremental integration
-  - 4 · Hardware en el bucle | Hardware-in-the-loop simulation
-  - 5 · Comparar órdenes de integración | Integration sequence
+  - 1 · Subsistemas | Subsystem {subsistemas}
+    - Límite de subsistema | Subsystem boundary
+    - Elemento configurable | Configuration item
+    - Dependencia funcional | Functional dependency {dependencia-funcional-a58}
+    - Interfaz externa | External interface
+  - 2 · Contratos de interfaz | Interface contracts {contratos-de-interfaz}
+    - Protocolo de intercambio | Exchange protocol
+    - Presupuesto de latencia | Latency budget
+    - Rango de operación | Operating range
+    - Tratamiento de excepciones | Exception policy
+  - 3 · Integración incremental | Incremental integration {integracion-incremental}
+    - Integración descendente | Top-down integration
+    - Integración ascendente | Bottom-up integration
+    - Integración sándwich | Sandwich integration
+    - Integración por capacidades | Capability-based integration
+  - 4 · Hardware en el bucle | Hardware-in-the-loop simulation {hardware-en-el-bucle}
+    - MIL | MIL
+    - SIL de simulación | Software in the loop
+    - PIL | PIL
+    - HIL | HIL
+    - Banco de emulación | Emulation bench
+  - 5 · Comparar órdenes de integración | Integration sequence {comparar-ordenes-de-integracion}
+    - Matriz de dependencia | Design structure matrix
+    - Secuencia de ensamblaje | Assembly sequence
+    - Integración de alto riesgo | Risk-driven integration
+    - Prueba de interfaz | Interface test
 - Verificación y validación de sistemas | System verification and validation
   - 1 · Criterios de aceptación | Acceptance criteria {criterios-de-aceptacion-a58}
-  - 2 · Plan de verificación | Verification plan
-  - 3 · Validación operacional | Operational validation
-  - 4 · Cualificación ambiental | Environmental qualification
-  - 5 · Evaluar cobertura de evidencias | Verification coverage
+    - Criterio de entrada | Entry criterion
+    - Criterio de salida | Exit criterion {criterio-de-salida-a58}
+    - Tolerancia de aceptación | Acceptance tolerance
+    - Margen de cumplimiento | Compliance margin
+  - 2 · Plan de verificación | Verification plan {plan-de-verificacion}
+    - Métodos de verificación | Verification methods
+      - Inspección | Inspection
+      - Análisis | Analysis {analisis-a58}
+      - Demostración | Demonstration {demostracion-a58}
+      - Ensayo | Test
+    - Procedimiento de ensayo | Test procedure
+    - Configuración de ensayo | Test configuration
+    - Registro de anomalía | Anomaly record
+  - 3 · Validación operacional | Operational validation {validacion-operacional}
+    - Validación de misión | Mission validation
+    - Ensayo de campo | Field trial
+    - Prueba de aceptación en fábrica | Factory acceptance test
+    - Prueba de aceptación en sitio | Site acceptance test
+  - 4 · Cualificación ambiental | Environmental qualification {cualificacion-ambiental}
+    - Vibración | Vibration
+    - Choque mecánico | Mechanical shock
+    - Ciclo térmico | Thermal cycling
+    - Compatibilidad electromagnética | Electromagnetic compatibility {compatibilidad-electromagnetica-a58}
+  - 5 · Evaluar cobertura de evidencias | Verification coverage {evaluar-cobertura-de-evidencias}
+    - Revisión de preparación | Test readiness review
+    - Informe de calificación | Qualification report
+    - Cierre de anomalía | Anomaly closure
+    - Dictamen de aceptación | Acceptance decision
 - Decisiones de ingeniería | Engineering design
-  - 1 · Restricciones físicas | Physical constraints
-  - 2 · Presupuesto de recursos | Resource budget
-  - 3 · Análisis de alternativas | Trade study
-  - 4 · Optimización multidisciplinar | Multidisciplinary design optimization
-  - 5 · Estimar sensibilidad del diseño | Design sensitivity
+  - 1 · Restricciones físicas | Physical constraints {restricciones-fisicas}
+    - Restricción de masa | Mass constraint
+    - Restricción de volumen | Volume constraint
+    - Restricción de potencia | Power constraint
+    - Restricción térmica | Thermal constraint
+  - 2 · Presupuesto de recursos | Resource budget {presupuesto-de-recursos}
+    - Presupuesto de masa | Mass budget
+    - Presupuesto de energía | Energy budget
+    - Presupuesto de memoria | Memory budget {presupuesto-de-memoria-a58}
+    - Presupuesto de comunicaciones | Link budget
+  - 3 · Análisis de alternativas | Trade study {analisis-de-alternativas}
+    - Análisis de compromiso | Trade study
+    - Matriz de Pugh | Pugh matrix
+    - AHP | AHP
+    - TOPSIS | TOPSIS
+  - 4 · Optimización multidisciplinar | Multidisciplinary design optimization {optimizacion-multidisciplinar}
+    - MDF | MDF
+    - IDF | IDF
+    - CO de diseño | Collaborative optimization
+    - OpenMDAO | OpenMDAO
+  - 5 · Estimar sensibilidad del diseño | Design sensitivity {estimar-sensibilidad-del-diseno}
+    - Índice de Sobol | Sobol index
+    - Método de Morris | Morris method
+    - Diagrama de tornado | Tornado diagram
+    - Sensibilidad global | Global sensitivity analysis

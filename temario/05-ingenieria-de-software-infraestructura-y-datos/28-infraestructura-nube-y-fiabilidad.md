@@ -2,125 +2,532 @@
 area: 28
 base: 20, 22, 25
 prueba: Despliega un servicio local, define un objetivo de disponibilidad y restaura una copia en un entorno limpio.
-materiales: 111, 132, 133, 130, 131
+materiales: 111, 132, 133, 130, 131, 424, 425, 426
 ---
 # Infraestructura, nube y fiabilidad | Infrastructure, cloud and reliability
 
 - Administración | System administration
-  - 1 · Usuarios y permisos | Users and permissions
-  - 2 · Servicios y registros | Services and logs
-  - 3 · Discos, volúmenes y copias | Disks, volumes and backups
-  - 4 · Automatización declarativa | Declarative automation
-  - 5 · Ensayar recuperación completa | Full recovery drill
-  - Administración de sistemas | System administrator
-  - systemd | Systemd
-  - Registro del sistema | Syslog
-  - Gestión de paquetes | Package manager
-  - SSH | Secure Shell
-  - Cron
-  - Copia de seguridad | Backup
-    - Regla 3-2-1 | 3-2-1 backup rule
-  - RAID
-  - LVM | Logical Volume Manager (Linux)
-  - ZFS
-  - Gestión de configuración | Configuration management
-    - Ansible | Ansible (software)
-  - Infraestructura como código | Infrastructure as code
-    - Terraform | Terraform (software)
-  - NixOS
-- Contenedores | Containers
-  - 1 · Imagen y proceso | Image and process
-  - 2 · Volúmenes y redes | Volumes and container networking
-  - 3 · Espacios de nombres y cgroups | Namespaces and cgroups
-  - 4 · Aislamiento y cuotas | Isolation and quotas
-  - 5 · Medir interferencia entre cargas | Noisy neighbor interference
-  - Contenedor | Containerization (computing)
-  - Docker | Docker (software)
-  - Imagen OCI | Open Container Initiative
-  - Dockerfile
-  - Espacios de nombres de Linux | Linux namespaces
-  - cgroups | Cgroups
-  - Podman
-  - Sistema de archivos por capas | Union mount
-  - Seguridad de contenedores | Container security
+  - 1 · Usuarios y permisos | Users and permissions {usuarios-y-permisos}
+    - Identidad Unix | Unix identity
+      - UID | UID {uid-a28}
+      - GID | GID {gid-a28}
+      - EUID | EUID
+      - EGID | EGID
+    - Permisos especiales | Special permissions
+      - setuid | setuid
+      - setgid | setgid
+      - sticky | sticky
+    - Política sudo | Sudo policy
+    - Administración de sistemas | System administrator
+    - systemd | Systemd
+    - SSH | Secure Shell
+  - 2 · Servicios y registros | Services and logs {servicios-y-registros}
+    - Unidad de servicio | Service unit
+    - Rotación de registros | Log rotation
+    - Syslog | Syslog
+    - journald | journald
+    - Registro del sistema | Syslog
+    - Gestión de paquetes | Package manager
+    - Cron | Cron
+  - 3 · Discos, volúmenes y copias | Disks, volumes and backups {discos-volumenes-y-copias}
+    - Volúmenes LVM | LVM volumes
+      - PV | PV
+      - VG | VG
+      - LV | LV
+    - RAID | RAID
+      - RAID0 | RAID0
+      - RAID1 | RAID1
+      - RAID5 | RAID5
+      - RAID6 | RAID6
+      - RAID10 | RAID10
+    - Respaldo | Backup
+      - Completo | Full backup
+      - Incremental | Incremental backup
+      - Diferencial | Differential backup
+    - Copia de seguridad | Backup
+      - Regla 3-2-1 | 3-2-1 backup rule
+    - LVM | Logical Volume Manager (Linux)
+    - ZFS | ZFS
+  - 4 · Automatización declarativa | Declarative automation {automatizacion-declarativa}
+    - Terraform · HCL | Terraform · HCL
+      - Terraform abspath … Terraform cidrhost | Terraform abspath … Terraform cidrhost
+        - Terraform abspath | Terraform abspath
+        - Terraform alltrue | Terraform alltrue
+        - Terraform anytrue | Terraform anytrue
+        - Terraform base64decode | Terraform base64decode
+        - Terraform base64encode | Terraform base64encode
+        - Terraform base64gzip | Terraform base64gzip
+        - Terraform basename | Terraform basename
+        - Terraform can | Terraform can
+        - Terraform ceil | Terraform ceil
+        - Terraform chomp | Terraform chomp
+        - Terraform chunklist | Terraform chunklist
+        - Terraform cidrhost | Terraform cidrhost
+      - Terraform cidrnetmask … Terraform element | Terraform cidrnetmask … Terraform element
+        - Terraform cidrnetmask | Terraform cidrnetmask
+        - Terraform cidrsubnet | Terraform cidrsubnet
+        - Terraform cidrsubnets | Terraform cidrsubnets
+        - Terraform coalesce | Terraform coalesce
+        - Terraform coalescelist | Terraform coalescelist
+        - Terraform compact | Terraform compact
+        - Terraform concat | Terraform concat
+        - Terraform contains | Terraform contains
+        - Terraform csvdecode | Terraform csvdecode
+        - Terraform dirname | Terraform dirname
+        - Terraform distinct | Terraform distinct
+        - Terraform element | Terraform element
+      - Terraform endswith … Terraform indent | Terraform endswith … Terraform indent
+        - Terraform endswith | Terraform endswith
+        - Terraform ephemeralasnull | Terraform ephemeralasnull
+        - Terraform file | Terraform file
+        - Terraform filebase64 | Terraform filebase64
+        - Terraform fileexists | Terraform fileexists
+        - Terraform fileset | Terraform fileset
+        - Terraform flatten | Terraform flatten
+        - Terraform floor | Terraform floor
+        - Terraform format | Terraform format
+        - Terraform formatdate | Terraform formatdate
+        - Terraform formatlist | Terraform formatlist
+        - Terraform indent | Terraform indent
+      - Terraform issensitive … Terraform matchkeys | Terraform issensitive … Terraform matchkeys
+        - Terraform issensitive | Terraform issensitive
+        - Terraform join | Terraform join
+        - Terraform jsondecode | Terraform jsondecode
+        - Terraform jsonencode | Terraform jsonencode
+        - Terraform keys | Terraform keys
+        - Terraform length | Terraform length
+        - Terraform list | Terraform list
+        - Terraform log | Terraform log
+        - Terraform lookup | Terraform lookup
+        - Terraform lower | Terraform lower
+        - Terraform map | Terraform map
+        - Terraform matchkeys | Terraform matchkeys
+      - Terraform max … Terraform regexall | Terraform max … Terraform regexall
+        - Terraform max | Terraform max
+        - Terraform merge | Terraform merge
+        - Terraform min | Terraform min
+        - Terraform nonsensitive | Terraform nonsensitive
+        - Terraform one | Terraform one
+        - Terraform parseint | Terraform parseint
+        - Terraform pathexpand | Terraform pathexpand
+        - Terraform plantimestamp | Terraform plantimestamp
+        - Terraform pow | Terraform pow
+        - Terraform range | Terraform range
+        - Terraform regex | Terraform regex
+        - Terraform regexall | Terraform regexall
+      - Terraform replace … Terraform startswith | Terraform replace … Terraform startswith
+        - Terraform replace | Terraform replace
+        - Terraform reverse | Terraform reverse
+        - Terraform sensitive | Terraform sensitive
+        - Terraform setintersection | Terraform setintersection
+        - Terraform setproduct | Terraform setproduct
+        - Terraform setsubtract | Terraform setsubtract
+        - Terraform setunion | Terraform setunion
+        - Terraform signum | Terraform signum
+        - Terraform slice | Terraform slice
+        - Terraform sort | Terraform sort
+        - Terraform split | Terraform split
+        - Terraform startswith | Terraform startswith
+      - Terraform strcontains … Terraform title | Terraform strcontains … Terraform title
+        - Terraform strcontains | Terraform strcontains
+        - Terraform strrev | Terraform strrev
+        - Terraform substr | Terraform substr
+        - Terraform sum | Terraform sum
+        - Terraform templatefile | Terraform templatefile
+        - Terraform templatestring | Terraform templatestring
+        - Terraform textdecodebase64 | Terraform textdecodebase64
+        - Terraform textencodebase64 | Terraform textencodebase64
+        - Terraform timeadd | Terraform timeadd
+        - Terraform timecmp | Terraform timecmp
+        - Terraform timestamp | Terraform timestamp
+        - Terraform title | Terraform title
+      - Terraform tobool … Terraform try | Terraform tobool … Terraform try
+        - Terraform tobool | Terraform tobool
+        - Terraform tolist | Terraform tolist
+        - Terraform tomap | Terraform tomap
+        - Terraform tonumber | Terraform tonumber
+        - Terraform toset | Terraform toset
+        - Terraform tostring | Terraform tostring
+        - Terraform transpose | Terraform transpose
+        - Terraform trim | Terraform trim
+        - Terraform trimprefix | Terraform trimprefix
+        - Terraform trimspace | Terraform trimspace
+        - Terraform trimsuffix | Terraform trimsuffix
+        - Terraform try | Terraform try
+      - Terraform type … Terraform zipmap | Terraform type … Terraform zipmap
+        - Terraform type | Terraform type
+        - Terraform upper | Terraform upper
+        - Terraform urlencode | Terraform urlencode
+        - Terraform uuid | Terraform uuid
+        - Terraform uuidv5 | Terraform uuidv5
+        - Terraform values | Terraform values
+        - Terraform yamldecode | Terraform yamldecode
+        - Terraform yamlencode | Terraform yamlencode
+        - Terraform zipmap | Terraform zipmap
+    - Ansible | Ansible {ansible-a28}
+    - OpenTofu | OpenTofu
+    - Puppet | Puppet
+    - Salt | Salt
+    - Gestión de configuración | Configuration management
+      - Ansible | Ansible (software)
+    - Infraestructura como código | Infrastructure as code
+      - Terraform | Terraform (software)
+    - NixOS | NixOS
+  - 5 · Ensayar recuperación completa | Full recovery drill {ensayar-recuperacion-completa}
+    - RPO | RPO
+    - RTO | RTO {rto-a28}
+    - Restauración puntual | Point-in-time recovery
+    - Bare-metal recovery | Bare-metal recovery
+- Contenedores | Containers {contenedores-infraestructura-nube-y-fiabilidad}
+  - 1 · Imagen y proceso | Image and process {imagen-y-proceso}
+    - OCI | OCI
+      - Image Spec | Image Spec
+      - Runtime Spec | Runtime Spec
+      - Distribution Spec | Distribution Spec
+    - Motor de contenedor | Container engine
+      - containerd | containerd
+      - CRI-O | CRI-O
+      - Podman | Podman {podman-a28}
+      - Docker | Docker {docker-a28}
+    - OverlayFS | OverlayFS
+    - Contenedor | Containerization (computing)
+    - Imagen OCI | Open Container Initiative
+  - 2 · Volúmenes y redes | Volumes and container networking {volumenes-y-redes}
+    - Red de contenedores | Container networks
+      - bridge | bridge
+      - macvlan | macvlan
+      - ipvlan | ipvlan
+      - host | host
+      - none | none
+    - Bind mount | Bind mount
+    - Volumen persistente | Persistent volume
+    - Docker | Docker (software)
+    - Dockerfile | Dockerfile
+  - 3 · Espacios de nombres y cgroups | Namespaces and cgroups {espacios-de-nombres-y-cgroups}
+    - Namespaces Linux | Linux namespaces
+      - pid | pid {pid-a28}
+      - net | net
+      - mnt | mnt
+      - ipc | ipc {ipc-a28}
+      - uts | uts
+      - user | user {user-a28}
+      - cgroup | cgroup
+      - time | time
+    - cgroups v2 | cgroups v2
+      - cpu.max | cpu.max
+      - memory.max | memory.max
+      - io.max | io.max
+      - pids.max | pids.max
+      - cpu.weight | cpu.weight
+    - Delegación de recursos | Resource delegation
+    - Espacios de nombres de Linux | Linux namespaces
+    - cgroups | Cgroups {cgroups-contenedores}
+  - 4 · Aislamiento y cuotas | Isolation and quotas {aislamiento-y-cuotas}
+    - Rootless | Rootless
+    - seccomp | seccomp {seccomp-a28}
+    - Capabilities | Capabilities
+    - RLIMIT | RLIMIT
+    - Podman | Podman
+    - Sistema de archivos por capas | Union mount
+  - 5 · Medir interferencia entre cargas | Noisy neighbor interference {medir-interferencia-entre-cargas}
+    - Noisy neighbor | Noisy neighbor
+    - Throttling | Throttling
+    - Presión de E/S | IO pressure
+    - Seguridad de contenedores | Container security
 - Nube | Cloud computing
-  - 1 · IaaS, PaaS y SaaS | IaaS, PaaS and SaaS
-  - 2 · Regiones y zonas | Regions and availability zones
-  - 3 · Balanceo y autoescalado | Load balancing and autoscaling
-  - 4 · Arquitecturas sin servidor | Serverless computing
-  - 5 · Comparar coste por solicitud | Cost per request
-  - Elasticidad | Elasticity (cloud computing)
-  - Orquestación de contenedores | Kubernetes
-  - Arquitectura de microservicios | Microservices
-  - Computación en la nube | Cloud computing
-  - Infraestructura como servicio | Infrastructure as a service
-  - Plataforma como servicio | Platform as a service
-  - Software como servicio | Software as a service
-  - Amazon Web Services
-  - Almacenamiento de objetos | Object storage
-    - Amazon S3
-  - Balanceador de carga | Load balancing (computing)
-  - Escalado automático | Autoscaling
-  - Computación sin servidor | Serverless computing
-  - Red de distribución de contenidos | Content delivery network
-  - Multinube | Multicloud
+  - 1 · IaaS, PaaS y SaaS | IaaS, PaaS and SaaS {iaas-paas-y-saas}
+    - Servicio de cómputo | Compute service
+    - Almacenamiento de objetos | Object storage
+      - Amazon S3 | Amazon S3
+    - Base gestionada | Managed database
+    - Infraestructura como servicio | Infrastructure as a service
+    - Software como servicio | Software as a service
+  - 2 · Regiones y zonas | Regions and availability zones {regiones-y-zonas}
+    - Zona de disponibilidad | Availability zone
+    - Región de nube | Cloud region
+    - Ubicación de borde | Edge location
+    - Orquestación de contenedores | Kubernetes
+    - Arquitectura de microservicios | Microservices
+  - 3 · Balanceo y autoescalado | Load balancing and autoscaling {balanceo-y-autoescalado}
+    - Balanceador L4 | Layer 4 load balancer
+    - Balanceador L7 | Layer 7 load balancer
+    - Escalado predictivo | Predictive scaling
+    - Elasticidad | Elasticity (cloud computing)
+    - Balanceador de carga | Load balancing (computing)
+    - Escalado automático | Autoscaling
+  - 4 · Arquitecturas sin servidor | Serverless computing {arquitecturas-sin-servidor}
+    - FaaS | FaaS
+    - Arranque frío | Cold start
+    - Concurrencia aprovisionada | Provisioned concurrency
+    - Computación en la nube | Cloud computing
+    - Plataforma como servicio | Platform as a service
+    - Computación sin servidor | Serverless computing
+    - Multinube | Multicloud
+  - 5 · Comparar coste por solicitud | Cost per request {comparar-coste-por-solicitud}
+    - Coste de egreso | Egress cost
+    - Facturación por invocación | Invocation billing
+    - GB-segundo | GB-second
+    - Amazon Web Services | Amazon Web Services
+    - Red de distribución de contenidos | Content delivery network {red-de-distribucion-de-contenidos-nube}
 - Orquestación | Container orchestration
-  - 1 · Estado deseado | Desired state
-  - 2 · Réplicas y servicios | Replicas and services
-  - 3 · Planificación y salud | Scheduling and health checks
-  - 4 · Operadores y reconciliación | Operators and reconciliation loop
-  - 5 · Analizar convergencia ante fallos | Convergence under failures
-  - Orquestación de contenedores | Orchestration (computing)
-  - Kubernetes
-    - Pod | Kubernetes pod
-    - Controlador | Kubernetes controller
-    - Helm | Helm (package manager)
-  - Malla de servicios | Service mesh
-  - Descubrimiento de servicios | Service discovery
-  - Bucle de reconciliación | Control loop
-  - etcd | Etcd
+  - 1 · Estado deseado | Desired state {estado-deseado}
+    - Kubernetes API | Kubernetes API
+      - K8s APIService … K8s ControllerRevision | K8s APIService … K8s ControllerRevision
+        - K8s APIService | K8s APIService
+        - K8s CSIDriver | K8s CSIDriver
+        - K8s CSINode | K8s CSINode
+        - K8s CSIStorageCapacity | K8s CSIStorageCapacity
+        - K8s CertificateSigningRequest | K8s CertificateSigningRequest
+        - K8s ClusterRole | K8s ClusterRole
+        - K8s ClusterRoleBinding | K8s ClusterRoleBinding
+        - K8s ClusterTrustBundle | K8s ClusterTrustBundle
+        - K8s ComponentStatus | K8s ComponentStatus
+        - K8s CompositePodGroup | K8s CompositePodGroup
+        - K8s ConfigMap | K8s ConfigMap
+        - K8s ControllerRevision | K8s ControllerRevision
+      - K8s CronJob … K8s FlowSchema | K8s CronJob … K8s FlowSchema
+        - K8s CronJob | K8s CronJob
+        - K8s CustomResourceDefinition | K8s CustomResourceDefinition
+        - K8s DaemonSet | K8s DaemonSet
+        - K8s Deployment | K8s Deployment
+        - K8s DeviceClass | K8s DeviceClass
+        - K8s DeviceTaintRule | K8s DeviceTaintRule
+        - K8s EndpointSlice | K8s EndpointSlice
+        - K8s Endpoints | K8s Endpoints
+        - K8s Event | K8s Event
+        - K8s Eviction | K8s Eviction
+        - K8s EvictionRequest | K8s EvictionRequest
+        - K8s FlowSchema | K8s FlowSchema
+      - K8s HorizontalPodAutoscaler … K8s Namespace | K8s HorizontalPodAutoscaler … K8s Namespace
+        - K8s HorizontalPodAutoscaler | K8s HorizontalPodAutoscaler
+        - K8s IPAddress | K8s IPAddress
+        - K8s Ingress | K8s Ingress
+        - K8s IngressClass | K8s IngressClass
+        - K8s Job | K8s Job
+        - K8s Lease | K8s Lease
+        - K8s LeaseCandidate | K8s LeaseCandidate
+        - K8s LimitRange | K8s LimitRange
+        - K8s MutatingAdmissionPolicy | K8s MutatingAdmissionPolicy
+        - K8s MutatingAdmissionPolicyBinding | K8s MutatingAdmissionPolicyBinding
+        - K8s MutatingWebhookConfiguration | K8s MutatingWebhookConfiguration
+        - K8s Namespace | K8s Namespace
+      - K8s NetworkPolicy … K8s ReplicaSet | K8s NetworkPolicy … K8s ReplicaSet
+        - K8s NetworkPolicy | K8s NetworkPolicy
+        - K8s Node | K8s Node
+        - K8s PersistentVolume | K8s PersistentVolume
+        - K8s PersistentVolumeClaim | K8s PersistentVolumeClaim
+        - K8s Pod | K8s Pod
+        - K8s PodCertificateRequest | K8s PodCertificateRequest
+        - K8s PodDisruptionBudget | K8s PodDisruptionBudget
+        - K8s PodGroup | K8s PodGroup
+        - K8s PodTemplate | K8s PodTemplate
+        - K8s PriorityClass | K8s PriorityClass
+        - K8s PriorityLevelConfiguration | K8s PriorityLevelConfiguration
+        - K8s ReplicaSet | K8s ReplicaSet
+      - K8s ReplicationController … K8s ServiceAccount | K8s ReplicationController … K8s ServiceAccount
+        - K8s ReplicationController | K8s ReplicationController
+        - K8s ResourceClaim | K8s ResourceClaim
+        - K8s ResourceClaimTemplate | K8s ResourceClaimTemplate
+        - K8s ResourcePoolStatusRequest | K8s ResourcePoolStatusRequest
+        - K8s ResourceQuota | K8s ResourceQuota
+        - K8s ResourceSlice | K8s ResourceSlice
+        - K8s Role | K8s Role
+        - K8s RoleBinding | K8s RoleBinding
+        - K8s RuntimeClass | K8s RuntimeClass
+        - K8s Secret | K8s Secret
+        - K8s Service | K8s Service
+        - K8s ServiceAccount | K8s ServiceAccount
+      - K8s ServiceCIDR … K8s Workload | K8s ServiceCIDR … K8s Workload
+        - K8s ServiceCIDR | K8s ServiceCIDR
+        - K8s StatefulSet | K8s StatefulSet
+        - K8s StorageClass | K8s StorageClass
+        - K8s StorageVersion | K8s StorageVersion
+        - K8s StorageVersionMigration | K8s StorageVersionMigration
+        - K8s ValidatingAdmissionPolicy | K8s ValidatingAdmissionPolicy
+        - K8s ValidatingAdmissionPolicyBinding | K8s ValidatingAdmissionPolicyBinding
+        - K8s ValidatingWebhookConfiguration | K8s ValidatingWebhookConfiguration
+        - K8s VolumeAttachment | K8s VolumeAttachment
+        - K8s VolumeAttributesClass | K8s VolumeAttributesClass
+        - K8s Workload | K8s Workload
+    - Manifiesto declarativo | Declarative manifest
+    - Objeto de estado | Status object
+    - Kubernetes | Kubernetes
+      - Pod | Kubernetes pod
+      - Controlador | Kubernetes controller
+      - Helm | Helm (package manager)
+  - 2 · Réplicas y servicios | Replicas and services {replicas-y-servicios}
+    - Controlador de réplicas | Replica controller
+    - Tipos de Service | Service types
+      - ClusterIP | ClusterIP
+      - NodePort | NodePort
+      - LoadBalancer | LoadBalancer
+      - ExternalName | ExternalName
+    - Descubrimiento DNS | DNS service discovery
+    - Orquestación de contenedores | Orchestration (computing) {orquestacion-de-contenedores-orquestacion}
+    - Malla de servicios | Service mesh
+    - Descubrimiento de servicios | Service discovery
+  - 3 · Planificación y salud | Scheduling and health checks {planificacion-y-salud}
+    - Sondas de salud | Health probes
+      - readinessProbe | readinessProbe
+      - livenessProbe | livenessProbe
+      - startupProbe | startupProbe
+    - Afinidad de nodo | Node affinity
+    - Taints | Taints
+    - Tolerations | Tolerations
+  - 4 · Operadores y reconciliación | Operators and reconciliation loop {operadores-y-reconciliacion}
+    - CRD | CRD
+    - Webhook de admisión | Admission webhook
+    - Cola de reconciliación | Reconciliation queue
+    - Finalizadores | Finalizers
+    - Bucle de reconciliación | Control loop
+  - 5 · Analizar convergencia ante fallos | Convergence under failures {analizar-convergencia-ante-fallos}
+    - Etcd watch | Etcd watch
+    - Tiempo de reconciliación | Reconciliation latency
+    - Reintentos del controlador | Controller retries
+    - etcd | Etcd
 - Entrega | Continuous delivery
-  - 1 · Pruebas automáticas | Automated tests
-  - 2 · Integración continua | Continuous integration
-  - 3 · Artefactos versionados | Versioned artifacts
-  - 4 · Canarios y reversión | Canary releases and rollback
-  - 5 · Medir tasas de cambio fallido | Change failure rate
-  - Entrega continua | Continuous delivery
-  - Despliegue continuo | Continuous deployment
-  - GitHub Actions
-  - DevOps
-  - Despliegue azul-verde | Blue–green deployment
-  - Despliegue canario | Feature toggle
-  - GitOps
-  - Métricas DORA | DevOps Research and Assessment
+  - 1 · Pruebas automáticas | Automated tests {pruebas-automaticas}
+    - Prueba de humo | Smoke testing
+    - Prueba de regresión | Regression test
+    - Informe JUnit XML | JUnit XML report
+    - DevOps | DevOps {devops-entrega}
+    - GitOps | GitOps
+  - 2 · Integración continua | Continuous integration {integracion-continua-entrega}
+    - GitLab CI/CD · YAML | GitLab CI/CD · YAML
+      - GitLab default … GitLab cache | GitLab default … GitLab cache
+        - GitLab default | GitLab default
+        - GitLab include | GitLab include
+        - GitLab stages | GitLab stages
+        - GitLab workflow | GitLab workflow
+        - GitLab spec | GitLab spec
+        - GitLab after_script | GitLab after_script
+        - GitLab allow_failure | GitLab allow_failure
+        - GitLab artifacts | GitLab artifacts
+        - GitLab before_script | GitLab before_script
+        - GitLab cache | GitLab cache
+      - GitLab coverage … GitLab image | GitLab coverage … GitLab image
+        - GitLab coverage | GitLab coverage
+        - GitLab dast_configuration | GitLab dast_configuration
+        - GitLab dependencies | GitLab dependencies
+        - GitLab description | GitLab description
+        - GitLab environment | GitLab environment
+        - GitLab extends | GitLab extends
+        - GitLab hooks | GitLab hooks
+        - GitLab identity | GitLab identity
+        - GitLab id_tokens | GitLab id_tokens
+        - GitLab image | GitLab image
+      - GitLab inputs … GitLab rules | GitLab inputs … GitLab rules
+        - GitLab inputs | GitLab inputs
+        - GitLab inherit | GitLab inherit
+        - GitLab interruptible | GitLab interruptible
+        - GitLab needs | GitLab needs
+        - GitLab pages | GitLab pages
+        - GitLab parallel | GitLab parallel
+        - GitLab release | GitLab release
+        - GitLab resource_group | GitLab resource_group
+        - GitLab retry | GitLab retry
+        - GitLab rules | GitLab rules
+      - GitLab run … GitLab start_in | GitLab run … GitLab start_in
+        - GitLab run | GitLab run
+        - GitLab script | GitLab script
+        - GitLab secrets | GitLab secrets
+        - GitLab services | GitLab services
+        - GitLab stage | GitLab stage
+        - GitLab tags | GitLab tags
+        - GitLab timeout | GitLab timeout
+        - GitLab trigger | GitLab trigger
+        - GitLab when | GitLab when
+        - GitLab start_in | GitLab start_in
+    - GitHub Actions | GitHub Actions
+    - Jenkins | Jenkins
+    - Buildkite | Buildkite
+    - Entrega continua | Continuous delivery
+    - Despliegue continuo | Continuous deployment
+  - 3 · Artefactos versionados | Versioned artifacts {artefactos-versionados}
+    - Registro de paquetes | Package registry
+    - SBOM | SBOM {sbom-a28}
+      - SPDX | SPDX {spdx-a28}
+      - CycloneDX | CycloneDX {cyclonedx-a28}
+    - Inmutabilidad de artefactos | Artifact immutability
+    - Despliegue azul-verde | Blue–green deployment
+    - Despliegue canario | Feature toggle
+    - Métricas DORA | DevOps Research and Assessment
+  - 4 · Canarios y reversión | Canary releases and rollback {canarios-y-reversion}
+    - Blue-green | Blue-green
+    - Canary release | Canary release
+    - Feature flag | Feature flag
+    - Argo Rollouts | Argo Rollouts
+  - 5 · Medir tasas de cambio fallido | Change failure rate {medir-tasas-de-cambio-fallido}
+    - Frecuencia de despliegue | Deployment frequency
+    - Tiempo de entrega | Lead time for changes
+    - Tasa de fallo de cambios | Change failure rate
+    - Tasa de recuperación | Recovery rate
 - SRE | Site reliability engineering
-  - 1 · Métricas y registros | Metrics and logs
-  - 2 · SLI y SLO | SLI and SLO
-  - 3 · Trazas y alertas | Distributed tracing and alerting
-  - 4 · Presupuesto de error e incidentes | Error budget and incident management
-  - 5 · Validar un objetivo con datos | Validating an objective with data
-  - Ingeniería de fiabilidad de sitios | Site reliability engineering
-  - Observabilidad | Observability (software)
-  - Indicador de nivel de servicio | Service level indicator
-  - Objetivo de nivel de servicio | Service-level objective
-  - Acuerdo de nivel de servicio | Service-level agreement
-  - Presupuesto de error | Error budget
-  - Prometheus | Prometheus (software)
-  - Grafana
-  - OpenTelemetry
-  - Trazado distribuido | Tracing (software)
-  - Gestión de incidentes | Incident management
-  - Postmortem sin culpables | Postmortem documentation
-  - Ingeniería del caos | Chaos engineering
+  - 1 · Métricas y registros | Metrics and logs {metricas-y-registros}
+    - Tipos Prometheus | Prometheus metric types
+      - Counter | Counter
+      - Gauge | Gauge
+      - Histogram | Histogram
+      - Summary | Summary
+    - Registro estructurado | Structured log
+    - OpenTelemetry | OpenTelemetry
+    - Ingeniería de fiabilidad de sitios | Site reliability engineering
+    - Observabilidad | Observability (software) {observabilidad-sre}
+    - Grafana | Grafana
+  - 2 · SLI y SLO | SLI and SLO {sli-y-slo}
+    - Indicador de latencia | Latency SLI
+    - Indicador de servicio correcto | Success SLI
+    - Ventana de cumplimiento | Compliance window
+    - Prometheus | Prometheus (software)
+  - 3 · Trazas y alertas | Distributed tracing and alerting {trazas-y-alertas}
+    - Span | Span
+    - Trace ID | Trace ID
+    - Alerta de consumo rápido | Fast-burn alert
+    - Alerta multiventana | Multiwindow alert
+    - Indicador de nivel de servicio | Service level indicator
+    - Acuerdo de nivel de servicio | Service-level agreement
+    - Trazado distribuido | Tracing (software)
+  - 4 · Presupuesto de error e incidentes | Error budget and incident management {presupuesto-de-error-e-incidentes}
+    - Tasa de consumo | Burn rate
+    - Política de presupuesto | Error budget policy
+    - Análisis posterior | Postmortem
+    - Presupuesto de error | Error budget
+    - Gestión de incidentes | Incident management
+    - Postmortem sin culpables | Postmortem documentation
+    - Ingeniería del caos | Chaos engineering
+  - 5 · Validar un objetivo con datos | Validating an objective with data {validar-un-objetivo-con-datos}
+    - PromQL | PromQL {promql-a28}
+      - rate | rate
+      - increase | increase
+      - histogram_quantile | histogram_quantile
+      - sum_over_time | sum_over_time
+      - avg_over_time | avg_over_time
+    - Monitoreo sintético | Synthetic monitoring
+    - Monitoreo real | Real user monitoring
+    - Objetivo de nivel de servicio | Service-level objective
 - Sostenibilidad | Sustainable computing
-  - 1 · Consumo y coste | Consumption and cost
-  - 2 · Dimensionamiento | Right-sizing
-  - 3 · Utilización y capacidad | Utilization and capacity planning
-  - 4 · Energía y huella de carbono | Energy and carbon footprint
-  - 5 · Comparar impacto por tarea útil | Impact per unit of useful work
-  - Computación verde | Green computing
-  - PUE | Power usage effectiveness
-  - Centro de datos | Data center
-  - Huella de carbono del software | Carbon footprint
-  - FinOps
-  - Planificación de capacidad | Capacity planning
+  - 1 · Consumo y coste | Consumption and cost {consumo-y-coste}
+    - Coste unitario | Unit cost {coste-unitario-a28}
+    - kWh | kWh
+    - FinOps | FinOps
+  - 2 · Dimensionamiento | Right-sizing {dimensionamiento}
+    - Sobredimensionamiento | Overprovisioning
+    - Instancia reservada | Reserved instance
+    - Instancia interrumpible | Spot instance
+    - Computación verde | Green computing
+  - 3 · Utilización y capacidad | Utilization and capacity planning {utilizacion-y-capacidad}
+    - Capacidad ociosa | Idle capacity
+    - Consolidación de cargas | Workload consolidation
+    - Perfil de utilización | Utilization profile
+    - Centro de datos | Data center
+    - Planificación de capacidad | Capacity planning
+  - 4 · Energía y huella de carbono | Energy and carbon footprint {energia-y-huella-de-carbono}
+    - PUE | Power usage effectiveness
+    - WUE | WUE
+    - CUE | CUE
+    - Emisiones incorporadas | Embodied carbon
+    - Huella de carbono del software | Carbon footprint
+  - 5 · Comparar impacto por tarea útil | Impact per unit of useful work {comparar-impacto-por-tarea-util}
+    - SCI | SCI {sci-a28}
+    - Carbon-aware scheduling | Carbon-aware scheduling
+    - CO2e por transacción | CO2e per transaction

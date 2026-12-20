@@ -1,4 +1,4 @@
-# Informe del temario · Sistemas, redes y almacenamiento
+# Informe del temario · Ingeniería de software, infraestructura y datos
 
 Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluyen su nodo de cabecera. Las fuentes se cuentan por separado. El punto de partida es el commit `baddd98`.
 
@@ -8,24 +8,24 @@ Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluye
 | Áreas | 48 | 77 |
 | Subtemas | 309 | 491 |
 | Niveles | 1545 | 2455 |
-| Conceptos | 3589 | 10537 |
-| Temas | 5501 | 13572 |
+| Conceptos | 3589 | 12715 |
+| Temas | 5501 | 15750 |
 | Profundidad desde la raíz | 10 | 11 |
-| Niveles sin hijos | 1537 | 1081 |
-| Niveles con menos de tres hijos | 1542 | 1084 |
-| Subtemas con menos de 25 temas | 283 | 211 |
-| Nodos con más de doce hijos | 231 | 107 |
-| Conceptos directamente bajo subtema | 3038 | 1349 |
-| Títulos de concepto en varias áreas | 79 | 218 |
-| Fuentes | 221 | 421 |
+| Niveles sin hijos | 1537 | 826 |
+| Niveles con menos de tres hijos | 1542 | 829 |
+| Subtemas con menos de 25 temas | 283 | 161 |
+| Nodos con más de doce hijos | 231 | 80 |
+| Conceptos directamente bajo subtema | 3038 | 1027 |
+| Títulos de concepto en varias áreas | 79 | 254 |
+| Fuentes | 221 | 434 |
 
 ## Distribución por unidad
 
 | Unidad | Mínimo anterior / actual | Mediana anterior / actual | Máximo anterior / actual |
 | --- | --- | --- | --- |
-| grupo | 183 / 38 | 648 / 1155 | 1118 / 2598 |
-| area | 52 / 37 | 111.0 / 157 | 212 / 599 |
-| subtema | 8 / 6 | 17 / 26 | 41 / 212 |
+| grupo | 183 / 38 | 648 / 1456 | 1118 / 2850 |
+| area | 52 / 37 | 111.0 / 158 | 212 / 599 |
+| subtema | 8 / 6 | 17 / 26 | 41 / 361 |
 
 [Desglose completo por grupo, área y subtema](conteos.md) · [Matriz de cobertura y criterios de asignación](cobertura.md) · [Lenguajes y formatos](lenguajes.md).
 
@@ -59,15 +59,19 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | AND | 19, 56 | Hoja en contextos distintos, revisar sinonimia |
 | ARM | 19, 51 | Desarrollo en 51 y referencias locales |
 | Abstracción | 01, 25 | Hoja en contextos distintos, revisar sinonimia |
+| Acción correctiva | 29, 57 | Hoja en contextos distintos, revisar sinonimia |
 | Active | 20, 22 | Hoja en contextos distintos, revisar sinonimia |
 | Acuerdo uniforme | 24, 70 | Hoja en contextos distintos, revisar sinonimia |
 | Alfabeto | 01, 13 | Hoja en contextos distintos, revisar sinonimia |
 | Algoritmo | 01, 10 | Hoja en contextos distintos, revisar sinonimia |
 | Algoritmo de Euclides | 04, 12 | Hoja en contextos distintos, revisar sinonimia |
 | Análisis de alias | 15, 26 | Desarrollo en 15 y referencias locales |
+| Análisis de causa raíz | 57, 73 | Hoja en contextos distintos, revisar sinonimia |
+| Análisis de sensibilidad | 30, 48 | Hoja en contextos distintos, revisar sinonimia |
 | Análisis dimensional | 02, 16 | Hoja en contextos distintos, revisar sinonimia |
 | Asociatividad | 04, 19 | Hoja en contextos distintos, revisar sinonimia |
 | Ataque de canal lateral | 19, 29 | Hoja en contextos distintos, revisar sinonimia |
+| Avro | 24, 30 | Hoja en contextos distintos, revisar sinonimia |
 | BF16 | 19, 38 | Hoja en contextos distintos, revisar sinonimia |
 | BLAS | 21, 51 | Hoja en contextos distintos, revisar sinonimia |
 | Banco de pruebas de rendimiento | 19, 48 | Hoja en contextos distintos, revisar sinonimia |
@@ -89,22 +93,29 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Cláusula de Horn | 03, 51 | Hoja en contextos distintos, revisar sinonimia |
 | Coloreado de grafos | 13, 15 | Hoja en contextos distintos, revisar sinonimia |
 | Comparar e intercambiar | 19, 21 | Hoja en contextos distintos, revisar sinonimia |
+| Compatibilidad electromagnética | 58, 69 | Hoja en contextos distintos, revisar sinonimia |
 | Compilación cruzada | 15, 42 | Hoja en contextos distintos, revisar sinonimia |
 | Constante | 02, 12 | Hoja en contextos distintos, revisar sinonimia |
+| Contenedor | 25, 28 | Hoja en contextos distintos, revisar sinonimia |
 | Contraejemplo | 03, 48 | Hoja en contextos distintos, revisar sinonimia |
 | Control de versiones | 10, 25 | Desarrollo en 10 y referencias locales |
 | Controlabilidad | 43, 56 | Hoja en contextos distintos, revisar sinonimia |
 | Convolución | 35, 40 | Hoja en contextos distintos, revisar sinonimia |
+| Cookie de sesión | 27, 68 | Hoja en contextos distintos, revisar sinonimia |
 | Coq | 03, 26 | Hoja en contextos distintos, revisar sinonimia |
 | Correspondencia de Curry-Howard | 03, 26 | Hoja en contextos distintos, revisar sinonimia |
+| Coste unitario | 12, 28 | Hoja en contextos distintos, revisar sinonimia |
+| Criterio de salida | 58, 71 | Hoja en contextos distintos, revisar sinonimia |
 | Cuantización | 17, 38 | Desarrollo en 38 y referencias locales |
+| CycloneDX | 28, 71 | Hoja en contextos distintos, revisar sinonimia |
 | Código Gray | 17, 18 | Hoja en contextos distintos, revisar sinonimia |
 | D | 18, 20 | Hoja en contextos distintos, revisar sinonimia |
 | DPLL | 03, 33 | Hoja en contextos distintos, revisar sinonimia |
 | Datalog | 33, 51 | Desarrollo en 51 y referencias locales |
 | Decodificación | 18, 19 | Hoja en contextos distintos, revisar sinonimia |
 | Demostración matemática | 03, 48 | Hoja en contextos distintos, revisar sinonimia |
-| Dependencia transitiva | 23, 71 | Hoja en contextos distintos, revisar sinonimia |
+| Dependencia funcional | 23, 58 | Hoja en contextos distintos, revisar sinonimia |
+| Dependencia transitiva | 23, 25, 71 | Hoja en contextos distintos, revisar sinonimia |
 | Desbordamiento de búfer | 11, 29 | Hoja en contextos distintos, revisar sinonimia |
 | Desfase de reloj | 18, 73 | Hoja en contextos distintos, revisar sinonimia |
 | DevOps | 25, 28 | Hoja en contextos distintos, revisar sinonimia |
@@ -126,6 +137,7 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Estabilidad de Lyapunov | 05, 43 | Hoja en contextos distintos, revisar sinonimia |
 | Estado de proceso | 20, 73 | Desarrollo en 20 y referencias locales |
 | Estadística descriptiva | 07, 30 | Hoja en contextos distintos, revisar sinonimia |
+| Event | 27, 55 | Hoja en contextos distintos, revisar sinonimia |
 | Expresiones regulares | 10, 51 | Desarrollo en 51 y referencias locales |
 | FCFS | 20, 77 | Hoja en contextos distintos, revisar sinonimia |
 | FETCH | 22, 23 | Hoja en contextos distintos, revisar sinonimia |
@@ -142,6 +154,7 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | GCC | 11, 15 | Hoja en contextos distintos, revisar sinonimia |
 | GET | 22, 23 | Hoja en contextos distintos, revisar sinonimia |
 | GPGPU | 19, 21 | Hoja en contextos distintos, revisar sinonimia |
+| Gestión de incidentes | 28, 59 | Hoja en contextos distintos, revisar sinonimia |
 | Go | 14, 51 | Desarrollo en 51 y referencias locales |
 | GraphQL | 27, 51 | Desarrollo en 51 y referencias locales |
 | HTML | 27, 51 | Revisar desarrollo múltiple |
@@ -178,7 +191,9 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | OCaml | 14, 51 | Desarrollo en 51 y referencias locales |
 | OR | 19, 56 | Hoja en contextos distintos, revisar sinonimia |
 | Observabilidad | 25, 28, 43 | Hoja en contextos distintos, revisar sinonimia |
+| PATCH | 22, 25 | Hoja en contextos distintos, revisar sinonimia |
 | PEP | 51, 68 | Hoja en contextos distintos, revisar sinonimia |
+| PV | 28, 57 | Hoja en contextos distintos, revisar sinonimia |
 | Paginación | 19, 20 | Hoja en contextos distintos, revisar sinonimia |
 | Parada segura | 56, 70 | Hoja en contextos distintos, revisar sinonimia |
 | Paradoja de Simpson | 07, 30 | Hoja en contextos distintos, revisar sinonimia |
@@ -190,6 +205,8 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Programación estructurada | 10, 14 | Hoja en contextos distintos, revisar sinonimia |
 | Programación orientada a eventos | 14, 27 | Hoja en contextos distintos, revisar sinonimia |
 | Prolog | 33, 51 | Desarrollo en 51 y referencias locales |
+| PromQL | 23, 28 | Desarrollo en 28 y referencias locales |
+| Propietario de servicio | 59, 73 | Hoja en contextos distintos, revisar sinonimia |
 | Préstamo compartido | 14, 71 | Hoja en contextos distintos, revisar sinonimia |
 | Préstamo exclusivo | 14, 71 | Hoja en contextos distintos, revisar sinonimia |
 | Puerta NAND | 18, 19 | Desarrollo en 19 y referencias locales |
@@ -197,7 +214,10 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Python | 10, 14, 51 | Desarrollo en 51 y referencias locales |
 | R | 19, 20, 51 | Desarrollo en 51 y referencias locales |
 | RISC-V | 19, 51 | Desarrollo en 51 y referencias locales |
+| RTO | 22, 28 | Hoja en contextos distintos, revisar sinonimia |
 | Red de distribución de contenidos | 22, 28 | Hoja en contextos distintos, revisar sinonimia |
+| Registro de cambios | 30, 73 | Hoja en contextos distintos, revisar sinonimia |
+| Registro de eventos | 10, 59 | Hoja en contextos distintos, revisar sinonimia |
 | Registro de revisión | 56, 71 | Hoja en contextos distintos, revisar sinonimia |
 | Regla de la cadena | 05, 35, 67 | Hoja en contextos distintos, revisar sinonimia |
 | Regla del cociente | 04, 05 | Hoja en contextos distintos, revisar sinonimia |
@@ -205,12 +225,18 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Resolutor recursivo | 22, 69 | Hoja en contextos distintos, revisar sinonimia |
 | Retículo | 04, 26 | Hoja en contextos distintos, revisar sinonimia |
 | Revisión periódica | 29, 77 | Hoja en contextos distintos, revisar sinonimia |
+| Revisión por pares | 25, 71 | Hoja en contextos distintos, revisar sinonimia |
 | Rust | 14, 51 | Desarrollo en 51 y referencias locales |
 | S | 19, 20 | Hoja en contextos distintos, revisar sinonimia |
 | S4 | 37, 51 | Hoja en contextos distintos, revisar sinonimia |
+| SBOM | 28, 29 | Desarrollo en 28 y referencias locales |
+| SCI | 28, 56 | Hoja en contextos distintos, revisar sinonimia |
+| SD | 19, 58 | Hoja en contextos distintos, revisar sinonimia |
 | SELECT | 22, 23 | Hoja en contextos distintos, revisar sinonimia |
 | SOAR | 33, 73 | Hoja en contextos distintos, revisar sinonimia |
 | SPARQL | 36, 51 | Hoja en contextos distintos, revisar sinonimia |
+| SPDX | 28, 71 | Hoja en contextos distintos, revisar sinonimia |
+| SPI | 42, 57 | Hoja en contextos distintos, revisar sinonimia |
 | SPICE | 16, 53 | Hoja en contextos distintos, revisar sinonimia |
 | SQLite | 23, 27 | Hoja en contextos distintos, revisar sinonimia |
 | STREAM | 19, 22 | Hoja en contextos distintos, revisar sinonimia |
@@ -223,6 +249,7 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Signo y magnitud | 18, 50 | Hoja en contextos distintos, revisar sinonimia |
 | Sintaxis | 01, 14 | Hoja en contextos distintos, revisar sinonimia |
 | Sistema autónomo | 22, 69 | Hoja en contextos distintos, revisar sinonimia |
+| Stub | 22, 25 | Hoja en contextos distintos, revisar sinonimia |
 | Superposición | 39, 46 | Hoja en contextos distintos, revisar sinonimia |
 | SystemVerilog | 18, 51 | Hoja en contextos distintos, revisar sinonimia |
 | T | 18, 20 | Hoja en contextos distintos, revisar sinonimia |
@@ -236,6 +263,8 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Teoría de colas | 07, 22 | Hoja en contextos distintos, revisar sinonimia |
 | ThreadSanitizer | 11, 21 | Hoja en contextos distintos, revisar sinonimia |
 | Tiempo de inactividad | 21, 68 | Hoja en contextos distintos, revisar sinonimia |
+| Tiempo de proceso | 30, 77 | Hoja en contextos distintos, revisar sinonimia |
+| Tiempo máximo tolerable | 59, 73 | Hoja en contextos distintos, revisar sinonimia |
 | Tipo primitivo | 10, 14 | Hoja en contextos distintos, revisar sinonimia |
 | Transformada rápida de Fourier | 12, 17 | Hoja en contextos distintos, revisar sinonimia |
 | TrueTime | 23, 24 | Hoja en contextos distintos, revisar sinonimia |
@@ -245,26 +274,33 @@ La lista distingue etiquetas idénticas de equivalencias semánticas. Las hojas 
 | Uniones | 11, 23 | Hoja en contextos distintos, revisar sinonimia |
 | VHDL | 18, 51 | Desarrollo en 51 y referencias locales |
 | Validez de consenso | 24, 70 | Hoja en contextos distintos, revisar sinonimia |
-| Ventana deslizante | 12, 22 | Hoja en contextos distintos, revisar sinonimia |
+| Ventana deslizante | 12, 22, 30 | Hoja en contextos distintos, revisar sinonimia |
 | Verilator | 18, 51 | Hoja en contextos distintos, revisar sinonimia |
 | Verilog | 18, 51 | Desarrollo en 51 y referencias locales |
 | Visualización de datos | 30, 31 | Hoja en contextos distintos, revisar sinonimia |
 | Warp | 19, 21 | Hoja en contextos distintos, revisar sinonimia |
 | World Wide Web | 01, 27 | Hoja en contextos distintos, revisar sinonimia |
 | Yosys | 18, 51 | Hoja en contextos distintos, revisar sinonimia |
+| Z | 20, 26 | Hoja en contextos distintos, revisar sinonimia |
 | Zig | 14, 51 | Desarrollo en 51 y referencias locales |
 | cd | 10, 16 | Hoja en contextos distintos, revisar sinonimia |
 | cgroups | 20, 28 | Hoja en contextos distintos, revisar sinonimia |
+| display | 10, 27 | Hoja en contextos distintos, revisar sinonimia |
 | eBPF | 20, 22 | Hoja en contextos distintos, revisar sinonimia |
 | epoll | 11, 20 | Desarrollo en 11 y referencias locales |
-| float | 10, 11 | Hoja en contextos distintos, revisar sinonimia |
+| float | 10, 11, 27 | Hoja en contextos distintos, revisar sinonimia |
 | fsync | 11, 20 | Hoja en contextos distintos, revisar sinonimia |
 | gRPC | 24, 27 | Desarrollo en 24 y referencias locales |
 | int | 10, 11 | Hoja en contextos distintos, revisar sinonimia |
+| pid | 20, 28 | Hoja en contextos distintos, revisar sinonimia |
+| pytest | 10, 25 | Desarrollo en 10 y referencias locales |
 | seL4 | 20, 26 | Hoja en contextos distintos, revisar sinonimia |
+| seccomp | 28, 29 | Hoja en contextos distintos, revisar sinonimia |
+| select | 11, 27 | Hoja en contextos distintos, revisar sinonimia |
 | static | 11, 21 | Hoja en contextos distintos, revisar sinonimia |
 | strace | 11, 20 | Hoja en contextos distintos, revisar sinonimia |
 | systemd | 20, 28 | Desarrollo en 20 y referencias locales |
+| user | 20, 28 | Hoja en contextos distintos, revisar sinonimia |
 | vDSO | 11, 20 | Hoja en contextos distintos, revisar sinonimia |
 | waitpid | 11, 20 | Hoja en contextos distintos, revisar sinonimia |
 | x86-64 | 19, 51 | Desarrollo en 51 y referencias locales |

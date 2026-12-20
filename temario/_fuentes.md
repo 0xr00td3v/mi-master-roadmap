@@ -419,3 +419,16 @@
 419. [libuv · API documentation](https://docs.libuv.org/en/v1.x/) — web · Inglés
 420. [NIST · Assessing Product Reliability](https://www.itl.nist.gov/div898/handbook/apr/apr.htm) — web · Inglés
 421. [SimPy · API reference](https://simpy.readthedocs.io/en/latest/api_reference/index.html) — web · Inglés
+422. [MDN · CSS properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties) — web · Inglés
+423. [MDN · Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) — web · Inglés
+424. [Kubernetes · API reference](https://kubernetes.io/docs/reference/kubernetes-api/) — web · Inglés
+425. [Terraform · Built-in functions](https://developer.hashicorp.com/terraform/language/functions) — web · Inglés
+426. [GitLab · CI/CD YAML reference](https://docs.gitlab.com/ci/yaml/) — web · Inglés
+427. [pandas · DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) — web · Inglés
+428. [Apache Arrow · Data types and schemas](https://arrow.apache.org/docs/python/api/datatypes.html) — web · Inglés
+429. [PySpark · SQL functions](https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/functions.html) — web · Inglés
+430. [Microsoft Research · Z3 Guide](https://microsoft.github.io/z3guide/) — web · Inglés
+431. [Schema.org · Product](https://schema.org/Product) — web · Inglés
+432. [Schema.org · Offer](https://schema.org/Offer) — web · Inglés
+433. [Schema.org · Order](https://schema.org/Order) — web · Inglés
+434. [Schema.org · Invoice](https://schema.org/Invoice) — web · Inglés

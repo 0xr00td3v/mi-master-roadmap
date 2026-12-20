@@ -8,38 +8,165 @@ materiales: 4, 125, 133
 # Gestión, calidad y economía del software | Software management, quality and economics
 
 - Configuración del software | Software configuration management
-  - 1 · Elementos de configuración | Configuration item
-  - 2 · Líneas base | Baseline (configuration management)
-  - 3 · Control de cambios | Change control
-  - 4 · Auditoría de configuración | Configuration audit
-  - 5 · Reconstruir una entrega | Release reconstruction
+  - 1 · Elementos de configuración | Configuration item {elementos-de-configuracion}
+    - Elemento fuente | Source item
+    - Artefacto construido | Build artifact
+    - Parámetro configurable | Configurable parameter
+    - Identificador de versión | Version identifier
+  - 2 · Líneas base | Baseline (configuration management) {lineas-base}
+    - Base funcional | Functional baseline
+    - Base asignada | Allocated baseline
+    - Base de producto | Product baseline
+    - Base de entrega | Release baseline
+  - 3 · Control de cambios | Change control {control-de-cambios}
+    - Solicitud de cambio | Change request
+    - Comité de cambios | Change control board
+    - Análisis de dependencia | Dependency analysis
+    - Estado de aprobación | Approval status
+  - 4 · Auditoría de configuración | Configuration audit {auditoria-de-configuracion}
+    - Auditoría funcional | Functional configuration audit
+    - Auditoría física | Physical configuration audit
+    - Registro de configuración | Configuration record
+    - Discrepancia de versión | Version discrepancy
+  - 5 · Reconstruir una entrega | Release reconstruction {reconstruir-una-entrega}
+    - Etiqueta de versión | Version tag
+    - Manifiesto de entrega | Release manifest
+    - Proveniencia de construcción | Build provenance
+    - Dependencias fijadas | Pinned dependencies
 - Dirección de proyectos | Project management
-  - 1 · Alcance del proyecto | Project scope
-  - 2 · Desglose del trabajo | Work breakdown structure
-  - 3 · Camino crítico | Critical path method
-  - 4 · Valor ganado | Earned value management
-  - 5 · Comparar desviaciones de plazo | Schedule variance
+  - 1 · Alcance del proyecto | Project scope {alcance-del-proyecto}
+    - Acta de proyecto | Project charter
+    - Entregable | Deliverable
+    - Exclusión de alcance | Scope exclusion
+    - Criterio de cierre | Closure criterion
+  - 2 · Desglose del trabajo | Work breakdown structure {desglose-del-trabajo}
+    - Paquete de trabajo | Work package
+    - WBS | WBS
+    - Diccionario WBS | WBS dictionary
+    - Cuenta de control | Control account
+  - 3 · Camino crítico | Critical path method {camino-critico}
+    - CPM | CPM
+    - Inicio temprano | Early start
+    - Final tardío | Late finish
+    - Holgura total | Total float
+  - 4 · Valor ganado | Earned value management {valor-ganado}
+    - PV | PV {pv-a57}
+    - EV | EV
+    - AC | AC {ac-a57}
+    - CPI de proyecto | Cost performance index
+    - SPI | SPI {spi-a57}
+    - BAC | BAC
+    - EAC | EAC
+    - ETC | ETC {etc-a57}
+    - VAC | VAC
+  - 5 · Comparar desviaciones de plazo | Schedule variance {comparar-desviaciones-de-plazo}
+    - Variación de plazo | Schedule variance
+    - Variación de coste | Cost variance
+    - Cronograma ganado | Earned schedule
+    - Índice de criticidad | Criticality index
 - Calidad del producto | Software quality
-  - 1 · Atributos de calidad | Quality attributes
-  - 2 · Aseguramiento de calidad | Quality assurance
-  - 3 · ISO/IEC 25010 | ISO/IEC 25010
-  - 4 · Evaluación de conformidad | Conformity assessment
-  - 5 · Evaluar calidad en uso | Quality in use
+  - 1 · Atributos de calidad | Quality attributes {atributos-de-calidad}
+    - Adecuación funcional | Functional suitability
+    - Compatibilidad | Compatibility
+    - Mantenibilidad | Maintainability
+    - Fiabilidad del producto | Product reliability
+  - 2 · Aseguramiento de calidad | Quality assurance {aseguramiento-de-calidad}
+    - SQA | SQA
+    - Plan de calidad | Quality plan
+    - Punto de inspección | Inspection point
+    - No conformidad | Nonconformity
+  - 3 · ISO/IEC 25010 | ISO/IEC 25010 {iso-iec-25010}
+    - SQuaRE | SQuaRE
+    - ISO/IEC 25012 | ISO/IEC 25012
+    - ISO/IEC 25023 | ISO/IEC 25023
+    - ISO/IEC 25040 | ISO/IEC 25040
+    - ISO/IEC 25019 | ISO/IEC 25019
+  - 4 · Evaluación de conformidad | Conformity assessment {evaluacion-de-conformidad}
+    - Evaluación de tercera parte | Third-party assessment
+    - Criterio de conformidad | Conformance criterion
+    - Muestra de auditoría | Audit sample
+    - Acción correctiva | Corrective action {accion-correctiva-a57}
+  - 5 · Evaluar calidad en uso | Quality in use {evaluar-calidad-en-uso}
+    - Eficacia de uso | Effectiveness in use
+    - Eficiencia de uso | Efficiency in use
+    - Satisfacción de usuario | User satisfaction
+    - Contexto de uso | Context of use
 - Métricas del software | Software metrics
-  - 1 · Tamaño funcional | Functional size
+  - 1 · Tamaño funcional | Functional size {tamano-funcional}
+    - IFPUG | IFPUG
+    - COSMIC | COSMIC
+    - NESMA | NESMA
+    - Puntos de caso de uso | Use case points
   - 2 · Complejidad ciclomática | Cyclomatic complexity {complejidad-ciclomatica-a57}
-  - 3 · Densidad de defectos | Defect density
-  - 4 · Método GQM | Goal question metric
-  - 5 · Contrastar capacidad predictiva | Predictive validity
+    - Grafo de McCabe | McCabe graph
+    - Caminos independientes | Independent paths
+    - Complejidad esencial | Essential complexity
+    - Complejidad cognitiva | Cognitive complexity
+  - 3 · Densidad de defectos | Defect density {densidad-de-defectos}
+    - KLOC | KLOC
+    - Defectos por función | Defects per function point
+    - Fuga de defectos | Defect leakage
+    - DRE | DRE
+  - 4 · Método GQM | Goal question metric {metodo-gqm}
+    - Meta de medición | Measurement goal
+    - Pregunta operacional | Operational question
+    - Métrica base | Base measure
+    - Métrica derivada | Derived measure
+  - 5 · Contrastar capacidad predictiva | Predictive validity {contrastar-capacidad-predictiva}
+    - Calibración predictiva | Predictive calibration
+    - Error fuera de muestra | Out-of-sample error
+    - Validación entre proyectos | Cross-project validation
+    - Predicción temporal | Temporal prediction {prediccion-temporal-a57}
 - Economía del software | Software economics
-  - 1 · Coste de oportunidad | Opportunity cost
-  - 2 · Coste de propiedad | Total cost of ownership
-  - 3 · COCOMO | COCOMO
-  - 4 · Opciones reales | Real options
-  - 5 · Calibrar estimaciones de esfuerzo | Software effort estimation
+  - 1 · Coste de oportunidad | Opportunity cost {coste-de-oportunidad}
+    - Coste hundido | Sunk cost
+    - Coste marginal | Marginal cost {coste-marginal-a57}
+    - Beneficio incremental | Incremental benefit
+    - Valor del tiempo | Time value of money
+  - 2 · Coste de propiedad | Total cost of ownership {coste-de-propiedad}
+    - TCO | TCO
+    - CAPEX | CAPEX
+    - OPEX | OPEX
+    - Coste de retirada | Retirement cost
+  - 3 · COCOMO | COCOMO {cocomo}
+    - COCOMO 81 | COCOMO 81
+    - COCOMO II | COCOMO II
+    - Factor de escala | Scale factor
+    - Multiplicador de esfuerzo | Effort multiplier
+  - 4 · Opciones reales | Real options {opciones-reales}
+    - Opción de espera | Deferral option
+    - Opción de abandono | Abandonment option
+    - Opción de expansión | Expansion option
+    - Valor de flexibilidad | Value of flexibility
+  - 5 · Calibrar estimaciones de esfuerzo | Software effort estimation {calibrar-estimaciones-de-esfuerzo}
+    - Estimación por analogía | Analogy-based estimation
+    - Modelo de Putnam | Putnam model
+    - Productividad histórica | Historical productivity
+    - Error relativo medio | Mean relative error
 - Madurez del proceso | Process maturity
-  - 1 · Práctica profesional | Professional practice
-  - 2 · Revisión retrospectiva | Retrospective
-  - 3 · CMMI | Capability Maturity Model Integration
-  - 4 · Mejora cuantitativa | Quantitative process improvement
-  - 5 · Medir capacidad de proceso | Process capability
+  - 1 · Práctica profesional | Professional practice {practica-profesional}
+    - Responsabilidad profesional | Professional responsibility
+    - Competencia profesional | Professional competence
+    - Conflicto de interés | Conflict of interest
+    - Revisión técnica | Technical review
+  - 2 · Revisión retrospectiva | Retrospective {revision-retrospectiva}
+    - Lección aprendida | Lesson learned
+    - Acción de mejora | Improvement action
+    - Análisis de causa raíz | Root cause analysis {analisis-de-causa-raiz-a57}
+    - Cinco porqués | Five whys
+  - 3 · CMMI | Capability Maturity Model Integration {cmmi}
+    - CMMI-DEV | CMMI-DEV
+    - SCAMPI | SCAMPI
+    - ISO/IEC 330xx | ISO/IEC 330xx
+    - SPICE de procesos | Software Process Improvement and Capability Determination
+  - 4 · Mejora cuantitativa | Quantitative process improvement {mejora-cuantitativa}
+    - PDCA | PDCA
+    - DMAIC | DMAIC
+    - Diagrama de control | Control chart
+    - Diagrama de Pareto | Pareto chart
+  - 5 · Medir capacidad de proceso | Process capability {medir-capacidad-de-proceso}
+    - Cp | Cp
+    - Cpk | Cpk
+    - Pp | Pp
+    - Ppk | Ppk
+    - Variación especial | Special cause variation

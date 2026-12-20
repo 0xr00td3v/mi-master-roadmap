@@ -3,129 +3,582 @@ area: 27
 base: 10, 22
 nota: Para persistencia y experiencia de usuario, añade 23 y 31.
 prueba: Crea una interfaz adaptable para consultar métricas guardadas. Pruébala con teclado, pantalla estrecha y pérdida de conexión.
-materiales: 120, 119, 48, 147
+materiales: 120, 119, 48, 147, 422, 423
 ---
 # Desarrollo web, móvil y de aplicaciones | Web, mobile and application development
 
 - Web | Web development
-  - 1 · HTML semántico | Semantic HTML
-  - 2 · CSS adaptable | Responsive CSS
-  - 3 · DOM y eventos | DOM and events
-  - 4 · Renderizado y rendimiento | Browser rendering and performance
-  - 5 · Medir interacción en equipos modestos | Interaction performance on low-end devices
-  - World Wide Web
-  - HTML
-    - Elementos semánticos | HTML element
-    - Formularios | HTML form
-  - CSS
-    - Modelo de caja | CSS box model
-    - Flexbox | CSS flex-box layout
-    - CSS Grid | CSS grid layout
-    - Diseño adaptable | Responsive web design
-  - JavaScript
-    - Bucle de eventos | Event loop
-    - Promesas | Futures and promises
-    - Async y await | Async/await
-  - DOM | Document Object Model
-  - TypeScript
-  - WebAssembly
-  - Ruta crítica de renderizado | Critical rendering path
-  - Core Web Vitals | Web Vitals
-  - Política del mismo origen | Same-origin policy
-  - CORS | Cross-origin resource sharing
-  - Almacenamiento web | Web storage
-  - Service workers | Service worker
-  - Aplicación web progresiva | Progressive web app
+  - 1 · HTML semántico | Semantic HTML {html-semantico}
+    - Secciones HTML | HTML sections
+      - header | header
+      - nav | nav
+      - main | main
+      - section | section
+      - article | article
+      - aside | aside
+      - footer | footer
+    - Controles HTML | HTML controls
+      - form | form
+      - label | label
+      - input | input
+      - select | select {select-a27}
+      - option | option
+      - textarea | textarea
+      - button | button
+      - fieldset | fieldset
+    - Contenido integrado | Embedded content
+      - img | img
+      - video | video {video-a27}
+      - audio | audio
+      - picture | picture
+      - source | source
+      - iframe | iframe
+      - canvas | canvas
+    - World Wide Web | World Wide Web {world-wide-web-web}
+    - HTML | HTML
+      - Elementos semánticos | HTML element
+      - Formularios | HTML form
+    - TypeScript | TypeScript
+  - 2 · CSS adaptable | Responsive CSS {css-adaptable}
+    - CSS · Layout | CSS · Layout
+      - align-content … flex-direction | align-content … flex-direction
+        - align-content | align-content
+        - align-items | align-items
+        - align-self | align-self
+        - alignment-baseline | alignment-baseline
+        - container | container {container-a27}
+        - container-name | container-name
+        - container-type | container-type
+        - display | display {display-a27}
+        - flex | flex
+        - flex-basis | flex-basis
+        - flex-direction | flex-direction
+      - flex-flow … grid-auto-flow | flex-flow … grid-auto-flow
+        - flex-flow | flex-flow
+        - flex-grow | flex-grow
+        - flex-line-count | flex-line-count
+        - flex-shrink | flex-shrink
+        - flex-wrap | flex-wrap
+        - float | float {float-a27}
+        - gap | gap {gap-a27}
+        - grid | grid
+        - grid-area | grid-area
+        - grid-auto-columns | grid-auto-columns
+        - grid-auto-flow | grid-auto-flow
+      - grid-auto-rows … grid-template-rows | grid-auto-rows … grid-template-rows
+        - grid-auto-rows | grid-auto-rows
+        - grid-column | grid-column
+        - grid-column-end | grid-column-end
+        - grid-column-start | grid-column-start
+        - grid-row | grid-row
+        - grid-row-end | grid-row-end
+        - grid-row-start | grid-row-start
+        - grid-template | grid-template
+        - grid-template-areas | grid-template-areas
+        - grid-template-columns | grid-template-columns
+        - grid-template-rows | grid-template-rows
+      - inset … order | inset … order
+        - inset | inset
+        - inset-block | inset-block
+        - inset-block-end | inset-block-end
+        - inset-block-start | inset-block-start
+        - inset-inline | inset-inline
+        - inset-inline-end | inset-inline-end
+        - inset-inline-start | inset-inline-start
+        - justify-content | justify-content
+        - justify-items | justify-items
+        - justify-self | justify-self
+        - order | order
+      - overflow … place-self | overflow … place-self
+        - overflow | overflow
+        - overflow-anchor | overflow-anchor
+        - overflow-block | overflow-block
+        - overflow-clip-margin | overflow-clip-margin
+        - overflow-inline | overflow-inline
+        - overflow-wrap | overflow-wrap
+        - overflow-x | overflow-x
+        - overflow-y | overflow-y
+        - place-content | place-content
+        - place-items | place-items
+        - place-self | place-self
+      - position … position-visibility | position … position-visibility
+        - position | position
+        - position-anchor | position-anchor
+        - position-area | position-area
+        - position-try | position-try
+        - position-try-fallbacks | position-try-fallbacks
+        - position-try-order | position-try-order
+        - position-visibility | position-visibility
+    - CSS · Typography | CSS · Typography
+      - font … font-stretch | font … font-stretch
+        - font | font
+        - font-family | font-family
+        - font-feature-settings | font-feature-settings
+        - font-kerning | font-kerning
+        - font-language-override | font-language-override
+        - font-optical-sizing | font-optical-sizing
+        - font-palette | font-palette
+        - font-size | font-size
+        - font-size-adjust | font-size-adjust
+        - font-smooth | font-smooth
+        - font-stretch | font-stretch
+      - font-style … font-variant-emoji | font-style … font-variant-emoji
+        - font-style | font-style
+        - font-synthesis | font-synthesis
+        - font-synthesis-position | font-synthesis-position
+        - font-synthesis-small-caps | font-synthesis-small-caps
+        - font-synthesis-style | font-synthesis-style
+        - font-synthesis-weight | font-synthesis-weight
+        - font-variant | font-variant
+        - font-variant-alternates | font-variant-alternates
+        - font-variant-caps | font-variant-caps
+        - font-variant-east-asian | font-variant-east-asian
+        - font-variant-emoji | font-variant-emoji
+      - font-variant-ligatures … line-height-step | font-variant-ligatures … line-height-step
+        - font-variant-ligatures | font-variant-ligatures
+        - font-variant-numeric | font-variant-numeric
+        - font-variant-position | font-variant-position
+        - font-variation-settings | font-variation-settings
+        - font-weight | font-weight
+        - font-width | font-width
+        - letter-spacing | letter-spacing
+        - line-break | line-break
+        - line-clamp | line-clamp
+        - line-height | line-height
+        - line-height-step | line-height-step
+      - text-align … text-decoration-color | text-align … text-decoration-color
+        - text-align | text-align
+        - text-align-last | text-align-last
+        - text-anchor | text-anchor
+        - text-autospace | text-autospace
+        - text-autospace-size | text-autospace-size
+        - text-box | text-box
+        - text-box-edge | text-box-edge
+        - text-box-trim | text-box-trim
+        - text-combine-upright | text-combine-upright
+        - text-decoration | text-decoration
+        - text-decoration-color | text-decoration-color
+      - text-decoration-inset … text-fit | text-decoration-inset … text-fit
+        - text-decoration-inset | text-decoration-inset
+        - text-decoration-line | text-decoration-line
+        - text-decoration-skip | text-decoration-skip
+        - text-decoration-skip-ink | text-decoration-skip-ink
+        - text-decoration-style | text-decoration-style
+        - text-decoration-thickness | text-decoration-thickness
+        - text-emphasis | text-emphasis
+        - text-emphasis-color | text-emphasis-color
+        - text-emphasis-position | text-emphasis-position
+        - text-emphasis-style | text-emphasis-style
+        - text-fit | text-fit
+      - text-indent … text-underline-position | text-indent … text-underline-position
+        - text-indent | text-indent
+        - text-justify | text-justify
+        - text-orientation | text-orientation
+        - text-overflow | text-overflow
+        - text-rendering | text-rendering
+        - text-shadow | text-shadow
+        - text-size-adjust | text-size-adjust
+        - text-spacing-trim | text-spacing-trim
+        - text-transform | text-transform
+        - text-underline-offset | text-underline-offset
+        - text-underline-position | text-underline-position
+      - text-wrap … writing-mode | text-wrap … writing-mode
+        - text-wrap | text-wrap
+        - text-wrap-mode | text-wrap-mode
+        - text-wrap-style | text-wrap-style
+        - white-space | white-space
+        - white-space-collapse | white-space-collapse
+        - word-break | word-break
+        - word-spacing | word-spacing
+        - writing-mode | writing-mode
+    - Media queries | Media queries
+    - Container queries | Container queries
+    - CSS | CSS
+      - Modelo de caja | CSS box model
+      - Flexbox | CSS flex-box layout
+      - CSS Grid | CSS grid layout
+      - Diseño adaptable | Responsive web design
+    - Core Web Vitals | Web Vitals
+  - 3 · DOM y eventos | DOM and events {dom-y-eventos}
+    - Web API · DOM | Web API · DOM
+      - Attr … DOMQuad | Attr … DOMQuad
+        - Attr | Attr
+        - CustomElementRegistry | CustomElementRegistry
+        - DOMError | DOMError
+        - DOMException | DOMException
+        - DOMHighResTimeStamp | DOMHighResTimeStamp
+        - DOMImplementation | DOMImplementation
+        - DOMMatrix | DOMMatrix
+        - DOMMatrixReadOnly | DOMMatrixReadOnly
+        - DOMParser | DOMParser
+        - DOMPoint | DOMPoint
+        - DOMPointReadOnly | DOMPointReadOnly
+        - DOMQuad | DOMQuad
+      - DOMRect … DocumentType | DOMRect … DocumentType
+        - DOMRect | DOMRect
+        - DOMRectList | DOMRectList
+        - DOMRectReadOnly | DOMRectReadOnly
+        - DOMStringList | DOMStringList
+        - DOMStringMap | DOMStringMap
+        - DOMTokenList | DOMTokenList
+        - Document | Document
+        - DocumentFragment | DocumentFragment
+        - DocumentPictureInPicture | DocumentPictureInPicture
+        - DocumentPictureInPictureEvent | DocumentPictureInPictureEvent
+        - DocumentTimeline | DocumentTimeline
+        - DocumentType | DocumentType
+      - Element … TreeWalker | Element … TreeWalker
+        - Element | Element
+        - ElementInternals | ElementInternals
+        - MutationEvent | MutationEvent
+        - MutationObserver | MutationObserver
+        - MutationRecord | MutationRecord
+        - NamedNodeMap | NamedNodeMap
+        - Node | Node
+        - NodeIterator | NodeIterator
+        - NodeList | NodeList
+        - Range | Range {range-a27}
+        - ShadowRoot | ShadowRoot
+        - TreeWalker | TreeWalker
+    - Web API · Events | Web API · Events
+      - Clipboard … EventSource | Clipboard … EventSource
+        - Clipboard | Clipboard
+        - ClipboardChangeEvent | ClipboardChangeEvent
+        - ClipboardEvent | ClipboardEvent
+        - ClipboardItem | ClipboardItem
+        - CustomEvent | CustomEvent
+        - DragEvent | DragEvent
+        - Event | Event {event-a27}
+        - EventCounts | EventCounts
+        - EventSource | EventSource
+      - EventTarget … MouseEvent | EventTarget … MouseEvent
+        - EventTarget | EventTarget
+        - FocusEvent | FocusEvent
+        - InputDeviceCapabilities | InputDeviceCapabilities
+        - InputDeviceInfo | InputDeviceInfo
+        - InputEvent | InputEvent
+        - Keyboard | Keyboard
+        - KeyboardEvent | KeyboardEvent
+        - KeyboardLayoutMap | KeyboardLayoutMap
+        - MouseEvent | MouseEvent
+      - MouseScrollEvent … WheelEvent | MouseScrollEvent … WheelEvent
+        - MouseScrollEvent | MouseScrollEvent
+        - PointerEvent | PointerEvent
+        - PopStateEvent | PopStateEvent
+        - SubmitEvent | SubmitEvent
+        - Touch | Touch
+        - TouchEvent | TouchEvent
+        - TouchList | TouchList
+        - UIEvent | UIEvent
+        - WheelEvent | WheelEvent
+    - Propagación de eventos | Event propagation
+      - Captura | Capturing
+      - Destino | Target phase
+      - Burbujeo | Bubbling
+    - JavaScript | JavaScript {javascript-web}
+      - Bucle de eventos | Event loop
+      - Promesas | Futures and promises
+      - Async y await | Async/await
+    - DOM | Document Object Model
+    - WebAssembly | WebAssembly
+    - Política del mismo origen | Same-origin policy
+  - 4 · Renderizado y rendimiento | Browser rendering and performance {renderizado-y-rendimiento}
+    - Árbol de renderizado | Render tree
+    - Composición de capas | Layer compositing
+    - CSS · Motion | CSS · Motion
+      - animation … animation-range-start | animation … animation-range-start
+        - animation | animation
+        - animation-composition | animation-composition
+        - animation-delay | animation-delay
+        - animation-direction | animation-direction
+        - animation-duration | animation-duration
+        - animation-fill-mode | animation-fill-mode
+        - animation-iteration-count | animation-iteration-count
+        - animation-name | animation-name
+        - animation-play-state | animation-play-state
+        - animation-range | animation-range
+        - animation-range-end | animation-range-end
+        - animation-range-start | animation-range-start
+      - animation-timeline … rotate | animation-timeline … rotate
+        - animation-timeline | animation-timeline
+        - animation-timing-function | animation-timing-function
+        - animation-trigger | animation-trigger
+        - offset | offset {offset-a27}
+        - offset-anchor | offset-anchor
+        - offset-distance | offset-distance
+        - offset-path | offset-path
+        - offset-position | offset-position
+        - offset-rotate | offset-rotate
+        - perspective | perspective
+        - perspective-origin | perspective-origin
+        - rotate | rotate
+      - scale … translate | scale … translate
+        - scale | scale
+        - transform | transform
+        - transform-box | transform-box
+        - transform-origin | transform-origin
+        - transform-style | transform-style
+        - transition | transition
+        - transition-behavior | transition-behavior
+        - transition-delay | transition-delay
+        - transition-duration | transition-duration
+        - transition-property | transition-property
+        - transition-timing-function | transition-timing-function
+        - translate | translate
+    - Ruta crítica de renderizado | Critical rendering path
+    - CORS | Cross-origin resource sharing
+    - Almacenamiento web | Web storage
+    - Aplicación web progresiva | Progressive web app
+  - 5 · Medir interacción en equipos modestos | Interaction performance on low-end devices {medir-interaccion-en-equipos-modestos}
+    - Web API · Performance | Web API · Performance
+      - IntersectionObserver … PerformanceElementTiming | IntersectionObserver … PerformanceElementTiming
+        - IntersectionObserver | IntersectionObserver
+        - IntersectionObserverEntry | IntersectionObserverEntry
+        - LayoutShift | LayoutShift
+        - LayoutShiftAttribution | LayoutShiftAttribution
+        - PaintRenderingContext2D | PaintRenderingContext2D
+        - PaintSize | PaintSize
+        - PaintWorkletGlobalScope | PaintWorkletGlobalScope
+        - Performance | Performance
+        - PerformanceContainerTiming | PerformanceContainerTiming
+        - PerformanceElementTiming | PerformanceElementTiming
+      - PerformanceEntry … PerformanceObserverEntryList | PerformanceEntry … PerformanceObserverEntryList
+        - PerformanceEntry | PerformanceEntry
+        - PerformanceEventTiming | PerformanceEventTiming
+        - PerformanceLongAnimationFrameTiming | PerformanceLongAnimationFrameTiming
+        - PerformanceLongTaskTiming | PerformanceLongTaskTiming
+        - PerformanceMark | PerformanceMark
+        - PerformanceMeasure | PerformanceMeasure
+        - PerformanceNavigation | PerformanceNavigation
+        - PerformanceNavigationTiming | PerformanceNavigationTiming
+        - PerformanceObserver | PerformanceObserver
+        - PerformanceObserverEntryList | PerformanceObserverEntryList
+      - PerformancePaintTiming … ResizeObserverSize | PerformancePaintTiming … ResizeObserverSize
+        - PerformancePaintTiming | PerformancePaintTiming
+        - PerformanceResourceTiming | PerformanceResourceTiming
+        - PerformanceScriptTiming | PerformanceScriptTiming
+        - PerformanceServerTiming | PerformanceServerTiming
+        - PerformanceSoftNavigation | PerformanceSoftNavigation
+        - PerformanceTiming | PerformanceTiming
+        - PerformanceTimingConfidence | PerformanceTimingConfidence
+        - ResizeObserver | ResizeObserver
+        - ResizeObserverEntry | ResizeObserverEntry
+        - ResizeObserverSize | ResizeObserverSize
+    - LCP | LCP
+    - INP | INP
+    - CLS | CLS
+    - Service workers | Service worker
 - Frontend | Frontend development
-  - 1 · Estado de pantalla | Screen state
-  - 2 · Componentes | Components
-  - 3 · Flujos asíncronos | Asynchronous flows
-  - 4 · Hidratación y gestión de estado | Hydration and state management
-  - 5 · Comparar estrategias de renderizado | Rendering strategies
-  - Aplicación de una sola página | Single-page application
-  - Arquitectura basada en componentes | Component-based software engineering
-  - DOM virtual | Virtual DOM
-  - React | React (software)
-  - Vue.js
-  - Svelte
-  - Gestión de estado | State management
-  - Renderizado del lado del servidor | Server-side rendering
-  - Generación de sitios estáticos | Static site generator
-  - Hidratación | Hydration (web development)
-  - Empaquetadores | Module bundler
-    - esbuild
-    - Vite | Vite (software)
+  - 1 · Estado de pantalla | Screen state {estado-de-pantalla}
+    - Estado local | Local state
+    - Estado derivado | Derived state
+    - Estado remoto | Remote state
+    - Aplicación de una sola página | Single-page application
+  - 2 · Componentes | Components {componentes}
+    - Propiedades de componente | Component props
+    - Composición de vistas | View composition
+    - Componentes web | Web Components
+      - Custom elements | Custom elements
+      - Shadow DOM | Shadow DOM
+      - HTML templates | HTML templates
+    - Arquitectura basada en componentes | Component-based software engineering
+    - DOM virtual | Virtual DOM
+    - React | React (software)
+    - Empaquetadores | Module bundler
+      - esbuild | esbuild
+      - Vite | Vite (software)
+  - 3 · Flujos asíncronos | Asynchronous flows {flujos-asincronos}
+    - Web API · Fetch & streams | Web API · Fetch & streams
+      - AbortController … MessagePort | AbortController … MessagePort
+        - AbortController | AbortController
+        - AbortSignal | AbortSignal
+        - BroadcastChannel | BroadcastChannel
+        - FetchEvent | FetchEvent
+        - FetchLaterResult | FetchLaterResult
+        - Headers | Headers
+        - MessageChannel | MessageChannel
+        - MessageEvent | MessageEvent
+        - MessagePort | MessagePort
+      - ReadableStream … WebSocket | ReadableStream … WebSocket
+        - ReadableStream | ReadableStream
+        - ReadableStreamBYOBReader | ReadableStreamBYOBReader
+        - ReadableStreamBYOBRequest | ReadableStreamBYOBRequest
+        - ReadableStreamDefaultController | ReadableStreamDefaultController
+        - ReadableStreamDefaultReader | ReadableStreamDefaultReader
+        - Request | Request
+        - RequestInit | RequestInit
+        - Response | Response
+        - WebSocket | WebSocket {websocket-a27}
+      - WebSocketStream … WritableStreamDefaultWriter | WebSocketStream … WritableStreamDefaultWriter
+        - WebSocketStream | WebSocketStream
+        - Worker | Worker
+        - WorkerGlobalScope | WorkerGlobalScope
+        - WorkerLocation | WorkerLocation
+        - WorkerNavigator | WorkerNavigator
+        - WritableStream | WritableStream
+        - WritableStreamDefaultController | WritableStreamDefaultController
+        - WritableStreamDefaultWriter | WritableStreamDefaultWriter
+    - Cancelación de solicitud | Request cancellation
+    - Estado optimista | Optimistic UI
+    - Vue.js | Vue.js
+    - Svelte | Svelte
+  - 4 · Hidratación y gestión de estado | Hydration and state management {hidratacion-y-gestion-de-estado}
+    - Hidratación parcial | Partial hydration
+    - Islas de interacción | Islands architecture
+    - Redux | Redux
+    - Zustand | Zustand
+    - Gestión de estado | State management
+    - Hidratación | Hydration (web development)
+  - 5 · Comparar estrategias de renderizado | Rendering strategies {comparar-estrategias-de-renderizado}
+    - CSR | CSR
+    - SSR | SSR
+    - SSG | SSG
+    - ISR | ISR
+    - Streaming SSR | Streaming SSR
+    - Renderizado del lado del servidor | Server-side rendering
+    - Generación de sitios estáticos | Static site generator
 - Backend | Backend development
-  - 1 · Petición y respuesta | Request and response
-  - 2 · Rutas y validación | Routing and validation
-  - 3 · Sesiones y permisos | Sessions and permissions
-  - 4 · Trabajos en segundo plano | Background jobs
-  - 5 · Medir saturación del servicio | Service saturation
-  - Servidor web | Web server
-  - Servidor de aplicaciones | Application server
-  - Modelo-vista-controlador | Model–view–controller
-  - Middleware
-  - Mapeo objeto-relacional | Object–relational mapping
-  - Cookies HTTP | HTTP cookie
-  - Gestión de sesiones | Session (computer science)
-  - Colas de trabajos | Job queue
-  - Node.js
-  - Django | Django (web framework)
-  - FastAPI
-  - Go en servidores | Go (programming language)
-  - Límite de tasa | Rate limiting
-  - Caché de aplicación | Cache (computing)
-    - Redis
+  - 1 · Petición y respuesta | Request and response {peticion-y-respuesta}
+    - Cuerpo de solicitud | Request body
+    - Cabecera de respuesta | Response header
+    - Middleware | Middleware
+    - Servidor web | Web server
+    - Servidor de aplicaciones | Application server
+  - 2 · Rutas y validación | Routing and validation {rutas-y-validacion}
+    - Parámetro de ruta | Path parameter
+    - Esquema de validación | Validation schema
+    - Validación de servidor | Server-side validation
+    - Modelo-vista-controlador | Model–view–controller
+    - Mapeo objeto-relacional | Object–relational mapping
+    - Cookies HTTP | HTTP cookie
+  - 3 · Sesiones y permisos | Sessions and permissions {sesiones-y-permisos}
+    - Cookie de sesión | Session cookie {cookie-de-sesion-a27}
+    - Almacén de sesiones | Session store
+    - Guardas de autorización | Authorization guards
+    - Gestión de sesiones | Session (computer science)
+    - Node.js | Node.js
+    - Django | Django (web framework)
+  - 4 · Trabajos en segundo plano | Background jobs {trabajos-en-segundo-plano}
+    - Cola de trabajo | Job queue
+    - Cola de descartes | Dead-letter queue
+    - Celery | Celery
+    - BullMQ | BullMQ
+    - Colas de trabajos | Job queue
+    - Caché de aplicación | Cache (computing)
+      - Redis | Redis
+  - 5 · Medir saturación del servicio | Service saturation {medir-saturacion-del-servicio}
+    - Tamaño del pool | Pool size
+    - Latencia de cola | Queueing delay
+    - Tasa de rechazo | Rejection rate
+    - FastAPI | FastAPI
+    - Go en servidores | Go (programming language)
+    - Límite de tasa | Rate limiting
 - API | Web API design
-  - 1 · Recursos y JSON | Resources and JSON
-  - 2 · Errores y paginación | Errors and pagination
-  - 3 · Versionado e idempotencia | Versioning and idempotency
-  - 4 · Evolución de esquemas | Schema evolution
-  - 5 · Comprobar compatibilidad entre clientes | Client compatibility
-  - API web | Web API
-  - REST
-  - JSON
-  - OpenAPI | OpenAPI Specification
-  - GraphQL
-  - gRPC
-  - Protocol Buffers
-  - Webhook
-  - WebSocket
-  - Idempotencia | Idempotence
-  - Versionado de API | API versioning
-  - OAuth
-  - JSON Web Token
+  - 1 · Recursos y JSON | Resources and JSON {recursos-y-json}
+    - URI de recurso | Resource URI
+    - Representación JSON | JSON representation
+    - Content-Type | Content-Type
+    - API web | Web API
+    - JSON | JSON
+    - JSON Web Token | JSON Web Token
+  - 2 · Errores y paginación | Errors and pagination {errores-y-paginacion}
+    - RFC 9457 | RFC 9457
+    - Paginación por cursor | Cursor pagination
+    - Paginación por desplazamiento | Offset pagination
+  - 3 · Versionado e idempotencia | Versioning and idempotency {versionado-e-idempotencia}
+    - Versión por ruta | Path versioning
+    - Versión por cabecera | Header versioning
+    - Idempotency-Key | Idempotency-Key
+    - REST | REST
+    - gRPC | gRPC
+    - Versionado de API | API versioning
+    - OAuth | OAuth
+  - 4 · Evolución de esquemas | Schema evolution {evolucion-de-esquemas}
+    - OpenAPI | OpenAPI Specification
+    - AsyncAPI | AsyncAPI
+    - JSON Schema | JSON Schema
+    - Protobuf field numbers | Protobuf field numbers
+    - GraphQL | GraphQL
+    - Idempotencia | Idempotence
+  - 5 · Comprobar compatibilidad entre clientes | Client compatibility {comprobar-compatibilidad-entre-clientes}
+    - Contrato del consumidor | Consumer-driven contract
+    - Prueba de compatibilidad | Compatibility test
+    - Compatibilidad ascendente | Forward compatibility
+    - Protocol Buffers | Protocol Buffers
+    - Webhook | Webhook
+    - WebSocket | WebSocket
 - Móvil | Mobile development
-  - 1 · Pantallas y navegación | Screens and navigation
-  - 2 · Ciclo de vida | Application lifecycle
-  - 3 · Almacenamiento local | Local storage
-  - 4 · Sincronización sin conexión | Offline synchronization
-  - 5 · Medir coste energético de sincronizar | Energy cost of synchronization
-  - Desarrollo de aplicaciones móviles | Mobile app development
-  - Android | Android (operating system)
-    - Kotlin | Kotlin (programming language)
-    - Jetpack Compose
-  - iOS | IOS
-    - Swift | Swift (programming language)
-    - SwiftUI
-  - Desarrollo multiplataforma | Cross-platform software
-    - Flutter | Flutter (software)
-    - React Native
-  - Notificaciones push | Push technology
-  - Aplicación offline-first | Offline-first
-  - SQLite
+  - 1 · Pantallas y navegación | Screens and navigation {pantallas-y-navegacion}
+    - Pila de navegación | Navigation stack
+    - Enlace profundo | Deep linking
+    - SwiftUI | SwiftUI {swiftui-a27}
+    - Jetpack Compose | Jetpack Compose {jetpack-compose-a27}
+    - Desarrollo de aplicaciones móviles | Mobile app development
+  - 2 · Ciclo de vida | Application lifecycle {ciclo-de-vida}
+    - Actividad Android | Android Activity
+      - onCreate | onCreate
+      - onStart | onStart
+      - onResume | onResume
+      - onPause | onPause
+      - onStop | onStop
+      - onDestroy | onDestroy
+    - UIViewController | UIViewController
+    - Escena iOS | iOS scene
+    - Android | Android (operating system)
+      - Kotlin | Kotlin (programming language)
+      - Jetpack Compose | Jetpack Compose
+  - 3 · Almacenamiento local | Local storage {almacenamiento-local}
+    - Room | Room
+    - Core Data | Core Data
+    - SQLite | SQLite {sqlite-movil}
+    - SharedPreferences | SharedPreferences
+    - iOS | IOS
+      - Swift | Swift (programming language)
+      - SwiftUI | SwiftUI
+    - Desarrollo multiplataforma | Cross-platform software
+      - Flutter | Flutter (software)
+      - React Native | React Native
+  - 4 · Sincronización sin conexión | Offline synchronization {sincronizacion-sin-conexion}
+    - Sincronización diferida | Deferred synchronization
+    - Resolución de conflictos | Conflict resolution
+    - WorkManager | WorkManager
+    - Notificaciones push | Push technology
+    - Aplicación offline-first | Offline-first
+  - 5 · Medir coste energético de sincronizar | Energy cost of synchronization {medir-coste-energetico-de-sincronizar}
+    - Battery Historian | Battery Historian
+    - Energy Log | Energy Log
+    - Activaciones de radio | Radio wakeups
 - Escritorio | Desktop applications
-  - 1 · Ventana y controles | Windows and widgets
-  - 2 · Bucle de eventos | Event loop
-  - 3 · Separación de vista y modelo | Model-view separation
-  - 4 · Extensiones y aislamiento | Extensions and sandboxing
-  - 5 · Comparar latencia de interfaces | Interface latency
-  - Interfaz gráfica de usuario | Graphical user interface
-  - Toolkit de widgets | Widget toolkit
-    - GTK
-    - Qt | Qt (software)
-  - Electron | Electron (software framework)
-  - Tauri | Tauri (software framework)
-  - Modo inmediato | Immediate mode GUI
-  - Wayland | Wayland (protocol)
-  - Programación orientada a eventos | Event-driven programming
+  - 1 · Ventana y controles | Windows and widgets {ventana-y-controles}
+    - Widgets de escritorio | Desktop widgets
+      - Botón | Button
+      - Menú | Menu
+      - Selector | Picker
+      - Tabla | Table view
+    - Qt | Qt {qt-a27}
+    - GTK | GTK {gtk-a27}
+    - AppKit | AppKit
+    - Interfaz gráfica de usuario | Graphical user interface
+    - Toolkit de widgets | Widget toolkit
+      - GTK | GTK
+      - Qt | Qt (software)
+  - 2 · Bucle de eventos | Event loop {bucle-de-eventos-escritorio}
+    - Cola de eventos | Event queue
+    - Hilo de interfaz | UI thread
+    - Despacho de eventos | Event dispatch
+    - Programación orientada a eventos | Event-driven programming {programacion-orientada-a-eventos-escritorio}
+  - 3 · Separación de vista y modelo | Model-view separation {separacion-de-vista-y-modelo}
+    - Modelo de presentación | Presentation model
+    - Data binding | Data binding
+    - Señales y ranuras | Signals and slots
+    - Modo inmediato | Immediate mode GUI
+  - 4 · Extensiones y aislamiento | Extensions and sandboxing {extensiones-y-aislamiento}
+    - WebView | WebView
+    - Electron | Electron (software framework)
+    - Tauri | Tauri (software framework)
+    - Proceso auxiliar | Helper process
+    - Wayland | Wayland (protocol)
+  - 5 · Comparar latencia de interfaces | Interface latency {comparar-latencia-de-interfaces}
+    - Tiempo de fotograma | Frame time
+    - Latencia de entrada | Input latency
+    - Cuadros perdidos | Dropped frames

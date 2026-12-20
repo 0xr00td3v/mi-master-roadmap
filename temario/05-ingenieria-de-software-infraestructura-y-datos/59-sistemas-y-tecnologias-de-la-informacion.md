@@ -3,43 +3,348 @@ area: 59
 base: 23, 25, 28
 nota: Empieza por Bases de datos y motores de almacenamiento, Ingeniería y arquitectura de software, Infraestructura, nube y fiabilidad.
 prueba: Diseña el proceso de venta de una tienda y comprueba la trazabilidad de un pedido entre CRM, inventario, cobro y contabilidad.
-materiales: 2, 227, 228
+materiales: 2, 227, 228, 431, 432, 433, 434
 ---
 # Sistemas y tecnologías de la información | Information systems and technology
 
 - Servicios de TI | IT service management
-  - 1 · Catálogo de servicios | Service catalog
-  - 2 · Acuerdo de servicio | Service-level agreement
-  - 3 · ITIL | ITIL
-  - 4 · Gestión de problemas | Problem management
-  - 5 · Medir continuidad del servicio | Service continuity
+  - 1 · Catálogo de servicios | Service catalog {catalogo-de-servicios}
+    - Servicio de negocio | Business service
+    - Servicio de soporte | Supporting service
+    - Propietario de servicio | Service owner {propietario-de-servicio-a59}
+    - Consumidor de servicio | Service consumer
+  - 2 · Acuerdo de servicio | Service-level agreement {acuerdo-de-servicio}
+    - SLA | SLA
+    - OLA | OLA
+    - Contrato de soporte | Underpinning contract
+    - Ventana de servicio | Service window
+  - 3 · ITIL | ITIL {itil}
+    - ITIL 4 | ITIL 4
+    - Principios guía | Guiding principles
+    - Cadena de valor de servicio | Service value chain
+    - Mejora continua | Continual improvement
+  - 4 · Gestión de problemas | Problem management {gestion-de-problemas}
+    - Error conocido | Known error
+    - Solución temporal | Workaround
+    - Base de errores conocidos | Known error database
+    - Gestión de incidentes | Incident management {gestion-de-incidentes-a59}
+  - 5 · Medir continuidad del servicio | Service continuity {medir-continuidad-del-servicio}
+    - BIA | BIA
+    - BCP | BCP
+    - DRP | DRP
+    - Tiempo máximo tolerable | Maximum tolerable downtime {tiempo-maximo-tolerable-a59}
 - Gobierno de TI | IT governance
-  - 1 · Responsables y funciones | Roles and responsibilities
-  - 2 · Cartera de TI | IT portfolio management
-  - 3 · COBIT | COBIT
-  - 4 · Alineación estratégica | Strategic alignment
-  - 5 · Evaluar madurez del gobierno | Governance maturity
+  - 1 · Responsables y funciones | Roles and responsibilities {responsables-y-funciones}
+    - CIO | CIO
+    - CTO | CTO
+    - Comité directivo | Steering committee
+    - Matriz RACI | RACI matrix
+      - Responsible | Responsible
+      - Accountable | Accountable
+      - Consulted | Consulted
+      - Informed | Informed
+  - 2 · Cartera de TI | IT portfolio management {cartera-de-ti}
+    - Cartera de aplicaciones | Application portfolio
+    - Cartera de proyectos | Project portfolio
+    - Mapa de inversiones | Investment map
+    - Beneficio realizado | Realized benefit
+  - 3 · COBIT | COBIT {cobit}
+    - COBIT EDM | COBIT EDM
+    - COBIT APO | COBIT APO
+    - COBIT BAI | COBIT BAI
+    - COBIT DSS | COBIT DSS
+    - COBIT MEA | COBIT MEA
+  - 4 · Alineación estratégica | Strategic alignment {alineacion-estrategica}
+    - Cascada de objetivos | Goals cascade
+    - Cuadro de mando integral | Balanced scorecard
+    - Plan director de TI | IT master plan
+    - Mapa estratégico | Strategy map
+  - 5 · Evaluar madurez del gobierno | Governance maturity {evaluar-madurez-del-gobierno}
+    - Objetivo de control | Control objective
+    - Nivel de capacidad | Capability level
+    - Indicador de gobierno | Governance indicator
+    - Brecha de capacidad | Capability gap
 - Sistemas empresariales | Enterprise systems
-  - 1 · Datos maestros | Master data
-  - 2 · CRM | Customer relationship management
-  - 3 · ERP | Enterprise resource planning
-  - 4 · Integración empresarial | Enterprise application integration
-  - 5 · Medir consistencia entre módulos | Cross-system consistency
+  - 1 · Datos maestros | Master data {datos-maestros}
+    - Maestro de clientes | Customer master
+    - Maestro de proveedores | Supplier master
+    - Maestro de artículos | Item master
+    - Registro dorado | Golden record
+  - 2 · CRM | Customer relationship management {crm}
+    - Contacto | Contact
+    - Oportunidad | Opportunity
+    - Embudo comercial | Sales funnel
+    - Caso de atención | Support case
+  - 3 · ERP | Enterprise resource planning {erp}
+    - Módulos ERP | ERP modules
+      - Compras | Purchasing
+      - Inventario | Inventory {inventario-a59}
+      - Contabilidad | Accounting
+      - Producción | Production
+      - Ventas | Sales
+      - Recursos humanos | Human resources
+    - MRP | MRP
+    - MRP II | MRP II
+    - Lista de materiales | Bill of materials
+  - 4 · Integración empresarial | Enterprise application integration {integracion-empresarial}
+    - EDI | EDI
+    - EDIFACT | EDIFACT
+    - ANSI X12 | ANSI X12
+    - iPaaS | iPaaS
+  - 5 · Medir consistencia entre módulos | Cross-system consistency {medir-consistencia-entre-modulos}
+    - Conciliación intermodular | Intermodule reconciliation
+    - Duplicación de maestro | Duplicate master record
+    - Desfase de inventario | Inventory discrepancy
+    - Integridad de saldo | Balance integrity
 - Procesos de negocio | Business process management {procesos-de-negocio-a59}
-  - 1 · Actividad y evento | Business activity
+  - 1 · Actividad y evento | Business activity {actividad-y-evento}
+    - Actividad manual | Manual task
+    - Actividad automática | Automated task
+    - Evento inicial | Start event
+    - Evento final | End event
   - 2 · BPMN | Business Process Model and Notation {bpmn-a59}
-  - 3 · Flujos de trabajo | Workflow
-  - 4 · Minería de procesos | Process mining
-  - 5 · Comprobar conformidad de procesos | Conformance checking
+    - Compuertas BPMN | BPMN gateways
+      - Exclusiva | Exclusive gateway
+      - Inclusiva | Inclusive gateway
+      - Paralela | Parallel gateway
+      - Basada en eventos | Event-based gateway
+    - Carril | Swimlane
+    - Flujo de secuencia | Sequence flow
+    - Flujo de mensaje | Message flow
+  - 3 · Flujos de trabajo | Workflow {flujos-de-trabajo}
+    - Instancia de proceso | Process instance
+    - Escalamiento | Escalation
+    - Compensación | Compensation
+    - Temporizador | Timer event
+  - 4 · Minería de procesos | Process mining {mineria-de-procesos}
+    - Registro de eventos | Event log {registro-de-eventos-a59}
+    - Algoritmo alfa | Alpha algorithm
+    - Heuristics Miner | Heuristics Miner
+    - Inductive Miner | Inductive Miner
+  - 5 · Comprobar conformidad de procesos | Conformance checking {comprobar-conformidad-de-procesos}
+    - Reproducción de tokens | Token replay
+    - Alineamiento de trazas | Trace alignment
+    - Aptitud de reproducción | Replay fitness
+    - Precisión de modelo | Model precision
 - Comercio electrónico | E-commerce
-  - 1 · Catálogo de productos | Product catalog
-  - 2 · Carrito de compra | Shopping cart software
-  - 3 · Ciclo de pedido | Order management
-  - 4 · Conciliación de pagos | Payment reconciliation
-  - 5 · Comparar abandono por etapa | Funnel analysis
+  - 1 · Catálogo de productos | Product catalog {catalogo-de-productos}
+    - Schema.org · Product | Schema.org · Product
+      - Product.additionalProperty … Product.consumerNotice | Product.additionalProperty … Product.consumerNotice
+        - Product.additionalProperty | Product.additionalProperty
+        - Product.aggregateRating | Product.aggregateRating
+        - Product.asin | Product.asin
+        - Product.audience | Product.audience
+        - Product.authorizedRepresentative | Product.authorizedRepresentative
+        - Product.award | Product.award
+        - Product.brand | Product.brand
+        - Product.category | Product.category
+        - Product.color | Product.color
+        - Product.colorSwatch | Product.colorSwatch
+        - Product.consumerNotice | Product.consumerNotice
+      - Product.countryOfAssembly … Product.gtin8 | Product.countryOfAssembly … Product.gtin8
+        - Product.countryOfAssembly | Product.countryOfAssembly
+        - Product.countryOfLastProcessing | Product.countryOfLastProcessing
+        - Product.countryOfOrigin | Product.countryOfOrigin
+        - Product.depth | Product.depth
+        - Product.displayLocation | Product.displayLocation
+        - Product.funding | Product.funding
+        - Product.gtin | Product.gtin
+        - Product.gtin12 | Product.gtin12
+        - Product.gtin13 | Product.gtin13
+        - Product.gtin14 | Product.gtin14
+        - Product.gtin8 | Product.gtin8
+      - Product.hasAdultConsideration … Product.isAccessoryOrSparePartFor | Product.hasAdultConsideration … Product.isAccessoryOrSparePartFor
+        - Product.hasAdultConsideration | Product.hasAdultConsideration
+        - Product.hasCertification | Product.hasCertification
+        - Product.hasDigitalProductPassport | Product.hasDigitalProductPassport
+        - Product.hasEnergyConsumptionDetails | Product.hasEnergyConsumptionDetails
+        - Product.hasGS1DigitalLink | Product.hasGS1DigitalLink
+        - Product.hasMeasurement | Product.hasMeasurement
+        - Product.hasMerchantReturnPolicy | Product.hasMerchantReturnPolicy
+        - Product.height | Product.height
+        - Product.importer | Product.importer
+        - Product.inProductGroupWithID | Product.inProductGroupWithID
+        - Product.isAccessoryOrSparePartFor | Product.isAccessoryOrSparePartFor
+      - Product.isConsumableFor … Product.material | Product.isConsumableFor … Product.material
+        - Product.isConsumableFor | Product.isConsumableFor
+        - Product.isFamilyFriendly | Product.isFamilyFriendly
+        - Product.isOftenBoughtWith | Product.isOftenBoughtWith
+        - Product.isRelatedTo | Product.isRelatedTo
+        - Product.isSimilarTo | Product.isSimilarTo
+        - Product.isVariantOf | Product.isVariantOf
+        - Product.itemCondition | Product.itemCondition
+        - Product.keywords | Product.keywords
+        - Product.logo | Product.logo
+        - Product.manufacturer | Product.manufacturer
+        - Product.material | Product.material
+      - Product.mobileUrl … Product.purchaseDate | Product.mobileUrl … Product.purchaseDate
+        - Product.mobileUrl | Product.mobileUrl
+        - Product.model | Product.model
+        - Product.mpn | Product.mpn
+        - Product.negativeNotes | Product.negativeNotes
+        - Product.nsn | Product.nsn
+        - Product.offers | Product.offers
+        - Product.pattern | Product.pattern
+        - Product.positiveNotes | Product.positiveNotes
+        - Product.productID | Product.productID
+        - Product.productionDate | Product.productionDate
+        - Product.purchaseDate | Product.purchaseDate
+      - Product.recycledContentPercentage … Product.width | Product.recycledContentPercentage … Product.width
+        - Product.recycledContentPercentage | Product.recycledContentPercentage
+        - Product.releaseDate | Product.releaseDate
+        - Product.review | Product.review
+        - Product.size | Product.size
+        - Product.sku | Product.sku
+        - Product.slogan | Product.slogan
+        - Product.specification | Product.specification
+        - Product.substanceOfConcern | Product.substanceOfConcern
+        - Product.weight | Product.weight
+        - Product.width | Product.width
+    - SKU | SKU
+    - Variante de producto | Product variant
+    - Categoría de producto | Product category
+  - 2 · Carrito de compra | Shopping cart software {carrito-de-compra}
+    - Schema.org · Offer | Schema.org · Offer
+      - Offer.acceptedPaymentMethod … Offer.availableAtOrFrom | Offer.acceptedPaymentMethod … Offer.availableAtOrFrom
+        - Offer.acceptedPaymentMethod | Offer.acceptedPaymentMethod
+        - Offer.addOn | Offer.addOn
+        - Offer.additionalProperty | Offer.additionalProperty
+        - Offer.advanceBookingRequirement | Offer.advanceBookingRequirement
+        - Offer.aggregateRating | Offer.aggregateRating
+        - Offer.areaServed | Offer.areaServed
+        - Offer.asin | Offer.asin
+        - Offer.availability | Offer.availability
+        - Offer.availabilityEnds | Offer.availabilityEnds
+        - Offer.availabilityStarts | Offer.availabilityStarts
+        - Offer.availableAtOrFrom | Offer.availableAtOrFrom
+      - Offer.availableDeliveryMethod … Offer.gtin | Offer.availableDeliveryMethod … Offer.gtin
+        - Offer.availableDeliveryMethod | Offer.availableDeliveryMethod
+        - Offer.businessFunction | Offer.businessFunction
+        - Offer.category | Offer.category
+        - Offer.checkoutPageURLTemplate | Offer.checkoutPageURLTemplate
+        - Offer.deliveryLeadTime | Offer.deliveryLeadTime
+        - Offer.eligibleCustomerType | Offer.eligibleCustomerType
+        - Offer.eligibleDuration | Offer.eligibleDuration
+        - Offer.eligibleQuantity | Offer.eligibleQuantity
+        - Offer.eligibleRegion | Offer.eligibleRegion
+        - Offer.eligibleTransactionVolume | Offer.eligibleTransactionVolume
+        - Offer.gtin | Offer.gtin
+      - Offer.gtin12 … Offer.ineligibleRegion | Offer.gtin12 … Offer.ineligibleRegion
+        - Offer.gtin12 | Offer.gtin12
+        - Offer.gtin13 | Offer.gtin13
+        - Offer.gtin14 | Offer.gtin14
+        - Offer.gtin8 | Offer.gtin8
+        - Offer.hasAdultConsideration | Offer.hasAdultConsideration
+        - Offer.hasDigitalProductPassport | Offer.hasDigitalProductPassport
+        - Offer.hasGS1DigitalLink | Offer.hasGS1DigitalLink
+        - Offer.hasMeasurement | Offer.hasMeasurement
+        - Offer.hasMerchantReturnPolicy | Offer.hasMerchantReturnPolicy
+        - Offer.includesObject | Offer.includesObject
+        - Offer.ineligibleRegion | Offer.ineligibleRegion
+      - Offer.inventoryLevel … Offer.priceCurrency | Offer.inventoryLevel … Offer.priceCurrency
+        - Offer.inventoryLevel | Offer.inventoryLevel
+        - Offer.isFamilyFriendly | Offer.isFamilyFriendly
+        - Offer.itemCondition | Offer.itemCondition
+        - Offer.itemOffered | Offer.itemOffered
+        - Offer.itemPopularity | Offer.itemPopularity
+        - Offer.leaseLength | Offer.leaseLength
+        - Offer.mobileUrl | Offer.mobileUrl
+        - Offer.mpn | Offer.mpn
+        - Offer.offeredBy | Offer.offeredBy
+        - Offer.price | Offer.price
+        - Offer.priceCurrency | Offer.priceCurrency
+      - Offer.priceSpecification … Offer.warranty | Offer.priceSpecification … Offer.warranty
+        - Offer.priceSpecification | Offer.priceSpecification
+        - Offer.priceValidUntil | Offer.priceValidUntil
+        - Offer.review | Offer.review
+        - Offer.seller | Offer.seller
+        - Offer.serialNumber | Offer.serialNumber
+        - Offer.shippingDetails | Offer.shippingDetails
+        - Offer.sku | Offer.sku
+        - Offer.validForMemberTier | Offer.validForMemberTier
+        - Offer.validFrom | Offer.validFrom
+        - Offer.validThrough | Offer.validThrough
+        - Offer.warranty | Offer.warranty
+    - Línea de carrito | Cart line
+    - Cupón de compra | Coupon
+    - Reserva de stock | Stock reservation
+  - 3 · Ciclo de pedido | Order management {ciclo-de-pedido}
+    - Schema.org · Order | Schema.org · Order
+      - Order.acceptedOffer … Order.orderDate | Order.acceptedOffer … Order.orderDate
+        - Order.acceptedOffer | Order.acceptedOffer
+        - Order.billingAddress | Order.billingAddress
+        - Order.broker | Order.broker
+        - Order.confirmationNumber | Order.confirmationNumber
+        - Order.customer | Order.customer
+        - Order.discount | Order.discount
+        - Order.discountCode | Order.discountCode
+        - Order.discountCurrency | Order.discountCurrency
+        - Order.isGift | Order.isGift
+        - Order.orderDate | Order.orderDate
+      - Order.orderDelivery … Order.seller | Order.orderDelivery … Order.seller
+        - Order.orderDelivery | Order.orderDelivery
+        - Order.orderNumber | Order.orderNumber
+        - Order.orderStatus | Order.orderStatus
+        - Order.orderedItem | Order.orderedItem
+        - Order.partOfInvoice | Order.partOfInvoice
+        - Order.paymentDueDate | Order.paymentDueDate
+        - Order.paymentMethod | Order.paymentMethod
+        - Order.paymentMethodId | Order.paymentMethodId
+        - Order.paymentUrl | Order.paymentUrl
+        - Order.seller | Order.seller
+    - Estado de pedido | Order status
+    - Envío parcial | Partial shipment
+    - Devolución | Product return
+  - 4 · Conciliación de pagos | Payment reconciliation {conciliacion-de-pagos}
+    - Schema.org · Invoice | Schema.org · Invoice
+      - Invoice.accountId … Invoice.paymentDueDate | Invoice.accountId … Invoice.paymentDueDate
+        - Invoice.accountId | Invoice.accountId
+        - Invoice.billingPeriod | Invoice.billingPeriod
+        - Invoice.broker | Invoice.broker
+        - Invoice.category | Invoice.category
+        - Invoice.confirmationNumber | Invoice.confirmationNumber
+        - Invoice.customer | Invoice.customer
+        - Invoice.minimumPaymentDue | Invoice.minimumPaymentDue
+        - Invoice.paymentDueDate | Invoice.paymentDueDate
+      - Invoice.paymentMethod … Invoice.totalPaymentDue | Invoice.paymentMethod … Invoice.totalPaymentDue
+        - Invoice.paymentMethod | Invoice.paymentMethod
+        - Invoice.paymentMethodId | Invoice.paymentMethodId
+        - Invoice.paymentStatus | Invoice.paymentStatus
+        - Invoice.provider | Invoice.provider
+        - Invoice.referencesOrder | Invoice.referencesOrder
+        - Invoice.scheduledPaymentDate | Invoice.scheduledPaymentDate
+        - Invoice.totalPaymentDue | Invoice.totalPaymentDue
+    - Autorización de pago | Payment authorization
+    - Captura de pago | Payment capture
+    - Reembolso | Refund
+  - 5 · Comparar abandono por etapa | Funnel analysis {comparar-abandono-por-etapa}
+    - Tasa de conversión | Conversion rate
+    - Abandono de carrito | Cart abandonment
+    - Abandono de pago | Checkout abandonment
+    - Valor medio de pedido | Average order value
 - Gestión del conocimiento | Knowledge management
-  - 1 · Conocimiento tácito | Tacit knowledge
-  - 2 · Memoria organizacional | Organizational memory
-  - 3 · Repositorios corporativos | Enterprise content management
-  - 4 · Transformación digital | Digital transformation
-  - 5 · Evaluar adopción tecnológica | Technology acceptance model
+  - 1 · Conocimiento tácito | Tacit knowledge {conocimiento-tacito}
+    - Saber procedimental | Procedural knowledge
+    - Conocimiento explícito | Explicit knowledge
+    - Comunidad de práctica | Community of practice
+    - Tutoría | Mentoring
+  - 2 · Memoria organizacional | Organizational memory {memoria-organizacional}
+    - Memoria de decisiones | Decision memory
+    - Directorio de expertos | Expert directory
+    - Mapa de conocimiento | Knowledge map
+    - Modelo SECI | SECI model
+  - 3 · Repositorios corporativos | Enterprise content management {repositorios-corporativos}
+    - Wiki corporativa | Enterprise wiki
+    - Base de conocimiento | Knowledge base
+    - Gestor documental | Document management system
+    - Portal interno | Intranet portal
+  - 4 · Transformación digital | Digital transformation {transformacion-digital}
+    - Digitalización documental | Digitization
+    - Rediseño de procesos | Process redesign
+    - Gestión del cambio | Change management
+    - Capacidad digital | Digital capability
+  - 5 · Evaluar adopción tecnológica | Technology acceptance model {evaluar-adopcion-tecnologica}
+    - TAM | TAM
+    - UTAUT | UTAUT
+    - Difusión de innovaciones | Diffusion of innovations
+    - Curva de adopción | Adoption curve

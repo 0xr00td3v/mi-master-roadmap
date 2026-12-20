@@ -7,137 +7,341 @@ materiales: 4, 47, 133, 125, 17
 # Ingeniería y arquitectura de software | Software engineering and architecture
 
 - Requisitos | Requirements engineering
-  - 1 · Actor y necesidad | Actor and need
-  - 2 · Historias y aceptación | User stories and acceptance criteria
-  - 3 · Restricciones no funcionales | Non-functional requirements
-  - 4 · Trazabilidad y conflictos | Traceability and requirement conflicts
-  - 5 · Medir efecto de cambios | Change impact analysis
-  - Requisito funcional | Functional requirement
-  - Requisito no funcional | Non-functional requirement
-  - Caso de uso | Use case
-  - Ingeniería de requisitos | Requirements engineering
-  - Historia de usuario | User story
-  - Criterios de aceptación | Acceptance testing
-  - Matriz de trazabilidad | Traceability matrix
-  - Partes interesadas | Project stakeholder
+  - 1 · Actor y necesidad | Actor and need {actor-y-necesidad}
+    - Parte interesada | Stakeholder
+    - Usuario final | End user
+    - Diagrama de contexto | System context diagram
+    - Elicitación | Requirements elicitation
+      - Entrevista | Interview
+      - Observación de campo | Field observation
+      - Taller de requisitos | Requirements workshop
+      - Prototipo | Prototype
+  - 2 · Historias y aceptación | User stories and acceptance criteria {historias-y-aceptacion}
+    - Caso de uso | Use case
+      - Precondición del caso | Use case precondition
+      - Flujo principal | Main flow
+      - Flujo alternativo | Alternative flow
+      - Postcondición del caso | Use case postcondition
+    - INVEST | INVEST
+    - Gherkin | Gherkin
+      - Given | Given
+      - When | When
+      - Then | Then
+      - And | And {and-a25}
+      - But | But
+    - Historia de usuario | User story
+    - Criterios de aceptación | Acceptance testing
+  - 3 · Restricciones no funcionales | Non-functional requirements {restricciones-no-funcionales}
+    - Atributo medible | Measurable attribute
+    - Escenario de calidad | Quality attribute scenario
+    - Restricción tecnológica | Technology constraint
+    - Requisito funcional | Functional requirement
+    - Requisito no funcional | Non-functional requirement
+    - Ingeniería de requisitos | Requirements engineering
+  - 4 · Trazabilidad y conflictos | Traceability and requirement conflicts {trazabilidad-y-conflictos}
+    - Trazabilidad hacia adelante | Forward traceability
+    - Trazabilidad hacia atrás | Backward traceability
+    - Negociación de requisitos | Requirements negotiation
+    - MoSCoW | MoSCoW
+    - Matriz de trazabilidad | Traceability matrix
+  - 5 · Medir efecto de cambios | Change impact analysis {medir-efecto-de-cambios}
+    - Análisis de impacto | Impact analysis
+    - Volatilidad de requisitos | Requirements volatility
+    - Cambios en cascada | Ripple effect
+    - Partes interesadas | Project stakeholder
 - Diseño modular | Modular design
-  - 1 · Responsabilidad | Single responsibility
-  - 2 · Interfaces y contratos | Interfaces and contracts
-  - 3 · Cohesión y acoplamiento | Cohesion and coupling
-  - 4 · Inversión de dependencias | Dependency inversion
-  - 5 · Comparar coste de evolución | Cost of software evolution
-  - Abstracción | Abstraction (computer science)
-  - Modularidad | Modular programming
-  - Acoplamiento y cohesión | Coupling (computer programming)
-  - Patrones de diseño | Software design pattern
-  - UML | Unified Modeling Language
-  - Principios SOLID | SOLID
-  - Ocultamiento de información | Information hiding
-  - Separación de intereses | Separation of concerns
-  - Inyección de dependencias | Dependency injection
-  - Patrón de diseño | Software design pattern
-    - Patrones creacionales | Creational pattern
-    - Patrones estructurales | Structural pattern
-    - Patrones de comportamiento | Behavioral pattern
-  - Antipatrón | Anti-pattern
-  - Diseño guiado por el dominio | Domain-driven design
+  - 1 · Responsabilidad | Single responsibility {responsabilidad}
+    - Ocultación de información | Information hiding
+    - Principio de responsabilidad única | Single responsibility principle
+    - Tarjeta CRC | Class-responsibility-collaboration card
+    - Abstracción | Abstraction (computer science) {abstraccion-diseno-modular}
+  - 2 · Interfaces y contratos | Interfaces and contracts {interfaces-y-contratos}
+    - Interfaz provista | Provided interface
+    - Interfaz requerida | Required interface
+    - Sustitución de Liskov | Liskov substitution principle
+    - Modularidad | Modular programming
+    - Patrones de diseño | Software design pattern
+    - UML | Unified Modeling Language
+    - Diseño guiado por el dominio | Domain-driven design
+  - 3 · Cohesión y acoplamiento | Cohesion and coupling {cohesion-y-acoplamiento}
+    - Cohesión modular | Module cohesion
+      - Funcional | Functional cohesion
+      - Secuencial | Sequential cohesion {secuencial-a25}
+      - Temporal | Temporal cohesion
+      - Coincidental | Coincidental cohesion
+    - Clases de acoplamiento | Coupling types
+      - Por datos | Data coupling
+      - Por control | Control coupling
+      - Por contenido | Content coupling
+      - Común | Common coupling
+    - Ley de Deméter | Law of Demeter
+    - Acoplamiento y cohesión | Coupling (computer programming)
+    - Separación de intereses | Separation of concerns
+  - 4 · Inversión de dependencias | Dependency inversion {inversion-de-dependencias}
+    - Inyección de dependencias | Dependency injection
+      - Por constructor | Constructor injection
+      - Por interfaz | Interface injection
+      - Por propiedad | Setter injection
+    - Raíz de composición | Composition root
+    - Inversión de control | Inversion of control
+    - Principios SOLID | SOLID
+    - Ocultamiento de información | Information hiding
+    - Antipatrón | Anti-pattern
+  - 5 · Comparar coste de evolución | Cost of software evolution {comparar-coste-de-evolucion}
+    - Inestabilidad de paquete | Package instability
+    - Distancia a secuencia principal | Distance from main sequence
+    - Acoplamiento aferente | Afferent coupling
+    - Acoplamiento eferente | Efferent coupling
+    - Patrón de diseño | Software design pattern
+      - Patrones creacionales | Creational pattern
+      - Patrones estructurales | Structural pattern
+      - Patrones de comportamiento | Behavioral pattern
 - Arquitectura | Software architecture
-  - 1 · Componentes y conectores | Components and connectors
-  - 2 · Capas y módulos | Layers and modules
-  - 3 · Puertos y adaptadores | Ports and adapters
-  - 4 · Eventos y servicios distribuidos | Event-driven and distributed services
-  - 5 · Evaluar escenarios de calidad | Quality attribute scenarios
-  - Arquitectura de software | Software architecture
-  - Arquitectura en capas | Multitier architecture
-  - Arquitectura hexagonal | Hexagonal architecture (software)
-  - Arquitectura limpia | Clean architecture
-  - Microservicios | Microservices
-  - Monolito modular | Monolithic application
-  - Arquitectura orientada a eventos | Event-driven architecture
-  - Abastecimiento de eventos | Event sourcing
-  - CQRS | Command query responsibility segregation
-  - Registro de decisiones de arquitectura | Architectural decision
-  - Modelo C4 | C4 model
+  - 1 · Componentes y conectores | Components and connectors {componentes-y-conectores}
+    - Vista de módulos | Module view
+    - Vista de ejecución | Runtime view
+    - Modelo C4 | C4 model
+      - Contexto de sistema | System context
+      - Contenedor | Container {contenedor-a25}
+      - Componente | Component
+      - Código | Code
+    - Arquitectura de software | Software architecture
+    - Arquitectura hexagonal | Hexagonal architecture (software)
+  - 2 · Capas y módulos | Layers and modules {capas-y-modulos}
+    - Monolito modular | Monolithic application
+    - Arquitectura en capas | Multitier architecture
+    - MVC | MVC
+    - MVP | MVP
+    - MVVM | MVVM
+    - Arquitectura limpia | Clean architecture
+  - 3 · Puertos y adaptadores | Ports and adapters {puertos-y-adaptadores}
+    - Puerto de entrada | Inbound port
+    - Puerto de salida | Outbound port
+    - Adaptador primario | Driving adapter
+    - Adaptador secundario | Driven adapter
+    - Microservicios | Microservices
+  - 4 · Eventos y servicios distribuidos | Event-driven and distributed services {eventos-y-servicios-distribuidos}
+    - Patrones de servicios | Service patterns
+      - API Gateway | API Gateway
+      - Backend for Frontend | Backend for Frontend
+      - Sidecar | Sidecar
+      - Service discovery | Service discovery
+    - Patrones de integración | Integration patterns
+      - Event sourcing | Event sourcing
+      - CQRS | CQRS {cqrs-a25}
+      - Saga | Saga
+      - Outbox | Outbox
+    - Orquestación | Orchestration {orquestacion-a25}
+    - Coreografía | Choreography
+    - Arquitectura orientada a eventos | Event-driven architecture
+    - Abastecimiento de eventos | Event sourcing
+  - 5 · Evaluar escenarios de calidad | Quality attribute scenarios {evaluar-escenarios-de-calidad}
+    - ATAM | ATAM
+    - SAAM | SAAM
+    - CBAM | CBAM
+    - Árbol de utilidad | Utility tree
+    - CQRS | Command query responsibility segregation
+    - Registro de decisiones de arquitectura | Architectural decision
 - Construcción | Software construction
-  - 1 · Convenciones | Coding conventions
-  - 2 · Revisión de código | Code review
-  - 3 · Dependencias y versiones | Dependencies and semantic versioning
-  - 4 · Compilaciones reproducibles | Reproducible builds
-  - 5 · Medir reproducibilidad entre equipos | Build reproducibility across teams
-  - Código limpio | Code review
-  - Refactorización | Code refactoring
-  - Deuda técnica | Technical debt
-  - Construcción de software | Software construction
-  - Control de versiones | Version control
-  - Versionado semántico | Software versioning
-  - Gestor de dependencias | Package manager
-  - Sistema de compilación | Build automation
-    - Make | Make (software)
-    - CMake
-    - Bazel | Bazel (software)
-  - Compilación reproducible | Reproducible builds
-  - Programación en pareja | Pair programming
-- Pruebas | Software testing
-  - 1 · Casos normales y límites | Normal and boundary cases
-  - 2 · Unitarias e integración | Unit and integration testing
-  - 3 · Propiedades y contratos | Property-based testing and contracts
-  - 4 · Mutación y pruebas de modelos | Mutation testing and model-based testing
-  - 5 · Medir defectos detectados por técnica | Defect detection effectiveness
-  - Prueba unitaria | Unit testing
-  - Prueba de integración | Integration testing
-  - Desarrollo guiado por pruebas | Test-driven development
-  - Cobertura de código | Code coverage
-  - Pruebas de software | Software testing
-  - Pirámide de pruebas | Test automation
-  - Prueba de extremo a extremo | System testing
-  - Pruebas basadas en propiedades | Property testing
-  - Pruebas de mutación | Mutation testing
-  - Objeto simulado | Mock object
-  - Pruebas de regresión | Regression testing
-  - Pruebas de rendimiento | Software performance testing
-  - Fuzzing
-- Procesos | Software process
-  - 1 · Tareas y versiones | Tasks and releases
-  - 2 · Iteraciones y entregas | Iterations and delivery
-  - 3 · Gestión de riesgos | Risk management
-  - 4 · Estimación bajo incertidumbre | Software estimation under uncertainty
-  - 5 · Evaluar métricas de proceso | Software process metrics
-  - Modelo en cascada | Waterfall model
-  - Desarrollo ágil | Agile software development
-  - Integración continua | Continuous integration
-  - DevOps
-  - Proceso de desarrollo de software | Software development process
-  - Scrum | Scrum (software development)
-  - Kanban | Kanban (development)
-  - Programación extrema | Extreme programming
-  - Estimación de esfuerzo | Software development effort estimation
-  - Ley de Brooks | Brooks's law
-  - Ley de Conway | Conway's law
+  - 1 · Convenciones | Coding conventions {convenciones}
+    - Estilo de código | Coding style
+    - EditorConfig | EditorConfig
+    - Convención de nombres | Naming convention
+    - Formateadores | Formatters
+      - clang-format | clang-format
+      - Black | Black
+      - Prettier | Prettier
+      - gofmt | gofmt
+      - rustfmt | rustfmt
+    - Deuda técnica | Technical debt
+  - 2 · Revisión de código | Code review {revision-de-codigo}
+    - Inspección de Fagan | Fagan inspection
+    - Revisión por pares | Peer review {revision-por-pares-a25}
+    - Programación en parejas | Pair programming
+    - CODEOWNERS | CODEOWNERS
+    - Código limpio | Code review
+    - Refactorización | Code refactoring
+    - Construcción de software | Software construction
+    - Programación en pareja | Pair programming
+  - 3 · Dependencias y versiones | Dependencies and semantic versioning {dependencias-y-versiones}
+    - SemVer | SemVer
+      - MAJOR | MAJOR
+      - MINOR | MINOR
+      - PATCH | PATCH {patch-a25}
+    - Dependencia transitiva | Transitive dependency {dependencia-transitiva-a25}
+    - Archivo de bloqueo | Lockfile
+    - Resolución de versiones | Dependency resolution
+    - Control de versiones | Version control {control-de-versiones-construccion}
+    - Versionado semántico | Software versioning
+    - Gestor de dependencias | Package manager
+  - 4 · Compilaciones reproducibles | Reproducible builds {compilaciones-reproducibles}
+    - Construcción hermética | Hermetic build
+    - Bazel | Bazel {bazel-a25}
+    - Buck2 | Buck2
+    - Reproducibilidad binaria | Bit-for-bit reproducibility
+    - Sistema de compilación | Build automation
+      - Make | Make (software) {make-sistema-de-compilacion}
+      - CMake | CMake
+      - Bazel | Bazel (software)
+    - Compilación reproducible | Reproducible builds
+  - 5 · Medir reproducibilidad entre equipos | Build reproducibility across teams {medir-reproducibilidad-entre-equipos}
+    - diffoscope | diffoscope
+    - reprotest | reprotest
+    - Variación de idioma | Locale variation
+    - Variación de zona horaria | Time zone variation
+- Pruebas | Software testing {pruebas-ingenieria-y-arquitectura-de-software}
+  - 1 · Casos normales y límites | Normal and boundary cases {casos-normales-y-limites}
+    - Partición de equivalencia | Equivalence partitioning
+    - Análisis de valores límite | Boundary value analysis
+    - Tabla de decisión | Decision table
+    - Pruebas por pares | Pairwise testing
+    - Prueba unitaria | Unit testing
+  - 2 · Unitarias e integración | Unit and integration testing {unitarias-e-integracion}
+    - Dobles de prueba | Test doubles
+      - Dummy | Dummy
+      - Stub | Stub {stub-a25}
+      - Spy | Spy
+      - Mock | Mock
+      - Fake | Fake
+    - Pirámide de pruebas | Test automation
+    - Marcos de pruebas | Test frameworks
+      - JUnit | JUnit
+      - NUnit | NUnit
+      - xUnit | xUnit
+      - pytest | pytest {pytest-a25}
+      - Jest | Jest
+      - Vitest | Vitest
+    - Prueba de integración | Integration testing
+    - Cobertura de código | Code coverage
+    - Pruebas de software | Software testing
+    - Prueba de extremo a extremo | System testing
+  - 3 · Propiedades y contratos | Property-based testing and contracts {propiedades-y-contratos}
+    - Generador de entradas | Input generator
+    - Reducción de ejemplo | Shrinking
+    - QuickCheck | QuickCheck
+    - Hypothesis | Hypothesis
+    - Pact | Pact
+    - Pruebas basadas en propiedades | Property testing
+  - 4 · Mutación y pruebas de modelos | Mutation testing and model-based testing {mutacion-y-pruebas-de-modelos}
+    - Mutante equivalente | Equivalent mutant
+    - Operador de mutación | Mutation operator
+    - Modelo de transición | Transition model
+    - PIT | PIT
+    - Stryker | Stryker
+    - Desarrollo guiado por pruebas | Test-driven development
+    - Pruebas de mutación | Mutation testing
+    - Objeto simulado | Mock object
+    - Pruebas de regresión | Regression testing
+  - 5 · Medir defectos detectados por técnica | Defect detection effectiveness {medir-defectos-detectados-por-tecnica}
+    - Puntuación de mutación | Mutation score
+    - Eficacia de detección | Defect detection effectiveness
+    - Fallo intermitente | Flaky test
+    - Tiempo hasta fallo | Time to failure
+    - Pruebas de rendimiento | Software performance testing
+    - Fuzzing | Fuzzing
+- Procesos | Software process {procesos-ingenieria-y-arquitectura-de-software}
+  - 1 · Tareas y versiones | Tasks and releases {tareas-y-versiones}
+    - Lista de trabajo | Backlog
+    - Versión candidata | Release candidate
+    - Hito | Milestone
+    - Modelo en cascada | Waterfall model
+    - Desarrollo ágil | Agile software development
+    - DevOps | DevOps
+  - 2 · Iteraciones y entregas | Iterations and delivery {iteraciones-y-entregas}
+    - Scrum | Scrum (software development)
+      - Sprint | Sprint
+      - Sprint planning | Sprint planning
+      - Daily scrum | Daily scrum
+      - Sprint review | Sprint review
+      - Sprint retrospective | Sprint retrospective
+    - Kanban | Kanban (development)
+    - WIP | WIP
+    - XP | XP
+    - Integración continua | Continuous integration
+  - 3 · Gestión de riesgos | Risk management {gestion-de-riesgos}
+    - Registro de riesgos | Risk register
+    - Matriz probabilidad-impacto | Probability-impact matrix
+    - Plan de contingencia | Contingency plan
+    - Ley de Brooks | Brooks's law
+    - Ley de Conway | Conway's law
+  - 4 · Estimación bajo incertidumbre | Software estimation under uncertainty {estimacion-bajo-incertidumbre}
+    - Planning poker | Planning poker
+    - PERT | PERT
+    - Estimación por tres puntos | Three-point estimation
+    - Cono de incertidumbre | Cone of uncertainty
+    - Programación extrema | Extreme programming
+  - 5 · Evaluar métricas de proceso | Software process metrics {evaluar-metricas-de-proceso}
+    - Tiempo de ciclo de tarea | Task cycle time
+    - Diagrama de flujo acumulado | Cumulative flow diagram
+    - Velocidad de equipo | Team velocity
+    - Proceso de desarrollo de software | Software development process
+    - Estimación de esfuerzo | Software development effort estimation
 - Mantenimiento | Software maintenance
-  - 1 · Lectura de código | Code reading
-  - 2 · Refactorización | Refactoring
-  - 3 · Migraciones compatibles | Backward-compatible migrations
-  - 4 · Deuda técnica y sistemas heredados | Technical debt and legacy systems
-  - 5 · Estudiar evolución con Git | Software evolution mining with Git
-  - Control de configuración | Software configuration management
-  - Observabilidad | Observability (software)
-  - Fiabilidad | Software reliability testing
-  - Mantenimiento de software | Software maintenance
-  - Deuda técnica | Technical debt
-  - Sistema heredado | Legacy system
-  - Patrón estrangulador | Strangler fig pattern
-  - Leyes de Lehman | Lehman's laws of software evolution
-  - Olor de código | Code smell
-  - Complejidad ciclomática | Cyclomatic complexity
+  - 1 · Lectura de código | Code reading {lectura-de-codigo}
+    - Navegación por símbolos | Symbol navigation
+    - Grafo de llamadas | Call graph
+    - Corte de programa | Program slicing
+    - Control de configuración | Software configuration management
+  - 2 · Refactorización | Refactoring {refactorizacion-mantenimiento}
+    - Catálogo de refactorizaciones | Refactoring catalog
+      - Extraer función | Extract function
+      - Integrar función | Inline function
+      - Renombrar variable | Rename variable
+      - Mover método | Move method
+      - Extraer clase | Extract class
+    - Olor de código | Code smell
+    - Prueba de caracterización | Characterization test
+    - Observabilidad | Observability (software)
+    - Fiabilidad | Software reliability testing
+    - Mantenimiento de software | Software maintenance
+    - Patrón estrangulador | Strangler fig pattern
+  - 3 · Migraciones compatibles | Backward-compatible migrations {migraciones-compatibles}
+    - Expand and contract | Expand and contract
+    - Adaptador de compatibilidad | Compatibility shim
+    - Transición gradual | Gradual rollout
+    - Complejidad ciclomática | Cyclomatic complexity
+  - 4 · Deuda técnica y sistemas heredados | Technical debt and legacy systems {deuda-tecnica-y-sistemas-heredados}
+    - Strangler fig | Strangler fig
+    - Rama por abstracción | Branch by abstraction
+    - Interés de deuda | Debt interest
+    - Principal de deuda | Debt principal
+    - Deuda técnica | Technical debt {deuda-tecnica-mantenimiento}
+    - Sistema heredado | Legacy system
+    - Leyes de Lehman | Lehman's laws of software evolution
+  - 5 · Estudiar evolución con Git | Software evolution mining with Git {estudiar-evolucion-con-git}
+    - git blame | git blame
+    - git shortlog | git shortlog
+    - git log -S | git log -S
+    - Co-cambio | Co-change
 - Sistemas de información | Information systems
-  - 1 · Procesos de negocio | Business processes
-  - 2 · Modelado de dominio | Domain modeling
-  - 3 · Integración de sistemas | Systems integration
-  - 4 · Arquitectura empresarial | Enterprise architecture
-  - 5 · Evaluar interoperabilidad organizativa | Organizational interoperability
-  - Sistema de información | Information system
-  - Planificación de recursos empresariales | Enterprise resource planning
-  - Modelado de procesos de negocio | Business process modeling
-  - BPMN | Business Process Model and Notation
-  - TOGAF | The Open Group Architecture Framework
-  - Integración de aplicaciones empresariales | Enterprise application integration
+  - 1 · Procesos de negocio | Business processes {procesos-de-negocio}
+    - Mapa de capacidades | Capability map
+    - Cadena de valor | Value chain
+    - Actor empresarial | Business actor
+    - Planificación de recursos empresariales | Enterprise resource planning
+    - Modelado de procesos de negocio | Business process modeling
+  - 2 · Modelado de dominio | Domain modeling {modelado-de-dominio}
+    - Lenguaje ubicuo | Ubiquitous language
+    - Contexto delimitado | Bounded context
+    - Patrones DDD | DDD patterns
+      - Entidad | Entity
+      - Objeto valor | Value object
+      - Agregado | Aggregate
+      - Repositorio | Repository
+      - Servicio de dominio | Domain service
+      - Evento de dominio | Domain event
+  - 3 · Integración de sistemas | Systems integration {integracion-de-sistemas}
+    - Capa anticorrupción | Anti-corruption layer
+    - Esquema canónico | Canonical schema
+    - Bus de integración | Enterprise service bus
+    - Sistema de información | Information system
+  - 4 · Arquitectura empresarial | Enterprise architecture {arquitectura-empresarial}
+    - TOGAF | The Open Group Architecture Framework
+    - ArchiMate | ArchiMate
+    - Zachman | Zachman
+    - BPMN | Business Process Model and Notation
+  - 5 · Evaluar interoperabilidad organizativa | Organizational interoperability {evaluar-interoperabilidad-organizativa}
+    - Interoperabilidad sintáctica | Syntactic interoperability
+    - Interoperabilidad semántica | Semantic interoperability {interoperabilidad-semantica-a25}
+    - Interoperabilidad organizativa | Organizational interoperability
+    - Integración de aplicaciones empresariales | Enterprise application integration
