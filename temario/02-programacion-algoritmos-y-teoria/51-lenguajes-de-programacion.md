@@ -1,0 +1,75 @@
+---
+area: 51
+base: 10, 11, 14
+nota: Empieza por Programación y herramientas, C y programación de sistemas, Paradigmas y semántica de lenguajes.
+prueba: Implementa un contador de frecuencias en tres familias y contrasta representación, tipos, concurrencia, biblioteca y herramientas.
+materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279
+---
+# Lenguajes de programación | Programming languages
+
+- Ensamblador | Assembly language {ensamblador-a51}
+  - 1 · Mnemónicos | Instruction mnemonics
+  - 2 · Ensamblador RISC-V | RISC-V assembly {ensamblador-risc-v-a51}
+  - 3 · Ensamblador ARM | ARM assembly
+  - 4 · Ensamblador x86-64 | x86 assembly language
+  - 5 · Comparar convenciones de llamada | Calling convention comparison
+- Familia C y sistemas | Systems programming languages
+  - 1 · C y sus dialectos | C (programming language)
+  - 2 · Go y Zig | Go and Zig
+  - 3 · C++ moderno | Modern C++
+  - 4 · Rust y propiedad | Rust ownership
+  - 5 · Medir coste de abstracciones | Zero-cost abstractions
+- Máquinas virtuales gestionadas | Managed languages
+  - 1 · Java y bytecode | Java bytecode
+  - 2 · C# y CLR | Common Language Runtime
+  - 3 · Kotlin y nulabilidad | Kotlin null safety
+  - 4 · Scala y tipos algebraicos | Scala type system
+  - 5 · Comparar interoperabilidad entre runtimes | Runtime interoperability
+- Guiones y lenguajes dinámicos | Scripting language
+  - 1 · Python y Bash | Python and Bash
+  - 2 · Ruby y PHP | Ruby and PHP
+  - 3 · Perl y Lua | Perl and Lua
+  - 4 · JavaScript y TypeScript | JavaScript and TypeScript
+  - 5 · Medir especialización dinámica | Dynamic specialization
+- Lenguajes funcionales | Functional programming
+  - 1 · Lisp, Scheme y Racket | Lisp dialects
+  - 2 · OCaml y F# | ML family
+  - 3 · Haskell y Clojure | Haskell and Clojure
+  - 4 · Erlang y Elixir | BEAM languages
+  - 5 · Comparar estrategias de evaluación | Evaluation strategy
+- Lógicos y de restricciones | Constraint programming
+  - 1 · Hechos y consultas | Facts and queries
+  - 2 · Prolog | Prolog {prolog-a51}
+  - 3 · Datalog | Datalog {datalog-a51}
+  - 4 · MiniZinc | MiniZinc
+  - 5 · Comparar propagadores de dominio | Domain propagation
+- Lenguajes científicos | Scientific programming languages
+  - 1 · R y vectores | R (programming language)
+  - 2 · MATLAB y Octave | MATLAB and Octave
+  - 3 · Fortran moderno | Modern Fortran
+  - 4 · Julia y despacho múltiple | Multiple dispatch
+  - 5 · Evaluar rendimiento vectorizado | Vectorization performance
+- Datos y consulta | Query language
+  - 1 · Expresiones regulares | Regular expression {expresiones-regulares-a51}
+  - 2 · jq | jq
+  - 3 · SQL declarativo | SQL
+  - 4 · GraphQL | GraphQL {graphql-a51}
+  - 5 · Comparar semánticas de consulta | Query semantics
+- Descripción de hardware | Hardware description language
+  - 1 · Señales y módulos | Signals and modules
+  - 2 · Verilog | Verilog {verilog-a51}
+  - 3 · VHDL | VHDL {vhdl-a51}
+  - 4 · Chisel | Chisel
+  - 5 · Contrastar síntesis de circuitos | Logic synthesis comparison
+- Marcado y configuración | Markup and configuration languages
+  - 1 · Markdown y HTML | Markdown and HTML
+  - 2 · JSON y TOML | JSON and TOML
+  - 3 · YAML y esquemas | YAML schemas
+  - 4 · LaTeX y macros | LaTeX macros
+  - 5 · Evaluar portabilidad documental | Document portability
+- Genealogía e historia de los lenguajes | History of programming languages
+  - 1 · Generaciones de lenguajes | Programming language generations
+  - 2 · Familia ALGOL | ALGOL family
+  - 3 · Influencia de Smalltalk | Smalltalk influence
+  - 4 · Evolución de estándares | Language standardization
+  - 5 · Rastrear préstamos entre lenguajes | Language feature genealogy

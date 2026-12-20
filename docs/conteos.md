@@ -1,0 +1,583 @@
+# Tamaño de las ramas
+
+| Grupo o área | Unidad | Antes | Ahora |
+| --- | --- | ---: | ---: |
+| Grupo | **Fundamentos filosóficos y matemáticos** | 840 | 951 |
+| 01 | **Filosofía e historia de la computación** | 74 | 74 |
+| 01 | Objeto de estudio | 15 | 15 |
+| 01 | Historia | 28 | 28 |
+| 01 | Conocimiento | 15 | 15 |
+| 01 | Información y significado | 15 | 15 |
+| 02 | **Aritmética, álgebra y funciones** | 52 | 52 |
+| 02 | Aritmética | 10 | 10 |
+| 02 | Magnitudes | 8 | 8 |
+| 02 | Álgebra | 11 | 11 |
+| 02 | Funciones | 14 | 14 |
+| 02 | Geometría | 8 | 8 |
+| 03 | **Lógica, demostración y razonamiento científico** | 89 | 89 |
+| 03 | Lógica proposicional | 19 | 19 |
+| 03 | Primer orden | 16 | 16 |
+| 03 | Demostración | 20 | 20 |
+| 03 | Lógica para computación | 17 | 17 |
+| 03 | Razonamiento científico | 16 | 16 |
+| 04 | **Matemática discreta y álgebra abstracta** | 128 | 128 |
+| 04 | Conjuntos | 20 | 20 |
+| 04 | Aplicaciones | 15 | 15 |
+| 04 | Combinatoria | 18 | 18 |
+| 04 | Recurrencias | 10 | 10 |
+| 04 | Grafos | 26 | 26 |
+| 04 | Aritmética discreta | 19 | 19 |
+| 04 | Álgebra abstracta | 19 | 19 |
+| 05 | **Cálculo y análisis** | 100 | 100 |
+| 05 | Límites | 15 | 15 |
+| 05 | Derivación | 18 | 18 |
+| 05 | Integración | 18 | 18 |
+| 05 | Varias variables | 16 | 16 |
+| 05 | Ecuaciones diferenciales | 17 | 17 |
+| 05 | Series | 15 | 15 |
+| 06 | **Álgebra lineal y geometría** | 95 | 95 |
+| 06 | Vectores | 20 | 20 |
+| 06 | Matrices | 20 | 20 |
+| 06 | Sistemas lineales | 13 | 13 |
+| 06 | Ortogonalidad | 13 | 13 |
+| 06 | Espectro | 16 | 16 |
+| 06 | Tensores | 12 | 12 |
+| 07 | **Probabilidad, estadística y causalidad** | 122 | 122 |
+| 07 | Probabilidad | 14 | 14 |
+| 07 | Variables aleatorias | 29 | 29 |
+| 07 | Muestreo | 13 | 13 |
+| 07 | Inferencia | 21 | 21 |
+| 07 | Modelos | 14 | 14 |
+| 07 | Procesos estocásticos | 13 | 13 |
+| 07 | Causalidad | 17 | 17 |
+| 08 | **Optimización y computación científica** | 111 | 111 |
+| 08 | Optimización continua | 22 | 22 |
+| 08 | Optimización discreta | 13 | 13 |
+| 08 | Métodos numéricos | 18 | 18 |
+| 08 | Álgebra numérica | 14 | 14 |
+| 08 | Simulación | 16 | 16 |
+| 08 | Monte Carlo | 15 | 15 |
+| 08 | Optimización experimental | 12 | 12 |
+| 09 | **Información, codificación y compresión** | 68 | 68 |
+| 09 | Información | 16 | 16 |
+| 09 | Codificación de fuente | 13 | 13 |
+| 09 | Compresión | 16 | 16 |
+| 09 | Canales | 22 | 22 |
+| 49 | **Análisis y estructuras avanzadas** | — | 37 |
+| 49 | Análisis real | — | 6 |
+| 49 | Teoría de la medida | — | 6 |
+| 49 | Topología | — | 6 |
+| 49 | Análisis funcional | — | 6 |
+| 49 | Geometría diferencial | — | 6 |
+| 49 | Análisis complejo | — | 6 |
+| 50 | **Teoría de números y computación simbólica** | — | 37 |
+| 50 | Teoría de números | — | 6 |
+| 50 | Polinomios multivariantes | — | 6 |
+| 50 | Cálculo simbólico | — | 6 |
+| 50 | Álgebra computacional | — | 6 |
+| 50 | Aritmética multiprecisión | — | 6 |
+| 50 | Software matemático | — | 6 |
+| 77 | **Investigación de operaciones y planificación** | — | 37 |
+| 77 | Modelos de decisión | — | 6 |
+| 77 | Asignación de recursos | — | 6 |
+| 77 | Programación de tareas | — | 6 |
+| 77 | Rutas de vehículos | — | 6 |
+| 77 | Inventarios | — | 6 |
+| 77 | Optimización con restricciones | — | 6 |
+| Grupo | **Programación, algoritmos y teoría** | 785 | 889 |
+| 10 | **Programación y herramientas** | 112 | 112 |
+| 10 | Control de flujo | 27 | 27 |
+| 10 | Datos | 15 | 15 |
+| 10 | Entrada y salida | 13 | 13 |
+| 10 | Depuración | 14 | 14 |
+| 10 | Herramientas | 21 | 21 |
+| 10 | Scripting | 21 | 21 |
+| 11 | **C y programación de sistemas** | 141 | 141 |
+| 11 | Lenguaje C | 41 | 41 |
+| 11 | Memoria | 22 | 22 |
+| 11 | Texto y números | 21 | 21 |
+| 11 | Memoria dinámica | 21 | 21 |
+| 11 | Interfaces del sistema | 18 | 18 |
+| 11 | Calidad en C | 17 | 17 |
+| 12 | **Estructuras de datos y algoritmos** | 212 | 212 |
+| 12 | Análisis | 20 | 20 |
+| 12 | Secuencias | 16 | 16 |
+| 12 | Diccionarios | 20 | 20 |
+| 12 | Árboles | 22 | 22 |
+| 12 | Ordenamiento | 22 | 22 |
+| 12 | Diseño | 19 | 19 |
+| 12 | Grafos | 30 | 30 |
+| 12 | Cadenas | 16 | 16 |
+| 12 | Algoritmos algebraicos | 15 | 15 |
+| 12 | Geometría algorítmica | 15 | 15 |
+| 12 | Algoritmos avanzados | 16 | 16 |
+| 13 | **Teoría de la computación** | 113 | 113 |
+| 13 | Lenguajes formales | 14 | 14 |
+| 13 | Autómatas | 20 | 20 |
+| 13 | Computabilidad | 20 | 20 |
+| 13 | Complejidad | 31 | 31 |
+| 13 | Modelos de cálculo | 16 | 16 |
+| 13 | Información algorítmica | 11 | 11 |
+| 14 | **Paradigmas y semántica de lenguajes** | 94 | 94 |
+| 14 | Paradigmas | 36 | 36 |
+| 14 | Tipos | 20 | 20 |
+| 14 | Semántica | 13 | 13 |
+| 14 | Efectos | 12 | 12 |
+| 14 | Gestión de recursos | 12 | 12 |
+| 15 | **Compiladores, intérpretes y entornos de ejecución** | 112 | 112 |
+| 15 | Análisis léxico | 12 | 12 |
+| 15 | Sintaxis | 19 | 19 |
+| 15 | Análisis semántico | 9 | 9 |
+| 15 | Representación intermedia | 14 | 14 |
+| 15 | Optimización | 18 | 18 |
+| 15 | Generación | 18 | 18 |
+| 15 | Ejecución | 21 | 21 |
+| 51 | **Lenguajes de programación** | — | 67 |
+| 51 | Ensamblador | — | 6 |
+| 51 | Familia C y sistemas | — | 6 |
+| 51 | Máquinas virtuales gestionadas | — | 6 |
+| 51 | Guiones y lenguajes dinámicos | — | 6 |
+| 51 | Lenguajes funcionales | — | 6 |
+| 51 | Lógicos y de restricciones | — | 6 |
+| 51 | Lenguajes científicos | — | 6 |
+| 51 | Datos y consulta | — | 6 |
+| 51 | Descripción de hardware | — | 6 |
+| 51 | Marcado y configuración | — | 6 |
+| 51 | Genealogía e historia de los lenguajes | — | 6 |
+| 52 | **Teoría de juegos algorítmica y economía computacional** | — | 37 |
+| 52 | Juegos estratégicos | — | 6 |
+| 52 | Equilibrios | — | 6 |
+| 52 | Mecanismos | — | 6 |
+| 52 | Subastas | — | 6 |
+| 52 | Elección social | — | 6 |
+| 52 | Mercados computacionales | — | 6 |
+| Grupo | **Física, electrónica y arquitectura** | 547 | 633 |
+| 16 | **Física, electricidad y electrónica** | 121 | 121 |
+| 16 | Mecánica y unidades | 16 | 16 |
+| 16 | Electricidad | 22 | 22 |
+| 16 | Electromagnetismo | 16 | 16 |
+| 16 | Física moderna | 12 | 12 |
+| 16 | Semiconductores | 24 | 24 |
+| 16 | Electrónica analógica | 14 | 14 |
+| 16 | Instrumentación | 16 | 16 |
+| 17 | **Señales, audio y comunicaciones** | 100 | 100 |
+| 17 | Señales | 23 | 23 |
+| 17 | Sistemas lineales | 19 | 19 |
+| 17 | Filtros | 18 | 18 |
+| 17 | Audio y voz | 19 | 19 |
+| 17 | Comunicaciones | 20 | 20 |
+| 18 | **Sistemas digitales y diseño de hardware** | 135 | 135 |
+| 18 | Representación | 28 | 28 |
+| 18 | Álgebra de Boole | 13 | 13 |
+| 18 | Puertas | 16 | 16 |
+| 18 | Combinacional | 12 | 12 |
+| 18 | Secuencial | 16 | 16 |
+| 18 | Memorias digitales | 8 | 8 |
+| 18 | Diseño digital | 24 | 24 |
+| 18 | Computadora desde cero | 17 | 17 |
+| 19 | **Arquitectura y microarquitectura** | 190 | 190 |
+| 19 | Modelos | 8 | 8 |
+| 19 | CPU | 41 | 41 |
+| 19 | ISA | 17 | 17 |
+| 19 | Rendimiento | 12 | 12 |
+| 19 | Segmentación | 16 | 16 |
+| 19 | Paralelismo de instrucciones | 12 | 12 |
+| 19 | Jerarquía de memoria | 29 | 29 |
+| 19 | Entrada y salida | 14 | 14 |
+| 19 | Multiprocesadores | 11 | 11 |
+| 19 | Aceleradores | 12 | 12 |
+| 19 | Seguridad del hardware | 9 | 9 |
+| 19 | Energía | 8 | 8 |
+| 53 | **VLSI y automatización del diseño electrónico** | — | 43 |
+| 53 | Fabricación de chips | — | 6 |
+| 53 | Síntesis lógica | — | 6 |
+| 53 | Diseño físico | — | 6 |
+| 53 | Verificación física | — | 6 |
+| 53 | Prueba de circuitos | — | 6 |
+| 53 | Placas y encapsulado | — | 6 |
+| 53 | Potencia y fiabilidad de circuitos | — | 6 |
+| 54 | **Tecnologías de computación emergentes** | — | 43 |
+| 54 | Computación neuromórfica | — | 6 |
+| 54 | Fotónica computacional | — | 6 |
+| 54 | Modelos moleculares de cómputo | — | 6 |
+| 54 | Computación en memoria | — | 6 |
+| 54 | Computación reversible | — | 6 |
+| 54 | Computación analógica moderna | — | 6 |
+| 54 | Espintrónica | — | 6 |
+| Grupo | **Sistemas, redes y almacenamiento** | 648 | 722 |
+| 20 | **Sistemas operativos y Linux** | 164 | 164 |
+| 20 | Fundamentos | 20 | 20 |
+| 20 | Procesos | 24 | 24 |
+| 20 | Planificación | 19 | 19 |
+| 20 | Memoria virtual | 22 | 22 |
+| 20 | Archivos | 22 | 22 |
+| 20 | Entrada y salida | 15 | 15 |
+| 20 | Linux | 27 | 27 |
+| 20 | Virtualización | 14 | 14 |
+| 21 | **Concurrencia, paralelismo y HPC** | 106 | 106 |
+| 21 | Concurrencia | 18 | 18 |
+| 21 | Sincronización | 25 | 25 |
+| 21 | Modelos | 16 | 16 |
+| 21 | Paralelismo de datos | 14 | 14 |
+| 21 | GPU | 15 | 15 |
+| 21 | HPC | 17 | 17 |
+| 22 | **Redes e Internet** | 149 | 149 |
+| 22 | Capas | 15 | 15 |
+| 22 | Física y enlace | 23 | 23 |
+| 22 | Red | 27 | 27 |
+| 22 | Transporte | 23 | 23 |
+| 22 | Aplicación | 26 | 26 |
+| 22 | Rendimiento | 16 | 16 |
+| 22 | Redes modernas | 18 | 18 |
+| 23 | **Bases de datos y motores de almacenamiento** | 133 | 133 |
+| 23 | Modelo relacional | 20 | 20 |
+| 23 | SQL | 22 | 22 |
+| 23 | Almacenamiento | 18 | 18 |
+| 23 | Consultas | 17 | 17 |
+| 23 | Transacciones | 20 | 20 |
+| 23 | Otros modelos | 19 | 19 |
+| 23 | Bases distribuidas | 16 | 16 |
+| 24 | **Sistemas distribuidos** | 95 | 95 |
+| 24 | Comunicación | 15 | 15 |
+| 24 | Tiempo | 16 | 16 |
+| 24 | Replicación | 15 | 15 |
+| 24 | Consenso | 17 | 17 |
+| 24 | Partición | 16 | 16 |
+| 24 | Resiliencia | 15 | 15 |
+| 55 | **Rendimiento y evaluación de sistemas** | — | 37 |
+| 55 | Teoría de colas | — | 6 |
+| 55 | Modelado analítico | — | 6 |
+| 55 | Simulación discreta | — | 6 |
+| 55 | Medición y benchmarks | — | 6 |
+| 55 | Capacidad | — | 6 |
+| 55 | Diagnóstico del rendimiento | — | 6 |
+| 56 | **Sistemas confiables y críticos** | — | 37 |
+| 56 | Fiabilidad | — | 6 |
+| 56 | Disponibilidad | — | 6 |
+| 56 | Tolerancia a fallos | — | 6 |
+| 56 | Seguridad funcional | — | 6 |
+| 56 | Análisis de peligros | — | 6 |
+| 56 | Certificación | — | 6 |
+| Grupo | **Ingeniería de software, infraestructura y datos** | 706 | 672 |
+| 25 | **Ingeniería y arquitectura de software** | 136 | 136 |
+| 25 | Requisitos | 14 | 14 |
+| 25 | Diseño modular | 21 | 21 |
+| 25 | Arquitectura | 17 | 17 |
+| 25 | Construcción | 19 | 19 |
+| 25 | Pruebas | 19 | 19 |
+| 25 | Procesos | 17 | 17 |
+| 25 | Mantenimiento | 16 | 16 |
+| 25 | Sistemas de información | 12 | 12 |
+| 26 | **Métodos formales y verificación** | 78 | 78 |
+| 26 | Especificación | 14 | 14 |
+| 26 | Prueba de programas | 15 | 15 |
+| 26 | Verificación de modelos | 16 | 16 |
+| 26 | Análisis estático | 15 | 15 |
+| 26 | Demostración asistida | 17 | 17 |
+| 27 | **Desarrollo web, móvil y de aplicaciones** | 123 | 123 |
+| 27 | Web | 29 | 29 |
+| 27 | Frontend | 19 | 19 |
+| 27 | Backend | 21 | 21 |
+| 27 | API | 19 | 19 |
+| 27 | Móvil | 19 | 19 |
+| 27 | Escritorio | 15 | 15 |
+| 28 | **Infraestructura, nube y fiabilidad** | 119 | 119 |
+| 28 | Administración | 22 | 22 |
+| 28 | Contenedores | 15 | 15 |
+| 28 | Nube | 21 | 21 |
+| 28 | Orquestación | 15 | 15 |
+| 28 | Entrega | 14 | 14 |
+| 28 | SRE | 19 | 19 |
+| 28 | Sostenibilidad | 12 | 12 |
+| 30 | **Ingeniería y ciencia de datos** | 104 | 104 |
+| 30 | Adquisición | 14 | 14 |
+| 30 | Ingeniería de datos | 17 | 17 |
+| 30 | Analítica | 17 | 17 |
+| 30 | Flujos | 14 | 14 |
+| 30 | Exploración | 14 | 14 |
+| 30 | Series temporales | 15 | 15 |
+| 30 | Gobierno de datos | 12 | 12 |
+| 57 | **Gestión, calidad y economía del software** | — | 37 |
+| 57 | Configuración del software | — | 6 |
+| 57 | Dirección de proyectos | — | 6 |
+| 57 | Calidad del producto | — | 6 |
+| 57 | Métricas del software | — | 6 |
+| 57 | Economía del software | — | 6 |
+| 57 | Madurez del proceso | — | 6 |
+| 58 | **Ingeniería de sistemas y de proyectos** | — | 37 |
+| 58 | Ciclo de vida de sistemas | — | 6 |
+| 58 | Requisitos de sistema | — | 6 |
+| 58 | Ingeniería basada en modelos | — | 6 |
+| 58 | Integración de sistemas | — | 6 |
+| 58 | Verificación y validación de sistemas | — | 6 |
+| 58 | Decisiones de ingeniería | — | 6 |
+| 59 | **Sistemas y tecnologías de la información** | — | 37 |
+| 59 | Servicios de TI | — | 6 |
+| 59 | Gobierno de TI | — | 6 |
+| 59 | Sistemas empresariales | — | 6 |
+| 59 | Procesos de negocio | — | 6 |
+| 59 | Comercio electrónico | — | 6 |
+| 59 | Gestión del conocimiento | — | 6 |
+| Grupo | **Interacción, gráficos y medios** | 205 | 279 |
+| 31 | **Interacción humano-computador y visualización** | 95 | 95 |
+| 31 | Investigación de usuarios | 14 | 14 |
+| 31 | Interacción | 19 | 19 |
+| 31 | Diseño | 16 | 16 |
+| 31 | Accesibilidad | 13 | 13 |
+| 31 | Visualización | 19 | 19 |
+| 31 | Usabilidad | 13 | 13 |
+| 32 | **Gráficos, simulación y entornos interactivos** | 109 | 109 |
+| 32 | Imagen digital | 22 | 22 |
+| 32 | Geometría 3D | 18 | 18 |
+| 32 | Rasterización | 18 | 18 |
+| 32 | Iluminación | 18 | 18 |
+| 32 | Animación y juegos | 19 | 19 |
+| 32 | Realidad extendida | 13 | 13 |
+| 60 | **Multimedia, imagen y sonido por computador** | — | 37 |
+| 60 | Procesamiento de imagen | — | 6 |
+| 60 | Codificación de vídeo | — | 6 |
+| 60 | Contenedores multimedia | — | 6 |
+| 60 | Distribución de medios | — | 6 |
+| 60 | Síntesis de sonido | — | 6 |
+| 60 | Música computacional | — | 6 |
+| 61 | **Computación colaborativa, social y ubicua** | — | 37 |
+| 61 | Trabajo cooperativo | — | 6 |
+| 61 | Edición simultánea | — | 6 |
+| 61 | Plataformas sociales | — | 6 |
+| 61 | Computación ubicua | — | 6 |
+| 61 | Informática vestible | — | 6 |
+| 61 | Contexto computacional | — | 6 |
+| Grupo | **Inteligencia artificial y aprendizaje** | 1118 | 1155 |
+| 33 | **Inteligencia artificial y razonamiento** | 121 | 121 |
+| 33 | Agentes | 17 | 17 |
+| 33 | Búsqueda | 23 | 23 |
+| 33 | Juegos | 14 | 14 |
+| 33 | Restricciones | 15 | 15 |
+| 33 | Conocimiento | 19 | 19 |
+| 33 | Planificación | 13 | 13 |
+| 33 | IA probabilística | 19 | 19 |
+| 34 | **Aprendizaje automático** | 121 | 121 |
+| 34 | Fundamentos | 20 | 20 |
+| 34 | Supervisado | 31 | 31 |
+| 34 | No supervisado | 23 | 23 |
+| 34 | Evaluación | 21 | 21 |
+| 34 | Representación | 12 | 12 |
+| 34 | Teoría del aprendizaje | 13 | 13 |
+| 35 | **Aprendizaje profundo y modelos generativos** | 130 | 130 |
+| 35 | Redes neuronales | 19 | 19 |
+| 35 | Diferenciación | 15 | 15 |
+| 35 | Entrenamiento | 20 | 20 |
+| 35 | Arquitecturas | 21 | 21 |
+| 35 | Representaciones | 15 | 15 |
+| 35 | Generación | 26 | 26 |
+| 35 | Redes de grafos | 13 | 13 |
+| 36 | **Lenguaje, búsqueda y recomendación** | 101 | 101 |
+| 36 | Lingüística computacional | 19 | 19 |
+| 36 | Texto | 15 | 15 |
+| 36 | Tareas lingüísticas | 18 | 18 |
+| 36 | Recuperación | 20 | 20 |
+| 36 | Recomendación | 14 | 14 |
+| 36 | Web semántica | 14 | 14 |
+| 37 | **Transformers y funcionamiento interno de los LLM** | 171 | 171 |
+| 37 | Tokenización | 25 | 25 |
+| 37 | Representación | 20 | 20 |
+| 37 | Atención | 22 | 22 |
+| 37 | Causalidad | 16 | 16 |
+| 37 | Bloque Transformer | 26 | 26 |
+| 37 | Variantes | 19 | 19 |
+| 37 | Salida | 22 | 22 |
+| 37 | Inferencia | 20 | 20 |
+| 38 | **Entrenamiento, adaptación y sistemas de IA** | 173 | 173 |
+| 38 | Corpus | 23 | 23 |
+| 38 | Preentrenamiento | 25 | 25 |
+| 38 | Paralelismo de modelos | 25 | 25 |
+| 38 | Eficiencia | 19 | 19 |
+| 38 | Adaptación | 26 | 26 |
+| 38 | Servicio | 16 | 16 |
+| 38 | RAG y herramientas | 24 | 24 |
+| 38 | MLOps | 14 | 14 |
+| 39 | **Interpretabilidad, alineación y seguridad de IA** | 124 | 124 |
+| 39 | Interpretabilidad | 16 | 16 |
+| 39 | Mecanismos internos | 19 | 19 |
+| 39 | Representaciones internas | 15 | 15 |
+| 39 | Alineación | 24 | 24 |
+| 39 | Evaluación | 18 | 18 |
+| 39 | Seguridad de modelos | 17 | 17 |
+| 39 | Gobernanza | 14 | 14 |
+| 40 | **Visión por computador y multimodalidad** | 93 | 93 |
+| 40 | Visión clásica | 26 | 26 |
+| 40 | Geometría visual | 19 | 19 |
+| 40 | Reconocimiento | 19 | 19 |
+| 40 | Vídeo | 14 | 14 |
+| 40 | Multimodalidad | 14 | 14 |
+| 41 | **Aprendizaje por refuerzo y decisiones** | 83 | 83 |
+| 41 | Decisiones | 13 | 13 |
+| 41 | Planificación dinámica | 12 | 12 |
+| 41 | Aprendizaje | 24 | 24 |
+| 41 | Refuerzo profundo | 20 | 20 |
+| 41 | Sistemas multiagente | 13 | 13 |
+| 62 | **Computación evolutiva y bioinspirada** | — | 37 |
+| 62 | Algoritmos genéticos | — | 6 |
+| 62 | Programación genética | — | 6 |
+| 62 | Estrategias evolutivas | — | 6 |
+| 62 | Inteligencia de enjambre | — | 6 |
+| 62 | Vida artificial | — | 6 |
+| 62 | Computación flexible | — | 6 |
+| Grupo | **Sistemas físicos y ciencias interdisciplinarias** | 468 | 585 |
+| 42 | **Sistemas embebidos, tiempo real e IoT** | 111 | 111 |
+| 42 | Microcontroladores | 24 | 24 |
+| 42 | Sensores y actuadores | 22 | 22 |
+| 42 | Buses | 15 | 15 |
+| 42 | Tiempo real | 16 | 16 |
+| 42 | Firmware | 16 | 16 |
+| 42 | IoT | 17 | 17 |
+| 43 | **Control, robótica y autonomía** | 102 | 102 |
+| 43 | Control | 24 | 24 |
+| 43 | Cinemática | 17 | 17 |
+| 43 | Dinámica | 15 | 15 |
+| 43 | Localización | 17 | 17 |
+| 43 | Movimiento | 15 | 15 |
+| 43 | Manipulación | 13 | 13 |
+| 44 | **Ciencias cognitivas y neurociencia computacional** | 79 | 79 |
+| 44 | Cognición | 20 | 20 |
+| 44 | Neurona | 15 | 15 |
+| 44 | Codificación neural | 16 | 16 |
+| 44 | Aprendizaje biológico | 15 | 15 |
+| 44 | Modelado cognitivo | 12 | 12 |
+| 45 | **Bioinformática y datos biológicos** | 84 | 84 |
+| 45 | Datos biológicos | 21 | 21 |
+| 45 | Informática biomédica | 14 | 14 |
+| 45 | Análisis descriptivo | 21 | 21 |
+| 45 | Redes y ontologías | 13 | 13 |
+| 45 | Reproducibilidad | 14 | 14 |
+| 46 | **Computación e información cuántica** | 91 | 91 |
+| 46 | Estados | 15 | 15 |
+| 46 | Circuitos | 25 | 25 |
+| 46 | Información cuántica | 17 | 17 |
+| 46 | Ruido | 19 | 19 |
+| 46 | Simulación cuántica | 14 | 14 |
+| 63 | **Computación aplicada a las ciencias y la ingeniería** | — | 43 |
+| 63 | Física computacional | — | 6 |
+| 63 | Química computacional | — | 6 |
+| 63 | Ciencia computacional de materiales | — | 6 |
+| 63 | Clima y atmósfera | — | 6 |
+| 63 | Astronomía computacional | — | 6 |
+| 63 | Economía y finanzas computacionales | — | 6 |
+| 63 | Mecánica y gemelos digitales | — | 6 |
+| 64 | **Ciencia de redes** | — | 37 |
+| 64 | Redes complejas | — | 6 |
+| 64 | Centralidad | — | 6 |
+| 64 | Grafos aleatorios | — | 6 |
+| 64 | Comunidades | — | 6 |
+| 64 | Difusión de información | — | 6 |
+| 64 | Redes de información | — | 6 |
+| 76 | **Información geográfica y computación espacial** | — | 37 |
+| 76 | Referencia espacial | — | 6 |
+| 76 | Datos geográficos | — | 6 |
+| 76 | Consultas espaciales | — | 6 |
+| 76 | Análisis territorial | — | 6 |
+| 76 | Teledetección | — | 6 |
+| 76 | Infraestructuras geoespaciales | — | 6 |
+| Grupo | **Sociedad, información e investigación** | 183 | 257 |
+| 47 | **Sociedad, ética y economía de la computación** | 86 | 86 |
+| 47 | Ética profesional | 15 | 15 |
+| 47 | Derechos y licencias | 18 | 18 |
+| 47 | Equidad e inclusión | 12 | 12 |
+| 47 | Economía digital | 12 | 12 |
+| 47 | Computación social | 14 | 14 |
+| 47 | Educación informática | 14 | 14 |
+| 48 | **Investigación y comunicación científica** | 96 | 96 |
+| 48 | Búsqueda académica | 17 | 17 |
+| 48 | Lectura de artículos | 12 | 12 |
+| 48 | Diseño experimental | 14 | 14 |
+| 48 | Evaluación de sistemas | 13 | 13 |
+| 48 | Trabajo teórico | 12 | 12 |
+| 48 | Ciencia abierta | 12 | 12 |
+| 48 | Comunicación | 15 | 15 |
+| 65 | **Bibliotecas digitales y gestión documental** | — | 37 |
+| 65 | Descripción documental | — | 6 |
+| 65 | Organización del conocimiento | — | 6 |
+| 65 | Identificadores persistentes | — | 6 |
+| 65 | Preservación digital | — | 6 |
+| 65 | Procesamiento documental | — | 6 |
+| 65 | Humanidades digitales | — | 6 |
+| 66 | **Computación y derecho, educación y salud** | — | 37 |
+| 66 | Informática jurídica | — | 6 |
+| 66 | Tecnología educativa | — | 6 |
+| 66 | Salud digital | — | 6 |
+| 66 | Gobierno electrónico | — | 6 |
+| 66 | Tecnología para el desarrollo | — | 6 |
+| 66 | Servicios de interés público | — | 6 |
+| Grupo | **Ciberseguridad** | — | 442 |
+| 29 | **Seguridad, criptografía aplicada y privacidad** | 145 | 145 |
+| 29 | Principios | 17 | 17 |
+| 29 | Criptografía aplicada | 36 | 36 |
+| 29 | Identidad | 19 | 19 |
+| 29 | Seguridad de software | 21 | 21 |
+| 29 | Sistemas y redes | 21 | 21 |
+| 29 | Privacidad | 16 | 16 |
+| 29 | Gobierno y respuesta | 14 | 14 |
+| 67 | **Criptografía teórica** | — | 37 |
+| 67 | Definiciones de seguridad | — | 6 |
+| 67 | Secreto de la información | — | 6 |
+| 67 | Cifrado autenticado | — | 6 |
+| 67 | Autenticidad criptográfica | — | 6 |
+| 67 | Protocolos criptográficos | — | 6 |
+| 67 | Pruebas y composición | — | 6 |
+| 68 | **Autenticación, autorización y rendición de cuentas** | — | 37 |
+| 68 | Identidad digital | — | 6 |
+| 68 | Autenticadores | — | 6 |
+| 68 | Control de acceso | — | 6 |
+| 68 | Federación de identidad | — | 6 |
+| 68 | Sesiones y delegación | — | 6 |
+| 68 | Responsabilidad y auditoría | — | 6 |
+| 69 | **Seguridad de redes y telecomunicaciones** | — | 37 |
+| 69 | Arquitectura defensiva | — | 6 |
+| 69 | Seguridad de protocolos | — | 6 |
+| 69 | Infraestructura de Internet | — | 6 |
+| 69 | Redes inalámbricas | — | 6 |
+| 69 | Telecomunicaciones | — | 6 |
+| 69 | Protección de la capa física | — | 6 |
+| 70 | **Seguridad de sistemas operativos, virtualización y hardware** | — | 37 |
+| 70 | Seguridad del núcleo | — | 6 |
+| 70 | Virtualización segura | — | 6 |
+| 70 | Raíces de confianza | — | 6 |
+| 70 | Seguridad ciberfísica | — | 6 |
+| 70 | Métodos formales de seguridad | — | 6 |
+| 70 | Seguridad distribuida | — | 6 |
+| 71 | **Seguridad del software, web y móvil, y ciclo de vida seguro** | — | 37 |
+| 71 | Desarrollo seguro | — | 6 |
+| 71 | Seguridad de memoria | — | 6 |
+| 71 | Seguridad web | — | 6 |
+| 71 | Seguridad móvil | — | 6 |
+| 71 | Cadena de suministro de software | — | 6 |
+| 71 | Garantía de software | — | 6 |
+| 72 | **Malware, comportamientos adversarios y seguridad ofensiva** | — | 37 |
+| 72 | Taxonomía de software malicioso | — | 6 |
+| 72 | Comportamiento adversario | — | 6 |
+| 72 | Inteligencia de amenazas | — | 6 |
+| 72 | Análisis defensivo | — | 6 |
+| 72 | Evaluación autorizada | — | 6 |
+| 72 | Mitigación y detección | — | 6 |
+| 73 | **Operaciones de seguridad, respuesta a incidentes y forense** | — | 37 |
+| 73 | Centro de operaciones | — | 6 |
+| 73 | Gestión de alertas | — | 6 |
+| 73 | Respuesta a incidentes | — | 6 |
+| 73 | Evidencia digital | — | 6 |
+| 73 | Informática forense | — | 6 |
+| 73 | Continuidad operativa | — | 6 |
+| 74 | **Riesgo, gobierno, derecho, privacidad y factores humanos** | — | 37 |
+| 74 | Riesgo de seguridad | — | 6 |
+| 74 | Gobierno de seguridad | — | 6 |
+| 74 | Derecho digital | — | 6 |
+| 74 | Privacidad y derechos en línea | — | 6 |
+| 74 | Factores humanos en seguridad | — | 6 |
+| 74 | Cultura de seguridad | — | 6 |
+| Grupo | **Tecnología y personas** | — | 38 |
+| 75 | **Personas, organizaciones y tecnologías** | — | 37 |
+| 75 | Pioneros de la computación | — | 6 |
+| 75 | Premio Turing por décadas | — | 6 |
+| 75 | Laboratorios de investigación | — | 6 |
+| 75 | Organizaciones industriales | — | 6 |
+| 75 | Normalización de tecnologías | — | 6 |
+| 75 | Productos históricos | — | 6 |
