@@ -160,7 +160,7 @@ def data(local=False):
 def build(local=False, out=None):
     if not shutil.which("node"):
         raise SystemExit("Instala Node.js 22+ para construir la web.")
-    if not (WEB/"node_modules/esbuild").exists():
+    if not all((WEB/"node_modules"/d/"package.json").exists() for d in ("esbuild", "d3-force")):
         subprocess.run(["npm", "ci", "--ignore-scripts", "--no-fund", "--no-audit"], cwd=WEB, check=True)
     target = out or WEB/"dist"/("local.html" if local else "index.html")
     target.parent.mkdir(parents=True, exist_ok=True)
