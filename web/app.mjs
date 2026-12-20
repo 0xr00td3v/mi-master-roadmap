@@ -6,6 +6,8 @@ import { mapa } from './mapa.mjs'
 const D = JSON.parse(document.getElementById('datos').textContent)
 const T = D.temas
 const N = D.notas || {}
+const anio = document.getElementById('anio')
+if (anio) anio.textContent = new Date().getFullYear()
 const $ = (s) => document.querySelector(s)
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
 const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
