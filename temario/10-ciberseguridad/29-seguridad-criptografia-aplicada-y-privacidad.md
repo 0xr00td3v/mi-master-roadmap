@@ -3,7 +3,7 @@ area: 29
 base: 10, 22
 nota: Para el aislamiento de procesos, añade 20.
 prueba: Modela quién puede leer y cambiar métricas. Configura permisos mínimos y comprueba con datos sintéticos que los registros omitan identificadores.
-materiales: 7, 143, 145, 144, 146
+materiales: 7, 143, 145, 144, 146, 236, 285, 286
 ---
 # Seguridad, criptografía aplicada y privacidad | Security, applied cryptography and privacy
 
@@ -77,25 +77,61 @@ materiales: 7, 143, 145, 144, 146
     - Compatibilidad entre bibliotecas | Cross-library compatibility
 - Identidad | Identity and access management
   - 1 · Autenticación y autorización | Authentication and authorization {autenticacion-y-autorizacion}
+    - Identidad declarada | Claimed identity {identidad-declarada-ref-1}
+    - Verificación de identidad | Identity proofing
+    - Vinculación de cuentas | Account linking
+    - Alta de cuenta | Account enrollment
+    - Cuenta de servicio | Service account
+    - Cuenta privilegiada | Privileged account
     - Autenticación | Authentication
     - Autorización | Authorization
     - Identificación de sujeto | Subject identification
   - 2 · Sesiones y MFA | Sessions and multi-factor authentication {sesiones-y-mfa}
+    - Duración de sesión | Session lifetime
+      - Tiempo máximo de inactividad | Idle timeout
+      - Caducidad absoluta | Absolute timeout
+      - Reautenticación | Reauthentication {reautenticacion-ref-1}
+    - Revocación de sesión | Session revocation
+    - Factores de autenticación | Authentication factors {factores-de-autenticacion-ref-1}
+      - Factor de posesión | Possession factor {factor-de-posesion-ref-1}
+      - Factor de conocimiento | Knowledge factor {factor-de-conocimiento-ref-1}
+      - Factor de inherencia | Inherence factor
     - Autenticación multifactor | Multi-factor authentication
     - Contraseña de un solo uso | One-time password
     - WebAuthn | WebAuthn
     - Passkeys | Passkey (authentication)
   - 3 · Roles y atributos | Role-based and attribute-based access control {roles-y-atributos}
+    - Activación de rol | Role activation
+    - Jerarquía de roles | Role hierarchy {jerarquia-de-roles-ref-1}
+    - Separación de funciones | Separation of duties
+      - Separación estática de funciones | Static separation of duty
+      - Separación dinámica de funciones | Dynamic separation of duty
+    - Atributos de recurso | Resource attributes
+    - Atributos de entorno | Environment attributes
     - Control de acceso basado en roles | Role-based access control
     - Control de acceso basado en atributos | Attribute-based access control
     - Permiso efectivo | Effective permission
   - 4 · Federación y ciclo de credenciales | Federation and credential lifecycle {federacion-y-ciclo-de-credenciales}
+    - Proveedor de identidad | Identity provider {proveedor-de-identidad-ref-1}
+    - Parte que confía | Relying party
+    - Aserción de identidad | Identity assertion
+    - Aprovisionamiento de cuentas | Account provisioning
+    - SCIM | System for Cross-domain Identity Management
+    - Revocación de credenciales | Credential revocation
     - OAuth 2.0 | OAuth
     - OpenID Connect | OpenID
     - SAML | Security Assertion Markup Language
     - Kerberos | Kerberos (protocol)
     - Inicio de sesión único | Single sign-on
   - 5 · Comprobar políticas de acceso | Access policy verification {comprobar-politicas-de-acceso}
+    - Matriz de autorización | Authorization matrix
+    - Permisos huérfanos | Orphan permissions
+    - Recertificación de accesos | Access recertification
+    - Pruebas de denegación | Negative authorization tests
+    - Pruebas de autorización positiva | Positive authorization tests
+    - Cobertura de reglas de acceso | Access rule coverage
+    - Conflicto entre políticas | Policy conflict
+    - Revisión de excepciones | Exception review
     - Decisión esperada | Expected decision
     - Denegación por defecto | Default deny
     - Revisión periódica | Access recertification
@@ -127,70 +163,182 @@ materiales: 7, 143, 145, 144, 146
     - Desviaciones aceptadas | Accepted exceptions
 - Sistemas y redes | Systems and network security
   - 1 · Permisos mínimos | Least privilege {permisos-minimos}
+    - Cuenta sin privilegios | Unprivileged account
+    - Grupo de administración | Administrative group
+    - Propietario de archivo | File owner
+    - Máscara de permisos | File mode creation mask
+    - Herencia de permisos | Permission inheritance {herencia-de-permisos-ref-1}
+    - Derechos de ejecución | Execute permission
+    - Acceso de solo lectura | Read-only access
     - Control de acceso | Access control
     - Autenticación | Authentication {autenticacion-sistemas-y-redes}
     - Endurecimiento de sistemas | Hardening (computing)
   - 2 · Segmentación y actualizaciones | Network segmentation and patching {segmentacion-y-actualizaciones}
+    - Zona de seguridad | Security zone
+    - Red de gestión | Management network
+    - Política de tráfico saliente | Egress policy
+    - Regla de denegación predeterminada | Default deny policy
+    - Ventana de mantenimiento | Maintenance window
+    - Actualización escalonada | Phased rollout
+    - Plan de reversión | Rollback plan
     - Cortafuegos | Firewall (computing)
     - iptables y nftables | Nftables
     - Ciclo de parches | Patch management
   - 3 · Certificados y TLS | Certificates and TLS {certificados-y-tls}
+    - Cadena de certificación | Certificate chain
+    - Ancla de confianza | Trust anchor {ancla-de-confianza-ref-1}
+    - Nombre alternativo del sujeto | Subject Alternative Name
+    - Período de validez de certificado | Certificate validity period
+    - Renovación de certificado | Certificate renewal
+    - Estado de revocación | Certificate revocation status {estado-de-revocacion-ref-1}
+    - Certificados intermedios | Intermediate certificates
+    - Almacén de confianza | Trust store
     - TLS | Transport Layer Security {tls-sistemas-y-redes}
     - Certificado X.509 | X.509
     - Autoridad de certificación | Certificate authority
     - Let's Encrypt | Let's Encrypt
   - 4 · Aislamiento y supervisión | Isolation and monitoring {aislamiento-y-supervision}
+    - Perfil de aislamiento | Isolation profile
+    - Confinamiento de procesos | Process confinement
+    - Registro de denegaciones | Denial logging
+    - Integridad de archivos del sistema | System file integrity
+    - Supervisión de servicios | Service monitoring
+    - Supervisión de privilegios | Privilege monitoring
     - Detección de intrusos | Intrusion detection system
     - Sistema de detección de intrusos | Intrusion detection system
     - SELinux | Security-Enhanced Linux
     - AppArmor | AppArmor
     - seccomp | Seccomp
   - 5 · Validar una configuración de referencia | Security configuration baseline {validar-una-configuracion-de-referencia}
+    - Perfil de cumplimiento | Compliance profile
+    - Inventario de versiones | Version inventory
+    - Evidencia de configuración | Configuration evidence
+    - Excepción temporal | Time-bound exception
+    - Control compensatorio | Compensating control
+    - Validación posterior al cambio | Post-change validation
+    - Pruebas de regresión de configuración | Configuration regression testing
+    - Informe de conformidad | Compliance report
+    - Restauración de la configuración | Configuration restoration
     - Pruebas de penetración | Penetration test
     - Deriva de configuración | Configuration drift
     - Umbral de cumplimiento | Compliance threshold
 - Privacidad | Privacy
   - 1 · Datos personales | Personal data {datos-personales}
+    - Titular de datos | Data subject
+    - Responsable de tratamiento | Data controller
+    - Encargado de tratamiento | Data processor
+    - Finalidad del tratamiento | Purpose of processing
+    - Categoría de datos personales | Personal data category
+    - Datos observados | Observed data
+    - Datos inferidos | Inferred data
     - Privacidad de la información | Information privacy
     - Reglamento General de Protección de Datos | General Data Protection Regulation
     - Ley de protección de datos en Colombia | Data protection in Colombia
     - Identificador directo | Direct identifier
   - 2 · Minimización y retención | Data minimization and retention {minimizacion-y-retencion}
+    - Limitación de finalidad | Purpose limitation
+    - Inventario de datos personales | Personal data inventory
+    - Mapa de flujos de datos | Data flow mapping
+    - Retención diferenciada | Tiered retention
+    - Ciclo de vida del dato | Data life cycle
+    - Eliminación de copias | Replica deletion
+    - Comprobante de eliminación | Deletion receipt
     - Privacidad desde el diseño | Privacy by design
     - Plazo de conservación | Retention period
     - Borrado programado | Scheduled deletion
   - 3 · Seudonimización | Pseudonymization {seudonimizacion}
+    - Separación de identificadores | Identifier separation
+    - Tabla de correspondencias | Mapping table
+    - Generalización de atributos | Attribute generalization
+    - Supresión de valores | Value suppression
+    - Agregación geográfica | Geographical aggregation
+    - Microagregación | Microaggregation
+    - Diversidad l | L-diversity
+    - Proximidad t | T-closeness
     - Anonimización | Data anonymization
     - k-anonimato | K-anonymity
     - Identificador indirecto | Quasi-identifier
   - 4 · Privacidad diferencial | Differential privacy {privacidad-diferencial}
+    - Bases de datos adyacentes | Neighboring databases
+    - Sensibilidad global | Global sensitivity {sensibilidad-global-ref-1}
+    - Mecanismo de Laplace | Laplace mechanism
+    - Mecanismo gaussiano | Gaussian mechanism
+    - Composición secuencial de privacidad | Sequential composition
+    - Composición paralela de privacidad | Parallel composition
     - Cifrado homomórfico | Homomorphic encryption
     - Computación multipartita segura | Secure multi-party computation
     - Prueba de conocimiento cero | Zero-knowledge proof
     - Aprendizaje federado | Federated learning
     - Presupuesto de privacidad | Privacy budget
   - 5 · Medir utilidad frente a privacidad | Privacy-utility trade-off {medir-utilidad-frente-a-privacidad}
+    - Error absoluto de consulta | Absolute query error
+    - Sesgo por supresión | Suppression bias
+    - Preservación de correlaciones | Correlation preservation
+    - Error por subpoblación | Subpopulation error
+    - Cobertura de intervalos | Interval coverage
+    - Pérdida de precisión de conteos | Count accuracy loss
+    - Curva de utilidad y privacidad | Privacy–utility curve
+    - Validación con poblaciones sintéticas | Synthetic population validation
     - Pérdida de utilidad | Utility loss
     - Error de agregación | Aggregation error
     - Distorsión estadística | Statistical distortion
 - Gobierno y respuesta | Security governance and incident response
   - 1 · Inventario | Asset inventory {inventario}
+    - Propietario del activo | Asset owner
+    - Criticidad del activo | Asset criticality
+    - Dependencia de servicios | Service dependency
+    - Registro de activos | Asset register
+      - Inventario de hardware | Hardware inventory
+      - Inventario de software | Software inventory
+      - Inventario de servicios | Service inventory
+    - Estado de soporte | Support status
     - Gestión de la seguridad de la información | Information security management
     - ISO/IEC 27001 | ISO/IEC 27001
     - Marco de ciberseguridad del NIST | NIST Cybersecurity Framework
   - 2 · Registro de eventos | Security event logging {registro-de-eventos-gobierno-y-respuesta}
+    - Identificador de evento | Event identifier
+    - Identificador de correlación | Correlation identifier
+    - Gravedad del evento | Event severity
+    - Normalización de registros | Log normalization
+    - Retención de registros | Log retention
+    - Integridad de bitácoras | Log integrity
+    - Sincronización de marcas temporales | Timestamp synchronization
     - SIEM | Security information and event management
     - Marca temporal de evento | Event timestamp
     - Origen del registro | Log origin
   - 3 · Clasificación de incidentes | Incident classification {clasificacion-de-incidentes}
+    - Impacto funcional | Functional impact
+    - Impacto sobre información | Information impact
+    - Esfuerzo de recuperación | Recoverability effort
+    - Prioridad de incidente | Incident priority {prioridad-de-incidente-ref-1}
+    - Responsable de incidente | Incident owner
+    - Canal de notificación | Reporting channel
+    - Matriz de escalamiento | Escalation matrix
     - Respuesta a incidentes | Computer security incident management
     - Informática forense | Computer forensics
     - MITRE ATT&CK | ATT&CK
   - 4 · Continuidad y recuperación | Business continuity and disaster recovery {continuidad-y-recuperacion}
+    - Análisis de impacto en el negocio | Business impact analysis
+    - Servicio esencial | Essential service
+    - Dependencia crítica | Critical dependency {dependencia-critica-ref-1}
+    - Prioridades de restauración | Restoration priorities
+    - Prueba de conmutación | Failover test
+    - Validación de copias de seguridad | Backup validation
+    - Recuperación parcial | Partial recovery
+    - Retorno a la operación normal | Return to normal operations
     - Plan de recuperación ante desastres | Disaster recovery
     - Tiempo objetivo de recuperación | Recovery time objective
     - Punto objetivo de recuperación | Recovery point objective
   - 5 · Evaluar un simulacro documentado | Tabletop exercise {evaluar-un-simulacro-documentado}
+    - Objetivo del ejercicio | Exercise objective
+    - Escenario simulado | Simulated incident scenario
+    - Cronología del simulacro | Exercise timeline
+    - Tiempo de detección observado | Observed detection time
+    - Tiempo de recuperación observado | Observed recovery time
+    - Criterio de éxito | Success criterion
+    - Registro de decisiones | Decision log {registro-de-decisiones-ref-1}
+    - Responsable de mejora | Remediation owner
+    - Seguimiento de acciones | Corrective action tracking
     - Ejercicio de mesa | Tabletop exercise
     - Acción correctiva | Corrective action
     - Evaluación posterior | After-action review

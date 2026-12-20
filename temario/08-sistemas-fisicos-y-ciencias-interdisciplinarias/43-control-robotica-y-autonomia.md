@@ -55,10 +55,10 @@ materiales: 187, 185, 186, 188, 182, 492, 493, 494, 319, 320, 321, 322, 323, 324
       - Saturación integral | Integral windup
   - 3 · Espacio de estados | State-space representation {espacio-de-estados-control}
     - Matrices de estado | State-space matrices
-      - A | A {a-a43}
-      - B | B {b-a43}
-      - C | C {c-a43}
-      - D | D {d-a43}
+      - Matriz de estado A | State matrix {a-a43}
+      - Matriz de entrada B | Input matrix {b-a43}
+      - Matriz de salida C | Output matrix {c-a43}
+      - Matriz de transmisión directa D | Feedthrough matrix {d-a43}
     - Controlabilidad | Controllability
     - Observabilidad | Observability {observabilidad-control}
     - Control · Matrix Computations | Control · Matrix Computations

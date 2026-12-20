@@ -50,11 +50,11 @@ materiales: 4, 125, 133
     - Final tardío | Late finish
     - Holgura total | Total float
   - 4 · Valor ganado | Earned value management {valor-ganado}
-    - PV | PV {pv-a57}
+    - Valor planificado | Planned value {pv-a57}
     - EV | EV
     - AC | AC {ac-a57}
     - CPI de proyecto | Cost performance index
-    - SPI | SPI {spi-a57}
+    - Índice de desempeño del cronograma | Schedule performance index {spi-a57}
     - BAC | BAC
     - EAC | EAC
     - ETC | ETC {etc-a57}

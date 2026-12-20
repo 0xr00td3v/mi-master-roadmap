@@ -544,3 +544,7 @@
 544. [RFC 2026 · The Internet Standards Process](https://www.rfc-editor.org/rfc/rfc2026.html) — web · Inglés
 545. [RFC 6410 · Reducing the Standards Track to Two Maturity Levels](https://www.rfc-editor.org/rfc/rfc6410.html) — web · Inglés
 546. [ETSI · Standards](https://www.etsi.org/standards/) — web · Inglés
+547. ⭐ [LibreTexts · Matemáticas](https://espanol.libretexts.org/Bookshelves/Matematicas) — web · Español
+548. [LongBench · Long Context Understanding](https://arxiv.org/abs/2308.14508) — web · Inglés
+549. [RULER · Context Size of Long-Context Language Models](https://arxiv.org/abs/2404.06654) — web · Inglés
+550. [RISC-V · Spike ISA Simulator](https://github.com/riscv-software-src/riscv-isa-sim) — repositorio · Inglés

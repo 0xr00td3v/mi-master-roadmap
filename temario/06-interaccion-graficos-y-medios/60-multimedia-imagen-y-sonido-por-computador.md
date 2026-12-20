@@ -196,7 +196,7 @@ materiales: 85, 248, 265, 438, 439, 440, 423
     - AV1 | AV1
     - VVC | VVC
     - BD-Rate | BD-Rate
-    - CRF | CRF
+    - Factor de tasa constante | Constant rate factor {crf}
 - Contenedores multimedia | Multimedia container
   - 1 · Flujos elementales | Elementary stream {flujos-elementales}
     - Audio elemental | Elementary audio
@@ -269,7 +269,7 @@ materiales: 85, 248, 265, 438, 439, 440, 423
     - Búfer de reproducción | Playback buffer
     - Tiempo de arranque | Startup delay
   - 2 · Segmentación de vídeo | Video segmentation {segmentacion-de-video}
-    - HLS | HLS {hls-a60}
+    - Transmisión HTTP en directo | HTTP Live Streaming {hls-a60}
     - fMP4 | fMP4
     - CMAF | CMAF
     - M3U8 | M3U8

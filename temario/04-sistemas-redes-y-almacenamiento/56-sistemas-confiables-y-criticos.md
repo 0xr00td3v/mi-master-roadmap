@@ -71,7 +71,7 @@ materiales: 3, 238, 263, 284, 420
     - Comparador redundante | Redundant comparator
     - Replicación temporal | Time redundancy
   - 3 · Votación mayoritaria | Triple modular redundancy {votacion-mayoritaria}
-    - TMR | TMR {tmr-a56}
+    - Redundancia modular triple | Triple modular redundancy {tmr-a56}
     - Votante mayoritario | Majority voter
     - Votación mediana | Median voting
     - Votante distribuido | Distributed voter
@@ -136,8 +136,8 @@ materiales: 3, 238, 263, 284, 420
     - Evento superior | Top event
     - Evento básico | Basic event
     - Compuerta de fallo | Fault tree gate
-      - AND | AND {and-a56}
-      - OR | OR {or-a56}
+      - Compuerta conjuntiva de fallo | Fault tree AND gate {and-a56}
+      - Compuerta disyuntiva de fallo | Fault tree OR gate {or-a56}
       - PAND | PAND
     - Causa mínima | Minimal cause
   - 4 · Análisis STPA | Systems theoretic process analysis {analisis-stpa}
@@ -169,7 +169,7 @@ materiales: 3, 238, 263, 284, 420
       - DAL-D | DAL-D
       - DAL-E | DAL-E
     - PSAC | PSAC
-    - SCI | SCI
+    - Índice de configuración de software | Software configuration index {sci}
     - SAS | SAS
     - DO-330 | DO-330
     - DO-331 | DO-331

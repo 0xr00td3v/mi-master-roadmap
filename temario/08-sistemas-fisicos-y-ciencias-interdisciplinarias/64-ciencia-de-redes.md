@@ -292,7 +292,7 @@ materiales: 84, 224, 247, 509, 510, 511, 512
     - Bloque anidado | Nested block model
     - Bloques mixtos | Mixed membership model
   - 5 · Comparar resoluciones comunitarias | Resolution limit {comparar-resoluciones-comunitarias}
-    - NMI | NMI {nmi-a64}
+    - Información mutua normalizada | Normalized mutual information {nmi-a64}
     - Información de variación | Variation of information
     - Índice de Jaccard | Jaccard index
     - Consenso de particiones | Consensus clustering

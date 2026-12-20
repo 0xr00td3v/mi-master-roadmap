@@ -98,7 +98,7 @@ materiales: 54, 180, 181, 495, 496, 497, 498, 499
     - Potencial de acción | Action potential
     - Neurotransmisor | Neurotransmitter
   - 3 · Integración y disparo con fuga | Leaky integrate-and-fire model {integracion-y-disparo-con-fuga}
-    - IF | IF {if-a44}
+    - Neurona de integración y disparo | Integrate-and-fire neuron {if-a44}
     - LIF | LIF
     - AdEx | AdEx
     - Izhikevich | Izhikevich

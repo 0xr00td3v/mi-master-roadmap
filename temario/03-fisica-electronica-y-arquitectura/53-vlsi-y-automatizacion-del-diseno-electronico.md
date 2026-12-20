@@ -23,7 +23,7 @@ materiales: 3, 239, 260, 401
     - PVD | PVD
     - ALD | ALD
     - RIE | RIE
-    - CMP | CMP {cmp-a53}
+    - Planarización químico-mecánica | Chemical-mechanical polishing {cmp-a53}
   - 4 · Biblioteca de celdas | Standard cell {biblioteca-de-celdas}
     - Celda estándar | Standard cell
     - SKY130 | SKY130
@@ -52,7 +52,7 @@ materiales: 3, 239, 260, 401
     - ABC | ABC {abc-a53}
     - Mapeo a celdas | Standard cell mapping
   - 4 · Síntesis de alto nivel | High-level synthesis {sintesis-de-alto-nivel-a53}
-    - HLS | HLS
+    - Síntesis de alto nivel de hardware | High-level synthesis {hls}
     - Planificación de operaciones | Operation scheduling
     - Vinculación de recursos | Resource binding
     - Intervalo de iniciación | Initiation interval

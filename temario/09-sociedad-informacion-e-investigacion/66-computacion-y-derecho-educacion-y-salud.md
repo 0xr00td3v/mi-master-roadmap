@@ -355,4 +355,4 @@ materiales: 144, 223, 254, 270, 531, 532, 533, 534, 535, 536, 537
     - Derecho de impugnación | Right to contest
     - Revisión humana | Human review {revision-humana-a66}
     - Tasa de revocación | Reversal rate
-    - Tiempo de resolución | Time to resolution {tiempo-de-resolucion-a66}
+    - Tiempo de resolución de reclamaciones | Complaint resolution time {tiempo-de-resolucion-a66}

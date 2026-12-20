@@ -2,18 +2,18 @@
 
 | Grupo o área | Unidad | Antes | Ahora |
 | --- | --- | ---: | ---: |
-| Grupo | **Fundamentos filosóficos y matemáticos** | 840 | 2055 |
+| Grupo | **Fundamentos filosóficos y matemáticos** | 840 | 2216 |
 | 01 | **Filosofía e historia de la computación** | 74 | 154 |
 | 01 | Objeto de estudio | 15 | 37 |
 | 01 | Historia | 28 | 49 |
 | 01 | Conocimiento | 15 | 33 |
 | 01 | Información y significado | 15 | 34 |
-| 02 | **Aritmética, álgebra y funciones** | 52 | 153 |
-| 02 | Aritmética | 10 | 31 |
-| 02 | Magnitudes | 8 | 28 |
-| 02 | Álgebra | 11 | 31 |
-| 02 | Funciones | 14 | 33 |
-| 02 | Geometría | 8 | 29 |
+| 02 | **Aritmética, álgebra y funciones** | 52 | 314 |
+| 02 | Aritmética | 10 | 63 |
+| 02 | Magnitudes | 8 | 62 |
+| 02 | Álgebra | 11 | 64 |
+| 02 | Funciones | 14 | 61 |
+| 02 | Geometría | 8 | 63 |
 | 03 | **Lógica, demostración y razonamiento científico** | 89 | 150 |
 | 03 | Lógica proposicional | 19 | 30 |
 | 03 | Primer orden | 16 | 28 |
@@ -84,21 +84,21 @@
 | 77 | Rutas de vehículos | — | 26 |
 | 77 | Inventarios | — | 26 |
 | 77 | Optimización con restricciones | — | 26 |
-| Grupo | **Programación, algoritmos y teoría** | 785 | 2570 |
-| 10 | **Programación y herramientas** | 112 | 398 |
+| Grupo | **Programación, algoritmos y teoría** | 785 | 2615 |
+| 10 | **Programación y herramientas** | 112 | 411 |
 | 10 | Control de flujo | 27 | 72 |
 | 10 | Datos | 15 | 67 |
 | 10 | Entrada y salida | 13 | 73 |
-| 10 | Depuración | 14 | 48 |
+| 10 | Depuración | 14 | 61 |
 | 10 | Herramientas | 21 | 63 |
 | 10 | Scripting | 21 | 74 |
-| 11 | **C y programación de sistemas** | 141 | 419 |
+| 11 | **C y programación de sistemas** | 141 | 451 |
 | 11 | Lenguaje C | 41 | 109 |
-| 11 | Memoria | 22 | 48 |
+| 11 | Memoria | 22 | 60 |
 | 11 | Texto y números | 21 | 80 |
-| 11 | Memoria dinámica | 21 | 49 |
+| 11 | Memoria dinámica | 21 | 61 |
 | 11 | Interfaces del sistema | 18 | 80 |
-| 11 | Calidad en C | 17 | 52 |
+| 11 | Calidad en C | 17 | 60 |
 | 12 | **Estructuras de datos y algoritmos** | 212 | 381 |
 | 12 | Análisis | 20 | 36 |
 | 12 | Secuencias | 16 | 36 |
@@ -347,7 +347,7 @@
 | 61 | Computación ubicua | — | 34 |
 | 61 | Informática vestible | — | 67 |
 | 61 | Contexto computacional | — | 26 |
-| Grupo | **Inteligencia artificial y aprendizaje** | 1118 | 4317 |
+| Grupo | **Inteligencia artificial y aprendizaje** | 1118 | 4341 |
 | 33 | **Inteligencia artificial y razonamiento** | 121 | 293 |
 | 33 | Agentes | 17 | 60 |
 | 33 | Búsqueda | 23 | 43 |
@@ -378,11 +378,11 @@
 | 36 | Recuperación | 20 | 57 |
 | 36 | Recomendación | 14 | 31 |
 | 36 | Web semántica | 14 | 38 |
-| 37 | **Transformers y funcionamiento interno de los LLM** | 171 | 574 |
+| 37 | **Transformers y funcionamiento interno de los LLM** | 171 | 598 |
 | 37 | Tokenización | 25 | 55 |
 | 37 | Representación | 20 | 45 |
 | 37 | Atención | 22 | 46 |
-| 37 | Causalidad | 16 | 36 |
+| 37 | Causalidad | 16 | 60 |
 | 37 | Bloque Transformer | 26 | 78 |
 | 37 | Variantes | 19 | 134 |
 | 37 | Salida | 22 | 98 |
@@ -508,15 +508,15 @@
 | 66 | Gobierno electrónico | — | 74 |
 | 66 | Tecnología para el desarrollo | — | 27 |
 | 66 | Servicios de interés público | — | 77 |
-| Grupo | **Ciberseguridad** | — | 1456 |
-| 29 | **Seguridad, criptografía aplicada y privacidad** | 145 | 188 |
+| Grupo | **Ciberseguridad** | — | 1604 |
+| 29 | **Seguridad, criptografía aplicada y privacidad** | 145 | 336 |
 | 29 | Principios | 17 | 28 |
 | 29 | Criptografía aplicada | 36 | 40 |
-| 29 | Identidad | 19 | 24 |
+| 29 | Identidad | 19 | 60 |
 | 29 | Seguridad de software | 21 | 26 |
-| 29 | Sistemas y redes | 21 | 24 |
-| 29 | Privacidad | 16 | 24 |
-| 29 | Gobierno y respuesta | 14 | 21 |
+| 29 | Sistemas y redes | 21 | 61 |
+| 29 | Privacidad | 16 | 60 |
+| 29 | Gobierno y respuesta | 14 | 60 |
 | 67 | **Criptografía teórica** | — | 158 |
 | 67 | Definiciones de seguridad | — | 27 |
 | 67 | Secreto de la información | — | 26 |

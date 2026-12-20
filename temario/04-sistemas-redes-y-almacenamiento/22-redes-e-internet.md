@@ -143,7 +143,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
       - ORIGIN | ORIGIN
     - Áreas OSPF | OSPF areas
       - Backbone | Backbone
-      - Stub | Stub
+      - Área stub de OSPF | OSPF stub area {stub}
       - NSSA | NSSA
     - OSPF | Open Shortest Path First
     - BGP | Border Gateway Protocol {bgp-red}
@@ -188,7 +188,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
       - RST | RST
       - PSH | PSH
       - URG | URG
-      - ECE | ECE
+      - ECE · Eco de congestión | ECN-Echo {ece}
       - CWR | CWR
     - Estados TCP | TCP states
       - LISTEN | LISTEN {listen-a22}
@@ -216,7 +216,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
   - 3 · Ventanas y retransmisión | Sliding window and retransmission {ventanas-y-retransmision}
     - SACK | SACK
     - RTT suavizado | Smoothed RTT
-    - RTO | RTO
+    - Temporizador de retransmisión TCP | Retransmission timeout {rto}
     - Fast retransmit | Fast retransmit
   - 4 · Congestión y QUIC | Congestion control and QUIC {congestion-y-quic}
     - Control de congestión | Congestion control {control-de-congestion-a22}
@@ -249,7 +249,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
       - Consulta | Query
       - Fragmento | Fragment
     - Registros DNS | DNS records
-      - A | A {a-a22}
+      - Registro A de DNS | DNS A record {a-a22}
       - AAAA | AAAA
       - NS | NS {ns-a22}
       - SOA | SOA {soa-a22}

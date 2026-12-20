@@ -164,7 +164,7 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
       - ORDER BY | ORDER BY
       - LIMIT | LIMIT
       - OFFSET | OFFSET
-      - FETCH | FETCH {fetch-a23}
+      - FETCH de SQL | SQL FETCH {fetch-a23}
     - Predicados SQL | SQL predicates
       - BETWEEN | BETWEEN
       - IN | IN
@@ -297,7 +297,7 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
       - B-tree | B-tree
       - GiST | GiST
       - SP-GiST | SP-GiST
-      - GIN | GIN
+      - Índice invertido GIN | Generalized inverted index {gin}
       - BRIN | BRIN
       - Hash | Hash
     - Índice parcial | Partial index
@@ -387,7 +387,7 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
 - Otros modelos | Non-relational data models
   - 1 · Clave-valor | Key-value store {clave-valor}
     - Cadenas en Redis | Redis strings
-      - GET | GET {get-a23}
+      - GET de Redis | Redis GET {get-a23}
       - SET | SET
       - MGET | MGET
       - MSET | MSET
