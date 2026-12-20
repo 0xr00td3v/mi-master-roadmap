@@ -1,0 +1,221 @@
+1. [ACM, IEEE-CS y AAAI · Computer Science Curricula 2023](https://csed.acm.org/) — web · Español e inglés
+2. [ACM e IEEE-CS · Computing Curricula 2020](https://www.acm.org/binaries/content/assets/education/curricula-recommendations/cc2020.pdf) — PDF · Inglés
+3. [ACM e IEEE-CS · Computer Engineering 2016](https://www.acm.org/binaries/content/assets/education/ce2016-final-report.pdf) — PDF · Inglés
+4. [IEEE Computer Society · SWEBOK v4.0a](https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf) — PDF · Inglés
+5. [UNESCO · Marco de competencias para estudiantes en materia de IA](https://www.unesco.org/es/articles/marco-de-competencias-para-estudiantes-en-materia-de-ia) — web · Español
+6. [ABET · Criteria for Accrediting Computing Programs 2026–2027](https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-computing-programs-2026-2027/) — web · Inglés
+7. ⭐ [CyBOK · Cyber Security Body of Knowledge](https://www.cybok.org/) — web · Inglés
+8. [UNAL Bogotá · Ciencias de la Computación](https://ciencias.bogota.unal.edu.co/estudiar_en_la_facultad/pregrados/ciencias_de_la_computacion/plan_de_estudios/) — web · Español
+9. [UBA · Licenciatura en Ciencias de la Computación](https://computacion.dc.uba.ar/plan-de-estudios-2023/) — web · Español
+10. [UNAM · Licenciatura en Ciencias de la Computación](https://pagina.fciencias.unam.mx/estudiar-en-ciencias/estudios/licenciaturas/ccomputacion) — web · Español
+11. [Universidad de Chile · Ingeniería Civil en Computación](https://www.dcc.uchile.cl/pregrado/malla/) — web · Español
+12. [Universidad de los Andes · Ingeniería de Sistemas y Computación](https://sistemas.uniandes.edu.co/es/isis-curriculo/plan-estudios) — web · Español
+13. [UPC · Grado en Ingeniería Informática](https://www.fib.upc.edu/es/grados/grado-en-ingenieria-informatica/plan-de-estudios) — web · Español
+14. [Universidad de Granada · Grado en Ingeniería Informática](https://grados.ugr.es/informatica/informacion/organizacion) — web · Español
+15. [UPC · Máster en Inteligencia Artificial](https://www.fib.upc.edu/es/masteres/master-en-inteligencia-artificial/plan-de-estudios) — web · Español
+16. [UC3M · Máster Universitario en Ciberseguridad](https://www.uc3m.es/master/ciberseguridad) — web · Español
+17. [Universidad de los Andes · Maestría en Ingeniería de Software](https://sistemas.uniandes.edu.co/miso/plan-de-estudios) — web · Español
+18. [Stanford · MS in Computer Science](https://www.cs.stanford.edu/masters-program-overview) — web · Inglés
+19. [UC Irvine · Master of Software Engineering](https://mswe.ics.uci.edu/) — web · Inglés
+20. ⭐ [Georgia Tech · OMSCS, Current Courses](https://omscs.gatech.edu/current-courses) — web · Inglés
+21. [Columbia · MS in Data Science](https://datascience.columbia.edu/education/ms-data-science) — web · Inglés
+22. [Universidad de Chile · Doctorado en Computación](https://dcc.uchile.cl/postgrado/doctorado/) — web · Español
+23. [UPM · Doctorado en Inteligencia Artificial](https://www.upm.es/FuturosEstudiantes/Estudios_Titulaciones/Estudios_Doctorado/ProgramasDoctorado?fmt=detail&id=10.10.d) — web · Español
+24. [Universidad del Norte · Doctorado en Ingeniería de Sistemas y Computación](https://www.uninorte.edu.co/web/doctorado-en-ingenieria-de-sistemas-y-computacion) — web · Español
+25. [UNAL Bogotá · Doctorado en Ingeniería de Sistemas y Computación](https://ingenieria.bogota.unal.edu.co/es/programas-academicos/doctorado-en-ingenieria-de-sistemas-y-computacion/) — web · Español
+26. [Carnegie Mellon · Machine Learning PhD Curriculum](https://ml.cmu.edu/current-students/phd-curriculum) — web · Inglés
+27. [Carnegie Mellon · Software Engineering PhD Curriculum](https://se-phd.s3d.cmu.edu/Student%20Resources/curriculum.html) — web · Inglés
+28. [Northeastern · PhD in Cybersecurity](https://www.khoury.northeastern.edu/programs/cybersecurity-phd/) — web · Inglés
+29. [NYU · PhD in Data Science](https://cds.nyu.edu/phd-program-overview/) — web · Inglés
+30. [Stanford · PhD in Computer Science](https://www.cs.stanford.edu/phd-program-overview) — web · Inglés
+31. [Cornell · PhD in Computer Science](https://www.cs.cornell.edu/phd-computer-science) — web · Inglés
+32. ⭐ [MIT OpenCourseWare](https://ocw.mit.edu/) — web · Inglés
+33. ⭐ [Stanford Online · Free Online Courses](https://online.stanford.edu/free-courses) — web · Inglés
+34. ⭐ [UC Berkeley · EECS Courses](https://eecs.berkeley.edu/academics/courses/) — web · Inglés
+35. ⭐ [Carnegie Mellon · Open Learning Initiative](https://oli.cmu.edu/courses/) — web · Inglés
+36. ⭐ [Harvard · Computer Science Courses](https://pll.harvard.edu/subject/computer-science) — web · Inglés
+37. ⭐ [Oxford · Computer Science Courses](https://www.cs.ox.ac.uk/teaching/courses/) — web · Inglés
+38. ⭐ [University of Washington · Allen School Courses](https://www.cs.washington.edu/academics/courses/) — web · Inglés
+39. ⭐ [Carnegie Mellon · CyLab Education](https://www.cylab.cmu.edu/education/) — web · Inglés
+40. ⭐ [UPV/EHU · OpenCourseWare](https://ocw.ehu.eus/) — web · Multilingüe
+41. ⭐ [Universidad de Sevilla · Cursos de José A. Alonso](https://www.cs.us.es/~jalonso/cursos/) — web · Español
+42. ⭐ [Universitat Politècnica de València · UPValenciaX](https://www.edx.org/school/upvalenciax) — web · Multilingüe
+43. [Harvard · CS50x](https://cs50.harvard.edu/x/) — curso · Español e inglés
+44. [Berkeley · CS 61A, Structure and Interpretation of Computer Programs](https://cs61a.org/fa26/) — curso · Inglés
+45. [Berkeley · CS 61C, Great Ideas in Computer Architecture](https://cs61c.org/fa26/) — curso · Inglés
+46. [Berkeley · CS 186, Introduction to Database Systems](https://cs186berkeley.net/) — curso · Inglés
+47. [MIT · Software Construction](https://web.mit.edu/6.102/www/sp26/) — curso · Inglés
+48. [Universidad de Helsinki · Full Stack Open](https://fullstackopen.com/es/) — curso · Español
+49. [Stanford Encyclopedia of Philosophy · The Philosophy of Computer Science](https://plato.stanford.edu/entries/computer-science/) — web · Inglés
+50. [Stanford Encyclopedia of Philosophy · Computation in Physical Systems](https://plato.stanford.edu/entries/computation-physicalsystems/) — web · Inglés
+51. [Stanford Encyclopedia of Philosophy · Computability and Complexity](https://plato.stanford.edu/entries/computability/) — web · Inglés
+52. [Stanford Encyclopedia of Philosophy · Information](https://plato.stanford.edu/entries/information/) — web · Inglés
+53. [Stanford Encyclopedia of Philosophy · Classical Logic](https://plato.stanford.edu/entries/logic-classical/) — web · Inglés
+54. [Stanford Encyclopedia of Philosophy · Cognitive Science](https://plato.stanford.edu/entries/cognitive-science/) — web · Inglés
+55. [Stanford Encyclopedia of Philosophy · Ethics of Artificial Intelligence and Robotics](https://plato.stanford.edu/entries/ethics-ai/) — web · Inglés
+56. ⭐ [Wolfram MathWorld](https://mathworld.wolfram.com/) — web · Inglés
+57. ⭐ [Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Main_Page) — web · Inglés
+58. ⭐ [NIST · Dictionary of Algorithms and Data Structures](https://xlinux.nist.gov/dads/) — web · Inglés
+59. [University of Canterbury · Computer Science Field Guide](https://www.csfieldguide.org.nz/en/) — web · Inglés
+60. ⭐ [Universidad de Canterbury · CS Unplugged](https://www.csunplugged.org/es/) — web · Español
+61. [Computer History Museum · Timeline of Computer History](https://www.computerhistory.org/timeline/) — web · Inglés
+62. [Álgebra básica](https://www.coursera.org/learn/algebra-basica) — curso · Español
+63. [Cálculo diferencial e integral unidos por el teorema fundamental del cálculo](https://www.coursera.org/learn/calculo-diferencial) — curso · Español
+64. ⭐ [Paul Dawkins · Online Math Notes](https://tutorial.math.lamar.edu/) — web · Inglés
+65. [Jiří Lebl · Basic Analysis](https://www.jirka.org/ra/) — libro · Inglés
+66. ⭐ [Disfruta las matemáticas](https://www.disfrutalasmatematicas.com/) — web · Español
+67. [Oscar Levin · Discrete Mathematics, An Open Introduction](https://discrete.openmathbooks.org/dmoi4.html) — libro · Inglés
+68. [MIT · Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) — curso · Inglés
+69. [Sheldon Axler · Linear Algebra Done Right](https://linear.axler.net/) — libro · Inglés
+70. [Georgia Tech · Interactive Linear Algebra](https://textbooks.math.gatech.edu/ila/) — libro · Inglés
+71. [Boyd y Vandenberghe · Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) — libro · Inglés
+72. [Boyd y Vandenberghe · Introduction to Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/) — libro · Inglés
+73. [Pishro-Nik · Introduction to Probability, Statistics, and Random Processes](https://probabilitycourse.com/) — libro · Inglés
+74. [James y colaboradores · An Introduction to Statistical Learning](https://www.statlearning.com/) — libro · Inglés
+75. [David MacKay · Information Theory, Inference, and Learning Algorithms](https://www.inference.org.uk/mackay/itila/book.html) — libro · Inglés
+76. [Deisenroth, Faisal y Ong · Mathematics for Machine Learning](https://mml-book.github.io/) — libro · Inglés
+77. [OpenIntro Statistics](https://www.openintro.org/book/os/) — libro · Inglés
+78. [forall x, Calgary · An Introduction to Formal Logic](https://forallx.openlogicproject.org/) — libro · Inglés
+79. ⭐ [Open Logic Project](https://openlogicproject.org/) — web · Inglés
+80. [Boaz Barak · Introduction to Theoretical Computer Science](https://introtcs.org/public/index.html) — libro · Inglés
+81. [Jeff Erickson · Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/) — libro · Inglés
+82. [MIT · Advanced Data Structures](https://courses.csail.mit.edu/6.851/) — curso · Inglés
+83. [Stanford · The Modern Algorithmic Toolbox](https://web.stanford.edu/class/cs168/) — curso · Inglés
+84. [Easley y Kleinberg · Networks, Crowds, and Markets](https://www.cs.cornell.edu/home/kleinber/networks-book/) — libro · Inglés
+85. [Steven W. Smith · The Scientist and Engineer’s Guide to Digital Signal Processing](https://www.dspguide.com/) — libro · Inglés
+86. [Caltech · The Feynman Lectures on Physics](https://www.feynmanlectures.caltech.edu/) — libro · Inglés
+87. [Alfredo Sánchez Alberca · Estadística](https://aprendeconalf.es/docencia/estadistica/) — web · Español
+88. [Alfredo Sánchez Alberca · Python](https://aprendeconalf.es/docencia/python/) — web · Español
+89. [Wickham y Grolemund · R para ciencia de datos](https://es.r4ds.hadley.nz/) — libro · Español
+90. [Universidad de Wisconsin · Operating Systems, Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — libro · Inglés
+91. [MIT · xv6, a simple Unix-like teaching operating system](https://pdos.csail.mit.edu/6.1810/2025/xv6/book-riscv-rev5.pdf) — PDF · Inglés
+92. [Nand2Tetris · The Elements of Computing Systems](https://www.nand2tetris.org/) — curso · Inglés
+93. [Dive into Systems](https://diveintosystems.org/) — libro · Inglés
+94. ⭐ [Agner Fog · Software Optimization Resources](https://www.agner.org/optimize/) — web · Inglés
+95. ⭐ [The Linux Kernel Documentation](https://docs.kernel.org/) — web · Inglés
+96. ⭐ [Linux man-pages](https://man7.org/linux/man-pages/) — web · Inglés
+97. [Linux · proc_stat(5)](https://man7.org/linux/man-pages/man5/proc_stat.5.html) — web · Inglés
+98. [Linux · proc_meminfo(5)](https://man7.org/linux/man-pages/man5/proc_meminfo.5.html) — web · Inglés
+99. ⭐ [OSDev Wiki](https://wiki.osdev.org/Expanded_Main_Page) — web · Inglés
+100. [All About Circuits · Lessons in Electric Circuits](https://www.allaboutcircuits.com/textbook/) — libro · Inglés
+101. ⭐ [Electronics Tutorials](https://www.electronics-tutorials.ws/) — web · Inglés
+102. [Zephyr Project Documentation](https://docs.zephyrproject.org/latest/) — web · Inglés
+103. [Espressif · ESP-IDF Programming Guide for ESP32-S3](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/) — web · Inglés
+104. [Olivier Bonaventure · Computer Networking, Principles, Protocols and Practice](https://www.computer-networking.info/) — libro · Inglés
+105. [Beej’s Guide to Network Programming](https://beej.us/guide/bgnet/) — libro · Inglés
+106. ⭐ [RFC Editor](https://www.rfc-editor.org/) — web · Inglés
+107. [Kurose y Ross · Computer Networking, materiales de apoyo](https://gaia.cs.umass.edu/kurose_ross/) — web · Inglés
+108. [Stanford · CS 144, Introduction to Computer Networking](https://cs144.github.io/) — curso · Inglés
+109. [LLNL · Message Passing Interface](https://hpc-tutorials.llnl.gov/mpi/) — curso · Inglés
+110. [NVIDIA · CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/) — web · Inglés
+111. [Hertzog y Mas · El manual del administrador de Debian](https://www.debian.org/doc/manuals/debian-handbook/index.es.html) — libro · Español
+112. [Debian · Guía de referencia](https://www.debian.org/doc/manuals/debian-reference/index.es.html) — libro · Español
+113. ⭐ [William Shotts · Linux Command Line Books](https://linuxcommand.org/tlcl.php) — web · Inglés
+114. [SQLite · Architecture of SQLite](https://www.sqlite.org/arch.html) — web · Inglés
+115. [SQLite · Database File Format](https://www.sqlite.org/fileformat.html) — web · Inglés
+116. ⭐ [University of Pennsylvania · Software Foundations](https://softwarefoundations.cis.upenn.edu/) — libro · Inglés
+117. [Programming Language Foundations in Agda](https://plfa.github.io/) — libro · Inglés
+118. ⭐ [LLVM Documentation](https://llvm.org/docs/) — web · Inglés
+119. [El tutorial de JavaScript moderno](https://es.javascript.info/) — libro · Español
+120. ⭐ [MDN · Aprende desarrollo web](https://developer.mozilla.org/es/docs/Learn_web_development) — web · Español
+121. [Python · Tutorial oficial](https://docs.python.org/es/3/tutorial/) — web · Español
+122. [Chacon y Straub · Pro Git](https://git-scm.com/book/es/v2) — libro · Español
+123. [MIT · El semestre faltante en tu educación de CS, traducción comunitaria](https://missing-semester-esp.github.io/) — curso · Español
+124. [Software Carpentry · El control de versiones con Git](https://swcarpentry.github.io/git-novice-es/) — curso · Español
+125. [Google · Engineering Practices](https://google.github.io/eng-practices/) — web · Inglés
+126. [GitHub · Choose an Open Source License](https://choosealicense.com/) — web · Inglés
+127. [The Turing Way · Handbook for Reproducible Data Science](https://book.the-turing-way.org/) — libro · Inglés
+128. ⭐ [Digital Curation Centre · Guidance](https://www.dcc.ac.uk/guidance/) — web · Inglés
+129. [W3C · RDF 1.1 Primer](https://www.w3.org/TR/rdf11-primer/) — web · Inglés
+130. [Kubernetes · Documentación en español](https://kubernetes.io/es/docs/home/) — web · Español
+131. ⭐ [Docker Learn](https://docs.docker.com/learn/) — web · Inglés
+132. ⭐ [Google · Site Reliability Engineering Books](https://sre.google/books/) — web · Inglés
+133. [Google · Software Engineering at Google](https://abseil.io/resources/swe-book) — libro · Inglés
+134. [PostgreSQL · Manual de referencia](https://www.postgresql.org/docs/current/) — web · Inglés
+135. [SQLBolt](https://sqlbolt.com/) — curso · Inglés
+136. [MIT · Distributed Systems](https://pdos.csail.mit.edu/6.5840/) — curso · Inglés
+137. [Van Steen y Tanenbaum · Distributed Systems](https://www.distributed-systems.net/index.php/books/ds4/) — libro · Inglés
+138. [University of Maryland · Design and Implementation of Programming Languages](https://www.cs.umd.edu/class/fall2025/cmsc430/) — curso · Inglés
+139. [Cornell · CS 6120, Advanced Compilers](https://www.cs.cornell.edu/courses/cs6120/2025fa/) — curso · Inglés
+140. [Cornell · CS 4120, Introduction to Compilers](https://www.cs.cornell.edu/courses/cs4120/2023sp/) — curso · Inglés
+141. [Klabnik y Nichols · The Rust Programming Language](https://doc.rust-lang.org/book/) — libro · Inglés
+142. [Beej’s Guide to C Programming](https://beej.us/guide/bgc/) — libro · Inglés
+143. [NIST · Cybersecurity Framework](https://www.nist.gov/cyberframework) — web · Inglés
+144. [NIST · Privacy Framework](https://www.nist.gov/privacy-framework) — web · Inglés
+145. [OWASP · Application Security Verification Standard](https://asvs.owasp.org/) — web · Inglés
+146. [Privacy Guides en español](https://www.privacyguides.org/es/) — web · Español
+147. [W3C · Sumario de WCAG 2](https://www.w3.org/WAI/standards-guidelines/wcag/es) — web · Español
+148. [W3C · Introducción a la accesibilidad web](https://www.w3.org/WAI/fundamentals/accessibility-intro/es) — web · Español
+149. ⭐ [Interaction Design Foundation · UX Literature](https://ixdf.org/literature) — web · Inglés
+150. [Physically Based Rendering](https://pbr-book.org/) — libro · Inglés
+151. [LearnOpenGL](https://learnopengl.com/) — web · Inglés
+152. ⭐ [Scratchapixel](https://www.scratchapixel.com/) — web · Inglés
+153. [MIT · Foundations of Computer Vision](https://visionbook.mit.edu/) — libro · Inglés
+154. [Stanford · CS231n, Deep Learning for Computer Vision](https://cs231n.stanford.edu/) — curso · Inglés
+155. [Stanford · CS224N, Natural Language Processing with Deep Learning](https://web.stanford.edu/class/cs224n/) — curso · Inglés
+156. [Stanford · CS336, Language Modeling from Scratch](https://cs336.stanford.edu/) — curso · Inglés
+157. [Stanford · CS229, Machine Learning](https://cs229.stanford.edu/) — curso · Inglés
+158. [Berkeley · Introduction to Artificial Intelligence](https://inst.eecs.berkeley.edu/~cs188/textbook/) — libro · Inglés
+159. [Jurafsky y Martin · Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) — libro · Inglés
+160. [Stanford · CS324, Large Language Models](https://stanford-cs324.github.io/winter2022/) — curso · Inglés
+161. [Hugging Face · Curso de modelos de lenguaje](https://huggingface.co/learn/llm-course/es/chapter1/1) — curso · Español
+162. ⭐ [Hugging Face · Learn](https://huggingface.co/learn) — web · Multilingüe
+163. [Dive into Deep Learning](https://d2l.ai/) — libro · Inglés
+164. [Goodfellow, Bengio y Courville · Deep Learning](https://www.deeplearningbook.org/) — libro · Inglés
+165. ⭐ [Distill · Archivo de artículos interactivos](https://distill.pub/) — web · Inglés
+166. ⭐ [Transformer Circuits](https://transformer-circuits.pub/) — web · Inglés
+167. [ARENA · AI Safety Curriculum](https://www.arena.education/) — curso · Inglés
+168. ⭐ [AI Safety · Directorio de recursos](https://aisafety.com/) — web · Inglés
+169. [AI Safety, Ethics, and Society](https://www.aisafetybook.com/) — libro · Inglés
+170. [fast.ai · Practical Deep Learning for Coders](https://course.fast.ai/) — curso · Inglés
+171. [Roman Garnett · Bayesian Optimization](https://bayesoptbook.com/) — libro · Inglés
+172. [OpenAI · Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/) — web · Inglés
+173. [Hugging Face · Deep Reinforcement Learning](https://huggingface.co/learn/deep-rl-course/unit0/introduction) — curso · Inglés
+174. [Christoph Molnar · Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/) — libro · Inglés
+175. ⭐ [Anthropic · Alignment Science](https://alignment.anthropic.com/) — web · Inglés
+176. [NIST · AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — web · Inglés
+177. ⭐ [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en) — web · Inglés
+178. [Quantum Country](https://quantum.country/) — web · Inglés
+179. [Carnegie Mellon · Quantum Computation and Quantum Information](https://www.cs.cmu.edu/~odonnell/quantum18/) — curso · Inglés
+180. [Neuromatch Academy · Computational Neuroscience](https://compneuro.neuromatch.io/tutorials/intro.html) — curso · Inglés
+181. [Gerstner y colaboradores · Neuronal Dynamics](https://neuronaldynamics.epfl.ch/) — libro · Inglés
+182. [Georgia Tech · Introduction to Robotics and Perception](https://www.roboticsbook.org/intro.html) — libro · Inglés
+183. ⭐ [Rosalind · Bioinformatics Problems](https://rosalind.info/problems/locations/) — web · Inglés
+184. ⭐ [Bioconductor Books](https://bioconductor.org/books/release/) — web · Inglés
+185. [Lynch y Park · Modern Robotics](https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/) — libro · Inglés
+186. [MIT · Underactuated Robotics](https://underactuated.mit.edu/) — libro · Inglés
+187. [Åström y Murray · Feedback Systems](https://fbswiki.org/wiki/index.php/Main_Page) — web · Inglés
+188. [MIT · Robotic Manipulation](https://manipulation.mit.edu/) — libro · Inglés
+189. ⭐ [arXiv · Computer Science](https://arxiv.org/archive/cs) — repositorio · Inglés
+190. ⭐ [dblp · Computer Science Bibliography](https://dblp.org/) — web · Inglés
+191. ⭐ [ACL Anthology](https://aclanthology.org/) — repositorio · Inglés
+192. ⭐ [NeurIPS Proceedings](https://papers.nips.cc/) — repositorio · Inglés
+193. ⭐ [Proceedings of Machine Learning Research](https://proceedings.mlr.press/) — repositorio · Inglés
+194. ⭐ [USENIX · Publications Archive](https://www.usenix.org/publications/) — repositorio · Inglés
+195. ⭐ [Journal of Machine Learning Research](https://www.jmlr.org/) — web · Inglés
+196. ⭐ [OpenReview](https://openreview.net/) — web · Inglés
+197. ⭐ [Dagstuhl · LIPIcs](https://www.dagstuhl.de/en/publishing/series/details/LIPIcs) — repositorio · Inglés
+198. ⭐ [Open Textbook Library](https://open.umn.edu/opentextbooks/) — web · Inglés
+199. ⭐ [OAPEN · Open Access Books](https://oapen.org/) — web · Multilingüe
+200. ⭐ [OSSU · Computer Science](https://github.com/ossu/computer-science) — repositorio · Inglés
+201. ⭐ [OSSU · Math](https://github.com/ossu/math) — repositorio · Inglés
+202. ⭐ [Teach Yourself Computer Science](https://teachyourselfcs.com/) — web · Inglés
+203. ⭐ [roadmap.sh · Computer Science](https://roadmap.sh/computer-science) — web · Inglés
+204. ⭐ [Awesome · Sindre Sorhus](https://github.com/sindresorhus/awesome) — repositorio · Inglés
+205. ⭐ [Awesome Courses](https://github.com/prakhar1989/awesome-courses) — repositorio · Inglés
+206. ⭐ [Ebook Foundation · Free Programming Books](https://github.com/EbookFoundation/free-programming-books) — repositorio · Multilingüe
+207. ⭐ [Papers We Love](https://github.com/papers-we-love/papers-we-love) — repositorio · Inglés
+208. ⭐ [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) — repositorio · Inglés
+209. ⭐ [Computer Science Video Courses](https://github.com/Developer-Y/cs-video-courses) — repositorio · Inglés
+210. ⭐ [Awesome Data Science](https://github.com/academic/awesome-datascience) — repositorio · Inglés
+211. ⭐ [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) — repositorio · Inglés
+212. ⭐ [OSSU · Data Science](https://github.com/ossu/data-science) — repositorio · Inglés
+213. ⭐ [OSSU · Bioinformatics](https://github.com/ossu/bioinformatics) — repositorio · Inglés
+214. ⭐ [Maxime Labonne · LLM Course](https://github.com/mlabonne/llm-course) — repositorio · Inglés
+215. [Vaswani y colaboradores · Attention Is All You Need](https://arxiv.org/abs/1706.03762) — web · Inglés
+216. [Ouyang y colaboradores · Training Language Models to Follow Instructions with Human Feedback](https://arxiv.org/abs/2203.02155) — web · Inglés
+217. [Rafailov y colaboradores · Direct Preference Optimization](https://arxiv.org/abs/2305.18290) — web · Inglés
+218. [Hu y colaboradores · LoRA](https://arxiv.org/abs/2106.09685) — web · Inglés
+219. [Lewis y colaboradores · Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) — web · Inglés
+220. [Dao y colaboradores · FlashAttention](https://arxiv.org/abs/2205.14135) — web · Inglés
+221. [Hoffmann y colaboradores · Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) — web · Inglés

@@ -1,0 +1,135 @@
+---
+area: 12
+base: 03, 04, 10
+prueba: Implementa un índice de palabras con dos estructuras. Justifica la complejidad y mide búsquedas con datos ordenados, aleatorios y repetidos.
+materiales: 81, 58, 82, 83
+---
+# Estructuras de datos y algoritmos
+
+- Análisis
+  - 1 · Conteo de operaciones
+  - 2 · O, Ω y Θ
+  - 3 · Recurrencias y coste amortizado
+  - 4 · Cotas inferiores
+  - 5 · Contrastar modelo y rendimiento real
+  - Notación O grande | Big O notation
+  - Complejidad temporal | Time complexity
+  - Complejidad espacial | Space complexity
+  - Peor caso y caso medio | Best, worst and average case
+  - Análisis amortizado | Amortized analysis
+  - Teorema maestro | Master theorem (analysis of algorithms)
+  - Corrección de algoritmos | Correctness (computer science)
+    - Invariante de bucle | Loop invariant
+- Secuencias
+  - 1 · Arreglos y listas
+  - 2 · Pilas, colas y deques
+  - 3 · Vectores dinámicos
+  - 4 · Listas por bloques
+  - 5 · Medir influencia de la localidad
+  - Arreglo dinámico | Dynamic array
+  - Lista enlazada | Linked list
+  - Pila | Stack (abstract data type)
+  - Cola | Queue (abstract data type)
+- Diccionarios
+  - 1 · Búsqueda por clave
+  - 2 · Tablas de dispersión
+  - 3 · Colisiones y redimensionamiento
+  - 4 · Filtros de Bloom
+  - 5 · Estimar falsos positivos
+  - Tabla hash | Hash table
+    - Función hash | Hash function
+    - Colisión hash | Hash collision
+  - Filtro de Bloom | Bloom filter
+  - Conjuntos disjuntos | Disjoint-set data structure
+- Árboles
+  - 1 · Recorridos
+  - 2 · Árbol binario de búsqueda
+  - 3 · AVL y rojinegros
+  - 4 · Árboles persistentes
+  - 5 · Comparar políticas de equilibrio
+  - Cola de prioridad | Priority queue
+  - Montículo | Heap (data structure)
+  - Árbol binario | Binary tree
+  - Árbol AVL | AVL tree
+  - Árbol rojo-negro | Red–black tree
+  - Árbol B | B-tree
+  - Trie
+  - Árbol de segmentos | Segment tree
+- Ordenamiento
+  - 1 · Selección e inserción
+  - 2 · Mezcla y partición
+  - 3 · Montículos y selección
+  - 4 · Ordenamiento externo y radix
+  - 5 · Estudiar distribuciones adversas
+  - Búsqueda binaria | Binary search
+  - Ordenamiento por inserción | Insertion sort
+  - Ordenamiento por mezcla | Merge sort
+  - Quicksort
+  - Heapsort
+  - Ordenamiento por conteo | Counting sort
+  - Cota inferior de comparación | Comparison sort
+- Diseño
+  - 1 · Fuerza bruta
+  - 2 · Divide y vencerás
+  - 3 · Voraces y programación dinámica
+  - 4 · Ramificación y poda
+  - 5 · Demostrar corrección o hallar contraejemplo
+  - Algoritmo voraz | Greedy algorithm
+  - Programación dinámica | Dynamic programming
+  - Vuelta atrás | Backtracking
+  - Algoritmo aleatorizado | Randomized algorithm
+- Grafos
+  - 1 · Listas y matrices
+  - 2 · BFS y DFS
+  - 3 · Dijkstra y árboles de expansión
+  - 4 · Flujo máximo y emparejamiento
+  - 5 · Comparar algoritmos en grafos dispersos
+  - Representación de grafos | Graph (abstract data type)
+  - Búsqueda en anchura | Breadth-first search
+  - Búsqueda en profundidad | Depth-first search
+  - Ordenamiento topológico | Topological sorting
+  - Componentes fuertemente conexas | Strongly connected component
+  - Algoritmo de Dijkstra | Dijkstra's algorithm
+  - Algoritmo de Bellman-Ford | Bellman–Ford algorithm
+  - Algoritmo de Floyd-Warshall | Floyd–Warshall algorithm
+  - Algoritmo A* | A* search algorithm
+  - Árbol de expansión mínima | Minimum spanning tree
+    - Algoritmo de Kruskal | Kruskal's algorithm
+    - Algoritmo de Prim | Prim's algorithm
+  - Flujo máximo | Maximum flow problem
+- Cadenas
+  - 1 · Búsqueda directa
+  - 2 · Tries y prefijos
+  - 3 · KMP y arreglo de sufijos
+  - 4 · Índices comprimidos
+  - 5 · Medir búsquedas sobre corpus multilingües
+  - Algoritmo KMP | Knuth–Morris–Pratt algorithm
+  - Algoritmo de Rabin-Karp | Rabin–Karp algorithm
+  - Distancia de edición | Edit distance
+  - Árbol de sufijos | Suffix tree
+- Algoritmos algebraicos
+  - 1 · Evaluación de polinomios
+  - 2 · Regla de Horner
+  - 3 · Convolución y FFT
+  - 4 · Multiplicación rápida de matrices
+  - 5 · Medir el umbral entre métodos
+  - Exponenciación rápida | Exponentiation by squaring
+  - Transformada rápida de Fourier | Fast Fourier transform
+  - Multiplicación de Karatsuba | Karatsuba algorithm
+- Geometría algorítmica
+  - 1 · Orientación de puntos
+  - 2 · Intersección de segmentos
+  - 3 · Envolvente convexa
+  - 4 · Voronoi y Delaunay
+  - 5 · Evaluar robustez ante redondeo
+  - Geometría computacional | Computational geometry
+    - Envolvente convexa | Convex hull
+- Algoritmos avanzados
+  - 1 · Aleatorización
+  - 2 · Aproximación
+  - 3 · Algoritmos en línea
+  - 4 · Flujos de datos y resúmenes
+  - 5 · Evaluar garantías con memoria limitada
+  - Algoritmos de aproximación | Approximation algorithm
+  - Algoritmos de flujo de datos | Streaming algorithm
+  - Algoritmos paralelos | Parallel algorithm

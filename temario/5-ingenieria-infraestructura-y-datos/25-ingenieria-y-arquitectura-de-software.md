@@ -1,0 +1,79 @@
+---
+area: 25
+base: 10
+prueba: Separa el lector de métricas de Syswatch de la interfaz. Añade una salida JSON sin tocar el cálculo y registra la decisión de diseño.
+materiales: 4, 47, 133, 125, 17
+---
+# Ingeniería y arquitectura de software
+
+- Requisitos
+  - 1 · Actor y necesidad
+  - 2 · Historias y aceptación
+  - 3 · Restricciones no funcionales
+  - 4 · Trazabilidad y conflictos
+  - 5 · Medir efecto de cambios
+  - Requisito funcional | Functional requirement
+  - Requisito no funcional | Non-functional requirement
+  - Caso de uso | Use case
+- Diseño modular
+  - 1 · Responsabilidad
+  - 2 · Interfaces y contratos
+  - 3 · Cohesión y acoplamiento
+  - 4 · Inversión de dependencias
+  - 5 · Comparar coste de evolución
+  - Abstracción | Abstraction (computer science)
+  - Modularidad | Modular programming
+  - Acoplamiento y cohesión | Coupling (computer programming)
+  - Patrones de diseño | Software design pattern
+  - UML | Unified Modeling Language
+- Arquitectura
+  - 1 · Componentes y conectores
+  - 2 · Capas y módulos
+  - 3 · Puertos y adaptadores
+  - 4 · Eventos y servicios distribuidos
+  - 5 · Evaluar escenarios de calidad
+  - Arquitectura de software | Software architecture
+- Construcción
+  - 1 · Convenciones
+  - 2 · Revisión de código
+  - 3 · Dependencias y versiones
+  - 4 · Compilaciones reproducibles
+  - 5 · Medir reproducibilidad entre equipos
+  - Código limpio | Code review
+  - Refactorización | Code refactoring
+  - Deuda técnica | Technical debt
+- Pruebas
+  - 1 · Casos normales y límites
+  - 2 · Unitarias e integración
+  - 3 · Propiedades y contratos
+  - 4 · Mutación y pruebas de modelos
+  - 5 · Medir defectos detectados por técnica
+  - Prueba unitaria | Unit testing
+  - Prueba de integración | Integration testing
+  - Desarrollo guiado por pruebas | Test-driven development
+  - Cobertura de código | Code coverage
+- Procesos
+  - 1 · Tareas y versiones
+  - 2 · Iteraciones y entregas
+  - 3 · Gestión de riesgos
+  - 4 · Estimación bajo incertidumbre
+  - 5 · Evaluar métricas de proceso
+  - Modelo en cascada | Waterfall model
+  - Desarrollo ágil | Agile software development
+  - Integración continua | Continuous integration
+  - DevOps
+- Mantenimiento
+  - 1 · Lectura de código
+  - 2 · Refactorización
+  - 3 · Migraciones compatibles
+  - 4 · Deuda técnica y sistemas heredados
+  - 5 · Estudiar evolución con Git
+  - Control de configuración | Software configuration management
+  - Observabilidad | Observability (software)
+  - Fiabilidad | Software reliability testing
+- Sistemas de información
+  - 1 · Procesos de negocio
+  - 2 · Modelado de dominio
+  - 3 · Integración de sistemas
+  - 4 · Arquitectura empresarial
+  - 5 · Evaluar interoperabilidad organizativa

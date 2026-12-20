@@ -1,0 +1,61 @@
+---
+area: 35
+base: 08, 34
+prueba: Implementa una red pequeña y verifica su gradiente por diferencias finitas. Registra qué cambia al retirar la normalización.
+materiales: 163, 164, 170, 165
+---
+# Aprendizaje profundo y modelos generativos
+
+- Redes neuronales
+  - 1 · Perceptrón
+  - 2 · Capas y activaciones
+  - 3 · Retropropagación
+  - 4 · Propagación de gradientes profundos
+  - 5 · Medir saturación entre capas
+  - Neurona artificial | Artificial neuron
+  - Red neuronal prealimentada | Feedforward neural network
+  - Función de activación | Activation function
+- Diferenciación
+  - 1 · Derivada local
+  - 2 · Grafo computacional
+  - 3 · Modo inverso
+  - 4 · Productos jacobiano-vector
+  - 5 · Comparar memoria de estrategias de autodiferenciación
+  - Retropropagación | Backpropagation
+- Entrenamiento
+  - 1 · Lotes y épocas
+  - 2 · SGD y momento
+  - 3 · Adam y programación de tasa
+  - 4 · Inicialización y normalización
+  - 5 · Contrastar estabilidad entre semillas
+  - Descenso estocástico del gradiente | Stochastic gradient descent
+- Arquitecturas
+  - 1 · MLP
+  - 2 · Convoluciones
+  - 3 · RNN, LSTM y GRU
+  - 4 · Conexiones residuales y atención
+  - 5 · Comparar sesgos inductivos
+  - Red neuronal convolucional | Convolutional neural network
+  - Red neuronal recurrente | Recurrent neural network
+- Representaciones
+  - 1 · Vectores aprendidos
+  - 2 · Autoencoders
+  - 3 · Aprendizaje contrastivo
+  - 4 · Autosupervisión y transferencia
+  - 5 · Evaluar transferencia con pocas etiquetas
+- Generación
+  - 1 · Muestreo
+  - 2 · Modelo autorregresivo
+  - 3 · VAE y GAN
+  - 4 · Difusión y flujos normalizantes
+  - 5 · Comparar cobertura y diversidad
+  - Modelos generativos | Generative model
+    - Autocodificador variacional | Variational autoencoder
+    - Red generativa adversaria | Generative adversarial network
+    - Modelo de difusión | Diffusion model
+- Redes de grafos
+  - 1 · Nodos con atributos
+  - 2 · Agregación de vecinos
+  - 3 · Paso de mensajes
+  - 4 · Equivarianza y sobresuavizado
+  - 5 · Examinar límites de expresividad

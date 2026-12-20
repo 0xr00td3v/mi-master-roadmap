@@ -1,0 +1,69 @@
+---
+area: 03
+prueba: Formaliza tres afirmaciones sobre un bucle, demuestra una por inducción y refuta otra con el menor contraejemplo posible.
+materiales: 78, 79, 53, 68
+---
+# Lógica, demostración y razonamiento científico
+
+- Lógica proposicional
+  - 1 · Proposición y verdad
+  - 2 · Tablas y equivalencias
+  - 3 · Formas normales
+  - 4 · Satisfacibilidad y resolución
+  - 5 · Comparar pruebas de insatisfacibilidad
+  - Proposición | Proposition
+  - Conectivas lógicas | Logical connective
+  - Implicación material | Material conditional
+  - Equivalencia lógica | Logical equivalence
+  - Tautología | Tautology (logic)
+  - Satisfacibilidad | Boolean satisfiability problem
+  - Forma normal conjuntiva | Conjunctive normal form
+  - Deducción natural | Natural deduction
+- Primer orden
+  - 1 · Predicados
+  - 2 · Cuantificadores y negación
+  - 3 · Estructuras y modelos
+  - 4 · Deducción natural
+  - 5 · Estudiar límites de expresividad
+  - Predicado | Predicate (mathematical logic)
+  - Cuantificadores | Quantifier (logic)
+  - Interpretación y modelos | Interpretation (logic)
+  - Teorema de completitud de Gödel | Gödel's completeness theorem
+  - Teoremas de incompletitud | Gödel's incompleteness theorems
+- Demostración
+  - 1 · Hipótesis y conclusión
+  - 2 · Prueba directa y contrapositiva
+  - 3 · Contradicción e inducción fuerte
+  - 4 · Inducción estructural y buena fundación
+  - 5 · Mecanizar una prueba
+  - Demostración directa | Direct proof
+  - Demostración por contraposición | Contraposition
+  - Reducción al absurdo | Proof by contradiction
+  - Demostración por casos | Proof by exhaustion
+  - Contraejemplo | Counterexample
+  - Inducción matemática | Mathematical induction
+  - Inducción estructural | Structural induction
+  - Demostración constructiva | Constructive proof
+- Lógica para computación
+  - 1 · Precondiciones
+  - 2 · Invariantes
+  - 3 · Lógica de Hoare
+  - 4 · Lógicas temporales y modales
+  - 5 · Verificar propiedades de vivacidad
+  - Lógica temporal | Temporal logic
+  - Verificación de modelos | Model checking
+  - Asistentes de demostración | Proof assistant
+    - Lean | Lean (proof assistant)
+    - Coq | Rocq
+  - Correspondencia de Curry-Howard | Curry–Howard correspondence
+- Razonamiento científico
+  - 1 · Pregunta y evidencia
+  - 2 · Hipótesis refutable
+  - 3 · Controles y variables de confusión
+  - 4 · Validez interna y externa
+  - 5 · Replicar una afirmación publicada
+  - Hipótesis | Hypothesis
+  - Experimento controlado | Scientific control
+  - Falsabilidad | Falsifiability
+  - Reproducibilidad | Reproducibility
+  - Sesgo cognitivo | Cognitive bias

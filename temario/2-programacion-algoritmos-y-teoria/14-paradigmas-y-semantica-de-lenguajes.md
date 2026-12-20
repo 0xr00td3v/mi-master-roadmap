@@ -1,0 +1,63 @@
+---
+area: 14
+base: 03, 10
+prueba: Implementa el mismo evaluador con objetos y con funciones puras. Documenta mutabilidad, errores y facilidad de extensión.
+materiales: 116, 117, 141, 138
+---
+# Paradigmas y semántica de lenguajes
+
+- Paradigmas
+  - 1 · Procedimientos
+  - 2 · Objetos y composición
+  - 3 · Funciones de orden superior
+  - 4 · Programación lógica y declarativa
+  - 5 · Comparar expresividad con un caso común
+  - Programación imperativa | Imperative programming
+  - Programación estructurada | Structured programming
+  - Programación orientada a objetos | Object-oriented programming
+    - Clase | Class (computer programming)
+    - Herencia | Inheritance (object-oriented programming)
+    - Polimorfismo | Polymorphism (computer science)
+    - Encapsulamiento | Encapsulation (computer programming)
+  - Programación funcional | Functional programming
+    - Función pura | Pure function
+    - Función de orden superior | Higher-order function
+    - Inmutabilidad | Immutable object
+    - Cálculo lambda | Lambda calculus
+  - Programación lógica | Logic programming
+  - Programación orientada a eventos | Event-driven programming
+  - Python | Python (programming language)
+  - Rust | Rust (programming language)
+  - Go | Go (programming language)
+  - Haskell
+  - JavaScript
+- Tipos
+  - 1 · Tipos básicos
+  - 2 · Suma y producto
+  - 3 · Polimorfismo e inferencia
+  - 4 · Tipos dependientes y lineales
+  - 5 · Probar preservación de tipos
+  - Sistema de tipos | Type system
+    - Tipado estático | Type system
+    - Inferencia de tipos | Type inference
+    - Tipos genéricos | Generic programming
+- Semántica
+  - 1 · Expresión y valor
+  - 2 · Alcance y clausuras
+  - 3 · Semántica operacional
+  - 4 · Semántica denotacional
+  - 5 · Probar equivalencia observacional
+  - Sintaxis | Syntax (programming languages)
+- Efectos
+  - 1 · Estado mutable
+  - 2 · Excepciones y resultados
+  - 3 · Evaluación perezosa
+  - 4 · Continuaciones y efectos algebraicos
+  - 5 · Comparar manejadores de efectos
+- Gestión de recursos
+  - 1 · Referencias
+  - 2 · Copia y movimiento
+  - 3 · Préstamos y tiempos de vida
+  - 4 · Tipos de sesión
+  - 5 · Modelar propiedad de recursos compartidos
+  - Gestión automática de memoria | Garbage collection (computer science)

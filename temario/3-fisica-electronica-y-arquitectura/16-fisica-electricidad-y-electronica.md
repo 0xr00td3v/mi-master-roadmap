@@ -1,0 +1,80 @@
+---
+area: 16
+base: 02
+prueba: Simula un circuito RC, predice su constante de tiempo y comprueba cuándo alcanza aproximadamente el 63 % de la tensión final.
+materiales: 86, 100, 101
+---
+# Física, electricidad y electrónica
+
+- Mecánica y unidades
+  - 1 · Sistema internacional
+  - 2 · Fuerza y movimiento
+  - 3 · Trabajo, potencia y energía
+  - 4 · Oscilaciones y amortiguamiento
+  - 5 · Ajustar un modelo a mediciones
+  - Sistema Internacional de Unidades | International System of Units
+  - Energía | Energy
+  - Potencia | Power (physics)
+- Electricidad
+  - 1 · Carga, corriente y tensión
+  - 2 · Ley de Ohm
+  - 3 · Kirchhoff y equivalentes
+  - 4 · Transitorios RC y RLC
+  - 5 · Evaluar tolerancias de componentes
+  - Carga eléctrica | Electric charge
+  - Campo eléctrico | Electric field
+  - Tensión eléctrica | Voltage
+  - Corriente eléctrica | Electric current
+  - Resistencia eléctrica | Electrical resistance and conductance
+  - Leyes de Kirchhoff | Kirchhoff's circuit laws
+  - Capacitor
+  - Inductor
+  - Circuito RC | RC circuit
+  - Corriente alterna | Alternating current
+- Electromagnetismo
+  - 1 · Campos y fuerzas
+  - 2 · Inducción y capacitancia
+  - 3 · Ondas y propagación
+  - 4 · Líneas de transmisión
+  - 5 · Simular reflexiones de señal
+  - Campo magnético | Magnetic field
+  - Ecuaciones de Maxwell | Maxwell's equations
+  - Onda electromagnética | Electromagnetic radiation
+  - Línea de transmisión | Transmission line
+- Física moderna
+  - 1 · Fotones y energía
+  - 2 · Estados cuantizados
+  - 3 · Bandas de energía
+  - 4 · Efecto túnel
+  - 5 · Contrastar límites físicos de escalado
+  - Mecánica cuántica | Quantum mechanics
+  - Límite de Landauer | Landauer's principle
+- Semiconductores
+  - 1 · Conductores y aislantes
+  - 2 · Diodo y unión PN
+  - 3 · BJT y MOSFET
+  - 4 · Inversor CMOS
+  - 5 · Comparar fugas y conmutación
+  - Banda de energía | Electronic band structure
+  - Dopaje | Doping (semiconductor)
+  - Unión PN | P–n junction
+  - Diodo | Diode
+  - Transistor bipolar | Bipolar junction transistor
+  - Transistor de efecto de campo | Field-effect transistor
+    - MOSFET
+    - Tensión umbral | Threshold voltage
+  - Tecnología CMOS | CMOS
+  - Escalado de transistores | Semiconductor device fabrication
+- Electrónica analógica
+  - 1 · Señal y ruido
+  - 2 · Amplificador operacional
+  - 3 · Filtros activos
+  - 4 · Realimentación y estabilidad
+  - 5 · Medir distorsión y ancho de banda
+  - Filtro electrónico | Electronic filter
+- Instrumentación
+  - 1 · Esquema y hoja de datos
+  - 2 · Multímetro y osciloscopio virtual
+  - 3 · Calibración y resolución
+  - 4 · Incertidumbre metrológica
+  - 5 · Comparar cadenas de medida

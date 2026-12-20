@@ -1,0 +1,74 @@
+---
+area: 29
+base: 10, 22
+nota: Para el aislamiento de procesos, añade 20.
+prueba: Modela quién puede leer y cambiar métricas. Configura permisos mínimos y comprueba con datos sintéticos que los registros omitan identificadores.
+materiales: 7, 143, 145, 144, 146
+---
+# Seguridad, criptografía aplicada y privacidad
+
+- Principios
+  - 1 · Confidencialidad, integridad y disponibilidad
+  - 2 · Activos y amenazas
+  - 3 · Límites de confianza
+  - 4 · Defensa en profundidad
+  - 5 · Evaluar riesgo residual
+  - Modelo de amenazas | Threat model
+  - Mínimo privilegio | Principle of least privilege
+- Criptografía aplicada
+  - 1 · Funciones hash y cifrado
+  - 2 · Claves simétricas y públicas
+  - 3 · Firmas y cifrado autenticado
+  - 4 · Protocolos estándar y bibliotecas
+  - 5 · Verificar interoperabilidad con vectores oficiales
+  - Cifrado simétrico | Symmetric-key algorithm
+    - AES | Advanced Encryption Standard
+    - Modos de operación | Block cipher mode of operation
+  - Criptografía de clave pública | Public-key cryptography
+    - RSA | RSA (cryptosystem)
+    - Intercambio de claves Diffie-Hellman | Diffie–Hellman key exchange
+    - Criptografía de curva elíptica | Elliptic-curve cryptography
+  - Función hash criptográfica | Cryptographic hash function
+  - Firma digital | Digital signature
+  - Infraestructura de clave pública | Public key infrastructure
+  - Criptografía poscuántica | Post-quantum cryptography
+- Identidad
+  - 1 · Autenticación y autorización
+  - 2 · Sesiones y MFA
+  - 3 · Roles y atributos
+  - 4 · Federación y ciclo de credenciales
+  - 5 · Comprobar políticas de acceso
+- Seguridad de software
+  - 1 · Validación de entradas
+  - 2 · Errores y secretos
+  - 3 · Dependencias y procedencia
+  - 4 · Diseño seguro y revisión
+  - 5 · Evaluar cobertura de requisitos ASVS
+  - Vulnerabilidad | Vulnerability (computer security)
+  - Inyección SQL | SQL injection
+  - Cross-site scripting
+  - Corrupción de memoria | Memory corruption
+  - Fuzzing
+- Sistemas y redes
+  - 1 · Permisos mínimos
+  - 2 · Segmentación y actualizaciones
+  - 3 · Certificados y TLS
+  - 4 · Aislamiento y supervisión
+  - 5 · Validar una configuración de referencia
+  - Control de acceso | Access control
+  - Autenticación | Authentication
+  - Cortafuegos | Firewall (computing)
+  - Detección de intrusos | Intrusion detection system
+- Privacidad
+  - 1 · Datos personales
+  - 2 · Minimización y retención
+  - 3 · Seudonimización
+  - 4 · Privacidad diferencial
+  - 5 · Medir utilidad frente a privacidad
+  - Anonimización | Data anonymization
+- Gobierno y respuesta
+  - 1 · Inventario
+  - 2 · Registro de eventos
+  - 3 · Clasificación de incidentes
+  - 4 · Continuidad y recuperación
+  - 5 · Evaluar un simulacro documentado

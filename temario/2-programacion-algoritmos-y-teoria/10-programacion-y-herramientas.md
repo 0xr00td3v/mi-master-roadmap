@@ -1,0 +1,66 @@
+---
+area: 10
+prueba: Escribe una utilidad de terminal que lea un archivo, filtre registros y emita un resumen. Pruébala con entrada vacía, corrupta y válida.
+materiales: 43, 44, 121, 123, 122
+---
+# Programación y herramientas
+
+- Control de flujo
+  - 1 · Expresiones y variables
+  - 2 · Condiciones y bucles
+  - 3 · Funciones y recursión
+  - 4 · Iteradores y generadores
+  - 5 · Comparar modelos de ejecución
+  - Algoritmo | Algorithm
+  - Pseudocódigo | Pseudocode
+  - Asignación | Assignment (computer science)
+  - Expresión | Expression (computer science)
+  - Estructuras de control | Control flow
+    - Condicional | Conditional (computer programming)
+    - Bucle | Control flow
+    - Recursión | Recursion (computer science)
+  - Función | Function (computer programming)
+    - Parámetro | Parameter (computer programming)
+    - Valor de retorno | Return statement
+    - Ámbito | Scope (computer science)
+- Datos
+  - 1 · Valores y tipos
+  - 2 · Cadenas y arreglos
+  - 3 · Registros y mapas
+  - 4 · Tipos abstractos
+  - 5 · Evaluar representaciones alternativas
+  - Variable | Variable (computer science)
+  - Tipo de dato | Data type
+- Entrada y salida
+  - 1 · Terminal y argumentos
+  - 2 · Archivos y rutas
+  - 3 · Análisis de texto y errores
+  - 4 · Flujos incrementales
+  - 5 · Medir memoria al procesar archivos grandes
+- Depuración
+  - 1 · Prueba de escritorio
+  - 2 · Puntos de ruptura
+  - 3 · Pila y depurador
+  - 4 · Reducción de casos fallidos
+  - 5 · Comparar estrategias de localización
+  - Pruebas | Software testing
+- Herramientas
+  - 1 · Editor y shell
+  - 2 · Git y diferencias
+  - 3 · Ramas y revisión
+  - 4 · Compilación automatizada
+  - 5 · Reconstruir un entorno reproducible
+  - Control de versiones | Version control
+    - Git
+  - Editor de texto | Text editor
+- Scripting
+  - 1 · Comandos y tuberías
+  - 2 · Python y módulos
+  - 3 · Automatización con pruebas
+  - 4 · Empaquetado y dependencias
+  - 5 · Medir portabilidad entre entornos
+  - Expresiones regulares | Regular expression
+  - Línea de comandos | Command-line interface
+    - Shell de Unix | Unix shell
+    - Bash | Bash (Unix shell)
+    - Tuberías | Pipeline (Unix)

@@ -1,0 +1,89 @@
+---
+area: 20
+base: 11
+nota: Para comprender la traducción de direcciones en hardware, añade 19.
+prueba: Escribe una shell con tuberías, redirecciones y espera de hijos. Comprueba que no queden descriptores abiertos ni procesos zombis.
+materiales: 90, 91, 95, 96, 112
+---
+# Sistemas operativos y Linux
+
+- Fundamentos
+  - 1 · Usuario y núcleo
+  - 2 · Llamadas al sistema
+  - 3 · Trampas y cambio de contexto
+  - 4 · Micronúcleo y núcleo monolítico
+  - 5 · Medir costes de aislamiento
+  - Núcleo | Kernel (operating system)
+  - Modo usuario y modo núcleo | User space and kernel space
+  - Llamada al sistema | System call
+  - Arranque | Booting
+  - Núcleo monolítico y micronúcleo | Microkernel
+- Procesos
+  - 1 · PID y estados
+  - 2 · Creación, ejecución y espera
+  - 3 · Señales y tuberías
+  - 4 · Sesiones y control de trabajos
+  - 5 · Reconstruir el ciclo de un proceso
+  - Bloque de control de proceso | Process control block
+  - Estados de un proceso | Process state
+  - Cambio de contexto | Context switch
+  - Hilos | Thread (computing)
+  - fork y exec | Fork (system call)
+  - Señales de Unix | Signal (IPC)
+  - Comunicación entre procesos | Inter-process communication
+- Planificación
+  - 1 · Colas de listos
+  - 2 · Turnos y prioridades
+  - 3 · Colas multinivel
+  - 4 · Planificación multinúcleo
+  - 5 · Comparar equidad y latencia
+  - Planificación por turnos | Round-robin scheduling
+  - Planificación por prioridades | Fixed-priority pre-emptive scheduling
+  - Completely Fair Scheduler
+  - Planificación en tiempo real | Real-time computing
+- Memoria virtual
+  - 1 · Espacio de direcciones
+  - 2 · Páginas y marcos
+  - 3 · Tablas multinivel y fallos
+  - 4 · Copia en escritura y reemplazo
+  - 5 · Medir presión de memoria
+  - Paginación por demanda | Demand paging
+  - Algoritmos de reemplazo de páginas | Page replacement algorithm
+  - Fragmentación | Fragmentation (computing)
+  - Asignador de memoria | Memory management
+- Archivos
+  - 1 · Rutas y permisos
+  - 2 · Inodos y enlaces
+  - 3 · Bloques y caché de página
+  - 4 · Diario y consistencia
+  - 5 · Verificar recuperación en imágenes de prueba
+  - Inodo | Inode
+  - Directorio | Directory (computing)
+  - Journaling | Journaling file system
+  - ext4
+  - Sistema de archivos virtual | Virtual file system
+- Entrada y salida
+  - 1 · Dispositivo y controlador
+  - 2 · Bloqueo y sondeo
+  - 3 · Eventos y multiplexación
+  - 4 · E/S asíncrona y colas
+  - 5 · Medir latencias extremas
+  - Controlador de dispositivo | Device driver
+  - Planificación de disco | I/O scheduling
+- Linux
+  - 1 · Jerarquía y shell
+  - 2 · procfs y sysfs
+  - 3 · Arranque y servicios
+  - 4 · Módulos y trazas del núcleo
+  - 5 · Reproducir una regresión de rendimiento
+  - Proceso de desarrollo del kernel | Linux kernel
+  - Módulos del kernel | Loadable kernel module
+  - cgroups
+  - Espacios de nombres | Linux namespaces
+- Virtualización
+  - 1 · Máquina huésped
+  - 2 · Hipervisor
+  - 3 · Traducción de direcciones anidada
+  - 4 · Paravirtualización
+  - 5 · Comparar sobrecostes de E/S
+  - Contenedores | Containerization (computing)

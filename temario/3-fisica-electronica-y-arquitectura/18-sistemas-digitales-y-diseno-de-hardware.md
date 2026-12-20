@@ -1,0 +1,118 @@
+---
+area: 18
+base: 02, 03
+nota: Para retardos y diseño físico, añade 16.
+prueba: Construye en simulación una CPU con registros, ALU y memoria. Traza un programa que sume una secuencia y termine.
+materiales: 92, 45, 100, 3
+---
+# Sistemas digitales y diseño de hardware
+
+- Representación
+  - 1 · Binario y hexadecimal
+  - 2 · Complemento a dos
+  - 3 · Punto fijo y flotante IEEE 754
+  - 4 · Redondeo, subnormales y NaN
+  - 5 · Cuantificar pérdidas de precisión
+  - Bit
+  - Byte
+  - Sistema binario | Binary number
+  - Sistema hexadecimal | Hexadecimal
+  - Sistema octal | Octal
+  - Notación posicional | Positional notation
+  - Enteros sin signo | Integer (computer science)
+  - Desbordamiento aritmético | Integer overflow
+  - Coma flotante | Floating-point arithmetic
+    - IEEE 754
+    - Error de redondeo | Round-off error
+    - Épsilon de máquina | Machine epsilon
+  - Endianness
+- Álgebra de Boole
+  - 1 · AND, OR y NOT
+  - 2 · Tablas y leyes de De Morgan
+  - 3 · Mapas de Karnaugh
+  - 4 · Minimización lógica
+  - 5 · Comparar área de circuitos equivalentes
+  - Operaciones lógicas | Logical connective
+  - Tabla de verdad | Truth table
+  - Leyes de De Morgan | De Morgan's laws
+  - Forma canónica | Canonical normal form
+  - Mapa de Karnaugh | Karnaugh map
+  - Algoritmo de Quine-McCluskey | Quine–McCluskey algorithm
+  - Completitud funcional | Functional completeness
+- Puertas
+  - 1 · XOR, NAND y NOR
+  - 2 · Universalidad
+  - 3 · Retardos de propagación
+  - 4 · Riesgos y transitorios
+  - 5 · Simular sensibilidad temporal
+  - Puerta AND | AND gate
+  - Puerta OR | OR gate
+  - Puerta NOT | Inverter (logic gate)
+  - Puerta NAND | NAND gate
+  - Puerta NOR | NOR gate
+  - Puerta XOR | XOR gate
+  - Familia lógica | Logic family
+    - Lógica CMOS | CMOS
+    - Lógica TTL | Transistor–transistor logic
+  - Fan-out
+- Combinacional
+  - 1 · Multiplexor y decodificador
+  - 2 · Sumador completo
+  - 3 · ALU y comparador
+  - 4 · Anticipación de acarreo
+  - 5 · Evaluar retardo crítico
+  - Multiplexor | Multiplexer
+  - Demultiplexor | Demultiplexer
+  - Decodificador | Binary decoder
+  - Codificador | Encoder (digital)
+  - Comparador digital | Digital comparator
+  - Circuito sumador | Adder (electronics)
+- Secuencial
+  - 1 · Reloj y biestables
+  - 2 · Registros y contadores
+  - 3 · Máquinas de estados
+  - 4 · Metastabilidad y sincronización
+  - 5 · Comprobar cruces de reloj
+  - Latch | Latch (electronics)
+  - Biestable D | Flip-flop (electronics)
+  - Registro de desplazamiento | Shift register
+  - Contador digital | Counter (digital)
+  - Máquina de estados finitos | Finite-state machine
+    - Máquina de Moore | Moore machine
+    - Máquina de Mealy | Mealy machine
+  - Circuito síncrono | Synchronous circuit
+  - Circuito asíncrono | Asynchronous circuit
+  - Metaestabilidad | Metastability (electronics)
+- Memorias digitales
+  - 1 · Celda y dirección
+  - 2 · RAM y ROM
+  - 3 · SRAM, DRAM y refresco
+  - 4 · Memorias multipuerto
+  - 5 · Comparar latencia y densidad
+  - ROM | Read-only memory
+  - Celda de memoria | Memory cell (computing)
+- Diseño digital
+  - 1 · Diagramas temporales
+  - 2 · HDL y banco de pruebas
+  - 3 · Síntesis en FPGA
+  - 4 · Restricciones temporales y ASIC
+  - 5 · Evaluar área, potencia y frecuencia
+  - Lenguaje de descripción de hardware | Hardware description language
+    - Verilog
+    - VHDL
+  - Simulación lógica | Logic simulation
+  - Síntesis lógica | Logic synthesis
+  - Circuito integrado | Integrated circuit
+    - VLSI | Very large-scale integration
+    - Fotolitografía | Photolithography
+- Computadora desde cero
+  - 1 · Ruta de datos
+  - 2 · Unidad de control
+  - 3 · Ciclo de instrucción
+  - 4 · Ensamblador y programa de prueba
+  - 5 · Verificar equivalencia con un emulador
+  - Chips elementales desde NAND | NAND logic
+  - ALU del curso Hack | Arithmetic logic unit
+  - Memoria del curso Hack | Random-access memory
+  - CPU del curso Hack | Central processing unit
+  - Ensamblador del curso Hack | Assembly language

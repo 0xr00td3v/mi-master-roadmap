@@ -1,21 +1,27 @@
 #!/usr/bin/env python3
 """Atlas · biblioteca de investigación de Ciencias de la Computación.
 
-El temario vive en temario/*.md como listas anidadas: cada línea es un tema y, entre
-barras, su nombre en inglés (para buscar fuentes):
+El temario vive en temario/<grupo>/<NN-área>.md. Cada área lleva una cabecera con sus
+datos (base, prueba de dominio, materiales) y una lista anidada: subtemas, sus cinco
+niveles («1 · …» a «5 · …») y el desglose de conceptos. Entre barras va el nombre en
+inglés, que sirve para buscar fuentes:
 
-    # Arquitectura de computadores | Computer architecture
-    - Unidad central de procesamiento | Central processing unit
-      - Unidad aritmético-lógica | Arithmetic logic unit
+    # Arquitectura y microarquitectura | Computer architecture
+    - CPU | Central processing unit
+      - 1 · Contador y registros | Program counter and registers
+      - Ruta de datos | Datapath
+        - Unidad aritmético-lógica | Arithmetic logic unit
 
 Tus notas viven en notas/<id>.md (Obsidian). La web solo presenta.
 
-    python3 atlas.py tree [tema] [--nivel N]   el árbol, como `tree` en Unix
-    python3 atlas.py web [--puerto N]           la biblioteca en http://127.0.0.1:4321/
-    python3 atlas.py construir                  web/dist/index.html, un archivo suelto
-    python3 atlas.py validar                    comprueba el temario
+    python3 atlas.py tree [tema] [-L N] [--hasta 1-5]   el árbol, como `tree` en Unix
+    python3 atlas.py web [--puerto N]                    la biblioteca en http://127.0.0.1:4321/
+    python3 atlas.py construir                           web/dist/index.html, un archivo suelto
+    python3 atlas.py validar                             comprueba el temario
 """
 import argparse
+import signal
+import html
 import json
 import re
 import shutil
@@ -35,6 +41,9 @@ NOTAS = ROOT/"notas"
 WEB = ROOT/"web"
 RAIZ = dict(id="ciencias-de-la-computacion", t="Ciencias de la computación", en="Computer science")
 ITEM = re.compile(r"^( *)- (.+?)\s*$")
+NIVEL = re.compile(r"^([1-5]) · (.+)$")
+NIVELES = {1: "Básico", 2: "Intermedio", 3: "Avanzado", 4: "Especialización", 5: "Investigación"}
+CAMPOS = {"area", "base", "nota", "prueba", "materiales"}
 
 
 def slug(text):
@@ -52,60 +61,123 @@ def parse_line(text):
     return title, en or title, explicit
 
 
+def fuentes():
+    """temario/_fuentes.md: lista numerada «N. [Título](url) — tipo · idioma». ⭐ marca las destacadas."""
+    out = {}
+    f = TEMARIO/"_fuentes.md"
+    if not f.exists():
+        return out
+    for line in f.read_text(encoding="utf8").splitlines():
+        m = re.match(r"^(\d+)\.\s+(⭐\s*)?\[(.+?)\]\((\S+?)\)(?:\s+—\s+(.+))?$", line.strip())
+        if m:
+            tipo, _, idioma = (m.group(5) or "").partition(" · ")
+            out[m.group(1)] = dict(t=m.group(3), u=m.group(4), k=tipo.strip(), l=idioma.strip(), s=bool(m.group(2)))
+    return out
+
+
 def load():
-    """Devuelve (nodos por id, orden de recorrido). Cada nodo: t, en, padre, hijos, rama, prof."""
-    nodes = {RAIZ["id"]: dict(t=RAIZ["t"], en=RAIZ["en"], padre=None, hijos=[], rama="", prof=0)}
+    """Devuelve (nodos por id, orden de recorrido).
+
+    Cada nodo: t, en, padre, hijos, prof, k (raiz, grupo, area, subtema, nivel, concepto),
+    n (nivel de estudio 1-5, solo en k=nivel), a (número de área) y, en las áreas, meta.
+    """
+    nodes = {RAIZ["id"]: dict(t=RAIZ["t"], en=RAIZ["en"], padre=None, hijos=[], prof=0, k="raiz", a="")}
     order = [RAIZ["id"]]
     errors = []
-    files = sorted(TEMARIO.glob("*.md"))
-    if not files:
-        raise SystemExit("No hay archivos en temario/.")
+    groups = sorted(d for d in TEMARIO.iterdir() if d.is_dir()) if TEMARIO.exists() else []
+    if not groups:
+        raise SystemExit("No hay grupos en temario/.")
 
-    def add(title, en, explicit, parent, where):
-        base = explicit or slug(title)
-        key = base if base not in nodes else f"{base}-{slug(nodes[parent]['t'])}"
-        if key in nodes:
-            errors.append(f"{where}: «{title}» repetido bajo «{nodes[parent]['t']}». Usa {{id}} para distinguirlo.")
-            return None
-        nodes[key] = dict(t=title, en=en, padre=parent, hijos=[], rama="", prof=nodes[parent]["prof"] + 1)
+    def add(title, en, explicit, parent, kind, where, **extra):
+        for sib in nodes[parent]["hijos"]:
+            if nodes[sib]["t"] == title:
+                errors.append(f"{where}: «{title}» repetido bajo «{nodes[parent]['t']}».")
+                return None
+        base = explicit or slug(title) or "tema"
+        key, anc = base, parent
+        while key in nodes and anc:
+            key = f"{key}-{slug(nodes[anc]['t'])}"
+            anc = nodes[anc]["padre"]
+        i = 2
+        while key in nodes:
+            key = f"{base}-{i}"
+            i += 1
+        nodes[key] = dict(t=title, en=en, padre=parent, hijos=[], prof=nodes[parent]["prof"] + 1, k=kind,
+                          a=extra.pop("a", nodes[parent]["a"]), **extra)
         nodes[parent]["hijos"].append(key)
         order.append(key)
         return key
 
-    for f in files:
-        lines = f.read_text(encoding="utf8").splitlines()
-        head = next((l for l in lines if l.startswith("# ")), None)
-        if not head:
-            errors.append(f"{f.name}: falta la línea «# Rama | Branch»")
+    areas = {}
+    for g in groups:
+        head = (g/"_grupo.md").read_text(encoding="utf8").strip() if (g/"_grupo.md").exists() else ""
+        if not head.startswith("# "):
+            errors.append(f"{g.name}/_grupo.md: falta la línea «# Grupo | Group»")
             continue
-        branch = add(*parse_line(head[2:]), RAIZ["id"], f.name)
-        if not branch:
-            continue
-        stack = [(-1, branch)]
-        for n, line in enumerate(lines, 1):
-            if not line.strip() or line.startswith("#") or line.lstrip().startswith(">"):
+        gk = add(*parse_line(head.splitlines()[0][2:]), RAIZ["id"], "grupo", g.name)
+        for f in sorted(g.glob("[0-9]*.md")):
+            where = f"{g.name}/{f.name}"
+            text = f.read_text(encoding="utf8")
+            meta = {}
+            if text.startswith("---\n"):
+                front, _, text = text[4:].partition("\n---\n")
+                for line in front.splitlines():
+                    k, _, v = (p.strip() for p in line.partition(":"))
+                    if k not in CAMPOS:
+                        errors.append(f"{where}: campo desconocido «{k}»")
+                    meta[k] = [x.strip() for x in v.split(",") if x.strip()] if k in ("base", "materiales") else v
+            lines = text.splitlines()
+            head = next((l for l in lines if l.startswith("# ")), None)
+            num = meta.get("area") or f.name[:2]
+            if not head:
+                errors.append(f"{where}: falta la línea «# Área | Area»")
                 continue
-            m = ITEM.match(line)
-            if not m:
-                errors.append(f"{f.name}:{n}: línea que no es «- tema»")
+            ak = add(*parse_line(head[2:]), gk, "area", where, a=num, meta=meta)
+            if not ak:
                 continue
-            indent = len(m.group(1))
-            if indent % 2:
-                errors.append(f"{f.name}:{n}: sangría impar (usa dos espacios por nivel)")
-                continue
-            while stack and stack[-1][0] >= indent:
-                stack.pop()
-            if indent // 2 > len(stack) - 1:
-                errors.append(f"{f.name}:{n}: sangría que salta un nivel")
-                continue
-            key = add(*parse_line(m.group(2)), stack[-1][1], f"{f.name}:{n}")
-            if key:
-                stack.append((indent, key))
+            areas[num] = ak
+            stack = [(-1, ak)]
+            for n, line in enumerate(lines, 1):
+                if not line.strip() or line.startswith("#") or line.lstrip().startswith(">"):
+                    continue
+                m = ITEM.match(line)
+                if not m:
+                    errors.append(f"{where}:{n}: línea que no es «- tema»")
+                    continue
+                indent = len(m.group(1))
+                if indent % 2:
+                    errors.append(f"{where}:{n}: sangría impar (usa dos espacios por nivel)")
+                    continue
+                while stack and stack[-1][0] >= indent:
+                    stack.pop()
+                if indent // 2 > len(stack) - 1:
+                    errors.append(f"{where}:{n}: sangría que salta un nivel")
+                    continue
+                title, en, explicit = parse_line(m.group(2))
+                lv = NIVEL.match(title)
+                extra = {}
+                if lv:
+                    if indent != 2:
+                        errors.append(f"{where}:{n}: los niveles «1 · …» van justo debajo de un subtema")
+                        continue
+                    title, extra["n"] = lv.group(2), int(lv.group(1))
+                    if en.startswith(lv.group(0)[:4]):
+                        en = title
+                kind = "subtema" if indent == 0 else ("nivel" if lv else "concepto")
+                key = add(title, en, explicit, stack[-1][1], kind, f"{where}:{n}", **extra)
+                if key:
+                    stack.append((indent, key))
+    src = fuentes()
+    for num, ak in areas.items():
+        meta = nodes[ak]["meta"]
+        for b in meta.get("base", []):
+            if b not in areas:
+                errors.append(f"Área {num}: la base «{b}» no existe")
+        for s in meta.get("materiales", []):
+            if s not in src:
+                errors.append(f"Área {num}: el material {s} no está en _fuentes.md")
     if errors:
         raise SystemExit("Revisa el temario:\n  " + "\n  ".join(errors))
-    for key in order:
-        p = nodes[key]["padre"]
-        nodes[key]["rama"] = key if p == RAIZ["id"] else (nodes[p]["rama"] if p else "")
     return nodes, order
 
 
@@ -119,38 +191,104 @@ def notes():
     return out
 
 
+def label(n):
+    if n["k"] == "area":
+        return f"{n['a']} · {n['t']}"
+    if n["k"] == "nivel":
+        return f"{n['n']} · {n['t']}"
+    return n["t"]
+
+
 def tree(args):
     nodes, _ = load()
     start = RAIZ["id"]
     if args.tema:
         wanted = slug(args.tema)
-        start = next((k for k in nodes if k == wanted or slug(nodes[k]["t"]) == wanted), None)
+        start = next((k for k in nodes if k == wanted or slug(nodes[k]["t"]) == wanted
+                      or (nodes[k]["k"] == "area" and nodes[k]["a"] == args.tema.zfill(2))), None)
         if not start:
-            raise SystemExit(f"No encuentro «{args.tema}». Prueba con el id o el título exacto.")
+            raise SystemExit(f"No encuentro «{args.tema}». Prueba con el id, el título exacto o el número de área.")
     counts = dict(dirs=0, hojas=0)
 
+    def visible(k):
+        n = nodes[k]
+        return not (args.hasta and n["k"] == "nivel" and n["n"] > args.hasta)
+
     def walk(key, prefix, depth):
-        kids = nodes[key]["hijos"]
         if args.nivel is not None and depth >= args.nivel:
             return
+        kids = [k for k in nodes[key]["hijos"] if visible(k)]
         for i, k in enumerate(kids):
             last = i == len(kids) - 1
             mark = "/" if nodes[k]["hijos"] else ""
-            print(f"{prefix}{'└── ' if last else '├── '}{nodes[k]['t']}{mark}")
+            print(f"{prefix}{'└── ' if last else '├── '}{label(nodes[k])}{mark}")
             counts["dirs" if nodes[k]["hijos"] else "hojas"] += 1
             walk(k, prefix + ("    " if last else "│   "), depth + 1)
 
-    print(nodes[start]["t"] + "/")
+    print(label(nodes[start]) + "/")
     walk(start, "", 0)
     print(f"\n{counts['dirs']} temas con subtemas, {counts['hojas']} temas finales")
 
 
+def markdown(text):
+    """Markdown mínimo para las páginas de itinerario: títulos, párrafos, listas, tablas y enlaces."""
+    def inline(s):
+        s = html.escape(s, quote=False)
+        s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+        s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
+        s = re.sub(r"\[(.+?)\]\((https?://[^)\s]+)\)",
+                   lambda m: f'<a href="{html.escape(m.group(2))}" target="_blank" rel="noopener">{m.group(1)}</a>', s)
+        return re.sub(r"\[(.+?)\]\(#[^)]*\)", r"\1", s)
+    out, para, rows, items = [], [], [], []
+
+    def flush():
+        if para:
+            out.append("<p>" + inline(" ".join(para)) + "</p>"); para.clear()
+        if rows:
+            head, body = rows[0], [r for r in rows[1:] if not set("".join(r)) <= set("-: ")]
+            out.append('<div class="tabla"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in head)
+                       + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r)
+                                                         + "</tr>" for r in body) + "</tbody></table></div>")
+            rows.clear()
+        if items:
+            out.append("<ul>" + "".join(f"<li>{inline(i)}</li>" for i in items) + "</ul>"); items.clear()
+    for line in text.splitlines():
+        s = line.strip()
+        if not s:
+            flush(); continue
+        if s.startswith("#"):
+            flush()
+            level = min(len(s) - len(s.lstrip("#")) + 1, 4)
+            out.append(f"<h{level}>{inline(s.lstrip('#').strip())}</h{level}>")
+        elif s.startswith("|"):
+            rows.append([c.strip() for c in s.strip("|").split("|")])
+        elif s.startswith("- "):
+            items.append(s[2:])
+        else:
+            para.append(s)
+    flush()
+    return "\n".join(out)
+
+
 def data(local=False):
     nodes, order = load()
+    temas = {}
+    for k, n in nodes.items():
+        t = dict(t=n["t"], en=n["en"], p=n["padre"], h=n["hijos"], d=n["prof"], k=n["k"], a=n["a"])
+        if "n" in n:
+            t["n"] = n["n"]
+        if "meta" in n:
+            t["m"] = n["meta"]
+        temas[k] = t
+    pages = {}
+    for f in sorted(TEMARIO.glob("_*.md")):
+        if f.stem not in ("_fuentes",):
+            text = f.read_text(encoding="utf8")
+            title = next((l[2:].strip() for l in text.splitlines() if l.startswith("# ")), f.stem[1:])
+            pages[f.stem[1:]] = dict(t=title, html=markdown("\n".join(l for l in text.splitlines()
+                                                                         if not l.startswith("# "))))
     payload = dict(generado=datetime.now().isoformat(timespec="minutes"), raiz=RAIZ["id"], orden=order,
-                   temas={k: dict(t=n["t"], en=n["en"], p=n["padre"], h=n["hijos"], r=n["rama"], d=n["prof"])
-                          for k, n in nodes.items()},
-                   notas={}, vault=None)
+                   temas=temas, fuentes=fuentes(), paginas=pages, niveles=NIVELES, notas={}, vault=None)
     if local:
         payload["vault"] = str(ROOT)
         payload["notas"] = {k: v for k, v in notes().items() if k in nodes}
@@ -172,7 +310,7 @@ def build(local=False, out=None):
 
 
 def stamp():
-    files = [*TEMARIO.glob("*.md"), *NOTAS.glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html"]
+    files = [*TEMARIO.rglob("*.md"), *NOTAS.glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html"]
     return tuple(sorted((str(p), p.stat().st_mtime_ns) for p in files if p.exists()))
 
 
@@ -218,23 +356,28 @@ def serve(port):
 
 def validate():
     nodes, _ = load()
-    branches = nodes[RAIZ["id"]]["hijos"]
-    leaves = sum(1 for n in nodes.values() if not n["hijos"])
+    kinds = {}
+    for n in nodes.values():
+        kinds[n["k"]] = kinds.get(n["k"], 0) + 1
     deep = max(n["prof"] for n in nodes.values())
     orphan = [k for k in notes() if k not in nodes and not k.startswith("_")]
-    print(f"Temario correcto · {len(nodes)} temas · {len(branches)} ramas · {leaves} temas finales · "
-          f"profundidad máxima {deep}")
+    print(f"Temario correcto · {len(nodes)} temas · {kinds.get('grupo', 0)} grupos · {kinds.get('area', 0)} áreas · "
+          f"{kinds.get('subtema', 0)} subtemas · {kinds.get('nivel', 0)} entradas por nivel · "
+          f"{kinds.get('concepto', 0)} conceptos · {len(fuentes())} fuentes · profundidad máxima {deep}")
     if orphan:
         print("Notas cuyo tema ya no existe (no se borran): " + ", ".join(orphan))
     return nodes
 
 
 def main():
+    if hasattr(signal, "SIGPIPE"):
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd")
     t = sub.add_parser("tree", help="muestra el árbol del temario")
     t.add_argument("tema", nargs="?")
-    t.add_argument("--nivel", "-L", type=int)
+    t.add_argument("--nivel", "-L", type=int, help="profundidad máxima que se muestra")
+    t.add_argument("--hasta", type=int, choices=range(1, 6), help="oculta los niveles de estudio superiores")
     w = sub.add_parser("web", help="abre la biblioteca en el navegador local")
     w.add_argument("--puerto", type=int, default=4321)
     sub.add_parser("construir", help="genera web/dist/index.html")

@@ -1,0 +1,94 @@
+---
+area: 04
+base: 02, 03
+prueba: Cuenta caminos en una cuadrícula por enumeración y por recurrencia. Prueba cuándo dan el mismo resultado.
+materiales: 67, 68, 57, 201
+---
+# Matemática discreta y álgebra abstracta
+
+- Conjuntos
+  - 1 · Pertenencia y subconjuntos
+  - 2 · Unión y producto cartesiano
+  - 3 · Relaciones de equivalencia
+  - 4 · Órdenes parciales y retículos
+  - 5 · Modelar dependencias con órdenes
+  - Teoría de conjuntos | Set theory
+    - Conjunto | Set (mathematics)
+    - Operaciones con conjuntos | Set operations
+    - Conjunto potencia | Power set
+    - Producto cartesiano | Cartesian product
+    - Cardinalidad | Cardinality
+    - Conjunto numerable | Countable set
+    - Argumento de la diagonal de Cantor | Cantor's diagonal argument
+- Aplicaciones
+  - 1 · Inyección y sobreyección
+  - 2 · Biyectividad
+  - 3 · Principio del palomar
+  - 4 · Cardinalidad y diagonalización
+  - 5 · Comparar tamaños de lenguajes
+  - Relaciones | Binary relation
+    - Relación de equivalencia | Equivalence relation
+    - Relación de orden | Partially ordered set
+    - Clausura transitiva | Transitive closure
+- Combinatoria
+  - 1 · Suma y producto
+  - 2 · Permutaciones y combinaciones
+  - 3 · Inclusión y exclusión
+  - 4 · Funciones generadoras
+  - 5 · Derivar una identidad de conteo
+  - Principio de multiplicación | Rule of product
+  - Permutaciones | Permutation
+  - Combinaciones | Combination
+  - Coeficiente binomial | Binomial coefficient
+  - Principio del palomar | Pigeonhole principle
+  - Principio de inclusión-exclusión | Inclusion–exclusion principle
+  - Relaciones de recurrencia | Recurrence relation
+- Recurrencias
+  - 1 · Patrones recursivos
+  - 2 · Expansión y sustitución
+  - 3 · Ecuaciones características
+  - 4 · Recurrencias de división
+  - 5 · Validar una cota ajustada
+- Grafos
+  - 1 · Vértices y aristas
+  - 2 · Caminos y ciclos
+  - 3 · Árboles y conectividad
+  - 4 · Planaridad y coloración
+  - 5 · Comparar familias de grafos
+  - Teoría de grafos | Graph theory
+    - Grafo | Graph (discrete mathematics)
+    - Grafo dirigido | Directed graph
+    - Camino | Path (graph theory)
+    - Ciclo | Cycle (graph theory)
+    - Árbol | Tree (graph theory)
+    - Grafo bipartito | Bipartite graph
+    - Grafo planar | Planar graph
+    - Coloración de grafos | Graph coloring
+    - Camino euleriano | Eulerian path
+    - Camino hamiltoniano | Hamiltonian path
+    - Emparejamiento | Matching (graph theory)
+- Aritmética discreta
+  - 1 · Divisibilidad
+  - 2 · Cociente y resto
+  - 3 · Congruencias
+  - 4 · Periodicidad modular
+  - 5 · Analizar ciclos de un contador
+  - Números primos | Prime number
+  - Máximo común divisor | Greatest common divisor
+  - Aritmética modular | Modular arithmetic
+  - Teoría de números | Number theory
+    - Algoritmo de Euclides | Euclidean algorithm
+    - Pequeño teorema de Fermat | Fermat's little theorem
+    - Teorema chino del resto | Chinese remainder theorem
+    - Función phi de Euler | Euler's totient function
+- Álgebra abstracta
+  - 1 · Operaciones y cierre
+  - 2 · Monoides y grupos
+  - 3 · Anillos y cuerpos
+  - 4 · Homomorfismos y acciones
+  - 5 · Identificar simetrías de un problema
+  - Grupo | Group (mathematics)
+  - Anillo | Ring (mathematics)
+  - Cuerpo | Field (mathematics)
+  - Cuerpo finito | Finite field
+  - Retículo | Lattice (order)

@@ -1,0 +1,58 @@
+---
+area: 02
+prueba: Convierte unidades de memoria y calcula tasas y porcentajes a mano. Verifica el redondeo y el caso de denominador cero.
+materiales: 66, 62, 64, 59
+---
+# Aritmética, álgebra y funciones
+
+- Aritmética
+  - 1 · Enteros y signos
+  - 2 · Fracciones y decimales
+  - 3 · Razones y porcentajes
+  - 4 · Cotas de redondeo
+  - 5 · Medir sesgo acumulado al redondear
+  - Números naturales | Natural number
+  - Números enteros | Integer
+  - Números racionales | Rational number
+  - Números reales | Real number
+- Magnitudes
+  - 1 · Unidades y escalas
+  - 2 · Potencias y raíces
+  - 3 · Logaritmos y cambios de base
+  - 4 · Crecimiento exponencial
+  - 5 · Ajustar y contrastar leyes de escala
+  - Potenciación | Exponentiation
+  - Logaritmo | Logarithm
+- Álgebra
+  - 1 · Variables y expresiones
+  - 2 · Ecuaciones lineales
+  - 3 · Polinomios y factorización
+  - 4 · Desigualdades y valores absolutos
+  - 5 · Comparar cotas algebraicas y numéricas
+  - Expresión algebraica | Algebraic expression
+  - Ecuación | Equation
+  - Inecuación | Inequality (mathematics)
+  - Sistema de ecuaciones | System of equations
+  - Polinomio | Polynomial
+- Funciones
+  - 1 · Dominio y rango
+  - 2 · Gráficas y composición
+  - 3 · Inversa y funciones por tramos
+  - 4 · Sucesiones y sumatorias
+  - 5 · Estimar una tasa de crecimiento
+  - Función | Function (mathematics)
+    - Dominio y codominio | Domain of a function
+    - Función inyectiva | Injective function
+    - Función sobreyectiva | Surjective function
+    - Función biyectiva | Bijection
+    - Composición de funciones | Function composition
+    - Función inversa | Inverse function
+  - Función exponencial | Exponential function
+- Geometría
+  - 1 · Puntos y distancias
+  - 2 · Ángulos y trigonometría
+  - 3 · Coordenadas polares
+  - 4 · Números complejos y rotación
+  - 5 · Cuantificar error de transformaciones
+  - Números complejos | Complex number
+  - Trigonometría | Trigonometry

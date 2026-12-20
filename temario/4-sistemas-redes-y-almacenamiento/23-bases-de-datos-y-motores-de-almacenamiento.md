@@ -1,0 +1,75 @@
+---
+area: 23
+base: 10, 12
+nota: Para transacciones concurrentes y réplicas, consulta 21 y 24.
+prueba: Crea un almacén persistente de clave y valor. Añade un índice, interrumpe una escritura de prueba y comprueba qué se recupera.
+materiales: 46, 135, 134, 114, 115
+---
+# Bases de datos y motores de almacenamiento
+
+- Modelo relacional
+  - 1 · Tablas y claves
+  - 2 · Relaciones y restricciones
+  - 3 · Álgebra relacional
+  - 4 · Dependencias y formas normales
+  - 5 · Demostrar descomposición sin pérdidas
+  - Relación y tupla | Relation (database)
+  - Clave primaria | Primary key
+  - Clave foránea | Foreign key
+  - Normalización | Database normalization
+- SQL
+  - 1 · Selección y filtros
+  - 2 · Uniones y agregación
+  - 3 · Ventanas y CTE
+  - 4 · Consultas recursivas
+  - 5 · Contrastar consultas equivalentes
+  - Consultas | Select (SQL)
+  - Uniones | Join (SQL)
+  - Agregación | Aggregate function
+  - Vistas | View (SQL)
+- Almacenamiento
+  - 1 · Archivo y registro
+  - 2 · Páginas y ranuras
+  - 3 · Árboles B+ y LSM
+  - 4 · Compactación y gestor de búferes
+  - 5 · Medir amplificación de escritura
+  - Índice | Database index
+  - Almacenamiento por páginas | Page (computer memory)
+  - Registro de escritura anticipada | Write-ahead logging
+- Consultas
+  - 1 · Análisis y plan
+  - 2 · Índices y selectividad
+  - 3 · Estrategias de unión
+  - 4 · Optimización por costes
+  - 5 · Explicar errores de cardinalidad
+  - Plan de consulta | Query plan
+  - Optimizador de consultas | Query optimization
+- Transacciones
+  - 1 · Atomicidad y durabilidad
+  - 2 · Aislamiento y anomalías
+  - 3 · Bloqueos y MVCC
+  - 4 · Serialización y recuperación WAL
+  - 5 · Comprobar historias concurrentes
+  - ACID
+  - Niveles de aislamiento | Isolation (database systems)
+  - Control de concurrencia multiversión | Multiversion concurrency control
+  - Bloqueo en dos fases | Two-phase locking
+  - Recuperación ante fallos | Algorithms for Recovery and Isolation Exploiting Semantics
+- Otros modelos
+  - 1 · Clave-valor
+  - 2 · Documentos y columnas
+  - 3 · Grafos y series temporales
+  - 4 · Almacenamiento poliglota
+  - 5 · Medir coste de cambiar de modelo
+  - Documentos | Document-oriented database
+  - Grafos | Graph database
+  - Columnar | Column-oriented DBMS
+- Bases distribuidas
+  - 1 · Réplica y partición
+  - 2 · Claves de distribución
+  - 3 · Confirmación en dos fases
+  - 4 · Transacciones geodistribuidas
+  - 5 · Medir conflictos y disponibilidad
+  - Replicación | Replication (computing)
+  - Particionado | Shard (database architecture)
+  - Teorema CAP | CAP theorem

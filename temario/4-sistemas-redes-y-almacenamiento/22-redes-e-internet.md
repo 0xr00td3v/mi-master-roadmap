@@ -1,0 +1,86 @@
+---
+area: 22
+base: 10
+prueba: Implementa un servidor HTTP local con respuestas, errores y lectura parcial. Verifica el intercambio con un cliente independiente.
+materiales: 104, 105, 106, 108
+---
+# Redes e Internet
+
+- Capas
+  - 1 · Cliente y servidor
+  - 2 · Encapsulación
+  - 3 · Modelos TCP/IP y OSI
+  - 4 · Diseño extremo a extremo
+  - 5 · Seguir una petición entre capas
+  - Modelo OSI | OSI model
+  - Modelo TCP/IP | Internet protocol suite
+- Física y enlace
+  - 1 · Medios y tramas
+  - 2 · Ethernet y MAC
+  - 3 · Conmutación, VLAN y Wi-Fi
+  - 4 · Acceso compartido y movilidad
+  - 5 · Simular contención del medio
+  - Medios de transmisión | Transmission medium
+  - Codificación de línea | Line code
+  - Ethernet
+  - Dirección MAC | MAC address
+  - Wi-Fi
+  - Conmutador de red | Network switch
+- Red
+  - 1 · Dirección IP
+  - 2 · Subredes y CIDR
+  - 3 · Enrutamiento, ICMP e IPv6
+  - 4 · OSPF y BGP
+  - 5 · Simular convergencia de rutas
+  - Protocolo IP | Internet Protocol
+  - IPv4
+  - IPv6
+  - Subred | Subnet
+  - Enrutamiento | Routing
+    - Vector de distancias | Distance-vector routing protocol
+    - Estado de enlace | Link-state routing protocol
+    - BGP | Border Gateway Protocol
+  - NAT | Network address translation
+  - ICMP | Internet Control Message Protocol
+- Transporte
+  - 1 · Puertos y sockets
+  - 2 · TCP y UDP
+  - 3 · Ventanas y retransmisión
+  - 4 · Congestión y QUIC
+  - 5 · Comparar flujos con pérdida simulada
+  - UDP | User Datagram Protocol
+  - TCP | Transmission Control Protocol
+    - Acuerdo en tres pasos | Handshake (computing)
+    - Control de flujo | Flow control (data)
+    - Control de congestión | TCP congestion control
+  - Puerto de red | Port (computer networking)
+  - Socket de red | Network socket
+- Aplicación
+  - 1 · URL y DNS
+  - 2 · HTTP, SMTP e IMAP
+  - 3 · Caché y negociación
+  - 4 · HTTP/2, HTTP/3 y CDN
+  - 5 · Medir coste de resolución y conexión
+  - DNS | Domain Name System
+  - HTTP
+  - TLS | Transport Layer Security
+  - Correo electrónico | Email
+  - Arquitectura cliente-servidor | Client–server model
+  - Red entre pares | Peer-to-peer
+- Rendimiento
+  - 1 · Ancho de banda y latencia
+  - 2 · RTT y caudal
+  - 3 · Producto ancho de banda por retardo
+  - 4 · Colas y variación del retardo
+  - 5 · Evaluar percentiles extremo a extremo
+  - Latencia | Latency (engineering)
+  - Ancho de banda | Bandwidth (computing)
+  - Pérdida de paquetes | Packet loss
+- Redes modernas
+  - 1 · Planos de control y datos
+  - 2 · Redes superpuestas
+  - 3 · SDN y virtualización
+  - 4 · Redes programables
+  - 5 · Comparar topologías de centros de datos
+  - Redes definidas por software | Software-defined networking
+  - Red de distribución de contenidos | Content delivery network

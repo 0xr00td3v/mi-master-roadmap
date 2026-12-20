@@ -1,0 +1,67 @@
+---
+area: 13
+base: 03, 04, 12
+prueba: Diseña un autómata para un lenguaje regular y prueba que otro requiere memoria sin cota. Explica qué cambia al añadir una pila.
+materiales: 80, 51, 68, 197
+---
+# Teoría de la computación
+
+- Lenguajes formales
+  - 1 · Alfabetos y palabras
+  - 2 · Expresiones regulares
+  - 3 · Gramáticas libres de contexto
+  - 4 · Jerarquía de Chomsky
+  - 5 · Estudiar cierre bajo operaciones
+  - Alfabeto | Alphabet (formal languages)
+  - Gramática formal | Formal grammar
+- Autómatas
+  - 1 · Estados y transiciones
+  - 2 · DFA y NFA
+  - 3 · Minimización y equivalencia
+  - 4 · Autómatas de pila
+  - 5 · Comparar tamaño de representaciones
+  - Autómata finito determinista | Deterministic finite automaton
+  - Autómata finito no determinista | Nondeterministic finite automaton
+  - Lenguaje regular | Regular language
+  - Lema del bombeo | Pumping lemma for regular languages
+  - Autómata de pila | Pushdown automaton
+  - Gramática libre de contexto | Context-free grammar
+- Computabilidad
+  - 1 · Máquina de Turing
+  - 2 · Decisión y reconocimiento
+  - 3 · Problema de parada
+  - 4 · Reducciones y teorema de Rice
+  - 5 · Clasificar problemas de programas
+  - Tesis de Church-Turing | Church–Turing thesis
+  - Máquina de Turing universal | Universal Turing machine
+  - Problema de la parada | Halting problem
+  - Indecidibilidad | Undecidable problem
+  - Reducción | Reduction (complexity)
+  - Teorema de Rice | Rice's theorem
+- Complejidad
+  - 1 · Tiempo y espacio
+  - 2 · P y NP
+  - 3 · NP-completitud
+  - 4 · PSPACE y jerarquías
+  - 5 · Examinar límites de un argumento de separación
+  - Clase P | P (complexity)
+  - Clase NP | NP (complexity)
+  - NP-completo | NP-completeness
+  - Teorema de Cook-Levin | Cook–Levin theorem
+  - P versus NP | P versus NP problem
+  - PSPACE
+  - Complejidad probabilística | BPP (complexity)
+  - Jerarquía polinómica | Polynomial hierarchy
+- Modelos de cálculo
+  - 1 · Máquinas de registros
+  - 2 · Cálculo lambda
+  - 3 · Equivalencia de modelos
+  - 4 · Circuitos y uniformidad
+  - 5 · Estudiar coste de simulación
+  - Funciones recursivas | General recursive function
+- Información algorítmica
+  - 1 · Descripción de una cadena
+  - 2 · Programas descriptivos
+  - 3 · Complejidad de Kolmogórov
+  - 4 · Incomputabilidad e incompresibilidad
+  - 5 · Contrastar compresores como aproximaciones
