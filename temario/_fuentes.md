@@ -219,3 +219,76 @@
 219. [Lewis y colaboradores · Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) — web · Inglés
 220. [Dao y colaboradores · FlashAttention](https://arxiv.org/abs/2205.14135) — web · Inglés
 221. [Hoffmann y colaboradores · Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556) — web · Inglés
+222. [CS2023 · Body of Knowledge](https://csed.acm.org/wp-content/uploads/2024/04/3.1-Body-of-Knowledge-1.pdf) — PDF · Inglés
+223. [ACM CCS 2012 · Vocabulario SKOS](https://dl.acm.org/pb-assets/dl_ccs/acm_ccs2012-1626988332113.xml) — web · Inglés
+224. [arXiv · Category Taxonomy](https://arxiv.org/category_taxonomy) — web · Inglés
+225. [CyBOK 1.1 · Knowledge Areas and Knowledge Trees](https://www.cybok.org/knowledgebase1_1/) — web · Inglés
+226. [ACM, IEEE-CS, AIS SIGSEC e IFIP · CSEC2017](https://cybered.hosting.acm.org/wp-content/uploads/2018/02/newcover_csec2017.pdf) — PDF · Inglés
+227. [ACM y AIS · IS2020](https://is2020.hosting2.acm.org/wp-content/uploads/2021/06/is2020.pdf) — PDF · Inglés
+228. [ACM · Computing Competencies for Undergraduate Data Science Curricula](https://dstf.acm.org/DSTF_Final_Report.pdf) — PDF · Inglés
+229. [Mathematical Reviews y zbMATH · MSC2020](https://mathscinet.ams.org/msc/pdfs/classifications2020.pdf) — PDF · Inglés
+230. [Duke · Qualifying Exam, Operating Systems](https://cs.duke.edu/graduate/exam-syllabus-510) — curso · Inglés
+231. [Duke · Qualifying Exam, Algorithms](https://cs.duke.edu/graduate/exam-syllabus-531) — curso · Inglés
+232. [MIT · Operating System Engineering, Syllabus](https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/pages/syllabus/) — curso · Inglés
+233. [Robert Nystrom · Crafting Interpreters](https://craftinginterpreters.com/contents.html) — libro · Inglés
+234. [MITRE ATT&CK · Taxonomía de comportamientos](https://attack.mitre.org/) — web · Inglés
+235. [OWASP Top 10](https://owasp.org/projects/top-ten) — web · Inglés
+236. [NIST SP 800-61 Rev. 3 · Incident Response](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — web · Inglés
+237. [GitHub Linguist · Languages](https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml) — repositorio · Inglés
+238. [SEBoK · Systems Engineering Body of Knowledge](https://sebokwiki.org/wiki/Guide_to_the_Systems_Engineering_Body_of_Knowledge_(SEBoK)) — web · Inglés
+239. [OpenROAD · RTL to GDSII](https://openroad.readthedocs.io/en/latest/) — web · Inglés
+240. [The Rust Reference](https://doc.rust-lang.org/reference/) — web · Inglés
+241. [The Go Programming Language Specification](https://go.dev/ref/spec) — web · Inglés
+242. [The Python Language Reference](https://docs.python.org/3/reference/) — web · Inglés
+243. [Haskell 2010 Language Report](https://www.haskell.org/onlinereport/haskell2010/) — web · Inglés
+244. [Ecma International · ECMAScript](https://tc39.es/ecma262/) — web · Inglés
+245. [LLVM Language Reference Manual](https://llvm.org/docs/LangRef.html) — web · Inglés
+246. [SymPy Documentation](https://docs.sympy.org/latest/index.html) — web · Inglés
+247. [NetworkX · Algorithms](https://networkx.org/documentation/stable/reference/algorithms/index.html) — web · Inglés
+248. [ITU-T · H.264](https://www.itu.int/rec/T-REC-H.264) — web · Inglés
+249. [Library of Congress · MARC Standards](https://www.loc.gov/marc/) — web · Inglés
+250. [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) — web · Inglés
+251. [IETF · HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html) — web · Inglés
+252. [DEAP · Evolutionary Computation](https://deap.readthedocs.io/en/master/) — web · Inglés
+253. [Brendan Gregg · Linux Performance](https://www.brendangregg.com/linuxperf.html) — web · Inglés
+254. [WHO · Digital Health](https://www.who.int/health-topics/digital-health) — web · Inglés
+255. [Sheldon Axler · Measure, Integration and Real Analysis](https://measure.axler.net/) — libro · Inglés
+256. [OWASP MASVS](https://mas.owasp.org/MASVS/) — web · Inglés
+257. [R Language Definition](https://cran.r-project.org/doc/manuals/r-release/R-lang.html) — web · Inglés
+258. [W3C · Standards and Drafts](https://www.w3.org/TR/) — web · Inglés
+259. [NIST SP 800-82 Rev. 3 · Guide to Operational Technology Security](https://csrc.nist.gov/pubs/sp/800/82/r3/final) — web · Inglés
+260. [OpenTitan · Documentation](https://opentitan.org/book/) — web · Inglés
+261. [OpenMP Specifications](https://www.openmp.org/specifications/) — web · Inglés
+262. [MPI Forum · Standards](https://www.mpi-forum.org/docs/) — web · Inglés
+263. [FAA · Aircraft Software](https://www.faa.gov/aircraft/air_cert/design_approvals/air_software) — web · Inglés
+264. [SysML Open Source Specification Project](https://sysml.org/) — web · Inglés
+265. [MIDI Association · Specifications](https://midi.org/specs) — web · Inglés
+266. [Open Geospatial Consortium · Standards](https://www.ogc.org/standards/) — web · Inglés
+267. [SageMath Reference Manual](https://doc.sagemath.org/html/en/reference/) — web · Inglés
+268. [Scikit-learn · User Guide](https://scikit-learn.org/stable/user_guide.html) — web · Inglés
+269. [NumPy · Reference](https://numpy.org/doc/stable/reference/) — web · Inglés
+270. [W3C · WCAG 2.2](https://www.w3.org/TR/WCAG22/) — web · Inglés
+271. [NIST · Neuromorphic Computing](https://www.nist.gov/programs-projects/neuromorphic-computing) — web · Inglés
+272. [Kotlin Language Specification](https://kotlinlang.org/spec/introduction.html) — web · Inglés
+273. [Google · Operations Research](https://developers.google.com/optimization) — web · Inglés
+274. [Wikipedia · Turing Award](https://en.wikipedia.org/wiki/Turing_Award) — web · Inglés
+275. [Wikipedia · Outline of computer science](https://en.wikipedia.org/wiki/Outline_of_computer_science) — web · Inglés
+276. [Wikipedia · Outline of software engineering](https://en.wikipedia.org/wiki/Outline_of_software_engineering) — web · Inglés
+277. [Wikipedia · Outline of artificial intelligence](https://en.wikipedia.org/wiki/Outline_of_artificial_intelligence) — web · Inglés
+278. [Wikipedia · Programming paradigm](https://en.wikipedia.org/wiki/Programming_paradigm) — web · Inglés
+279. [Wikipedia · List of programming languages by type](https://en.wikipedia.org/wiki/List_of_programming_languages_by_type) — web · Inglés
+280. [Wikipedia · Outline of computer security](https://en.wikipedia.org/wiki/Outline_of_computer_security) — web · Inglés
+281. [Cambridge · Computer Science and Technology Teaching](https://www.cl.cam.ac.uk/teaching/) — web · Inglés
+282. [Ross Anderson · Security Engineering](https://www.cl.cam.ac.uk/archive/rja14/book.html) — libro · Inglés
+283. [Boneh y Shoup · A Graduate Course in Applied Cryptography](https://toc.cryptobook.us/) — libro · Inglés
+284. [NASA · Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/) — web · Inglés
+285. [NIST SP 800-63-4 · Digital Identity Guidelines](https://csrc.nist.gov/pubs/sp/800/63/4/final) — web · Inglés
+286. [NIST SP 800-218 · Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final) — web · Inglés
+287. [NIST SP 800-86 · Integrating Forensic Techniques into Incident Response](https://csrc.nist.gov/pubs/sp/800/86/final) — web · Inglés
+288. [NIST SP 800-53 Rev. 5 · Security and Privacy Controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) — web · Inglés
+289. [NIST SP 800-207 · Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) — web · Inglés
+290. [Cornell · Game Theory, Networks, Crowds and Markets](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch06.pdf) — PDF · Inglés
+291. [Berkeley · CS186 Course Notes](https://cs186berkeley.net/notes/) — curso · Inglés
+292. [ACM e IEEE-CS · Information Technology Curricula 2017](https://www.acm.org/binaries/content/assets/education/curricula-recommendations/it2017.pdf) — PDF · Inglés
+293. [ACM e IEEE-CS · Software Engineering 2014](https://www.acm.org/binaries/content/assets/education/se2014.pdf) — PDF · Inglés
+294. [INCOSE · About Systems Engineering](https://www.incose.org/about-systems-engineering/) — web · Inglés
