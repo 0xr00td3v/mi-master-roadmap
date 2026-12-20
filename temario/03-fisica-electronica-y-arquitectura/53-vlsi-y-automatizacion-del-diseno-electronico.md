@@ -3,49 +3,199 @@ area: 53
 base: 16, 18, 19
 nota: Empieza por Física, electricidad y electrónica, Sistemas digitales y diseño de hardware, Arquitectura y microarquitectura.
 prueba: Sintetiza una ALU en un flujo abierto y contrasta área, potencia estimada y temporización con dos restricciones de reloj.
-materiales: 3, 239, 260
+materiales: 3, 239, 260, 401
 ---
 # VLSI y automatización del diseño electrónico | Very-large-scale integration and electronic design automation
 
 - Fabricación de chips | Semiconductor device fabrication
-  - 1 · Obleas de silicio | Wafer (electronics)
+  - 1 · Obleas de silicio | Wafer (electronics) {obleas-de-silicio}
+    - Lingote monocristalino | Single-crystal ingot
+    - Orientación cristalina | Crystal orientation
+    - Planitud | Flatness
+    - Oblea SOI | SOI wafer
   - 2 · Fotolitografía | Photolithography {fotolitografia-a53}
-  - 3 · Deposición y grabado | Deposition and etching
-  - 4 · Biblioteca de celdas | Standard cell
-  - 5 · Modelar rendimiento de fabricación | Fabrication yield
+    - Máscara litográfica | Photomask
+    - Fotorresina | Photoresist
+    - DUV | DUV
+    - EUV | EUV
+  - 3 · Deposición y grabado | Deposition and etching {deposicion-y-grabado}
+    - CVD | CVD
+    - PVD | PVD
+    - ALD | ALD
+    - RIE | RIE
+    - CMP | CMP {cmp-a53}
+  - 4 · Biblioteca de celdas | Standard cell {biblioteca-de-celdas}
+    - Celda estándar | Standard cell
+    - SKY130 | SKY130
+    - GPDK | GPDK
+    - Liberty | Liberty
+    - LEF | LEF
+  - 5 · Modelar rendimiento de fabricación | Fabrication yield {modelar-rendimiento-de-fabricacion}
+    - Densidad de defectos | Defect density {densidad-de-defectos-a53}
+    - Modelo de Murphy | Murphy yield model
+    - Modelo de Poisson | Poisson yield model
+    - Binning | Binning
 - Síntesis lógica | Logic synthesis {sintesis-logica-a53}
-  - 1 · Descripción RTL | Register-transfer level
-  - 2 · Lista de conexiones | Netlist
-  - 3 · Mapeo tecnológico | Technology mapping
+  - 1 · Descripción RTL | Register-transfer level {descripcion-rtl}
+    - Bloque combinacional | Combinational block
+    - Proceso síncrono | Synchronous process
+    - Jerarquía RTL | RTL hierarchy
+    - Parámetro de módulo | Module parameter
+  - 2 · Lista de conexiones | Netlist {lista-de-conexiones}
+    - Instancia de celda | Cell instance
+    - Red de señal | Signal net
+    - Pin de celda | Cell pin
+    - EDIF | EDIF
+  - 3 · Mapeo tecnológico | Technology mapping {mapeo-tecnologico}
+    - Cubrimiento de LUT | LUT covering
+    - AIG | AIG
+    - ABC | ABC {abc-a53}
+    - Mapeo a celdas | Standard cell mapping
   - 4 · Síntesis de alto nivel | High-level synthesis {sintesis-de-alto-nivel-a53}
-  - 5 · Comparar área sintetizada | Synthesis area comparison
+    - HLS | HLS
+    - Planificación de operaciones | Operation scheduling
+    - Vinculación de recursos | Resource binding
+    - Intervalo de iniciación | Initiation interval
+  - 5 · Comparar área sintetizada | Synthesis area comparison {comparar-area-sintetizada}
+    - Equivalentes NAND | NAND gate equivalents
+    - Utilización de LUT | LUT utilization
+    - Número de registros | Register count
+    - Área de macro | Macro area
 - Diseño físico | Physical design
-  - 1 · Plano del chip | Floorplanning
-  - 2 · Colocación | Placement (electronic design automation)
-  - 3 · Árbol de reloj | Clock tree synthesis
-  - 4 · Enrutamiento detallado | Routing (electronic design automation)
-  - 5 · Medir congestión de rutas | Routing congestion
+  - 1 · Plano del chip | Floorplanning {plano-del-chip}
+    - Núcleo de diseño | Core area
+    - Área del dado | Die area
+    - Relación de aspecto | Aspect ratio
+    - Anillo de E/S | I/O ring
+  - 2 · Colocación | Placement (electronic design automation) {colocacion}
+    - Colocación global | Global placement
+    - Legalización | Placement legalization
+    - Colocación detallada | Detailed placement
+    - HPWL | HPWL
+  - 3 · Árbol de reloj | Clock tree synthesis {arbol-de-reloj}
+    - Fuente de reloj | Clock source
+    - Búfer de reloj | Clock buffer
+    - Árbol H | H-tree
+    - Latencia de inserción | Insertion delay
+  - 4 · Enrutamiento detallado | Routing (electronic design automation) {enrutamiento-detallado}
+    - Enrutado global | Global routing
+    - Asignación de pistas | Track assignment
+    - Acceso a pines | Pin access
+    - TritonRoute | TritonRoute
+  - 5 · Medir congestión de rutas | Routing congestion {medir-congestion-de-rutas}
+    - Demanda de pistas | Track demand
+    - Desbordamiento de ruta | Routing overflow
+    - RUDY | RUDY
+    - Mapa de densidad | Density map
 - Verificación física | Physical verification
-  - 1 · Reglas geométricas | Design rules
-  - 2 · DRC | Design rule checking
-  - 3 · LVS | Layout versus schematic
+  - 1 · Reglas geométricas | Design rules {reglas-geometricas}
+    - Ancho mínimo | Minimum width
+    - Espaciado mínimo | Minimum spacing
+    - Solape | Overlap
+    - Encerramiento | Enclosure
+  - 2 · DRC | Design rule checking {drc}
+    - Reglas de antena | Antenna rules
+    - Densidad de metal | Metal density
+    - Magic | Magic
+    - KLayout | KLayout
+  - 3 · LVS | Layout versus schematic {lvs}
+    - Extracción de red | Netlist extraction
+    - Correspondencia de dispositivos | Device matching
+    - Netgen | Netgen
+    - OpenRCX | OpenRCX
   - 4 · Análisis temporal estático | Static timing analysis {analisis-temporal-estatico-a53}
-  - 5 · Cuantificar márgenes de temporización | Timing slack
+    - OpenSTA | OpenSTA
+    - SPEF | SPEF
+    - SDF | SDF
+    - Esquinas PVT | PVT corners
+      - TT | TT
+      - FF | FF
+      - SS | SS
+      - FS | FS
+      - SF | SF
+  - 5 · Cuantificar márgenes de temporización | Timing slack {cuantificar-margenes-de-temporizacion}
+    - WNS | WNS
+    - TNS | TNS
+    - Holgura de establecimiento | Setup slack
+    - Holgura de retención | Hold slack
 - Prueba de circuitos | Design for testing
-  - 1 · Cobertura de fallos | Fault coverage
-  - 2 · Cadenas de exploración | Scan chain
-  - 3 · Generación automática de patrones | Automatic test pattern generation
-  - 4 · Autoprueba integrada | Built-in self-test
-  - 5 · Comparar cobertura estructural | Structural test coverage
+  - 1 · Cobertura de fallos | Fault coverage {cobertura-de-fallos}
+    - Fallo fijo | Stuck-at fault
+    - Fallo de transición | Transition fault
+    - Fallo de puente | Bridging fault
+    - Fallo de camino | Path delay fault
+  - 2 · Cadenas de exploración | Scan chain {cadenas-de-exploracion}
+    - Celda de barrido | Scan cell
+    - Entrada de barrido | Scan-in
+    - Salida de barrido | Scan-out
+    - Boundary scan | Boundary scan
+  - 3 · Generación automática de patrones | Automatic test pattern generation {generacion-automatica-de-patrones}
+    - ATPG | ATPG
+    - PODEM | PODEM
+    - FAN | FAN
+    - Algoritmo D | D-algorithm
+  - 4 · Autoprueba integrada | Built-in self-test {autoprueba-integrada}
+    - LBIST | LBIST
+    - MBIST | MBIST
+    - MISR | MISR
+    - March C- | March C-
+  - 5 · Comparar cobertura estructural | Structural test coverage {comparar-cobertura-estructural}
+    - Cobertura de transición | Transition coverage
+    - Cobertura de ramas | Branch coverage
+    - Cobertura de conmutación | Toggle coverage
+    - Cobertura de celdas | Cell-aware coverage
 - Placas y encapsulado | Electronic packaging
-  - 1 · Pistas y vías | PCB traces and vias
-  - 2 · Capas de PCB | Printed circuit board
-  - 3 · Encapsulado BGA | Ball grid array
-  - 4 · Integración de chiplets | Chiplet
-  - 5 · Simular integridad de señal | Signal integrity
+  - 1 · Pistas y vías | PCB traces and vias {pistas-y-vias}
+    - Vía pasante | Through via
+    - Vía ciega | Blind via
+    - Vía enterrada | Buried via
+    - Microvía | Microvia
+  - 2 · Capas de PCB | Printed circuit board {capas-de-pcb}
+    - Plano de masa | Ground plane
+    - Plano de potencia | Power plane
+    - Microstrip | Microstrip
+    - Stripline | Stripline
+    - FR-4 | FR-4
+  - 3 · Encapsulado BGA | Ball grid array {encapsulado-bga}
+    - Wire bonding | Wire bonding
+    - Flip chip | Flip chip
+    - Underfill | Underfill
+    - Reballing | Reballing
+  - 4 · Integración de chiplets | Chiplet {integracion-de-chiplets}
+    - Interposer | Interposer
+    - TSV | TSV
+    - UCIe | UCIe
+    - CoWoS | CoWoS
+    - EMIB | EMIB
+  - 5 · Simular integridad de señal | Signal integrity {simular-integridad-de-senal}
+    - IBIS | IBIS
+    - SPICE | SPICE {spice-a53}
+    - TDR | TDR
+    - Diafonía | Crosstalk
 - Potencia y fiabilidad de circuitos | Integrated circuit reliability
-  - 1 · Red de alimentación | Power grid
-  - 2 · Caída resistiva | IR drop
-  - 3 · Electromigración | Electromigration
-  - 4 · Análisis electrotérmico | Electrothermal analysis
-  - 5 · Estimar vida útil del chip | Integrated circuit lifetime
+  - 1 · Red de alimentación | Power grid {red-de-alimentacion}
+    - Malla de potencia | Power grid
+    - Anillo de alimentación | Power ring
+    - Desacoplo local | Local decoupling
+    - PDN | PDN
+  - 2 · Caída resistiva | IR drop {caida-resistiva}
+    - Caída IR estática | Static IR drop
+    - Caída IR dinámica | Dynamic IR drop
+    - Impedancia objetivo | Target impedance
+    - OpenROAD PDNSim | OpenROAD PDNSim
+  - 3 · Electromigración | Electromigration {electromigracion}
+    - Densidad de corriente | Current density
+    - Ecuación de Black | Black's equation
+    - Vacío metálico | Metal void
+    - Longitud de Blech | Blech length
+  - 4 · Análisis electrotérmico | Electrothermal analysis {analisis-electrotermico}
+    - Punto caliente | Hotspot
+    - Circuito térmico equivalente | Thermal equivalent circuit
+    - Interfaz térmica | Thermal interface
+    - Disipador | Heat sink
+  - 5 · Estimar vida útil del chip | Integrated circuit lifetime {estimar-vida-util-del-chip}
+    - NBTI | NBTI
+    - PBTI | PBTI
+    - TDDB | TDDB
+    - HCI de transistor | Hot carrier injection
+    - Modelo de Arrhenius | Arrhenius model
