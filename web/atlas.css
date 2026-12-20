@@ -38,7 +38,16 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 #arbol h3 { font: 400 20px var(--serif); margin: 0 0 6px; color: var(--texto); }
 #arbol ul { list-style: none; margin: 0; padding-left: 14px; }
 #arbol > ul { padding-left: 0; }
-#arbol li { margin: 1px 0; }
+#arbol li { margin: 0; padding: 1px 0; }
+
+/* Líneas de árbol, como `tree`: una vertical por nivel y un conector por tema */
+#arbol ul ul { padding-left: 0; margin-left: 6px; }
+#arbol ul ul > li { position: relative; padding-left: 13px; }
+#arbol ul ul > li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1px solid #c9ced1; }
+#arbol ul ul > li:last-child::before { bottom: auto; height: 0.85em; }
+#arbol ul ul > li::after { content: ""; position: absolute; left: 0; top: 0.85em; width: 10px; border-top: 1px solid #c9ced1; }
+#arbol ul ul > li.camino::after { border-top-color: var(--enlace); border-top-width: 2px; top: calc(0.85em - 0.5px); }
+#arbol li.camino > .fila > a { color: var(--enlace); }
 #arbol .fila { display: flex; gap: 3px; align-items: baseline; }
 #arbol button { flex: none; width: 14px; border: 0; background: none; color: var(--tenue); cursor: pointer; padding: 0; font: 12px var(--serif); }
 #arbol button:disabled { visibility: hidden; }
