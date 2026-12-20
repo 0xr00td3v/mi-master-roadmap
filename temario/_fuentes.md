@@ -432,3 +432,12 @@
 432. [Schema.org · Offer](https://schema.org/Offer) — web · Inglés
 433. [Schema.org · Order](https://schema.org/Order) — web · Inglés
 434. [Schema.org · Invoice](https://schema.org/Invoice) — web · Inglés
+435. [W3C · Accessible Rich Internet Applications 1.2](https://www.w3.org/TR/wai-aria-1.2/) — web · Inglés
+436. [W3C · WebGPU](https://www.w3.org/TR/webgpu/) — web · Inglés
+437. [W3C · SVG 2 element index](https://www.w3.org/TR/SVG2/eltindex.html) — web · Inglés
+438. [FFmpeg · Filters](https://ffmpeg.org/ffmpeg-filters.html) — web · Inglés
+439. [FFmpeg · Codecs](https://ffmpeg.org/ffmpeg-codecs.html) — web · Inglés
+440. [W3C · Web Audio API](https://www.w3.org/TR/webaudio-1.0/) — web · Inglés
+441. [W3C · WebRTC](https://www.w3.org/TR/webrtc/) — web · Inglés
+442. [D3 · API index](https://d3js.org/api) — web · Inglés
+443. [W3C · Web of Things](https://www.w3.org/TR/wot-thing-description11/) — web · Inglés

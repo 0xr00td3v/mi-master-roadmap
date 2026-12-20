@@ -3,43 +3,563 @@ area: 60
 base: 17, 32
 nota: Empieza por Señales, audio y comunicaciones, Gráficos, simulación y entornos interactivos.
 prueba: Compara dos codificaciones de un clip propio y registra tasa, resolución, sincronía y calidad percibida.
-materiales: 85, 248, 265
+materiales: 85, 248, 265, 438, 439, 440, 423
 ---
 # Multimedia, imagen y sonido por computador | Multimedia, imaging and computer sound
 
 - Procesamiento de imagen | Image processing
-  - 1 · Canales de color | Color channel
-  - 2 · Ecualización de histograma | Histogram equalization
+  - 1 · Canales de color | Color channel {canales-de-color}
+    - Luma | Luma
+    - Chroma | Chroma
+    - Submuestreo de color | Chroma subsampling
+      - 4:4:4 | 4:4:4
+      - 4:2:2 | 4:2:2
+      - 4:2:0 | 4:2:0
+    - FFmpeg · Color | FFmpeg · Color
+      - FFmpeg chromahold … FFmpeg colorkey | FFmpeg chromahold … FFmpeg colorkey
+        - FFmpeg chromahold | FFmpeg chromahold
+        - FFmpeg chromakey | FFmpeg chromakey
+        - FFmpeg chromanr | FFmpeg chromanr
+        - FFmpeg chromashift | FFmpeg chromashift
+        - FFmpeg colorbalance | FFmpeg colorbalance
+        - FFmpeg colorcontrast | FFmpeg colorcontrast
+        - FFmpeg colorcorrect | FFmpeg colorcorrect
+        - FFmpeg colorchannelmixer | FFmpeg colorchannelmixer
+        - FFmpeg colordetect | FFmpeg colordetect
+        - FFmpeg colorize | FFmpeg colorize
+        - FFmpeg colorkey | FFmpeg colorkey
+      - FFmpeg colorhold … FFmpeg geq | FFmpeg colorhold … FFmpeg geq
+        - FFmpeg colorhold | FFmpeg colorhold
+        - FFmpeg colorlevels | FFmpeg colorlevels
+        - FFmpeg colormap | FFmpeg colormap
+        - FFmpeg colormatrix | FFmpeg colormatrix
+        - FFmpeg colorspace | FFmpeg colorspace
+        - FFmpeg colortemperature | FFmpeg colortemperature
+        - FFmpeg convolution | FFmpeg convolution
+        - FFmpeg curves | FFmpeg curves
+        - FFmpeg eq | FFmpeg eq
+        - FFmpeg exposure | FFmpeg exposure
+        - FFmpeg geq | FFmpeg geq
+      - FFmpeg grayworld … FFmpeg mix | FFmpeg grayworld … FFmpeg mix
+        - FFmpeg grayworld | FFmpeg grayworld
+        - FFmpeg haldclut | FFmpeg haldclut
+        - FFmpeg histeq | FFmpeg histeq
+        - FFmpeg hue | FFmpeg hue
+        - FFmpeg huesaturation | FFmpeg huesaturation
+        - FFmpeg lut1d | FFmpeg lut1d
+        - FFmpeg lut3d | FFmpeg lut3d
+        - FFmpeg lut | FFmpeg lut
+        - FFmpeg lut2 | FFmpeg lut2
+        - FFmpeg midequalizer | FFmpeg midequalizer
+        - FFmpeg mix | FFmpeg mix
+      - FFmpeg monochrome … FFmpeg vibrance | FFmpeg monochrome … FFmpeg vibrance
+        - FFmpeg monochrome | FFmpeg monochrome
+        - FFmpeg negate | FFmpeg negate
+        - FFmpeg pseudocolor | FFmpeg pseudocolor
+        - FFmpeg selectivecolor | FFmpeg selectivecolor
+        - FFmpeg tmidequalizer | FFmpeg tmidequalizer
+        - FFmpeg tmix | FFmpeg tmix
+        - FFmpeg tonemap | FFmpeg tonemap
+        - FFmpeg vibrance | FFmpeg vibrance
+  - 2 · Ecualización de histograma | Histogram equalization {ecualizacion-de-histograma}
+    - Histograma acumulado | Cumulative histogram
+    - Ecualización adaptativa | Adaptive histogram equalization
+    - CLAHE | CLAHE
+    - Curva tonal | Tone curve
   - 3 · Morfología matemática | Mathematical morphology {morfologia-matematica-a60}
-  - 4 · Restauración de imagen | Image restoration
-  - 5 · Medir fidelidad estructural | Structural similarity index measure
+    - Elemento estructurante | Structuring element
+    - Erosión | Erosion
+    - Dilatación | Dilation
+    - Apertura | Opening
+    - Cierre | Closing
+  - 4 · Restauración de imagen | Image restoration {restauracion-de-imagen}
+    - Deconvolución de Wiener | Wiener deconvolution
+    - Richardson-Lucy | Richardson-Lucy
+    - BM3D | BM3D
+    - FFmpeg · Restoration | FFmpeg · Restoration
+      - FFmpeg atadenoise … FFmpeg deconvolve | FFmpeg atadenoise … FFmpeg deconvolve
+        - FFmpeg atadenoise | FFmpeg atadenoise
+        - FFmpeg avgblur | FFmpeg avgblur
+        - FFmpeg bitplanenoise | FFmpeg bitplanenoise
+        - FFmpeg blurdetect | FFmpeg blurdetect
+        - FFmpeg bm3d | FFmpeg bm3d
+        - FFmpeg boxblur | FFmpeg boxblur
+        - FFmpeg bwdif | FFmpeg bwdif
+        - FFmpeg dblur | FFmpeg dblur
+        - FFmpeg dctdnoiz | FFmpeg dctdnoiz
+        - FFmpeg deband | FFmpeg deband
+        - FFmpeg deblock | FFmpeg deblock
+        - FFmpeg deconvolve | FFmpeg deconvolve
+      - FFmpeg deinterlace_d3d12 … FFmpeg owdenoise | FFmpeg deinterlace_d3d12 … FFmpeg owdenoise
+        - FFmpeg deinterlace_d3d12 | FFmpeg deinterlace_d3d12
+        - FFmpeg deshake | FFmpeg deshake
+        - FFmpeg dilation | FFmpeg dilation
+        - FFmpeg erosion | FFmpeg erosion
+        - FFmpeg gblur | FFmpeg gblur
+        - FFmpeg hqdn3d | FFmpeg hqdn3d
+        - FFmpeg kerndeint | FFmpeg kerndeint
+        - FFmpeg mcdeint | FFmpeg mcdeint
+        - FFmpeg median | FFmpeg median
+        - FFmpeg nlmeans | FFmpeg nlmeans
+        - FFmpeg noise | FFmpeg noise
+        - FFmpeg owdenoise | FFmpeg owdenoise
+      - FFmpeg removegrain … FFmpeg yaepblur | FFmpeg removegrain … FFmpeg yaepblur
+        - FFmpeg removegrain | FFmpeg removegrain
+        - FFmpeg removelogo | FFmpeg removelogo
+        - FFmpeg smartblur | FFmpeg smartblur
+        - FFmpeg tmedian | FFmpeg tmedian
+        - FFmpeg unsharp | FFmpeg unsharp
+        - FFmpeg vaguedenoiser | FFmpeg vaguedenoiser
+        - FFmpeg varblur | FFmpeg varblur
+        - FFmpeg xmedian | FFmpeg xmedian
+        - FFmpeg yadif | FFmpeg yadif
+        - FFmpeg yaepblur | FFmpeg yaepblur
+  - 5 · Medir fidelidad estructural | Structural similarity index measure {medir-fidelidad-estructural}
+    - SSIM local | Local SSIM
+    - PSNR-HVS | PSNR-HVS
+    - FSIM | FSIM
+    - FFmpeg · Quality | FFmpeg · Quality
+      - FFmpeg blackdetect … FFmpeg identity | FFmpeg blackdetect … FFmpeg identity
+        - FFmpeg blackdetect | FFmpeg blackdetect
+        - FFmpeg blurdetect | FFmpeg blurdetect {ffmpeg-blurdetect-a60}
+        - FFmpeg ciescope | FFmpeg ciescope
+        - FFmpeg colorcorrect | FFmpeg colorcorrect {ffmpeg-colorcorrect-a60}
+        - FFmpeg corr | FFmpeg corr
+        - FFmpeg entropy | FFmpeg entropy
+        - FFmpeg freezedetect | FFmpeg freezedetect
+        - FFmpeg histogram | FFmpeg histogram
+        - FFmpeg identity | FFmpeg identity
+      - FFmpeg idet … FFmpeg signalstats | FFmpeg idet … FFmpeg signalstats
+        - FFmpeg idet | FFmpeg idet
+        - FFmpeg lenscorrection | FFmpeg lenscorrection
+        - FFmpeg libvmaf | FFmpeg libvmaf
+        - FFmpeg libvmaf_cuda | FFmpeg libvmaf_cuda
+        - FFmpeg pixdesctest | FFmpeg pixdesctest
+        - FFmpeg psnr | FFmpeg psnr
+        - FFmpeg scdet | FFmpeg scdet
+        - FFmpeg showinfo | FFmpeg showinfo
+        - FFmpeg signalstats | FFmpeg signalstats
+      - FFmpeg ssim … FFmpeg xpsnr | FFmpeg ssim … FFmpeg xpsnr
+        - FFmpeg ssim | FFmpeg ssim
+        - FFmpeg thistogram | FFmpeg thistogram
+        - FFmpeg vectorscope | FFmpeg vectorscope
+        - FFmpeg vfrdet | FFmpeg vfrdet
+        - FFmpeg vmafmotion | FFmpeg vmafmotion
+        - FFmpeg waveform | FFmpeg waveform
+        - FFmpeg xcorrelate | FFmpeg xcorrelate
+        - FFmpeg xpsnr | FFmpeg xpsnr
 - Codificación de vídeo | Video coding
-  - 1 · Cuadros de vídeo | Video frame
-  - 2 · Predicción temporal | Inter-frame coding
-  - 3 · Compensación de movimiento | Motion compensation
-  - 4 · H.264 | Advanced Video Coding
-  - 5 · Contrastar tasa y calidad | Rate–distortion analysis
+  - 1 · Cuadros de vídeo | Video frame {cuadros-de-video}
+    - Cuadro I | I-frame
+    - Cuadro P | P-frame
+    - Cuadro B | B-frame
+    - GOP | GOP
+    - FFmpeg · Video sources | FFmpeg · Video sources
+      - FFmpeg buffer … FFmpeg mptestsrc | FFmpeg buffer … FFmpeg mptestsrc
+        - FFmpeg buffer | FFmpeg buffer
+        - FFmpeg cellauto | FFmpeg cellauto
+        - FFmpeg coreimagesrc | FFmpeg coreimagesrc
+        - FFmpeg ddagrab | FFmpeg ddagrab
+        - FFmpeg gfxcapture | FFmpeg gfxcapture
+        - FFmpeg gradients | FFmpeg gradients
+        - FFmpeg mandelbrot | FFmpeg mandelbrot
+        - FFmpeg mptestsrc | FFmpeg mptestsrc
+      - FFmpeg frei0r_src … FFmpeg zoneplate | FFmpeg frei0r_src … FFmpeg zoneplate
+        - FFmpeg frei0r_src | FFmpeg frei0r_src
+        - FFmpeg life | FFmpeg life
+        - FFmpeg perlin | FFmpeg perlin
+        - FFmpeg qrencodesrc | FFmpeg qrencodesrc
+        - FFmpeg allrgb | FFmpeg allrgb
+        - FFmpeg openclsrc | FFmpeg openclsrc
+        - FFmpeg sierpinski | FFmpeg sierpinski
+        - FFmpeg zoneplate | FFmpeg zoneplate
+  - 2 · Predicción temporal | Inter-frame coding {prediccion-temporal}
+    - Predicción intercuadro | Inter prediction
+    - Predicción intracuadro | Intra prediction
+    - Cuadro de referencia | Reference frame
+    - Residuo de predicción | Prediction residual
+  - 3 · Compensación de movimiento | Motion compensation {compensacion-de-movimiento}
+    - Estimación por bloques | Block matching
+    - Movimiento subpíxel | Subpixel motion
+    - Predicción bidireccional | Bidirectional prediction
+    - Compensación global | Global motion compensation
+  - 4 · H.264 | Advanced Video Coding {h-264}
+    - NALU | NALU
+    - SPS | SPS
+    - PPS | PPS
+    - CAVLC | CAVLC
+    - IDR | IDR
+    - Deblocking | Deblocking
+  - 5 · Contrastar tasa y calidad | Rate–distortion analysis {contrastar-tasa-y-calidad}
+    - H.265 | H.265
+    - VP9 | VP9
+    - AV1 | AV1
+    - VVC | VVC
+    - BD-Rate | BD-Rate
+    - CRF | CRF
 - Contenedores multimedia | Multimedia container
-  - 1 · Flujos elementales | Elementary stream
+  - 1 · Flujos elementales | Elementary stream {flujos-elementales}
+    - Audio elemental | Elementary audio
+    - Vídeo elemental | Elementary video
+    - Paquete PES | Packetized elementary stream
+    - Metadatos de flujo | Stream metadata
   - 2 · Multiplexación | Multiplexing {multiplexacion-a60}
-  - 3 · Marcas de presentación | Presentation timestamp
-  - 4 · Sincronización audiovisual | Audio-to-video synchronization
-  - 5 · Medir deriva audiovisual | Audio drift
+    - MPEG-TS | MPEG-TS
+    - Matroska | Matroska
+    - MP4 | MP4
+    - WebM | WebM
+    - OGG | OGG
+    - AVI | AVI
+  - 3 · Marcas de presentación | Presentation timestamp {marcas-de-presentacion}
+    - PTS | PTS
+    - DTS | DTS
+    - PCR | PCR
+    - Time base | Time base
+  - 4 · Sincronización audiovisual | Audio-to-video synchronization {sincronizacion-audiovisual}
+    - Reloj maestro | Master clock
+    - Sincronía labial | Lip sync
+    - Remuestreo adaptativo | Adaptive resampling
+    - FFmpeg · Multimedia | FFmpeg · Multimedia
+      - FFmpeg a3dscope … FFmpeg latency | FFmpeg a3dscope … FFmpeg latency
+        - FFmpeg a3dscope | FFmpeg a3dscope
+        - FFmpeg abitscope | FFmpeg abitscope
+        - FFmpeg adrawgraph | FFmpeg adrawgraph
+        - FFmpeg agraphmonitor | FFmpeg agraphmonitor
+        - FFmpeg ahistogram | FFmpeg ahistogram
+        - FFmpeg aphasemeter | FFmpeg aphasemeter
+        - FFmpeg avectorscope | FFmpeg avectorscope
+        - FFmpeg bench | FFmpeg bench
+        - FFmpeg concat | FFmpeg concat
+        - FFmpeg ebur128 | FFmpeg ebur128
+        - FFmpeg interleave | FFmpeg interleave
+        - FFmpeg latency | FFmpeg latency
+      - FFmpeg metadata … FFmpeg showfreqs | FFmpeg metadata … FFmpeg showfreqs
+        - FFmpeg metadata | FFmpeg metadata
+        - FFmpeg perms | FFmpeg perms
+        - FFmpeg realtime | FFmpeg realtime
+        - FFmpeg segment | FFmpeg segment
+        - FFmpeg select | FFmpeg select
+        - FFmpeg sendcmd | FFmpeg sendcmd
+        - FFmpeg setpts | FFmpeg setpts
+        - FFmpeg setrange | FFmpeg setrange
+        - FFmpeg settb | FFmpeg settb
+        - FFmpeg showcqt | FFmpeg showcqt
+        - FFmpeg showcwt | FFmpeg showcwt
+        - FFmpeg showfreqs | FFmpeg showfreqs
+      - FFmpeg showspatial … FFmpeg zmq | FFmpeg showspatial … FFmpeg zmq
+        - FFmpeg showspatial | FFmpeg showspatial
+        - FFmpeg showspectrum | FFmpeg showspectrum
+        - FFmpeg showspectrumpic | FFmpeg showspectrumpic
+        - FFmpeg showvolume | FFmpeg showvolume
+        - FFmpeg showwaves | FFmpeg showwaves
+        - FFmpeg showwavespic | FFmpeg showwavespic
+        - FFmpeg sidedata | FFmpeg sidedata
+        - FFmpeg spectrumsynth | FFmpeg spectrumsynth
+        - FFmpeg split | FFmpeg split
+        - FFmpeg zmq | FFmpeg zmq
+  - 5 · Medir deriva audiovisual | Audio drift {medir-deriva-audiovisual}
+    - Desfase inicial | Initial offset
+    - Deriva de reloj | Clock drift
+    - Compensación de deriva | Drift compensation
+    - Descarte de trama | Frame dropping
 - Distribución de medios | Streaming media
-  - 1 · Reproducción progresiva | Progressive download
-  - 2 · Segmentación de vídeo | Video segmentation
-  - 3 · DASH | Dynamic Adaptive Streaming over HTTP
-  - 4 · Adaptación de tasa | Adaptive bitrate streaming
-  - 5 · Evaluar interrupciones de reproducción | Rebuffering
+  - 1 · Reproducción progresiva | Progressive download {reproduccion-progresiva}
+    - Descarga progresiva | Progressive download
+    - Petición de rango | Range request
+    - Búfer de reproducción | Playback buffer
+    - Tiempo de arranque | Startup delay
+  - 2 · Segmentación de vídeo | Video segmentation {segmentacion-de-video}
+    - HLS | HLS {hls-a60}
+    - fMP4 | fMP4
+    - CMAF | CMAF
+    - M3U8 | M3U8
+  - 3 · DASH | Dynamic Adaptive Streaming over HTTP {dash}
+    - MPD | MPD
+    - AdaptationSet | AdaptationSet
+    - Representation | Representation
+    - SegmentTemplate | SegmentTemplate
+    - SegmentTimeline | SegmentTimeline
+  - 4 · Adaptación de tasa | Adaptive bitrate streaming {adaptacion-de-tasa}
+    - ABR | ABR
+    - BOLA | BOLA
+    - MPC de vídeo | Model predictive adaptive streaming
+    - Escalera de tasa | Bitrate ladder
+  - 5 · Evaluar interrupciones de reproducción | Rebuffering {evaluar-interrupciones-de-reproduccion}
+    - Rebuffering | Rebuffering
+    - Duración de parada | Stall duration
+    - Frecuencia de cambios | Quality switching frequency
+    - Calidad de experiencia | Quality of experience
 - Síntesis de sonido | Sound synthesis
-  - 1 · Osciladores digitales | Digital oscillator
-  - 2 · Envolvente ADSR | Envelope (music)
-  - 3 · Síntesis aditiva | Additive synthesis
-  - 4 · Síntesis granular | Granular synthesis
-  - 5 · Comparar timbre sintetizado | Timbre analysis
+  - 1 · Osciladores digitales | Digital oscillator {osciladores-digitales}
+    - Oscilador sinusoidal | Sine oscillator
+    - Oscilador de tabla | Wavetable oscillator
+    - Oscilador de fase | Phase accumulator
+    - FFmpeg · Audio sources | FFmpeg · Audio sources
+      - FFmpeg abuffer | FFmpeg abuffer
+      - FFmpeg aevalsrc | FFmpeg aevalsrc
+      - FFmpeg afdelaysrc | FFmpeg afdelaysrc
+      - FFmpeg afireqsrc | FFmpeg afireqsrc
+      - FFmpeg afirsrc | FFmpeg afirsrc
+      - FFmpeg anullsrc | FFmpeg anullsrc
+      - FFmpeg flite | FFmpeg flite
+      - FFmpeg anoisesrc | FFmpeg anoisesrc
+      - FFmpeg hilbert | FFmpeg hilbert
+      - FFmpeg sinc | FFmpeg sinc
+      - FFmpeg sine | FFmpeg sine
+  - 2 · Envolvente ADSR | Envelope (music) {envolvente-adsr}
+    - Ataque de envolvente | Attack
+    - Decaimiento | Decay
+    - Sostenimiento | Sustain
+    - Liberación | Release
+  - 3 · Síntesis aditiva | Additive synthesis {sintesis-aditiva}
+    - Parcial armónico | Harmonic partial
+    - Aditiva espectral | Spectral synthesis
+    - Serie de armónicos | Harmonic series
+    - Web Audio API | Web Audio API
+      - AudioContextState … AudioBufferOptions | AudioContextState … AudioBufferOptions
+        - AudioContextState | AudioContextState
+        - BaseAudioContext | BaseAudioContext
+        - AudioContextLatencyCategory | AudioContextLatencyCategory
+        - AudioContext | AudioContext
+        - AudioContextOptions | AudioContextOptions
+        - AudioTimestamp | AudioTimestamp
+        - OfflineAudioContext | OfflineAudioContext
+        - OfflineAudioContextOptions | OfflineAudioContextOptions
+        - OfflineAudioCompletionEvent | OfflineAudioCompletionEvent
+        - OfflineAudioCompletionEventInit | OfflineAudioCompletionEventInit
+        - AudioBuffer | AudioBuffer
+        - AudioBufferOptions | AudioBufferOptions
+      - AudioNode … AudioProcessingEventInit | AudioNode … AudioProcessingEventInit
+        - AudioNode | AudioNode
+        - AudioNodeOptions | AudioNodeOptions
+        - AudioParam | AudioParam
+        - AudioScheduledSourceNode | AudioScheduledSourceNode
+        - AnalyserNode | AnalyserNode
+        - AnalyserOptions | AnalyserOptions
+        - AudioBufferSourceNode | AudioBufferSourceNode
+        - AudioBufferSourceOptions | AudioBufferSourceOptions
+        - AudioDestinationNode | AudioDestinationNode
+        - AudioListener | AudioListener
+        - AudioProcessingEvent | AudioProcessingEvent
+        - AudioProcessingEventInit | AudioProcessingEventInit
+      - BiquadFilterType … DelayNode | BiquadFilterType … DelayNode
+        - BiquadFilterType | BiquadFilterType
+        - BiquadFilterNode | BiquadFilterNode
+        - BiquadFilterOptions | BiquadFilterOptions
+        - ChannelMergerNode | ChannelMergerNode
+        - ChannelMergerOptions | ChannelMergerOptions
+        - ChannelSplitterNode | ChannelSplitterNode
+        - ChannelSplitterOptions | ChannelSplitterOptions
+        - ConstantSourceNode | ConstantSourceNode
+        - ConstantSourceOptions | ConstantSourceOptions
+        - ConvolverNode | ConvolverNode
+        - ConvolverOptions | ConvolverOptions
+        - DelayNode | DelayNode
+      - DelayOptions … MediaStreamAudioSourceOptions | DelayOptions … MediaStreamAudioSourceOptions
+        - DelayOptions | DelayOptions
+        - DynamicsCompressorNode | DynamicsCompressorNode
+        - DynamicsCompressorOptions | DynamicsCompressorOptions
+        - GainNode | GainNode
+        - GainOptions | GainOptions
+        - IIRFilterNode | IIRFilterNode
+        - IIRFilterOptions | IIRFilterOptions
+        - MediaElementAudioSourceNode | MediaElementAudioSourceNode
+        - MediaElementAudioSourceOptions | MediaElementAudioSourceOptions
+        - MediaStreamAudioDestinationNode | MediaStreamAudioDestinationNode
+        - MediaStreamAudioSourceNode | MediaStreamAudioSourceNode
+        - MediaStreamAudioSourceOptions | MediaStreamAudioSourceOptions
+      - MediaStreamTrackAudioSourceNode … StereoPannerOptions | MediaStreamTrackAudioSourceNode … StereoPannerOptions
+        - MediaStreamTrackAudioSourceNode | MediaStreamTrackAudioSourceNode
+        - MediaStreamTrackAudioSourceOptions | MediaStreamTrackAudioSourceOptions
+        - OscillatorNode | OscillatorNode
+        - OscillatorOptions | OscillatorOptions
+        - PannerNode | PannerNode
+        - PannerOptions | PannerOptions
+        - PeriodicWave | PeriodicWave
+        - PeriodicWaveConstraints | PeriodicWaveConstraints
+        - PeriodicWaveOptions | PeriodicWaveOptions
+        - ScriptProcessorNode | ScriptProcessorNode
+        - StereoPannerNode | StereoPannerNode
+        - StereoPannerOptions | StereoPannerOptions
+      - WaveShaperNode … AudioParamDescriptor | WaveShaperNode … AudioParamDescriptor
+        - WaveShaperNode | WaveShaperNode
+        - WaveShaperOptions | WaveShaperOptions
+        - AudioWorklet | AudioWorklet
+        - AudioWorkletProcessorConstructor | AudioWorkletProcessorConstructor
+        - AudioWorkletGlobalScope | AudioWorkletGlobalScope
+        - AudioParamMap | AudioParamMap
+        - AudioWorkletNode | AudioWorkletNode
+        - AudioWorkletNodeOptions | AudioWorkletNodeOptions
+        - AudioWorkletProcessor | AudioWorkletProcessor
+        - AudioParamDescriptor | AudioParamDescriptor
+  - 4 · Síntesis granular | Granular synthesis {sintesis-granular}
+    - Grano sonoro | Sound grain
+    - Densidad granular | Grain density
+    - Duración de grano | Grain duration
+    - Ventana granular | Grain envelope
+  - 5 · Comparar timbre sintetizado | Timbre analysis {comparar-timbre-sintetizado}
+    - Centroide espectral | Spectral centroid
+    - Flujo espectral | Spectral flux
+    - Planitud espectral | Spectral flatness
+    - FFmpeg · Audio | FFmpeg · Audio
+      - FFmpeg aap … FFmpeg adelay | FFmpeg aap … FFmpeg adelay
+        - FFmpeg aap | FFmpeg aap
+        - FFmpeg acompressor | FFmpeg acompressor
+        - FFmpeg acontrast | FFmpeg acontrast
+        - FFmpeg acopy | FFmpeg acopy
+        - FFmpeg acrossfade | FFmpeg acrossfade
+        - FFmpeg acrossover | FFmpeg acrossover
+        - FFmpeg acrusher | FFmpeg acrusher
+        - FFmpeg acue | FFmpeg acue
+        - FFmpeg adeclick | FFmpeg adeclick
+        - FFmpeg adeclip | FFmpeg adeclip
+        - FFmpeg adecorrelate | FFmpeg adecorrelate
+        - FFmpeg adelay | FFmpeg adelay
+      - FFmpeg adenorm … FFmpeg afftfilt | FFmpeg adenorm … FFmpeg afftfilt
+        - FFmpeg adenorm | FFmpeg adenorm
+        - FFmpeg aderivative | FFmpeg aderivative
+        - FFmpeg adrc | FFmpeg adrc
+        - FFmpeg adynamicequalizer | FFmpeg adynamicequalizer
+        - FFmpeg adynamicsmooth | FFmpeg adynamicsmooth
+        - FFmpeg aecho | FFmpeg aecho
+        - FFmpeg aemphasis | FFmpeg aemphasis
+        - FFmpeg aeval | FFmpeg aeval
+        - FFmpeg aexciter | FFmpeg aexciter
+        - FFmpeg afade | FFmpeg afade
+        - FFmpeg afftdn | FFmpeg afftdn
+        - FFmpeg afftfilt | FFmpeg afftfilt
+      - FFmpeg afir … FFmpeg amultiply | FFmpeg afir … FFmpeg amultiply
+        - FFmpeg afir | FFmpeg afir
+        - FFmpeg aformat | FFmpeg aformat
+        - FFmpeg afreqshift | FFmpeg afreqshift
+        - FFmpeg afwtdn | FFmpeg afwtdn
+        - FFmpeg agate | FFmpeg agate
+        - FFmpeg aiir | FFmpeg aiir
+        - FFmpeg alimiter | FFmpeg alimiter
+        - FFmpeg allpass | FFmpeg allpass
+        - FFmpeg aloop | FFmpeg aloop
+        - FFmpeg amerge | FFmpeg amerge
+        - FFmpeg amix | FFmpeg amix
+        - FFmpeg amultiply | FFmpeg amultiply
+      - FFmpeg anequalizer … FFmpeg areverse | FFmpeg anequalizer … FFmpeg areverse
+        - FFmpeg anequalizer | FFmpeg anequalizer
+        - FFmpeg anlmdn | FFmpeg anlmdn
+        - FFmpeg anlmf | FFmpeg anlmf
+        - FFmpeg anull | FFmpeg anull
+        - FFmpeg apad | FFmpeg apad
+        - FFmpeg aphaser | FFmpeg aphaser
+        - FFmpeg aphaseshift | FFmpeg aphaseshift
+        - FFmpeg apsnr | FFmpeg apsnr
+        - FFmpeg apsyclip | FFmpeg apsyclip
+        - FFmpeg apulsator | FFmpeg apulsator
+        - FFmpeg aresample | FFmpeg aresample
+        - FFmpeg areverse | FFmpeg areverse
+      - FFmpeg arls … FFmpeg asubboost | FFmpeg arls … FFmpeg asubboost
+        - FFmpeg arls | FFmpeg arls
+        - FFmpeg arnndn | FFmpeg arnndn
+        - FFmpeg asdr | FFmpeg asdr
+        - FFmpeg asetnsamples | FFmpeg asetnsamples
+        - FFmpeg asetrate | FFmpeg asetrate
+        - FFmpeg ashowinfo | FFmpeg ashowinfo
+        - FFmpeg asisdr | FFmpeg asisdr
+        - FFmpeg asoftclip | FFmpeg asoftclip
+        - FFmpeg aspectralstats | FFmpeg aspectralstats
+        - FFmpeg asr | FFmpeg asr
+        - FFmpeg astats | FFmpeg astats
+        - FFmpeg asubboost | FFmpeg asubboost
+      - FFmpeg asubcut … FFmpeg biquad | FFmpeg asubcut … FFmpeg biquad
+        - FFmpeg asubcut | FFmpeg asubcut
+        - FFmpeg asupercut | FFmpeg asupercut
+        - FFmpeg asuperpass | FFmpeg asuperpass
+        - FFmpeg asuperstop | FFmpeg asuperstop
+        - FFmpeg atempo | FFmpeg atempo
+        - FFmpeg atilt | FFmpeg atilt
+        - FFmpeg atrim | FFmpeg atrim
+        - FFmpeg axcorrelate | FFmpeg axcorrelate
+        - FFmpeg bandpass | FFmpeg bandpass
+        - FFmpeg bandreject | FFmpeg bandreject
+        - FFmpeg bass | FFmpeg bass
+        - FFmpeg biquad | FFmpeg biquad
+      - FFmpeg bs2b … FFmpeg drmeter | FFmpeg bs2b … FFmpeg drmeter
+        - FFmpeg bs2b | FFmpeg bs2b
+        - FFmpeg channelmap | FFmpeg channelmap
+        - FFmpeg channelsplit | FFmpeg channelsplit
+        - FFmpeg chorus | FFmpeg chorus
+        - FFmpeg compand | FFmpeg compand
+        - FFmpeg compensationdelay | FFmpeg compensationdelay
+        - FFmpeg crossfeed | FFmpeg crossfeed
+        - FFmpeg crystalizer | FFmpeg crystalizer
+        - FFmpeg dcshift | FFmpeg dcshift
+        - FFmpeg deesser | FFmpeg deesser
+        - FFmpeg dialoguenhance | FFmpeg dialoguenhance
+        - FFmpeg drmeter | FFmpeg drmeter
+      - FFmpeg dynaudnorm … FFmpeg ladspa | FFmpeg dynaudnorm … FFmpeg ladspa
+        - FFmpeg dynaudnorm | FFmpeg dynaudnorm
+        - FFmpeg earwax | FFmpeg earwax
+        - FFmpeg equalizer | FFmpeg equalizer
+        - FFmpeg extrastereo | FFmpeg extrastereo
+        - FFmpeg firequalizer | FFmpeg firequalizer
+        - FFmpeg flanger | FFmpeg flanger
+        - FFmpeg haas | FFmpeg haas
+        - FFmpeg hdcd | FFmpeg hdcd
+        - FFmpeg headphone | FFmpeg headphone
+        - FFmpeg highpass | FFmpeg highpass
+        - FFmpeg join | FFmpeg join
+        - FFmpeg ladspa | FFmpeg ladspa
+      - FFmpeg loudnorm … FFmpeg silenceremove | FFmpeg loudnorm … FFmpeg silenceremove
+        - FFmpeg loudnorm | FFmpeg loudnorm
+        - FFmpeg lowpass | FFmpeg lowpass
+        - FFmpeg lv2 | FFmpeg lv2
+        - FFmpeg mcompand | FFmpeg mcompand
+        - FFmpeg pan | FFmpeg pan
+        - FFmpeg replaygain | FFmpeg replaygain
+        - FFmpeg resample | FFmpeg resample
+        - FFmpeg rubberband | FFmpeg rubberband
+        - FFmpeg sidechaincompress | FFmpeg sidechaincompress
+        - FFmpeg sidechaingate | FFmpeg sidechaingate
+        - FFmpeg silencedetect | FFmpeg silencedetect
+        - FFmpeg silenceremove | FFmpeg silenceremove
+      - FFmpeg sofalizer … FFmpeg volume | FFmpeg sofalizer … FFmpeg volume
+        - FFmpeg sofalizer | FFmpeg sofalizer
+        - FFmpeg speechnorm | FFmpeg speechnorm
+        - FFmpeg stereotools | FFmpeg stereotools
+        - FFmpeg stereowiden | FFmpeg stereowiden
+        - FFmpeg superequalizer | FFmpeg superequalizer
+        - FFmpeg surround | FFmpeg surround
+        - FFmpeg tiltshelf | FFmpeg tiltshelf
+        - FFmpeg treble | FFmpeg treble
+        - FFmpeg tremolo | FFmpeg tremolo
+        - FFmpeg vibrato | FFmpeg vibrato
+        - FFmpeg virtualbass | FFmpeg virtualbass
+        - FFmpeg volume | FFmpeg volume
+      - FFmpeg volumedetect … FFmpeg whisper | FFmpeg volumedetect … FFmpeg whisper
+        - FFmpeg volumedetect | FFmpeg volumedetect
+        - FFmpeg whisper | FFmpeg whisper
 - Música computacional | Computer music
-  - 1 · Altura musical | Pitch (music)
-  - 2 · Eventos MIDI | MIDI
-  - 3 · Seguimiento de pulsos | Beat tracking
-  - 4 · Recuperación de información musical | Music information retrieval
-  - 5 · Evaluar transcripción musical | Automatic music transcription
+  - 1 · Altura musical | Pitch (music) {altura-musical}
+    - Frecuencia fundamental | Fundamental frequency
+    - Octava | Octave
+    - Semitono | Semitone
+    - Temperamento igual | Equal temperament
+  - 2 · Eventos MIDI | MIDI {eventos-midi}
+    - Note On | Note On
+    - Note Off | Note Off
+    - Control Change | Control Change
+    - Pitch Bend | Pitch Bend
+    - Program Change | Program Change
+    - MIDI Clock | MIDI Clock
+  - 3 · Seguimiento de pulsos | Beat tracking {seguimiento-de-pulsos}
+    - Detección de ataques | Onset detection
+    - Tempograma | Tempogram
+    - BPM | BPM
+    - Seguimiento de tempo | Tempo tracking
+  - 4 · Recuperación de información musical | Music information retrieval {recuperacion-de-informacion-musical}
+    - Cromagrama | Chromagram
+    - Estimación de tonalidad | Key estimation
+    - Reconocimiento de acordes | Chord recognition
+    - Huella acústica | Acoustic fingerprint
+  - 5 · Evaluar transcripción musical | Automatic music transcription {evaluar-transcripcion-musical}
+    - Evaluación por nota | Note-based evaluation
+    - Evaluación por cuadro | Frame-based evaluation
+    - Tolerancia de inicio | Onset tolerance
+    - Error de octava | Octave error
