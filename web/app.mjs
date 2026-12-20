@@ -210,7 +210,6 @@ function tema(k) {
   const ak = areaDe(k)
   const materiales = ak ? T[ak].m?.materiales || [] : []
   pagina.innerHTML = `
-    <div class="ruta">/${ruta.slice(1).map((x) => `<a href="#/${x}">${x}</a>`).join('/')}</div>
     <h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${N[k] ? ` · <span class="estado">${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}</span>` : ''}</p>
     ${contenido(k)}
@@ -252,7 +251,6 @@ function portada() {
   const cuenta = (tipo) => Object.values(T).filter((t) => t.k === tipo).length
   const conNotas = Object.keys(N).length
   pagina.innerHTML = `
-    <div class="ruta">/</div>
     <h1>Ciencias de la computación</h1>
     <p class="en">Computer science · ${cuenta('area')} áreas · ${cuenta('subtema')} subtemas · ${cuenta('nivel')} entradas por nivel · ${cuenta('concepto')} conceptos${conNotas ? ` · ${conNotas} con tus notas` : ''}</p>
     <div class="metodo"><strong>Cómo se estudia aquí.</strong> Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de Obsidian:
@@ -315,12 +313,12 @@ function paginaFija(nombre) {
   document.body.classList.toggle('modo-mapa', nombre === 'mapa')
   if (nombre === 'mapa') return paginaMapa()
   if (nombre === 'fuentes') {
-    pagina.innerHTML = `<div class="ruta">/-/fuentes</div><h1>Fuentes</h1>
+    pagina.innerHTML = `<h1>Fuentes</h1>
       <p class="en">Planes de estudio, cursos abiertos, libros, enciclopedias y artículos. ⭐ marca los recursos de acceso abierto destacados.</p>
       <ol class="biblio">${Object.entries(F).map(([n, f]) => `<li value="${n}">${f.s ? '⭐ ' : ''}${fuente(n)}${usos[n] ? `<br><small>${usos[n].map((a) => enlace(a)).join(' · ')}</small>` : ''}</li>`).join('')}</ol>`
   } else {
     const p = D.paginas?.[nombre]
-    pagina.innerHTML = `<div class="ruta">/-/${esc(nombre)}</div><h1>${esc(p?.t || nombre)}</h1><div class="md">${p?.html || ''}</div>`
+    pagina.innerHTML = `<h1>${esc(p?.t || nombre)}</h1><div class="md">${p?.html || ''}</div>`
   }
   relaciones.innerHTML = `<h4>Páginas</h4><ul><li><a href="#/">Portada</a></li>${Object.keys(D.paginas || {}).map((x) => `<li><a href="#/-/${x}">${esc(D.paginas[x].t)}</a></li>`).join('')}<li><a href="#/-/fuentes">Fuentes</a></li></ul>`
 }

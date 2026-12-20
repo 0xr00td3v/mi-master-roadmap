@@ -21,7 +21,7 @@ a:hover { color: var(--enlace-hover); text-decoration-color: currentColor; }
 :focus-visible { outline: 2px solid var(--enlace); outline-offset: 2px; }
 code, pre { font-family: var(--mono); font-size: .88em; }
 
-.documento { display: grid; grid-template-columns: 300px minmax(0, 1fr) 280px; max-width: 1400px; margin: 0 auto; }
+.documento { display: grid; grid-template-columns: 300px minmax(0, 1fr) 280px; }
 
 /* Barra izquierda */
 #lateral { padding: 26px 18px 40px 22px; font-size: 15px; position: sticky; top: 0; height: 100vh; overflow: auto; }
@@ -63,7 +63,7 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 
 /* Página */
 #pagina { padding: 30px 36px 80px; min-width: 0; outline: none; }
-#pagina > * { max-width: 760px; }
+#pagina > * { max-width: 800px; margin-left: auto; margin-right: auto; }
 .ruta { font: 13px var(--mono); color: var(--tenue); word-break: break-all; }
 .ruta a { color: var(--tenue); text-decoration: none; }
 .ruta a:hover { color: var(--enlace-hover); }
@@ -166,3 +166,19 @@ body.modo-mapa #pagina > * { max-width: none; }
 .mapa-leyenda i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
 @media (max-width: 1100px) { body.modo-mapa .documento { grid-template-columns: 270px minmax(0, 1fr); } }
 @media (max-width: 760px) { body.modo-mapa .documento { grid-template-columns: 1fr; } .mapa-lienzo { height: 75vh; } #mapa-buscar { margin: 0; width: 100%; } #mapa-buscar input { width: 100%; } }
+
+/* Paneles pegados a los bordes de la ventana */
+#lateral { border-right: 1px solid var(--linea); }
+#relaciones { border-left: 1px solid var(--linea); padding-left: 18px; }
+@media (max-width: 760px) { #lateral { border-right: 0; } }
+
+/* Listas anidadas del contenido con sangría y líneas de árbol, como la barra lateral */
+li > .toc { margin: 4px 0 8px 9px; padding-left: 0; }
+li > .toc > li { position: relative; padding-left: 22px; margin: 0; padding-top: 2px; padding-bottom: 2px; }
+li > .toc > li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1px solid #c9ced1; }
+li > .toc > li:last-child::before { bottom: auto; height: 1em; }
+li > .toc > li::after { content: ""; position: absolute; left: 0; top: 1em; width: 15px; border-top: 1px solid #c9ced1; }
+.itinerario > li { margin: 10px 0; }
+.itinerario > li > a { font-weight: bold; }
+.toc > li > a, .itinerario > li > a { font-size: 17px; }
+li > .toc > li > a { font-size: 16px; }
