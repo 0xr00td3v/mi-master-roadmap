@@ -313,6 +313,7 @@ materiales: 156, 221, 218, 220, 219, 449, 458, 459, 460, 481, 484, 486, 487
     - Seguimiento de experimentos | Experiment tracking
     - Monitorización de modelos | Model monitoring
   - 3 · Validación antes de publicar | Pre-release validation {validacion-antes-de-publicar}
+    - Umbrales de aceptación del modelo | Model acceptance thresholds {ref-38-15683-0}
     - Pruebas de regresión de modelo | Model regression tests
     - Conjunto dorado | Golden set
   - 4 · Deriva y reversión | Model drift and rollback {deriva-y-reversion}

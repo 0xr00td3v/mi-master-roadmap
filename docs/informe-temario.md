@@ -1,5 +1,6 @@
-# Informe del temario · Revisión de los once grupos
+# Informe histórico del temario · Revisión de los once grupos
 
+> Esta instantánea corresponde al PR 33. Consulta el [recuento actual](conteos.md) y la [hoja de ruta](plan.md) para la edición vigente.
 Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluyen su nodo de cabecera. Las fuentes se cuentan por separado. El punto de partida es el commit `baddd98`.
 
 | Indicador | Antes | Ahora |
@@ -27,7 +28,7 @@ Se cuentan los nodos del árbol, incluida la raíz. Las ramas y subtemas incluye
 | area | 52 / 150 | 111.0 / 319 | 212 / 599 |
 | subtema | 8 / 25 | 17 / 35 | 41 / 361 |
 
-[Desglose completo por grupo, área y subtema](conteos.md) · [Matriz de cobertura y criterios de asignación](cobertura.md) · [Lenguajes y formatos](lenguajes.md).
+[Recuento de la edición actual](conteos.md) · [Matriz de cobertura y criterios de asignación](cobertura.md) · [Lenguajes y formatos](lenguajes.md).
 
 ## Comprobaciones y alcance
 

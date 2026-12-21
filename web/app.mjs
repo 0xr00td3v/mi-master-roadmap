@@ -1,3 +1,4 @@
+import { estudio } from './estudio.mjs'
 // Atlas · biblioteca de investigación. El temario es un árbol; cada tema se estudia en cinco
 // pasos (observar, cuestionar, investigar, experimentar, comprender) y tus notas viven en Obsidian.
 import { grafo, colorDe } from './grafo.mjs'
@@ -214,6 +215,7 @@ function tema(k) {
   pagina.innerHTML = `
     <h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${N[k] ? ` · <span class="estado">${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}</span>` : ''}</p>
+    ${t.lecturas ? '<h2>Referencias directas</h2><ul>'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
     ${contenido(k)}
     ${PASOS.map((p, i) => `<h2 id="${norm(p)}"><span class="paso">${i + 1}</span>${p}</h2>
       ${p === 'Investigar' ? fuentesDelTema(t) : ''}
@@ -221,6 +223,7 @@ function tema(k) {
       ${p === 'Investigar' ? `<ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}
       ${notas[p] ? `<div class="nota">${esc(notas[p])}</div>` : `<p class="vacio">${GUIA[p]}</p>`}`).join('')}
     <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre la biblioteca con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>`
+  renderEstudio(k)
   relacionesDe(k)
 }
 
@@ -274,6 +277,8 @@ function portada() {
     <div class="metodo"><strong>Cómo se estudia aquí.</strong> Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de Obsidian:
       <ol>${PASOS.map((p) => `<li><strong>${p}.</strong> ${GUIA[p]}</li>`).join('')}</ol>
       Cada subtema sube por cinco niveles: ${[1, 2, 3, 4, 5].map((n) => `<span class="niv n${n}">${n}</span> ${esc(NIV[n])}`).join(' · ')}. Lee <a href="#/-/itinerario">el itinerario</a> para ver qué evidencia pide cada nivel, los proyectos y las rutas.</div>
+    <details class="metodo" open><summary>Laboratorios con lecturas y pruebas de dominio</summary>
+    <ul>${D.orden.filter(k=>T[k].ficha).map(k=>`<li>${enlace(k)} · ${esc(T[k].ficha.pregunta)}</li>`).join('')}</ul></details>
     ${grupos.map((g) => `<h2>${esc(T[g].t)} <span class="cuenta">· ${total(g)} temas</span></h2>
       <ul class="ramas-portada">${T[g].h.map((a) => `<li>${enlace(a)} <span class="cuenta">· ${total(a)}</span><br><small class="en">${esc(T[a].en)}</small></li>`).join('')}</ul>`).join('')}
     <p><a href="#/-/mapa">Mapa completo de los temas</a> · <a href="#/-/itinerario">Itinerario, proyectos y rutas</a> · <a href="#/-/fuentes">Las ${Object.keys(F).length} fuentes</a></p>`
@@ -348,7 +353,7 @@ let g = null
 function relacionesDe(k) {
   g?.destruir()
   const t = T[k]
-  const ids = new Set([k, ...t.h])
+  const ids = new Set([k, ...t.h, ...(t.bases||[]), ...(t.sigue||[])])
   if (t.p) {
     ids.add(t.p)
     for (const s of T[t.p].h) ids.add(s)
@@ -362,6 +367,7 @@ function relacionesDe(k) {
     grande: x === t.p,
   }))
   const enlaces = [...ids].filter((x) => T[x].p && ids.has(T[x].p)).map((x) => ({ source: T[x].p, target: x, tipo: 'rel' }))
+  for (const x of [...(t.bases||[]), ...(t.sigue||[])]) enlaces.push({source:k,target:x,tipo:"base"})
   relaciones.innerHTML = `<h4>Mapa local</h4><canvas class="lienzo" aria-label="Mapa de ${esc(t.t)}"></canvas>
     <p class="leyenda">Arrastra, acerca con la rueda, clic para abrir.</p>
     ${t.p ? `<h4>Está dentro de</h4><ul><li>${enlace(t.p)}</li></ul>` : ''}
@@ -371,11 +377,11 @@ function relacionesDe(k) {
 
 /* ---------- Búsqueda ---------- */
 const q = $('#q'), res = $('#resultados')
-const indice = Object.entries(T).map(([k, t]) => [k, norm(t.t + ' ' + t.en + (t.k === 'area' ? ' ' + t.a : ''))])
+const indice = Object.entries(T).map(([k, t]) => [k, norm(t.t + ' ' + t.en + ' ' + (t.ficha?.pregunta||'') + (t.k === 'area' ? ' ' + t.a : ''))])
 q.addEventListener('input', () => {
   const v = norm(q.value.trim())
   if (!v) return (res.hidden = true)
-  const hits = indice.filter(([, n]) => n.includes(v)).slice(0, 30)
+  const hits = indice.filter(([, n]) => n.includes(v)).sort(([a],[b])=>Number(norm(T[b].t)===v)-Number(norm(T[a].t)===v)).slice(0,30)
   res.innerHTML = hits.length
     ? hits.map(([k], i) => `<a href="#/${k}" aria-selected="${i === 0}">${etiqueta(k)}<small>${esc(camino(k).slice(1, -1).map((x) => T[x].t).join(' / ') || 'rama')}</small></a>`).join('')
     : '<p class="vacio" style="padding:4px 8px">Sin resultados</p>'
@@ -384,7 +390,7 @@ q.addEventListener('input', () => {
 $('#buscar').addEventListener('submit', (ev) => {
   ev.preventDefault()
   const a = res.querySelector('a')
-  if (a) location.hash = a.getAttribute('href')
+  if (a && !res.hidden) a.click()
 })
 res.addEventListener('click', () => {
   res.hidden = true
@@ -420,4 +426,5 @@ $('#ver-arbol').addEventListener('click', () => {
   const v = document.body.classList.toggle('arbol-abierto')
   $('#ver-arbol').setAttribute('aria-expanded', v)
 })
+const renderEstudio = estudio({D, enlace, esc, mostrar, actualId})
 mostrar()

@@ -124,6 +124,8 @@ materiales: 67, 68, 57, 201
     - Orden ajustado | Tight bound
 - Grafos | Graph theory
   - 1 · Vértices y aristas | Vertices and edges {vertices-y-aristas}
+    - Grado de un vértice | Degree (graph theory) {ref-04-6673-0}
+    - Vértice aislado | Isolated vertex {ref-04-6673-1}
     - Lazo | Loop
     - Arista múltiple | Multiple edge
   - 2 · Caminos y ciclos | Paths and cycles {caminos-y-ciclos}

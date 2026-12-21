@@ -10,8 +10,7 @@ Para cada tema busca:
     primero revisiones y después los más citados, con enlace abierto cuando existe.
 
 Solo guarda lo que existe de verdad: un artículo de Wikipedia que no aparece o que es una página de
-desambiguación no se guarda. Necesita conexión a internet; se ejecuta en GitHub Actions
-(.github/workflows/fuentes.yml) o en tu equipo. Solo usa la biblioteca estándar.
+desambiguación no se guarda. Necesita conexión a internet; se ejecuta desde tu equipo. Solo usa la biblioteca estándar.
 """
 import argparse
 import importlib.util
@@ -120,7 +119,7 @@ def openalex(nombre, ritmo, correo):
     for w in (d or {}).get("results", []):
         url = (w.get("open_access") or {}).get("oa_url") or w.get("doi") or \
             ((w.get("primary_location") or {}).get("landing_page_url"))
-        if not url or not w.get("display_name"):
+        if not url or not url.startswith(("https://", "http://")) or not w.get("display_name"):
             continue
         trabajos.append((w["type"] == "review", w.get("cited_by_count") or 0, w["display_name"].strip(),
                          w.get("publication_year"), url))
@@ -155,7 +154,8 @@ def main():
     enlaces = wikidata(qids, wiki_ritmo)
     print(f"Wikidata: {len(enlaces)} elementos", flush=True)
 
-    datos = {}
+    # Una ejecución parcial no debe borrar resultados de otros temas.
+    datos = json.loads(SALIDA.read_text(encoding="utf8")) if SALIDA.exists() else {}
     for k in temas:
         n = nodes[k]
         w, qid = {}, None
@@ -171,7 +171,7 @@ def main():
         if qid:
             entrada["q"] = qid
         if entrada:
-            datos[k] = entrada
+            datos.setdefault(k, {}).update(entrada)
 
     if not args.sin_articulos:
         candidatos = [k for k in temas if nodes[k]["k"] != "grupo" and buscable(nodes[k]["en"])]
@@ -189,8 +189,10 @@ def main():
                     datos.setdefault(k, {})["p"] = p
 
     SALIDA.parent.mkdir(exist_ok=True)
-    SALIDA.write_text(json.dumps(dict(sorted(datos.items())), ensure_ascii=False, separators=(",", ":")) + "\n",
+    temporal = SALIDA.with_suffix(".tmp")
+    temporal.write_text(json.dumps(dict(sorted(datos.items())), ensure_ascii=False, separators=(",", ":")) + "\n",
                       encoding="utf8")
+    temporal.replace(SALIDA)
     con_w = sum(1 for v in datos.values() if "w" in v)
     con_p = sum(1 for v in datos.values() if "p" in v)
     print(f"Listo en {time.time() - t0:.0f} s · {len(temas)} temas · {con_w} con Wikipedia · "

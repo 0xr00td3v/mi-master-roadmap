@@ -13,7 +13,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
   const ctx = canvas.getContext('2d')
   const css = getComputedStyle(document.documentElement)
   const tinta = css.getPropertyValue('--fg').trim() || '#3e4349'
-  const fondo = '#fff'
+  const fondo = css.getPropertyValue('--fondo').trim()
 
   /* ---- disposición radial: cada rama recibe un ángulo proporcional a sus hojas ---- */
   const hojas = new Map()
@@ -158,7 +158,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
         ctx.beginPath(); ctx.arc(sx, sy, r + 2.5, 0, 6.2832); ctx.stroke()
       }
       if (resaltados.has(k)) {
-        ctx.lineWidth = 2; ctx.strokeStyle = '#000'
+        ctx.lineWidth = 2; ctx.strokeStyle = tinta
         ctx.beginPath(); ctx.arc(sx, sy, r + 3, 0, 6.2832); ctx.stroke()
       }
     }

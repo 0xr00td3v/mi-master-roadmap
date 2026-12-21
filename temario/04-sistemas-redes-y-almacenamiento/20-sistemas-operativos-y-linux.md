@@ -3,7 +3,7 @@ area: 20
 base: 11
 nota: Para comprender la traducción de direcciones en hardware, añade 19.
 prueba: Escribe una shell con tuberías, redirecciones y espera de hijos. Comprueba que no queden descriptores abiertos ni procesos zombis.
-materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
+materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419, 554
 ---
 # Sistemas operativos y Linux | Operating systems and Linux
 
@@ -337,6 +337,15 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
     - Copia en escritura | Copy-on-write
   - 5 · Medir presión de memoria | Memory pressure {medir-presion-de-memoria}
     - /proc/meminfo
+      - MemTotal {meminfo-memtotal}
+      - MemFree {meminfo-memfree}
+      - MemAvailable {meminfo-memavailable}
+      - Buffers {meminfo-buffers}
+      - Cached {meminfo-cached}
+      - SReclaimable {meminfo-sreclaimable}
+      - Shmem {meminfo-shmem}
+      - SwapTotal {meminfo-swaptotal}
+      - SwapFree {meminfo-swapfree}
     - PSI
     - OOM killer | Out of memory
     - zram

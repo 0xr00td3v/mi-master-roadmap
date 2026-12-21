@@ -159,6 +159,8 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
       - Opciones y argumentos | Command-line argument parsing
     - Argumentos de línea de comandos | Command-line argument parsing
   - 2 · Archivos y rutas | Files and paths {archivos-y-rutas}
+    - Enlace simbólico | Symbolic link {ref-10-7313-0}
+    - Resolución de rutas | Path resolution {ref-10-7313-1}
     - Ruta relativa | Relative path
     - Ruta de archivo | Path (computing)
       - Ruta absoluta y relativa | Path (computing)

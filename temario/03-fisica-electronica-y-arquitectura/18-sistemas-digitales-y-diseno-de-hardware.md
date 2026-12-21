@@ -3,7 +3,7 @@ area: 18
 base: 02, 03
 nota: Para retardos y diseño físico, añade 16.
 prueba: Construye en simulación una CPU con registros, ALU y memoria. Traza un programa que sume una secuencia y termine.
-materiales: 92, 45, 100, 3, 398
+materiales: 92, 45, 100, 3, 398, 556
 ---
 # Sistemas digitales y diseño de hardware | Digital systems and hardware design
 

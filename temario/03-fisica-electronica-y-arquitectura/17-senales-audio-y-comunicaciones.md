@@ -103,6 +103,7 @@ materiales: 85, 75, 104, 345, 346, 347, 348, 395, 396
     - Filtro adaptativo | Adaptive filter
     - Filtro de Wiener | Wiener filter
   - 5 · Contrastar retardo y atenuación | Delay versus attenuation {contrastar-retardo-y-atenuacion}
+    - Dispersión del retardo de grupo | Group delay dispersion {ref-17-5199-0}
     - Retardo fraccional | Fractional delay
     - Fase mínima | Minimum phase
 - Audio y voz | Audio and speech

@@ -106,6 +106,9 @@ materiales: 163, 164, 170, 165, 447, 448
     - Ancho de capa | Layer width
     - Perceptrón multicapa | Multilayer perceptron
   - 2 · Convoluciones | Convolutions {convoluciones}
+    - Tamaño del núcleo convolucional | Convolution kernel size {ref-35-5467-0}
+    - Paso de convolución | Convolution stride {ref-35-5467-1}
+    - Relleno de bordes | Border padding {ref-35-5467-2}
     - Campo receptivo | Receptive field {campo-receptivo-a35}
     - Red neuronal convolucional | Convolutional neural network
       - Convolución | Convolution {convolucion-red-neuronal-convolucional}

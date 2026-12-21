@@ -548,3 +548,9 @@
 548. [LongBench · Long Context Understanding](https://arxiv.org/abs/2308.14508) — web · Inglés
 549. [RULER · Context Size of Long-Context Language Models](https://arxiv.org/abs/2404.06654) — web · Inglés
 550. [RISC-V · Spike ISA Simulator](https://github.com/riscv-software-src/riscv-isa-sim) — repositorio · Inglés
+551. [IETF · RFC 9293 · Transmission Control Protocol](https://www.rfc-editor.org/rfc/rfc9293.html) — web · Inglés
+552. [W3C · Understanding Contrast Minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) — web · Inglés
+553. [NIST · Least privilege](https://csrc.nist.gov/glossary/term/least_privilege) — web · Inglés
+554. [OSTEP · Paging Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) — PDF · Inglés
+555. [Beej · Pointers](https://beej.us/guide/bgc/html/split/pointers.html) — libro · Inglés
+556. [Nand2Tetris · Boolean Arithmetic](https://www.nand2tetris.org/project02) — curso · Inglés
