@@ -24,6 +24,37 @@ Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de 
 4. **Experimentar.** Compruébalo con tus manos: un programa, un circuito simulado o un cálculo en papel.
 5. **Comprender.** Explícalo con tus palabras, sin mirar, y anota lo que todavía no sabes explicar.
 
+## Buscar y explorar
+
+Pulsa **Ctrl + K** o **⌘ + K**. Elige con ↑ y ↓, abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra las sugerencias. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.
+
+| Consulta | Resultado |
+|---|---|
+| `NS DNS` o `NS ICMPv6` | Distingue términos según su contexto |
+| `autoatencoin` | Intenta corregir una edición o transposición si no hay coincidencias |
+| `id:proc-meminfo` | Identificador del temario |
+| `area:20 nivel:2 tipo:concepto` | Conceptos intermedios de sistemas operativos |
+| `"memoria virtual" -linux` | Frase con una exclusión |
+| `autor:Vaswani`, `universidad:Stanford`, `publicacion:algorithms` | Metadatos disponibles en las fuentes |
+| `doi:10.48550/arxiv.1706.03762`, `fuente:215` | Ficha bibliográfica |
+| `tipo:libro idioma:español` | Libros del catálogo en español |
+| `pdf:215 atención` | Temas de atención con páginas identificadas en el documento 215 |
+
+La búsqueda admite español, inglés, siglas y sinónimos seleccionados. La corrección aproximada se aplica a una palabra de cinco caracteres o más. La vista de resultados muestra hasta 40 entradas por página. Las rutas de temas, búsquedas y fichas se pueden guardar en marcadores. Ejemplos locales [TCP](http://127.0.0.1:4321/#/tcp), [fuente 215](http://127.0.0.1:4321/#/-/fuentes?ref=215) y [búsqueda por autor](http://127.0.0.1:4321/#/-/buscar?q=autor%3AVaswani).
+
+### Uso local y exportación
+
+Abre `web/dist/index.html` después de ejecutar `python3 atlas.py construir`. El índice, los filtros y los enlaces internos funcionan sin red. La primera compilación requiere Node y las dependencias. Los enlaces externos necesitan conexión. La plantilla y tus notas personales se gestionan con el servidor local y Obsidian. El índice generado con `python3 atlas.py obsidian` incluye un enlace de regreso al tema. Si cambias de puerto, usa el mismo `--puerto` en los comandos `web` y `obsidian`.
+
+Para consultar el contenido de tus PDF, TXT y Markdown, [prepara el índice local](docs/plan.md#investigación-documental) y arranca `python3 atlas.py web --corpus`. En **Búsqueda avanzada**, abre **Buscar una frase en mis documentos locales**. La consulta privada se procesa en el servidor de tu equipo y devuelve nombres relativos y páginas de los primeros 80 fragmentos. El índice no se incrusta en la web pública. Los PDF escaneados requieren reconocimiento de texto previo.
+
+```sh
+python3 atlas.py exportar
+python3 atlas.py exportar sistemas-operativos-y-linux
+```
+
+Cada ejecución crea una carpeta fechada en `generado/exportaciones/`. Incluye JSON con páginas, Markdown jerárquico, tres CSV de temas, fuentes y relaciones, y un grafo dirigido GraphML. Al elegir una rama se conservan las relaciones internas y las referencias del subárbol. Los identificadores en GraphML llevan prefijos `t_` y `f_`. Las exportaciones excluyen notas, expedientes y archivos privados.
+
 ## Investigación documental
 
 Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/investigar.py expediente proc-meminfo`. El expediente reúne lecturas, páginas y referencias para Zotero. Queda en `generado/investigaciones/` y funciona sin conexión por defecto. Consulta la [guía de catálogos, STORM y Co-STORM](docs/plan.md#expedientes-de-investigación).
