@@ -6,7 +6,85 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "tag:#grupo/fundamentos-filosoficos-y-matematicos",
+      "color": {
+        "a": 1,
+        "rgb": 3368652
+      }
+    },
+    {
+      "query": "tag:#grupo/programacion-algoritmos-y-teoria",
+      "color": {
+        "a": 1,
+        "rgb": 1345133
+      }
+    },
+    {
+      "query": "tag:#grupo/fisica-electronica-y-arquitectura",
+      "color": {
+        "a": 1,
+        "rgb": 11298304
+      }
+    },
+    {
+      "query": "tag:#grupo/sistemas-redes-y-almacenamiento",
+      "color": {
+        "a": 1,
+        "rgb": 10233776
+      }
+    },
+    {
+      "query": "tag:#grupo/ingenieria-de-software-infraestructura-y-datos",
+      "color": {
+        "a": 1,
+        "rgb": 14496563
+      }
+    },
+    {
+      "query": "tag:#grupo/interaccion-graficos-y-medios",
+      "color": {
+        "a": 1,
+        "rgb": 33679
+      }
+    },
+    {
+      "query": "tag:#grupo/inteligencia-artificial-y-aprendizaje",
+      "color": {
+        "a": 1,
+        "rgb": 7162945
+      }
+    },
+    {
+      "query": "tag:#grupo/sistemas-fisicos-y-ciencias-interdisciplinarias",
+      "color": {
+        "a": 1,
+        "rgb": 6056896
+      }
+    },
+    {
+      "query": "tag:#grupo/sociedad-informacion-e-investigacion",
+      "color": {
+        "a": 1,
+        "rgb": 8172354
+      }
+    },
+    {
+      "query": "tag:#grupo/ciberseguridad",
+      "color": {
+        "a": 1,
+        "rgb": 12720219
+      }
+    },
+    {
+      "query": "tag:#grupo/tecnologia-y-personas",
+      "color": {
+        "a": 1,
+        "rgb": 4545124
+      }
+    }
+  ],
   "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": -1.3,

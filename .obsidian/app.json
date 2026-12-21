@@ -4,15 +4,7 @@
   "rightToLeft": false,
   "tabSize": 4,
   "userIgnoreFilters": [
-    "roadmap/",
-    "rutas/",
-    "mapas/",
-    "campus/",
-    "actualidad/",
-    "sistema/",
     "web/",
-    "trabajo/",
-    "docs/auditoria-2026-12/",
-    "docs/atlas-3/lotes/"
+    "docs/matrices/"
   ]
 }
