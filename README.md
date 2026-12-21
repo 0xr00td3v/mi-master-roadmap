@@ -31,6 +31,15 @@ La web necesita Node.js 22+ la primera vez, para instalar sus dos dependencias. 
 
 Consulta la [matriz de cobertura](docs/cobertura.md), la [guía de Stanford](docs/stanford.md), el [índice de lenguajes y formatos](docs/lenguajes.md) y el [informe del temario](docs/informe-temario.md).
 
+## Fuentes por tema
+
+`herramientas/resolver_fuentes.py` busca para cada tema su artículo exacto de Wikipedia (español e inglés), su elemento de Wikidata y hasta tres artículos científicos de OpenAlex (revisiones primero, luego los más citados). Guarda solo lo que existe en `datos/fuentes-temas.json`. La web lo muestra en «Investigar → Artículos de este tema / Lecturas científicas» y `python3 atlas.py obsidian` lo pone en cada nota como «Fuentes de este tema». Necesita internet:
+
+```sh
+python3 herramientas/resolver_fuentes.py --limite 300   # prueba corta
+python3 herramientas/resolver_fuentes.py --correo tu@correo   # todos los temas (unas horas)
+```
+
 ## En Obsidian
 
 Abre esta carpeta como bóveda y ejecuta `python3 atlas.py obsidian`. Crea `explorar/`, con una nota por tema (18.806):

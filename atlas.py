@@ -40,6 +40,7 @@ ROOT = Path(__file__).resolve().parent
 TEMARIO = ROOT/"temario"
 NOTAS = ROOT/"notas"
 EXPLORAR = ROOT/"explorar"
+FUENTES_TEMAS = ROOT/"datos"/"fuentes-temas.json"
 WEB = ROOT/"web"
 RAIZ = dict(id="ciencias-de-la-computacion", t="Ciencias de la computación", en="Computer science")
 ITEM = re.compile(r"^( *)- (.+?)\s*$")
@@ -183,6 +184,16 @@ def load():
     return nodes, order
 
 
+def fuentes_temas():
+    """Fuentes resueltas por tema (herramientas/resolver_fuentes.py): {id: {w: {es, en}, q: QID, p: [[título, año, url, revisión]]}}."""
+    if not FUENTES_TEMAS.exists():
+        return {}
+    try:
+        return json.loads(FUENTES_TEMAS.read_text(encoding="utf8"))
+    except json.JSONDecodeError:
+        return {}
+
+
 def notes():
     """Tus notas de Obsidian: notas/<id>.md. El estado sale de `estado:` en su cabecera."""
     out = {}
@@ -275,6 +286,7 @@ def markdown(text):
 def data(local=False):
     nodes, order = load()
     nombres = _nombres(nodes)
+    por_tema = fuentes_temas()
     temas = {}
     for k, n in nodes.items():
         t = dict(t=n["t"], en=n["en"], p=n["padre"], h=n["hijos"], d=n["prof"], k=n["k"], a=n["a"])
@@ -284,6 +296,8 @@ def data(local=False):
             t["m"] = n["meta"]
         if nombres[k] != n["t"]:
             t["o"] = nombres[k]
+        if k in por_tema:
+            t["f"] = por_tema[k]
         temas[k] = t
     pages = {}
     for f in sorted(TEMARIO.glob("_*.md")):
@@ -416,6 +430,7 @@ def obsidian():
     nodes, order = load()
     src = fuentes()
     mias = notes()
+    por_tema = fuentes_temas()
     nombre = _nombres(nodes)
     marca = EXPLORAR/".generado-por-atlas"
     if EXPLORAR.exists():
@@ -492,6 +507,18 @@ def obsidian():
             if otros:
                 cuerpo += ["## Contenido", ""] + [f"- {enlace(c)}" for c in otros] + [""]
         q = quote(n["en"] or n["t"])
+        ft = por_tema.get(k, {})
+        exactas = []
+        for lang, nom in (("es", "Wikipedia en español"), ("en", "Wikipedia en inglés")):
+            if ft.get("w", {}).get(lang):
+                titulo_w = ft["w"][lang]
+                exactas.append(f"- [{nom}: {texto(titulo_w)}](https://{lang}.wikipedia.org/wiki/{quote(titulo_w.replace(' ', '_'))})")
+        if ft.get("q"):
+            exactas.append(f"- [Wikidata {ft['q']}](https://www.wikidata.org/wiki/{ft['q']})")
+        for titulo_p, anio, url, rev in ft.get("p", []):
+            exactas.append(f"- [{texto(titulo_p)}]({url})" + (f" ({anio})" if anio else "") + (" · revisión" if rev else ""))
+        if exactas:
+            cuerpo += ["## Fuentes de este tema", "", *exactas, ""]
         cuerpo += ["## Investigar", "",
                    f"[Wikipedia en español](https://es.wikipedia.org/w/index.php?search={quote(n['t'])}) · "
                    f"[Wikipedia en inglés](https://en.wikipedia.org/w/index.php?search={q}) · "

@@ -189,5 +189,39 @@ class Obsidian(unittest.TestCase):
                 atlas.EXPLORAR = original
 
 
+class FuentesPorTema(unittest.TestCase):
+    def test_se_muestran_en_la_web_y_en_obsidian(self):
+        original = (atlas.FUENTES_TEMAS, atlas.EXPLORAR, atlas.ROOT)
+        nodes, order = atlas.load()
+        k = next(x for x in order if nodes[x]["k"] == "concepto")
+        muestra = {k: {"w": {"en": "Arithmetic logic unit", "es": "Unidad aritmético lógica"}, "q": "Q1",
+                       "p": [["Un artículo [con corchetes]", 2020, "https://example.org/a", 1]]}}
+        with tempfile.TemporaryDirectory() as d:
+            atlas.FUENTES_TEMAS = Path(d)/"fuentes.json"
+            atlas.FUENTES_TEMAS.write_text(json.dumps(muestra), encoding="utf8")
+            atlas.EXPLORAR, atlas.ROOT = Path(d)/"explorar", Path(d)
+            try:
+                datos = atlas.data()
+                temas = datos["temas"]
+                self.assertEqual(temas[k]["f"], muestra[k])
+                with contextlib.redirect_stdout(io.StringIO()):
+                    atlas.obsidian()
+                texto = "\n".join(p.read_text(encoding="utf8") for p in atlas.EXPLORAR.rglob("*.md")
+                                  if "Fuentes de este tema" in p.read_text(encoding="utf8"))
+                self.assertIn("https://en.wikipedia.org/wiki/Arithmetic_logic_unit", texto)
+                self.assertIn("https://www.wikidata.org/wiki/Q1", texto)
+                self.assertIn("\\[con corchetes\\]", texto)
+            finally:
+                atlas.FUENTES_TEMAS, atlas.EXPLORAR, atlas.ROOT = original
+
+    def test_sin_archivo_no_falla(self):
+        original = atlas.FUENTES_TEMAS
+        atlas.FUENTES_TEMAS = Path("/no/existe.json")
+        try:
+            self.assertEqual(atlas.fuentes_temas(), {})
+        finally:
+            atlas.FUENTES_TEMAS = original
+
+
 if __name__ == "__main__":
     unittest.main()
