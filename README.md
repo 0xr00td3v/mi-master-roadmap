@@ -1,6 +1,6 @@
 # Biblioteca de investigación de Ciencias de la Computación
 
-Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 19.053 temas en total, con 718 fuentes. El árbol sirve de índice.
+Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 19.054 nodos contando la raíz, con 718 fuentes. El árbol sirve de índice.
 
 ## Investigar en Obsidian
 
@@ -24,6 +24,23 @@ Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de 
 4. **Experimentar.** Compruébalo con tus manos: un programa, un circuito simulado o un cálculo en papel.
 5. **Comprender.** Explícalo con tus palabras, sin mirar, y anota lo que todavía no sabes explicar.
 
+## Red de conocimiento
+
+En el lateral, **Red de conocimiento** abre el entorno del tema actual. Desde la portada muestra las conexiones entre las 77 áreas. El mapa completo sigue mostrando la jerarquía. Los apuntes se escriben en Obsidian.
+
+- Busca por título, traducción inglesa o identificador. Al pulsar un nodo se abre su entorno local. **Abrir en el temario** vuelve a la hoja.
+- En **Prerrequisitos**, el orden completo incluye el destino y visita cada requisito una sola vez. Activa las sugerencias para incorporar las bases recomendadas y la progresión por niveles. Desde un concepto puedes abrir los cinco niveles de su subtema.
+- **Aplicaciones** recorre usos expresos y temas que requieren el foco. **Entre disciplinas** sigue cruces de área. **Historia y origen** recorre autorías y derivaciones registradas.
+- El área, el nivel y la distancia de uno a cinco saltos filtran las relaciones visibles. Los pasos de estudio se calculan independientemente. El lienzo muestra hasta 100 nodos y la lista ofrece todas las relaciones por tandas de 60. Copia la URL para recuperar la selección.
+
+Los requisitos son decisiones curriculares revisables. La cobertura es parcial y la ausencia de una relación puede indicar trabajo pendiente. El CSV de cobertura cuenta requisitos salientes, referencias directas y cruces incidentes por concepto. Las menciones automáticas en PDF quedan fuera.
+
+### Edición de relaciones
+
+Cada fila de `relaciones/grafo.json` contiene origen, tipo, destino y número de fuente del catálogo o `null` para una decisión editorial. Usa identificadores estables, dos dígitos para las áreas y `@número` para destinos bibliográficos. Las etiquetas en ambas direcciones están en `semantica.TIPOS`. Para especialización, registra el sentido inverso con `generaliza`.
+
+Las bases, los niveles consecutivos, los sentidos compartidos o relacionados y las referencias del temario se incorporan al construir. La web añade la jerarquía por separado. Un título homónimo con sentidos distintos no genera un enlace. El validador rechaza ciclos de estudio, duplicados y destinos desconocidos. Las relaciones de aplicación pueden ser recíprocas.
+
 ## Comandos
 
 ```bash
@@ -31,6 +48,9 @@ python3 atlas.py web                 # la biblioteca en http://127.0.0.1:4321/
 python3 atlas.py tree                # el árbol completo, como `tree` en Unix
 python3 atlas.py tree 19 -L 2           # un área por su número
 python3 atlas.py tree CPU --hasta 2     # solo los niveles 1 y 2 de estudio
+python3 atlas.py ruta transformer       # requisitos en orden
+python3 atlas.py ruta comparar-estimadores-bayesianos --sugeridas
+python3 atlas.py cobertura > cobertura.csv
 python3 atlas.py validar             # comprueba el temario
 python3 -m unittest discover -s tests # pruebas del cargador, la web y la vista de Obsidian
 python3 atlas.py construir           # web/dist/index.html, un archivo suelto

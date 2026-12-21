@@ -1,6 +1,7 @@
 // Atlas · biblioteca de investigación. El temario es un árbol; cada tema se estudia en cinco
 // pasos (observar, cuestionar, investigar, experimentar, comprender) y tus notas viven en Obsidian.
 import { grafo, colorDe } from './grafo.mjs'
+import { explorador } from './explorador.mjs'
 import { mapa } from './mapa.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
@@ -347,7 +348,11 @@ function paginaMapa() {
 }
 
 function paginaFija(nombre) {
-  document.body.classList.toggle('modo-mapa', nombre === 'mapa')
+  document.body.classList.toggle('modo-mapa', nombre === 'mapa' || nombre === 'red')
+  if (nombre === 'red') {
+    vistaMapa = explorador(pagina, D, AREA, esc, norm, enlace)
+    return
+  }
   if (nombre === 'mapa') return paginaMapa()
   if (nombre === 'fuentes') {
     pagina.innerHTML = `<h1>Fuentes</h1>
@@ -383,7 +388,7 @@ function relacionesDe(k) {
     grande: x === t.p,
   }))
   const enlaces = [...ids].filter((x) => T[x].p && ids.has(T[x].p)).map((x) => ({ source: T[x].p, target: x, tipo: 'rel' }))
-  relaciones.innerHTML = `<h4>Mapa local</h4><canvas class="lienzo" aria-label="Mapa de ${esc(t.t)}"></canvas>
+  relaciones.innerHTML = `<a href="#/-/red?tema=${k}">Explorar relaciones</a><h4>Mapa local</h4><canvas class="lienzo" aria-label="Mapa de ${esc(t.t)}"></canvas>
     <p class="leyenda">Arrastra, acerca con la rueda, clic para abrir.</p>
     ${t.p ? `<h4>Está dentro de</h4><ul><li>${enlace(t.p)}</li></ul>` : ''}
     ${t.p && T[t.p].h.length > 1 ? `<h4>Temas hermanos</h4><ul>${T[t.p].h.filter((x) => x !== k).map((x) => `<li>${enlace(x)}${marca(x)}</li>`).join('')}</ul>` : ''}`
@@ -431,7 +436,13 @@ const actualId = () => {
 function mostrar() {
   const fija = location.hash.match(/^#\/-\/(.+)$/)
   if (fija) {
-    paginaFija(decodeURIComponent(fija[1]))
+    $('#ver-red').href = "#/-/red"
+    g?.destruir(); g = null
+    vistaMapa?.destruir(); vistaMapa = null
+    paginaFija(fija[1].split('?')[0])
+    document.body.classList.remove('arbol-abierto')
+    $('#ver-arbol').setAttribute('aria-expanded','false')
+    pagina.focus({ preventScroll: true })
     document.title = 'Biblioteca de investigación de Ciencias de la Computación'
     pintarArbol(D.raiz)
     window.scrollTo(0, 0)
@@ -440,6 +451,7 @@ function mostrar() {
   document.body.classList.remove('modo-mapa')
   vistaMapa?.destruir(); vistaMapa = null
   const k = actualId()
+  $('#ver-red').href = k === D.raiz ? "#/-/red" : "#/-/red?tema=" + k
   k === D.raiz ? portada() : tema(k)
   document.title = k === D.raiz ? 'Biblioteca de investigación de Ciencias de la Computación' : T[k].t + ' · Biblioteca de investigación'
   pintarArbol(k)
