@@ -103,6 +103,8 @@ materiales: 54, 180, 181, 495, 496, 497, 498, 499
     - Codificación eficiente | Efficient coding hypothesis
     - Electroencefalografía | Electroencephalography
     - Resonancia magnética funcional | Functional magnetic resonance imaging
+    - Estímulo preferido de una neurona | Preferred stimulus {estimulo-preferido-de-una-neurona}
+    - Anchura de sintonía neuronal | Neuronal tuning width {anchura-de-sintonia-neuronal}
   - 4 · Decodificación poblacional | Population decoding {decodificacion-poblacional}
     - Vector poblacional | Population vector
     - Decodificador lineal | Linear decoder

@@ -165,6 +165,8 @@ materiales: 71, 72, 76, 171, 83, 341, 342, 369, 370, 371, 372, 373, 374, 375, 37
     - Muestreo por importancia | Importance sampling
     - Muestreo por rechazo | Rejection sampling
     - Secuencias de baja discrepancia | Low-discrepancy sequence
+    - Par de muestras antitéticas | Antithetic sample pair {par-de-muestras-antiteticas}
+    - Coeficiente óptimo de una variable de control | Optimal control variate coefficient {coeficiente-optimo-de-una-variable-de-control}
   - 4 · Muestreo por cadenas de Markov | Markov chain Monte Carlo {muestreo-por-cadenas-de-markov}
     - Metropolis-Hastings | Metropolis-Hastings
     - Muestreo de Gibbs | Gibbs sampling {muestreo-de-gibbs-a08}

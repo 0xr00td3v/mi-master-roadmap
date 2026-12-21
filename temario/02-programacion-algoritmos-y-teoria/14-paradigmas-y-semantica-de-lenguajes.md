@@ -138,6 +138,8 @@ materiales: 116, 117, 141, 138, 305, 317
     - Suspensión diferida | Thunk
     - Evaluación por necesidad | Call by need
     - Compartición de resultados | Result sharing
+    - Forma normal débil de cabeza | Weak head normal form {forma-normal-debil-de-cabeza}
+    - Compartición de expresiones aplazadas | Thunk sharing {comparticion-de-expresiones-aplazadas}
   - 4 · Continuaciones y efectos algebraicos | Continuations and algebraic effects {continuaciones-y-efectos-algebraicos}
     - call/cc | call/cc
     - shift/reset | shift/reset

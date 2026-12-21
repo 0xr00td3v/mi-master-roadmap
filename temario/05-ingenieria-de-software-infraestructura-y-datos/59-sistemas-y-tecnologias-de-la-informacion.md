@@ -118,6 +118,8 @@ materiales: 2, 227, 228, 431, 432, 433, 434
     - Escalamiento | Escalation
     - Compensación | Compensation
     - Temporizador | Timer event
+    - Compuerta exclusiva de BPMN | BPMN exclusive gateway {compuerta-exclusiva-de-bpmn}
+    - Compuerta paralela de BPMN | BPMN parallel gateway {compuerta-paralela-de-bpmn}
   - 4 · Minería de procesos | Process mining {mineria-de-procesos}
     - Registro de eventos | Event log {registro-de-eventos-a59}
     - Algoritmo alfa | Alpha algorithm

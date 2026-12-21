@@ -1,6 +1,6 @@
 # Biblioteca de investigación de Ciencias de la Computación
 
-Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 18.903 temas en total, con 622 fuentes. El árbol sirve de índice.
+Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 19.053 temas en total, con 718 fuentes. El árbol sirve de índice.
 
 ## Investigar en Obsidian
 
@@ -11,6 +11,8 @@ Busca con Ctrl+K o Cmd+K. En la barra lateral puedes elegir Sistema, Claro, Noch
 [Investigación documental](docs/plan.md) · [Recuento actual](docs/conteos.md) · [Referencias directas](relaciones/referencias.json)
 
 [Auditoría por área](docs/auditoria.md) · [Títulos coincidentes](docs/coincidencias.md) · [Índice de páginas](docs/verificacion.md#localizar-un-término-en-pdf)
+
+Para distinguir títulos repetidos añade el contexto al buscador, por ejemplo `NS DNS` o `NS ICMPv6`. Los encabezados de subtema tienen bibliografía propia. En las coincidencias de PDF comprueba la página antes de citar. [Metadatos](relaciones/bibliografia.json) · [Criterios de revisión](docs/verificacion.md#contraste-documental-y-alcance).
 
 ## Cómo se estudia
 
@@ -52,7 +54,7 @@ python3 herramientas/resolver_fuentes.py --correo tu@correo   # todos los temas 
 
 ## En Obsidian
 
-Abre esta carpeta como bóveda y ejecuta `python3 atlas.py obsidian`. Crea `explorar/`, con una nota por tema (18.904 incluyendo la raíz):
+Abre esta carpeta como bóveda y ejecuta `python3 atlas.py obsidian`. Crea `explorar/`, con una nota por tema (19.054 incluyendo la raíz):
 
 - carpetas por grupo, área y subtema;
 - `[[enlaces]]` a la ruta completa y a los subtemas, que forman el árbol en el grafo;
@@ -60,7 +62,7 @@ Abre esta carpeta como bóveda y ejecuta `python3 atlas.py obsidian`. Crea `expl
 - etiquetas `#grupo/…`, `#area/NN` y `#nivel/N-…`, con un color por grupo en el grafo;
 - enlaces para investigar y un botón para crear tu nota en `notas/`.
 
-Empieza por `explorar/Ciencias de la computación.md`. La carpeta se rehace entera cada vez que ejecutas el comando y no se sube a git, así que no escribas en ella: tus notas van en `notas/`, y cada una enlaza de vuelta a su tema. Con casi 19.000 notas, el grafo global es pesado; el grafo local de una nota (con profundidad 2 o 3) es la forma cómoda de explorarlo.
+Empieza por `explorar/Ciencias de la computación.md`. La carpeta se rehace entera cada vez que ejecutas el comando y no se sube a git, así que no escribas en ella: tus notas van en `notas/`, y cada una enlaza de vuelta a su tema. Con más de 19.000 notas, el grafo global es pesado; el grafo local de una nota (con profundidad 2 o 3) es la forma cómoda de explorarlo.
 
 ## Estructura
 
@@ -68,7 +70,7 @@ Empieza por `explorar/Ciencias de la computación.md`. La carpeta se rehace ente
 |---|---|
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
-| `temario/_fuentes.md` | Las 622 fuentes numeradas que citan las áreas |
+| `temario/_fuentes.md` | Las 718 fuentes numeradas del catálogo |
 | `notas/<id>.md` | Tus notas, una por tema, con las cinco secciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |

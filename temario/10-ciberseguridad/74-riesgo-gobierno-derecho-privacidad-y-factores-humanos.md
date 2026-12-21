@@ -131,6 +131,8 @@ materiales: 144, 225, 226, 288
       - Exigencia temporal | Temporal demand
       - Esfuerzo percibido | Perceived effort
       - Frustración | Frustration
+    - Carga de revisión por turno | Alert review workload per shift {carga-de-revision-por-turno}
+    - Tasa de alertas descartadas | Alert dismissal rate {tasa-de-alertas-descartadas}
   - 4 · Seguridad usable | Usable security {seguridad-usable}
     - Accesibilidad del control | Control accessibility
     - Valores seguros por defecto | Secure defaults

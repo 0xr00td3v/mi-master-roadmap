@@ -238,6 +238,8 @@ materiales: 158, 15, 53, 444, 469
     - Ancho inducido | Induced width
     - Árbol de unión | Junction tree
     - Filtro de partículas | Particle filter
+    - Factor intermedio de eliminación | Intermediate elimination factor {factor-intermedio-de-eliminacion}
+    - Anchura inducida por el orden de eliminación | Induced elimination width {anchura-inducida-por-el-orden-de-eliminacion}
   - 4 · Inferencia aproximada | Approximate inference {inferencia-aproximada}
     - Propagación de creencias | Belief propagation
     - Ponderación por verosimilitud | Likelihood weighting

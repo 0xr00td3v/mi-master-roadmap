@@ -142,6 +142,7 @@ materiales: 157, 74, 76, 174, 445, 446, 325, 326, 327, 328, 329, 330, 331, 332, 
     - Puntuación F | F-score
     - Curva ROC | Receiver operating characteristic
     - Área bajo la curva | Area under the curve
+    - Curva de fiabilidad del clasificador | Classifier reliability diagram {curva-de-fiabilidad-del-clasificador}
   - 4 · Validación cruzada anidada | Nested cross-validation {validacion-cruzada-anidada}
     - Pliegue interno | Inner fold
     - Pliegue externo | Outer fold

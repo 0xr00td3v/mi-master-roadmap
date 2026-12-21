@@ -48,20 +48,28 @@ def localizar(texto, indice):
 
 
 def generar(carpeta):
-    indice = terminos(atlas.load()[0])
+    nodos = atlas.load()[0]
+    indice = terminos(nodos)
     catalogo = atlas.fuentes()
     documentos, destinos = {}, defaultdict(list)
     for pdf in sorted(carpeta.glob("*.pdf")):
         f = pdf.stem
-        if f not in catalogo or catalogo[f]["k"] != "PDF":
+        if f not in catalogo or (catalogo[f]["k"] != "PDF" and not catalogo[f].get("pdf")):
             raise ValueError(f"Identificador de PDF desconocido {f}")
         texto = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"]).decode()
         if not texto.strip():
             raise ValueError(f"Sin texto en {pdf}")
         paginas = texto.count("\f") + int(not texto.endswith("\f"))
         documentos[f] = [paginas, hashlib.sha256(pdf.read_bytes()).hexdigest()]
+        raw = subprocess.check_output(["pdftotext", "-raw", str(pdf), "-"]).decode()
+        segunda = [" "+" ".join(palabras(x))+" " for x in raw.removesuffix("\f").split("\f")]
+        if len(segunda) != paginas:
+            raise ValueError(f"Paginación inconsistente en {pdf}")
         for k, nums in localizar(texto, indice).items():
-            destinos[k].append([f, nums])
+            patron = " "+" ".join(palabras(nodos[k]["en"]))+" "
+            verificadas = [p for p in nums if patron in segunda[p-1]]
+            if verificadas:
+                destinos[k].append([f, verificadas])
     if not destinos:
         raise ValueError("Sin coincidencias. Se conserva el índice anterior.")
     return {"documentos":documentos, "temas":destinos}

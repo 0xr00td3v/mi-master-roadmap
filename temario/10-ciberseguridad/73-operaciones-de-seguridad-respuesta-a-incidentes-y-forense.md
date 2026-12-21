@@ -157,6 +157,8 @@ materiales: 225, 236, 287
       - Copia diferencial | Differential backup
       - Copia incremental | Incremental backup
       - Instantánea de volumen | Volume snapshot
+    - Ventana de retención inmutable | Immutable retention window {ventana-de-retencion-inmutable}
+    - Ensayo de restauración aislada | Isolated restoration test {ensayo-de-restauracion-aislada}
   - 4 · Recuperación ante desastres | Disaster recovery {recuperacion-ante-desastres}
     - Centro alternativo | Alternate site
     - Conmutación por fallo | Failover

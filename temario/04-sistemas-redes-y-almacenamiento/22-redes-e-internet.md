@@ -116,7 +116,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
     - ICMPv6 | ICMPv6
       - NDP | NDP
       - SLAAC | SLAAC
-      - NS | NS
+      - NS | ICMPv6 Neighbor Solicitation {ns}
       - NA | NA
       - RS | RS
       - RA | RA {ra-a22}
@@ -181,7 +181,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
   - 2 · TCP y UDP | TCP and UDP {tcp-y-udp}
     - Banderas TCP | TCP flags
       - SYN | SYN
-      - ACK | ACK
+      - ACK | TCP acknowledgment flag {ack}
       - FIN | FIN
       - RST | RST
       - PSH | PSH
@@ -222,7 +222,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
       - NewReno | NewReno
       - DCTCP | DCTCP
     - QUIC frames | QUIC frames
-      - STREAM | STREAM {stream-a22}
+      - STREAM | QUIC STREAM frame {stream-a22}
       - CRYPTO | CRYPTO
       - PING | PING
       - MAX_DATA | MAX_DATA
@@ -246,7 +246,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
     - Registros DNS | DNS records
       - Registro A de DNS | DNS A record {a-a22}
       - AAAA | AAAA
-      - NS | NS {ns-a22}
+      - NS | DNS name server record {ns-a22}
       - SOA | SOA {soa-a22}
       - PTR | PTR
       - MX | MX
@@ -275,7 +275,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
       - PUT | PUT
       - PATCH | PATCH
       - DELETE | DELETE
-      - CONNECT | CONNECT {connect-a22-2}
+      - CONNECT | HTTP CONNECT method {connect-a22-2}
       - OPTIONS | OPTIONS
       - TRACE | TRACE
     - HTTP 1xx | HTTP 1xx
@@ -350,6 +350,8 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
     - Arquitectura cliente-servidor | Client–server model
     - Red entre pares | Peer-to-peer
     - Caché HTTP | HTTP caching
+    - Negociación proactiva de contenido | Proactive content negotiation {negociacion-proactiva-de-contenido}
+    - Negociación reactiva de contenido | Reactive content negotiation {negociacion-reactiva-de-contenido}
   - 4 · HTTP/2, HTTP/3 y CDN | HTTP/2, HTTP/3 and CDN {http-2-http-3-y-cdn}
     - HPACK | HPACK
     - QPACK | QPACK

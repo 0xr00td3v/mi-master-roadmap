@@ -388,6 +388,8 @@ materiales: 66, 62, 64, 59, 547
     - Radio polar | Polar radius
     - Ángulo polar | Polar angle
     - Función atan2 | Atan2
+    - Radio polar negativo | Negative polar radius {radio-polar-negativo}
+    - Equivalencia de ángulos coterminales | Coterminal angle equivalence {equivalencia-de-angulos-coterminales}
   - 4 · Números complejos y rotación | Complex numbers and rotation {numeros-complejos-y-rotacion}
     - Unidad imaginaria | Imaginary unit
     - Parte real | Real part

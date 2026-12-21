@@ -129,6 +129,8 @@ materiales: 71, 229, 273
     - EPQ | EPQ
     - Coste de pedido | Ordering cost
     - Coste de almacenamiento | Holding cost
+    - Coste anual de emisión de pedidos | Annual ordering cost {coste-anual-de-emision-de-pedidos}
+    - Coste anual de posesión de existencias | Annual inventory holding cost {coste-anual-de-posesion-de-existencias}
   - 4 · Demanda estocástica | Newsvendor model {demanda-estocastica}
     - Modelo del vendedor de periódicos | Newsvendor model
     - Demanda intermitente | Intermittent demand

@@ -121,7 +121,7 @@ materiales: 45, 93, 94, 110, 308, 399, 400
       - funct3
       - funct7
     - Formatos base RISC-V | RISC-V base formats
-      - R {r-a19}
+      - R | RISC-V R-type instruction format {r-a19}
       - I
       - S {s-a19}
       - B
@@ -232,7 +232,7 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Techo de cómputo | Compute ceiling
     - Modelo roofline | Roofline model
   - 5 · Validar un cuello de botella | Bottleneck validation {validar-un-cuello-de-botella}
-    - STREAM
+    - STREAM | STREAM memory benchmark {stream}
     - LINPACK {linpack-a19}
     - Top-down Microarchitecture Analysis
     - Banco de pruebas de rendimiento | Benchmark (computing)
@@ -481,6 +481,8 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Memoria compartida de bloque | Block shared memory
     - Coalescencia de accesos | Memory coalescing
     - FPGA | Field-programmable gate array {fpga-aceleradores}
+    - Conflicto de bancos de memoria compartida | Shared memory bank conflict {conflicto-de-bancos-de-memoria-compartida}
+    - Memoria compartida dinámica por bloque | Dynamic shared memory per block {memoria-compartida-dinamica-por-bloque}
   - 4 · Unidades tensoriales | Tensor processing units {unidades-tensoriales}
     - MMA
     - WMMA

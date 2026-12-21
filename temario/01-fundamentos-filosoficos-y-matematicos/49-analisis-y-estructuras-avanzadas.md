@@ -154,6 +154,8 @@ materiales: 65, 69, 229, 255
     - Teorema integral de Cauchy | Cauchy's integral theorem
     - Fórmula integral de Cauchy | Cauchy's integral formula
     - Lema de Jordan | Jordan's lemma
+    - Parametrización de un contorno | Contour parametrization {parametrizacion-de-un-contorno}
+    - Inversión de orientación del contorno | Contour orientation reversal {inversion-de-orientacion-del-contorno}
   - 4 · Residuos complejos | Residue theorem {residuos-complejos}
     - Serie de Laurent | Laurent series
     - Parte principal | Principal part

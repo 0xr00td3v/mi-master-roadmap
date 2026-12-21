@@ -147,6 +147,8 @@ materiales: 144, 223, 254, 270, 531, 532, 533, 534, 535, 536, 537
     - Cartografía participativa | Participatory mapping
     - Investigación-acción participativa | Participatory action research
     - Diseño situado | Situated design
+    - Codiseño con comunidades locales | Community co-design {codiseno-con-comunidades-locales}
+    - Validación de prototipos en contexto | Contextual prototype validation {validacion-de-prototipos-en-contexto}
   - 4 · Sostenibilidad comunitaria | Community sustainability {sostenibilidad-comunitaria}
     - Mantenimiento local | Local maintenance
     - Reparabilidad | Repairability {reparabilidad-a66}

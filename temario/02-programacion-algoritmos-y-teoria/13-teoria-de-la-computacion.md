@@ -174,6 +174,8 @@ materiales: 80, 51, 68, 197
     - Modelo de cálculo | Model of computation
     - Combinador | Combinatory logic
     - Turing completitud | Turing completeness
+    - Simulación de varias cintas en una | Single-tape simulation of multitape machines {simulacion-de-varias-cintas-en-una}
+    - Sobrecoste temporal de simulación | Time overhead of simulation {sobrecoste-temporal-de-simulacion}
   - 4 · Circuitos y uniformidad | Circuits and uniformity {circuitos-y-uniformidad}
     - AC0 | AC0
     - NC1 | NC1

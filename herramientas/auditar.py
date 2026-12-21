@@ -64,19 +64,24 @@ def informes():
             if padre:
                 cubiertos.add(padre)
     grupos = {t:l for t,l in repetidos.items() if len(l)>1}
+    decisiones = atlas.sentidos(n)
     tabla = ["# Títulos coincidentes", "",
              "El ID identifica una hoja. El título puede tener varios sentidos o corresponder a la misma noción en más de un itinerario. La coincidencia por sí sola no implica equivalencia.", "",
-             "| Título | Prioridad de revisión | Área e ID |", "| --- | --- | --- |"]
+             "| Título | Relación y contexto | Área e ID |", "| --- | --- | --- |"]
     for t, keys in sorted(grupos.items()):
-        motivo = []
+        motivo = [decisiones[t][0]]
         if len(set(n[k]["a"] for k in keys))<len(keys):
             motivo.append("misma área")
         if len(set(n[k]["en"].casefold() for k in keys))>1:
             motivo.append("inglés distinto")
-        ids = " · ".join(n[k]["a"]+" `"+k+"`" for k in keys)
+        ids = " · ".join(n[k]["a"]+" · "+n[n[k]["padre"]]["t"]+" · `"+k+"`" for k in keys)
         tabla.append(f'| {t} | {", ".join(motivo) or "entre áreas"} | {ids} |')
+    clases = Counter(x[0] for x in decisiones.values())
+    elegidos = len(subtemas & directas.keys())
     informe = ["# Auditoría por área", "",
                f"Se examinaron {len(areas)} áreas y {len(subtemas)} subtemas. Se validan el orden de los cinco niveles y la ausencia de ciclos entre bases. Hay [{len(grupos)} títulos coincidentes](coincidencias.md) que suman {sum(len(l)-1 for l in grupos.values())} apariciones adicionales.", "",
+               "La revisión contextual distingue " + ", ".join(f"{num} grupos de {c}" for c,num in sorted(clases.items())) + ". Cada ruta conserva su identificador y sus notas independientemente de la clasificación.", "",
+               f"Hay referencias seleccionadas en {elegidos} de los {len(subtemas)} encabezados de subtema. Se cuentan únicamente enlaces asignados a ese nivel, sin herencia automática. Un recurso puede cubrir solo una parte de la rama.", "",
                f"Las {len(archivos)} [matrices](cobertura.md) se cuentan por destino declarado. Una asignación curricular es una pista de revisión. Algunas son heredadas y no acreditan una equivalencia académica.", "",
                f"Hay {len(directas)} temas con referencias seleccionadas y {len(menciones)} con coincidencias de texto en {len(docs)} PDF ({sum(d[0] for d in docs.values())} páginas). Al descontar solapamientos quedan {len(set(directas)|set(menciones))} temas distintos. La comparación usa palabras inglesas consecutivas normalizadas. Comprueba el contexto y la edición antes de citar.", "",
                f"Se encontraron enlaces específicos o menciones en {len(cubiertos)} de {len(subtemas)} subtemas. Las fuentes generales de área se excluyen. La última columna indica cuántas entradas de cada matriz remiten al área.", "",

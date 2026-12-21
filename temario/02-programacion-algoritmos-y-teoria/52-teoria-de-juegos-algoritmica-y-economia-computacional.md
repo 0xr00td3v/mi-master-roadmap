@@ -154,6 +154,7 @@ materiales: 84, 224, 273
     - Aceptación diferida | Deferred acceptance
     - Óptimo de proponentes | Proposer optimality
     - Teorema de hospitales rurales | Rural hospitals theorem
+    - Par bloqueante de una asignación | Blocking pair in matching {par-bloqueante-de-una-asignacion}
   - 4 · Equilibrio competitivo | Competitive equilibrium {equilibrio-competitivo}
     - Mercado de Fisher | Fisher market
     - Modelo de Arrow-Debreu | Arrow–Debreu model

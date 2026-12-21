@@ -153,6 +153,8 @@ materiales: 85, 248, 265, 438, 439, 440, 423
     - Aditiva espectral | Spectral synthesis
     - Serie de armónicos | Harmonic series
     - Web Audio API | Web Audio API
+    - Envolvente de amplitud por parcial | Per-partial amplitude envelope {envolvente-de-amplitud-por-parcial}
+    - Fase inicial de un parcial | Partial initial phase {fase-inicial-de-un-parcial}
   - 4 · Síntesis granular | Granular synthesis {sintesis-granular}
     - Grano sonoro | Sound grain
     - Densidad granular | Grain density

@@ -128,6 +128,8 @@ materiales: 172, 173, 158, 467, 468, 470, 338
     - TRPO | Trust region policy optimization
     - Teorema del gradiente de política | Policy gradient theorem
     - Optimización de política proximal | Proximal policy optimization
+    - Retorno desde la acción actual | Reward-to-go {retorno-desde-la-accion-actual}
+    - Línea base independiente de la acción | Action-independent baseline {linea-base-independiente-de-la-accion}
   - 4 · Actor-crítico y PPO | Actor-critic and proximal policy optimization {actor-critico-y-ppo}
     - A2C | A2C {a2c-a41}
     - A3C | A3C

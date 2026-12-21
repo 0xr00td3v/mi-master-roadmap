@@ -620,3 +620,99 @@
 620. [D. Easley y J. Kleinberg · Auctions](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch09.pdf) — PDF · Inglés
 621. [D. Easley y J. Kleinberg · Information Cascades](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch16.pdf) — PDF · Inglés
 622. [D. Easley y J. Kleinberg · The Structure of the Web](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch13.pdf) — PDF · Inglés
+623. [OpenStax · Precálculo 2ed](https://openstax.org/details/books/prec%C3%A1lculo-2ed) — libro · Español
+624. [OpenStax · Cálculo volumen 2](https://openstax.org/details/books/c%C3%A1lculo-volumen-2) — libro · Español
+625. [MIT OCW · Differential Equations](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/) — curso · Inglés
+626. [MIT OCW · Topology](https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/) — curso · Inglés
+627. [MIT OCW · Differential Geometry](https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/) — curso · Inglés
+628. [MIT OCW · Complex Variables](https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/) — curso · Inglés
+629. [MIT OCW · Functional Analysis](https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/) — curso · Inglés
+630. [MIT OCW · Numerical Methods](https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/) — curso · Inglés
+631. [MIT OCW · Discrete Stochastic Processes](https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/) — curso · Inglés
+632. [Brady Neal · Introduction to Causal Inference](https://www.bradyneal.com/causal-inference-course) — curso · Inglés
+633. [Google OR-Tools · Assignment](https://developers.google.com/optimization/assignment) — web · Inglés
+634. [Google OR-Tools · Routing](https://developers.google.com/optimization/routing) — web · Inglés
+635. [MIT OCW · Manufacturing Systems Analysis](https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/) — curso · Inglés
+636. [GNU MP · Manual](https://gmplib.org/manual/) — web · Inglés
+637. [Learn Prolog Now!](https://lpn.swi-prolog.org/) — libro · Inglés
+638. [Project Jupyter · Documentation](https://docs.jupyter.org/en/latest/) — web · Inglés
+639. [Qt · Qt Widgets](https://doc.qt.io/qt-6/qtwidgets-index.html) — web · Inglés
+640. [Android Developers · Architecture](https://developer.android.com/topic/architecture) — web · Inglés
+641. [The TLA+ Home Page](https://lamport.azurewebsites.net/tla/tla.html) — web · Inglés
+642. [SPIN · Model Checker](https://spinroot.com/spin/Man/Manual.html) — web · Inglés
+643. [Manning, Raghavan y Schütze · Introduction to Information Retrieval](https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C) — libro · Inglés
+644. [Dive into Deep Learning · Recommender Systems](https://d2l.ai/chapter_recommender-systems/index.html) — libro · Inglés
+645. [Graph Representation Learning](https://www.cs.mcgill.ca/~wlh/grl_book/) — libro · Inglés
+646. [David Silver · Reinforcement Learning](https://www.davidsilver.uk/teaching/) — curso · Inglés
+647. [Stanford · Multiagent Systems](https://www.masfoundations.org/) — libro · Inglés
+648. [RP Photonics Encyclopedia](https://www.rp-photonics.com/encyclopedia.html) — web · Inglés
+649. [MIT OCW · Computational Science and Engineering](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/) — curso · Inglés
+650. [Psi4 · Documentation](https://psicode.org/psi4manual/master/index.html) — web · Inglés
+651. [Materials Project · Documentation](https://docs.materialsproject.org/) — web · Inglés
+652. [Project Pythia · Climate Data](https://projectpythia.org/) — web · Inglés
+653. [QuantEcon · Python Programming for Economics](https://python-programming.quantecon.org/intro.html) — web · Inglés
+654. [FEniCS · Finite Element Method](https://jsdokken.com/dolfinx-tutorial/stable/index.html) — web · Inglés
+655. [W3C · WebXR](https://www.w3.org/TR/webxr/) — web · Inglés
+656. [Godot · Animation](https://docs.godotengine.org/en/stable/tutorials/animation/index.html) — web · Inglés
+657. [Green Software Foundation · Software Carbon Intensity](https://sci.greensoftware.foundation/) — web · Inglés
+658. [Google · Site Reliability Workbook](https://sre.google/workbook/table-of-contents/) — web · Inglés
+659. [ISTQB · Certified Tester Foundation Level](https://www.istqb.org/certifications/certified-tester-foundation-level) — web · Inglés
+660. [ACM SIGSOFT Empirical Standards](https://www2.sigsoft.org/EmpiricalStandards/) — web · Inglés
+661. [SWI-Prolog · Reference Manual](https://www.swi-prolog.org/pldoc/man?section=manual) — web · Inglés
+662. [MDN · Server-side website programming](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side) — web · Inglés
+663. [MIT OCW · Computation Structures](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/) — curso · Inglés
+664. [MIT OCW · Computer System Engineering](https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/) — curso · Inglés
+665. [MIT OCW · Artificial Intelligence](https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/) — curso · Inglés
+666. [NetLogo · Models Library](https://ccl.northwestern.edu/netlogo/models/) — web · Inglés
+667. [MIT OCW · Analog Electronics](https://ocw.mit.edu/courses/6-101-introductory-analog-electronics-laboratory-spring-2007/) — curso · Inglés
+668. [BPMN · Specification](https://www.omg.org/spec/BPMN/2.0.2/) — web · Inglés
+669. [National Academies · Reproducibility and Replicability in Science](https://www.nationalacademies.org/read/25303/chapter/1) — web · Inglés
+670. [NIST · Engineering Statistics Handbook](https://www.itl.nist.gov/div898/handbook/) — web · Inglés
+671. [NIST · Risk Management Framework](https://csrc.nist.gov/pubs/sp/800/37/r2/final) — web · Inglés
+672. [NIST · Secure Systems Engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final) — web · Inglés
+673. [NIST · Cyber Resilient Systems](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final) — web · Inglés
+674. [NIST · Guide to Computer Security Log Management](https://csrc.nist.gov/pubs/sp/800/92/final) — web · Inglés
+675. [NIST · Contingency Planning](https://csrc.nist.gov/pubs/sp/800/34/r1/final) — web · Inglés
+676. [OpenTelemetry · Signals](https://opentelemetry.io/docs/concepts/signals/) — web · Inglés
+677. [Forecasting Principles and Practice](https://otexts.com/fpp3/) — libro · Inglés
+678. [PostgreSQL · Database Internals](https://www.postgresql.org/docs/current/internals.html) — web · Inglés
+679. [The Rust Book · Ownership](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html) — web · Inglés
+680. [Data Visualization · Fundamentals](https://clauswilke.com/dataviz/) — libro · Inglés
+681. [W3C · Web of Things Architecture](https://www.w3.org/TR/wot-architecture11/) — web · Inglés
+682. [Stanford · Social and Information Networks](https://snap.stanford.edu/class/cs224w-2019/) — web · Inglés
+683. [Open Government Partnership · Guide](https://www.opengovpartnership.org/open-gov-guide/) — web · Inglés
+684. [Principles for Digital Development](https://digitalprinciples.org/) — web · Inglés
+685. [NIST · Digital Identity Federation](https://pages.nist.gov/800-63-4/sp800-63c.html) — web · Inglés
+686. [NIST · Wireless LAN Security](https://csrc.nist.gov/pubs/sp/800/153/final) — web · Inglés
+687. [NIST · Hypervisor Security](https://csrc.nist.gov/pubs/sp/800/125/a/r1/final) — web · Inglés
+688. [NIST · Cybersecurity Supply Chain Risk Management](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final) — web · Inglés
+689. [Stanford · Semantic Conceptions of Information](https://plato.stanford.edu/entries/information-semantic/) — web · Inglés
+690. [scikit-fuzzy · Documentation](https://scikit-fuzzy.readthedocs.io/en/latest/) — web · Inglés
+691. [PySwarms · Documentation](https://pyswarms.readthedocs.io/en/latest/) — web · Inglés
+692. [MIT OCW · Quantum Information Science I](https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/) — curso · Inglés
+693. [IEEE · International Roadmap for Devices and Systems](https://irds.ieee.org/) — web · Inglés
+694. [NIST · AI Risk Management Framework Playbook](https://airc.nist.gov/airmf-resources/playbook/) — web · Inglés
+695. [W3C · Accessible Rich Internet Applications Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) — web · Inglés
+696. [Stanford · The Computational Theory of Mind](https://plato.stanford.edu/entries/computational-mind/) — web · Inglés
+697. [NIST · AI 600-1](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) — web · Inglés
+698. [Verilator · Overview](https://verilator.org/guide/latest/overview.html) — web · Inglés
+699. [PostgreSQL · Logical Decoding](https://www.postgresql.org/docs/current/logicaldecoding.html) — web · Inglés
+700. [scikit-learn · Unsupervised dimensionality reduction](https://scikit-learn.org/stable/modules/unsupervised_reduction.html) — web · Inglés
+701. [IEEE Spectrum · Reversible Computing Escapes the Lab](https://spectrum.ieee.org/reversible-computing) — web · Inglés
+702. [YAML · Specification 1.2.2](https://yaml.org/spec/1.2.2/) — web · Inglés
+703. [Linux · epoll(7)](https://man7.org/linux/man-pages/man7/epoll.7.html) — web · Inglés
+704. [NVIDIA · Parallel Prefix Sum](https://developer.nvidia.com/gpugems/gpugems3/part-vi-gpu-computing/chapter-39-parallel-prefix-sum-scan-cuda) — web · Inglés
+705. [Ongaro y Ousterhout · Raft](https://raft.github.io/raft.pdf) — PDF · Inglés
+706. [IETF · The RFC Series and RFC Editor](https://www.rfc-editor.org/rfc/rfc8729.html) — web · Inglés
+707. [OpenCV · Canny Edge Detection](https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html) — web · Inglés
+708. [scikit-learn · Probability calibration](https://scikit-learn.org/stable/modules/calibration.html) — web · Inglés
+709. [Flink · Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — web · Inglés
+710. [Linux · read(2)](https://man7.org/linux/man-pages/man2/read.2.html) — web · Inglés
+711. [Google SRE · Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/) — web · Inglés
+712. [SLSA · Provenance](https://slsa.dev/spec/v1.0/provenance) — web · Inglés
+713. [RFC 9111 · HTTP Caching](https://www.rfc-editor.org/rfc/rfc9111.html) — web · Inglés
+714. [The Raft Consensus Algorithm](https://raft.github.io/) — web · Inglés
+715. [PostgreSQL · Routine Vacuuming](https://www.postgresql.org/docs/current/routine-vacuuming.html) — web · Inglés
+716. [W3C · SPARQL 1.1 Query Language](https://www.w3.org/TR/sparql11-query/) — web · Inglés
+717. [Wikipedia · Algorithmic Information Theory](https://en.wikipedia.org/wiki/Algorithmic_information_theory) — web · Inglés
+718. [Wikipedia · DNA Computing](https://en.wikipedia.org/wiki/DNA_computing) — web · Inglés

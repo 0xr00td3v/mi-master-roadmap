@@ -183,6 +183,8 @@ materiales: 183, 184, 213, 500, 501, 502, 503
     - Cuaderno Jupyter | Project Jupyter
     - Snakemake | Snakemake
     - Bioconductor | Bioconductor
+    - Orden de ejecución de celdas | Notebook cell execution order {orden-de-ejecucion-de-celdas}
+    - Dependencia de estado oculto del cuaderno | Hidden notebook state dependency {dependencia-de-estado-oculto-del-cuaderno}
   - 4 · Privacidad y gobernanza | Privacy and data governance {privacidad-y-gobernanza}
     - Acceso controlado | Controlled access
     - Anonimización de informes | Report anonymization

@@ -105,6 +105,8 @@ materiales: 225, 259, 260, 288
     - Límite de operación | Operating limit
     - Parada segura | Safe shutdown
     - Redundancia de sensor | Sensor redundancy
+    - Transición a estado seguro | Safe state transition {transicion-a-estado-seguro}
+    - Rearme supervisado de protección | Supervised safety reset {rearme-supervisado-de-proteccion}
   - 4 · Supervisión de procesos | Process monitoring {supervision-de-procesos}
     - Estación de operador | Operator station
     - Historiador industrial | Process historian

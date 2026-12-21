@@ -138,6 +138,8 @@ materiales: 225, 226, 285, 289
       - Token de acceso | Access token
       - Token de actualización | Refresh token
       - URI de redirección | Redirect URI
+    - Alcance concedido de autorización | Granted authorization scope {alcance-concedido-de-autorizacion}
+    - Duración del token de acceso | Access token lifetime {duracion-del-token-de-acceso}
   - 4 · Consentimiento granular | Granular consent {consentimiento-granular}
     - Alcance de acceso | Access scope
     - Autorización incremental | Incremental authorization

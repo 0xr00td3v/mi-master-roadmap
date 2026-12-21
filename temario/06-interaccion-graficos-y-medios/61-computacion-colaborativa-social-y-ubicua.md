@@ -171,6 +171,8 @@ materiales: 222, 223, 258, 441, 423, 443
     - Ontología de contexto | Context ontology
     - Grafo de contexto | Context graph
     - Contexto temporal | Temporal context
+    - Procedencia del contexto observado | Context information provenance {procedencia-del-contexto-observado}
+    - Vigencia temporal del contexto | Context freshness {vigencia-temporal-del-contexto}
   - 4 · Inferencia contextual | Context inference {inferencia-contextual}
     - Reglas situacionales | Situation rules
     - Confianza contextual | Context confidence

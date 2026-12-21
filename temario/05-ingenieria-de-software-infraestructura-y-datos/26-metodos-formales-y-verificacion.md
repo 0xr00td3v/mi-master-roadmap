@@ -97,6 +97,8 @@ materiales: 116, 117, 79, 27, 430
     - CTL* | CTL* {ctl-a26}
     - Lógica temporal lineal | Linear temporal logic
     - Verificación acotada | Bounded model checking
+    - Operador temporal hasta | Temporal until operator {operador-temporal-hasta}
+    - Operador temporal siempre | Temporal globally operator {operador-temporal-siempre}
   - 4 · Reducción del espacio de estados | State space reduction {reduccion-del-espacio-de-estados}
     - Reducción de orden parcial | Partial order reduction
     - Reducción por simetría | Symmetry reduction

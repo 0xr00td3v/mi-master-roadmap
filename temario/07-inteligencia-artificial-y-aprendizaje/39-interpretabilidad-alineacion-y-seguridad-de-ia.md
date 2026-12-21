@@ -282,6 +282,8 @@ materiales: 174, 166, 167, 216, 217, 176, 175, 169, 461, 462, 463, 464, 473, 474
     - Validación independiente | Independent validation
     - Despliegue limitado | Limited release
     - ISO/IEC 42001 | ISO/IEC 42001
+    - Criterio de suspensión del despliegue | Deployment suspension criterion {criterio-de-suspension-del-despliegue}
+    - Registro de aceptación del riesgo residual | Residual risk acceptance record {registro-de-aceptacion-del-riesgo-residual}
   - 4 · Auditoría y seguimiento | Audit and monitoring {auditoria-y-seguimiento}
     - Inventario de IA | AI inventory
     - Seguimiento posdespliegue | Post-deployment monitoring

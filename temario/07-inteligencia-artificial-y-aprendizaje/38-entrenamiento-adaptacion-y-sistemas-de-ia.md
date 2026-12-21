@@ -286,6 +286,8 @@ materiales: 156, 221, 218, 220, 219, 449, 458, 459, 460, 481, 484, 486, 487
       - Cuantización de producto | Product quantization
     - Reordenamiento | Reranking
       - Codificador cruzado | Cross-encoder
+    - Marginalización por documento en RAG | RAG sequence marginalization {marginalizacion-por-documento-en-rag}
+    - Marginalización por token en RAG | RAG token marginalization {marginalizacion-por-token-en-rag}
   - 4 · Herramientas y estado de agente | Tool use and agent state {herramientas-y-estado-de-agente}
     - Contrato de herramienta | Tool schema
     - Memoria de sesión | Session memory

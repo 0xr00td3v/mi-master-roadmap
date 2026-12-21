@@ -81,3 +81,42 @@ class Biblioteca(unittest.TestCase):
                          {self.nodos[k]["a"] for k in directas})
         self.assertIn("pdf", datos["temas"]["probabilidad-condicional"])
         self.assertIn("lecturas", datos["temas"]["probabilidad-condicional"])
+
+    def test_referencias_por_subtema(self):
+        refs = atlas.referencias(self.nodos)
+        for k, nodo in self.nodos.items():
+            if nodo["k"] == "subtema":
+                self.assertTrue(refs.get(k), k)
+
+    def test_sentidos_sin_fusionar_rutas(self):
+        grupos = atlas.sentidos(self.nodos)
+        self.assertEqual(grupos["NS"][0], "sentidos distintos")
+        self.assertEqual(len(grupos["SELECT"][1]), 3)
+        for nombre, (categoria, ids) in grupos.items():
+            self.assertEqual(len(ids), len(set(ids)))
+            self.assertEqual({self.nodos[k]["t"] for k in ids}, {nombre})
+        copia = self.nodos.copy()
+        copia.pop(grupos["NS"][1][0])
+        with self.assertRaises(ValueError):
+            atlas.sentidos(copia)
+
+    def test_doi_y_pdf(self):
+        catalogo = atlas.fuentes()
+        doi = [f["doi"] for f in catalogo.values() if f.get("doi")]
+        self.assertTrue(doi)
+        self.assertEqual(len(doi), len(set(doi)))
+        self.assertEqual(catalogo["215"]["pdf"], "https://arxiv.org/pdf/1706.03762")
+        self.assertEqual(catalogo["340"]["anio"], 2006)
+        self.assertIn("215", dict(atlas.coincidencias(self.nodos)["autoatencion"]))
+
+    def test_descarta_mencion_que_depende_de_columnas(self):
+        from herramientas import paginas
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            (carpeta/"222.pdf").write_bytes(b"muestra")
+            with patch.object(paginas.subprocess, "check_output",
+                              side_effect=[b"virtual memory\fvirtual memory\f",
+                                           b"virtual unrelated memory\fvirtual memory\f"]):
+                datos = paginas.generar(carpeta)
+                self.assertEqual(datos["temas"]["memoria-virtual"], [["222",[2]]])

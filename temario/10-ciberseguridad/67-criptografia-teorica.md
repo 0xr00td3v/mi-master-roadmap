@@ -131,6 +131,8 @@ materiales: 225, 226, 283
     - Autenticación del cliente | Client authentication
     - Autenticación del servidor | Server authentication
     - Frescura de sesión | Session freshness
+    - Identidad del par autenticado | Authenticated peer identity {identidad-del-par-autenticado}
+    - Confirmación explícita de identidad | Explicit entity authentication {confirmacion-explicita-de-identidad}
   - 4 · Secreto hacia adelante | Forward secrecy {secreto-hacia-adelante}
     - Claves efímeras | Ephemeral keys
     - Duración del secreto | Secret lifetime

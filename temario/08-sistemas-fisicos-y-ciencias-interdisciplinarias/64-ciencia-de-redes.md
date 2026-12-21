@@ -103,6 +103,8 @@ materiales: 84, 224, 247, 509, 510, 511, 512
     - Agregación de comunidades | Community aggregation
     - Leiden | Leiden
     - NetworkX · Communities | NetworkX · Communities
+    - Ganancia local de modularidad | Local modularity gain {ganancia-local-de-modularidad}
+    - Contracción de comunidades en supernodos | Community contraction into supernodes {contraccion-de-comunidades-en-supernodos}
   - 4 · Bloques estocásticos | Stochastic block model {bloques-estocasticos}
     - SBM | SBM
     - SBM corregido por grado | Degree-corrected SBM

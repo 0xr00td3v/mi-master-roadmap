@@ -137,7 +137,7 @@ materiales: 103, 102, 100, 488, 489, 490, 491
   - 4 · Arbitraje y temporización | Arbitration and timing {arbitraje-y-temporizacion}
     - Clock stretching | Clock stretching
     - Arbitraje multimáster | Multi-master arbitration
-    - ACK | ACK {ack-a42}
+    - ACK | I2C acknowledge bit {ack-a42}
     - NACK | NACK
   - 5 · Comparar fiabilidad según la carga | Reliability under load {comparar-fiabilidad-segun-la-carga}
     - Errores de trama | Framing errors
@@ -162,6 +162,8 @@ materiales: 103, 102, 100, 488, 489, 490, 491
     - Herencia de prioridad | Priority inheritance {herencia-de-prioridad-a42}
     - Techo de prioridad | Priority ceiling {techo-de-prioridad-a42}
     - Inversión de prioridades | Priority inversion
+    - Prioridad base de una tarea | Task base priority {prioridad-base-de-una-tarea}
+    - Prioridad heredada del propietario | Inherited mutex owner priority {prioridad-heredada-del-propietario}
   - 4 · EDF y análisis de planificabilidad | Earliest deadline first and schedulability analysis {edf-y-analisis-de-planificabilidad}
     - RMS | RMS
     - EDF | EDF
@@ -224,7 +226,7 @@ materiales: 103, 102, 100, 488, 489, 490, 491
     - LoRaWAN | LoRa
   - 2 · Telemetría y MQTT | Telemetry and MQTT {telemetria-y-mqtt}
     - Paquetes MQTT | MQTT packets
-      - CONNECT | CONNECT {connect-a42}
+      - CONNECT | MQTT CONNECT packet {connect-a42}
       - CONNACK | CONNACK
       - PUBLISH | PUBLISH
       - PUBACK | PUBACK

@@ -128,6 +128,8 @@ materiales: 159, 155, 161, 191, 129, 451, 452
     - Okapi BM25 | Okapi BM25
     - PageRank | PageRank
     - Aprendizaje de ranking | Learning to rank
+    - Saturación de frecuencia de término | Term frequency saturation {saturacion-de-frecuencia-de-termino}
+    - Normalización por longitud documental | Document length normalization {normalizacion-por-longitud-documental}
   - 4 · Recuperación densa e híbrida | Dense and hybrid retrieval {recuperacion-densa-e-hibrida}
     - DPR | DPR
     - ColBERT | ColBERT

@@ -133,6 +133,8 @@ materiales: 55, 5, 84, 126, 144, 515, 516, 517
     - Mercado de dos lados | Two-sided market
     - Economía de plataformas | Platform economy
     - Economía de la atención | Attention economy
+    - Externalidad de red cruzada | Cross-side network externality {externalidad-de-red-cruzada}
+    - Participación en múltiples plataformas | Platform multi-homing {participacion-en-multiples-plataformas}
   - 4 · Diseño de mecanismos | Mechanism design {diseno-de-mecanismos}
     - Subasta de Vickrey | Vickrey auction {subasta-de-vickrey-a47}
     - Compatibilidad de incentivos | Incentive compatibility

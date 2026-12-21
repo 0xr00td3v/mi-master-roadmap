@@ -143,7 +143,7 @@ materiales: 90, 109, 110, 94, 314, 407, 408, 417
     - Ley de Gustafson | Gustafson's law
   - 5 · Medir equilibrio de carga | Load balancing {medir-equilibrio-de-carga}
     - OpenMP schedule | OpenMP schedule
-      - static | static {static-a21}
+      - static | OpenMP static schedule {static-a21}
       - dynamic | dynamic
       - guided | guided
       - runtime | runtime
@@ -173,6 +173,8 @@ materiales: 90, 109, 110, 94, 314, 407, 408, 417
     - Paralelismo de tareas | Task parallelism
     - Suma de prefijos | Prefix sum
     - Algoritmo vergonzosamente paralelo | Embarrassingly parallel
+    - Barrido ascendente de Blelloch | Blelloch upsweep {barrido-ascendente-de-blelloch}
+    - Barrido descendente de Blelloch | Blelloch downsweep {barrido-descendente-de-blelloch}
   - 4 · Algoritmos sensibles a caché | Cache-oblivious algorithms {algoritmos-sensibles-a-cache}
     - Cache-oblivious | Cache-oblivious
     - Transposición bloqueada | Blocked transpose

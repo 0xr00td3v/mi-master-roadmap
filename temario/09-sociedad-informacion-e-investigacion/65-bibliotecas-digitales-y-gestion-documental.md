@@ -177,6 +177,8 @@ materiales: 127, 128, 249, 250, 502, 523, 524, 525, 526, 527, 528, 529, 530
     - Aparato crítico TEI | Critical apparatus
     - TEI ODD | TEI ODD
     - Esquema RELAX NG | RELAX NG
+    - Cabecera de un documento TEI | TEI header {cabecera-de-un-documento-tei}
+    - Aparato crítico digital | TEI critical apparatus {aparato-critico-digital}
   - 4 · Análisis estilométrico | Stylometry {analisis-estilometrico}
     - Atribución de autoría | Authorship attribution
     - Delta de Burrows | Burrows's Delta

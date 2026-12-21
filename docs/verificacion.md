@@ -53,3 +53,11 @@ python3 -B -m unittest discover -s tests
 ```
 
 El índice usa pdftotext de Poppler. Busca secuencias de dos a siete palabras inglesas, sin distinguir mayúsculas, con al menos diez caracteres en el título. Normaliza separadores y une palabras partidas con guion entre líneas. La coincidencia puede proceder de un índice o de una cita. Tampoco detecta sinónimos, texto en imágenes ni todas las variantes ortográficas. [Las referencias seleccionadas](../relaciones/referencias.json) se registran y cuentan por separado.
+
+## Contraste documental y alcance
+
+La ampliación 623–718 incluye manuales, cursos, libros y especificaciones. Los [metadatos bibliográficos](../relaciones/bibliografia.json) se vinculan por identificador. Las prepublicaciones incluyen los autores, el año y el DOI de la versión de arXiv según DataCite. El DOI de una edición posterior puede ser diferente. En los apuntes de Stanford se conservan los datos visibles en los originales, como la lección o el número de separata. La ausencia de un campo significa que no se transcribió o no se pudo confirmar.
+
+El generador exige ahora que la frase aparezca en la misma página con dos modos de extracción de Poppler, `-layout` y `-raw`. Se descartan las discrepancias. Ambas extracciones comparten motor. Un resultado coincidente sigue necesitando una lectura crítica. Para contrastar las ediciones y repetir la comprobación ejecuta `python3 herramientas/contrastar.py generado/pdf`. La salida incluye el número de destinos y los que no se pudieron reproducir.
+
+La [revisión de títulos](coincidencias.md) clasifica cada grupo según los conceptos y el contexto. Un concepto compartido aparece en rutas complementarias. Los usos relacionados comparten una idea con aplicaciones diferentes. Los sentidos distintos necesitan desambiguación. La clasificación se edita en [sentidos.json](../relaciones/sentidos.json). El validador detecta cambios en los ID de cada grupo.

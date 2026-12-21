@@ -2,495 +2,495 @@
 
 El ID identifica una hoja. El título puede tener varios sentidos o corresponder a la misma noción en más de un itinerario. La coincidencia por sí sola no implica equivalencia.
 
-| Título | Prioridad de revisión | Área e ID |
+| Título | Relación y contexto | Área e ID |
 | --- | --- | --- |
-| AAPCS64 | inglés distinto | 11 `aapcs64` · 51 `aapcs64-comparar-convenciones-de-llamada` |
-| AArch64 | entre áreas | 51 `aarch64` · 19 `aarch64-arm` |
-| AC-3 | inglés distinto | 77 `ac-3-a77` · 33 `ac-3` |
-| ACK | entre áreas | 22 `ack` · 42 `ack-a42` |
-| ACT-R | entre áreas | 33 `act-r` · 44 `act-r-a44` |
-| ARM | inglés distinto | 51 `arm-a51` · 19 `arm` |
-| AWQ | misma área | 38 `awq` · 38 `awq-a38` |
-| Abstracción | entre áreas | 01 `abstraccion` · 25 `abstraccion-diseno-modular` |
-| Acceso de emergencia | inglés distinto | 66 `acceso-de-emergencia-a66` · 68 `acceso-de-emergencia` |
-| Acción correctiva | entre áreas | 57 `accion-correctiva-a57` · 29 `accion-correctiva` |
-| Aceleración | inglés distinto | 16 `aceleracion` · 19 `aceleracion-ley-de-amdahl` |
-| Acoplamiento bibliográfico | entre áreas | 64 `acoplamiento-bibliografico` · 48 `acoplamiento-bibliografico-a48` |
-| Acuerdo uniforme | entre áreas | 24 `acuerdo-uniforme-a24` · 70 `acuerdo-uniforme` |
-| Ada Lovelace | entre áreas | 01 `ada-lovelace` · 75 `ada-lovelace-a75` |
-| AdamW | entre áreas | 35 `adamw-a35` · 38 `adamw` |
-| Alan Turing | entre áreas | 01 `alan-turing` · 75 `alan-turing-a75` |
-| Alfabeto | inglés distinto | 01 `alfabeto-a01` · 13 `alfabeto` |
-| Algoritmo | entre áreas | 01 `algoritmo` · 10 `algoritmo-control-de-flujo` |
-| Algoritmo de Euclides | entre áreas | 04 `algoritmo-de-euclides` · 12 `algoritmo-de-euclides-algoritmos-algebraicos` |
-| Aliasing | inglés distinto | 11 `aliasing` · 17 `aliasing-reconstruccion-e-interpolacion` |
-| Almacenamiento y reenvío | entre áreas | 42 `almacenamiento-y-reenvio` · 66 `almacenamiento-y-reenvio-a66` |
-| Ancla de confianza | entre áreas | 29 `ancla-de-confianza-ref-1` · 70 `ancla-de-confianza` |
-| Anisotropía | inglés distinto | 37 `anisotropia` · 76 `anisotropia-a76` |
-| Análisis de alias | entre áreas | 15 `analisis-de-alias-a15` · 26 `analisis-de-alias` |
-| Análisis de causa raíz | entre áreas | 57 `analisis-de-causa-raiz-a57` · 73 `analisis-de-causa-raiz` |
-| Análisis de sensibilidad | entre áreas | 30 `analisis-de-sensibilidad-a30` · 48 `analisis-de-sensibilidad` |
-| Análisis dimensional | entre áreas | 02 `analisis-dimensional-a02` · 16 `analisis-dimensional` |
-| Aprendizaje por imitación | entre áreas | 39 `aprendizaje-por-imitacion-a39` · 41 `aprendizaje-por-imitacion` |
-| Archivo de bloqueo | inglés distinto | 25 `archivo-de-bloqueo` · 48 `archivo-de-bloqueo-a48` |
-| Argumento complejo | inglés distinto | 02 `argumento-complejo-ref-1` · 49 `argumento-complejo` |
-| Arquitectura de von Neumann | entre áreas | 01 `arquitectura-de-von-neumann` · 19 `arquitectura-de-von-neumann-von-neumann-y-harvard` |
-| Arranque en frío | inglés distinto | 36 `arranque-en-frio` · 48 `arranque-en-frio-a48` |
-| Arreglos | misma área | 11 `arreglos` · 11 `arreglos-punteros-y-arreglos` |
-| Aserciones | entre áreas | 10 `aserciones` · 11 `aserciones-aserciones-y-pruebas` |
-| Asignación aleatoria | entre áreas | 07 `asignacion-aleatoria` · 48 `asignacion-aleatoria-a48` |
-| Asignación de registros | misma área | 15 `asignacion-de-registros` · 15 `asignacion-de-registros-generacion` |
-| Asociatividad | inglés distinto | 04 `asociatividad-a04` · 19 `asociatividad` |
-| Ataque de canal lateral | entre áreas | 19 `ataque-de-canal-lateral` · 29 `ataque-de-canal-lateral-criptografia-aplicada` |
-| Autenticación | misma área | 29 `autenticacion` · 29 `autenticacion-sistemas-y-redes` |
-| Avro | entre áreas | 24 `avro` · 30 `avro-a30` |
-| BF16 | entre áreas | 19 `bf16-a19` · 38 `bf16-a38` |
-| BLAS | inglés distinto | 51 `blas-a51` · 21 `blas` |
-| Banco de pruebas | inglés distinto | 18 `banco-de-pruebas` · 39 `banco-de-pruebas-referencia-y-rubrica` |
-| Banco de pruebas de rendimiento | entre áreas | 19 `banco-de-pruebas-de-rendimiento` · 48 `banco-de-pruebas-de-rendimiento-evaluacion-de-sistemas` |
-| Banco de registros | entre áreas | 18 `banco-de-registros` · 19 `banco-de-registros-ruta-de-datos` |
-| Banderas de estado | entre áreas | 18 `banderas-de-estado` · 19 `banderas-de-estado-unidad-aritmetico-logica` |
-| Barras de error | entre áreas | 31 `barras-de-error` · 48 `barras-de-error-a48` |
-| Base de datos vectorial | entre áreas | 23 `base-de-datos-vectorial` · 38 `base-de-datos-vectorial-rag-y-herramientas` |
-| Bash | inglés distinto | 10 `bash` · 51 `bash-a51` · 20 `bash-shell-de-unix` |
-| Bit | entre áreas | 09 `bit` · 18 `bit-representacion` |
-| Bloqueo de cardán | entre áreas | 32 `bloqueo-de-cardan-a32` · 43 `bloqueo-de-cardan` |
-| Bucle de eventos | entre áreas | 11 `bucle-de-eventos` · 27 `bucle-de-eventos-javascript` |
-| Bus de datos | inglés distinto | 18 `bus-de-datos` · 19 `bus-de-datos-bus` |
-| CDCL | entre áreas | 03 `cdcl-a03` · 33 `cdcl` |
-| CMake | entre áreas | 10 `cmake-a10` · 11 `cmake` · 25 `cmake-sistema-de-compilacion` |
-| CONNECT | entre áreas | 22 `connect-a22-2` · 42 `connect-a42` |
-| CORS | entre áreas | 27 `cors` · 71 `cors-a71` |
-| CPython | entre áreas | 10 `cpython-a10` · 15 `cpython` |
-| CUDA | entre áreas | 19 `cuda` · 21 `cuda-gpu` |
-| Cambio de contexto | misma área | 20 `cambio-de-contexto` · 20 `cambio-de-contexto-pid-y-estados` |
-| Canal confidencial | inglés distinto | 69 `canal-confidencial` · 74 `canal-confidencial-cultura-de-reporte` |
-| Canal cuántico | misma área | 46 `canal-cuantico-a46` · 46 `canal-cuantico` |
-| Canal de comunicación | inglés distinto | 09 `canal-de-comunicacion` · 67 `canal-de-comunicacion-a67` · 72 `canal-de-comunicacion-a72` |
-| Carga cognitiva | entre áreas | 44 `carga-cognitiva-cognicion` · 47 `carga-cognitiva-a47` |
-| Cargador de arranque | entre áreas | 20 `cargador-de-arranque` · 42 `cargador-de-arranque-maquinas-de-estados` |
-| Cassandra | misma área, inglés distinto | 23 `cassandra-a23` · 23 `cassandra` |
-| Charles Babbage | entre áreas | 01 `charles-babbage` · 75 `charles-babbage-a75` |
-| Ciclo hamiltoniano | inglés distinto | 04 `ciclo-hamiltoniano-a04` · 12 `ciclo-hamiltoniano` |
-| Cinemática inversa | entre áreas | 32 `cinematica-inversa-a32` · 43 `cinematica-inversa` |
-| Circuito integrado | entre áreas | 01 `circuito-integrado` · 18 `circuito-integrado-diseno-digital` |
-| Clang | misma área | 11 `clang` · 11 `clang-compiladores-de-c` · 15 `clang-bytecode` |
-| Claude Shannon | entre áreas | 09 `claude-shannon` · 75 `claude-shannon-a75` |
-| Clausura transitiva | misma área | 04 `clausura-transitiva` · 04 `clausura-transitiva-relaciones` |
-| Cláusula de Horn | entre áreas | 03 `clausula-de-horn` · 51 `clausula-de-horn-a51` |
-| Cobertura de código | entre áreas | 11 `cobertura-de-codigo` · 25 `cobertura-de-codigo-unitarias-e-integracion` |
-| Cociente incremental | entre áreas | 02 `cociente-incremental-ref-1` · 05 `cociente-incremental` |
-| Coherencia de caché | misma área | 19 `coherencia-de-cache` · 19 `coherencia-de-cache-coherencia-y-consistencia` |
-| Cola | entre áreas | 10 `cola` · 12 `cola-pilas-colas-y-deques` |
-| Coloreado de grafos | entre áreas | 13 `coloreado-de-grafos` · 15 `coloreado-de-grafos-asignacion-de-registros` |
-| Coma flotante | inglés distinto | 11 `coma-flotante` · 18 `coma-flotante-punto-fijo-y-flotante-ieee-754` |
-| Combinaciones | inglés distinto | 04 `combinaciones` · 11 `combinaciones-punteros-y-arreglos` |
-| Comparar e intercambiar | entre áreas | 19 `comparar-e-intercambiar` · 21 `comparar-e-intercambiar-sincronizacion` |
-| Compatibilidad electromagnética | entre áreas | 58 `compatibilidad-electromagnetica-a58` · 69 `compatibilidad-electromagnetica` |
-| Competencia profesional | entre áreas | 57 `competencia-profesional` · 47 `competencia-profesional-a47` |
-| Compilación cruzada | entre áreas | 15 `compilacion-cruzada` · 42 `compilacion-cruzada-firmware` |
-| Compilación reproducible | entre áreas | 11 `compilacion-reproducible` · 25 `compilacion-reproducible-compilaciones-reproducibles` |
-| Complemento a dos | entre áreas | 11 `complemento-a-dos` · 18 `complemento-a-dos-representaciones-con-signo` |
-| Completitud funcional | misma área | 18 `completitud-funcional` · 18 `completitud-funcional-a18` |
-| Comprobación de límites | entre áreas | 11 `comprobacion-de-limites` · 71 `comprobacion-de-limites-limites-de-objetos` |
-| Compromiso sesgo-varianza | misma área | 34 `compromiso-sesgo-varianza` · 34 `compromiso-sesgo-varianza-generalizacion` |
-| Comunicación entre procesos | entre áreas | 11 `comunicacion-entre-procesos` · 20 `comunicacion-entre-procesos-creacion-ejecucion-y-espera` |
-| Comunidad de práctica | entre áreas | 59 `comunidad-de-practica` · 47 `comunidad-de-practica-a47` |
-| Concatenación | entre áreas | 10 `concatenacion` · 13 `concatenacion-alfabetos-y-palabras` |
-| Condición de carrera | misma área | 21 `condicion-de-carrera` · 21 `condicion-de-carrera-sincronizacion` |
-| Condición de salida | entre áreas | 10 `condicion-de-salida-ref-1` · 26 `condicion-de-salida` |
-| Conjunto de trabajo | entre áreas | 19 `conjunto-de-trabajo` · 20 `conjunto-de-trabajo-algoritmos-de-reemplazo-de-paginas` |
-| Conjunto numerable | misma área | 04 `conjunto-numerable` · 04 `conjunto-numerable-aplicaciones` |
-| Consistencia secuencial | entre áreas | 19 `consistencia-secuencial` · 24 `consistencia-secuencial-consistencia-eventual-y-linealizabilidad` |
-| Contador de programa | entre áreas | 18 `contador-de-programa` · 19 `contador-de-programa-unidad-de-control` |
-| Contenedor | inglés distinto | 25 `contenedor-a25` · 28 `contenedor` |
-| Conteo de referencias | entre áreas | 11 `conteo-de-referencias` · 15 `conteo-de-referencias-recoleccion-de-basura` |
-| Contrabalanceo | entre áreas | 31 `contrabalanceo` · 47 `contrabalanceo-a47` |
-| Contraejemplo | entre áreas | 03 `contraejemplo` · 48 `contraejemplo-trabajo-teorico` |
-| Contraejemplo mínimo | entre áreas | 12 `contraejemplo-minimo` · 48 `contraejemplo-minimo-a48` |
-| Control cableado | inglés distinto | 18 `control-cableado` · 19 `control-cableado-unidad-de-control` |
-| Control de flujo | inglés distinto | 19 `control-de-flujo-tipos-de-instrucciones` · 22 `control-de-flujo-tcp` |
-| Control de versiones | entre áreas | 10 `control-de-versiones` · 25 `control-de-versiones-construccion` |
-| Controlabilidad | entre áreas | 56 `controlabilidad-a56` · 43 `controlabilidad` |
-| Controlador de interrupciones | inglés distinto | 19 `controlador-de-interrupciones` · 20 `controlador-de-interrupciones-excepciones-e-interrupciones` |
-| Convención de llamada | entre áreas | 11 `convencion-de-llamada` · 19 `convencion-de-llamada-saltos-pila-y-llamadas` |
-| Convolución | entre áreas | 35 `convolucion-red-neuronal-convolucional` · 40 `convolucion-vision-clasica` |
-| Cookie de sesión | entre áreas | 27 `cookie-de-sesion-a27` · 68 `cookie-de-sesion` |
-| Copia cero | entre áreas | 19 `copia-cero` · 20 `copia-cero-e-s-asincrona` |
-| Coq | entre áreas | 03 `coq` · 26 `coq-demostracion-asistida` |
-| Correspondencia de Curry-Howard | entre áreas | 03 `correspondencia-de-curry-howard` · 26 `correspondencia-de-curry-howard-demostracion-asistida` |
-| Coste unitario | entre áreas | 12 `coste-unitario` · 28 `coste-unitario-a28` |
-| Criterio de salida | entre áreas | 58 `criterio-de-salida-a58` · 71 `criterio-de-salida` |
-| Criterion | inglés distinto | 11 `criterion` · 55 `criterion-microbenchmarks` |
-| Cuantización | inglés distinto | 17 `cuantizacion` · 38 `cuantizacion-adaptacion` |
-| CycloneDX | entre áreas | 28 `cyclonedx-a28` · 71 `cyclonedx` |
-| Cálculo lambda | misma área | 14 `calculo-lambda-programacion-funcional` · 14 `calculo-lambda-semantica` |
-| Cámara de eco | inglés distinto | 61 `camara-de-eco-a61` · 47 `camara-de-eco` |
-| Código Gray | entre áreas | 17 `codigo-gray-a17` · 18 `codigo-gray` |
-| Código de salida | entre áreas | 11 `codigo-de-salida` · 20 `codigo-de-salida-terminacion-de-procesos` |
-| D* Lite | entre áreas | 33 `d-lite` · 43 `d-lite-a43` |
-| DPLL | inglés distinto | 03 `dpll-a03` · 33 `dpll` |
-| DRAM | entre áreas | 18 `dram` · 19 `dram-memoria-principal` |
-| Datalog | entre áreas | 51 `datalog-a51-2` · 33 `datalog` |
-| Decibelio | entre áreas | 02 `decibelio` · 17 `decibelio-pcm-y-decibelios` |
-| Decodificación | inglés distinto | 18 `decodificacion-a18` · 19 `decodificacion` |
-| Demostración matemática | entre áreas | 03 `demostracion-matematica` · 48 `demostracion-matematica-trabajo-teorico` |
-| Denominador común | entre áreas | 02 `denominador-comun-ref-1` · 50 `denominador-comun` |
-| Dependencia crítica | entre áreas | 29 `dependencia-critica-ref-1` · 74 `dependencia-critica` |
-| Dependencia funcional | entre áreas | 23 `dependencia-funcional` · 58 `dependencia-funcional-a58` |
-| Dependencia transitiva | entre áreas | 23 `dependencia-transitiva-a23` · 25 `dependencia-transitiva-a25` · 71 `dependencia-transitiva` |
-| Derivada parcial | misma área | 05 `derivada-parcial` · 05 `derivada-parcial-varias-variables` |
-| Desarrollo guiado por pruebas | entre áreas | 10 `desarrollo-guiado-por-pruebas` · 25 `desarrollo-guiado-por-pruebas-mutacion-y-pruebas-de-modelos` |
-| Desbordamiento con signo | misma área, inglés distinto | 11 `desbordamiento-con-signo` · 11 `desbordamiento-con-signo-casos-tipicos` · 18 `desbordamiento-con-signo-complemento-a-dos` |
-| Desbordamiento de búfer | entre áreas | 11 `desbordamiento-de-bufer` · 29 `desbordamiento-de-bufer-seguridad-de-software` |
-| Descriptor de archivo | entre áreas | 11 `descriptor-de-archivo` · 20 `descriptor-de-archivo-inodos-y-enlaces` |
-| Desfase de reloj | inglés distinto | 18 `desfase-de-reloj-a18` · 73 `desfase-de-reloj` |
-| Desigualdad de Hoeffding | entre áreas | 07 `desigualdad-de-hoeffding` · 34 `desigualdad-de-hoeffding-a34` |
-| Desplazador de barril | entre áreas | 18 `desplazador-de-barril` · 19 `desplazador-de-barril-unidad-aritmetico-logica` |
-| Desplazamientos | inglés distinto | 02 `desplazamientos` · 11 `desplazamientos-operadores-a-nivel-de-bits` |
-| Detección de objetos | misma área | 40 `deteccion-de-objetos` · 40 `deteccion-de-objetos-reconocimiento` |
-| Deuda técnica | misma área | 25 `deuda-tecnica` · 25 `deuda-tecnica-mantenimiento` |
-| DevOps | entre áreas | 25 `devops` · 28 `devops-entrega` |
-| Diagrama de Bode | entre áreas | 16 `diagrama-de-bode-a16` · 43 `diagrama-de-bode` |
-| Difusión de innovaciones | entre áreas | 59 `difusion-de-innovaciones` · 66 `difusion-de-innovaciones-a66` |
-| Dilema del prisionero | entre áreas | 52 `dilema-del-prisionero-a52` · 41 `dilema-del-prisionero` |
-| Dirección de retorno | entre áreas | 15 `direccion-de-retorno` · 19 `direccion-de-retorno-pila-de-llamadas` |
-| Diseño centrado en el usuario | misma área | 31 `diseno-centrado-en-el-usuario` · 31 `diseno-centrado-en-el-usuario-interaccion` |
-| Diseño de experimentos | entre áreas | 08 `diseno-de-experimentos` · 48 `diseno-de-experimentos-diseno-experimental` |
-| Diseño factorial | entre áreas | 08 `diseno-factorial` · 48 `diseno-factorial-a48` |
-| Distancia de edición | misma área, inglés distinto | 12 `distancia-de-edicion` · 12 `distancia-de-edicion-cadenas` |
-| Distancia euclídea | entre áreas | 02 `distancia-euclidea-a02` · 06 `distancia-euclidea` |
-| Distribución conjunta | entre áreas | 07 `distribucion-conjunta-a07` · 67 `distribucion-conjunta` |
-| Distribución uniforme | inglés distinto | 07 `distribucion-uniforme` · 67 `distribucion-uniforme-a67` |
-| División euclídea | entre áreas | 02 `division-euclidea` · 04 `division-euclidea-cociente-y-resto` |
-| E/S asíncrona | entre áreas | 11 `e-s-asincrona` · 20 `e-s-asincrona-e-s-asincrona-y-colas` |
-| EDSAC | entre áreas | 01 `edsac` · 19 `edsac-a19` |
-| EDVAC | entre áreas | 19 `edvac` · 75 `edvac-a75` |
-| ENIAC | entre áreas | 01 `eniac` · 75 `eniac-a75` |
-| Efector final | misma área, inglés distinto | 43 `efector-final-a43` · 43 `efector-final` |
-| Eficiencia paralela | entre áreas | 19 `eficiencia-paralela` · 21 `eficiencia-paralela-escalado-fuerte-y-debil` |
-| Enlace simbólico | entre áreas | 10 `ref-10-7313-0` · 20 `enlace-simbolico` |
-| Enlazador | entre áreas | 11 `enlazador` · 15 `enlazador-generacion` |
-| Entropía conjunta | entre áreas | 09 `entropia-conjunta` · 67 `entropia-conjunta-a67` |
-| Entropía cruzada | entre áreas | 09 `entropia-cruzada` · 37 `entropia-cruzada-salida` |
-| Erlang | inglés distinto | 14 `erlang` · 51 `erlang-a51` |
-| Error cuadrático medio | entre áreas | 07 `error-cuadratico-medio-a07` · 34 `error-cuadratico-medio` |
-| Error de omisión | inglés distinto | 24 `error-de-omision` · 36 `error-de-omision-a36` |
-| Escalado de Dennard | entre áreas | 16 `escalado-de-dennard-a16` · 19 `escalado-de-dennard` |
-| Escenario de pérdida | entre áreas | 56 `escenario-de-perdida-a56` · 74 `escenario-de-perdida` |
-| Escritura diferida | entre áreas | 19 `escritura-diferida` · 20 `escritura-diferida-cache-de-paginas` |
-| Esquema explícito | inglés distinto | 30 `esquema-explicito` · 63 `esquema-explicito-a63` |
-| Estabilidad de Lyapunov | entre áreas | 05 `estabilidad-de-lyapunov-a05` · 43 `estabilidad-de-lyapunov` |
-| Estado de creencia | entre áreas | 33 `estado-de-creencia-a33` · 41 `estado-de-creencia` |
-| Estado de proceso | inglés distinto | 20 `estado-de-proceso-a20` · 73 `estado-de-proceso` |
-| Estado de revocación | inglés distinto | 29 `estado-de-revocacion-ref-1` · 69 `estado-de-revocacion` |
-| Estadística descriptiva | entre áreas | 07 `estadistica-descriptiva` · 30 `estadistica-descriptiva-exploracion` |
-| Estructura de arreglos | inglés distinto | 10 `estructura-de-arreglos` · 11 `estructura-de-arreglos-diseno-orientado-a-datos` |
-| Evaluación de expresiones | inglés distinto | 02 `evaluacion-de-expresiones` · 10 `evaluacion-de-expresiones-expresion` |
-| Evidencia negativa | entre áreas | 03 `evidencia-negativa` · 48 `evidencia-negativa-a48` |
-| Expresiones regulares | inglés distinto | 10 `expresiones-regulares` · 51 `expresiones-regulares-a51-2` |
-| FCFS | inglés distinto | 77 `fcfs-a77` · 20 `fcfs` |
-| FIFO | inglés distinto | 19 `fifo` · 20 `fifo-algoritmos-de-reemplazo-de-paginas` |
-| FP8 | entre áreas | 19 `fp8-a19` · 38 `fp8-a38` |
-| FPGA | entre áreas | 18 `fpga` · 19 `fpga-aceleradores` |
-| Factor de conocimiento | entre áreas | 29 `factor-de-conocimiento-ref-1` · 68 `factor-de-conocimiento` |
-| Factor de posesión | entre áreas | 29 `factor-de-posesion-ref-1` · 68 `factor-de-posesion` |
-| Falsa aceptación | entre áreas | 39 `falsa-aceptacion-a39` · 68 `falsa-aceptacion` |
-| Falso rechazo | inglés distinto | 39 `falso-rechazo-a39` · 68 `falso-rechazo` |
-| Familia exec | inglés distinto | 11 `familia-exec` · 20 `familia-exec-creacion-ejecucion-y-espera` |
-| Forma canónica | inglés distinto | 14 `forma-canonica-a14` · 18 `forma-canonica` |
-| Formato ELF | misma área | 11 `formato-elf` · 15 `formato-elf-asignacion-de-registros-y-abi` · 15 `formato-elf-ejecucion` |
-| Fotolitografía | entre áreas | 16 `fotolitografia` · 18 `fotolitografia-circuito-integrado` |
-| Fragmentación | inglés distinto | 11 `fragmentacion` · 20 `fragmentacion-tablas-multinivel-y-fallos` · 24 `fragmentacion-particion` |
-| Frama-C | misma área | 26 `frama-c` · 26 `frama-c-a26` |
-| Frecuencia de reporte | inglés distinto | 61 `frecuencia-de-reporte-a61` · 74 `frecuencia-de-reporte` |
-| Fuente primaria | inglés distinto | 45 `fuente-primaria-a45` · 73 `fuente-primaria` |
-| Funciones recursivas | inglés distinto | 13 `funciones-recursivas` · 75 `funciones-recursivas-a75` |
-| Función | misma área, inglés distinto | 02 `funcion` · 02 `funcion-inversa-y-funciones-por-tramos` · 10 `funcion-control-de-flujo` |
-| Función inyectiva | entre áreas | 02 `funcion-inyectiva` · 04 `funcion-inyectiva-aplicaciones` |
-| Función sobreyectiva | entre áreas | 02 `funcion-sobreyectiva` · 04 `funcion-sobreyectiva-aplicaciones` |
-| Fuzzing | entre áreas | 11 `fuzzing` · 25 `fuzzing-medir-defectos-detectados-por-tecnica` · 29 `fuzzing-seguridad-de-software` |
-| GCC | misma área | 11 `gcc` · 11 `gcc-compiladores-de-c` · 15 `gcc-medir-calidad-del-codigo-emitido` |
-| GELU | entre áreas | 35 `gelu-a35` · 37 `gelu` |
-| GPGPU | inglés distinto | 19 `gpgpu-a19` · 21 `gpgpu` |
-| GPTQ | misma área | 38 `gptq` · 38 `gptq-a38` |
-| Ganancia de información | inglés distinto | 34 `ganancia-de-informacion` · 41 `ganancia-de-informacion-a41` |
-| Gestión de incidentes | entre áreas | 28 `gestion-de-incidentes` · 59 `gestion-de-incidentes-a59` |
-| Go | inglés distinto | 14 `go` · 51 `go-a51` |
-| Grace Hopper | entre áreas | 01 `grace-hopper` · 75 `grace-hopper-a75` |
-| Gradiente | misma área | 05 `gradiente` · 05 `gradiente-varias-variables` |
-| Grado de un vértice | misma área | 04 `ref-04-6673-0` · 04 `grado-de-un-vertice` |
-| GraphQL | entre áreas | 51 `graphql-a51-2` · 27 `graphql` |
-| Gymnasium | misma área, inglés distinto | 41 `gymnasium-a41` · 41 `gymnasium` |
-| HNSW | inglés distinto | 36 `hnsw-a36` · 38 `hnsw` |
-| Hacia cero | entre áreas | 02 `hacia-cero` · 18 `hacia-cero-redondeo-en-ieee-754` |
-| Haskell | entre áreas | 14 `haskell` · 51 `haskell-a51` |
-| Helgrind | inglés distinto | 11 `helgrind` · 21 `helgrind-reproducir-un-intercalado-fallido` |
-| Herencia de permisos | entre áreas | 29 `herencia-de-permisos-ref-1` · 68 `herencia-de-permisos` |
-| Homofilia | entre áreas | 61 `homofilia` · 47 `homofilia-a47` |
-| HyperLogLog | misma área | 12 `hyperloglog` · 12 `hyperloglog-a12` |
-| IEEE 754 | entre áreas | 18 `ieee-754` · 75 `ieee-754-a75` |
-| IEEE 802.11 | entre áreas | 22 `ieee-802-11` · 75 `ieee-802-11-a75` |
-| IRI | entre áreas | 36 `iri` · 65 `iri-a65` |
-| Idempotencia | entre áreas | 06 `idempotencia-a06` · 18 `idempotencia` · 27 `idempotencia-evolucion-de-esquemas` |
-| Identidad declarada | entre áreas | 29 `identidad-declarada-ref-1` · 68 `identidad-declarada` |
-| Influencia social | entre áreas | 64 `influencia-social` · 47 `influencia-social-a47` |
-| Información | inglés distinto | 01 `informacion` · 20 `informacion-categorias-de-llamadas` |
-| Inmutabilidad | misma área | 14 `inmutabilidad` · 14 `inmutabilidad-gestion-de-recursos` |
-| Integración continua | entre áreas | 10 `integracion-continua` · 25 `integracion-continua-iteraciones-y-entregas` |
-| Interfaz de línea de comandos | entre áreas | 10 `interfaz-de-linea-de-comandos` · 31 `interfaz-de-linea-de-comandos-interaccion` |
-| Interfaz e implementación | inglés distinto | 10 `interfaz-e-implementacion` · 11 `interfaz-e-implementacion-organizacion-de-un-programa-en-varios-archivos` |
-| Intervalo de predicción | entre áreas | 38 `intervalo-de-prediccion` · 48 `intervalo-de-prediccion-a48` |
-| Invariante de bucle | entre áreas | 03 `invariante-de-bucle-a03` · 10 `invariante-de-bucle` · 12 `invariante-de-bucle-correccion-de-algoritmos` · 26 `invariante-de-bucle-prueba-de-programas` |
-| Inversión de prioridades | entre áreas | 20 `inversion-de-prioridades` · 42 `inversion-de-prioridades-prioridades-e-inversion` |
-| Isabelle | inglés distinto | 03 `isabelle-a03` · 26 `isabelle` |
-| JSON | entre áreas | 51 `json-a51` · 27 `json` |
-| JavaScript | entre áreas | 14 `javascript` · 27 `javascript-web` |
-| Jerarquía de roles | entre áreas | 29 `jerarquia-de-roles-ref-1` · 68 `jerarquia-de-roles` |
-| Kotlin | inglés distinto | 51 `kotlin-a51` · 27 `kotlin` |
-| LINPACK | entre áreas | 19 `linpack-a19` · 21 `linpack` |
-| LLVM IR | inglés distinto | 15 `llvm-ir` · 51 `llvm-ir-a51` |
-| LOINC | entre áreas | 45 `loinc` · 66 `loinc-a66` |
-| LRU | inglés distinto | 19 `lru` · 20 `lru-algoritmos-de-reemplazo-de-paginas` |
-| LaTeX | entre áreas | 51 `latex-a51` · 48 `latex` |
-| Latch SR | inglés distinto | 18 `latch-sr` · 19 `latch-sr-biestable` |
-| Lean | misma área, inglés distinto | 03 `lean-a03` · 03 `lean` · 26 `lean-demostracion-asistida` |
-| Lema | inglés distinto | 03 `lema-a03` · 48 `lema` |
-| Ley de Gustafson | entre áreas | 19 `ley-de-gustafson-a19` · 21 `ley-de-gustafson` |
-| Ley de Little | entre áreas | 07 `ley-de-little-a07` · 22 `ley-de-little` |
-| Ley de potencias | entre áreas | 64 `ley-de-potencias-a64` · 47 `ley-de-potencias` |
-| Leyes de De Morgan | entre áreas | 03 `leyes-de-de-morgan-a03` · 18 `leyes-de-de-morgan` |
-| Limpieza de datos | misma área | 30 `limpieza-de-datos` · 30 `limpieza-de-datos-analitica` |
-| Linux | inglés distinto | 01 `linux` · 20 `linux-nucleo-monolitico` |
-| Llamada al sistema | entre áreas | 11 `llamada-al-sistema` · 20 `llamada-al-sistema-llamadas-al-sistema` |
-| Localidad espacial | entre áreas | 12 `localidad-espacial` · 19 `localidad-espacial-localidad-de-referencia` |
-| Localidad temporal | entre áreas | 12 `localidad-temporal` · 19 `localidad-temporal-localidad-de-referencia` |
-| Macros | entre áreas | 11 `macros` · 14 `macros-funciones-de-orden-superior` |
-| Make | entre áreas | 11 `make` · 25 `make-sistema-de-compilacion` |
-| Makefile | misma área, inglés distinto | 10 `makefile-a10` · 10 `makefile` |
-| Manchester Baby | entre áreas | 01 `manchester-baby` · 75 `manchester-baby-a75` |
-| Manejo de excepciones | entre áreas | 10 `manejo-de-excepciones` · 14 `manejo-de-excepciones-excepciones-y-resultados` |
-| Manipulación directa | misma área, inglés distinto | 31 `manipulacion-directa` · 31 `manipulacion-directa-a31` |
-| Mapa de calor | entre áreas | 31 `mapa-de-calor` · 45 `mapa-de-calor-analisis-descriptivo` |
-| Marco muestral | entre áreas | 07 `marco-muestral` · 48 `marco-muestral-a48` |
-| Margen de ruido | entre áreas | 16 `margen-de-ruido` · 18 `margen-de-ruido-familia-logica` |
-| Masa crítica | inglés distinto | 64 `masa-critica` · 47 `masa-critica-a47` |
-| Matriz de trazabilidad | entre áreas | 56 `matriz-de-trazabilidad-a56` · 25 `matriz-de-trazabilidad` |
-| Matriz fundamental | inglés distinto | 05 `matriz-fundamental-a05` · 40 `matriz-fundamental` |
-| MeSH | entre áreas | 45 `mesh` · 66 `mesh-a66` |
-| Mecanismo de atención | misma área, inglés distinto | 37 `mecanismo-de-atencion` · 37 `mecanismo-de-atencion-transformer` |
-| Memoria de trabajo | entre áreas | 31 `memoria-de-trabajo-a31` · 44 `memoria-de-trabajo` |
-| Memoria flash | entre áreas | 19 `memoria-flash` · 42 `memoria-flash-microcontroladores` |
-| Memoria unificada | entre áreas | 19 `memoria-unificada` · 21 `memoria-unificada-a21` |
-| Memorización | entre áreas | 10 `memorizacion` · 12 `memorizacion-ramificacion-y-poda` |
-| Microprogramación | misma área | 19 `microprogramacion` · 19 `microprogramacion-unidad-de-control` |
-| Modelo de difusión | inglés distinto | 35 `modelo-de-difusion-generacion` · 44 `modelo-de-difusion-a44` |
-| Modo degradado | entre áreas | 56 `modo-degradado-a56` · 70 `modo-degradado` |
-| Montículo | misma área, inglés distinto | 11 `monticulo` · 11 `monticulo-pila-y-almacenamiento-dinamico` · 12 `monticulo-arbol-binario-de-busqueda` |
-| Muestreo de Gibbs | entre áreas | 08 `muestreo-de-gibbs-a08` · 33 `muestreo-de-gibbs` |
-| Multiplicador binario | entre áreas | 18 `multiplicador-binario` · 19 `multiplicador-binario-unidad-aritmetico-logica` |
-| Multiplicadores de Lagrange | entre áreas | 05 `multiplicadores-de-lagrange` · 08 `multiplicadores-de-lagrange-optimizacion` |
-| Mundo pequeño | entre áreas | 64 `mundo-pequeno-a64` · 47 `mundo-pequeno` |
-| Máximo común divisor | entre áreas | 02 `maximo-comun-divisor` · 04 `maximo-comun-divisor-divisibilidad` |
-| Método de Morris | entre áreas | 58 `metodo-de-morris` · 48 `metodo-de-morris-a48` |
-| Módulo complejo | entre áreas | 02 `modulo-complejo-ref-1` · 49 `modulo-complejo` |
-| NS | misma área | 22 `ns` · 22 `ns-a22` |
-| NTP | inglés distinto | 22 `ntp` · 24 `ntp-a24` |
-| Navaja de Occam | entre áreas | 03 `navaja-de-occam` · 34 `navaja-de-occam-teoria-del-aprendizaje` |
-| Notación científica | misma área | 02 `notacion-cientifica` · 02 `notacion-cientifica-notacion-de-magnitudes` |
-| Núcleo | inglés distinto | 06 `nucleo` · 20 `nucleo-fundamentos` |
-| Números primos | entre áreas | 02 `numeros-primos` · 04 `numeros-primos-divisibilidad` |
-| OCaml | entre áreas | 14 `ocaml` · 51 `ocaml-a51` |
-| Observabilidad | inglés distinto | 25 `observabilidad` · 28 `observabilidad-sre` · 43 `observabilidad-control` |
-| Odometría visual | entre áreas | 40 `odometria-visual` · 43 `odometria-visual-a43` |
-| Orquestación de contenedores | misma área, inglés distinto | 28 `orquestacion-de-contenedores` · 28 `orquestacion-de-contenedores-orquestacion` |
-| PROV-O | entre áreas | 30 `prov-o` · 45 `prov-o-a45` |
-| Paginación | inglés distinto | 19 `paginacion` · 20 `paginacion-memoria-virtual` |
-| Parada segura | entre áreas | 56 `parada-segura-a56` · 70 `parada-segura` |
-| Paradoja de Simpson | entre áreas | 07 `paradoja-de-simpson-a07` · 30 `paradoja-de-simpson` |
-| Paso de argumentos en registros | inglés distinto | 11 `paso-de-argumentos-en-registros` · 20 `paso-de-argumentos-en-registros-llamada-al-sistema` |
-| Paso fijo | inglés distinto | 08 `paso-fijo` · 32 `paso-fijo-a32` |
-| Paso por valor | inglés distinto | 11 `paso-por-valor` · 14 `paso-por-valor-procedimientos` |
-| Percepción | inglés distinto | 33 `percepcion-a33` · 44 `percepcion` |
-| Pila | inglés distinto | 10 `pila` · 11 `pila-disposicion-de-un-proceso-en-memoria` · 12 `pila-arreglos-y-listas` |
-| Pila de llamadas | entre áreas | 10 `pila-de-llamadas` · 11 `pila-de-llamadas-pila-y-almacenamiento-dinamico` · 19 `pila-de-llamadas-isa` |
-| Planificación de movimiento | entre áreas | 33 `planificacion-de-movimiento` · 43 `planificacion-de-movimiento-movimiento` |
-| Prerregistro | inglés distinto | 03 `prerregistro-a03` · 48 `prerregistro` |
-| Prioridad científica | inglés distinto | 01 `prioridad-cientifica` · 48 `prioridad-cientifica-a48` |
-| Prioridad de incidente | entre áreas | 29 `prioridad-de-incidente-ref-1` · 73 `prioridad-de-incidente` |
-| Probabilidad de mejora | entre áreas | 08 `probabilidad-de-mejora` · 41 `probabilidad-de-mejora-a41` |
-| Problema de la mochila | entre áreas | 12 `problema-de-la-mochila` · 13 `problema-de-la-mochila-lista-de-problemas-np-completos` |
-| Programación dinámica | entre áreas | 12 `programacion-dinamica` · 41 `programacion-dinamica-planificacion-dinamica` |
-| Programación estructurada | entre áreas | 10 `programacion-estructurada` · 14 `programacion-estructurada-paradigmas` |
-| Programación orientada a eventos | entre áreas | 14 `programacion-orientada-a-eventos` · 27 `programacion-orientada-a-eventos-escritorio` |
-| Prolog | entre áreas | 51 `prolog-a51-2` · 33 `prolog` |
-| PromQL | entre áreas | 23 `promql` · 28 `promql-a28` |
-| Propiedad distributiva | misma área | 02 `propiedad-distributiva` · 02 `propiedad-distributiva-variables-y-expresiones` |
-| Propietario de servicio | entre áreas | 59 `propietario-de-servicio-a59` · 73 `propietario-de-servicio` |
-| Protocolo MESI | misma área | 19 `protocolo-mesi` · 19 `protocolo-mesi-coherencia-de-cache` |
-| Pruebas basadas en propiedades | entre áreas | 11 `pruebas-basadas-en-propiedades` · 25 `pruebas-basadas-en-propiedades-propiedades-y-contratos` |
-| Pruebas diferenciales de compiladores | inglés distinto | 11 `pruebas-diferenciales-de-compiladores` · 15 `pruebas-diferenciales-de-compiladores-comprobar-preservacion-semantica` |
-| Préstamo compartido | entre áreas | 14 `prestamo-compartido-a14` · 71 `prestamo-compartido` |
-| Préstamo exclusivo | entre áreas | 14 `prestamo-exclusivo-a14` · 71 `prestamo-exclusivo` |
-| Puerta NAND | entre áreas | 18 `puerta-nand` · 19 `puerta-nand-latch-sr` |
-| Punteros | misma área, inglés distinto | 11 `punteros` · 11 `punteros-punteros-y-arreglos` |
-| Punto de aplicación de políticas | entre áreas | 68 `pep` · 69 `punto-de-aplicacion-de-politicas` |
-| Punto de contacto | entre áreas | 43 `punto-de-contacto-a43` · 74 `punto-de-contacto` |
-| PyPy | entre áreas | 10 `pypy-a10` · 51 `pypy` |
-| Python | inglés distinto | 10 `python` · 14 `python-paradigmas` · 51 `python-a51` |
-| R | entre áreas | 51 `r` · 19 `r-a19` |
-| RISC-V | entre áreas | 51 `risc-v-a51` · 19 `risc-v` |
-| Reautenticación | entre áreas | 29 `reautenticacion-ref-1` · 68 `reautenticacion` |
-| Red | inglés distinto | 20 `red` · 22 `red-a22` |
-| Red de distribución de contenidos | entre áreas | 22 `red-de-distribucion-de-contenidos` · 28 `red-de-distribucion-de-contenidos-nube` |
-| Redondeo doble | entre áreas | 02 `redondeo-doble-ref-1` · 18 `redondeo-doble` |
-| Reducción | inglés distinto | 02 `reduccion` · 13 `reduccion-reducciones-y-teorema-de-rice` |
-| Registro | inglés distinto | 10 `registro` · 18 `registro-registros-y-contadores` · 19 `registro-modos-de-direccionamiento` |
-| Registro de cambios | entre áreas | 30 `registro-de-cambios-a30` · 73 `registro-de-cambios` |
-| Registro de decisiones | inglés distinto | 39 `registro-de-decisiones-a39` · 29 `registro-de-decisiones-ref-1` · 73 `registro-de-decisiones` |
-| Registro de escritura anticipada | misma área | 23 `registro-de-escritura-anticipada` · 23 `registro-de-escritura-anticipada-transacciones` |
-| Registro de eventos | inglés distinto | 10 `registro-de-eventos` · 59 `registro-de-eventos-a59` |
-| Registro de instrucción | entre áreas | 18 `registro-de-instruccion` · 19 `registro-de-instruccion-registros-del-procesador` |
-| Registro de revisión | entre áreas | 56 `registro-de-revision-a56` · 71 `registro-de-revision` |
-| Regla de la cadena | inglés distinto | 05 `regla-de-la-cadena-derivacion` · 35 `regla-de-la-cadena-diferenciacion` · 67 `regla-de-la-cadena-a67` |
-| Regla del cociente | inglés distinto | 04 `regla-del-cociente-a04` · 05 `regla-del-cociente` |
-| Relación de orden | misma área, inglés distinto | 04 `relacion-de-orden` · 04 `relacion-de-orden-relaciones` |
-| Reloj | inglés distinto | 19 `reloj` · 20 `reloj-algoritmos-de-reemplazo-de-paginas` |
-| Reordenamiento | inglés distinto | 22 `reordenamiento-a22` · 38 `reordenamiento` |
-| Repositorio | inglés distinto | 10 `repositorio` · 25 `repositorio-patrones-ddd` |
-| Resolutor recursivo | inglés distinto | 22 `resolutor-recursivo` · 69 `resolutor-recursivo-a69` |
-| Retardo de propagación | entre áreas | 18 `retardo-de-propagacion` · 19 `retardo-de-propagacion-reloj` |
-| Retículo | entre áreas | 04 `reticulo` · 26 `reticulo-analisis-estatico` |
-| Revisión humana | entre áreas | 39 `revision-humana` · 66 `revision-humana-a66` |
-| Revisión periódica | inglés distinto | 77 `revision-periodica-a77` · 39 `revision-periodica-a39` · 29 `revision-periodica` |
-| Revisión por pares | entre áreas | 25 `revision-por-pares-a25` · 71 `revision-por-pares-a71` |
-| Riesgo remanente | inglés distinto | 39 `riesgo-remanente-a39` · 74 `riesgo-remanente` |
-| Riesgos | misma área | 19 `riesgos` · 19 `riesgos-reenvio-y-bloqueos` |
-| Rust | inglés distinto | 14 `rust` · 51 `rust-a51` |
-| Ruta absoluta y relativa | entre áreas | 10 `ruta-absoluta-y-relativa` · 20 `ruta-absoluta-y-relativa-directorio` |
-| SBOM | inglés distinto | 28 `sbom-a28` · 29 `sbom` |
-| SELECT | inglés distinto | 22 `select-a22` · 23 `select-seleccion-y-filtros` · 36 `select-a36` |
-| SIGPIPE | entre áreas | 11 `sigpipe` · 20 `sigpipe-senales-de-proceso` |
-| SNOMED CT | entre áreas | 45 `snomed-ct` · 66 `snomed-ct-a66` |
-| SPARQL | entre áreas | 51 `sparql-a51` · 36 `sparql` |
-| SPDX | entre áreas | 28 `spdx-a28` · 71 `spdx` |
-| SPEC CPU | entre áreas | 19 `spec-cpu` · 48 `spec-cpu-a48` |
-| SPICE | entre áreas | 16 `spice` · 53 `spice-a53` |
-| SQLite | entre áreas | 23 `sqlite` · 27 `sqlite-movil` |
-| SRAM | entre áreas | 18 `sram` · 19 `sram-memoria-principal` |
-| STREAM | entre áreas | 19 `stream` · 22 `stream-a22` |
-| Scheme | inglés distinto | 14 `scheme` · 51 `scheme-a51` |
-| Segmentación de imágenes | misma área | 40 `segmentacion-de-imagenes` · 40 `segmentacion-de-imagenes-reconocimiento` |
-| Seguimiento ocular | entre áreas | 31 `seguimiento-ocular` · 32 `seguimiento-ocular-a32` |
-| Selección | inglés distinto | 10 `seleccion` · 23 `seleccion-operaciones-relacionales` |
-| Semisumador | inglés distinto | 18 `semisumador` · 19 `semisumador-sumador` |
-| Sensibilidad global | inglés distinto | 58 `sensibilidad-global` · 29 `sensibilidad-global-ref-1` |
-| Separación de dominios | inglés distinto | 67 `separacion-de-dominios` · 69 `separacion-de-dominios-evaluar-separacion-inalambrica` |
-| Serie de Fourier | entre áreas | 05 `serie-de-fourier` · 17 `serie-de-fourier-sistemas-lineales` |
-| Serie de Taylor | misma área | 05 `serie-de-taylor` · 05 `serie-de-taylor-series` |
-| Sesgo algorítmico | entre áreas | 39 `sesgo-algoritmico` · 47 `sesgo-algoritmico-equidad-e-inclusion` |
-| Sesgo cognitivo | entre áreas | 03 `sesgo-cognitivo` · 44 `sesgo-cognitivo-cognicion` |
-| Sesgo de cobertura | entre áreas | 30 `sesgo-de-cobertura` · 47 `sesgo-de-cobertura-a47` |
-| Sesgo de supervivencia | entre áreas | 30 `sesgo-de-supervivencia` · 47 `sesgo-de-supervivencia-a47` |
-| Sesión | inglés distinto | 20 `sesion` · 22 `sesion-capas-osi` |
-| Shebang | inglés distinto | 10 `shebang` · 51 `shebang-python-y-bash` |
-| Shell de Unix | entre áreas | 10 `shell-de-unix` · 20 `shell-de-unix-linux` |
-| SiLU | entre áreas | 35 `silu-a35` · 37 `silu` |
-| Signo y magnitud | inglés distinto | 50 `signo-y-magnitud-a50` · 18 `signo-y-magnitud` |
-| Sincronización diferida | entre áreas | 27 `sincronizacion-diferida` · 38 `sincronizacion-diferida-a38` |
-| Sintaxis | inglés distinto | 01 `sintaxis` · 14 `sintaxis-semantica` |
-| Sistema autónomo | inglés distinto | 22 `sistema-autonomo` · 69 `sistema-autonomo-a69` |
-| Sistema de archivos | misma área | 20 `sistema-de-archivos` · 20 `sistema-de-archivos-inodos-y-enlaces` |
-| Sistema operativo de tiempo real | misma área | 42 `sistema-operativo-de-tiempo-real` · 42 `sistema-operativo-de-tiempo-real-firmware` |
-| Smalltalk-72 | entre áreas | 51 `smalltalk-72` · 75 `smalltalk-72-a75` |
-| Smalltalk-80 | entre áreas | 51 `smalltalk-80` · 75 `smalltalk-80-a75` |
-| Sobreajuste | misma área | 34 `sobreajuste` · 34 `sobreajuste-generalizacion` |
-| Softmax | misma área | 37 `softmax` · 37 `softmax-transformer` |
-| Suavizado exponencial | entre áreas | 30 `suavizado-exponencial` · 42 `suavizado-exponencial-a42` |
-| Subasta de Vickrey | entre áreas | 52 `subasta-de-vickrey` · 47 `subasta-de-vickrey-a47` |
-| Sucesión de Fibonacci | entre áreas | 02 `sucesion-de-fibonacci` · 04 `sucesion-de-fibonacci-ecuaciones-caracteristicas` |
-| Suma geométrica finita | inglés distinto | 02 `suma-geometrica-finita-ref-1` · 05 `suma-geometrica-finita` |
-| Sumador completo | inglés distinto | 18 `sumador-completo-circuito-sumador` · 19 `sumador-completo-sumador` |
-| Sumador con acarreo en cascada | inglés distinto | 18 `sumador-con-acarreo-en-cascada` · 19 `sumador-con-acarreo-en-cascada-sumador` |
-| Sumador con anticipación de acarreo | entre áreas | 18 `sumador-con-anticipacion-de-acarreo` · 19 `sumador-con-anticipacion-de-acarreo-sumador` |
-| Superposición | inglés distinto | 39 `superposicion` · 46 `superposicion-estados` |
-| SystemVerilog | entre áreas | 51 `systemverilog-a51` · 18 `systemverilog` |
-| TF32 | entre áreas | 19 `tf32` · 38 `tf32-a38` |
-| TLB | entre áreas | 19 `tlb` · 20 `tlb-tabla-de-paginas` |
-| TLS | entre áreas | 22 `tls` · 29 `tls-sistemas-y-redes` |
-| Tabla de páginas | entre áreas | 19 `tabla-de-paginas` · 20 `tabla-de-paginas-memoria-virtual` |
-| Tamaño de lote | entre áreas | 37 `tamano-de-lote-a37` · 38 `tamano-de-lote` |
-| Tecnología de asistencia | entre áreas | 31 `tecnologia-de-asistencia` · 47 `tecnologia-de-asistencia-a47` |
-| Temporizador de vigilancia | entre áreas | 56 `temporizador-de-vigilancia-a56` · 42 `temporizador-de-vigilancia` |
-| Teorema CAP | entre áreas | 23 `teorema-cap` · 24 `teorema-cap-resiliencia` |
-| Teorema chino del resto | entre áreas | 04 `teorema-chino-del-resto` · 12 `teorema-chino-del-resto-algoritmos-algebraicos` |
-| Teorema maestro | inglés distinto | 04 `teorema-maestro-a04` · 12 `teorema-maestro` |
-| Teoría de colas | entre áreas | 07 `teoria-de-colas` · 22 `teoria-de-colas-rendimiento` |
-| ThreadSanitizer | entre áreas | 11 `threadsanitizer` · 21 `threadsanitizer-procesos-e-hilos` |
-| Tiempo de inactividad | inglés distinto | 21 `tiempo-de-inactividad-a21` · 68 `tiempo-de-inactividad` |
-| Tiempo de proceso | entre áreas | 77 `tiempo-de-proceso` · 30 `tiempo-de-proceso-a30` |
-| Tiempo de subida | inglés distinto | 18 `tiempo-de-subida` · 42 `tiempo-de-subida-a42` |
-| Tiempo máximo tolerable | entre áreas | 59 `tiempo-maximo-tolerable-a59` · 73 `tiempo-maximo-tolerable` |
-| Tipado estático y dinámico | entre áreas | 10 `tipado-estatico-y-dinamico` · 14 `tipado-estatico-y-dinamico-tipos-basicos` |
-| Tipado fuerte y débil | entre áreas | 10 `tipado-fuerte-y-debil` · 14 `tipado-fuerte-y-debil-tipos-basicos` |
-| Tipo primitivo | entre áreas | 10 `tipo-primitivo` · 14 `tipo-primitivo-a14` |
-| Transformada rápida de Fourier | entre áreas | 12 `transformada-rapida-de-fourier` · 17 `transformada-rapida-de-fourier-sistemas-lineales` |
-| TrueTime | inglés distinto | 23 `truetime-a23` · 24 `truetime` |
-| TypeScript | entre áreas | 51 `typescript-a51` · 27 `typescript` |
-| U-Net | entre áreas | 35 `u-net` · 40 `u-net-a40` |
-| ULP | inglés distinto | 08 `ulp` · 18 `ulp-coma-flotante` |
-| UMLS | entre áreas | 45 `umls` · 66 `umls-a66` |
-| UTF-8 | entre áreas | 11 `utf-8` · 37 `utf-8-unicode` |
-| Unicode | entre áreas | 11 `unicode` · 37 `unicode-tokenizacion` |
-| Unidad aritmético-lógica | entre áreas | 18 `unidad-aritmetico-logica` · 19 `unidad-aritmetico-logica-ruta-de-datos` |
-| Unidad de control | entre áreas | 18 `unidad-de-control-unidad-de-control` · 19 `unidad-de-control-cpu` |
-| Uniones | inglés distinto | 11 `uniones` · 23 `uniones-sql` |
-| Unión etiquetada | entre áreas | 11 `union-etiquetada` · 14 `union-etiquetada-suma-y-producto` |
-| Uso tras liberación | inglés distinto | 11 `uso-tras-liberacion` · 29 `uso-tras-liberacion-errores-y-secretos` |
-| VHDL | entre áreas | 51 `vhdl-a51-2` · 18 `vhdl-diseno-digital` |
-| Validez de consenso | entre áreas | 24 `validez-de-consenso-a24` · 70 `validez-de-consenso` |
-| Validez de constructo | entre áreas | 03 `validez-de-constructo` · 48 `validez-de-constructo-a48` |
-| Valor de retorno | entre áreas | 10 `valor-de-retorno` · 11 `valor-de-retorno-funciones` |
-| Variable independiente y dependiente | entre áreas | 02 `variable-independiente-y-dependiente` · 48 `variable-independiente-y-dependiente-variable-y-metrica` |
-| Variables de entorno | misma área | 20 `variables-de-entorno` · 20 `variables-de-entorno-shell-de-unix` |
-| Ventana deslizante | inglés distinto | 12 `ventana-deslizante` · 22 `ventana-deslizante-protocolo-de-control-de-transmision` · 30 `ventana-deslizante-a30` |
-| Verilator | entre áreas | 51 `verilator` · 18 `verilator-a18` |
-| Verilog | entre áreas | 51 `verilog-a51-2` · 18 `verilog` |
-| Versionado semántico | entre áreas | 10 `versionado-semantico` · 25 `versionado-semantico-dependencias-y-versiones` |
-| Vim | misma área, inglés distinto | 10 `vim-a10` · 10 `vim` |
-| Visualización de datos | entre áreas | 30 `visualizacion-de-datos` · 31 `visualizacion-de-datos-visualizacion` |
-| Volcado de memoria | entre áreas | 10 `volcado-de-memoria` · 11 `volcado-de-memoria-depurador-gdb` |
-| Warp | inglés distinto | 19 `warp-a19` · 21 `warp` |
-| WebRTC | entre áreas | 22 `webrtc` · 61 `webrtc-a61` |
-| World Wide Web | entre áreas | 01 `world-wide-web` · 27 `world-wide-web-web` |
-| Yosys | entre áreas | 51 `yosys-a51` · 18 `yosys` |
-| Zig | inglés distinto | 14 `zig` · 51 `zig-a51` |
-| bool | inglés distinto | 10 `bool` · 11 `bool-tipos-aritmeticos` |
-| break | misma área | 10 `break` · 10 `break-a10` |
-| cgroups | entre áreas | 20 `cgroups` · 28 `cgroups-contenedores` |
-| connect | inglés distinto | 11 `connect` · 22 `connect-a22` |
-| eBPF | entre áreas | 11 `ebpf` · 20 `ebpf-reproducir-una-regresion-de-rendimiento` · 22 `ebpf-a22` |
-| epoll | entre áreas | 11 `epoll` · 20 `epoll-e-s-asincrona-y-colas` |
-| fsync | entre áreas | 11 `fsync` · 20 `fsync-diario-y-consistencia` |
-| gRPC | entre áreas | 24 `grpc-a24` · 27 `grpc` |
-| io_uring | inglés distinto | 11 `io-uring` · 20 `io-uring-e-s-asincrona-y-colas` |
-| journald | inglés distinto | 20 `journald` · 28 `journald-servicios-y-registros` |
-| libuv | entre áreas | 11 `libuv` · 20 `libuv-e-s-asincrona-y-colas` |
-| nice | misma área | 20 `nice-a20` · 20 `nice-a20-2` |
-| perf | entre áreas | 11 `perf` · 20 `perf-procfs-y-sysfs` |
-| pyperf | entre áreas | 55 `pyperf` · 48 `pyperf-a48` |
-| pytest | entre áreas | 10 `pytest` · 25 `pytest-a25` |
-| rr | inglés distinto | 11 `rr` · 21 `rr-a21` |
-| seL4 | inglés distinto | 20 `sel4-a20` · 26 `sel4` |
-| seccomp | entre áreas | 28 `seccomp-a28` · 29 `seccomp` |
-| select | inglés distinto | 11 `select` · 27 `select-a27` |
-| snprintf | misma área | 11 `snprintf` · 11 `snprintf-familia-printf` |
-| static | inglés distinto | 11 `static` · 21 `static-a21` |
-| strace | entre áreas | 11 `strace` · 20 `strace-procfs-y-sysfs` |
-| sys | misma área | 10 `sys` · 10 `sys-a10` |
-| systemd | entre áreas | 20 `systemd-a20` · 28 `systemd` |
-| vDSO | entre áreas | 11 `vdso` · 20 `vdso-llamadas-al-sistema` |
-| x86-64 | entre áreas | 51 `x86-64-a51` · 19 `x86-64` |
-| Ámbito | entre áreas | 10 `ambito` · 15 `ambito-analisis-semantico` |
-| Árbol B | entre áreas | 12 `arbol-b` · 23 `arbol-b-almacenamiento` |
-| Épsilon de máquina | entre áreas | 08 `epsilon-de-maquina` · 18 `epsilon-de-maquina-coma-flotante` |
+| AAPCS64 | concepto compartido, inglés distinto | 11 · ABI concretas · `aapcs64` · 51 · Comparar convenciones de llamada · `aapcs64-comparar-convenciones-de-llamada` |
+| AArch64 | concepto compartido | 51 · Ensamblador ARM · `aarch64` · 19 · ARM · `aarch64-arm` |
+| AC-3 | concepto compartido, inglés distinto | 77 · Propagación de dominios · `ac-3-a77` · 33 · Consistencia de arcos · `ac-3` |
+| ACK | sentidos distintos, inglés distinto | 22 · Banderas TCP · `ack` · 42 · Arbitraje y temporización · `ack-a42` |
+| ACT-R | concepto compartido | 33 · Arquitecturas cognitivas · `act-r` · 44 · Modelos simbólicos y conexionistas · `act-r-a44` |
+| ARM | concepto compartido, inglés distinto | 51 · Ensamblador ARM · `arm-a51` · 19 · Comparar densidad de instrucciones · `arm` |
+| AWQ | concepto compartido, misma área | 38 · Cuantización · `awq` · 38 · Cuantización de pesos · `awq-a38` |
+| Abstracción | usos relacionados | 01 · Dato e instrucción · `abstraccion` · 25 · Responsabilidad · `abstraccion-diseno-modular` |
+| Acceso de emergencia | usos relacionados, inglés distinto | 66 · Gobierno de datos sanitarios · `acceso-de-emergencia-a66` · 68 · Acceso privilegiado · `acceso-de-emergencia` |
+| Acción correctiva | usos relacionados | 57 · Evaluación de conformidad · `accion-correctiva-a57` · 29 · Evaluar un simulacro documentado · `accion-correctiva` |
+| Aceleración | sentidos distintos, inglés distinto | 16 · Cinemática · `aceleracion` · 19 · Ley de Amdahl · `aceleracion-ley-de-amdahl` |
+| Acoplamiento bibliográfico | concepto compartido | 64 · Red de citación · `acoplamiento-bibliografico` · 48 · Índices y citas · `acoplamiento-bibliografico-a48` |
+| Acuerdo uniforme | concepto compartido | 24 · Acuerdo y líder · `acuerdo-uniforme-a24` · 70 · Propiedades de acuerdo · `acuerdo-uniforme` |
+| Ada Lovelace | concepto compartido | 01 · Tarjetas y máquinas programables · `ada-lovelace` · 75 · Primeros programas · `ada-lovelace-a75` |
+| AdamW | concepto compartido | 35 · Adam y programación de tasa · `adamw-a35` · 38 · Objetivo y lote · `adamw` |
+| Alan Turing | concepto compartido | 01 · Programa almacenado y tiempo compartido · `alan-turing` · 75 · Modelos de cómputo · `alan-turing-a75` |
+| Alfabeto | usos relacionados, inglés distinto | 01 · Dato e instrucción · `alfabeto-a01` · 13 · Alfabetos y palabras · `alfabeto` |
+| Algoritmo | usos relacionados | 01 · Algoritmo y proceso · `algoritmo` · 10 · Expresiones y variables · `algoritmo-control-de-flujo` |
+| Algoritmo de Euclides | concepto compartido | 04 · Teoría de números · `algoritmo-de-euclides` · 12 · Evaluación de polinomios · `algoritmo-de-euclides-algoritmos-algebraicos` |
+| Aliasing | sentidos distintos, inglés distinto | 11 · Alineación y aliasing · `aliasing` · 17 · Reconstrucción e interpolación · `aliasing-reconstruccion-e-interpolacion` |
+| Almacenamiento y reenvío | usos relacionados | 42 · Conectividad intermitente · `almacenamiento-y-reenvio` · 66 · Servicios de bajo ancho de banda · `almacenamiento-y-reenvio-a66` |
+| Ancla de confianza | concepto compartido | 29 · Certificados y TLS · `ancla-de-confianza-ref-1` · 70 · Verificar cadenas de confianza · `ancla-de-confianza` |
+| Anisotropía | sentidos distintos, inglés distinto | 37 · Espacio de embeddings · `anisotropia` · 76 · Interpolación por kriging · `anisotropia-a76` |
+| Análisis de alias | concepto compartido | 15 · Vectorización y aliasing · `analisis-de-alias-a15` · 26 · Dominios abstractos · `analisis-de-alias` |
+| Análisis de causa raíz | usos relacionados | 57 · Revisión retrospectiva · `analisis-de-causa-raiz-a57` · 73 · Evaluar lecciones aprendidas · `analisis-de-causa-raiz` |
+| Análisis de sensibilidad | usos relacionados | 30 · Replicar un análisis con otra muestra · `analisis-de-sensibilidad-a30` · 48 · Ablaciones y análisis de sensibilidad · `analisis-de-sensibilidad` |
+| Análisis dimensional | concepto compartido | 02 · Unidades y escalas · `analisis-dimensional-a02` · 16 · Ajustar un modelo a mediciones · `analisis-dimensional` |
+| Aprendizaje por imitación | usos relacionados | 39 · Demostraciones e instrucciones · `aprendizaje-por-imitacion-a39` · 41 · SARSA y Q-learning · `aprendizaje-por-imitacion` |
+| Archivo de bloqueo | usos relacionados, inglés distinto | 25 · Dependencias y versiones · `archivo-de-bloqueo` · 48 · Versiones y semillas · `archivo-de-bloqueo-a48` |
+| Argumento complejo | concepto compartido, inglés distinto | 02 · Números complejos y rotación · `argumento-complejo-ref-1` · 49 · Plano complejo · `argumento-complejo` |
+| Arquitectura de von Neumann | concepto compartido | 01 · Programa almacenado y tiempo compartido · `arquitectura-de-von-neumann` · 19 · Von Neumann y Harvard · `arquitectura-de-von-neumann-von-neumann-y-harvard` |
+| Arranque en frío | sentidos distintos, inglés distinto | 36 · Popularidad · `arranque-en-frio` · 48 · Calentamiento y repeticiones · `arranque-en-frio-a48` |
+| Arreglos | concepto compartido, misma área | 11 · Tipos derivados · `arreglos` · 11 · Punteros y arreglos · `arreglos-punteros-y-arreglos` |
+| Aserciones | usos relacionados | 10 · Pruebas automatizadas · `aserciones` · 11 · Aserciones y pruebas · `aserciones-aserciones-y-pruebas` |
+| Asignación aleatoria | concepto compartido | 07 · Aleatorización · `asignacion-aleatoria` · 48 · Controles y repetición · `asignacion-aleatoria-a48` |
+| Asignación de registros | concepto compartido, misma área | 15 · Código muerto · `asignacion-de-registros` · 15 · Asignación de registros y ABI · `asignacion-de-registros-generacion` |
+| Asociatividad | sentidos distintos, inglés distinto | 04 · Operaciones y cierre · `asociatividad-a04` · 19 · Memoria caché · `asociatividad` |
+| Ataque de canal lateral | concepto compartido | 19 · Aislamiento de memoria · `ataque-de-canal-lateral` · 29 · Protocolos estándar y bibliotecas · `ataque-de-canal-lateral-criptografia-aplicada` |
+| Autenticación | usos relacionados, misma área | 29 · Autenticación y autorización · `autenticacion` · 29 · Permisos mínimos · `autenticacion-sistemas-y-redes` |
+| Avro | concepto compartido | 24 · Formatos de mensajes · `avro` · 30 · Formatos analíticos · `avro-a30` |
+| BF16 | concepto compartido | 19 · Unidades tensoriales · `bf16-a19` · 38 · Precisión numérica · `bf16-a38` |
+| BLAS | concepto compartido, inglés distinto | 51 · Julia y despacho múltiple · `blas-a51` · 21 · Colectivas y dominios · `blas` |
+| Banco de pruebas | sentidos distintos, inglés distinto | 18 · Lenguaje de descripción de hardware · `banco-de-pruebas` · 39 · Referencia y rúbrica · `banco-de-pruebas-referencia-y-rubrica` |
+| Banco de pruebas de rendimiento | concepto compartido | 19 · Validar un cuello de botella · `banco-de-pruebas-de-rendimiento` · 48 · Tiempo y memoria · `banco-de-pruebas-de-rendimiento-evaluacion-de-sistemas` |
+| Banco de registros | concepto compartido | 18 · Registro · `banco-de-registros` · 19 · Ruta de datos · `banco-de-registros-ruta-de-datos` |
+| Banderas de estado | concepto compartido | 18 · Unidad aritmético-lógica · `banderas-de-estado` · 19 · Unidad aritmético-lógica · `banderas-de-estado-unidad-aritmetico-logica` |
+| Barras de error | concepto compartido | 31 · Evaluar errores de interpretación · `barras-de-error` · 48 · Diagrama y explicación · `barras-de-error-a48` |
+| Base de datos vectorial | concepto compartido | 23 · Almacenamiento poliglota · `base-de-datos-vectorial` · 38 · Contexto y fuentes · `base-de-datos-vectorial-rag-y-herramientas` |
+| Bash | concepto compartido, inglés distinto | 10 · Línea de comandos · `bash` · 51 · Python y Bash · `bash-a51` · 20 · Shell de Unix · `bash-shell-de-unix` |
+| Bit | usos relacionados | 09 · Bits y alternativas · `bit` · 18 · Binario y hexadecimal · `bit-representacion` |
+| Bloqueo de cardán | concepto compartido | 32 · Estudiar estabilidad de rotaciones · `bloqueo-de-cardan-a32` · 43 · Marcos de referencia · `bloqueo-de-cardan` |
+| Bucle de eventos | usos relacionados | 11 · E/S multiplexada · `bucle-de-eventos` · 27 · JavaScript · `bucle-de-eventos-javascript` |
+| Bus de datos | concepto compartido, inglés distinto | 18 · Componentes de la ruta de datos · `bus-de-datos` · 19 · Bus · `bus-de-datos-bus` |
+| CDCL | concepto compartido | 03 · Satisfacibilidad y resolución · `cdcl-a03` · 33 · Satisfacibilidad booleana · `cdcl` |
+| CMake | concepto compartido | 10 · Compilación automatizada · `cmake-a10` · 11 · Cadena de compilación · `cmake` · 25 · Sistema de compilación · `cmake-sistema-de-compilacion` |
+| CONNECT | sentidos distintos, inglés distinto | 22 · Métodos HTTP · `connect-a22-2` · 42 · Paquetes MQTT · `connect-a42` |
+| CORS | concepto compartido | 27 · Renderizado y rendimiento · `cors` · 71 · Política del mismo origen · `cors-a71` |
+| CPython | concepto compartido | 10 · Comparar modelos de ejecución · `cpython-a10` · 15 · Comparar pausas y rendimiento · `cpython` |
+| CUDA | concepto compartido | 19 · GPU · `cuda` · 21 · Acceso coalescente · `cuda-gpu` |
+| Cambio de contexto | usos relacionados, misma área | 20 · Trampas y cambio de contexto · `cambio-de-contexto` · 20 · PID y estados · `cambio-de-contexto-pid-y-estados` |
+| Canal confidencial | sentidos distintos, inglés distinto | 69 · Canal protegido · `canal-confidencial` · 74 · Cultura de reporte · `canal-confidencial-cultura-de-reporte` |
+| Canal cuántico | concepto compartido, misma área | 46 · Teleportación y canales · `canal-cuantico-a46` · 46 · Descoherencia · `canal-cuantico` |
+| Canal de comunicación | sentidos distintos, inglés distinto | 09 · Ruido y errores · `canal-de-comunicacion` · 67 · Principales y mensajes · `canal-de-comunicacion-a67` · 72 · Divulgación coordinada · `canal-de-comunicacion-a72` |
+| Carga cognitiva | concepto compartido | 44 · Atención y memoria · `carga-cognitiva-cognicion` · 47 · Modelos mentales · `carga-cognitiva-a47` |
+| Cargador de arranque | usos relacionados | 20 · Proceso de arranque de Linux · `cargador-de-arranque` · 42 · Máquinas de estados · `cargador-de-arranque-maquinas-de-estados` |
+| Cassandra | concepto compartido, misma área, inglés distinto | 23 · Documentos y columnas · `cassandra-a23` · 23 · Medir conflictos y disponibilidad · `cassandra` |
+| Charles Babbage | concepto compartido | 01 · Tarjetas y máquinas programables · `charles-babbage` · 75 · Tabulación mecánica · `charles-babbage-a75` |
+| Ciclo hamiltoniano | concepto compartido, inglés distinto | 04 · Caminos y ciclos · `ciclo-hamiltoniano-a04` · 12 · Dijkstra y árboles de expansión · `ciclo-hamiltoniano` |
+| Cinemática inversa | concepto compartido | 32 · Animación esquelética y simulación · `cinematica-inversa-a32` · 43 · Cinemática directa e inversa · `cinematica-inversa` |
+| Circuito integrado | concepto compartido | 01 · Programa almacenado y tiempo compartido · `circuito-integrado` · 18 · Síntesis en FPGA · `circuito-integrado-diseno-digital` |
+| Clang | concepto compartido, misma área | 11 · Compilador · `clang` · 11 · Compiladores de C · `clang-compiladores-de-c` · 15 · Bytecode · `clang-bytecode` |
+| Claude Shannon | concepto compartido | 09 · Bits y alternativas · `claude-shannon` · 75 · Autómatas y circuitos · `claude-shannon-a75` |
+| Clausura transitiva | concepto compartido, misma área | 04 · Relaciones de equivalencia · `clausura-transitiva` · 04 · Relaciones · `clausura-transitiva-relaciones` |
+| Cláusula de Horn | usos relacionados | 03 · Comparar pruebas de insatisfacibilidad · `clausula-de-horn` · 51 · Hechos y consultas · `clausula-de-horn-a51` |
+| Cobertura de código | concepto compartido | 11 · Aserciones y pruebas · `cobertura-de-codigo` · 25 · Unitarias e integración · `cobertura-de-codigo-unitarias-e-integracion` |
+| Cociente incremental | concepto compartido | 02 · Estimar una tasa de crecimiento · `cociente-incremental-ref-1` · 05 · Pendiente · `cociente-incremental` |
+| Coherencia de caché | concepto compartido, misma área | 19 · Memoria caché · `coherencia-de-cache` · 19 · Coherencia y consistencia · `coherencia-de-cache-coherencia-y-consistencia` |
+| Cola | usos relacionados | 10 · Tipo abstracto de datos · `cola` · 12 · Pilas, colas y deques · `cola-pilas-colas-y-deques` |
+| Coloreado de grafos | usos relacionados | 13 · Lista de problemas NP-completos · `coloreado-de-grafos` · 15 · Asignación de registros · `coloreado-de-grafos-asignacion-de-registros` |
+| Coma flotante | usos relacionados, inglés distinto | 11 · Especificadores de conversión · `coma-flotante` · 18 · Punto fijo y flotante IEEE 754 · `coma-flotante-punto-fijo-y-flotante-ieee-754` |
+| Combinaciones | sentidos distintos, inglés distinto | 04 · Permutaciones y combinaciones · `combinaciones` · 11 · Punteros y arreglos · `combinaciones-punteros-y-arreglos` |
+| Comparar e intercambiar | concepto compartido | 19 · Instrucciones atómicas · `comparar-e-intercambiar` · 21 · Atómicos y orden de memoria · `comparar-e-intercambiar-sincronizacion` |
+| Compatibilidad electromagnética | usos relacionados | 58 · Cualificación ambiental · `compatibilidad-electromagnetica-a58` · 69 · Interferencia electromagnética · `compatibilidad-electromagnetica` |
+| Competencia profesional | concepto compartido | 57 · Práctica profesional · `competencia-profesional` · 47 · Responsabilidad · `competencia-profesional-a47` |
+| Compilación cruzada | concepto compartido | 15 · Medir calidad del código emitido · `compilacion-cruzada` · 42 · Actualizaciones con reversión · `compilacion-cruzada-firmware` |
+| Compilación reproducible | concepto compartido | 11 · Reproducir fallos entre compiladores · `compilacion-reproducible` · 25 · Compilaciones reproducibles · `compilacion-reproducible-compilaciones-reproducibles` |
+| Complemento a dos | usos relacionados | 11 · Rango y representación · `complemento-a-dos` · 18 · Representaciones con signo · `complemento-a-dos-representaciones-con-signo` |
+| Completitud funcional | concepto compartido, misma área | 18 · Minimización lógica · `completitud-funcional` · 18 · Universalidad · `completitud-funcional-a18` |
+| Comprobación de límites | concepto compartido | 11 · Arreglos · `comprobacion-de-limites` · 71 · Límites de objetos · `comprobacion-de-limites-limites-de-objetos` |
+| Compromiso sesgo-varianza | concepto compartido, misma área | 34 · Sesgo, varianza y regularización · `compromiso-sesgo-varianza` · 34 · Generalización · `compromiso-sesgo-varianza-generalizacion` |
+| Comunicación entre procesos | concepto compartido | 11 · Descriptores y llamadas al sistema · `comunicacion-entre-procesos` · 20 · Creación, ejecución y espera · `comunicacion-entre-procesos-creacion-ejecucion-y-espera` |
+| Comunidad de práctica | concepto compartido | 59 · Conocimiento tácito · `comunidad-de-practica` · 47 · Comunidades · `comunidad-de-practica-a47` |
+| Concatenación | usos relacionados | 10 · Cadena de caracteres · `concatenacion` · 13 · Alfabetos y palabras · `concatenacion-alfabetos-y-palabras` |
+| Condición de carrera | concepto compartido, misma área | 21 · Intercalado y carreras · `condicion-de-carrera` · 21 · Sección crítica · `condicion-de-carrera-sincronizacion` |
+| Condición de salida | usos relacionados | 10 · Prueba de escritorio · `condicion-de-salida-ref-1` · 26 · Invariantes de bucle · `condicion-de-salida` |
+| Conjunto de trabajo | usos relacionados | 19 · Localidad · `conjunto-de-trabajo` · 20 · Algoritmos de reemplazo de páginas · `conjunto-de-trabajo-algoritmos-de-reemplazo-de-paginas` |
+| Conjunto numerable | concepto compartido, misma área | 04 · Teoría de conjuntos · `conjunto-numerable` · 04 · Cardinalidad y diagonalización · `conjunto-numerable-aplicaciones` |
+| Consistencia secuencial | usos relacionados | 19 · Modelo de consistencia de memoria · `consistencia-secuencial` · 24 · Consistencia eventual y linealizabilidad · `consistencia-secuencial-consistencia-eventual-y-linealizabilidad` |
+| Contador de programa | concepto compartido | 18 · Componentes de la ruta de datos · `contador-de-programa` · 19 · Unidad de control · `contador-de-programa-unidad-de-control` |
+| Contenedor | sentidos distintos, inglés distinto | 25 · Modelo C4 · `contenedor-a25` · 28 · Imagen y proceso · `contenedor` |
+| Conteo de referencias | usos relacionados | 11 · Propiedad de la memoria · `conteo-de-referencias` · 15 · Recolección de basura · `conteo-de-referencias-recoleccion-de-basura` |
+| Contrabalanceo | usos relacionados | 31 · Experimentos controlados · `contrabalanceo` · 47 · Medir aprendizaje diferido · `contrabalanceo-a47` |
+| Contraejemplo | usos relacionados | 03 · Prueba directa y contrapositiva · `contraejemplo` · 48 · Conjetura y contraejemplo · `contraejemplo-trabajo-teorico` |
+| Contraejemplo mínimo | usos relacionados | 12 · Demostrar corrección o hallar contraejemplo · `contraejemplo-minimo` · 48 · Conjetura y contraejemplo · `contraejemplo-minimo-a48` |
+| Control cableado | concepto compartido, inglés distinto | 18 · Unidad de control · `control-cableado` · 19 · Unidad de control · `control-cableado-unidad-de-control` |
+| Control de flujo | sentidos distintos, inglés distinto | 19 · Tipos de instrucciones · `control-de-flujo-tipos-de-instrucciones` · 22 · TCP · `control-de-flujo-tcp` |
+| Control de versiones | concepto compartido | 10 · Git y diferencias · `control-de-versiones` · 25 · Dependencias y versiones · `control-de-versiones-construccion` |
+| Controlabilidad | sentidos distintos | 56 · Severidad · `controlabilidad-a56` · 43 · Espacio de estados · `controlabilidad` |
+| Controlador de interrupciones | usos relacionados, inglés distinto | 19 · Interrupción · `controlador-de-interrupciones` · 20 · Excepciones e interrupciones · `controlador-de-interrupciones-excepciones-e-interrupciones` |
+| Convención de llamada | usos relacionados | 11 · Interfaz binaria de aplicación · `convencion-de-llamada` · 19 · Saltos, pila y llamadas · `convencion-de-llamada-saltos-pila-y-llamadas` |
+| Convolución | usos relacionados | 35 · Red neuronal convolucional · `convolucion-red-neuronal-convolucional` · 40 · Intensidad e histograma · `convolucion-vision-clasica` |
+| Cookie de sesión | concepto compartido | 27 · Sesiones y permisos · `cookie-de-sesion-a27` · 68 · Estado de sesión · `cookie-de-sesion` |
+| Copia cero | usos relacionados | 19 · Medir coste de transferencias · `copia-cero` · 20 · E/S asíncrona · `copia-cero-e-s-asincrona` |
+| Coq | concepto compartido | 03 · Asistentes de demostración · `coq` · 26 · Tácticas · `coq-demostracion-asistida` |
+| Correspondencia de Curry-Howard | concepto compartido | 03 · Lógica de Hoare · `correspondencia-de-curry-howard` · 26 · Tácticas · `correspondencia-de-curry-howard-demostracion-asistida` |
+| Coste unitario | sentidos distintos | 12 · Conteo de operaciones · `coste-unitario` · 28 · Consumo y coste · `coste-unitario-a28` |
+| Criterio de salida | usos relacionados | 58 · Criterios de aceptación · `criterio-de-salida-a58` · 71 · Criterio verificable · `criterio-de-salida` |
+| Criterion | sentidos distintos, inglés distinto | 11 · Pruebas unitarias en C · `criterion` · 55 · Microbenchmarks · `criterion-microbenchmarks` |
+| Cuantización | usos relacionados, inglés distinto | 17 · Muestreo y cuantización · `cuantizacion` · 38 · Cuantización y QLoRA · `cuantizacion-adaptacion` |
+| CycloneDX | concepto compartido | 28 · SBOM · `cyclonedx-a28` · 71 · SBOM · `cyclonedx` |
+| Cálculo lambda | concepto compartido, misma área | 14 · Programación funcional · `calculo-lambda-programacion-funcional` · 14 · Alcance y clausuras · `calculo-lambda-semantica` |
+| Cámara de eco | concepto compartido, inglés distinto | 61 · Estudiar sesgo de participación · `camara-de-eco-a61` · 47 · Difusión de información · `camara-de-eco` |
+| Código Gray | concepto compartido | 17 · Modulación digital · `codigo-gray-a17` · 18 · Cuantificar pérdidas de precisión · `codigo-gray` |
+| Código de salida | usos relacionados | 11 · Función main · `codigo-de-salida` · 20 · Terminación de procesos · `codigo-de-salida-terminacion-de-procesos` |
+| D* Lite | concepto compartido | 33 · Replanificar ante un cambio · `d-lite` · 43 · Planificación de rutas · `d-lite-a43` |
+| DPLL | concepto compartido, inglés distinto | 03 · Satisfacibilidad y resolución · `dpll-a03` · 33 · Satisfacibilidad booleana · `dpll` |
+| DRAM | concepto compartido | 18 · SRAM, DRAM y refresco · `dram` · 19 · Memoria principal · `dram-memoria-principal` |
+| Datalog | concepto compartido | 51 · Datalog · `datalog-a51-2` · 33 · Ontologías y grafos · `datalog` |
+| Decibelio | concepto compartido | 02 · Escalas logarítmicas · `decibelio` · 17 · PCM y decibelios · `decibelio-pcm-y-decibelios` |
+| Decodificación | usos relacionados, inglés distinto | 18 · Ciclo de instrucción · `decodificacion-a18` · 19 · Ciclo de instrucción · `decodificacion` |
+| Demostración matemática | concepto compartido | 03 · Contradicción e inducción fuerte · `demostracion-matematica` · 48 · Lema y demostración · `demostracion-matematica-trabajo-teorico` |
+| Denominador común | usos relacionados | 02 · Fracciones y decimales · `denominador-comun-ref-1` · 50 · Racionales exactos · `denominador-comun` |
+| Dependencia crítica | usos relacionados | 29 · Continuidad y recuperación · `dependencia-critica-ref-1` · 74 · Gestión de terceros · `dependencia-critica` |
+| Dependencia funcional | sentidos distintos | 23 · Dependencias y formas normales · `dependencia-funcional` · 58 · Subsistemas · `dependencia-funcional-a58` |
+| Dependencia transitiva | sentidos distintos | 23 · Dependencias y formas normales · `dependencia-transitiva-a23` · 25 · Dependencias y versiones · `dependencia-transitiva-a25` · 71 · Inventario de componentes · `dependencia-transitiva` |
+| Derivada parcial | concepto compartido, misma área | 05 · Derivada · `derivada-parcial` · 05 · Derivadas parciales · `derivada-parcial-varias-variables` |
+| Desarrollo guiado por pruebas | concepto compartido | 10 · Pruebas automatizadas · `desarrollo-guiado-por-pruebas` · 25 · Mutación y pruebas de modelos · `desarrollo-guiado-por-pruebas-mutacion-y-pruebas-de-modelos` |
+| Desbordamiento con signo | usos relacionados, misma área, inglés distinto | 11 · Desbordamiento de entero · `desbordamiento-con-signo` · 11 · Casos típicos · `desbordamiento-con-signo-casos-tipicos` · 18 · Complemento a dos · `desbordamiento-con-signo-complemento-a-dos` |
+| Desbordamiento de búfer | concepto compartido | 11 · Búferes de entrada · `desbordamiento-de-bufer` · 29 · Validación de entradas · `desbordamiento-de-bufer-seguridad-de-software` |
+| Descriptor de archivo | concepto compartido | 11 · Descriptores y llamadas al sistema · `descriptor-de-archivo` · 20 · Inodos y enlaces · `descriptor-de-archivo-inodos-y-enlaces` |
+| Desfase de reloj | sentidos distintos, inglés distinto | 18 · Diagramas temporales · `desfase-de-reloj-a18` · 73 · Línea temporal · `desfase-de-reloj` |
+| Desigualdad de Hoeffding | usos relacionados | 07 · Desigualdades de concentración · `desigualdad-de-hoeffding` · 34 · Aprendizaje PAC · `desigualdad-de-hoeffding-a34` |
+| Desplazador de barril | concepto compartido | 18 · ALU y comparador · `desplazador-de-barril` · 19 · Unidad aritmético-lógica · `desplazador-de-barril-unidad-aritmetico-logica` |
+| Desplazamientos | sentidos distintos, inglés distinto | 02 · Transformaciones de gráficas · `desplazamientos` · 11 · Operadores a nivel de bits · `desplazamientos-operadores-a-nivel-de-bits` |
+| Detección de objetos | concepto compartido, misma área | 40 · Filtros y bordes · `deteccion-de-objetos` · 40 · Detección y segmentación · `deteccion-de-objetos-reconocimiento` |
+| Deuda técnica | concepto compartido, misma área | 25 · Convenciones · `deuda-tecnica` · 25 · Deuda técnica y sistemas heredados · `deuda-tecnica-mantenimiento` |
+| DevOps | concepto compartido | 25 · Tareas y versiones · `devops` · 28 · Pruebas automáticas · `devops-entrega` |
+| Diagrama de Bode | concepto compartido | 16 · Realimentación y estabilidad · `diagrama-de-bode-a16` · 43 · Espacio de estados · `diagrama-de-bode` |
+| Difusión de innovaciones | concepto compartido | 59 · Evaluar adopción tecnológica · `difusion-de-innovaciones` · 66 · Medir brechas de adopción · `difusion-de-innovaciones-a66` |
+| Dilema del prisionero | concepto compartido | 52 · Estrategias dominantes · `dilema-del-prisionero-a52` · 41 · Juegos matriciales · `dilema-del-prisionero` |
+| Dirección de retorno | concepto compartido | 15 · Marcos de llamada · `direccion-de-retorno` · 19 · Pila de llamadas · `direccion-de-retorno-pila-de-llamadas` |
+| Diseño centrado en el usuario | concepto compartido, misma área | 31 · Tareas y contexto · `diseno-centrado-en-el-usuario` · 31 · Modelos mentales · `diseno-centrado-en-el-usuario-interaccion` |
+| Diseño de experimentos | usos relacionados | 08 · Búsqueda en rejilla · `diseno-de-experimentos` · 48 · Controles y repetición · `diseno-de-experimentos-diseno-experimental` |
+| Diseño factorial | usos relacionados | 08 · Búsqueda en rejilla · `diseno-factorial` · 48 · Ablaciones y análisis de sensibilidad · `diseno-factorial-a48` |
+| Distancia de edición | concepto compartido, misma área, inglés distinto | 12 · Divide y vencerás · `distancia-de-edicion` · 12 · Tries y prefijos · `distancia-de-edicion-cadenas` |
+| Distancia euclídea | concepto compartido | 02 · Puntos y distancias · `distancia-euclidea-a02` · 06 · Espacios duales · `distancia-euclidea` |
+| Distribución conjunta | usos relacionados | 07 · Densidades y distribuciones conjuntas · `distribucion-conjunta-a07` · 67 · Distribuciones de probabilidad · `distribucion-conjunta` |
+| Distribución uniforme | usos relacionados, inglés distinto | 07 · Densidades y distribuciones conjuntas · `distribucion-uniforme` · 67 · Distribuciones de probabilidad · `distribucion-uniforme-a67` |
+| División euclídea | concepto compartido | 02 · Divisibilidad y múltiplos · `division-euclidea` · 04 · Cociente y resto · `division-euclidea-cociente-y-resto` |
+| E/S asíncrona | concepto compartido | 11 · E/S multiplexada · `e-s-asincrona` · 20 · E/S asíncrona y colas · `e-s-asincrona-e-s-asincrona-y-colas` |
+| EDSAC | concepto compartido | 01 · Programa almacenado y tiempo compartido · `edsac` · 19 · Programa almacenado · `edsac-a19` |
+| EDVAC | concepto compartido | 19 · Programa almacenado · `edvac` · 75 · Primeras máquinas electrónicas · `edvac-a75` |
+| ENIAC | concepto compartido | 01 · Programa almacenado y tiempo compartido · `eniac` · 75 · Primeras máquinas electrónicas · `eniac-a75` |
+| Efector final | concepto compartido, misma área, inglés distinto | 43 · Cinemática directa e inversa · `efector-final-a43` · 43 · Pinzas y objetos · `efector-final` |
+| Eficiencia paralela | concepto compartido | 19 · Ley de Amdahl · `eficiencia-paralela` · 21 · Escalado fuerte y débil · `eficiencia-paralela-escalado-fuerte-y-debil` |
+| Enlace simbólico | concepto compartido | 10 · Archivos y rutas · `ref-10-7313-0` · 20 · Inodos y enlaces · `enlace-simbolico` |
+| Enlazador | concepto compartido | 11 · Cadena de compilación · `enlazador` · 15 · Bytecode · `enlazador-generacion` |
+| Entropía conjunta | concepto compartido | 09 · Sorpresa y entropía · `entropia-conjunta` · 67 · Identidades de información · `entropia-conjunta-a67` |
+| Entropía cruzada | usos relacionados | 09 · Sorpresa y entropía · `entropia-cruzada` · 37 · Entropía cruzada y perplejidad · `entropia-cruzada-salida` |
+| Erlang | concepto compartido, inglés distinto | 14 · Comparar expresividad con un caso común · `erlang` · 51 · Erlang y Elixir · `erlang-a51` |
+| Error cuadrático medio | usos relacionados | 07 · Sesgo y variabilidad · `error-cuadratico-medio-a07` · 34 · Cuantificar incertidumbre de una comparación · `error-cuadratico-medio` |
+| Error de omisión | sentidos distintos, inglés distinto | 24 · Mensajes y fallos parciales · `error-de-omision` · 36 · Comparar familias de errores · `error-de-omision-a36` |
+| Escalado de Dennard | concepto compartido | 16 · Contrastar límites físicos de escalado · `escalado-de-dennard-a16` · 19 · Latencia y rendimiento sostenido · `escalado-de-dennard` |
+| Escenario de pérdida | usos relacionados | 56 · Análisis STPA · `escenario-de-perdida-a56` · 74 · Probabilidad e impacto · `escenario-de-perdida` |
+| Escritura diferida | usos relacionados | 19 · Políticas de escritura · `escritura-diferida` · 20 · Caché de páginas · `escritura-diferida-cache-de-paginas` |
+| Esquema explícito | sentidos distintos, inglés distinto | 30 · Esquemas y tipos · `esquema-explicito` · 63 · Discretización temporal · `esquema-explicito-a63` |
+| Estabilidad de Lyapunov | concepto compartido | 05 · Estabilidad y rigidez · `estabilidad-de-lyapunov-a05` · 43 · Estabilidad · `estabilidad-de-lyapunov` |
+| Estado de creencia | concepto compartido | 33 · Observabilidad parcial · `estado-de-creencia-a33` · 41 · Observabilidad parcial · `estado-de-creencia` |
+| Estado de proceso | usos relacionados, inglés distinto | 20 · PID y estados · `estado-de-proceso-a20` · 73 · Forense de memoria · `estado-de-proceso` |
+| Estado de revocación | concepto compartido, inglés distinto | 29 · Certificados y TLS · `estado-de-revocacion-ref-1` · 69 · Cadena de certificados · `estado-de-revocacion` |
+| Estadística descriptiva | concepto compartido | 07 · Población y muestra · `estadistica-descriptiva` · 30 · Descripción de variables · `estadistica-descriptiva-exploracion` |
+| Estructura de arreglos | usos relacionados, inglés distinto | 10 · Evaluar representaciones alternativas · `estructura-de-arreglos` · 11 · Diseño orientado a datos · `estructura-de-arreglos-diseno-orientado-a-datos` |
+| Evaluación de expresiones | usos relacionados, inglés distinto | 02 · Expresión algebraica · `evaluacion-de-expresiones` · 10 · Expresión · `evaluacion-de-expresiones-expresion` |
+| Evidencia negativa | usos relacionados | 03 · Pregunta y evidencia · `evidencia-negativa` · 48 · Línea base y evidencia · `evidencia-negativa-a48` |
+| Expresiones regulares | concepto compartido, inglés distinto | 10 · Automatización con pruebas · `expresiones-regulares` · 51 · Expresiones regulares · `expresiones-regulares-a51-2` |
+| FCFS | usos relacionados, inglés distinto | 77 · Secuenciación de tareas · `fcfs-a77` · 20 · Colas de listos · `fcfs` |
+| FIFO | usos relacionados, inglés distinto | 19 · Políticas de reemplazo · `fifo` · 20 · Algoritmos de reemplazo de páginas · `fifo-algoritmos-de-reemplazo-de-paginas` |
+| FP8 | concepto compartido | 19 · Unidades tensoriales · `fp8-a19` · 38 · Precisión numérica · `fp8-a38` |
+| FPGA | concepto compartido | 18 · Síntesis en FPGA · `fpga` · 19 · Bloques y memoria local · `fpga-aceleradores` |
+| Factor de conocimiento | concepto compartido | 29 · Factores de autenticación · `factor-de-conocimiento-ref-1` · 68 · Factores de autenticación · `factor-de-conocimiento` |
+| Factor de posesión | concepto compartido | 29 · Factores de autenticación · `factor-de-posesion-ref-1` · 68 · Factores de autenticación · `factor-de-posesion` |
+| Falsa aceptación | sentidos distintos | 39 · Evaluar fallos de supervisión en simulación · `falsa-aceptacion-a39` · 68 · Medir errores de vinculación · `falsa-aceptacion` |
+| Falso rechazo | sentidos distintos, inglés distinto | 39 · Evaluar fallos de supervisión en simulación · `falso-rechazo-a39` · 68 · Medir errores de vinculación · `falso-rechazo` |
+| Familia exec | concepto compartido, inglés distinto | 11 · Procesos desde C · `familia-exec` · 20 · Creación, ejecución y espera · `familia-exec-creacion-ejecucion-y-espera` |
+| Forma canónica | sentidos distintos, inglés distinto | 14 · Expresión y valor · `forma-canonica-a14` · 18 · Mapas de Karnaugh · `forma-canonica` |
+| Formato ELF | concepto compartido, misma área | 11 · Enlace y símbolos · `formato-elf` · 15 · Asignación de registros y ABI · `formato-elf-asignacion-de-registros-y-abi` · 15 · Clausuras · `formato-elf-ejecucion` |
+| Fotolitografía | concepto compartido | 16 · Inversor CMOS · `fotolitografia` · 18 · Circuito integrado · `fotolitografia-circuito-integrado` |
+| Fragmentación | sentidos distintos, inglés distinto | 11 · Arenas y fragmentación · `fragmentacion` · 20 · Tablas multinivel y fallos · `fragmentacion-tablas-multinivel-y-fallos` · 24 · Distribución por rango · `fragmentacion-particion` |
+| Frama-C | concepto compartido, misma área | 26 · Lógica de separación · `frama-c` · 26 · Medir precisión frente a coste · `frama-c-a26` |
+| Frecuencia de reporte | sentidos distintos, inglés distinto | 61 · Medir autonomía de uso · `frecuencia-de-reporte-a61` · 74 · Medidas de cultura · `frecuencia-de-reporte` |
+| Fuente primaria | usos relacionados, inglés distinto | 45 · Procedencia de afirmaciones · `fuente-primaria-a45` · 73 · Origen de evidencia · `fuente-primaria` |
+| Funciones recursivas | usos relacionados, inglés distinto | 13 · Cálculo lambda · `funciones-recursivas` · 75 · Fundadores de la computabilidad · `funciones-recursivas-a75` |
+| Función | sentidos distintos, misma área, inglés distinto | 02 · Dominio y rango · `funcion` · 02 · Inversa y funciones por tramos · `funcion-inversa-y-funciones-por-tramos` · 10 · Funciones y recursión · `funcion-control-de-flujo` |
+| Función inyectiva | concepto compartido | 02 · Función · `funcion-inyectiva` · 04 · Inyección y sobreyección · `funcion-inyectiva-aplicaciones` |
+| Función sobreyectiva | concepto compartido | 02 · Función · `funcion-sobreyectiva` · 04 · Inyección y sobreyección · `funcion-sobreyectiva-aplicaciones` |
+| Fuzzing | concepto compartido | 11 · Probar analizadores con datos generados · `fuzzing` · 25 · Medir defectos detectados por técnica · `fuzzing-medir-defectos-detectados-por-tecnica` · 29 · Diseño seguro y revisión · `fuzzing-seguridad-de-software` |
+| GCC | concepto compartido, misma área | 11 · Compilador · `gcc` · 11 · Compiladores de C · `gcc-compiladores-de-c` · 15 · Medir calidad del código emitido · `gcc-medir-calidad-del-codigo-emitido` |
+| GELU | concepto compartido | 35 · Funciones rectificadas · `gelu-a35` · 37 · Funciones de activación del MLP · `gelu` |
+| GPGPU | concepto compartido, inglés distinto | 19 · CPU y GPU · `gpgpu-a19` · 21 · Analizar trazas de ejecución · `gpgpu` |
+| GPTQ | concepto compartido, misma área | 38 · Cuantización · `gptq` · 38 · Cuantización de pesos · `gptq-a38` |
+| Ganancia de información | usos relacionados, inglés distinto | 34 · Árbol de decisión · `ganancia-de-informacion` · 41 · Medir el valor de información adicional · `ganancia-de-informacion-a41` |
+| Gestión de incidentes | usos relacionados | 28 · Presupuesto de error e incidentes · `gestion-de-incidentes` · 59 · Gestión de problemas · `gestion-de-incidentes-a59` |
+| Go | concepto compartido, inglés distinto | 14 · Procedimientos · `go` · 51 · Go y Zig · `go-a51` |
+| Grace Hopper | concepto compartido | 01 · Programa almacenado y tiempo compartido · `grace-hopper` · 75 · Compilación inicial · `grace-hopper-a75` |
+| Gradiente | concepto compartido, misma área | 05 · Derivada · `gradiente` · 05 · Derivadas parciales · `gradiente-varias-variables` |
+| Grado de un vértice | concepto compartido, misma área | 04 · Vértices y aristas · `ref-04-6673-0` · 04 · Árboles y conectividad · `grado-de-un-vertice` |
+| GraphQL | concepto compartido | 51 · GraphQL · `graphql-a51-2` · 27 · Evolución de esquemas · `graphql` |
+| Gymnasium | concepto compartido, misma área, inglés distinto | 41 · Acciones y recompensa · `gymnasium-a41` · 41 · Evaluar estabilidad entre semillas · `gymnasium` |
+| HNSW | concepto compartido, inglés distinto | 36 · Recuperación densa e híbrida · `hnsw-a36` · 38 · Búsqueda aproximada de vecinos · `hnsw` |
+| Hacia cero | usos relacionados | 02 · Redondeo dirigido · `hacia-cero` · 18 · Redondeo en IEEE 754 · `hacia-cero-redondeo-en-ieee-754` |
+| Haskell | concepto compartido | 14 · Funciones de orden superior · `haskell` · 51 · Haskell y Clojure · `haskell-a51` |
+| Helgrind | concepto compartido, inglés distinto | 11 · Valgrind · `helgrind` · 21 · Reproducir un intercalado fallido · `helgrind-reproducir-un-intercalado-fallido` |
+| Herencia de permisos | concepto compartido | 29 · Permisos mínimos · `herencia-de-permisos-ref-1` · 68 · Listas de control de acceso · `herencia-de-permisos` |
+| Homofilia | concepto compartido | 61 · Estudiar sesgo de participación · `homofilia` · 47 · Grafos sociales · `homofilia-a47` |
+| HyperLogLog | concepto compartido, misma área | 12 · Estimar falsos positivos · `hyperloglog` · 12 · Flujos de datos y resúmenes · `hyperloglog-a12` |
+| IEEE 754 | concepto compartido | 18 · Coma flotante · `ieee-754` · 75 · IEEE Standards Association · `ieee-754-a75` |
+| IEEE 802.11 | concepto compartido | 22 · Conmutación, VLAN y Wi-Fi · `ieee-802-11` · 75 · IEEE Standards Association · `ieee-802-11-a75` |
+| IRI | concepto compartido | 36 · Entidades y enlaces · `iri` · 65 · URI · `iri-a65` |
+| Idempotencia | sentidos distintos | 06 · Proyectores y regularización · `idempotencia-a06` · 18 · Axiomas del álgebra de Boole · `idempotencia` · 27 · Evolución de esquemas · `idempotencia-evolucion-de-esquemas` |
+| Identidad declarada | concepto compartido | 29 · Autenticación y autorización · `identidad-declarada-ref-1` · 68 · Sujeto e identificador · `identidad-declarada` |
+| Influencia social | usos relacionados | 64 · Vecindad local · `influencia-social` · 47 · Difusión de información · `influencia-social-a47` |
+| Información | sentidos distintos, inglés distinto | 01 · Símbolo y referente · `informacion` · 20 · Categorías de llamadas · `informacion-categorias-de-llamadas` |
+| Inmutabilidad | concepto compartido, misma área | 14 · Programación funcional · `inmutabilidad` · 14 · Modelar propiedad de recursos compartidos · `inmutabilidad-gestion-de-recursos` |
+| Integración continua | concepto compartido | 10 · Revisión de código · `integracion-continua` · 25 · Iteraciones y entregas · `integracion-continua-iteraciones-y-entregas` |
+| Interfaz de línea de comandos | concepto compartido | 10 · Terminal y argumentos · `interfaz-de-linea-de-comandos` · 31 · Medir velocidad y errores · `interfaz-de-linea-de-comandos-interaccion` |
+| Interfaz e implementación | usos relacionados, inglés distinto | 10 · Tipo abstracto de datos · `interfaz-e-implementacion` · 11 · Organización de un programa en varios archivos · `interfaz-e-implementacion-organizacion-de-un-programa-en-varios-archivos` |
+| Intervalo de predicción | usos relacionados | 38 · Ajustar curvas a varias escalas pequeñas · `intervalo-de-prediccion` · 48 · Percentiles y variabilidad · `intervalo-de-prediccion-a48` |
+| Invariante de bucle | concepto compartido | 03 · Invariantes · `invariante-de-bucle-a03` · 10 · Repetición · `invariante-de-bucle` · 12 · Corrección de algoritmos · `invariante-de-bucle-correccion-de-algoritmos` · 26 · Invariantes de bucle · `invariante-de-bucle-prueba-de-programas` |
+| Inversión de prioridades | usos relacionados | 20 · Planificación en tiempo real · `inversion-de-prioridades` · 42 · Prioridades e inversión · `inversion-de-prioridades-prioridades-e-inversion` |
+| Isabelle | concepto compartido, inglés distinto | 03 · Mecanizar una prueba · `isabelle-a03` · 26 · Tácticas · `isabelle` |
+| JSON | concepto compartido | 51 · JSON y TOML · `json-a51` · 27 · Recursos y JSON · `json` |
+| JavaScript | concepto compartido | 14 · Funciones de orden superior · `javascript` · 27 · DOM y eventos · `javascript-web` |
+| Jerarquía de roles | concepto compartido | 29 · Roles y atributos · `jerarquia-de-roles-ref-1` · 68 · Control por roles · `jerarquia-de-roles` |
+| Kotlin | concepto compartido, inglés distinto | 51 · Kotlin y nulabilidad · `kotlin-a51` · 27 · Android · `kotlin` |
+| LINPACK | usos relacionados | 19 · Validar un cuello de botella · `linpack-a19` · 21 · Nodo y clúster · `linpack` |
+| LLVM IR | concepto compartido, inglés distinto | 15 · SSA y dominadores · `llvm-ir` · 51 · Julia y despacho múltiple · `llvm-ir-a51` |
+| LOINC | concepto compartido | 45 · Terminologías · `loinc` · 66 · Terminologías clínicas · `loinc-a66` |
+| LRU | usos relacionados, inglés distinto | 19 · Políticas de reemplazo · `lru` · 20 · Algoritmos de reemplazo de páginas · `lru-algoritmos-de-reemplazo-de-paginas` |
+| LaTeX | concepto compartido | 51 · LaTeX y macros · `latex-a51` · 48 · Informe técnico · `latex` |
+| Latch SR | usos relacionados, inglés distinto | 18 · Biestables · `latch-sr` · 19 · Biestable · `latch-sr-biestable` |
+| Lean | concepto compartido, misma área, inglés distinto | 03 · Mecanizar una prueba · `lean-a03` · 03 · Asistentes de demostración · `lean` · 26 · Tácticas · `lean-demostracion-asistida` |
+| Lema | concepto compartido, inglés distinto | 03 · Hipótesis y conclusión · `lema-a03` · 48 · Lema y demostración · `lema` |
+| Ley de Gustafson | concepto compartido | 19 · Ley de Amdahl · `ley-de-gustafson-a19` · 21 · Robo de trabajo · `ley-de-gustafson` |
+| Ley de Little | concepto compartido | 07 · Procesos de Poisson y colas · `ley-de-little-a07` · 22 · Evaluar percentiles extremo a extremo · `ley-de-little` |
+| Ley de potencias | usos relacionados | 64 · Distribución de grados · `ley-de-potencias-a64` · 47 · Grafos sociales · `ley-de-potencias` |
+| Leyes de De Morgan | usos relacionados | 03 · Tablas y equivalencias · `leyes-de-de-morgan-a03` · 18 · Tablas y leyes de De Morgan · `leyes-de-de-morgan` |
+| Limpieza de datos | concepto compartido, misma área | 30 · Linaje y contratos de datos · `limpieza-de-datos` · 30 · Almacenes y lagos de datos · `limpieza-de-datos-analitica` |
+| Linux | usos relacionados, inglés distinto | 01 · Internet, software libre y nube · `linux` · 20 · Núcleo monolítico · `linux-nucleo-monolitico` |
+| Llamada al sistema | concepto compartido | 11 · Descriptores y llamadas al sistema · `llamada-al-sistema` · 20 · Llamadas al sistema · `llamada-al-sistema-llamadas-al-sistema` |
+| Localidad espacial | concepto compartido | 12 · Medir influencia de la localidad · `localidad-espacial` · 19 · Localidad de referencia · `localidad-espacial-localidad-de-referencia` |
+| Localidad temporal | concepto compartido | 12 · Medir influencia de la localidad · `localidad-temporal` · 19 · Localidad de referencia · `localidad-temporal-localidad-de-referencia` |
+| Macros | usos relacionados | 11 · Preprocesador de C · `macros` · 14 · Funciones de orden superior · `macros-funciones-de-orden-superior` |
+| Make | concepto compartido | 11 · Cadena de compilación · `make` · 25 · Sistema de compilación · `make-sistema-de-compilacion` |
+| Makefile | concepto compartido, misma área, inglés distinto | 10 · GNU Make · `makefile-a10` · 10 · Medir portabilidad entre entornos · `makefile` |
+| Manchester Baby | concepto compartido | 01 · Programa almacenado y tiempo compartido · `manchester-baby` · 75 · Primeras máquinas electrónicas · `manchester-baby-a75` |
+| Manejo de excepciones | usos relacionados | 10 · Estructuras de control · `manejo-de-excepciones` · 14 · Excepciones y resultados · `manejo-de-excepciones-excepciones-y-resultados` |
+| Manipulación directa | concepto compartido, misma área, inglés distinto | 31 · Carga cognitiva · `manipulacion-directa` · 31 · Patrones de interacción · `manipulacion-directa-a31` |
+| Mapa de calor | usos relacionados | 31 · Visualización multivariable e incertidumbre · `mapa-de-calor` · 45 · Visualización de matrices · `mapa-de-calor-analisis-descriptivo` |
+| Marco muestral | concepto compartido | 07 · Población y muestra · `marco-muestral` · 48 · Método y supuestos · `marco-muestral-a48` |
+| Margen de ruido | usos relacionados | 16 · Inversor CMOS · `margen-de-ruido` · 18 · Familia lógica · `margen-de-ruido-familia-logica` |
+| Masa crítica | usos relacionados, inglés distinto | 64 · Modelo de umbral · `masa-critica` · 47 · Efectos de red · `masa-critica-a47` |
+| Matriz de trazabilidad | usos relacionados | 56 · Trazabilidad de evidencias · `matriz-de-trazabilidad-a56` · 25 · Trazabilidad y conflictos · `matriz-de-trazabilidad` |
+| Matriz fundamental | sentidos distintos, inglés distinto | 05 · Sistemas lineales · `matriz-fundamental-a05` · 40 · Geometría epipolar · `matriz-fundamental` |
+| MeSH | concepto compartido | 45 · Terminologías · `mesh` · 66 · Terminologías clínicas · `mesh-a66` |
+| Mecanismo de atención | concepto compartido, misma área, inglés distinto | 37 · Similitud entre vectores · `mecanismo-de-atencion` · 37 · Transformer · `mecanismo-de-atencion-transformer` |
+| Memoria de trabajo | usos relacionados | 31 · Carga cognitiva · `memoria-de-trabajo-a31` · 44 · Atención y memoria · `memoria-de-trabajo` |
+| Memoria flash | concepto compartido | 19 · Unidad de estado sólido · `memoria-flash` · 42 · Modos de bajo consumo · `memoria-flash-microcontroladores` |
+| Memoria unificada | usos relacionados | 19 · Von Neumann y Harvard · `memoria-unificada` · 21 · Transferencias · `memoria-unificada-a21` |
+| Memorización | usos relacionados | 10 · Recursión · `memorizacion` · 12 · Ramificación y poda · `memorizacion-ramificacion-y-poda` |
+| Microprogramación | concepto compartido, misma área | 19 · Control cableado y microprogramado · `microprogramacion` · 19 · Unidad de control · `microprogramacion-unidad-de-control` |
+| Modelo de difusión | sentidos distintos, inglés distinto | 35 · Difusión y flujos normalizantes · `modelo-de-difusion-generacion` · 44 · Acumulación de evidencia · `modelo-de-difusion-a44` |
+| Modo degradado | usos relacionados | 56 · Evaluar degradación controlada · `modo-degradado-a56` · 70 · Contrastar estados seguros · `modo-degradado` |
+| Montículo | sentidos distintos, misma área, inglés distinto | 11 · Disposición de un proceso en memoria · `monticulo` · 11 · Pila y almacenamiento dinámico · `monticulo-pila-y-almacenamiento-dinamico` · 12 · Árbol binario de búsqueda · `monticulo-arbol-binario-de-busqueda` |
+| Muestreo de Gibbs | concepto compartido | 08 · Muestreo por cadenas de Markov · `muestreo-de-gibbs-a08` · 33 · Inferencia aproximada · `muestreo-de-gibbs` |
+| Multiplicador binario | concepto compartido | 18 · ALU y comparador · `multiplicador-binario` · 19 · Unidad aritmético-lógica · `multiplicador-binario-unidad-aritmetico-logica` |
+| Multiplicadores de Lagrange | concepto compartido | 05 · Hessianos y curvatura · `multiplicadores-de-lagrange` · 08 · Optimización · `multiplicadores-de-lagrange-optimizacion` |
+| Mundo pequeño | usos relacionados | 64 · Watts–Strogatz · `mundo-pequeno-a64` · 47 · Difusión de información · `mundo-pequeno` |
+| Máximo común divisor | concepto compartido | 02 · Divisibilidad y múltiplos · `maximo-comun-divisor` · 04 · Divisibilidad · `maximo-comun-divisor-divisibilidad` |
+| Método de Morris | concepto compartido | 58 · Estimar sensibilidad del diseño · `metodo-de-morris` · 48 · Ablaciones y análisis de sensibilidad · `metodo-de-morris-a48` |
+| Módulo complejo | concepto compartido | 02 · Números complejos y rotación · `modulo-complejo-ref-1` · 49 · Plano complejo · `modulo-complejo` |
+| NS | sentidos distintos, misma área, inglés distinto | 22 · ICMPv6 · `ns` · 22 · Registros DNS · `ns-a22` |
+| NTP | concepto compartido, inglés distinto | 22 · Medir coste de resolución y conexión · `ntp` · 24 · Relojes físicos · `ntp-a24` |
+| Navaja de Occam | concepto compartido | 03 · Pregunta y evidencia · `navaja-de-occam` · 34 · Contrastar cotas con error observado · `navaja-de-occam-teoria-del-aprendizaje` |
+| Notación científica | concepto compartido, misma área | 02 · Números reales · `notacion-cientifica` · 02 · Notación de magnitudes · `notacion-cientifica-notacion-de-magnitudes` |
+| Núcleo | sentidos distintos, inglés distinto | 06 · Rango y núcleo · `nucleo` · 20 · Usuario y núcleo · `nucleo-fundamentos` |
+| Números primos | concepto compartido | 02 · Divisibilidad y múltiplos · `numeros-primos` · 04 · Divisibilidad · `numeros-primos-divisibilidad` |
+| OCaml | concepto compartido | 14 · Procedimientos · `ocaml` · 51 · OCaml y F# · `ocaml-a51` |
+| Observabilidad | sentidos distintos, inglés distinto | 25 · Refactorización · `observabilidad` · 28 · Métricas y registros · `observabilidad-sre` · 43 · Espacio de estados · `observabilidad-control` |
+| Odometría visual | concepto compartido | 40 · Estéreo y profundidad · `odometria-visual` · 43 · Odometría · `odometria-visual-a43` |
+| Orquestación de contenedores | concepto compartido, misma área, inglés distinto | 28 · Regiones y zonas · `orquestacion-de-contenedores` · 28 · Réplicas y servicios · `orquestacion-de-contenedores-orquestacion` |
+| PROV-O | concepto compartido | 30 · Trazabilidad de transformaciones · `prov-o` · 45 · Procedencia de afirmaciones · `prov-o-a45` |
+| Paginación | usos relacionados, inglés distinto | 19 · Memoria virtual en hardware · `paginacion` · 20 · Páginas y marcos · `paginacion-memoria-virtual` |
+| Parada segura | usos relacionados | 56 · Estado seguro · `parada-segura-a56` · 70 · Interbloqueo de seguridad · `parada-segura` |
+| Paradoja de Simpson | concepto compartido | 07 · Asociación y causa · `paradoja-de-simpson-a07` · 30 · Cruces y anomalías · `paradoja-de-simpson` |
+| Paso de argumentos en registros | usos relacionados, inglés distinto | 11 · Convención de llamada · `paso-de-argumentos-en-registros` · 20 · Llamada al sistema · `paso-de-argumentos-en-registros-llamada-al-sistema` |
+| Paso fijo | sentidos distintos, inglés distinto | 08 · Descenso de gradiente · `paso-fijo` · 32 · Bucle de actualización · `paso-fijo-a32` |
+| Paso por valor | usos relacionados, inglés distinto | 11 · Funciones · `paso-por-valor` · 14 · Procedimientos · `paso-por-valor-procedimientos` |
+| Percepción | usos relacionados, inglés distinto | 33 · Estado y acción · `percepcion-a33` · 44 · Percepción y acción · `percepcion` |
+| Pila | usos relacionados, inglés distinto | 10 · Tipo abstracto de datos · `pila` · 11 · Disposición de un proceso en memoria · `pila-disposicion-de-un-proceso-en-memoria` · 12 · Arreglos y listas · `pila-arreglos-y-listas` |
+| Pila de llamadas | usos relacionados | 10 · Comparar modelos de ejecución · `pila-de-llamadas` · 11 · Pila y almacenamiento dinámico · `pila-de-llamadas-pila-y-almacenamiento-dinamico` · 19 · Saltos, pila y llamadas · `pila-de-llamadas-isa` |
+| Planificación de movimiento | usos relacionados | 33 · Planificación temporal · `planificacion-de-movimiento` · 43 · Planificación de rutas · `planificacion-de-movimiento-movimiento` |
+| Prerregistro | concepto compartido, inglés distinto | 03 · Replicar una afirmación publicada · `prerregistro-a03` · 48 · Prerregistrar y ejecutar una réplica · `prerregistro` |
+| Prioridad científica | concepto compartido, inglés distinto | 01 · Contrastar dos historias con fuentes primarias · `prioridad-cientifica` · 48 · Defender una contribución y sus límites · `prioridad-cientifica-a48` |
+| Prioridad de incidente | usos relacionados | 29 · Clasificación de incidentes · `prioridad-de-incidente-ref-1` · 73 · Priorización por impacto · `prioridad-de-incidente` |
+| Probabilidad de mejora | usos relacionados | 08 · Optimización bayesiana · `probabilidad-de-mejora` · 41 · Evaluar estabilidad entre semillas · `probabilidad-de-mejora-a41` |
+| Problema de la mochila | concepto compartido | 12 · Fuerza bruta · `problema-de-la-mochila` · 13 · Lista de problemas NP-completos · `problema-de-la-mochila-lista-de-problemas-np-completos` |
+| Programación dinámica | usos relacionados | 12 · Voraces y programación dinámica · `programacion-dinamica` · 41 · Valor de un estado · `programacion-dinamica-planificacion-dinamica` |
+| Programación estructurada | concepto compartido | 10 · Comparar modelos de ejecución · `programacion-estructurada` · 14 · Objetos y composición · `programacion-estructurada-paradigmas` |
+| Programación orientada a eventos | concepto compartido | 14 · Procedimientos · `programacion-orientada-a-eventos` · 27 · Bucle de eventos · `programacion-orientada-a-eventos-escritorio` |
+| Prolog | concepto compartido | 51 · Prolog · `prolog-a51-2` · 33 · Inferencia simbólica · `prolog` |
+| PromQL | concepto compartido | 23 · Grafos y series temporales · `promql` · 28 · Validar un objetivo con datos · `promql-a28` |
+| Propiedad distributiva | concepto compartido, misma área | 02 · Orden de las operaciones · `propiedad-distributiva` · 02 · Variables y expresiones · `propiedad-distributiva-variables-y-expresiones` |
+| Propietario de servicio | usos relacionados | 59 · Catálogo de servicios · `propietario-de-servicio-a59` · 73 · Activo supervisado · `propietario-de-servicio` |
+| Protocolo MESI | concepto compartido, misma área | 19 · Coherencia de caché · `protocolo-mesi` · 19 · Coherencia de caché · `protocolo-mesi-coherencia-de-cache` |
+| Pruebas basadas en propiedades | concepto compartido | 11 · Probar analizadores con datos generados · `pruebas-basadas-en-propiedades` · 25 · Propiedades y contratos · `pruebas-basadas-en-propiedades-propiedades-y-contratos` |
+| Pruebas diferenciales de compiladores | concepto compartido, inglés distinto | 11 · Reproducir fallos entre compiladores · `pruebas-diferenciales-de-compiladores` · 15 · Comprobar preservación semántica · `pruebas-diferenciales-de-compiladores-comprobar-preservacion-semantica` |
+| Préstamo compartido | usos relacionados | 14 · Préstamos y tiempos de vida · `prestamo-compartido-a14` · 71 · Garantías de propiedad · `prestamo-compartido` |
+| Préstamo exclusivo | usos relacionados | 14 · Préstamos y tiempos de vida · `prestamo-exclusivo-a14` · 71 · Garantías de propiedad · `prestamo-exclusivo` |
+| Puerta NAND | concepto compartido | 18 · XOR, NAND y NOR · `puerta-nand` · 19 · Latch SR · `puerta-nand-latch-sr` |
+| Punteros | concepto compartido, misma área, inglés distinto | 11 · Especificadores de conversión · `punteros` · 11 · Punteros y arreglos · `punteros-punteros-y-arreglos` |
+| Punto de aplicación de políticas | usos relacionados | 68 · Arquitectura XACML · `pep` · 69 · Confianza cero · `punto-de-aplicacion-de-politicas` |
+| Punto de contacto | sentidos distintos | 43 · Poses de agarre · `punto-de-contacto-a43` · 74 · Contenido de notificación · `punto-de-contacto` |
+| PyPy | concepto compartido | 10 · Comparar modelos de ejecución · `pypy-a10` · 51 · Medir especialización dinámica · `pypy` |
+| Python | concepto compartido, inglés distinto | 10 · Python y módulos · `python` · 14 · Objetos y composición · `python-paradigmas` · 51 · Python y Bash · `python-a51` |
+| R | sentidos distintos, inglés distinto | 51 · R y vectores · `r` · 19 · Formatos base RISC-V · `r-a19` |
+| RISC-V | concepto compartido | 51 · Ensamblador RISC-V · `risc-v-a51` · 19 · Ensamblador RISC-V · `risc-v` |
+| Reautenticación | concepto compartido | 29 · Duración de sesión · `reautenticacion-ref-1` · 68 · Caducidad de sesión · `reautenticacion` |
+| Red | sentidos distintos, inglés distinto | 20 · Funciones del núcleo · `red` · 22 · Capas OSI · `red-a22` |
+| Red de distribución de contenidos | concepto compartido | 22 · Redes superpuestas · `red-de-distribucion-de-contenidos` · 28 · Comparar coste por solicitud · `red-de-distribucion-de-contenidos-nube` |
+| Redondeo doble | concepto compartido | 02 · Cotas de redondeo · `redondeo-doble-ref-1` · 18 · Cuantificar pérdidas de precisión · `redondeo-doble` |
+| Reducción | sentidos distintos, inglés distinto | 02 · Sistema de ecuaciones · `reduccion` · 13 · Reducciones y teorema de Rice · `reduccion-reducciones-y-teorema-de-rice` |
+| Registro | sentidos distintos, inglés distinto | 10 · Registros y mapas · `registro` · 18 · Registros y contadores · `registro-registros-y-contadores` · 19 · Modos de direccionamiento · `registro-modos-de-direccionamiento` |
+| Registro de cambios | usos relacionados | 30 · Procesamiento incremental · `registro-de-cambios-a30` · 73 · Familias de registros · `registro-de-cambios` |
+| Registro de decisiones | usos relacionados, inglés distinto | 39 · Evaluación de riesgos y trazabilidad · `registro-de-decisiones-a39` · 29 · Evaluar un simulacro documentado · `registro-de-decisiones-ref-1` · 73 · Automatización supervisada · `registro-de-decisiones` |
+| Registro de escritura anticipada | concepto compartido, misma área | 23 · Archivo y registro · `registro-de-escritura-anticipada` · 23 · Comprobar historias concurrentes · `registro-de-escritura-anticipada-transacciones` |
+| Registro de eventos | usos relacionados, inglés distinto | 10 · Reducción de casos fallidos · `registro-de-eventos` · 59 · Minería de procesos · `registro-de-eventos-a59` |
+| Registro de instrucción | concepto compartido | 18 · Componentes de la ruta de datos · `registro-de-instruccion` · 19 · Registros del procesador · `registro-de-instruccion-registros-del-procesador` |
+| Registro de revisión | usos relacionados | 56 · Trazabilidad de evidencias · `registro-de-revision-a56` · 71 · Artefactos del SSDF · `registro-de-revision` |
+| Regla de la cadena | sentidos distintos, inglés distinto | 05 · Reglas y cadena · `regla-de-la-cadena-derivacion` · 35 · Grafo computacional · `regla-de-la-cadena-diferenciacion` · 67 · Identidades de información · `regla-de-la-cadena-a67` |
+| Regla del cociente | sentidos distintos, inglés distinto | 04 · Suma y producto · `regla-del-cociente-a04` · 05 · Reglas y cadena · `regla-del-cociente` |
+| Relación de orden | concepto compartido, misma área, inglés distinto | 04 · Modelar dependencias con órdenes · `relacion-de-orden` · 04 · Relaciones · `relacion-de-orden-relaciones` |
+| Reloj | sentidos distintos, inglés distinto | 19 · Analizar trazas de instrucciones · `reloj` · 20 · Algoritmos de reemplazo de páginas · `reloj-algoritmos-de-reemplazo-de-paginas` |
+| Reordenamiento | sentidos distintos, inglés distinto | 22 · Comparar flujos con pérdida simulada · `reordenamiento-a22` · 38 · Recuperación y reranking · `reordenamiento` |
+| Repositorio | concepto compartido, inglés distinto | 10 · Git · `repositorio` · 25 · Patrones DDD · `repositorio-patrones-ddd` |
+| Resolutor recursivo | concepto compartido, inglés distinto | 22 · Sistema de nombres de dominio · `resolutor-recursivo` · 69 · Resolución de nombres · `resolutor-recursivo-a69` |
+| Retardo de propagación | usos relacionados | 18 · Retardos de propagación · `retardo-de-propagacion` · 19 · Reloj · `retardo-de-propagacion-reloj` |
+| Retículo | usos relacionados | 04 · Anillos y cuerpos · `reticulo` · 26 · Flujo de control · `reticulo-analisis-estatico` |
+| Revisión humana | usos relacionados | 39 · Limitaciones y supervisión · `revision-humana` · 66 · Evaluar mecanismos de reclamación · `revision-humana-a66` |
+| Revisión periódica | sentidos distintos, inglés distinto | 77 · Punto de pedido · `revision-periodica-a77` · 39 · Auditoría y seguimiento · `revision-periodica-a39` · 29 · Comprobar políticas de acceso · `revision-periodica` |
+| Revisión por pares | usos relacionados | 25 · Revisión de código · `revision-por-pares-a25` · 71 · Revisión de código seguro · `revision-por-pares-a71` |
+| Riesgo remanente | usos relacionados, inglés distinto | 39 · Comprobar eficacia de controles · `riesgo-remanente-a39` · 74 · Riesgo residual · `riesgo-remanente` |
+| Riesgos | usos relacionados, misma área | 19 · Dependencias y burbujas · `riesgos` · 19 · Reenvío y bloqueos · `riesgos-reenvio-y-bloqueos` |
+| Rust | concepto compartido, inglés distinto | 14 · Objetos y composición · `rust` · 51 · Rust y propiedad · `rust-a51` |
+| Ruta absoluta y relativa | concepto compartido | 10 · Ruta de archivo · `ruta-absoluta-y-relativa` · 20 · Directorio · `ruta-absoluta-y-relativa-directorio` |
+| SBOM | concepto compartido, inglés distinto | 28 · Artefactos versionados · `sbom-a28` · 29 · Seguridad de la cadena de suministro · `sbom` |
+| SELECT | sentidos distintos, inglés distinto | 22 · IMAP · `select-a22` · 23 · Selección y filtros · `select-seleccion-y-filtros` · 36 · Formas SPARQL · `select-a36` |
+| SIGPIPE | concepto compartido | 11 · Señales · `sigpipe` · 20 · Señales de proceso · `sigpipe-senales-de-proceso` |
+| SNOMED CT | concepto compartido | 45 · Terminologías · `snomed-ct` · 66 · Terminologías clínicas · `snomed-ct-a66` |
+| SPARQL | concepto compartido | 51 · Comparar semánticas de consulta · `sparql-a51` · 36 · Consultas SPARQL · `sparql` |
+| SPDX | concepto compartido | 28 · SBOM · `spdx-a28` · 71 · SBOM · `spdx` |
+| SPEC CPU | concepto compartido | 19 · Contrastar diseños para una carga · `spec-cpu` · 48 · Reproducir resultados en otra máquina · `spec-cpu-a48` |
+| SPICE | concepto compartido | 16 · Incertidumbre metrológica · `spice` · 53 · Simular integridad de señal · `spice-a53` |
+| SQLite | concepto compartido | 23 · Contrastar consultas equivalentes · `sqlite` · 27 · Almacenamiento local · `sqlite-movil` |
+| SRAM | concepto compartido | 18 · SRAM, DRAM y refresco · `sram` · 19 · Memoria principal · `sram-memoria-principal` |
+| STREAM | sentidos distintos, inglés distinto | 19 · Validar un cuello de botella · `stream` · 22 · QUIC frames · `stream-a22` |
+| Scheme | concepto compartido, inglés distinto | 14 · Programación lógica y declarativa · `scheme` · 51 · Lisp, Scheme y Racket · `scheme-a51` |
+| Segmentación de imágenes | concepto compartido, misma área | 40 · Filtros y bordes · `segmentacion-de-imagenes` · 40 · Detección y segmentación · `segmentacion-de-imagenes-reconocimiento` |
+| Seguimiento ocular | usos relacionados | 31 · Experimentos controlados · `seguimiento-ocular` · 32 · Renderizado foveado · `seguimiento-ocular-a32` |
+| Selección | sentidos distintos, inglés distinto | 10 · Estructuras de control · `seleccion` · 23 · Operaciones relacionales · `seleccion-operaciones-relacionales` |
+| Semisumador | concepto compartido, inglés distinto | 18 · Circuito sumador · `semisumador` · 19 · Sumador · `semisumador-sumador` |
+| Sensibilidad global | sentidos distintos, inglés distinto | 58 · Estimar sensibilidad del diseño · `sensibilidad-global` · 29 · Privacidad diferencial · `sensibilidad-global-ref-1` |
+| Separación de dominios | sentidos distintos, inglés distinto | 67 · Composición autenticada · `separacion-de-dominios` · 69 · Evaluar separación inalámbrica · `separacion-de-dominios-evaluar-separacion-inalambrica` |
+| Serie de Fourier | concepto compartido | 05 · Serie geométrica · `serie-de-fourier` · 17 · Transformadas de Fourier · `serie-de-fourier-sistemas-lineales` |
+| Serie de Taylor | concepto compartido, misma área | 05 · Taylor y resto · `serie-de-taylor` · 05 · Serie geométrica · `serie-de-taylor-series` |
+| Sesgo algorítmico | usos relacionados | 39 · Preferencias humanas · `sesgo-algoritmico` · 47 · Sesgos de representación · `sesgo-algoritmico-equidad-e-inclusion` |
+| Sesgo cognitivo | concepto compartido | 03 · Validez interna y externa · `sesgo-cognitivo` · 44 · Inferencia predictiva · `sesgo-cognitivo-cognicion` |
+| Sesgo de cobertura | usos relacionados | 30 · Sesgos de selección · `sesgo-de-cobertura` · 47 · Sesgos de representación · `sesgo-de-cobertura-a47` |
+| Sesgo de supervivencia | concepto compartido | 30 · Sesgos de selección · `sesgo-de-supervivencia` · 47 · Sesgos de representación · `sesgo-de-supervivencia-a47` |
+| Sesión | sentidos distintos, inglés distinto | 20 · Sesiones y control de trabajos · `sesion` · 22 · Capas OSI · `sesion-capas-osi` |
+| Shebang | concepto compartido, inglés distinto | 10 · Script de shell · `shebang` · 51 · Python y Bash · `shebang-python-y-bash` |
+| Shell de Unix | concepto compartido | 10 · Línea de comandos · `shell-de-unix` · 20 · Jerarquía y shell · `shell-de-unix-linux` |
+| SiLU | concepto compartido | 35 · Funciones rectificadas · `silu-a35` · 37 · Funciones de activación del MLP · `silu` |
+| Signo y magnitud | usos relacionados, inglés distinto | 50 · Enteros largos · `signo-y-magnitud-a50` · 18 · Representaciones con signo · `signo-y-magnitud` |
+| Sincronización diferida | sentidos distintos | 27 · Sincronización sin conexión · `sincronizacion-diferida` · 38 · Acumulación de gradiente · `sincronizacion-diferida-a38` |
+| Sintaxis | usos relacionados, inglés distinto | 01 · Sintaxis y semántica · `sintaxis` · 14 · Expresión y valor · `sintaxis-semantica` |
+| Sistema autónomo | usos relacionados, inglés distinto | 22 · OSPF y BGP · `sistema-autonomo` · 69 · Origen de rutas · `sistema-autonomo-a69` |
+| Sistema de archivos | usos relacionados, misma área | 20 · Funciones del núcleo · `sistema-de-archivos` · 20 · Inodos y enlaces · `sistema-de-archivos-inodos-y-enlaces` |
+| Sistema operativo de tiempo real | concepto compartido, misma área | 42 · GPIO y temporizadores · `sistema-operativo-de-tiempo-real` · 42 · Máquinas de estados · `sistema-operativo-de-tiempo-real-firmware` |
+| Smalltalk-72 | concepto compartido | 51 · Influencia de Smalltalk · `smalltalk-72` · 75 · Systems Science Laboratory · `smalltalk-72-a75` |
+| Smalltalk-80 | concepto compartido | 51 · Influencia de Smalltalk · `smalltalk-80` · 75 · Systems Science Laboratory · `smalltalk-80-a75` |
+| Sobreajuste | concepto compartido, misma área | 34 · Generalización y capacidad · `sobreajuste` · 34 · Generalización · `sobreajuste-generalizacion` |
+| Softmax | concepto compartido, misma área | 37 · Producto escalado y softmax · `softmax` · 37 · Transformer · `softmax-transformer` |
+| Suavizado exponencial | usos relacionados | 30 · Promedios móviles · `suavizado-exponencial` · 42 · Calibración y filtrado · `suavizado-exponencial-a42` |
+| Subasta de Vickrey | concepto compartido | 52 · Mecanismo VCG · `subasta-de-vickrey` · 47 · Diseño de mecanismos · `subasta-de-vickrey-a47` |
+| Sucesión de Fibonacci | concepto compartido | 02 · Sucesión · `sucesion-de-fibonacci` · 04 · Ecuaciones características · `sucesion-de-fibonacci-ecuaciones-caracteristicas` |
+| Suma geométrica finita | concepto compartido, inglés distinto | 02 · Sucesiones y sumatorias · `suma-geometrica-finita-ref-1` · 05 · Serie geométrica · `suma-geometrica-finita` |
+| Sumador completo | concepto compartido, inglés distinto | 18 · Circuito sumador · `sumador-completo-circuito-sumador` · 19 · Sumador · `sumador-completo-sumador` |
+| Sumador con acarreo en cascada | concepto compartido, inglés distinto | 18 · Circuito sumador · `sumador-con-acarreo-en-cascada` · 19 · Sumador · `sumador-con-acarreo-en-cascada-sumador` |
+| Sumador con anticipación de acarreo | concepto compartido | 18 · Anticipación de acarreo · `sumador-con-anticipacion-de-acarreo` · 19 · Sumador · `sumador-con-anticipacion-de-acarreo-sumador` |
+| Superposición | sentidos distintos, inglés distinto | 39 · Circuitos y superposición · `superposicion` · 46 · Amplitud y fase · `superposicion-estados` |
+| SystemVerilog | concepto compartido | 51 · Verilog · `systemverilog-a51` · 18 · Síntesis en FPGA · `systemverilog` |
+| TF32 | concepto compartido | 19 · Unidades tensoriales · `tf32` · 38 · Precisión numérica · `tf32-a38` |
+| TLB | concepto compartido | 19 · Memoria virtual en hardware · `tlb` · 20 · Tabla de páginas · `tlb-tabla-de-paginas` |
+| TLS | concepto compartido | 22 · URL y DNS · `tls` · 29 · Certificados y TLS · `tls-sistemas-y-redes` |
+| Tabla de páginas | concepto compartido | 19 · Memoria virtual en hardware · `tabla-de-paginas` · 20 · Páginas y marcos · `tabla-de-paginas-memoria-virtual` |
+| Tamaño de lote | usos relacionados | 37 · Ejes del lote · `tamano-de-lote-a37` · 38 · Objetivo y lote · `tamano-de-lote` |
+| Tecnología de asistencia | concepto compartido | 31 · Documentar barreras con usuarios · `tecnologia-de-asistencia` · 47 · Barreras de acceso · `tecnologia-de-asistencia-a47` |
+| Temporizador de vigilancia | usos relacionados | 56 · Detección de fallos · `temporizador-de-vigilancia-a56` · 42 · Interrupciones y DMA · `temporizador-de-vigilancia` |
+| Teorema CAP | concepto compartido | 23 · Claves de distribución · `teorema-cap` · 24 · Recuperación y límites de CAP · `teorema-cap-resiliencia` |
+| Teorema chino del resto | usos relacionados | 04 · Teoría de números · `teorema-chino-del-resto` · 12 · Convolución y FFT · `teorema-chino-del-resto-algoritmos-algebraicos` |
+| Teorema maestro | concepto compartido, inglés distinto | 04 · Recurrencias de división · `teorema-maestro-a04` · 12 · O, Ω y Θ · `teorema-maestro` |
+| Teoría de colas | usos relacionados | 07 · Procesos de Poisson y colas · `teoria-de-colas` · 22 · Colas y variación del retardo · `teoria-de-colas-rendimiento` |
+| ThreadSanitizer | concepto compartido | 11 · Sanitizadores · `threadsanitizer` · 21 · Procesos e hilos · `threadsanitizer-procesos-e-hilos` |
+| Tiempo de inactividad | sentidos distintos, inglés distinto | 21 · Medir equilibrio de carga · `tiempo-de-inactividad-a21` · 68 · Caducidad de sesión · `tiempo-de-inactividad` |
+| Tiempo de proceso | sentidos distintos | 77 · Tarea y duración · `tiempo-de-proceso` · 30 · Evento y marca temporal · `tiempo-de-proceso-a30` |
+| Tiempo de subida | sentidos distintos, inglés distinto | 18 · Retardos de propagación · `tiempo-de-subida` · 42 · Comparar latencia local y remota · `tiempo-de-subida-a42` |
+| Tiempo máximo tolerable | usos relacionados | 59 · Medir continuidad del servicio · `tiempo-maximo-tolerable-a59` · 73 · Objetivos de recuperación · `tiempo-maximo-tolerable` |
+| Tipado estático y dinámico | usos relacionados | 10 · Tipo de dato · `tipado-estatico-y-dinamico` · 14 · Tipos básicos · `tipado-estatico-y-dinamico-tipos-basicos` |
+| Tipado fuerte y débil | usos relacionados | 10 · Tipo de dato · `tipado-fuerte-y-debil` · 14 · Tipos básicos · `tipado-fuerte-y-debil-tipos-basicos` |
+| Tipo primitivo | usos relacionados | 10 · Valores y tipos · `tipo-primitivo` · 14 · Tipos básicos · `tipo-primitivo-a14` |
+| Transformada rápida de Fourier | concepto compartido | 12 · Convolución y FFT · `transformada-rapida-de-fourier` · 17 · Transformadas de Fourier · `transformada-rapida-de-fourier-sistemas-lineales` |
+| TrueTime | concepto compartido, inglés distinto | 23 · Transacciones geodistribuidas · `truetime-a23` · 24 · Instantáneas distribuidas · `truetime` |
+| TypeScript | concepto compartido | 51 · JavaScript y TypeScript · `typescript-a51` · 27 · HTML semántico · `typescript` |
+| U-Net | concepto compartido | 35 · Red neuronal convolucional · `u-net` · 40 · Segmentadores · `u-net-a40` |
+| ULP | concepto compartido, inglés distinto | 08 · Diseñar un ensayo de precisión · `ulp` · 18 · Coma flotante · `ulp-coma-flotante` |
+| UMLS | concepto compartido | 45 · Terminologías · `umls` · 66 · Terminologías clínicas · `umls-a66` |
+| UTF-8 | concepto compartido | 11 · Codificación de caracteres · `utf-8` · 37 · Unicode · `utf-8-unicode` |
+| Unicode | concepto compartido | 11 · Codificación de caracteres · `unicode` · 37 · Texto y bytes · `unicode-tokenizacion` |
+| Unidad aritmético-lógica | concepto compartido | 18 · ALU y comparador · `unidad-aritmetico-logica` · 19 · Ruta de datos · `unidad-aritmetico-logica-ruta-de-datos` |
+| Unidad de control | concepto compartido | 18 · Unidad de control · `unidad-de-control-unidad-de-control` · 19 · Contador y registros · `unidad-de-control-cpu` |
+| Uniones | sentidos distintos, inglés distinto | 11 · Tipos derivados · `uniones` · 23 · Uniones y agregación · `uniones-sql` |
+| Unión etiquetada | usos relacionados | 11 · Uniones · `union-etiquetada` · 14 · Suma y producto · `union-etiquetada-suma-y-producto` |
+| Uso tras liberación | concepto compartido, inglés distinto | 11 · Errores de memoria · `uso-tras-liberacion` · 29 · Errores y secretos · `uso-tras-liberacion-errores-y-secretos` |
+| VHDL | concepto compartido | 51 · VHDL · `vhdl-a51-2` · 18 · HDL y banco de pruebas · `vhdl-diseno-digital` |
+| Validez de consenso | concepto compartido | 24 · Acuerdo y líder · `validez-de-consenso-a24` · 70 · Propiedades de acuerdo · `validez-de-consenso` |
+| Validez de constructo | concepto compartido | 03 · Validez interna y externa · `validez-de-constructo` · 48 · Amenazas a la validez · `validez-de-constructo-a48` |
+| Valor de retorno | usos relacionados | 10 · Función · `valor-de-retorno` · 11 · Funciones · `valor-de-retorno-funciones` |
+| Variable independiente y dependiente | usos relacionados | 02 · Función · `variable-independiente-y-dependiente` · 48 · Variable y métrica · `variable-independiente-y-dependiente-variable-y-metrica` |
+| Variables de entorno | concepto compartido, misma área | 20 · Reconstruir el ciclo de un proceso · `variables-de-entorno` · 20 · Shell de Unix · `variables-de-entorno-shell-de-unix` |
+| Ventana deslizante | sentidos distintos, inglés distinto | 12 · Ramificación y poda · `ventana-deslizante` · 22 · Protocolo de control de transmisión · `ventana-deslizante-protocolo-de-control-de-transmision` · 30 · Ventanas · `ventana-deslizante-a30` |
+| Verilator | concepto compartido | 51 · Verilog · `verilator` · 18 · Evaluar área, potencia y frecuencia · `verilator-a18` |
+| Verilog | concepto compartido | 51 · Verilog · `verilog-a51-2` · 18 · Lenguaje de descripción de hardware · `verilog` |
+| Versionado semántico | concepto compartido | 10 · Gestión de dependencias · `versionado-semantico` · 25 · Dependencias y versiones · `versionado-semantico-dependencias-y-versiones` |
+| Vim | concepto compartido, misma área, inglés distinto | 10 · Editor y shell · `vim-a10` · 10 · Editor de texto · `vim` |
+| Visualización de datos | concepto compartido | 30 · Almacenes y lagos de datos · `visualizacion-de-datos` · 31 · Visualización multivariable e incertidumbre · `visualizacion-de-datos-visualizacion` |
+| Volcado de memoria | usos relacionados | 10 · Comparar estrategias de localización · `volcado-de-memoria` · 11 · Depurador GDB · `volcado-de-memoria-depurador-gdb` |
+| Warp | concepto compartido, inglés distinto | 19 · SIMD y SIMT · `warp-a19` · 21 · Hilos y bloques · `warp` |
+| WebRTC | concepto compartido | 22 · HTTP/2, HTTP/3 y CDN · `webrtc` · 61 · Coordinación distribuida · `webrtc-a61` |
+| World Wide Web | concepto compartido | 01 · Internet, software libre y nube · `world-wide-web` · 27 · HTML semántico · `world-wide-web-web` |
+| Yosys | concepto compartido | 51 · Contrastar síntesis de circuitos · `yosys-a51` · 18 · Evaluar área, potencia y frecuencia · `yosys` |
+| Zig | concepto compartido, inglés distinto | 14 · Comparar expresividad con un caso común · `zig` · 51 · Go y Zig · `zig-a51` |
+| bool | usos relacionados, inglés distinto | 10 · Escalares de Python · `bool` · 11 · Tipos aritméticos · `bool-tipos-aritmeticos` |
+| break | usos relacionados, misma área | 10 · Control de iteración · `break` · 10 · Comandos de parada de GDB · `break-a10` |
+| cgroups | concepto compartido | 20 · Jerarquía y shell · `cgroups` · 28 · Espacios de nombres y cgroups · `cgroups-contenedores` |
+| connect | usos relacionados, inglés distinto | 11 · Sockets en C · `connect` · 22 · API de sockets · `connect-a22` |
+| eBPF | concepto compartido | 11 · Herramientas · `ebpf` · 20 · Reproducir una regresión de rendimiento · `ebpf-reproducir-una-regresion-de-rendimiento` · 22 · Redes programables · `ebpf-a22` |
+| epoll | concepto compartido | 11 · Multiplexación de E/S · `epoll` · 20 · E/S asíncrona y colas · `epoll-e-s-asincrona-y-colas` |
+| fsync | concepto compartido | 11 · Descriptor de archivo · `fsync` · 20 · Diario y consistencia · `fsync-diario-y-consistencia` |
+| gRPC | concepto compartido | 24 · RPC y serialización · `grpc-a24` · 27 · Versionado e idempotencia · `grpc` |
+| io_uring | concepto compartido, inglés distinto | 11 · E/S asíncrona · `io-uring` · 20 · E/S asíncrona y colas · `io-uring-e-s-asincrona-y-colas` |
+| journald | concepto compartido, inglés distinto | 20 · systemd · `journald` · 28 · Servicios y registros · `journald-servicios-y-registros` |
+| libuv | concepto compartido | 11 · Bucle de eventos · `libuv` · 20 · E/S asíncrona y colas · `libuv-e-s-asincrona-y-colas` |
+| nice | usos relacionados, misma área | 20 · Turnos y prioridades · `nice-a20` · 20 · /proc/stat · `nice-a20-2` |
+| perf | concepto compartido | 11 · Medición · `perf` · 20 · procfs y sysfs · `perf-procfs-y-sysfs` |
+| pyperf | concepto compartido | 55 · Microbenchmarks · `pyperf` · 48 · Reproducir resultados en otra máquina · `pyperf-a48` |
+| pytest | concepto compartido | 10 · Automatización con pruebas · `pytest` · 25 · Marcos de pruebas · `pytest-a25` |
+| rr | concepto compartido, inglés distinto | 11 · Depuración reversible · `rr` · 21 · Reproducir un intercalado fallido · `rr-a21` |
+| seL4 | concepto compartido, inglés distinto | 20 · Micronúcleo y núcleo monolítico · `sel4-a20` · 26 · Inducción mecanizada · `sel4` |
+| seccomp | concepto compartido | 28 · Aislamiento y cuotas · `seccomp-a28` · 29 · Aislamiento y supervisión · `seccomp` |
+| select | sentidos distintos, inglés distinto | 11 · Multiplexación de E/S · `select` · 27 · Controles HTML · `select-a27` |
+| snprintf | concepto compartido, misma área | 11 · Conversión de número a texto · `snprintf` · 11 · Familia printf · `snprintf-familia-printf` |
+| static | sentidos distintos, inglés distinto | 11 · Clases de almacenamiento · `static` · 21 · OpenMP schedule · `static-a21` |
+| strace | concepto compartido | 11 · Herramientas · `strace` · 20 · procfs y sysfs · `strace-procfs-y-sysfs` |
+| sys | usos relacionados, misma área | 10 · Evaluar representaciones alternativas · `sys` · 10 · Terminal y argumentos · `sys-a10` |
+| systemd | concepto compartido | 20 · Arranque y servicios · `systemd-a20` · 28 · Usuarios y permisos · `systemd` |
+| vDSO | concepto compartido | 11 · Medir costes de cruce al núcleo · `vdso` · 20 · Llamadas al sistema · `vdso-llamadas-al-sistema` |
+| x86-64 | concepto compartido | 51 · Ensamblador x86-64 · `x86-64-a51` · 19 · Comparar densidad de instrucciones · `x86-64` |
+| Ámbito | usos relacionados | 10 · Función · `ambito` · 15 · Tabla de símbolos · `ambito-analisis-semantico` |
+| Árbol B | concepto compartido | 12 · Recorridos · `arbol-b` · 23 · Árboles B+ y LSM · `arbol-b-almacenamiento` |
+| Épsilon de máquina | concepto compartido | 08 · Diseñar un ensayo de precisión · `epsilon-de-maquina` · 18 · Coma flotante · `epsilon-de-maquina-coma-flotante` |

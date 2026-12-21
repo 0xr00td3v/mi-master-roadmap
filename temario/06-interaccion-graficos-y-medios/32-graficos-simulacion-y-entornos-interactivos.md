@@ -159,6 +159,8 @@ materiales: 150, 151, 152, 153, 436, 437, 423, 442
     - K-d tree | K-d tree
     - Renderizado basado en física | Physically based rendering
     - Oclusión ambiental | Ambient occlusion
+    - Intervalo paramétrico de intersección | Ray intersection interval {intervalo-parametrico-de-interseccion}
+    - Origen desplazado de un rayo secundario | Secondary ray origin offset {origen-desplazado-de-un-rayo-secundario}
   - 4 · Transporte de luz y caminos | Light transport and path tracing {transporte-de-luz-y-caminos}
     - Ecuación de renderizado | Rendering equation
     - Path tracing | Path tracing

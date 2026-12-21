@@ -204,6 +204,8 @@ materiales: 73, 77, 87, 74, 340
     - Inferencia causal | Causal inference
     - Grafo acíclico dirigido causal | Causal graph
     - Modelo de resultados potenciales | Rubin causal model
+    - Camino de puerta trasera | Backdoor path {camino-de-puerta-trasera}
+    - Criterio de ajuste por puerta trasera | Backdoor adjustment criterion {criterio-de-ajuste-por-puerta-trasera}
   - 4 · Intervenciones e identificación | Interventions and causal identification {intervenciones-e-identificacion}
     - Criterio de puerta trasera | Back-door criterion
     - Criterio de puerta delantera | Front-door criterion

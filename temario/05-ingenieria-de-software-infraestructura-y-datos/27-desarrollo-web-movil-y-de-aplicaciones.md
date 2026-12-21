@@ -21,7 +21,7 @@ materiales: 120, 119, 48, 147, 422, 423
       - form | form
       - label | label
       - input | input
-      - select | select {select-a27}
+      - select | HTML select element {select-a27}
       - option | option
       - textarea | textarea
       - button | button
@@ -251,6 +251,8 @@ materiales: 120, 119, 48, 147, 422, 423
     - Data binding | Data binding
     - Señales y ranuras | Signals and slots
     - Modo inmediato | Immediate mode GUI
+    - Índice de modelo de Qt | Qt model index {indice-de-modelo-de-qt}
+    - Delegado de edición de una vista | Qt item delegate {delegado-de-edicion-de-una-vista}
   - 4 · Extensiones y aislamiento | Extensions and sandboxing {extensiones-y-aislamiento}
     - WebView | WebView
     - Electron | Electron (software framework)

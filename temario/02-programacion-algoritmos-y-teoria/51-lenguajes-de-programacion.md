@@ -365,7 +365,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
     - Consistencia de rango | Range consistency
 - Lenguajes científicos | Scientific programming languages
   - 1 · R y vectores | R (programming language) {r-y-vectores}
-    - R | R
+    - R | R programming language {r}
       - Sintaxis de R · function | R syntax · function
       - Tipos de R · factor | R types · factor
       - Memoria de R · tracemem | R memory · tracemem
@@ -558,6 +558,8 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
       - Especificaciones y variantes de YAML · YAML 1.2 | YAML specifications and variants · YAML 1.2
     - JSON Schema de YAML | YAML JSON schema
     - Fail-safe schema | Fail-safe schema
+    - Esquema de resolución de escalares YAML | YAML scalar resolution schema {esquema-de-resolucion-de-escalares-yaml}
+    - Resolución de etiquetas implícitas | Implicit YAML tag resolution {resolucion-de-etiquetas-implicitas}
   - 4 · LaTeX y macros | LaTeX macros {latex-y-macros}
     - LaTeX | LaTeX {latex-a51}
       - Sintaxis de LaTeX · documentclass | LaTeX syntax · documentclass

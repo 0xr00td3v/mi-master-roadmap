@@ -169,6 +169,8 @@ materiales: 153, 154, 163, 450, 465, 466
     - Seguimiento de vídeo | Video tracking
       - Filtro de Kalman en seguimiento | Kalman filter tracking
     - Reconocimiento de acciones | Activity recognition
+    - Seguimiento de puntos por Lucas-Kanade | Lucas-Kanade feature tracking {seguimiento-de-puntos-por-lucas-kanade}
+    - Consistencia del flujo hacia delante y atrás | Forward-backward flow consistency {consistencia-del-flujo-hacia-delante-y-atras}
   - 4 · Modelos espaciotemporales | Spatiotemporal models {modelos-espaciotemporales}
     - TorchVision · Video Classification | TorchVision · Video Classification
     - C3D | C3D

@@ -314,6 +314,8 @@ materiales: 7, 143, 145, 144, 146, 236, 285, 286, 553
     - Respuesta a incidentes | Computer security incident management
     - Informática forense | Computer forensics
     - MITRE ATT&CK | ATT&CK
+    - Criterio de declaración de incidente | Incident declaration criterion {criterio-de-declaracion-de-incidente}
+    - Escalamiento por impacto operativo | Impact-based escalation {escalamiento-por-impacto-operativo}
   - 4 · Continuidad y recuperación | Business continuity and disaster recovery {continuidad-y-recuperacion}
     - Análisis de impacto en el negocio | Business impact analysis
     - Servicio esencial | Essential service
