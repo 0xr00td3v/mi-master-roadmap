@@ -236,3 +236,13 @@ li > .toc > li > a { font-size: 16px; }
   #lateral,#relaciones,.pie,button,select,#estudio,.barra-discreta,#apunte {display:none!important}
   h2,h3 {break-after:avoid}
 }
+#fijas a { padding:3px 8px; margin-top:8px; border-bottom:2px solid var(--enlace); background:var(--suave) }
+#par {container-type:inline-size}
+#ajuste {display:none}
+.columnas div {min-width:0;overflow-wrap:anywhere}
+@container (min-width: 490px) {
+  #ajuste {display:block}
+  .columnas {grid-template-columns:var(--division,1fr 1fr)}
+}
+@media print {#fijas,#ajuste {display:none}}
+#diagnostico input {max-width:100%;width:9em;padding:5px;background:var(--suave);color:var(--texto);border:1px solid var(--tenue);font:inherit}

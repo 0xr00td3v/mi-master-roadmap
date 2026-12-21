@@ -6,6 +6,8 @@ Una biblioteca de investigación: un mapa en desarrollo de una carrera de Cienci
 
 En la barra lateral elige Sistema, Claro, Noche u OLED. Busca con Ctrl+K o Cmd+K. Abre un laboratorio y ensaya tu respuesta antes de pulsar «Ver explicación y resultados». Las notas del navegador y las de Obsidian son independientes.
 
+Fija pestañas para mantener temas a mano. En Comparar puedes ajustar el ancho de las columnas cuando hay espacio. En Mi biblioteca exporta una copia privada en JSON antes de cambiar de navegador. Importar añade favoritos y notas de temas conocidos y conserva los apuntes existentes. Borrar toda la evidencia de un tema reduce su autoevaluación como máximo a 1/7.
+
 [Laboratorios y plan de trabajo](docs/plan.md) · [Recuento actual](docs/conteos.md) · [Fichas](conocimiento/) · [Referencias directas](relaciones/referencias.json)
 
 ## Cómo se estudia

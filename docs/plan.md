@@ -5,7 +5,7 @@ El criterio de avance es la evidencia reproducible. Una ficha se cuenta solo cua
 | Historias | Entregado en esta etapa | Pendiente de cierre |
 | --- | --- | --- |
 | 001–013 · Integridad | Recuento reproducible, prueba de vigencia, validación de ciclos y mínimos, títulos corregidos sin cambiar ID | Auditoría semántica de repeticiones y traducciones, migraciones entre versiones, revisión de cada correspondencia curricular |
-| 014–030 · Interfaz | Cuatro temas visuales, tipografía, lectura, impresión, búsqueda, comparación, favoritos, historial, apuntes y exportación | Pestañas, división redimensionable, revisión WCAG manual completa |
+| 014–030 · Interfaz | Cuatro temas visuales, tipografía, lectura, impresión, búsqueda, comparación, favoritos, historial, apuntes, pestañas fijadas, reparto ajustable y copias JSON | Revisión WCAG manual completa |
 | 031–050 · Contenido | Pilotos y fichas en los once grupos, oráculos en Python y C | Completar la cobertura de subtemas, incorporar implementaciones originales, historia, casos límite y referencias por afirmación cuando correspondan |
 | 051–070 · Investigación | Referencias directas, resolución parcial conservadora, índice local por página, búsqueda híbrida, adaptador experimental de STORM | Ejecutar STORM con modelo real, Co-STORM, grafo de citas, revisión de contradicciones y conectores bibliográficos complementarios |
 | 071–082 · Grafo | Bases y aplicaciones en ambos sentidos, validación, recorrido transitivo y mapa local | Distinguir relaciones opcionales, históricas y de implementación, optimizar rutas según competencias demostradas |
@@ -60,3 +60,5 @@ Se solicita investigación y esquema, sin generar el artículo final. Revisa los
 5. Revisa en la web, en Obsidian y en el PR. Separa los cambios de etiquetas de los cambios de ID.
 
 Se mantienen los cinco niveles originales del temario. La preparación se expresa mediante las bases y la frontera científica mediante preguntas abiertas. Una contribución original exige evaluación externa. Los niveles del cuaderno miden otro eje, la confianza declarada por el lector.
+
+Cada laboratorio incluye una prueba numérica con otros datos y una pista tras un error. El resultado no cambia la autoevaluación. Para probar estas funciones ejecuta `node --test web/cuaderno.test.mjs`.
