@@ -10,34 +10,55 @@ materiales: 92, 45, 100, 3, 398
 - Representación | Data representation
   - 1 · Binario y hexadecimal | Binary and hexadecimal {binario-y-hexadecimal}
     - Bit más significativo | Most significant bit
-    - Nibble | Nibble
+    - Nibble
     - Octeto | Octet
-    - Bit | Bit {bit-representacion}
-    - Byte | Byte
+    - Bit {bit-representacion}
+    - Byte
     - Sistema binario | Binary number
+      - Bits y bytes como unidades | Units of information
+      - Conversión decimal a binario | Binary number conversion
+      - Potencias de dos | Power of two
+      - Prefijos binarios KiB y MiB | Binary prefix
     - Sistema hexadecimal | Hexadecimal
+      - Conversión hexadecimal a binario | Hexadecimal
+      - Volcado hexadecimal | Hex dump
   - 2 · Complemento a dos | Two's complement {complemento-a-dos}
     - Extensión de signo | Sign extension
     - Negación binaria | Binary negation
     - Desbordamiento aritmético | Integer overflow
     - Sistema octal | Octal
-    - Endianness | Endianness
+    - Endianness
     - Complemento a uno | Ones' complement
+    - Representaciones con signo | Signed number representations
+      - Signo y magnitud | Sign–magnitude representation
+      - Complemento a dos | Two's complement
+        - Rango de n bits | Integer (computer science)
+        - Negación: invertir y sumar uno | Two's complement
+        - Suma y resta con el mismo circuito | Adder–subtractor
+        - Desbordamiento con signo | Integer overflow
+      - Exceso K | Offset binary
   - 3 · Punto fijo y flotante IEEE 754 | Fixed point and IEEE 754 floating point {punto-fijo-y-flotante-ieee-754}
     - Formatos binarios | Binary formats
-      - binary16 | binary16
-      - binary32 | binary32
-      - binary64 | binary64
-      - binary128 | binary128
+      - binary16
+      - binary32
+      - binary64
+      - binary128
     - Formato Q | Q number format
     - Significando | Significand
     - Notación posicional | Positional notation
     - Coma flotante | Floating-point arithmetic
       - Error de redondeo | Round-off error
       - Épsilon de máquina | Machine epsilon {epsilon-de-maquina-coma-flotante}
-    - Signo y magnitud | Signed number representations
+      - IEEE 754
+        - Signo, exponente y mantisa | IEEE 754
+        - Exponente sesgado | Exponent bias
+        - Bit implícito | Significand
+        - Precisión simple | Single-precision floating-point format
+        - Precisión doble | Double-precision floating-point format
+        - Media precisión | Half-precision floating-point format
+        - bfloat16 | Bfloat16 floating-point format
+      - ULP | Unit in the last place
     - Aritmética de punto fijo | Fixed-point arithmetic
-    - IEEE 754 | IEEE 754 {ieee-754-representacion}
   - 4 · Redondeo, subnormales y NaN | Rounding, subnormal numbers and NaN {redondeo-subnormales-y-nan}
     - NaN silencioso | Quiet NaN
     - NaN señalizador | Signaling NaN
@@ -45,7 +66,13 @@ materiales: 92, 45, 100, 3, 398
     - Enteros sin signo | Integer (computer science)
     - Sistema numérico | Numeral system
     - Número subnormal | Subnormal number
-    - NaN | NaN
+    - NaN
+    - Redondeo en IEEE 754 | IEEE 754 rounding rules
+      - Al par más cercano | Rounding half to even
+      - Hacia cero | Truncation
+      - Hacia más y menos infinito | Floor and ceiling functions
+    - Valores especiales | IEEE 754 special values
+      - Infinito | Infinity
   - 5 · Cuantificar pérdidas de precisión | Loss of precision {cuantificar-perdidas-de-precision}
     - Distancia en ULP | ULP distance
     - Error hacia cero | Rounding toward zero error
@@ -57,6 +84,15 @@ materiales: 92, 45, 100, 3, 398
     - Producto lógico | Logical conjunction
     - Suma lógica | Logical disjunction
     - Inversión lógica | Logical negation
+    - Operaciones lógicas | Logical connective
+      - Conjunción AND | Logical conjunction
+      - Disyunción OR | Logical disjunction
+      - Negación NOT | Negation
+    - Axiomas del álgebra de Boole | Boolean algebra
+      - Identidad y elemento nulo | Boolean algebra
+      - Idempotencia | Idempotence
+      - Complemento | Boolean algebra
+      - Conmutatividad y asociatividad | Boolean algebra
   - 2 · Tablas y leyes de De Morgan | Truth tables and De Morgan laws {tablas-y-leyes-de-de-morgan}
     - Ley de absorción | Absorption law
     - Ley distributiva | Distributive property
@@ -69,26 +105,38 @@ materiales: 92, 45, 100, 3, 398
     - Condición indiferente | Don't-care term
     - Forma canónica | Canonical normal form
     - Mapa de Karnaugh | Karnaugh map
+      - Agrupación de unos adyacentes | Karnaugh map
+      - Código Gray en los ejes | Gray code
+      - Suma de productos | Canonical normal form
+      - Producto de sumas | Canonical normal form
+      - Mapas de cinco y seis variables | Karnaugh map
   - 4 · Minimización lógica | Logic minimization {minimizacion-logica}
-    - Quine-McCluskey | Quine-McCluskey
-    - Espresso | Espresso
+    - Quine-McCluskey
+    - Espresso
     - Implicante primo | Prime implicant
-    - Operaciones lógicas | Logical connective
     - Algoritmo de Quine-McCluskey | Quine–McCluskey algorithm
+      - Implicantes primos esenciales | Implicant
+      - Tabla de cobertura | Covering problem
     - Completitud funcional | Functional completeness
+    - Minimización multinivel | Logic optimization
+    - Diagramas de decisión binarios | Binary decision diagram
   - 5 · Comparar área de circuitos equivalentes | Area of equivalent circuits {comparar-area-de-circuitos-equivalentes}
     - Coste literal | Literal count
     - Profundidad lógica | Logic depth
     - Recuento de puertas | Gate count
 - Puertas | Logic gates
   - 1 · XOR, NAND y NOR | XOR, NAND and NOR gates {xor-nand-y-nor}
-    - XNOR | XNOR
+    - XNOR
     - Puerta de tres estados | Three-state buffer
     - Colector abierto | Open collector
     - Puerta AND | AND gate
     - Puerta OR | OR gate
     - Puerta NAND | NAND gate
+      - Tabla de verdad de NAND | NAND gate
+      - NAND en CMOS | NAND gate
     - Puerta XOR | XOR gate
+      - Paridad | Parity bit
+      - XOR en sumadores | Adder (electronics)
   - 2 · Universalidad | Functional completeness {universalidad}
     - Completitud funcional | Functional completeness {completitud-funcional-a18}
     - Trazo de Sheffer | Sheffer stroke
@@ -97,10 +145,21 @@ materiales: 92, 45, 100, 3, 398
     - Familia lógica | Logic family
       - Lógica CMOS | CMOS
       - Lógica TTL | Transistor–transistor logic
+      - CMOS
+        - Red pull-up y pull-down | CMOS
+        - Inversor CMOS | Inverter (logic gate)
+      - TTL | Transistor–transistor logic
+      - Serie 7400 | 7400-series integrated circuits
+      - Niveles lógicos | Logic level
+      - Margen de ruido | Noise margin
   - 3 · Retardos de propagación | Propagation delay {retardos-de-propagacion}
     - Tiempo de subida | Rise time
     - Tiempo de bajada | Fall time
-    - Fan-out | Fan-out
+    - Fan-out
+    - Retardo de propagación | Propagation delay
+      - Retardo de puerta | Propagation delay
+      - Capacidad de carga | Fan-out
+      - Camino crítico | Critical path method
   - 4 · Riesgos y transitorios | Hazards and glitches {riesgos-y-transitorios}
     - Riesgo estático | Static hazard
     - Riesgo dinámico | Dynamic hazard
@@ -116,22 +175,47 @@ materiales: 92, 45, 100, 3, 398
     - Demultiplexor | Demultiplexer
     - Codificador prioritario | Priority encoder
     - Multiplexor | Multiplexer
+      - Multiplexor 2 a 1 | Multiplexer
+      - Multiplexor como función lógica | Multiplexer
     - Decodificador | Binary decoder
+      - Decodificador 3 a 8 | Binary decoder
+      - Decodificación de direcciones | Address decoder
+      - Decodificador de 7 segmentos | Seven-segment display
     - Codificador | Encoder (digital)
   - 2 · Sumador completo | Full adder {sumador-completo}
     - Bit de suma | Sum bit
     - Acarreo entrante | Carry-in
     - Acarreo saliente | Carry-out
+    - Circuito sumador | Adder (electronics)
+      - Semisumador | Adder (electronics)
+      - Sumador completo | Adder (electronics)
+      - Sumador con acarreo en cascada | Carry-ripple adder
+      - Restador | Subtractor
+      - Detección de desbordamiento | Overflow flag
   - 3 · ALU y comparador | ALU and comparator {alu-y-comparador}
     - Comparador de magnitud | Magnitude comparator
     - Detector de cero | Zero detector
     - Desplazador lógico | Logical shifter
     - Comparador digital | Digital comparator
-    - Circuito sumador | Adder (electronics)
+    - Unidad aritmético-lógica | Arithmetic logic unit
+      - Operaciones aritméticas | Arithmetic logic unit
+      - Operaciones lógicas bit a bit | Bitwise operation
+      - Banderas de estado | Status register
+      - Selector de operación | Opcode
+    - Desplazador de barril | Barrel shifter
+    - Multiplicador binario | Binary multiplier
+      - Multiplicador de arreglo | Array multiplier
+      - Algoritmo de Booth | Booth's multiplication algorithm
+      - Árbol de Wallace | Wallace tree
   - 4 · Anticipación de acarreo | Carry-lookahead adder {anticipacion-de-acarreo}
-    - Kogge-Stone | Kogge-Stone
-    - Brent-Kung | Brent-Kung
-    - Sklansky | Sklansky
+    - Kogge-Stone
+    - Brent-Kung
+    - Sklansky
+    - Sumador con anticipación de acarreo | Carry-lookahead adder
+      - Señales de generación y propagación | Carry-lookahead adder
+      - Sumadores de prefijo paralelo | Adder (electronics)
+      - Sumador de selección de acarreo | Carry-select adder
+      - Sumador de salto de acarreo | Carry-skip adder
   - 5 · Evaluar retardo crítico | Critical path delay {evaluar-retardo-critico}
     - Camino combinacional | Combinational path
     - Profundidad de prefijo | Prefix depth
@@ -141,23 +225,44 @@ materiales: 92, 45, 100, 3, 398
     - Flanco positivo | Rising edge
     - Flanco negativo | Falling edge
     - Biestables | Flip-flops
-      - SR | SR
-      - JK | JK
-      - D | D {d-a18}
-      - T | T
+      - SR
+      - JK
+      - D {d-a18}
+      - T
+      - Latch SR | Flip-flop (electronics)
+      - Latch D | Flip-flop (electronics)
+      - Biestable D activado por flanco | Flip-flop (electronics)
+      - Biestable JK | Flip-flop (electronics)
+      - Biestable T | Flip-flop (electronics)
     - Latch | Latch (electronics)
     - Biestable D | Flip-flop (electronics)
+    - Señal de reloj | Clock signal
+      - Frecuencia y periodo | Clock rate
+      - Ciclo de trabajo | Duty cycle
+      - Árbol de reloj | Clock distribution network
   - 2 · Registros y contadores | Registers and counters {registros-y-contadores}
     - Contador síncrono | Synchronous counter
     - Contador Johnson | Johnson counter
     - Contador en anillo | Ring counter
     - Registro de desplazamiento | Shift register
     - Contador digital | Counter (digital)
+      - Contador asíncrono | Ripple counter
+      - Contador ascendente y descendente | Counter (digital)
+      - Divisor de frecuencia | Frequency divider
+    - Registro | Processor register
+      - Registro de carga paralela | Hardware register
+      - Habilitación de escritura | Write enable
+      - Banco de registros | Register file
   - 3 · Máquinas de estados | Finite-state machines {maquinas-de-estados}
     - Máquina de Moore | Moore machine {maquina-de-moore-a18}
     - Máquina de Mealy | Mealy machine {maquina-de-mealy-a18}
-    - One-hot | One-hot
+    - One-hot
     - Máquina de estados finitos | Finite-state machine
+      - Diagrama de estados | State diagram
+      - Tabla de transición | State-transition table
+      - Codificación de estados | State encoding
+      - Reconocedor de secuencias | Sequence detector
+      - Semáforo como ejemplo | Traffic light controller
     - Circuito asíncrono | Asynchronous circuit
   - 4 · Metastabilidad y sincronización | Metastability and synchronization {metastabilidad-y-sincronizacion}
     - Tiempo de establecimiento | Setup time
@@ -175,16 +280,28 @@ materiales: 92, 45, 100, 3, 398
     - Línea de bit | Bit line
     - Amplificador de lectura | Sense amplifier
   - 2 · RAM y ROM | RAM and ROM {ram-y-rom}
-    - PROM | PROM
-    - EPROM | EPROM
-    - EEPROM | EEPROM
-    - Flash NAND | Flash NAND
-    - Flash NOR | Flash NOR
+    - PROM
+    - EPROM
+    - EEPROM
+    - Flash NAND
+    - Flash NOR
     - ROM | Read-only memory
+    - Memoria de acceso aleatorio | Random-access memory
+      - Organización en filas y columnas | Memory organization
+      - Ancho de palabra | Word (computer architecture)
+      - Decodificación de filas y columnas | Address decoder
   - 3 · SRAM, DRAM y refresco | SRAM, DRAM and refresh {sram-dram-y-refresco}
     - Celda 6T | 6T SRAM
     - Celda 1T1C | 1T1C DRAM
     - Intervalo de refresco | Refresh interval
+    - SRAM | Static random-access memory
+      - Celda de seis transistores | Static random-access memory
+    - DRAM | Dynamic random-access memory
+      - Celda de un transistor y un condensador | Dynamic random-access memory
+      - Refresco | Memory refresh
+      - Filas, bancos y rangos | Memory rank
+      - Temporización CAS y RAS | CAS latency
+      - SDRAM y DDR | DDR SDRAM
   - 4 · Memorias multipuerto | Multiport memory {memorias-multipuerto}
     - Puerto doble | Dual-port RAM
     - Conflicto de banco | Bank conflict
@@ -198,45 +315,56 @@ materiales: 92, 45, 100, 3, 398
   - 1 · Diagramas temporales | Timing diagrams {diagramas-temporales}
     - Ciclo útil | Duty cycle
     - Desfase de reloj | Clock skew {desfase-de-reloj-a18}
-    - Jitter | Jitter
+    - Jitter
     - Simulación lógica | Logic simulation
     - Síntesis lógica | Logic synthesis
-    - Verilog | Verilog {verilog-diseno-digital}
   - 2 · HDL y banco de pruebas | HDL and testbench {hdl-y-banco-de-pruebas}
     - Generador de estímulos | Stimulus generator
     - Monitor de señales | Signal monitor
     - Modelo de referencia | Reference model
-    - VHDL | VHDL {vhdl-diseno-digital}
+    - VHDL {vhdl-diseno-digital}
     - Tabla de consulta | Lookup table
-  - 3 · Síntesis en FPGA | FPGA synthesis {sintesis-en-fpga}
-    - LUT | LUT
-    - BRAM | BRAM
-    - DSP slice | DSP slice
-    - Bitstream | Bitstream
     - Lenguaje de descripción de hardware | Hardware description language
+      - Verilog
+        - Módulos y puertos | Verilog
+        - Asignación continua | Verilog
+        - Bloques always | Verilog
+        - Asignación bloqueante y no bloqueante | Verilog
+      - Banco de pruebas | Test bench
+      - Simulación dirigida por eventos | Discrete-event simulation
+  - 3 · Síntesis en FPGA | FPGA synthesis {sintesis-en-fpga}
+    - LUT
+    - BRAM
+    - DSP slice
+    - Bitstream
     - Circuito integrado | Integrated circuit {circuito-integrado-diseno-digital}
       - VLSI | Very large-scale integration
       - Fotolitografía | Photolithography {fotolitografia-circuito-integrado}
-    - SystemVerilog | SystemVerilog
+    - SystemVerilog
     - FPGA | Field-programmable gate array
+      - Bloques lógicos configurables | Logic block
+      - Tablas de consulta | Lookup table
+      - Interconexión programable | Field-programmable gate array
+      - Flujo de síntesis | Logic synthesis
+      - Colocación y enrutado | Place and route
   - 4 · Restricciones temporales y ASIC | Timing constraints and ASIC {restricciones-temporales-y-asic}
-    - SDC | SDC
-      - create_clock | create_clock
-      - set_input_delay | set_input_delay
-      - set_output_delay | set_output_delay
-      - set_false_path | set_false_path
-      - set_multicycle_path | set_multicycle_path
+    - SDC
+      - create_clock
+      - set_input_delay
+      - set_output_delay
+      - set_false_path
+      - set_multicycle_path
     - Frecuencia máxima | Maximum frequency
     - Restricción de ruta | Path constraint
     - ASIC | Application-specific integrated circuit
     - Análisis temporal estático | Static timing analysis
     - Diseño a nivel de transferencia de registros | Register-transfer level
   - 5 · Evaluar área, potencia y frecuencia | Area, power and frequency trade-offs {evaluar-area-potencia-y-frecuencia}
-    - Yosys | Yosys
-    - nextpnr | nextpnr
-    - Verilator | Verilator {verilator-a18}
-    - GHDL | GHDL
-    - Icarus Verilog | Icarus Verilog
+    - Yosys
+    - nextpnr
+    - Verilator {verilator-a18}
+    - GHDL
+    - Icarus Verilog
     - Síntesis de alto nivel | High-level synthesis
 - Computadora desde cero | Computer from scratch
   - 1 · Ruta de datos | Datapath {ruta-de-datos}
@@ -245,12 +373,22 @@ materiales: 92, 45, 100, 3, 398
     - Selector de operando | Operand selector
     - Chips elementales desde NAND | NAND logic
     - Memoria del curso Hack | Random-access memory
+    - Componentes de la ruta de datos | Datapath
+      - Contador de programa | Program counter
+      - Registro de instrucción | Instruction register
+      - Registro de dirección de memoria | Memory address register
+      - Registro de datos de memoria | Memory buffer register
+      - Bus de datos | Bus (computing)
   - 2 · Unidad de control | Control unit {unidad-de-control}
     - Palabra de control | Control word
     - Secuenciador | Sequencer
     - ROM de control | Control store
     - ALU del curso Hack | Arithmetic logic unit
     - CPU del curso Hack | Central processing unit
+    - Unidad de control | Control unit
+      - Control cableado | Control unit
+      - Control microprogramado | Microcode
+      - Señales de control | Control signal
   - 3 · Ciclo de instrucción | Instruction cycle {ciclo-de-instruccion}
     - Captación | Fetch
     - Decodificación | Decode {decodificacion-a18}
@@ -262,7 +400,7 @@ materiales: 92, 45, 100, 3, 398
     - Tabla de saltos | Jump table
     - Imagen binaria | Binary image
     - Ensamblador del curso Hack | Assembly language
-    - CHIP-8 | CHIP-8
+    - CHIP-8
     - Computadora de 8 bits en placa de pruebas | Homebuilt computer
   - 5 · Verificar equivalencia con un emulador | Equivalence checking with an emulator {verificar-equivalencia-con-un-emulador}
     - Traza de registros | Register trace

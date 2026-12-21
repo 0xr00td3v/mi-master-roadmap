@@ -9,69 +9,88 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
   - 1 · Expresiones y variables | Expressions and variables {expresiones-y-variables}
     - Literal numérico | Numeric literal
     - Precedencia de operadores | Operator precedence
-    - operator | operator
-      - operator.add | operator.add
-      - operator.mul | operator.mul
-      - operator.mod | operator.mod
-      - operator.pow | operator.pow
-      - operator.floordiv | operator.floordiv
-      - operator.truediv | operator.truediv
+    - operator
     - Algoritmo | Algorithm {algoritmo-control-de-flujo}
     - Pseudocódigo | Pseudocode
     - Asignación | Assignment (computer science)
+      - Variable como nombre | Variable (computer science)
+      - Asignación aumentada | Augmented assignment
+      - Inmutabilidad de enteros y cadenas | Immutable object
     - Expresión | Expression (computer science)
+      - Operadores aritméticos | Arithmetic operator
+      - Operadores de comparación | Relational operator
+      - Operadores lógicos | Logical connective
+      - Evaluación de expresiones | Evaluation strategy
+      - Efectos secundarios | Side effect (computer science)
   - 2 · Condiciones y bucles | Conditionals and loops {condiciones-y-bucles}
     - Cortocircuito lógico | Short-circuit evaluation
     - Control de iteración | Loop control
-      - break | break
-      - continue | continue
-      - pass | pass
+      - break
+      - continue
+      - pass
     - Estructuras de control | Control flow
       - Condicional | Conditional (computer programming)
       - Bucle | Control flow
+      - Secuencia | Structured programming
+      - Selección | Conditional (computer programming)
+        - if, elif y else | Conditional (computer programming)
+        - match y coincidencia de patrones | Pattern matching
+      - Repetición | Control flow loops
+        - Bucle con contador | For loop
+        - Bucle con condición | While loop
+        - break y continue | Control flow
+        - Bucle infinito | Infinite loop
+        - Invariante de bucle | Loop invariant
+      - Manejo de excepciones | Exception handling
+        - try, except y finally | Exception handling syntax
+        - Lanzar excepciones | Exception handling
     - Sentencia condicional | Conditional (computer programming)
     - Bucle for | For loop
     - Bucle while | While loop
   - 3 · Funciones y recursión | Functions and recursion {funciones-y-recursion}
     - Argumentos de llamada | Call arguments
-      - *args | *args
-      - **kwargs | **kwargs
+      - *args
+      - **kwargs
     - Recursión de cola | Tail call
-    - functools | functools
-      - functools.cache | functools.cache
-      - functools.lru_cache | functools.lru_cache
-      - functools.partial | functools.partial
-      - functools.reduce | functools.reduce
-      - functools.wraps | functools.wraps
+    - functools
     - Función | Function (computer programming) {funcion-control-de-flujo}
       - Parámetro | Parameter (computer programming)
       - Valor de retorno | Return statement
       - Ámbito | Scope (computer science)
+      - Parámetros y argumentos | Parameter (computer programming)
+        - Argumentos por posición y por nombre | Named parameter
+        - Valores por defecto | Default argument
+        - Argumentos variables | Variadic function
+      - Ámbito local y global | Scope (computer science)
+      - Funciones como valores | First-class function
+        - Funciones lambda | Anonymous function
+        - Funciones de orden superior | Higher-order function
+        - Clausuras | Closure (computer programming)
+        - Decoradores | Python syntax and semantics
     - Recursión | Recursion (computer science) {recursion-control-de-flujo}
+      - Caso base y caso recursivo | Recursion (computer science)
+      - Pila de llamadas y profundidad | Call stack
+      - Recursión frente a iteración | Iteration
+      - Memorización | Memoization
   - 4 · Iteradores y generadores | Iterators and generators {iteradores-y-generadores}
     - Protocolo iterador | Iterator protocol
-      - iter | iter
-      - next | next
-    - yield from | yield from
-    - itertools | itertools
-      - itertools.chain | itertools.chain
-      - itertools.islice | itertools.islice
-      - itertools.cycle | itertools.cycle
-      - itertools.repeat | itertools.repeat
-      - itertools.count | itertools.count
-      - itertools.tee | itertools.tee
-      - itertools.groupby | itertools.groupby
-      - itertools.zip_longest | itertools.zip_longest
+      - iter
+      - next
+    - yield from
+    - itertools
     - Iterador | Iterator
+      - Protocolo de iteración | Iterator pattern
+      - Evaluación perezosa | Lazy evaluation
+      - Comprensiones de listas | List comprehension
     - Generador | Generator (computer programming)
+      - yield | Generator (computer programming)
+      - Canalizaciones de generadores | Pipeline (software)
+      - Corrutinas | Coroutine
   - 5 · Comparar modelos de ejecución | Models of program execution {comparar-modelos-de-ejecucion}
-    - CPython | CPython {cpython-a10}
-    - PyPy | PyPy {pypy-a10}
-    - MicroPython | MicroPython
-    - dis | dis
-      - dis.dis | dis.dis
-      - dis.Bytecode | dis.Bytecode
-      - dis.get_instructions | dis.get_instructions
+    - CPython {cpython-a10}
+    - PyPy {pypy-a10}
+    - MicroPython
+    - dis
     - Programación estructurada | Structured programming
     - Pila de llamadas | Call stack
 - Datos | Data types
@@ -80,140 +99,97 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Escalares de Python | Python scalar types
       - int de Python | Python int {int}
       - float de Python | Python float {float}
-      - bool | bool
-      - complex | complex
-    - numbers | numbers
-      - numbers.Number | numbers.Number
-      - numbers.Integral | numbers.Integral
-      - numbers.Real | numbers.Real
-      - numbers.Rational | numbers.Rational
+      - bool
+      - complex
+    - numbers
     - Variable | Variable (computer science)
     - Tipo de dato | Data type
+      - Enteros | Integer (computer science)
+      - Números de coma flotante | Floating-point arithmetic
+      - Booleanos | Boolean data type
+      - Cadenas | String (computer science)
+      - Tipado estático y dinámico | Type system
+      - Tipado fuerte y débil | Strong and weak typing
     - Tipo primitivo | Primitive data type
   - 2 · Cadenas y arreglos | Strings and arrays {cadenas-y-arreglos}
     - Métodos de texto | String methods
-      - str.split | str.split
-      - str.join | str.join
-      - str.strip | str.strip
-      - str.find | str.find
-      - str.replace | str.replace
-      - str.startswith | str.startswith
-      - str.casefold | str.casefold
-    - array | array
-      - array.array | array.array
-      - array.typecodes | array.typecodes
+    - array
     - Cadena de caracteres | String (computer science)
+      - Concatenación | Concatenation
+      - Subcadenas | Substring
+      - Formato de cadenas | String interpolation
+      - Codificación y Unicode | Unicode
     - Arreglo | Array (data structure)
-    - Arreglo asociativo | Associative array
+      - Indexación desde cero | Zero-based numbering
+      - Rebanadas | Array slicing
+      - Listas dinámicas | Dynamic array
   - 3 · Registros y mapas | Records and maps {registros-y-mapas}
     - Diccionario de Python | Python dictionary
-      - dict.get | dict.get
-      - dict.items | dict.items
-      - dict.keys | dict.keys
-      - dict.values | dict.values
-      - dict.update | dict.update
-      - dict.setdefault | dict.setdefault
-    - collections | collections
-      - collections.namedtuple | collections.namedtuple
-      - collections.Counter | collections.Counter
-      - collections.defaultdict | collections.defaultdict
-      - collections.OrderedDict | collections.OrderedDict
+    - collections
     - Registro | Record (computer science)
+      - Tuplas con nombre | Tuple
+      - Clases de datos | Data class
+    - Arreglo asociativo | Associative array
+      - Claves y valores | Attribute–value pair
+      - Tabla hash como implementación | Hash table
+      - Conjuntos | Set (abstract data type)
   - 4 · Tipos abstractos | Abstract data types {tipos-abstractos}
     - Protocolo estructural | Structural protocol
-    - collections.abc | collections.abc
-      - collections.abc.Container | collections.abc.Container
-      - collections.abc.Iterable | collections.abc.Iterable
-      - collections.abc.Mapping | collections.abc.Mapping
-      - collections.abc.Sequence | collections.abc.Sequence
-      - collections.abc.Sized | collections.abc.Sized
-      - collections.abc.Set | collections.abc.Set
-    - abc | abc
-      - abc.ABC | abc.ABC
-      - abc.ABCMeta | abc.ABCMeta
-      - abc.abstractmethod | abc.abstractmethod
+    - abc
     - Tipo abstracto de datos | Abstract data type
+      - Interfaz e implementación | Interface (computing)
+      - Pila | Stack (abstract data type)
+      - Cola | Queue (abstract data type)
+      - Encapsulación | Encapsulation (computer programming)
+      - Clases y objetos | Class (computer programming)
   - 5 · Evaluar representaciones alternativas | Alternative data representations {evaluar-representaciones-alternativas}
     - Tupla inmutable | Immutable tuple
     - Arreglo de registros | Array of structures
     - Estructura de arreglos | Structure of arrays
-    - sys | sys
-      - sys.getsizeof | sys.getsizeof
-      - sys.getrefcount | sys.getrefcount
+    - sys
     - Mutabilidad | Immutable object
 - Entrada y salida | Input and output
   - 1 · Terminal y argumentos | Terminal and command-line arguments {terminal-y-argumentos}
     - Argumentos posicionales | Positional arguments
-    - argparse | argparse
-      - argparse.ArgumentParser | argparse.ArgumentParser
-      - argparse.Namespace | argparse.Namespace
-      - argparse.ArgumentTypeError | argparse.ArgumentTypeError
-    - sys | sys {sys-a10}
-      - sys.argv | sys.argv
-      - sys.stdin | sys.stdin
-      - sys.stdout | sys.stdout
-      - sys.stderr | sys.stderr
-      - sys.exit | sys.exit
+    - argparse
+    - sys {sys-a10}
     - Interfaz de línea de comandos | Command-line interface
+      - Entrada, salida y error estándar | Standard streams
+      - Códigos de salida | Exit status
+      - Opciones y argumentos | Command-line argument parsing
     - Argumentos de línea de comandos | Command-line argument parsing
   - 2 · Archivos y rutas | Files and paths {archivos-y-rutas}
     - Ruta relativa | Relative path
-    - pathlib.Path | pathlib.Path
-      - pathlib.Path.open | pathlib.Path.open
-      - pathlib.Path.read_text | pathlib.Path.read_text
-      - pathlib.Path.write_text | pathlib.Path.write_text
-      - pathlib.Path.exists | pathlib.Path.exists
-      - pathlib.Path.resolve | pathlib.Path.resolve
-      - pathlib.Path.glob | pathlib.Path.glob
-      - pathlib.Path.iterdir | pathlib.Path.iterdir
-      - pathlib.Path.is_file | pathlib.Path.is_file
-    - os.path | os.path
-      - os.path.join | os.path.join
-      - os.path.abspath | os.path.abspath
-      - os.path.basename | os.path.basename
-      - os.path.dirname | os.path.dirname
     - Ruta de archivo | Path (computing)
+      - Ruta absoluta y relativa | Path (computing)
+      - Directorio de trabajo | Working directory
+      - Abrir, leer y cerrar archivos | Computer file
+      - Modos texto y binario | Binary file
   - 3 · Análisis de texto y errores | Text parsing and error handling {analisis-de-texto-y-errores}
     - Errores de conversión | Conversion errors
-      - ValueError | ValueError
-      - TypeError | TypeError
-      - OverflowError | OverflowError
-      - UnicodeDecodeError | UnicodeDecodeError
-    - csv | csv
-      - csv.reader | csv.reader
-      - csv.writer | csv.writer
-      - csv.DictReader | csv.DictReader
-      - csv.DictWriter | csv.DictWriter
-    - json | json {json-a10}
-      - json.loads | json.loads
-      - json.dumps | json.dumps
-      - json.load | json.load
-      - json.dump | json.dump
+      - ValueError
+      - TypeError
+      - OverflowError
+      - UnicodeDecodeError
+    - csv
+    - json {json-a10}
     - Codificación de archivos de texto | Character encoding
     - Análisis de texto | Parsing
+      - Validación de entrada | Data validation
+      - Expresiones regulares para extraer | Regular expression
+      - Manejo de errores de formato | Error handling
+    - Formatos de datos | File format
+      - TOML y YAML | TOML
   - 4 · Flujos incrementales | Incremental streams {flujos-incrementales}
     - Procesamiento por bloques | Chunked processing
-    - io | io
-      - io.IOBase | io.IOBase
-      - io.BytesIO | io.BytesIO
-      - io.StringIO | io.StringIO
-      - io.BufferedReader | io.BufferedReader
-      - io.TextIOWrapper | io.TextIOWrapper
-    - codecs | codecs
-      - codecs.getincrementaldecoder | codecs.getincrementaldecoder
-      - codecs.iterdecode | codecs.iterdecode
+    - io
+    - codecs
     - Entrada estándar | Standard streams
     - Flujo de datos | Stream (computing)
   - 5 · Medir memoria al procesar archivos grandes | Memory use when processing large files {medir-memoria-al-procesar-archivos-grandes}
     - RSS máximo | Peak RSS
-    - tracemalloc | tracemalloc
-      - tracemalloc.start | tracemalloc.start
-      - tracemalloc.take_snapshot | tracemalloc.take_snapshot
-      - tracemalloc.get_traced_memory | tracemalloc.get_traced_memory
-      - tracemalloc.stop | tracemalloc.stop
-    - resource | resource
-      - resource.getrusage | resource.getrusage
-      - resource.RUSAGE_SELF | resource.RUSAGE_SELF
+    - tracemalloc
+    - resource
 - Depuración | Debugging
   - 1 · Prueba de escritorio | Desk checking {prueba-de-escritorio}
     - Punto de entrada | Entry point
@@ -223,6 +199,13 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Estado de variables | Variable state
     - Predicción de salida | Output prediction
     - Pruebas | Software testing
+    - Depuración | Debugging
+      - Tipos de errores | Software bug
+        - Errores de sintaxis | Syntax error
+        - Errores en tiempo de ejecución | Runtime error
+        - Errores lógicos | Logic error
+      - Mensajes de error y trazas | Stack trace
+      - Depuración con impresiones | Debugging
   - 2 · Puntos de ruptura | Breakpoints {puntos-de-ruptura}
     - Punto de parada temporal | Temporary breakpoint
     - Conteo de impactos | Breakpoint hit count
@@ -230,13 +213,13 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Punto condicional | Conditional breakpoint
     - Punto de observación | Watchpoint
     - Comandos de parada de GDB | GDB breakpoints
-      - break | break {break-a10}
-      - tbreak | tbreak
-      - watch | watch
-      - rwatch | rwatch
-      - catch | catch
-      - condition | condition
-      - ignore | ignore
+      - break {break-a10}
+      - tbreak
+      - watch
+      - rwatch
+      - catch
+      - condition
+      - ignore
     - Punto de interrupción | Breakpoint
     - Búsqueda binaria de fallos | Git bisect
   - 3 · Pila y depurador | Call stack and debugger {pila-y-depurador}
@@ -244,168 +227,186 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Ámbito de inspección | Debugger scope
     - Traza inversa de llamadas | Backtrace
     - Marcos en GDB | GDB frames
-      - backtrace | backtrace
-      - frame | frame
-      - up | up
-      - down | down
+      - backtrace
+      - frame
+      - up
+      - down
     - Inspección de GDB | GDB inspection
-      - print | print
-      - display | display
-      - whatis | whatis
-      - ptype | ptype
-      - x | x
-    - pdb | pdb
-      - pdb.set_trace | pdb.set_trace
-      - pdb.post_mortem | pdb.post_mortem
-      - pdb.run | pdb.run
+      - print
+      - display
+      - whatis
+      - ptype
+      - x
+    - pdb
     - Depurador | Debugger
+      - pdb de Python | Python debugger
+      - GDB | GNU Debugger
+      - Depuración en el editor | Integrated development environment
     - Depuración con patito de goma | Rubber duck debugging
   - 4 · Reducción de casos fallidos | Test case reduction {reduccion-de-casos-fallidos}
     - Reducción de entradas | Input minimization
     - Preservación del fallo | Failure preservation
-    - Delta debugging | Delta debugging
-    - ddmin | ddmin
+    - Delta debugging
+    - ddmin
     - Ejemplo mínimo reproducible | Minimal reproducible example
     - Registro de eventos | Logging (computing)
   - 5 · Comparar estrategias de localización | Fault localization strategies {comparar-estrategias-de-localizacion}
     - Localización estadística | Statistical fault localization
     - Tiempo hasta localizar el defecto | Time to locate a fault
-    - git bisect | git bisect
+    - git bisect
     - Espectro de cobertura | Coverage spectrum
-    - Ochiai | Ochiai
-    - Tarantula | Tarantula
+    - Ochiai
+    - Tarantula
     - Volcado de memoria | Core dump
 - Herramientas | Programming tools
   - 1 · Editor y shell | Text editor and shell {editor-y-shell}
-    - Vim | Vim {vim-a10}
-      - Normal | Normal
-      - Insert | Insert
-      - Visual | Visual
-      - Command-line | Command-line
-    - Emacs | Emacs
-    - VS Code | VS Code
+    - Vim {vim-a10}
+      - Normal
+      - Insert
+      - Visual
+      - Command-line
+    - Emacs
+    - VS Code
     - Shell POSIX | POSIX shell
-      - pwd | pwd
-      - cd | cd
-      - export | export
-      - alias | alias
-      - history | history
-    - Control de versiones | Version control
+      - pwd
+      - cd
+      - export
+      - alias
+      - history
     - Editor de texto | Text editor
-      - Neovim | Neovim
+      - Neovim
+      - Vim | Vim (text editor)
+        - Modos de Vim | Vim (text editor)
+        - Movimientos y operadores | Vim (text editor)
     - Terminal | Terminal emulator
+      - Atajos de teclado de la shell | GNU Readline
+      - Historial y autocompletado | Command history
   - 2 · Git y diferencias | Git and diffs {git-y-diferencias}
     - Índice de Git | Git index
-      - git add | git add
-      - git restore | git restore
-      - git status | git status
-      - git reset | git reset
-    - git diff | git diff
-      - --cached | --cached
-      - --stat | --stat
-      - --word-diff | --word-diff
-      - --check | --check
-    - Git | Git {git-herramientas}
+      - git add
+      - git restore
+      - git status
+      - git reset
+    - git diff
+      - --cached
+      - --stat
+      - --word-diff
+      - --check
+    - Git {git-herramientas}
       - Commit | Commit (version control)
       - Rama | Branching (version control)
       - Fusión | Merge (version control)
       - Rebase | Rebasing
-    - GitHub | GitHub
+      - Repositorio | Repository (version control)
+      - Área de preparación | Git
+      - Diferencias | Diff
+      - Historial | Git
+      - Repositorio remoto | Git
+        - clone, fetch, pull y push | Git
+    - GitHub
+    - Control de versiones | Version control
+      - Centralizado y distribuido | Distributed version control
   - 3 · Ramas y revisión | Branches and code review {ramas-y-revision}
-    - git branch | git branch
-    - git switch | git switch
-    - git merge | git merge
-    - git rebase | git rebase
-    - git cherry-pick | git cherry-pick
-    - git log | git log
-    - git show | git show
+    - git branch
+    - git switch
+    - git merge
+    - git rebase
+    - git cherry-pick
+    - git log
+    - git show
+    - Ramas | Branching (version control)
+      - Conflictos de fusión | Edit conflict
+      - Flujos de trabajo con ramas | Branching (version control)
+    - Revisión de código | Code review
+      - Pull requests | Distributed version control
+      - Integración continua | Continuous integration
   - 4 · Compilación automatizada | Build automation {compilacion-automatizada}
-    - GNU Make | GNU Make
-      - Makefile | Makefile {makefile-a10}
-      - .PHONY | .PHONY
-      - $< | $<
-    - CMake | CMake {cmake-a10}
-      - CMakeLists.txt | CMakeLists.txt
-      - CMakePresets.json | CMakePresets.json
-    - Ninja | Ninja
+    - GNU Make
+      - Makefile {makefile-a10}
+      - .PHONY
+      - $<
+    - CMake {cmake-a10}
+    - Ninja
     - Entorno de desarrollo integrado | Integrated development environment
-    - Language Server Protocol | Language Server Protocol
+    - Language Server Protocol
     - tmux | Tmux
   - 5 · Reconstruir un entorno reproducible | Reproducible environments {reconstruir-un-entorno-reproducible}
-    - SOURCE_DATE_EPOCH | SOURCE_DATE_EPOCH
-    - Guix | Guix
-    - Nix | Nix
-    - Reproducible Builds | Reproducible Builds
-- Scripting | Scripting
+    - SOURCE_DATE_EPOCH
+    - Guix
+    - Nix
+    - Reproducible Builds
+- Scripting
   - 1 · Comandos y tuberías | Commands and pipelines {comandos-y-tuberias}
     - Procesamiento de líneas | Line processing
-      - cut | cut
-      - paste | paste
-      - grep | grep {grep-a10}
-      - sort | sort {sort-a10}
-      - uniq | uniq
-      - head | head
-      - tail | tail
-      - tr | tr
-      - wc | wc
+      - cut
+      - paste
+      - grep {grep-a10}
+      - sort {sort-a10}
+      - uniq
+      - head
+      - tail
+      - tr
+      - wc
     - sed | Sed
-    - AWK | AWK
-    - xargs | xargs
+    - AWK
+    - xargs
     - Línea de comandos | Command-line interface
       - Shell de Unix | Unix shell
       - Bash | Bash (Unix shell)
       - Tuberías | Pipeline (Unix)
     - Script de shell | Shell script
+      - Shebang | Shebang (Unix)
+      - Variables y comillas | Shell script
+      - Condiciones y bucles en Bash | Bash (Unix shell)
+      - Tuberías y redirecciones | Pipeline (Unix)
+    - Filosofía Unix | Unix philosophy
   - 2 · Python y módulos | Python and modules {python-y-modulos}
     - Paquete importable | Import package
-    - importlib | importlib
-      - importlib.import_module | importlib.import_module
-      - importlib.reload | importlib.reload
-      - importlib.invalidate_caches | importlib.invalidate_caches
-    - runpy | runpy
-      - runpy.run_module | runpy.run_module
-      - runpy.run_path | runpy.run_path
+    - importlib
+    - runpy
     - Lenguaje de scripting | Scripting language
     - Python | Python (programming language)
+      - Intérprete interactivo | Read–eval–print loop
+      - Módulos y paquetes | Modular programming
+      - Biblioteca estándar | Python (programming language)
+      - Guía de estilo PEP 8 | PEP 8
   - 3 · Automatización con pruebas | Automation with tests {automatizacion-con-pruebas}
-    - unittest | unittest
-      - TestCase | TestCase
-      - TestSuite | TestSuite
-      - TestLoader | TestLoader
-      - TestResult | TestResult
-    - pytest | pytest
-      - fixture | fixture
-      - parametrize | parametrize
-      - monkeypatch | monkeypatch
-      - tmp_path | tmp_path
-    - doctest | doctest
-      - doctest.testmod | doctest.testmod
-      - doctest.testfile | doctest.testfile
+    - unittest
+      - TestCase
+      - TestSuite
+      - TestLoader
+      - TestResult
+    - pytest
+      - fixture
+      - parametrize
+      - monkeypatch
+      - tmp_path
+    - doctest
     - Expresiones regulares | Regular expression
     - Expresión regular | Regular expression
+    - Pruebas automatizadas | Test automation
+      - Pruebas unitarias | Unit testing
+      - Aserciones | Assertion (software development)
+      - Fixtures | Test fixture
+      - Desarrollo guiado por pruebas | Test-driven development
   - 4 · Empaquetado y dependencias | Packaging and dependencies {empaquetado-y-dependencias}
-    - pyproject.toml | pyproject.toml
-      - build-system | build-system
-      - project | project
-      - tool | tool
-    - pip | pip {pip-a10}
-      - install | install
-      - freeze | freeze
-      - check | check {check-a10}
-      - wheel | wheel
-      - download | download
-    - venv | venv
-    - PEP 517 | PEP 517
-    - PEP 621 | PEP 621
+    - pip {pip-a10}
+      - install
+      - freeze
+      - check {check-a10}
+      - wheel
+      - download
+    - venv
+    - PEP 517
+    - PEP 621
     - Coreutils | GNU Core Utilities
+    - Gestión de dependencias | Package manager
+      - Entornos virtuales | Virtual environment
+      - Archivos de bloqueo | Lockfile
+      - Versionado semántico | Software versioning
   - 5 · Medir portabilidad entre entornos | Portability across environments {medir-portabilidad-entre-entornos}
-    - tox | tox
-    - nox | nox
-    - platform | platform
-      - platform.system | platform.system
-      - platform.release | platform.release
-      - platform.machine | platform.machine
-      - platform.python_version | platform.python_version
-      - platform.python_implementation | platform.python_implementation
+    - tox
+    - nox
+    - platform
     - pip y entornos virtuales | Pip (package manager)
     - Makefile | Make (software)
