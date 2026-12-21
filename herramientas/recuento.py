@@ -15,9 +15,8 @@ def miles(n):
 
 def informes():
     n, orden = atlas.load()
-    fichas, bases, _ = atlas.didactica(n)
     refs = atlas.referencias(n)
-    directos = set(fichas) | set(refs)
+    directos = set(refs)
     fuentes = atlas.fuentes()
     clases = Counter(v["k"] for v in n.values())
     duplicados = Counter(v["t"] for v in n.values() if v["k"] == "concepto")
@@ -37,9 +36,9 @@ def informes():
         "Subtemas con al menos 60 nodos": sum(v["k"] == "subtema" and c[k] >= 60 for k,v in n.items()),
         "Áreas fuera de 150–600 nodos": sum(v["k"] == "area" and not 150 <= c[k] <= 600 for k,v in n.items()),
         "Apariciones adicionales del mismo título de concepto": sum(x-1 for x in duplicados.values()),
-        "Fuentes del catálogo": len(fuentes), "Fichas desarrolladas":len(fichas),
+        "Fuentes del catálogo": len(fuentes),
         "Temas con lectura específica editorial":len(directos),
-        "Relaciones de prerrequisito explícitas":sum(map(len,bases.values()))
+        "Relaciones de prerrequisito explícitas":sum(len(v.get("meta", {}).get("base", [])) for v in n.values())
     }
     lines = ["# Tamaño y cobertura actuales", "", "Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. Las lecturas directas excluyen buscadores, referencias generales de área y sugerencias automáticas.", "", "| Métrica | Cantidad |","| --- | ---: |"]
     lines += [f"| {label} | {miles(x)} |" for label,x in medidas.items()]

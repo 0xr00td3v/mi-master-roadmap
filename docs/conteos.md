@@ -19,9 +19,8 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | Áreas fuera de 150–600 nodos | 2 |
 | Apariciones adicionales del mismo título de concepto | 517 |
 | Fuentes del catálogo | 556 |
-| Fichas desarrolladas | 14 |
 | Temas con lectura específica editorial | 78 |
-| Relaciones de prerrequisito explícitas | 186 |
+| Relaciones de prerrequisito explícitas | 168 |
 
 | Área | Rama | Nodos | Con lectura directa |
 | --- | --- | ---: | ---: |
