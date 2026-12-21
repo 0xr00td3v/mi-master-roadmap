@@ -20,6 +20,7 @@ python3 atlas.py tree                # el árbol completo, como `tree` en Unix
 python3 atlas.py tree 19 -L 2           # un área por su número
 python3 atlas.py tree CPU --hasta 2     # solo los niveles 1 y 2 de estudio
 python3 atlas.py validar             # comprueba el temario
+python3 -m unittest discover -s tests # pruebas del cargador, la web y la vista de Obsidian
 python3 atlas.py construir           # web/dist/index.html, un archivo suelto
 python3 atlas.py obsidian            # una nota enlazada por tema en explorar/, para el grafo de Obsidian
 ```
