@@ -137,6 +137,8 @@ materiales: 187, 185, 186, 188, 182, 492, 493, 494, 319, 320, 321, 322, 323, 324
     - Control · Stochastic System Support | Control · Stochastic System Support
     - Filtro de Kalman extendido | Extended Kalman filter
     - Filtro de Kalman sin aroma | Unscented Kalman filter
+    - Covarianza de la innovación | Innovation covariance {covarianza-de-la-innovacion}
+    - Ganancia de actualización de Kalman | Kalman update gain {ganancia-de-actualizacion-de-kalman}
   - 4 · Partículas y SLAM | Particle filter and SLAM {particulas-y-slam}
     - FastSLAM | FastSLAM
     - GraphSLAM | GraphSLAM

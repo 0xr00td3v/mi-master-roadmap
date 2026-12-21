@@ -385,6 +385,8 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
       - Tamaño de la caché KV | KV cache size
       - Cuantización de la caché KV | KV cache quantization
     - Atención paginada | PagedAttention
+    - Caché estática de claves y valores | Static key-value cache {cache-estatica-de-claves-y-valores}
+    - Caché KV con descarga a CPU | Offloaded key-value cache {cache-kv-con-descarga-a-cpu}
   - 4 · Decodificación especulativa | Speculative decoding {decodificacion-especulativa}
     - Modelo borrador | Draft model
     - Medusa | Medusa decoding

@@ -539,6 +539,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - Funciones seguras en manejadores | Async-signal-safe functions
       - sig_atomic_t | Sig_atomic_t
       - Señales en tiempo real | Real-time signals
+    - Interrupción previa a la transferencia | Interrupted read before data transfer {interrupcion-previa-a-la-transferencia}
+    - Lectura corta de una tubería | Short pipe read {lectura-corta-de-una-tuberia}
   - 4 · E/S multiplexada | Multiplexed I/O {e-s-multiplexada}
     - Multiplexación de E/S | I/O multiplexing
       - select | Select (Unix)

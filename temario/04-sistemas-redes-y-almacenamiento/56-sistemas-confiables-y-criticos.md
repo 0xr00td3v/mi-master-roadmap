@@ -142,6 +142,8 @@ materiales: 3, 238, 263, 284, 420
       - Compuerta disyuntiva de fallo | Fault tree OR gate {or-a56}
       - PAND | PAND
     - Causa mínima | Minimal cause
+    - Conjunto mínimo de corte de fallos | Minimal fault cut set {conjunto-minimo-de-corte-de-fallos}
+    - Suceso superior de un árbol de fallos | Fault tree top event {suceso-superior-de-un-arbol-de-fallos}
   - 4 · Análisis STPA | Systems theoretic process analysis {analisis-stpa}
     - Restricción de seguridad | Safety constraint
     - Acción de control insegura | Unsafe control action

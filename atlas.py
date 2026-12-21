@@ -75,7 +75,39 @@ def fuentes():
         if m:
             tipo, _, idioma = (m.group(5) or "").partition(" · ")
             out[m.group(1)] = dict(t=m.group(3), u=m.group(4), k=tipo.strip(), l=idioma.strip(), s=bool(m.group(2)))
+    meta = TEMARIO.parent/"relaciones/bibliografia.json"
+    if meta.exists():
+        for i, ficha in json.loads(meta.read_text(encoding="utf8")).items():
+            if i not in out or set(ficha) - {"autores","anio","doi","titulo","pdf","institucion","curso","edicion","parte"}:
+                raise ValueError(f"Ficha bibliográfica desconocida {i}")
+            if "doi" in ficha:
+                doi = ficha["doi"]
+                if not re.fullmatch(r"10\.48550/arxiv\.[0-9]{4}\.[0-9]{4,5}", doi):
+                    raise ValueError(f"DOI de prepublicación inválido {i}")
+                num = doi.split(".")[-2:]
+                origen = "https://arxiv.org/abs/" + ".".join(num)
+                if (out[i]["u"] != origen or ficha.get("pdf") != origen.replace("/abs/", "/pdf/")
+                        or not ficha.get("autores") or not isinstance(ficha.get("anio"), int)):
+                    raise ValueError(f"Registro de arXiv incoherente {i}")
+            out[i].update(ficha)
     return out
+
+
+def sentidos(nodes):
+    p = TEMARIO.parent/"relaciones/sentidos.json"
+    if not p.exists():
+        return {}
+    datos = json.loads(p.read_text(encoding="utf8"))
+    grupos = {}
+    for k, v in nodes.items():
+        if v["k"] == "concepto":
+            grupos.setdefault(v["t"], []).append(k)
+    if {t for t, ids in grupos.items() if len(ids)>1} != set(datos):
+        raise ValueError("Revisa los títulos nuevos o retirados en relaciones/sentidos.json")
+    for t, (tipo, ids) in datos.items():
+        if tipo not in {"concepto compartido", "usos relacionados", "sentidos distintos"} or sorted(ids) != sorted(grupos[t]):
+            raise ValueError(f"Revisa los contextos de {t}")
+    return datos
 
 
 def load():
@@ -301,7 +333,7 @@ def coincidencias(nodes):
     data = json.loads(path.read_text(encoding="utf8"))
     src = fuentes()
     for f, (total, huella) in data["documentos"].items():
-        if f not in src or src[f]["k"] != "PDF" or total < 1 or not re.fullmatch("[0-9a-f]{64}", huella):
+        if f not in src or (src[f]["k"] != "PDF" and not src[f].get("pdf")) or total < 1 or not re.fullmatch("[0-9a-f]{64}", huella):
             raise ValueError(f"PDF inconsistente {f}")
     for k, filas in data["temas"].items():
         if k not in nodes or not filas or len(filas) != len({f for f, _ in filas}):
@@ -318,6 +350,7 @@ def data(local=False):
     nombres = _nombres(nodes)
     directas = referencias(nodes)
     menciones = coincidencias(nodes)
+    grupos_titulos = sentidos(nodes)
     por_tema = fuentes_temas()
     temas = {}
     for k, n in nodes.items():
@@ -334,6 +367,8 @@ def data(local=False):
             t["lecturas"] = directas[k]
         if k in menciones:
             t["pdf"] = menciones[k]
+        if n["k"] == "concepto" and n["t"] in grupos_titulos:
+            t["contexto"] = nodes[n["padre"]]["t"]
         temas[k] = t
     pages = {}
     for f in sorted(TEMARIO.glob("_*.md")):
@@ -413,6 +448,7 @@ def validate():
     nodes, _ = load()
     referencias(nodes)
     coincidencias(nodes)
+    sentidos(nodes)
     if len({v["u"] for v in fuentes().values()}) != len(fuentes()):
         raise ValueError("URL repetida en el catálogo")
     kinds = {}
@@ -551,12 +587,18 @@ def obsidian():
             cuerpo.extend(["### Referencias directas", ""])
             for i in directas[k]:
                 f = src[str(i)]
-                cuerpo.append(f'- [{f["t"]}]({f["u"]})')
+                cita = f'- [{f["t"]}]({f["u"]})'
+                detalles = [str(f[c]) for c in ("anio", "parte") if f.get(c)]
+                if detalles:
+                    cita += " · " + " · ".join(detalles)
+                if f.get("doi"):
+                    cita += f' · [DOI {f["doi"]}](https://doi.org/{f["doi"]})'
+                cuerpo.append(cita)
             cuerpo.append("")
         if k in menciones:
             cuerpo.extend(["### Coincidencias de texto en PDF", "", "Verifica el contexto de la página antes de citar.", ""])
             for f, pp in menciones[k]:
-                url = src[f]["u"].split("#")[0]
+                url = src[f].get("pdf",src[f]["u"]).split("#")[0]
                 links = " · ".join(f"[{i}]({url}#page={i})" for i in pp)
                 cuerpo.append(f'- {texto(src[f]["t"])} · pág. {links}')
             cuerpo.append("")

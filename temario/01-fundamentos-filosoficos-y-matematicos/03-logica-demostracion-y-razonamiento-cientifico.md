@@ -118,6 +118,8 @@ materiales: 78, 79, 53, 68
     - Lógica modal | Modal logic
     - Lógica intuicionista | Intuitionistic logic
     - Lógica de separación | Separation logic
+    - Axioma de asignación de Hoare | Hoare assignment axiom {axioma-de-asignacion-de-hoare}
+    - Regla de composición secuencial | Hoare sequencing rule {regla-de-composicion-secuencial}
   - 4 · Lógicas temporales y modales | Temporal and modal logics {logicas-temporales-y-modales}
     - LTL | LTL
     - CTL | CTL

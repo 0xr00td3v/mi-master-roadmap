@@ -1,0 +1,1047 @@
+{
+  "215": {
+    "autores": [
+      "Vaswani, Ashish",
+      "Shazeer, Noam",
+      "Parmar, Niki",
+      "Uszkoreit, Jakob",
+      "Jones, Llion",
+      "Gomez, Aidan N.",
+      "Kaiser, Lukasz",
+      "Polosukhin, Illia"
+    ],
+    "anio": 2017,
+    "doi": "10.48550/arxiv.1706.03762",
+    "titulo": "Attention Is All You Need",
+    "pdf": "https://arxiv.org/pdf/1706.03762"
+  },
+  "216": {
+    "autores": [
+      "Ouyang, Long",
+      "Wu, Jeff",
+      "Jiang, Xu",
+      "Almeida, Diogo",
+      "Wainwright, Carroll L.",
+      "Mishkin, Pamela",
+      "Zhang, Chong",
+      "Agarwal, Sandhini",
+      "Slama, Katarina",
+      "Ray, Alex",
+      "Schulman, John",
+      "Hilton, Jacob",
+      "Kelton, Fraser",
+      "Miller, Luke",
+      "Simens, Maddie",
+      "Askell, Amanda",
+      "Welinder, Peter",
+      "Christiano, Paul",
+      "Leike, Jan",
+      "Lowe, Ryan"
+    ],
+    "anio": 2022,
+    "doi": "10.48550/arxiv.2203.02155",
+    "titulo": "Training language models to follow instructions with human feedback",
+    "pdf": "https://arxiv.org/pdf/2203.02155"
+  },
+  "217": {
+    "autores": [
+      "Rafailov, Rafael",
+      "Sharma, Archit",
+      "Mitchell, Eric",
+      "Ermon, Stefano",
+      "Manning, Christopher D.",
+      "Finn, Chelsea"
+    ],
+    "anio": 2023,
+    "doi": "10.48550/arxiv.2305.18290",
+    "titulo": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "pdf": "https://arxiv.org/pdf/2305.18290"
+  },
+  "218": {
+    "autores": [
+      "Hu, Edward J.",
+      "Shen, Yelong",
+      "Wallis, Phillip",
+      "Allen-Zhu, Zeyuan",
+      "Li, Yuanzhi",
+      "Wang, Shean",
+      "Wang, Lu",
+      "Chen, Weizhu"
+    ],
+    "anio": 2021,
+    "doi": "10.48550/arxiv.2106.09685",
+    "titulo": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "pdf": "https://arxiv.org/pdf/2106.09685"
+  },
+  "219": {
+    "autores": [
+      "Lewis, Patrick",
+      "Perez, Ethan",
+      "Piktus, Aleksandra",
+      "Petroni, Fabio",
+      "Karpukhin, Vladimir",
+      "Goyal, Naman",
+      "Küttler, Heinrich",
+      "Lewis, Mike",
+      "Yih, Wen-tau",
+      "Rocktäschel, Tim",
+      "Riedel, Sebastian",
+      "Kiela, Douwe"
+    ],
+    "anio": 2020,
+    "doi": "10.48550/arxiv.2005.11401",
+    "titulo": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "pdf": "https://arxiv.org/pdf/2005.11401"
+  },
+  "220": {
+    "autores": [
+      "Dao, Tri",
+      "Fu, Daniel Y.",
+      "Ermon, Stefano",
+      "Rudra, Atri",
+      "Ré, Christopher"
+    ],
+    "anio": 2022,
+    "doi": "10.48550/arxiv.2205.14135",
+    "titulo": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "pdf": "https://arxiv.org/pdf/2205.14135"
+  },
+  "221": {
+    "autores": [
+      "Hoffmann, Jordan",
+      "Borgeaud, Sebastian",
+      "Mensch, Arthur",
+      "Buchatskaya, Elena",
+      "Cai, Trevor",
+      "Rutherford, Eliza",
+      "Casas, Diego de Las",
+      "Hendricks, Lisa Anne",
+      "Welbl, Johannes",
+      "Clark, Aidan",
+      "Hennigan, Tom",
+      "Noland, Eric",
+      "Millican, Katie",
+      "Driessche, George van den",
+      "Damoc, Bogdan",
+      "Guy, Aurelia",
+      "Osindero, Simon",
+      "Simonyan, Karen",
+      "Elsen, Erich",
+      "Rae, Jack W.",
+      "Vinyals, Oriol",
+      "Sifre, Laurent"
+    ],
+    "anio": 2022,
+    "doi": "10.48550/arxiv.2203.15556",
+    "titulo": "Training Compute-Optimal Large Language Models",
+    "pdf": "https://arxiv.org/pdf/2203.15556"
+  },
+  "478": {
+    "autores": [
+      "Su, Jianlin",
+      "Lu, Yu",
+      "Pan, Shengfeng",
+      "Murtadha, Ahmed",
+      "Wen, Bo",
+      "Liu, Yunfeng"
+    ],
+    "anio": 2021,
+    "doi": "10.48550/arxiv.2104.09864",
+    "titulo": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+    "pdf": "https://arxiv.org/pdf/2104.09864"
+  },
+  "479": {
+    "autores": [
+      "Ainslie, Joshua",
+      "Lee-Thorp, James",
+      "de Jong, Michiel",
+      "Zemlyanskiy, Yury",
+      "Lebrón, Federico",
+      "Sanghai, Sumit"
+    ],
+    "anio": 2023,
+    "doi": "10.48550/arxiv.2305.13245",
+    "titulo": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+    "pdf": "https://arxiv.org/pdf/2305.13245"
+  },
+  "480": {
+    "autores": [
+      "Gu, Albert",
+      "Dao, Tri"
+    ],
+    "anio": 2023,
+    "doi": "10.48550/arxiv.2312.00752",
+    "titulo": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "pdf": "https://arxiv.org/pdf/2312.00752"
+  },
+  "481": {
+    "autores": [
+      "Kwon, Woosuk",
+      "Li, Zhuohan",
+      "Zhuang, Siyuan",
+      "Sheng, Ying",
+      "Zheng, Lianmin",
+      "Yu, Cody Hao",
+      "Gonzalez, Joseph E.",
+      "Zhang, Hao",
+      "Stoica, Ion"
+    ],
+    "anio": 2023,
+    "doi": "10.48550/arxiv.2309.06180",
+    "titulo": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "pdf": "https://arxiv.org/pdf/2309.06180"
+  },
+  "482": {
+    "autores": [
+      "Leviathan, Yaniv",
+      "Kalman, Matan",
+      "Matias, Yossi"
+    ],
+    "anio": 2022,
+    "doi": "10.48550/arxiv.2211.17192",
+    "titulo": "Fast Inference from Transformers via Speculative Decoding",
+    "pdf": "https://arxiv.org/pdf/2211.17192"
+  },
+  "483": {
+    "autores": [
+      "Liu, Nelson F.",
+      "Lin, Kevin",
+      "Hewitt, John",
+      "Paranjape, Ashwin",
+      "Bevilacqua, Michele",
+      "Petroni, Fabio",
+      "Liang, Percy"
+    ],
+    "anio": 2023,
+    "doi": "10.48550/arxiv.2307.03172",
+    "titulo": "Lost in the Middle: How Language Models Use Long Contexts",
+    "pdf": "https://arxiv.org/pdf/2307.03172"
+  },
+  "484": {
+    "autores": [
+      "Dettmers, Tim",
+      "Pagnoni, Artidoro",
+      "Holtzman, Ari",
+      "Zettlemoyer, Luke"
+    ],
+    "anio": 2023,
+    "doi": "10.48550/arxiv.2305.14314",
+    "titulo": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "pdf": "https://arxiv.org/pdf/2305.14314"
+  },
+  "485": {
+    "autores": [
+      "Fedus, William",
+      "Zoph, Barret",
+      "Shazeer, Noam"
+    ],
+    "anio": 2021,
+    "doi": "10.48550/arxiv.2101.03961",
+    "titulo": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+    "pdf": "https://arxiv.org/pdf/2101.03961"
+  },
+  "548": {
+    "autores": [
+      "Bai, Yushi",
+      "Lv, Xin",
+      "Zhang, Jiajie",
+      "Lyu, Hongchang",
+      "Tang, Jiankai",
+      "Huang, Zhidian",
+      "Du, Zhengxiao",
+      "Liu, Xiao",
+      "Zeng, Aohan",
+      "Hou, Lei",
+      "Dong, Yuxiao",
+      "Tang, Jie",
+      "Li, Juanzi"
+    ],
+    "anio": 2023,
+    "doi": "10.48550/arxiv.2308.14508",
+    "titulo": "LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding",
+    "pdf": "https://arxiv.org/pdf/2308.14508"
+  },
+  "549": {
+    "autores": [
+      "Hsieh, Cheng-Ping",
+      "Sun, Simeng",
+      "Kriman, Samuel",
+      "Acharya, Shantanu",
+      "Rekesh, Dima",
+      "Jia, Fei",
+      "Zhang, Yang",
+      "Ginsburg, Boris"
+    ],
+    "anio": 2024,
+    "doi": "10.48550/arxiv.2404.06654",
+    "titulo": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+    "pdf": "https://arxiv.org/pdf/2404.06654"
+  },
+  "4": {
+    "institucion": "IEEE Computer Society",
+    "edicion": "SWEBOK v4.0a"
+  },
+  "222": {
+    "institucion": "ACM, IEEE-CS y AAAI",
+    "edicion": "CS2023"
+  },
+  "226": {
+    "institucion": "ACM, IEEE-CS, AIS SIGSEC e IFIP",
+    "edicion": "CSEC2017"
+  },
+  "227": {
+    "institucion": "ACM y AIS",
+    "edicion": "IS2020"
+  },
+  "228": {
+    "institucion": "ACM",
+    "edicion": "CCDS2021"
+  },
+  "229": {
+    "institucion": "Mathematical Reviews y zbMATH",
+    "edicion": "MSC2020"
+  },
+  "290": {
+    "institucion": "Cornell University",
+    "autores": [
+      "David Easley",
+      "Jon Kleinberg"
+    ],
+    "anio": 2010,
+    "parte": "Capítulo 6"
+  },
+  "297": {
+    "institucion": "Stanford University",
+    "curso": "CS106A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Mehran Sahami"
+    ],
+    "anio": 2007,
+    "parte": "Handout 11"
+  },
+  "298": {
+    "institucion": "Stanford University",
+    "curso": "CS106A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Mehran Sahami"
+    ],
+    "anio": 2007,
+    "parte": "Handout 12"
+  },
+  "299": {
+    "institucion": "Stanford University",
+    "curso": "CS106A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Mehran Sahami"
+    ],
+    "anio": 2007,
+    "parte": "Handout 14"
+  },
+  "300": {
+    "institucion": "Stanford University",
+    "curso": "CS106A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Mehran Sahami"
+    ],
+    "anio": 2007,
+    "parte": "Handout 18"
+  },
+  "302": {
+    "institucion": "Stanford University",
+    "curso": "CS106B",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "J. Zelenski"
+    ],
+    "anio": 2008,
+    "parte": "Handout 4"
+  },
+  "303": {
+    "institucion": "Stanford University",
+    "curso": "CS106B",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "J. Zelenski"
+    ],
+    "anio": 2008,
+    "parte": "Handout 13"
+  },
+  "304": {
+    "institucion": "Stanford University",
+    "curso": "CS106B",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "J. Zelenski"
+    ],
+    "anio": 2008,
+    "parte": "Handout 19"
+  },
+  "306": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "parte": "Handout 03"
+  },
+  "307": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "parte": "Handout 05"
+  },
+  "308": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "J. Zelenski"
+    ],
+    "anio": 2008,
+    "parte": "Handout 06"
+  },
+  "309": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "J. Zelenski"
+    ],
+    "anio": 2008,
+    "parte": "Handout 07"
+  },
+  "310": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "311": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "312": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "J. Zelenski"
+    ],
+    "anio": 2008,
+    "parte": "Handout 13"
+  },
+  "313": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "parte": "Handout 15"
+  },
+  "314": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "J. Zelenski"
+    ],
+    "anio": 2008,
+    "parte": "Handout 23"
+  },
+  "315": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "parte": "Handout 29"
+  },
+  "316": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "parte": "Handout 30"
+  },
+  "317": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "parte": "Handout 31"
+  },
+  "318": {
+    "institucion": "Stanford University",
+    "curso": "CS107",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "parte": "Handout 35"
+  },
+  "320": {
+    "institucion": "Stanford University",
+    "curso": "CS223A",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "321": {
+    "institucion": "Stanford University",
+    "curso": "CS223A",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "322": {
+    "institucion": "Stanford University",
+    "curso": "CS223A",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "323": {
+    "institucion": "Stanford University",
+    "curso": "CS223A",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "324": {
+    "institucion": "Stanford University",
+    "curso": "CS223A",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "326": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ]
+  },
+  "327": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte IV"
+  },
+  "328": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte V"
+  },
+  "329": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte VI"
+  },
+  "330": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte VI"
+  },
+  "331": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ]
+  },
+  "332": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ]
+  },
+  "333": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ]
+  },
+  "334": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte IX"
+  },
+  "335": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte X"
+  },
+  "336": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte XI"
+  },
+  "337": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte XII"
+  },
+  "338": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Andrew Ng"
+    ],
+    "parte": "Parte XIII"
+  },
+  "339": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Zico Kolter"
+    ],
+    "anio": 2007
+  },
+  "340": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Samuel Ieong"
+    ],
+    "anio": 2006
+  },
+  "341": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Zico Kolter"
+    ],
+    "anio": 2007
+  },
+  "342": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Chuong B. Do"
+    ],
+    "anio": 2007
+  },
+  "343": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Daniel Ramage"
+    ],
+    "anio": 2007
+  },
+  "344": {
+    "institucion": "Stanford University",
+    "curso": "CS229",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Chuong B. Do"
+    ],
+    "anio": 2007
+  },
+  "347": {
+    "institucion": "Stanford University",
+    "curso": "EE261",
+    "edicion": "Stanford Engineering Everywhere"
+  },
+  "348": {
+    "institucion": "Stanford University",
+    "curso": "EE261",
+    "edicion": "Stanford Engineering Everywhere",
+    "parte": "Capítulo 8"
+  },
+  "350": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 2"
+  },
+  "351": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 3"
+  },
+  "352": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 4"
+  },
+  "353": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 5"
+  },
+  "354": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 6"
+  },
+  "355": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 7"
+  },
+  "356": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 8"
+  },
+  "357": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 9"
+  },
+  "358": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 10"
+  },
+  "359": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 11"
+  },
+  "360": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 12"
+  },
+  "361": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 13"
+  },
+  "362": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 14"
+  },
+  "363": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 15"
+  },
+  "364": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 16"
+  },
+  "365": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 18"
+  },
+  "366": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 19"
+  },
+  "367": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007,
+    "parte": "Lección 20"
+  },
+  "368": {
+    "institucion": "Stanford University",
+    "curso": "EE263",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd"
+    ],
+    "anio": 2007
+  },
+  "370": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 2"
+  },
+  "371": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 3"
+  },
+  "372": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 4"
+  },
+  "373": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 5"
+  },
+  "374": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 6"
+  },
+  "375": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 7"
+  },
+  "376": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 8"
+  },
+  "377": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 9"
+  },
+  "378": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 10"
+  },
+  "379": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 11"
+  },
+  "380": {
+    "institucion": "Stanford University",
+    "curso": "EE364A",
+    "edicion": "Stanford Engineering Everywhere",
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ],
+    "parte": "Sección 12"
+  },
+  "382": {
+    "institucion": "Stanford University",
+    "curso": "EE364B",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ]
+  },
+  "383": {
+    "institucion": "Stanford University",
+    "curso": "EE364B",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "autores": [
+      "Stephen Boyd",
+      "Almir Mutapcic"
+    ]
+  },
+  "384": {
+    "institucion": "Stanford University",
+    "curso": "EE364B",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "autores": [
+      "Stephen Boyd",
+      "Almir Mutapcic"
+    ]
+  },
+  "385": {
+    "institucion": "Stanford University",
+    "curso": "EE364B",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe"
+    ]
+  },
+  "386": {
+    "institucion": "Stanford University",
+    "curso": "EE364B",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "autores": [
+      "Stephen Boyd",
+      "Lieven Vandenberghe",
+      "J. Skaf"
+    ]
+  },
+  "387": {
+    "institucion": "Stanford University",
+    "curso": "EE364B",
+    "edicion": "Stanford Engineering Everywhere",
+    "anio": 2008,
+    "autores": [
+      "Stephen Boyd",
+      "Lin Xiao",
+      "Almir Mutapcic",
+      "Jacob Mattingley"
+    ]
+  }
+}

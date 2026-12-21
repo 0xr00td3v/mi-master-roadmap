@@ -198,6 +198,8 @@ materiales: 223, 266, 269, 513, 514
     - GetFeatureInfo | GetFeatureInfo
     - WFS | WFS
     - WCS | WCS
+    - Solicitud GetCapabilities de WMS | WMS GetCapabilities request {solicitud-getcapabilities-de-wms}
+    - Solicitud GetMap de WMS | WMS GetMap request {solicitud-getmap-de-wms}
   - 4 · OGC API Features | OGC API Features {ogc-api-features}
     - Colección espacial | Feature collection
     - GeoJSON | GeoJSON

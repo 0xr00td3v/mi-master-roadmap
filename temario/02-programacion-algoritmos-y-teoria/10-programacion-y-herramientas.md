@@ -328,6 +328,8 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Revisión de código | Code review
       - Pull requests | Distributed version control
       - Integración continua | Continuous integration
+    - Ancestro común de fusión | Merge base {ancestro-comun-de-fusion}
+    - Actualización por avance rápido | Fast-forward merge {actualizacion-por-avance-rapido}
   - 4 · Compilación automatizada | Build automation {compilacion-automatizada}
     - GNU Make
       - Makefile {makefile-a10}

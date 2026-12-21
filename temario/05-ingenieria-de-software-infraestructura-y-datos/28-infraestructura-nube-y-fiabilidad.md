@@ -252,6 +252,8 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - Indicador de nivel de servicio | Service level indicator
     - Acuerdo de nivel de servicio | Service-level agreement
     - Trazado distribuido | Tracing (software)
+    - Contexto de tramo de traza | Span context {contexto-de-tramo-de-traza}
+    - Vínculo entre tramos de traza | Span link {vinculo-entre-tramos-de-traza}
   - 4 · Presupuesto de error e incidentes | Error budget and incident management {presupuesto-de-error-e-incidentes}
     - Tasa de consumo | Burn rate
     - Política de presupuesto | Error budget policy

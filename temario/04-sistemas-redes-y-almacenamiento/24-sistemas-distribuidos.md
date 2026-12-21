@@ -165,6 +165,8 @@ materiales: 136, 137, 194, 413, 414, 418
       - matchIndex | matchIndex
     - ZooKeeper | Apache ZooKeeper
     - Cadena de bloques | Blockchain
+    - Índice de confirmación de Raft | Raft commit index {indice-de-confirmacion-de-raft}
+    - Propiedad de coincidencia del registro | Raft log matching property {propiedad-de-coincidencia-del-registro}
   - 4 · Límites del consenso asíncrono | Impossibility of asynchronous consensus {limites-del-consenso-asincrono}
     - FLP | FLP
     - Sincronía parcial | Partial synchrony

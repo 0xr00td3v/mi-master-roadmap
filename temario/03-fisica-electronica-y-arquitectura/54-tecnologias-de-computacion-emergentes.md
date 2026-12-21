@@ -129,6 +129,8 @@ materiales: 3, 223, 271
     - Lógica conservativa | Conservative logic
     - Modelo de bolas de billar | Billiard-ball computer
     - Conservación de peso | Hamming weight preservation
+    - Intercambio controlado reversible | Controlled reversible swap {intercambio-controlado-reversible}
+    - Conservación del peso de Hamming | Hamming weight conservation {conservacion-del-peso-de-hamming}
   - 4 · Principio de Landauer | Landauer's principle {principio-de-landauer}
     - Borrado lógico | Logical erasure
     - Entropía térmica | Thermodynamic entropy

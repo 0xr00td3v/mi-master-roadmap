@@ -36,7 +36,7 @@ materiales: 85, 75, 104, 345, 346, 347, 348, 395, 396
     - Interpolación sinc | Sinc interpolation
     - Conversión analógico-digital | Analog-to-digital converter
     - Teorema de muestreo | Nyquist–Shannon sampling theorem
-    - Aliasing | Aliasing
+    - Aliasing | Signal aliasing {aliasing-reconstruccion-e-interpolacion}
   - 5 · Estimar distorsión por submuestreo | Distortion from downsampling {estimar-distorsion-por-submuestreo}
     - Fuga espectral | Spectral leakage
     - Distorsión de fase | Phase distortion
@@ -94,6 +94,8 @@ materiales: 85, 75, 104, 345, 346, 347, 348, 395, 396
     - Secciones de segundo orden | Second-order sections
     - Filtro de Butterworth | Butterworth filter
     - Método de ventanas | Window function
+    - Forma directa de filtro tipo I | Direct form I filter {forma-directa-de-filtro-tipo-i}
+    - Forma directa de filtro tipo II | Direct form II filter {forma-directa-de-filtro-tipo-ii}
   - 4 · Filtros adaptativos | Adaptive filters {filtros-adaptativos}
     - LMS | LMS {lms-a17}
     - NLMS | NLMS

@@ -279,6 +279,8 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Bloqueo en dos fases | Two-phase locking
     - Transacción | Database transaction
     - Control de concurrencia | Concurrency control
+    - Visibilidad de tuplas bajo una instantánea | Tuple visibility under a snapshot {visibilidad-de-tuplas-bajo-una-instantanea}
+    - Horizonte de limpieza de versiones | MVCC cleanup horizon {horizonte-de-limpieza-de-versiones}
   - 4 · Serialización y recuperación WAL | Serializability and WAL recovery {serializacion-y-recuperacion-wal}
     - ARIES | Algorithms for Recovery and Isolation Exploiting Semantics
       - Fase de análisis | Analysis phase

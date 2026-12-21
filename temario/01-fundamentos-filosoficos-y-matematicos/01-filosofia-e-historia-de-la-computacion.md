@@ -147,6 +147,8 @@ materiales: 49, 50, 52, 61, 55
     - Pragmática | Pragmatics
     - Deixis | Deixis
     - Contextualismo | Contextualism
+    - Contenido semántico de un dato | Semantic content of data {contenido-semantico-de-un-dato}
+    - Información ambiental | Environmental information {informacion-ambiental}
   - 4 · Fundamentación de símbolos | Symbol grounding problem {fundamentacion-de-simbolos}
     - Cognición situada | Situated cognition
     - Enactivismo | Enactivism

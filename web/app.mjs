@@ -22,7 +22,12 @@ const enlace = (k, texto) => `<a href="#/${k}" data-k="${k}">${texto === undefin
 const areaDe = (k) => { for (let x = k; x; x = T[x].p) if (T[x].k === 'area') return x; return null }
 const AREA = Object.fromEntries(Object.entries(T).filter(([, t]) => t.k === 'area').map(([k, t]) => [t.a, k]))
 const F = D.fuentes || {}
-const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}" target="_blank" rel="noreferrer">${esc(F[n].t)}</a> <span class="cuenta">· ${esc([F[n].k, F[n].l].filter(Boolean).join(' · '))}</span>` : esc(n)
+const cita = f => {
+  const campos = [f.k, f.l, f.anio, f.parte, f.edicion].filter(Boolean)
+  const doi = f.doi ? ` · <a target="_blank" rel="noreferrer" href="https://doi.org/${esc(f.doi)}">DOI</a>` : ''
+  return `<span class="cuenta">· ${esc(campos.join(' · '))}${doi}</span>`
+}
+const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}" target="_blank" rel="noreferrer">${esc(F[n].titulo || F[n].t)}</a> ${cita(F[n])}` : esc(n)
 const PASOS = ['Observar', 'Cuestionar', 'Investigar', 'Experimentar', 'Comprender']
 const arbol = $('#arbol'), pagina = $('#pagina'), relaciones = $('#relaciones')
 
@@ -230,7 +235,7 @@ function paginasPDF(t) {
   if (!t.pdf) return ''
   const filas = t.pdf.map(([id, pp]) => {
     const f = F[id]
-    const base = esc(f.u.split('#')[0])
+    const base = esc((f.pdf || f.u).split('#')[0])
     const links = pp.map(n => `<a href="${base}#page=${n}" target="_blank" rel="noreferrer" aria-label="${esc(f.t)}, página ${n}">${n}</a>`)
     return `<li>${esc(f.t)} · pág. ${links.join(' · ')}</li>`
   })
@@ -347,7 +352,7 @@ function paginaFija(nombre) {
   if (nombre === 'fuentes') {
     pagina.innerHTML = `<h1>Fuentes</h1>
       <p class="en">Planes de estudio, cursos abiertos, libros, enciclopedias y artículos. ⭐ marca los recursos de acceso abierto destacados.</p>
-      <ol class="biblio">${Object.entries(F).map(([n, f]) => `<li value="${n}">${f.s ? '⭐ ' : ''}${fuente(n)}${usos[n] ? `<br><small>${usos[n].map((a) => enlace(a)).join(' · ')}</small>` : ''}</li>`).join('')}</ol>`
+      <ol class="biblio">${Object.entries(F).map(([n, f]) => `<li value="${n}">${f.s ? '⭐ ' : ''}${fuente(n)}${f.autores ? `<br><small>${esc(f.autores.join(' · '))}</small>` : ''}${usos[n] ? `<br><small>${usos[n].map((a) => enlace(a)).join(' · ')}</small>` : ''}</li>`).join('')}</ol>`
   } else {
     const p = D.paginas?.[nombre]
     pagina.innerHTML = `<h1>${esc(p?.t || nombre)}</h1><div class="md">${p?.html || ''}</div>`
@@ -355,7 +360,9 @@ function paginaFija(nombre) {
   relaciones.innerHTML = `<h4>Páginas</h4><ul><li><a href="#/">Portada</a></li>${Object.keys(D.paginas || {}).map((x) => `<li><a href="#/-/${x}">${esc(D.paginas[x].t)}</a></li>`).join('')}<li><a href="#/-/fuentes">Fuentes</a></li></ul>`
 }
 const usos = {}
-for (const [k, t] of Object.entries(T)) for (const n of t.m?.materiales || []) (usos[n] ||= []).push(k)
+for (const [k, t] of Object.entries(T)) {
+  for (const n of new Set([...(t.m?.materiales || []), ...(t.lecturas || [])])) (usos[n] ||= []).push(k)
+}
 
 /* ---------- Barra derecha: grafo local y vecinos ---------- */
 let g = null
@@ -385,11 +392,22 @@ function relacionesDe(k) {
 
 /* ---------- Búsqueda ---------- */
 const q = $('#q'), res = $('#resultados')
-const indice = Object.entries(T).map(([k, t]) => [k, norm(t.t + ' ' + t.en + (t.k === 'area' ? ' ' + t.a : ''))])
+const indice = Object.entries(T).map(([k, t]) => {
+  const titulo = norm(t.t)
+  const contexto = t.contexto ? norm(t.contexto + ' ' + T[AREA[t.a]].t) : ''
+  return [k, titulo + ' ' + norm(t.en) + (t.k === 'area' ? ' ' + t.a : ''), titulo, contexto]
+})
 q.addEventListener('input', () => {
   const v = norm(q.value.trim())
   if (!v) return (res.hidden = true)
-  const hits = indice.filter(([, n]) => n.includes(v)).sort(([a],[b])=>Number(norm(T[b].t)===v)-Number(norm(T[a].t)===v)).slice(0,30)
+  const puntuacion = ([, texto, titulo, contexto]) => {
+    if (titulo === v) return 4
+    if (contexto && v.startsWith(titulo + ' ') && contexto.includes(v.slice(titulo.length + 1))) return 3
+    if (titulo.startsWith(v)) return 2
+    return texto.includes(v) ? 1 : 0
+  }
+  const hits = indice.filter(puntuacion)
+    .sort((a,b) => puntuacion(b) - puntuacion(a)).slice(0,30)
   res.innerHTML = hits.length
     ? hits.map(([k], i) => `<a href="#/${k}" aria-selected="${i === 0}">${etiqueta(k)}<small>${esc(camino(k).slice(1, -1).map((x) => T[x].t).join(' / ') || 'rama')}</small></a>`).join('')
     : '<p class="vacio" style="padding:4px 8px">Sin resultados</p>'

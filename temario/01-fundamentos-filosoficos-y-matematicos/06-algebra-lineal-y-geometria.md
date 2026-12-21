@@ -141,6 +141,7 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Teorema espectral | Spectral theorem
     - Cociente de Rayleigh | Rayleigh quotient
     - Matriz diagonalizable | Diagonalizable matrix
+    - Descomposición espectral ortogonal | Orthogonal spectral decomposition {descomposicion-espectral-ortogonal}
   - 4 · SVD y aproximación de rango bajo | Singular value decomposition and low-rank approximation {svd-y-aproximacion-de-rango-bajo}
     - SVD truncada | Truncated SVD
     - Teorema de Eckart-Young | Eckart–Young–Mirsky theorem

@@ -109,6 +109,8 @@ materiales: 4, 125, 133
     - Defectos por función | Defects per function point
     - Fuga de defectos | Defect leakage
     - DRE | DRE
+    - Normalización de defectos por tamaño | Size-normalized defect count {normalizacion-de-defectos-por-tamano}
+    - Densidad de defectos por versión | Release defect density {densidad-de-defectos-por-version}
   - 4 · Método GQM | Goal question metric {metodo-gqm}
     - Meta de medición | Measurement goal
     - Pregunta operacional | Operational question

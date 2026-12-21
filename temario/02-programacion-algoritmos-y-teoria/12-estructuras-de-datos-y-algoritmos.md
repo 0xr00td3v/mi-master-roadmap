@@ -346,6 +346,8 @@ materiales: 81, 58, 82, 83, 394, 301, 304, 311
     - Quickhull | Quickhull
     - Chan | Chan
     - Algoritmo de Andrew | Convex hull algorithms
+    - Orientación de tres puntos | Orientation of three points {orientacion-de-tres-puntos}
+    - Tratamiento de puntos colineales en la envolvente | Collinear hull boundary points {tratamiento-de-puntos-colineales-en-la-envolvente}
   - 4 · Voronoi y Delaunay | Voronoi diagram and Delaunay triangulation {voronoi-y-delaunay}
     - Algoritmo de Fortune | Fortune's algorithm
     - Bowyer-Watson | Bowyer-Watson

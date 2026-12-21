@@ -349,6 +349,8 @@ materiales: 92, 45, 100, 3, 398, 556
       - Interconexión programable | Field-programmable gate array
       - Flujo de síntesis | Logic synthesis
       - Colocación y enrutado | Place and route
+    - Inferencia de RAM de bloque | Block RAM inference {inferencia-de-ram-de-bloque}
+    - Inferencia de registros de desplazamiento | Shift register inference {inferencia-de-registros-de-desplazamiento}
   - 4 · Restricciones temporales y ASIC | Timing constraints and ASIC {restricciones-temporales-y-asic}
     - SDC
       - create_clock

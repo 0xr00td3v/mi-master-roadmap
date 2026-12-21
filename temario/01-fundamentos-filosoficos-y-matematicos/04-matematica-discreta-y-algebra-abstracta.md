@@ -140,6 +140,8 @@ materiales: 67, 68, 57, 201
     - Bloque biconexo | Biconnected component
     - Grado de un vértice | Degree (graph theory)
     - Árbol | Tree (graph theory) {arbol-grafos}
+    - Bosque generador de un grafo | Spanning forest {bosque-generador-de-un-grafo}
+    - Camino único entre vértices de un árbol | Unique tree path {camino-unico-entre-vertices-de-un-arbol}
   - 4 · Planaridad y coloración | Planarity and graph coloring {planaridad-y-coloracion}
     - Teorema de Kuratowski | Kuratowski's theorem
     - Número cromático | Chromatic number

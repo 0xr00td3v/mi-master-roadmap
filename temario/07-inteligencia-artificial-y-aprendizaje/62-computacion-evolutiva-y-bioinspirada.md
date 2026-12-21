@@ -169,6 +169,7 @@ materiales: 224, 252, 268, 471, 472
     - Agregación max-min | Max-min composition
     - Centroide difuso | Centroid defuzzification
     - Media de máximos | Mean of maxima
+    - Agregación de consecuentes difusos | Fuzzy consequent aggregation {agregacion-de-consecuentes-difusos}
   - 4 · Sistemas neurodifusos | Neuro-fuzzy {sistemas-neurodifusos}
     - Takagi-Sugeno | Takagi-Sugeno
     - ANFIS | ANFIS

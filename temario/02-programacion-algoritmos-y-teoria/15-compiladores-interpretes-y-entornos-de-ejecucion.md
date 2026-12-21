@@ -241,6 +241,8 @@ materiales: 138, 140, 139, 118, 390, 312, 313
     - Raíz de recolección | GC root
     - Punto seguro | Safepoint
     - Barrera de escritura | Write barrier
+    - Conjunto raíz del recolector | Garbage collector root set {conjunto-raiz-del-recolector}
+    - Lista gris de objetos | Gray object worklist {lista-gris-de-objetos}
   - 4 · JIT y desoptimización | Just-in-time compilation and deoptimization {jit-y-desoptimizacion}
     - Caché en línea | Inline caching
     - Compilación por niveles | Tiered compilation

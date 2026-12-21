@@ -300,6 +300,8 @@ materiales: 4, 47, 133, 125, 17
     - Adaptador de compatibilidad | Compatibility shim
     - Transición gradual | Gradual rollout
     - Complejidad ciclomática | Cyclomatic complexity
+    - Expansión y contracción de esquema | Expand and contract migration {expansion-y-contraccion-de-esquema}
+    - Ventana de compatibilidad entre versiones | Version compatibility window {ventana-de-compatibilidad-entre-versiones}
   - 4 · Deuda técnica y sistemas heredados | Technical debt and legacy systems {deuda-tecnica-y-sistemas-heredados}
     - Strangler fig | Strangler fig
     - Rama por abstracción | Branch by abstraction

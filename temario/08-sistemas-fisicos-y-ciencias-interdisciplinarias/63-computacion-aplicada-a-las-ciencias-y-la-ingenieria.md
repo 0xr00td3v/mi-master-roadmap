@@ -182,6 +182,8 @@ materiales: 86, 228, 269, 284, 506, 507, 508
     - Tensor de deformación | Strain tensor
     - Tensión de von Mises | Von Mises stress
     - Condición de apoyo | Support condition
+    - Forma débil de elasticidad lineal | Weak form of linear elasticity {forma-debil-de-elasticidad-lineal}
+    - Matriz de rigidez elemental | Element stiffness matrix {matriz-de-rigidez-elemental}
   - 4 · Gemelos digitales | Digital twin {gemelos-digitales}
     - Modelo sustituto de planta | Plant surrogate
     - Sincronización de estado físico | Physical state synchronization

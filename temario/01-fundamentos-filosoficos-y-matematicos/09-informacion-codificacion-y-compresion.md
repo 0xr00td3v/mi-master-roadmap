@@ -141,6 +141,8 @@ materiales: 75, 52, 59
     - SECDED | SECDED
     - Matriz de control de paridad | Parity-check matrix
     - Código de Hamming | Hamming code
+    - Posiciones de paridad de Hamming | Hamming parity positions {posiciones-de-paridad-de-hamming}
+    - Código de Hamming extendido | Extended Hamming code {codigo-de-hamming-extendido}
   - 4 · Capacidad y códigos de canal | Channel capacity and channel codes {capacidad-y-codigos-de-canal}
     - Códigos polares | Polar codes
     - Códigos BCH | BCH code

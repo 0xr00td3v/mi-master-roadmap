@@ -157,6 +157,8 @@ materiales: 225, 226, 259, 289
       - Ganancia de antena | Antenna gain
       - Pérdidas de trayecto | Path loss
       - Sensibilidad de receptor | Receiver sensitivity
+    - Margen de desvanecimiento del enlace | Link fade margin {margen-de-desvanecimiento-del-enlace}
+    - Disponibilidad por ventana temporal | Link availability interval {disponibilidad-por-ventana-temporal}
   - 4 · Diversidad de canal | Channel diversity {diversidad-de-canal}
     - Diversidad espacial | Space diversity
     - Diversidad temporal | Time diversity

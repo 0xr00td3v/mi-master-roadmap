@@ -456,6 +456,8 @@ materiales: 61, 223, 258, 274, 538, 539, 540, 541, 542, 543, 544, 545, 546
       - Internet Research Task Force | Internet Research Task Force
       - RFC Editor | RFC Editor
     - Flujo editorial RFC | RFC publication process
+      - Flujo de RFC independientes | Independent RFC stream {flujo-de-rfc-independientes}
+      - Flujo de RFC del IAB | IAB RFC stream {flujo-de-rfc-del-iab}
       - Internet-Draft | Internet-Draft
       - Working group last call | Working group last call
       - IETF Last Call | IETF Last Call

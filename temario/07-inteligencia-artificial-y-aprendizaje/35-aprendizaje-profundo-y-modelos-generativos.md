@@ -231,6 +231,8 @@ materiales: 163, 164, 170, 165, 447, 448
     - Función de mensaje | Message function
     - Actualización de nodo | Node update
     - Readout | Readout
+    - Agregación invariante a permutaciones | Permutation invariant aggregation {agregacion-invariante-a-permutaciones}
+    - Actualización de la representación nodal | Node representation update {actualizacion-de-la-representacion-nodal}
   - 4 · Equivarianza y sobresuavizado | Equivariance and oversmoothing {equivarianza-y-sobresuavizado}
     - Equivarianza a permutaciones | Permutation equivariance
     - Compresión excesiva | Oversquashing

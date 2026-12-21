@@ -133,6 +133,8 @@ materiales: 145, 225, 235, 256, 286
     - Identidad del constructor | Builder identity
     - Declaración de procedencia | Provenance statement
     - Entrada de compilación | Build input
+    - Identidad del constructor de artefactos | Build system identity {identidad-del-constructor-de-artefactos}
+    - Registro de entradas de compilación | Build input provenance {registro-de-entradas-de-compilacion}
   - 4 · Entrega verificable | Verifiable builds {entrega-verificable}
     - Artefacto firmado | Signed artifact
     - Registro de transparencia | Transparency log

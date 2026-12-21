@@ -166,6 +166,8 @@ materiales: 177, 178, 179, 504, 505
     - Operador hermítico | Hermitian operator
     - Recocido cuántico | Quantum annealing
     - Clase BQP | BQP
+    - Proyectores de un observable | Spectral projectors of an observable {proyectores-de-un-observable}
+    - Varianza de un observable | Observable variance {varianza-de-un-observable}
   - 4 · Métodos variacionales | Variational quantum algorithms {metodos-variacionales}
     - VQE | VQE
     - Ansatz parametrizado | Parameterized ansatz

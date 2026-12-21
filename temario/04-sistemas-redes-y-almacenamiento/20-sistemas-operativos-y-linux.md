@@ -467,6 +467,8 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419, 554
     - Activación por flanco | Edge-triggered mode
     - Activación por nivel | Level-triggered mode
     - Planificación de disco | I/O scheduling
+    - Notificación por nivel en epoll | Epoll level-triggered notification {notificacion-por-nivel-en-epoll}
+    - Notificación por flanco en epoll | Epoll edge-triggered notification {notificacion-por-flanco-en-epoll}
   - 4 · E/S asíncrona y colas | Asynchronous I/O and io_uring {e-s-asincrona-y-colas}
     - io_uring | Io_uring
       - SQE

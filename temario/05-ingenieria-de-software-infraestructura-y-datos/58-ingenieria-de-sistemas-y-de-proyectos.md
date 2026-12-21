@@ -169,6 +169,8 @@ materiales: 3, 4, 238, 264, 284
     - Matriz de Pugh | Pugh matrix
     - AHP | AHP
     - TOPSIS | TOPSIS
+    - Matriz de decisión ponderada | Weighted decision matrix {matriz-de-decision-ponderada}
+    - Robustez de la clasificación ante cambios de peso | Ranking sensitivity to weights {robustez-de-la-clasificacion-ante-cambios-de-peso}
   - 4 · Optimización multidisciplinar | Multidisciplinary design optimization {optimizacion-multidisciplinar}
     - MDF | MDF
     - IDF | IDF

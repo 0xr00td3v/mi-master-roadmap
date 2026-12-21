@@ -196,6 +196,8 @@ materiales: 127, 190, 189, 196, 207, 24, 518, 519, 520, 521, 522, 523, 524, 525
     - RO-Crate | RO-Crate
     - Zenodo | Zenodo
     - Software Heritage | Software Heritage
+    - Manifiesto de dependencias del experimento | Experiment dependency manifest {manifiesto-de-dependencias-del-experimento}
+    - Reproducción en un entorno limpio | Clean environment reproduction {reproduccion-en-un-entorno-limpio}
   - 4 · Evaluación independiente | Independent evaluation {evaluacion-independiente}
     - Insignias de artefactos ACM | ACM artifact badges
     - Repetibilidad experimental | Repeatability

@@ -103,6 +103,8 @@ materiales: 229, 246, 267
     - Serie de Puiseux | Puiseux series
     - Composición formal | Formal composition
     - Reversión de series | Series reversion
+    - Truncamiento de una serie formal | Formal series truncation {truncamiento-de-una-serie-formal}
+    - Composición de series formales | Formal power series composition {composicion-de-series-formales}
   - 4 · Álgebras de operadores | Operator algebra {algebras-de-operadores}
     - Álgebra de Weyl | Weyl algebra
     - Operador de desplazamiento | Shift operator

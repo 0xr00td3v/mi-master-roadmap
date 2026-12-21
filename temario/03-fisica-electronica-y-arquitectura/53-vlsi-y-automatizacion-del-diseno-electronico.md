@@ -191,6 +191,8 @@ materiales: 3, 239, 260, 401
     - Ecuación de Black | Black's equation
     - Vacío metálico | Metal void
     - Longitud de Blech | Blech length
+    - Densidad de corriente en interconexiones | Interconnect current density {densidad-de-corriente-en-interconexiones}
+    - Ecuación de Black para electromigración | Black electromigration equation {ecuacion-de-black-para-electromigracion}
   - 4 · Análisis electrotérmico | Electrothermal analysis {analisis-electrotermico}
     - Punto caliente | Hotspot
     - Circuito térmico equivalente | Thermal equivalent circuit

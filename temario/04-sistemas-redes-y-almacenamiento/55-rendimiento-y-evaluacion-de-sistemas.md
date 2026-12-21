@@ -110,7 +110,7 @@ materiales: 222, 229, 253, 416, 421
     - JMH | JMH
     - Google Benchmark | Google Benchmark
     - pyperf | pyperf
-    - Criterion | Criterion
+    - Criterion | Criterion benchmarking framework {criterion-microbenchmarks}
     - hyperfine | hyperfine
   - 3 · Repeticiones independientes | Independent replications {repeticiones-independientes}
     - Efecto de orden | Order effect
@@ -177,6 +177,8 @@ materiales: 222, 229, 253, 416, 421
     - FlameScope | FlameScope
     - Speedscope | Speedscope
     - pprof | pprof
+    - Anchura de marco por muestras | Frame width by sample count {anchura-de-marco-por-muestras}
+    - Gráfico de llama diferencial | Differential flame graph {grafico-de-llama-diferencial}
   - 4 · Análisis causal de rendimiento | Causal profiling {analisis-causal-de-rendimiento}
     - Coz | Coz
     - Aceleración virtual | Virtual speedup

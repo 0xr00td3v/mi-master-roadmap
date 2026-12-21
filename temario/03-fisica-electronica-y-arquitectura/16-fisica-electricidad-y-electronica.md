@@ -274,6 +274,8 @@ materiales: 86, 100, 101, 397
     - Placa de circuito impreso | Printed circuit board
     - KiCad | KiCad
     - Calibración | Calibration
+    - Error de cero instrumental | Instrument zero offset {error-de-cero-instrumental}
+    - Error de ganancia instrumental | Instrument gain error {error-de-ganancia-instrumental}
   - 4 · Incertidumbre metrológica | Measurement uncertainty {incertidumbre-metrologica}
     - Incertidumbre tipo A | Type A uncertainty
     - Incertidumbre tipo B | Type B uncertainty

@@ -199,6 +199,8 @@ materiales: 89, 87, 74, 212, 21, 128, 427, 428, 429
     - ADF | ADF
     - KPSS | KPSS
     - Autocorrelación | Autocorrelation
+    - Función de autocorrelación parcial | Partial autocorrelation function {funcion-de-autocorrelacion-parcial}
+    - Diferenciación estacional | Seasonal differencing {diferenciacion-estacional}
   - 4 · Modelos de espacio de estados | State-space models {modelos-de-espacio-de-estados}
     - Kalman smoother | Kalman smoother
     - Nivel local | Local level model

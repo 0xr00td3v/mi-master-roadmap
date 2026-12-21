@@ -167,6 +167,8 @@ materiales: 63, 64, 65, 76
     - Criterio de la raíz | Root test
     - Criterio integral | Integral test
     - Criterio del cociente | Ratio test
+    - Comparación por paso al límite | Limit comparison test {comparacion-por-paso-al-limite}
+    - Cota del resto de una serie alternante | Alternating series remainder bound {cota-del-resto-de-una-serie-alternante}
   - 4 · Series de potencias | Power series {series-de-potencias}
     - Radio de convergencia | Radius of convergence
     - Intervalo de convergencia | Interval of convergence

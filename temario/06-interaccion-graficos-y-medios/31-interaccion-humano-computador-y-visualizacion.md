@@ -126,6 +126,8 @@ materiales: 149, 147, 148, 120, 270, 435, 442, 552
     - TalkBack | TalkBack
     - JAWS | JAWS
     - Lector de pantalla | Screen reader
+    - Anuncio de cambios en regiones dinámicas | Live region announcement {anuncio-de-cambios-en-regiones-dinamicas}
+    - Orden de lectura programático | Programmatic reading order {orden-de-lectura-programatico}
   - 4 · Evaluación WCAG | WCAG evaluation {evaluacion-wcag}
     - Perceptible | Perceivable
     - Operable | Operable
