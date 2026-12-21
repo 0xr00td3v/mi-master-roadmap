@@ -1,6 +1,6 @@
 # ¿Por qué 1111 + 0001 puede dar cero?
 
-Trabaja con cuatro bits. Predice el patrón almacenado, el acarreo de salida y el resultado con signo. Repite con 0111 + 0001.
+Trabaja con cuatro bits y suma 1111 + 0001. Predice el patrón almacenado, el acarreo de salida y el resultado con signo. Repite con 0111 + 0001.
 
 ## El ancho es parte del problema
 
