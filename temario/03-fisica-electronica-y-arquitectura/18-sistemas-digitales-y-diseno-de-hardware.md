@@ -37,6 +37,8 @@ materiales: 92, 45, 100, 3, 398, 556
         - Suma y resta con el mismo circuito | Adder–subtractor
         - Desbordamiento con signo | Integer overflow
       - Exceso K | Offset binary
+    - Asimetría del intervalo con signo | Asymmetric signed range {asimetria-del-intervalo-con-signo}
+    - Desbordamiento al negar el mínimo | Negation overflow {desbordamiento-al-negar-el-minimo}
   - 3 · Punto fijo y flotante IEEE 754 | Fixed point and IEEE 754 floating point {punto-fijo-y-flotante-ieee-754}
     - Formatos binarios | Binary formats
       - binary16
@@ -69,7 +71,7 @@ materiales: 92, 45, 100, 3, 398, 556
     - NaN
     - Redondeo en IEEE 754 | IEEE 754 rounding rules
       - Al par más cercano | Rounding half to even
-      - Hacia cero | Truncation
+      - Hacia cero | Round toward zero {hacia-cero-redondeo-en-ieee-754}
       - Hacia más y menos infinito | Floor and ceiling functions
     - Valores especiales | IEEE 754 special values
       - Infinito | Infinity

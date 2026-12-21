@@ -25,6 +25,8 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Base canónica | Standard basis
     - Independencia lineal | Linear independence
     - Base | Basis (linear algebra)
+    - Lema de intercambio de Steinitz | Steinitz exchange lemma {lema-de-intercambio-de-steinitz}
+    - Extensión de un conjunto linealmente independiente | Basis extension theorem {extension-de-un-conjunto-linealmente-independiente}
   - 4 · Espacios duales | Dual spaces {espacios-duales}
     - Funcional lineal | Linear form
     - Base dual | Dual basis

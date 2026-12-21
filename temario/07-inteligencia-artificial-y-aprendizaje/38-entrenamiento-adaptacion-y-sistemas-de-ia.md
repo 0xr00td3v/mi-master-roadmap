@@ -187,6 +187,9 @@ materiales: 156, 221, 218, 220, 219, 449, 458, 459, 460, 481, 484, 486, 487
     - Ajuste por instrucciones | Instruction tuning
     - Ajuste fino eficiente en parámetros | Parameter-efficient fine-tuning
       - LoRA | Low-rank adaptation
+        - Rango de la actualización de pesos | Weight update rank {rango-de-la-actualizacion-de-pesos}
+        - Escala del adaptador LoRA | LoRA scaling factor {escala-del-adaptador-lora}
+        - Fusión de pesos del adaptador | Adapter weight merging {fusion-de-pesos-del-adaptador}
       - QLoRA | QLoRA
       - Prefix tuning | Prefix tuning
       - Adaptadores | Adapter modules
@@ -237,7 +240,7 @@ materiales: 156, 221, 218, 220, 219, 449, 458, 459, 460, 481, 484, 486, 487
     - Enrutamiento entre modelos | Model routing
   - 3 · Cuantización de pesos | Weight quantization {cuantizacion-de-pesos}
     - GPTQ | GPTQ {gptq-a38}
-    - AWQ | AWQ {awq-a38}
+    - AWQ | Activation-aware weight quantization {awq-a38}
     - SmoothQuant | SmoothQuant
     - INT8 | INT8
     - INT4 | INT4

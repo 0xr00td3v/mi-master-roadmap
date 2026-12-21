@@ -20,14 +20,14 @@ Cada identificador remite a la edición enlazada en [fuentes](../temario/_fuente
 | [DS2021](matrices/ds2021.md) | 76 | unidades del apéndice A | 228 |
 | [MSC2020](matrices/msc2020.md) | 1248 | códigos en 03, 05, 11, 60, 62, 65, 68, 90 y 94 | 229 |
 | [Índices](matrices/indices.md) | 171 | secciones de seis índices de consulta | 275–280 |
-| [Universidades](matrices/universidades.md) | 25 | contrastes seleccionados, incluidos dos exámenes | 8–12, 26, 27, 32–37, 45, 230–232, 281 |
+| [Universidades](matrices/universidades.md) | 27 | contrastes seleccionados, incluidos dos exámenes | 8–12, 26, 27, 32–37, 45, 230–232, 281, 607, 608 |
 
 ## Índice de destinos
 
 | N.º | Área | Grupos de códigos asociados |
 | --- | --- | --- |
 | 01 | [Filosofía e historia de la computación](../temario/01-fundamentos-filosoficos-y-matematicos/01-filosofia-e-historia-de-la-computacion.md) | CS2023 (1), ACM-CCS (7), CE2016 (1), Índices (9) |
-| 02 | [Aritmética, álgebra y funciones](../temario/01-fundamentos-filosoficos-y-matematicos/02-aritmetica-algebra-y-funciones.md) |  |
+| 02 | [Aritmética, álgebra y funciones](../temario/01-fundamentos-filosoficos-y-matematicos/02-aritmetica-algebra-y-funciones.md) | Universidades (1) |
 | 03 | [Lógica, demostración y razonamiento científico](../temario/01-fundamentos-filosoficos-y-matematicos/03-logica-demostracion-y-razonamiento-cientifico.md) | ACM-CCS (17), arXiv (1), MSC2020 (103), Índices (1) |
 | 04 | [Matemática discreta y álgebra abstracta](../temario/01-fundamentos-filosoficos-y-matematicos/04-matematica-discreta-y-algebra-abstracta.md) | CS2023 (1), ACM-CCS (34), arXiv (1), SWEBOK (33), SE2014 (3), MSC2020 (120), Índices (2), Universidades (1) |
 | 05 | [Cálculo y análisis](../temario/01-fundamentos-filosoficos-y-matematicos/05-calculo-y-analisis.md) | CS2023 (1), ACM-CCS (10) |
@@ -62,7 +62,7 @@ Cada identificador remite a la edición enlazada en [fuentes](../temario/_fuente
 | 34 | [Aprendizaje automático](../temario/07-inteligencia-artificial-y-aprendizaje/34-aprendizaje-automatico.md) | CS2023 (1), ACM-CCS (77), arXiv (1), DS2021 (8), MSC2020 (1), Índices (2), Universidades (2) |
 | 35 | [Aprendizaje profundo y modelos generativos](../temario/07-inteligencia-artificial-y-aprendizaje/35-aprendizaje-profundo-y-modelos-generativos.md) | ACM-CCS (3), DS2021 (1), MSC2020 (1), Índices (2) |
 | 36 | [Lenguaje, búsqueda y recomendación](../temario/07-inteligencia-artificial-y-aprendizaje/36-lenguaje-busqueda-y-recomendacion.md) | CS2023 (1), ACM-CCS (76), arXiv (2), DS2021 (4), MSC2020 (2), Índices (1) |
-| 37 | [Transformers y funcionamiento interno de los LLM](../temario/07-inteligencia-artificial-y-aprendizaje/37-transformers-y-funcionamiento-interno-de-los-llm.md) |  |
+| 37 | [Transformers y funcionamiento interno de los LLM](../temario/07-inteligencia-artificial-y-aprendizaje/37-transformers-y-funcionamiento-interno-de-los-llm.md) | Universidades (1) |
 | 38 | [Entrenamiento, adaptación y sistemas de IA](../temario/07-inteligencia-artificial-y-aprendizaje/38-entrenamiento-adaptacion-y-sistemas-de-ia.md) | Índices (1) |
 | 39 | [Interpretabilidad, alineación y seguridad de IA](../temario/07-inteligencia-artificial-y-aprendizaje/39-interpretabilidad-alineacion-y-seguridad-de-ia.md) | CS2023 (1), Índices (1) |
 | 40 | [Visión por computador y multimodalidad](../temario/07-inteligencia-artificial-y-aprendizaje/40-vision-por-computador-y-multimodalidad.md) | CS2023 (1), ACM-CCS (33), arXiv (1), MSC2020 (1), Índices (1) |

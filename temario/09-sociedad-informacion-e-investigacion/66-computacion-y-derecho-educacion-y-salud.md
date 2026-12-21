@@ -54,6 +54,8 @@ materiales: 144, 223, 254, 270, 531, 532, 533, 534, 535, 536, 537
       - IMS Common Cartridge | IMS Common Cartridge
     - Interoperabilidad educativa | Learning Tools Interoperability
       - LTI Core | LTI Core
+        - Inicio de sesión iniciado por la plataforma LTI | LTI platform-initiated login {inicio-de-sesion-iniciado-por-la-plataforma-lti}
+        - Identificador de despliegue de LTI | LTI deployment identifier {identificador-de-despliegue-de-lti}
       - LTI Deep Linking | LTI Deep Linking
       - LTI Names and Role Provisioning Services | LTI Names and Role Provisioning Services
       - LTI Assignment and Grade Services | LTI Assignment and Grade Services

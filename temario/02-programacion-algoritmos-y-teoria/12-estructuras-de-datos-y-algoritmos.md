@@ -29,6 +29,8 @@ materiales: 81, 58, 82, 83, 394, 301, 304, 311
     - Análisis amortizado | Amortized analysis
     - Corrección de algoritmos | Correctness (computer science)
       - Invariante de bucle | Loop invariant
+    - Coste real de una operación | Actual operation cost {coste-real-de-una-operacion}
+    - Diferencia de potencial amortizado | Change in potential {diferencia-de-potencial-amortizado}
   - 4 · Cotas inferiores | Lower bounds {cotas-inferiores}
     - Árbol de comparaciones | Comparison tree
     - Argumento adversario | Adversary argument

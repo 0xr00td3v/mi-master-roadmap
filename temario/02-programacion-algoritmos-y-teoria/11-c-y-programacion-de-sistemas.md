@@ -91,6 +91,7 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - Modificadores de longitud | Length modifier
       - Anchura y precisión | Field width and precision
       - inttypes.h | inttypes.h
+    - Especificador de precisión de printf | Printf precision specifier {especificador-de-precision-de-printf}
   - 2 · Funciones y alcance | Functions and scope {funciones-y-alcance}
     - Funciones | Function (computer programming)
       - Declaración y definición | Declaration (computer programming)
@@ -264,7 +265,7 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - Arreglos de longitud variable | Variable-length array
       - Arreglos como parámetros | Array parameter
       - Comprobación de límites | Bounds checking
-    - Combinaciones | Complex declarations
+    - Combinaciones | Complex C declarators {combinaciones-punteros-y-arreglos}
       - Arreglo de punteros | Array of pointers
       - Puntero a arreglo | Pointer to array
       - Lectura de declaraciones complejas | Clockwise spiral rule
@@ -484,6 +485,9 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - Abrir y cerrar: fopen y fclose | Fopen
       - Leer y escribir bloques: fread y fwrite | C file input/output
       - Posición: fseek, ftell y rewind | Fseek
+      - Flujo sin búfer | Unbuffered stream {flujo-sin-bufer}
+      - Flujo con búfer de línea | Line-buffered stream {flujo-con-bufer-de-linea}
+      - Flujo con búfer completo | Fully buffered stream {flujo-con-bufer-completo}
     - Búferes de stdio | Buffered I/O
       - Búfer completo, de línea y sin búfer | Setvbuf
       - fflush | Fflush

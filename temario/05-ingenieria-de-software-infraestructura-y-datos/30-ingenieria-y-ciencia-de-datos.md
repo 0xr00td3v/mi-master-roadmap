@@ -26,6 +26,8 @@ materiales: 89, 87, 74, 212, 21, 128, 427, 428, 429
     - Clave de deduplicación | Deduplication key
     - Valores separados por comas | Comma-separated values
     - Datos faltantes | Missing data
+    - Ausencia tipada de pandas | Pandas nullable data types {ausencia-tipada-de-pandas}
+    - Duplicado por subconjunto de columnas | Subset-based duplicate detection {duplicado-por-subconjunto-de-columnas}
   - 4 · Linaje y contratos de datos | Data lineage and data contracts {linaje-y-contratos-de-datos}
     - OpenLineage | OpenLineage
     - DataHub | DataHub

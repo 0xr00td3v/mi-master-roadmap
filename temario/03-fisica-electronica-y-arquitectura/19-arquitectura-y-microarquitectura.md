@@ -131,7 +131,7 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Instrucción de máquina | Machine code
     - Modos de direccionamiento | Addressing mode
       - Inmediato | Addressing mode
-      - Registro | Addressing mode
+      - Registro | Register direct addressing {registro-modos-de-direccionamiento}
       - Base más desplazamiento | Addressing mode
       - Relativo al PC | PC-relative addressing
       - Indirecto | Addressing mode
@@ -159,6 +159,8 @@ materiales: 45, 93, 94, 110, 308, 399, 400
         - C instrucciones comprimidas | RISC-V
         - V vectorial | RISC-V
       - Simuladores RARS y Spike | RISC-V
+      - Formato de instrucción B | RISC-V B-type encoding {formato-de-instruccion-b}
+      - Formato de instrucción J | RISC-V J-type encoding {formato-de-instruccion-j}
     - Lenguaje ensamblador | Assembly language
       - Directivas del ensamblador | Assembler directive
       - Etiquetas | Label (computer science)
@@ -329,7 +331,7 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Desplazamiento de bloque | Block offset
     - Memoria caché | CPU cache
       - Línea de caché | Cache line
-      - Asociatividad | Cache placement policies
+      - Asociatividad | Cache associativity {asociatividad}
       - Escritura directa y diferida | Write-through and write-back
       - Fallos de caché | Cache miss
       - Coherencia de caché | Cache coherence

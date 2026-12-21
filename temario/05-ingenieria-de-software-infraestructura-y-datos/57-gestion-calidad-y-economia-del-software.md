@@ -23,6 +23,8 @@ materiales: 4, 125, 133
     - Comité de cambios | Change control board
     - Análisis de dependencia | Dependency analysis
     - Estado de aprobación | Approval status
+    - Comité de control de cambios | Configuration control board {comite-de-control-de-cambios}
+    - Estado de una solicitud de cambio | Change request status {estado-de-una-solicitud-de-cambio}
   - 4 · Auditoría de configuración | Configuration audit {auditoria-de-configuracion}
     - Auditoría funcional | Functional configuration audit
     - Auditoría física | Physical configuration audit

@@ -45,6 +45,8 @@ materiales: 86, 100, 101, 397
     - Energía | Energy
     - Potencia | Power (physics)
     - Conservación de la energía | Conservation of energy
+    - Trabajo de una fuerza variable | Work by a variable force {trabajo-de-una-fuerza-variable}
+    - Potencia mecánica instantánea | Instantaneous mechanical power {potencia-mecanica-instantanea}
   - 4 · Oscilaciones y amortiguamiento | Oscillations and damping {oscilaciones-y-amortiguamiento}
     - Frecuencia natural | Natural frequency
     - Factor Q | Q factor

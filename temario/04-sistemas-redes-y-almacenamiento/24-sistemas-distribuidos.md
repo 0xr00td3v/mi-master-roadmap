@@ -51,6 +51,7 @@ materiales: 136, 137, 194, 413, 414, 418
     - Presupuesto de reintentos | Retry budget
     - Jitter de reintento | Retry jitter
     - Retroceso exponencial | Exponential backoff
+    - Propagación de plazos | Deadline propagation {propagacion-de-plazos}
   - 4 · Semántica de entrega | Delivery semantics {semantica-de-entrega}
     - MQTT QoS | MQTT QoS
       - QoS0 | QoS0
@@ -92,7 +93,7 @@ materiales: 136, 137, 194, 413, 414, 418
     - Lai-Yang | Lai-Yang
     - Mensaje en tránsito | In-transit message
     - Algoritmo de Chandy-Lamport | Chandy–Lamport algorithm
-    - TrueTime | Spanner (database)
+    - TrueTime | TrueTime API {truetime}
   - 5 · Reconstruir un orden parcial | Partial order reconstruction {reconstruir-un-orden-parcial}
     - Diagrama espacio-tiempo | Space-time diagram
     - Linealización de eventos | Event linearization

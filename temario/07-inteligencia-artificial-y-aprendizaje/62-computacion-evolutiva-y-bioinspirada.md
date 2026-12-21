@@ -18,6 +18,8 @@ materiales: 224, 252, 268, 471, 472
     - Tamaño de torneo | Tournament size
     - Elitismo | Elitism
     - Presión selectiva | Selection pressure
+    - Tamaño del torneo evolutivo | Evolutionary tournament size {tamano-del-torneo-evolutivo}
+    - Muestreo con reemplazo en torneos | Tournament sampling with replacement {muestreo-con-reemplazo-en-torneos}
   - 3 · Cruce y mutación | Genetic operators {cruce-y-mutacion}
     - DEAP · cx | DEAP · cx
     - DEAP · mut | DEAP · mut

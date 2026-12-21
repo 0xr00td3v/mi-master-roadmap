@@ -18,6 +18,8 @@ materiales: 229, 246, 267
     - Función de Möbius | Möbius function
     - Función de Liouville | Liouville function
     - Convolución de Dirichlet | Dirichlet convolution
+    - Función indicadora de cuadrados perfectos | Characteristic function of perfect squares {funcion-indicadora-de-cuadrados-perfectos}
+    - Función suma de potencias de divisores | Generalized divisor sum {funcion-suma-de-potencias-de-divisores}
   - 3 · Series de Dirichlet | Dirichlet series {series-de-dirichlet}
     - Abscisa de convergencia | Abscissa of convergence
     - Producto de Euler | Euler product

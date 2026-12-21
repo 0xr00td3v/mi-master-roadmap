@@ -22,6 +22,8 @@ materiales: 159, 155, 161, 191, 129, 451, 452
     - Universal Dependencies | Universal Dependencies
     - Análisis sintáctico de constituyentes | Constituency parsing
     - Análisis de dependencias | Dependency grammar
+    - Arco de dependencia proyectivo | Projective dependency arc {arco-de-dependencia-proyectivo}
+    - Raíz sintáctica artificial | Artificial dependency root {raiz-sintactica-artificial}
   - 3 · Semántica y ambigüedad | Semantics and ambiguity {semantica-y-ambiguedad}
     - Polisemia | Polysemy
     - Desambiguación léxica | Word-sense disambiguation
@@ -178,7 +180,7 @@ materiales: 159, 155, 161, 191, 129, 451, 452
     - Burbuja de filtros | Filter bubble
 - Web semántica | Semantic web
   - 1 · Entidades y enlaces | Entities and links {entidades-y-enlaces}
-    - IRI | IRI
+    - IRI | Internationalized resource identifier {iri}
     - URI desreferenciable | Dereferenceable URI
     - Datos enlazados | Linked data
     - RDF | Resource Description Framework
@@ -194,7 +196,7 @@ materiales: 159, 155, 161, 191, 129, 451, 452
       - TriG | TriG
   - 3 · Consultas SPARQL | SPARQL queries {consultas-sparql}
     - Formas SPARQL | SPARQL query forms
-      - SELECT | SELECT {select-a36}
+      - SELECT | SPARQL SELECT query {select-a36}
       - ASK | ASK
       - CONSTRUCT | CONSTRUCT
       - DESCRIBE | DESCRIBE

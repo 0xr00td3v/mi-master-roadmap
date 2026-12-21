@@ -33,6 +33,8 @@ materiales: 183, 184, 213, 500, 501, 502, 503
     - Genoma | Genome
     - Secuenciación de ADN | DNA sequencing
     - UniProt | UniProt
+    - Entidad derivada de un registro | PROV derived entity {entidad-derivada-de-un-registro}
+    - Atribución de un registro a un agente | PROV entity attribution {atribucion-de-un-registro-a-un-agente}
   - 4 · Integración de catálogos | Biological database integration {integracion-de-catalogos}
     - Catálogo federado | Federated catalog
     - Referencia cruzada | Cross-reference

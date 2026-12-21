@@ -65,6 +65,8 @@ materiales: 66, 62, 64, 59, 547
         - Número e | E (mathematical constant)
       - Expansión decimal | Decimal representation
       - Notación científica | Scientific notation
+    - Fracción diádica | Dyadic rational {fraccion-diadica}
+    - Periodo de una expansión decimal | Repeating decimal period {periodo-de-una-expansion-decimal}
   - 3 · Razones y porcentajes | Ratios and percentages {razones-y-porcentajes}
     - Razón unitaria | Unit rate
     - Regla de tres | Rule of three (mathematics)

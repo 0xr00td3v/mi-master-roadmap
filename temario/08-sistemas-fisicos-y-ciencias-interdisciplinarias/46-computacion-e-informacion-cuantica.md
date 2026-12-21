@@ -27,6 +27,9 @@ materiales: 177, 178, 179, 504, 505
     - Ángulo polar de Bloch | Bloch polar angle
     - Ángulo azimutal | Azimuthal angle
     - Entrelazamiento | Quantum entanglement
+    - Ángulo polar de un cúbit | Qubit polar angle {angulo-polar-de-un-cubit}
+    - Ángulo azimutal de un cúbit | Qubit azimuthal angle {angulo-azimutal-de-un-cubit}
+    - Antípodas de estados ortogonales | Orthogonal antipodal states {antipodas-de-estados-ortogonales}
   - 4 · Estados mixtos y matrices de densidad | Mixed states and density matrices {estados-mixtos-y-matrices-de-densidad}
     - Pureza | Purity
     - Traza parcial | Partial trace

@@ -18,6 +18,8 @@ materiales: 63, 64, 65, 76
     - Discontinuidad de salto | Jump discontinuity
     - Límite de una sucesión | Limit of a sequence
     - Continuidad uniforme | Uniform continuity
+    - Continuidad lateral | One-sided continuity {continuidad-lateral}
+    - Extensión continua | Continuous extension {extension-continua}
   - 3 · Definición épsilon-delta | Epsilon-delta definition {definicion-epsilon-delta}
     - Entorno perforado | Punctured neighborhood
     - Criterio secuencial | Sequential criterion

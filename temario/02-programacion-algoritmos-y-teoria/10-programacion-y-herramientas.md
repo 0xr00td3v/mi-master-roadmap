@@ -44,6 +44,8 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
       - Manejo de excepciones | Exception handling
         - try, except y finally | Exception handling syntax
         - Lanzar excepciones | Exception handling
+        - Encadenamiento explícito de excepciones | Explicit exception chaining {encadenamiento-explicito-de-excepciones}
+        - Grupo de excepciones de Python | Python exception group {grupo-de-excepciones-de-python}
     - Sentencia condicional | Conditional (computer programming)
     - Bucle for | For loop
     - Bucle while | While loop
@@ -243,6 +245,8 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Depurador | Debugger
       - pdb de Python | Python debugger
       - GDB | GNU Debugger
+        - Punto de vigilancia de lectura | Read watchpoint {punto-de-vigilancia-de-lectura}
+        - Punto de vigilancia de acceso | Access watchpoint {punto-de-vigilancia-de-acceso}
       - Depuración en el editor | Integrated development environment
     - Depuración con patito de goma | Rubber duck debugging
   - 4 · Reducción de casos fallidos | Test case reduction {reduccion-de-casos-fallidos}
@@ -299,6 +303,8 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
       - Rama | Branching (version control)
       - Fusión | Merge (version control)
       - Rebase | Rebasing
+        - Rebase interactivo | Interactive rebase {rebase-interactivo}
+        - Rebase con preservación de fusiones | Rebase merges {rebase-con-preservacion-de-fusiones}
       - Repositorio | Repository (version control)
       - Área de preparación | Git
       - Diferencias | Diff

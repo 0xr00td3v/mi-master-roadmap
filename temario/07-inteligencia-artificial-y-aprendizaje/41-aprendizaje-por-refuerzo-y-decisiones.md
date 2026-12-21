@@ -19,6 +19,8 @@ materiales: 172, 173, 158, 467, 468, 470, 338
     - Retorno finito | Finite-horizon return
     - Retorno medio | Average reward
     - Utilidad esperada | Expected utility hypothesis
+    - Retorno descontado en horizonte finito | Finite-horizon discounted return {retorno-descontado-en-horizonte-finito}
+    - Retorno descontado en horizonte infinito | Infinite-horizon discounted return {retorno-descontado-en-horizonte-infinito}
   - 3 · Procesos de decisión de Markov | Markov decision process {procesos-de-decision-de-markov}
     - Núcleo de transición | Transition kernel
     - Política estacionaria | Stationary policy

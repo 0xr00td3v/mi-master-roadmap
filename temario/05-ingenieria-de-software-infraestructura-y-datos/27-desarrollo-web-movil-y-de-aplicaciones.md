@@ -64,6 +64,8 @@ materiales: 120, 119, 48, 147, 422, 423
     - DOM | Document Object Model
     - WebAssembly | WebAssembly
     - Política del mismo origen | Same-origin policy
+    - Ruta compuesta del evento | Event composed path {ruta-compuesta-del-evento}
+    - Cancelación de la acción predeterminada | Default action cancellation {cancelacion-de-la-accion-predeterminada}
   - 4 · Renderizado y rendimiento | Browser rendering and performance {renderizado-y-rendimiento}
     - Árbol de renderizado | Render tree
     - Composición de capas | Layer compositing

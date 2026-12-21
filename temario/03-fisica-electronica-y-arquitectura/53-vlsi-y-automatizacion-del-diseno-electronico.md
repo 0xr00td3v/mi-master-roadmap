@@ -18,6 +18,9 @@ materiales: 3, 239, 260, 401
     - Fotorresina | Photoresist
     - DUV | DUV
     - EUV | EUV
+    - Alineación entre capas litográficas | Lithographic overlay {alineacion-entre-capas-litograficas}
+    - Resina fotosensible positiva | Positive photoresist {resina-fotosensible-positiva}
+    - Resina fotosensible negativa | Negative photoresist {resina-fotosensible-negativa}
   - 3 · Deposición y grabado | Deposition and etching {deposicion-y-grabado}
     - CVD | CVD
     - PVD | PVD

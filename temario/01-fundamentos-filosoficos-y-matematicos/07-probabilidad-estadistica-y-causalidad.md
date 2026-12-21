@@ -24,6 +24,8 @@ materiales: 73, 77, 87, 74, 340
     - Teoría de la probabilidad | Probability theory
     - Axiomas de Kolmogórov | Probability axioms
     - Ley de probabilidad total | Law of total probability
+    - Probabilidad de la evidencia | Marginal likelihood {probabilidad-de-la-evidencia}
+    - Razón de probabilidades posterior | Posterior odds {razon-de-probabilidades-posterior}
   - 4 · Esperanza condicional | Conditional expectation {esperanza-condicional}
     - Esperanza iterada | Law of total expectation
     - Varianza total | Law of total variance

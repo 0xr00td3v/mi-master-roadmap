@@ -25,6 +25,8 @@ materiales: 54, 180, 181, 495, 496, 497, 498, 499
     - Memoria a largo plazo | Long-term memory
     - Carga cognitiva | Cognitive load {carga-cognitiva-cognicion}
     - Cognición corporizada | Embodied cognition
+    - Atención endógena | Endogenous attention {atencion-endogena}
+    - Atención exógena | Exogenous attention {atencion-exogena}
   - 3 · Modelos simbólicos y conexionistas | Symbolic and connectionist models {modelos-simbolicos-y-conexionistas}
     - ACT-R | ACT-R {act-r-a44}
     - Soar | Soar {soar-a44}

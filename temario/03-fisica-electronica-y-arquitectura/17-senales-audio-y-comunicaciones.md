@@ -60,6 +60,9 @@ materiales: 85, 75, 104, 345, 346, 347, 348, 395, 396
     - DTFT | DTFT
     - FFT | FFT
     - Transformada de Fourier | Fourier transform
+      - Dualidad tiempo-frecuencia | Time-frequency duality {dualidad-tiempo-frecuencia}
+      - Propiedad de traslación temporal | Time shift property {propiedad-de-traslacion-temporal}
+      - Propiedad de modulación | Modulation property {propiedad-de-modulacion}
     - Serie de Fourier | Fourier series {serie-de-fourier-sistemas-lineales}
     - Transformada discreta de Fourier | Discrete Fourier transform
     - Transformada rápida de Fourier | Fast Fourier transform {transformada-rapida-de-fourier-sistemas-lineales}

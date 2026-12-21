@@ -19,6 +19,8 @@ materiales: 127, 128, 249, 250, 502, 523, 524, 525, 526, 527, 528, 529, 530
     - Perfil de aplicación | Application profile
     - Propiedades DCMI | DCMI properties
     - Esquema de codificación | Encoding scheme
+    - Cobertura espacial de un recurso | Dublin Core spatial coverage {cobertura-espacial-de-un-recurso}
+    - Cobertura temporal de un recurso | Dublin Core temporal coverage {cobertura-temporal-de-un-recurso}
   - 3 · MARC 21 | MARC standards {marc-21}
     - Cabecera MARC | MARC leader
     - Directorio MARC | MARC directory
@@ -65,6 +67,8 @@ materiales: 127, 128, 249, 250, 502, 523, 524, 525, 526, 527, 528, 529, 530
     - Integridad de etiquetas | Label integrity
     - Modelo de conceptos SKOS | SKOS vocabulary
     - SKOS-XL | SKOS-XL
+    - Etiqueta oculta de SKOS | SKOS hidden label {etiqueta-oculta-de-skos}
+    - Colección ordenada de conceptos | SKOS ordered collection {coleccion-ordenada-de-conceptos}
   - 5 · Comparar vocabularios controlados | Vocabulary alignment {comparar-vocabularios-controlados}
     - Alineación de tesauros | Thesaurus alignment
     - Equivalencia parcial | Partial equivalence

@@ -20,6 +20,8 @@ materiales: 55, 5, 84, 126, 144, 515, 516, 517
     - Doble lealtad | Dual loyalty
     - Declaración de intereses | Conflict of interest disclosure
     - Denuncia de irregularidades | Whistleblower
+    - Divulgación de intereses profesionales | Disclosure of professional interests {divulgacion-de-intereses-profesionales}
+    - Recusación en evaluación técnica | Recusal in technical review {recusacion-en-evaluacion-tecnica}
   - 3 · Análisis de afectados | Stakeholder analysis {analisis-de-afectados}
     - Grupos de interés | Stakeholder
     - Externalidad social | Externality

@@ -23,6 +23,7 @@ materiales: 84, 224, 273
     - Subjuego | Subgame
     - Historia terminal | Terminal history
     - Información perfecta | Perfect information
+    - Subjuego propio | Proper subgame {subjuego-propio}
   - 4 · Información incompleta | Bayesian game {informacion-incompleta}
     - Tipo privado | Private type
     - Creencia previa | Prior belief

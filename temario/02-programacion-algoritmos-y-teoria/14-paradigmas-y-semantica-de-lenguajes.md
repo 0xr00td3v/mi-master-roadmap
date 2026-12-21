@@ -38,6 +38,8 @@ materiales: 116, 117, 141, 138, 305, 317
     - Haskell | Haskell
     - JavaScript | JavaScript
     - Macros | Macro (computer science)
+    - Predicado como argumento | Predicate argument {predicado-como-argumento}
+    - Composición de predicados | Predicate composition {composicion-de-predicados}
   - 4 · Programación lógica y declarativa | Logic and declarative programming {programacion-logica-y-declarativa}
     - Resolución SLD | SLD resolution
     - Programación relacional | Relational programming

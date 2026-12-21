@@ -33,6 +33,8 @@ materiales: 158, 15, 53, 444, 469
     - Arquitecturas cognitivas | Cognitive architecture
       - SOAR | Soar (cognitive architecture)
       - ACT-R | ACT-R
+    - Distribución de creencia inicial | Initial belief distribution {distribucion-de-creencia-inicial}
+    - Actualización de creencias por observación | Belief update after observation {actualizacion-de-creencias-por-observacion}
   - 4 · Decisiones bajo incertidumbre | Decisions under uncertainty {decisiones-bajo-incertidumbre}
     - Utilidad esperada máxima | Maximum expected utility
     - Diagrama de influencia | Influence diagram

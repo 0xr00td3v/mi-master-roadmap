@@ -23,6 +23,8 @@ materiales: 222, 223, 258, 441, 423, 443
     - Notificación de actividad | Activity notification
     - Conciencia periférica | Peripheral awareness
     - Historial de actividad | Activity history
+    - Indicador de presencia en colaboración | Collaborator presence indicator {indicador-de-presencia-en-colaboracion}
+    - Percepción de actividad compartida | Workspace activity awareness {percepcion-de-actividad-compartida}
   - 4 · Coordinación distribuida | Distributed coordination {coordinacion-distribuida}
     - Matriz tiempo-lugar | Time-space matrix
     - Colaboración síncrona | Synchronous collaboration

@@ -31,6 +31,8 @@ materiales: 127, 190, 189, 196, 207, 24, 518, 519, 520, 521, 522, 523, 524, 525
     - Cribado a texto completo | Full-text screening
     - Concordancia entre revisores | Inter-rater reliability
     - Literatura gris | Grey literature
+    - Motivo de exclusión documentado | Documented exclusion reason {motivo-de-exclusion-documentado}
+    - Cribado independiente de registros | Independent record screening {cribado-independiente-de-registros}
   - 4 · Revisión sistemática | Systematic review {revision-sistematica}
     - Diagrama PRISMA | PRISMA flow diagram
     - Evaluación de sesgos | Risk of bias assessment

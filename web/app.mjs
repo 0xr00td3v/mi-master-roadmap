@@ -217,7 +217,7 @@ function tema(k) {
     ${contenido(k)}
     ${PASOS.map((p, i) => `<h2 id="${norm(p)}"><span class="paso">${i + 1}</span>${p}</h2>
       ${p === 'Investigar' && t.lecturas ? '<ul>'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
-      ${p === 'Investigar' ? fuentesDelTema(t) : ''}
+      ${p === 'Investigar' ? fuentesDelTema(t) + paginasPDF(t) : ''}
       ${p === 'Investigar' && materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul><p class="sub">Buscar este tema</p>` : ''}
       ${p === 'Investigar' ? `<ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}
       ${notas[p] ? `<div class="nota">${esc(notas[p])}</div>` : ``}`).join('')}
@@ -226,6 +226,19 @@ function tema(k) {
 }
 
 // Fuentes resueltas para este tema: artículos exactos de Wikipedia, Wikidata y artículos científicos
+function paginasPDF(t) {
+  if (!t.pdf) return ''
+  const filas = t.pdf.map(([id, pp]) => {
+    const f = F[id]
+    const base = esc(f.u.split('#')[0])
+    const links = pp.map(n => `<a href="${base}#page=${n}" target="_blank" rel="noreferrer" aria-label="${esc(f.t)}, página ${n}">${n}</a>`)
+    return `<li>${esc(f.t)} · pág. ${links.join(' · ')}</li>`
+  })
+  return `<details><summary>Coincidencias de texto en PDF (${filas.length})</summary>
+    <p class="sub">Busca «${esc(t.en)}» en la página indicada. Verifica el contexto antes de citar.</p>
+    <ul>${filas.join('')}</ul></details>`
+}
+
 function fuentesDelTema(t) {
   const f = t.f
   if (!f) return ''

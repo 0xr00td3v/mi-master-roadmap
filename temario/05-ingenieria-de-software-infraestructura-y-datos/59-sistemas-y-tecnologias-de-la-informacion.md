@@ -18,6 +18,8 @@ materiales: 2, 227, 228, 431, 432, 433, 434
     - OLA | OLA
     - Contrato de soporte | Underpinning contract
     - Ventana de servicio | Service window
+    - Ventana de medición del servicio | Service measurement window {ventana-de-medicion-del-servicio}
+    - Exclusión por mantenimiento programado | Scheduled maintenance exclusion {exclusion-por-mantenimiento-programado}
   - 3 · ITIL | ITIL {itil}
     - ITIL 4 | ITIL 4
     - Principios guía | Guiding principles

@@ -21,6 +21,8 @@ materiales: 225, 259, 260, 288
       - Biba | Biba model
       - Integridad Clark–Wilson | Clark–Wilson model
       - Muro chino | Brewer and Nash model
+    - Etiqueta de seguridad del sujeto | Subject security label {etiqueta-de-seguridad-del-sujeto}
+    - Etiqueta de seguridad del objeto | Object security label {etiqueta-de-seguridad-del-objeto}
   - 3 · Capacidades del sistema | Capability-based security {capacidades-del-sistema}
     - Capacidades de proceso | Process capabilities
     - Conjunto permitido | Permitted set

@@ -13,6 +13,7 @@ materiales: 65, 69, 229, 255
     - Cota inferior | Lower bound
     - Ínfimo | Infimum
     - Máximo de conjunto | Maximum
+    - Caracterización del supremo por aproximación | Supremum approximation property {caracterizacion-del-supremo-por-aproximacion}
   - 2 · Completitud | Completeness {completitud}
     - Sucesión de Cauchy | Cauchy sequence
     - Cortadura de Dedekind | Dedekind cut

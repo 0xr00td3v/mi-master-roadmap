@@ -88,6 +88,9 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
       - Posiciones absolutas aprendidas | Learned absolute positional embedding
       - Codificación sinusoidal | Sinusoidal positional encoding
       - RoPE | Rotary positional embedding
+        - Rotación por pares de coordenadas | Pairwise coordinate rotation {rotacion-por-pares-de-coordenadas}
+        - Ángulo relativo entre posiciones | Relative positional angle {angulo-relativo-entre-posiciones}
+        - Frecuencias angulares por dimensión | Dimension-specific angular frequencies {frecuencias-angulares-por-dimension}
       - ALiBi | Attention with linear biases
       - Escalado de RoPE | RoPE scaling
   - 4 · RoPE y posiciones relativas | Rotary position embedding and relative positions {rope-y-posiciones-relativas}

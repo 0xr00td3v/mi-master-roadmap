@@ -24,6 +24,8 @@ materiales: 138, 140, 139, 118, 390, 312, 313
     - Canal de comentarios | Comment channel
     - Construcción de Thompson | Thompson's construction
     - Coincidencia más larga | Maximal munch
+    - Desempate por orden de reglas | Lexer rule priority {desempate-por-orden-de-reglas}
+    - Último estado de aceptación | Last accepting state {ultimo-estado-de-aceptacion}
   - 4 · Unicode y análisis incremental | Unicode and incremental lexing {unicode-y-analisis-incremental}
     - UAX 31 | UAX 31
     - XID_Start | XID_Start

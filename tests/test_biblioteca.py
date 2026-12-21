@@ -56,3 +56,28 @@ class Biblioteca(unittest.TestCase):
             with self.assertRaises(ValueError):
                 investigar.indexar(root, db)
             self.assertEqual(rm("paginacion")[0], hallado)
+
+    def test_auditoria_reproducible(self):
+        from herramientas import auditar
+        for p, texto in auditar.informes().items():
+            self.assertEqual(p.read_text(encoding="utf8"), texto, p.name)
+        with self.assertRaises(ValueError):
+            auditar.rutas({"01":["02"], "02":["01"]})
+        with self.assertRaises(ValueError):
+            auditar.rutas({"01":["09"]})
+        self.assertEqual(auditar.rutas({"1":[], "2":["1"], "3":["2"]})["3"], {"1","2"})
+
+    def test_menciones_separadas_por_pagina(self):
+        from herramientas import paginas
+        indice = {("virtual","memory"):["memoria"]}
+        texto = "virtual\fmemory\fvirtual memory virtual memory\fvirtual mem-\nory"
+        self.assertEqual(paginas.localizar(texto, indice), {"memoria":[3,4]})
+
+    def test_destinos_bibliograficos(self):
+        datos = atlas.data()
+        self.assertEqual(len({f["u"] for f in datos["fuentes"].values()}), len(datos["fuentes"]))
+        directas = atlas.referencias(self.nodos)
+        self.assertEqual({v["a"] for v in self.nodos.values() if v["k"]=="area"},
+                         {self.nodos[k]["a"] for k in directas})
+        self.assertIn("pdf", datos["temas"]["probabilidad-condicional"])
+        self.assertIn("lecturas", datos["temas"]["probabilidad-condicional"])

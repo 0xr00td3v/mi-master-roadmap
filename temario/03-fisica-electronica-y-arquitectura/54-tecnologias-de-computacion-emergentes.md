@@ -23,6 +23,7 @@ materiales: 3, 223, 271
     - Código de fase | Phase coding
     - Código de rango | Rank order coding
     - TTFS | TTFS
+    - Tiempo hasta el primer disparo | Time to first spike coding {tiempo-hasta-el-primer-disparo}
   - 4 · Procesamiento por eventos | Event-driven processing {procesamiento-por-eventos}
     - AER | AER
     - TrueNorth | TrueNorth

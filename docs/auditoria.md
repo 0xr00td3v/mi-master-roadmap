@@ -1,0 +1,93 @@
+# Auditoría por área
+
+Se examinaron 77 áreas y 491 subtemas. Se validan el orden de los cinco niveles y la ausencia de ciclos entre bases. Hay [490 títulos coincidentes](coincidencias.md) que suman 517 apariciones adicionales.
+
+Las 15 [matrices](cobertura.md) se cuentan por destino declarado. Una asignación curricular es una pista de revisión. Algunas son heredadas y no acreditan una equivalencia académica.
+
+Hay 213 temas con referencias seleccionadas y 1940 con coincidencias de texto en 89 PDF (2891 páginas). Al descontar solapamientos quedan 2115 temas distintos. La comparación usa palabras inglesas consecutivas normalizadas. Comprueba el contexto y la edición antes de citar.
+
+Se encontraron enlaces específicos o menciones en 491 de 491 subtemas. Las fuentes generales de área se excluyen. La última columna indica cuántas entradas de cada matriz remiten al área.
+
+| Área | Bases transitivas incluidas | Temas con referencia | Temas con menciones | Subtemas con alguna pista | Matrices |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 01 · Filosofía e historia de la computación | 0 | 1 | 23 | 4/4 | [acm-ccs](matrices/acm-ccs.md) 7 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 1 · [indices](matrices/indices.md) 9 |
+| 02 · Aritmética, álgebra y funciones | 0 | 2 | 58 | 5/5 | [universidades](matrices/universidades.md) 1 |
+| 03 · Lógica, demostración y razonamiento científico | 0 | 1 | 20 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 17 · [arxiv](matrices/arxiv.md) 1 · [indices](matrices/indices.md) 1 · [msc2020](matrices/msc2020.md) 103 |
+| 04 · Matemática discreta y álgebra abstracta | 2 | 1 | 44 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 34 · [arxiv](matrices/arxiv.md) 1 · [cs2023](matrices/cs2023.md) 1 · [indices](matrices/indices.md) 2 · [msc2020](matrices/msc2020.md) 120 · [se2014](matrices/se2014.md) 3 · [swebok](matrices/swebok.md) 33 · [universidades](matrices/universidades.md) 1 |
+| 05 · Cálculo y análisis | 1 | 1 | 38 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 10 · [cs2023](matrices/cs2023.md) 1 |
+| 06 · Álgebra lineal y geometría | 1 | 3 | 42 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 1 · [cs2023](matrices/cs2023.md) 1 |
+| 07 · Probabilidad, estadística y causalidad | 3 | 2 | 51 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 55 · [cs2023](matrices/cs2023.md) 2 · [msc2020](matrices/msc2020.md) 243 |
+| 08 · Optimización y computación científica | 6 | 3 | 51 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 73 · [arxiv](matrices/arxiv.md) 1 · [indices](matrices/indices.md) 2 · [msc2020](matrices/msc2020.md) 206 |
+| 09 · Información, codificación y compresión | 4 | 1 | 16 | 4/4 | [acm-ccs](matrices/acm-ccs.md) 2 · [arxiv](matrices/arxiv.md) 1 · [ds2021](matrices/ds2021.md) 1 · [msc2020](matrices/msc2020.md) 49 |
+| 10 · Programación y herramientas | 0 | 5 | 53 | 6/6 | [ce2016](matrices/ce2016.md) 3 · [cs2023](matrices/cs2023.md) 4 · [indices](matrices/indices.md) 3 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 7 · [se2014](matrices/se2014.md) 3 · [swebok](matrices/swebok.md) 66 · [universidades](matrices/universidades.md) 1 |
+| 11 · C y programación de sistemas | 2 | 5 | 67 | 6/6 | [cs2023](matrices/cs2023.md) 1 |
+| 12 · Estructuras de datos y algoritmos | 4 | 3 | 69 | 11/11 | [acm-ccs](matrices/acm-ccs.md) 81 · [arxiv](matrices/arxiv.md) 2 · [ce2016](matrices/ce2016.md) 8 · [cs2023](matrices/cs2023.md) 4 · [ds2021](matrices/ds2021.md) 6 · [indices](matrices/indices.md) 2 · [msc2020](matrices/msc2020.md) 15 · [universidades](matrices/universidades.md) 9 |
+| 13 · Teoría de la computación | 5 | 2 | 39 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 38 · [arxiv](matrices/arxiv.md) 2 · [cc2020](matrices/cc2020.md) 1 · [ce2016](matrices/ce2016.md) 2 · [cs2023](matrices/cs2023.md) 2 · [indices](matrices/indices.md) 2 · [msc2020](matrices/msc2020.md) 55 · [universidades](matrices/universidades.md) 2 |
+| 14 · Paradigmas y semántica de lenguajes | 2 | 2 | 33 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 56 · [arxiv](matrices/arxiv.md) 1 · [cs2023](matrices/cs2023.md) 12 · [indices](matrices/indices.md) 9 · [is2020](matrices/is2020.md) 1 · [msc2020](matrices/msc2020.md) 7 |
+| 15 · Compiladores, intérpretes y entornos de ejecución | 7 | 1 | 33 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 16 · [cs2023](matrices/cs2023.md) 5 · [ds2021](matrices/ds2021.md) 1 · [msc2020](matrices/msc2020.md) 1 |
+| 16 · Física, electricidad y electrónica | 1 | 5 | 9 | 7/7 | [ce2016](matrices/ce2016.md) 7 |
+| 17 · Señales, audio y comunicaciones | 4 | 1 | 28 | 5/5 | [arxiv](matrices/arxiv.md) 2 · [ce2016](matrices/ce2016.md) 9 · [msc2020](matrices/msc2020.md) 5 |
+| 18 · Sistemas digitales y diseño de hardware | 2 | 2 | 42 | 8/8 | [ce2016](matrices/ce2016.md) 10 · [cs2023](matrices/cs2023.md) 2 · [msc2020](matrices/msc2020.md) 8 |
+| 19 · Arquitectura y microarquitectura | 5 | 3 | 57 | 12/12 | [acm-ccs](matrices/acm-ccs.md) 65 · [arxiv](matrices/arxiv.md) 1 · [cc2020](matrices/cc2020.md) 1 · [ce2016](matrices/ce2016.md) 9 · [cs2023](matrices/cs2023.md) 7 · [ds2021](matrices/ds2021.md) 4 · [indices](matrices/indices.md) 2 · [it2017](matrices/it2017.md) 5 · [msc2020](matrices/msc2020.md) 4 · [universidades](matrices/universidades.md) 1 |
+| 20 · Sistemas operativos y Linux | 3 | 11 | 34 | 8/8 | [acm-ccs](matrices/acm-ccs.md) 28 · [arxiv](matrices/arxiv.md) 1 · [ce2016](matrices/ce2016.md) 4 · [cs2023](matrices/cs2023.md) 10 · [ds2021](matrices/ds2021.md) 1 · [msc2020](matrices/msc2020.md) 1 · [universidades](matrices/universidades.md) 2 |
+| 21 · Concurrencia, paralelismo y HPC | 7 | 3 | 16 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 9 · [ce2016](matrices/ce2016.md) 3 · [cs2023](matrices/cs2023.md) 5 · [indices](matrices/indices.md) 1 · [msc2020](matrices/msc2020.md) 8 · [universidades](matrices/universidades.md) 1 |
+| 22 · Redes e Internet | 1 | 5 | 32 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 109 · [arxiv](matrices/arxiv.md) 1 · [ce2016](matrices/ce2016.md) 11 · [cs2023](matrices/cs2023.md) 7 · [it2017](matrices/it2017.md) 14 · [msc2020](matrices/msc2020.md) 3 · [universidades](matrices/universidades.md) 1 |
+| 23 · Bases de datos y motores de almacenamiento | 5 | 3 | 44 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 140 · [arxiv](matrices/arxiv.md) 1 · [ce2016](matrices/ce2016.md) 2 · [cs2023](matrices/cs2023.md) 9 · [indices](matrices/indices.md) 2 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 7 · [msc2020](matrices/msc2020.md) 5 · [universidades](matrices/universidades.md) 1 |
+| 24 · Sistemas distribuidos | 5 | 1 | 16 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 4 · [arxiv](matrices/arxiv.md) 1 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 1 · [msc2020](matrices/msc2020.md) 1 · [universidades](matrices/universidades.md) 1 |
+| 25 · Ingeniería y arquitectura de software | 1 | 2 | 93 | 8/8 | [acm-ccs](matrices/acm-ccs.md) 111 · [arxiv](matrices/arxiv.md) 1 · [cc2020](matrices/cc2020.md) 1 · [ce2016](matrices/ce2016.md) 4 · [cs2023](matrices/cs2023.md) 6 · [ds2021](matrices/ds2021.md) 2 · [indices](matrices/indices.md) 8 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 5 · [msc2020](matrices/msc2020.md) 1 · [se2014](matrices/se2014.md) 14 · [swebok](matrices/swebok.md) 295 · [universidades](matrices/universidades.md) 2 |
+| 26 · Métodos formales y verificación | 7 | 1 | 19 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 6 · [cs2023](matrices/cs2023.md) 2 · [msc2020](matrices/msc2020.md) 5 · [se2014](matrices/se2014.md) 3 · [swebok](matrices/swebok.md) 19 |
+| 27 · Desarrollo web, móvil y de aplicaciones | 2 | 2 | 16 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 62 · [ce2016](matrices/ce2016.md) 2 · [cs2023](matrices/cs2023.md) 3 · [indices](matrices/indices.md) 2 · [is2020](matrices/is2020.md) 2 · [it2017](matrices/it2017.md) 16 |
+| 28 · Infraestructura, nube y fiabilidad | 6 | 3 | 32 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 4 · [cc2020](matrices/cc2020.md) 1 · [cs2023](matrices/cs2023.md) 1 · [ds2021](matrices/ds2021.md) 1 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 31 · [swebok](matrices/swebok.md) 37 |
+| 29 · Seguridad, criptografía aplicada y privacidad | 2 | 5 | 46 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 6 · [arxiv](matrices/arxiv.md) 1 · [cc2020](matrices/cc2020.md) 1 · [ce2016](matrices/ce2016.md) 3 · [cs2023](matrices/cs2023.md) 5 · [csec2017](matrices/csec2017.md) 2 · [cybok](matrices/cybok.md) 1 · [ds2021](matrices/ds2021.md) 15 · [indices](matrices/indices.md) 3 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 14 · [msc2020](matrices/msc2020.md) 2 · [universidades](matrices/universidades.md) 1 |
+| 30 · Ingeniería y ciencia de datos | 7 | 2 | 28 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 9 · [cc2020](matrices/cc2020.md) 1 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 2 · [ds2021](matrices/ds2021.md) 16 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 6 · [msc2020](matrices/msc2020.md) 1 |
+| 31 · Interacción humano-computador y visualización | 1 | 2 | 33 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 86 · [arxiv](matrices/arxiv.md) 1 · [ce2016](matrices/ce2016.md) 2 · [cs2023](matrices/cs2023.md) 8 · [ds2021](matrices/ds2021.md) 5 · [indices](matrices/indices.md) 1 · [is2020](matrices/is2020.md) 2 · [it2017](matrices/it2017.md) 8 |
+| 32 · Gráficos, simulación y entornos interactivos | 3 | 1 | 26 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 33 · [arxiv](matrices/arxiv.md) 1 · [cs2023](matrices/cs2023.md) 8 · [indices](matrices/indices.md) 1 · [msc2020](matrices/msc2020.md) 6 |
+| 33 · Inteligencia artificial y razonamiento | 6 | 1 | 52 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 33 · [arxiv](matrices/arxiv.md) 1 · [cs2023](matrices/cs2023.md) 7 · [ds2021](matrices/ds2021.md) 2 · [indices](matrices/indices.md) 16 · [msc2020](matrices/msc2020.md) 9 |
+| 34 · Aprendizaje automático | 7 | 4 | 47 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 77 · [arxiv](matrices/arxiv.md) 1 · [cs2023](matrices/cs2023.md) 1 · [ds2021](matrices/ds2021.md) 8 · [indices](matrices/indices.md) 2 · [msc2020](matrices/msc2020.md) 1 · [universidades](matrices/universidades.md) 2 |
+| 35 · Aprendizaje profundo y modelos generativos | 9 | 2 | 14 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 3 · [ds2021](matrices/ds2021.md) 1 · [indices](matrices/indices.md) 2 · [msc2020](matrices/msc2020.md) 1 |
+| 36 · Lenguaje, búsqueda y recomendación | 9 | 1 | 21 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 76 · [arxiv](matrices/arxiv.md) 2 · [cs2023](matrices/cs2023.md) 1 · [ds2021](matrices/ds2021.md) 4 · [indices](matrices/indices.md) 1 · [msc2020](matrices/msc2020.md) 2 |
+| 37 · Transformers y funcionamiento interno de los LLM | 12 | 9 | 11 | 8/8 | [universidades](matrices/universidades.md) 1 |
+| 38 · Entrenamiento, adaptación y sistemas de IA | 18 | 5 | 5 | 8/8 | [indices](matrices/indices.md) 1 |
+| 39 · Interpretabilidad, alineación y seguridad de IA | 15 | 2 | 15 | 7/7 | [cs2023](matrices/cs2023.md) 1 · [indices](matrices/indices.md) 1 |
+| 40 · Visión por computador y multimodalidad | 11 | 4 | 6 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 33 · [arxiv](matrices/arxiv.md) 1 · [cs2023](matrices/cs2023.md) 1 · [indices](matrices/indices.md) 1 · [msc2020](matrices/msc2020.md) 1 |
+| 41 · Aprendizaje por refuerzo y decisiones | 7 | 1 | 24 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 15 · [arxiv](matrices/arxiv.md) 1 |
+| 42 · Sistemas embebidos, tiempo real e IoT | 6 | 5 | 14 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 12 · [ce2016](matrices/ce2016.md) 14 · [cs2023](matrices/cs2023.md) 3 · [it2017](matrices/it2017.md) 9 · [msc2020](matrices/msc2020.md) 1 |
+| 43 · Control, robótica y autonomía | 12 | 5 | 41 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 13 · [arxiv](matrices/arxiv.md) 3 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 2 · [indices](matrices/indices.md) 2 · [msc2020](matrices/msc2020.md) 1 |
+| 44 · Ciencias cognitivas y neurociencia computacional | 6 | 2 | 9 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 1 · [indices](matrices/indices.md) 2 |
+| 45 · Bioinformática y datos biológicos | 6 | 1 | 14 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 23 |
+| 46 · Computación e información cuántica | 8 | 2 | 16 | 5/5 | [acm-ccs](matrices/acm-ccs.md) 15 · [cs2023](matrices/cs2023.md) 1 |
+| 47 · Sociedad, ética y economía de la computación | 1 | 2 | 36 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 43 · [arxiv](matrices/arxiv.md) 1 · [ce2016](matrices/ce2016.md) 6 · [cs2023](matrices/cs2023.md) 16 · [ds2021](matrices/ds2021.md) 8 · [indices](matrices/indices.md) 1 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 12 |
+| 48 · Investigación y comunicación científica | 1 | 2 | 21 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 19 · [arxiv](matrices/arxiv.md) 2 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 1 · [indices](matrices/indices.md) 4 · [msc2020](matrices/msc2020.md) 9 |
+| 49 · Análisis y estructuras avanzadas | 6 | 1 | 25 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 15 · [msc2020](matrices/msc2020.md) 22 |
+| 50 · Teoría de números y computación simbólica | 5 | 1 | 16 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 22 · [arxiv](matrices/arxiv.md) 2 · [msc2020](matrices/msc2020.md) 302 |
+| 51 · Lenguajes de programación | 5 | 9 | 11 | 11/11 | [acm-ccs](matrices/acm-ccs.md) 33 · [indices](matrices/indices.md) 57 |
+| 52 · Teoría de juegos algorítmica y economía computacional | 9 | 3 | 10 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 16 · [arxiv](matrices/arxiv.md) 1 |
+| 53 · VLSI y automatización del diseño electrónico | 7 | 2 | 8 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 124 · [ce2016](matrices/ce2016.md) 6 |
+| 54 · Tecnologías de computación emergentes | 7 | 3 | 9 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 25 · [arxiv](matrices/arxiv.md) 1 |
+| 55 · Rendimiento y evaluación de sistemas | 9 | 2 | 9 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 11 · [arxiv](matrices/arxiv.md) 1 · [ce2016](matrices/ce2016.md) 2 · [cs2023](matrices/cs2023.md) 4 · [ds2021](matrices/ds2021.md) 1 · [msc2020](matrices/msc2020.md) 1 |
+| 56 · Sistemas confiables y críticos | 7 | 1 | 15 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 27 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 3 · [msc2020](matrices/msc2020.md) 8 |
+| 57 · Gestión, calidad y economía del software | 2 | 1 | 44 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 1 · [ce2016](matrices/ce2016.md) 2 · [indices](matrices/indices.md) 5 · [is2020](matrices/is2020.md) 1 · [it2017](matrices/it2017.md) 6 · [se2014](matrices/se2014.md) 11 · [swebok](matrices/swebok.md) 207 |
+| 58 · Ingeniería de sistemas y de proyectos | 9 | 1 | 22 | 6/6 | [ce2016](matrices/ce2016.md) 10 · [cs2023](matrices/cs2023.md) 1 · [indices](matrices/indices.md) 2 · [swebok](matrices/swebok.md) 35 |
+| 59 · Sistemas y tecnologías de la información | 11 | 1 | 25 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 68 · [cc2020](matrices/cc2020.md) 1 · [is2020](matrices/is2020.md) 5 · [msc2020](matrices/msc2020.md) 1 |
+| 60 · Multimedia, imagen y sonido por computador | 7 | 5 | 3 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 14 · [arxiv](matrices/arxiv.md) 3 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 1 · [msc2020](matrices/msc2020.md) 1 |
+| 61 · Computación colaborativa, social y ubicua | 7 | 4 | 4 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 42 |
+| 62 · Computación evolutiva y bioinspirada | 10 | 1 | 9 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 5 · [arxiv](matrices/arxiv.md) 1 · [indices](matrices/indices.md) 1 · [msc2020](matrices/msc2020.md) 5 |
+| 63 · Computación aplicada a las ciencias y la ingeniería | 12 | 2 | 15 | 7/7 | [acm-ccs](matrices/acm-ccs.md) 45 · [arxiv](matrices/arxiv.md) 1 · [indices](matrices/indices.md) 1 |
+| 64 · Ciencia de redes | 6 | 5 | 4 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 6 · [arxiv](matrices/arxiv.md) 1 |
+| 65 · Bibliotecas digitales y gestión documental | 12 | 5 | 3 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 32 · [arxiv](matrices/arxiv.md) 1 · [msc2020](matrices/msc2020.md) 3 |
+| 66 · Computación y derecho, educación y salud | 6 | 5 | 8 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 48 |
+| 67 · Criptografía teórica | 7 | 1 | 18 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 11 · [ce2016](matrices/ce2016.md) 2 · [csec2017](matrices/csec2017.md) 2 · [cybok](matrices/cybok.md) 1 |
+| 68 · Autenticación, autorización y rendición de cuentas | 3 | 3 | 6 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 10 · [ce2016](matrices/ce2016.md) 1 · [csec2017](matrices/csec2017.md) 3 · [cybok](matrices/cybok.md) 1 · [indices](matrices/indices.md) 1 |
+| 69 · Seguridad de redes y telecomunicaciones | 3 | 3 | 6 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 6 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 1 · [csec2017](matrices/csec2017.md) 7 · [cybok](matrices/cybok.md) 2 · [indices](matrices/indices.md) 2 |
+| 70 · Seguridad de sistemas operativos, virtualización y hardware | 9 | 2 | 10 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 24 · [ce2016](matrices/ce2016.md) 3 · [cs2023](matrices/cs2023.md) 2 · [csec2017](matrices/csec2017.md) 10 · [cybok](matrices/cybok.md) 5 |
+| 71 · Seguridad del software, web y móvil, y ciclo de vida seguro | 5 | 4 | 14 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 6 · [cs2023](matrices/cs2023.md) 2 · [csec2017](matrices/csec2017.md) 7 · [cybok](matrices/cybok.md) 3 · [indices](matrices/indices.md) 4 · [se2014](matrices/se2014.md) 3 · [swebok](matrices/swebok.md) 25 |
+| 72 · Malware, comportamientos adversarios y seguridad ofensiva | 13 | 1 | 12 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 7 · [csec2017](matrices/csec2017.md) 2 · [cybok](matrices/cybok.md) 2 · [indices](matrices/indices.md) 1 |
+| 73 · Operaciones de seguridad, respuesta a incidentes y forense | 5 | 2 | 12 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 7 · [cs2023](matrices/cs2023.md) 1 · [csec2017](matrices/csec2017.md) 5 · [cybok](matrices/cybok.md) 2 · [indices](matrices/indices.md) 2 · [it2017](matrices/it2017.md) 12 |
+| 74 · Riesgo, gobierno, derecho, privacidad y factores humanos | 5 | 2 | 22 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 61 · [ce2016](matrices/ce2016.md) 1 · [cs2023](matrices/cs2023.md) 3 · [csec2017](matrices/csec2017.md) 17 · [cybok](matrices/cybok.md) 4 · [indices](matrices/indices.md) 1 · [msc2020](matrices/msc2020.md) 1 |
+| 75 · Personas, organizaciones y tecnologías | 3 | 4 | 25 | 6/6 | [indices](matrices/indices.md) 11 |
+| 76 · Información geográfica y computación espacial | 8 | 5 | 1 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 6 |
+| 77 · Investigación de operaciones y planificación | 9 | 1 | 20 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 16 · [ce2016](matrices/ce2016.md) 1 · [msc2020](matrices/msc2020.md) 30 |
+
+## Pendientes sin referencia directa ni coincidencia en el subárbol
+
+Ninguno según este criterio. Una sola mención basta para contar la rama. La revisión académica de las lecturas continúa.

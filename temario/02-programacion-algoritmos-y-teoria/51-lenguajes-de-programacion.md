@@ -24,6 +24,8 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
       - Evolución de RISC-V · RV32I → RV64I | RISC-V evolution · RV32I → RV64I
     - ABI ILP32 | ABI ILP32
     - ABI LP64 | ABI LP64
+    - Pseudoinstrucción de carga de dirección | Load address pseudoinstruction {pseudoinstruccion-de-carga-de-direccion}
+    - Expansión de inmediatos grandes | Large immediate expansion {expansion-de-inmediatos-grandes}
   - 3 · Ensamblador ARM | ARM assembly {ensamblador-arm}
     - ARM | ARM {arm-a51}
       - Instrucción de ARM · LDR | ARM instruction · LDR

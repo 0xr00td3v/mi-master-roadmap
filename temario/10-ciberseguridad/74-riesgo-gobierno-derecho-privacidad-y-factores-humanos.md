@@ -25,6 +25,8 @@ materiales: 144, 225, 226, 288
       - Reducción de exposición | Exposure reduction
       - Distribución de riesgo | Risk sharing
       - Retención de riesgo | Risk retention
+    - Aceptación documentada del riesgo | Documented risk acceptance {aceptacion-documentada-del-riesgo}
+    - Responsable del tratamiento del riesgo | Risk treatment owner {responsable-del-tratamiento-del-riesgo}
   - 4 · Riesgo residual | Residual risk {riesgo-residual}
     - Riesgo remanente | Remaining risk
     - Apetito de riesgo | Risk appetite

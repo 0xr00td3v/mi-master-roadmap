@@ -30,6 +30,8 @@ materiales: 71, 72, 76, 171, 83, 341, 342, 369, 370, 371, 372, 373, 374, 375, 37
     - Método de Newton en optimización | Newton's method in optimization
     - Métodos cuasi-Newton | Quasi-Newton method
       - BFGS | Broyden–Fletcher–Goldfarb–Shanno algorithm
+    - Desigualdad de primer orden de convexidad | First-order convexity condition {desigualdad-de-primer-orden-de-convexidad}
+    - Criterio hessiano de convexidad | Second-order convexity condition {criterio-hessiano-de-convexidad}
   - 4 · Dualidad y condiciones KKT | Duality and KKT conditions {dualidad-y-condiciones-kkt}
     - Dualidad débil | Weak duality
     - Condición de Slater | Slater's condition
