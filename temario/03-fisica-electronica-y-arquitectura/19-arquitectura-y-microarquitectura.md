@@ -14,34 +14,49 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Espacios separados | Separate address spaces
     - Cuello de botella de von Neumann | Von Neumann bottleneck
     - Arquitectura Harvard | Harvard architecture
+      - Cachés separadas de instrucciones y datos | Modified Harvard architecture
+      - Procesadores de señales digitales | Digital signal processor
+    - Arquitectura de von Neumann | Von Neumann architecture
+      - Memoria compartida para datos e instrucciones | Von Neumann architecture
+      - Unidad central de proceso | Central processing unit
   - 2 · Programa almacenado | Stored-program computer {programa-almacenado}
-    - EDVAC | EDVAC
-    - EDSAC | EDSAC {edsac-a19}
-    - IAS | IAS
+    - EDVAC
+    - EDSAC {edsac-a19}
+    - IAS
   - 3 · Control cableado y microprogramado | Hardwired and microprogrammed control {control-cableado-y-microprogramado}
     - Microinstrucción horizontal | Horizontal microinstruction
     - Microinstrucción vertical | Vertical microinstruction
     - Microsecuenciador | Microsequencer
+    - Microprogramación | Microcode
+      - Memoria de control | Control store
+      - Microinstrucción | Microcode
   - 4 · Separación entre ISA y microarquitectura | ISA versus microarchitecture {separacion-entre-isa-y-microarquitectura}
     - Estado visible | Architectural state
     - Microoperación | Micro-operation
     - Modelo de ejecución | Execution model
   - 5 · Contrastar diseños para una carga | Design trade-offs for a workload {contrastar-disenos-para-una-carga}
-    - SPEC CPU | SPEC CPU
-    - CoreMark | CoreMark
-    - Embench | Embench
-    - Dhrystone | Dhrystone
-    - Whetstone | Whetstone
+    - SPEC CPU
+    - CoreMark
+    - Embench
+    - Dhrystone
+    - Whetstone
 - CPU | Central processing unit
   - 1 · Contador y registros | Program counter and registers {contador-y-registros}
     - PC relativo | PC-relative addressing
-    - Registro de estado | Status register
-    - SP | SP
+    - SP
     - Unidad de control | Control unit {unidad-de-control-cpu}
       - Control cableado | Hardwired control
       - Microprogramación | Microcode
       - Contador de programa | Program counter
+    - Registros del procesador | Processor register
       - Registro de instrucción | Instruction register
+      - Puntero de pila | Stack pointer
+      - Registros de propósito general | General-purpose register
+      - Registro de estado | Status register
+        - Bandera de cero | Zero flag
+        - Bandera de acarreo | Carry flag
+        - Bandera de signo | Sign flag
+        - Bandera de desbordamiento | Overflow flag
   - 2 · Búsqueda y decodificación | Instruction fetch and decode {busqueda-y-decodificacion}
     - Cola de instrucciones | Instruction queue
     - Predecodificación | Predecode
@@ -62,7 +77,6 @@ materiales: 45, 93, 94, 110, 308, 399, 400
         - Desplazador de barril | Barrel shifter
         - Multiplicador binario | Binary multiplier
         - Banderas de estado | Status register
-      - Unidad de coma flotante | Floating-point unit
       - Bus | Bus (computing)
         - Bus de datos | Data bus
         - Bus de direcciones | Address bus
@@ -71,14 +85,23 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Unidad de retiro | Retirement unit
     - Resultado especulativo | Speculative result
     - Puerto de ejecución | Execution port
+    - Unidades de ejecución | Execution unit
+      - ALU entera | Arithmetic logic unit
+      - Unidad de coma flotante | Floating-point unit
+      - Unidad de carga y almacenamiento | Load–store unit
+      - Unidad de saltos | Branch unit
   - 4 · Excepciones precisas | Precise exceptions {excepciones-precisas}
     - Punto de recuperación | Recovery checkpoint
     - Reinicio de instrucción | Instruction restart
     - Orden de confirmación | Commit order
+    - Excepciones e interrupciones en la CPU | Interrupt
+      - Excepción precisa | Interrupt precise exceptions
+      - Vector de excepciones | Interrupt vector table
+      - Registros de causa y dirección de excepción | Exception handling
   - 5 · Analizar trazas de instrucciones | Instruction trace analysis {analizar-trazas-de-instrucciones}
-    - Pin | Pin {pin-a19}
-    - DynamoRIO | DynamoRIO
-    - gem5 | gem5
+    - Pin {pin-a19}
+    - DynamoRIO
+    - gem5
     - Ciclo de instrucción | Instruction cycle {ciclo-de-instruccion-cpu}
       - Búsqueda de instrucción | Instruction fetch
       - Decodificación | Instruction decoding
@@ -91,51 +114,87 @@ materiales: 45, 93, 94, 110, 308, 399, 400
 - ISA | Instruction set architecture
   - 1 · Operaciones y operandos | Operations and operands {operaciones-y-operandos}
     - Campos de instrucción RISC-V | RISC-V instruction fields
-      - opcode | opcode {opcode-a19}
-      - rd | rd
-      - rs1 | rs1
-      - rs2 | rs2
-      - funct3 | funct3
-      - funct7 | funct7
+      - opcode {opcode-a19}
+      - rd
+      - rs1
+      - rs2
+      - funct3
+      - funct7
     - Formatos base RISC-V | RISC-V base formats
-      - R | R {r-a19}
-      - I | I
-      - S | S {s-a19}
-      - B | B
-      - U | U {u-a19}
-      - J | J {j-a19}
+      - R {r-a19}
+      - I
+      - S {s-a19}
+      - B
+      - U {u-a19}
+      - J {j-a19}
     - Operando inmediato | Immediate operand
     - Instrucción de máquina | Machine code
-    - Lenguaje ensamblador | Assembly language
     - Modos de direccionamiento | Addressing mode
+      - Inmediato | Addressing mode
+      - Registro | Addressing mode
+      - Base más desplazamiento | Addressing mode
+      - Relativo al PC | PC-relative addressing
+      - Indirecto | Addressing mode
     - Formato de instrucción | Instruction format
+    - Clasificación de ISA | Instruction set architecture
+      - CISC | Complex instruction set computer
+      - Arquitectura de carga y almacenamiento | Load–store architecture
+      - Máquina de pila | Stack machine
+      - Máquina de acumulador | Accumulator (computing)
+    - Tipos de instrucciones | Instruction set architecture
+      - Aritméticas y lógicas | Arithmetic instruction
+      - Carga y almacenamiento | Load–store architecture
+      - Control de flujo | Branch (computer science)
+      - Instrucciones de sistema | Privileged instruction
   - 2 · Ensamblador RISC-V | RISC-V assembly {ensamblador-risc-v}
     - RISC | Reduced instruction set computer
-    - RISC-V | RISC-V
+    - RISC-V
+      - Conjunto base RV32I | RISC-V
+      - Formatos R, I, S, B, U y J | RISC-V
+      - Registros x0 a x31 | RISC-V
+      - Extensiones estándar | RISC-V
+        - M multiplicación y división | RISC-V
+        - A operaciones atómicas | RISC-V
+        - F y D coma flotante | RISC-V
+        - C instrucciones comprimidas | RISC-V
+        - V vectorial | RISC-V
+      - Simuladores RARS y Spike | RISC-V
+    - Lenguaje ensamblador | Assembly language
+      - Directivas del ensamblador | Assembler directive
+      - Etiquetas | Label (computer science)
+      - Pseudoinstrucciones | Pseudoinstruction
   - 3 · Saltos, pila y llamadas | Branches, stack and calls {saltos-pila-y-llamadas}
     - Registros ABI | ABI registers
-      - ra | ra
-      - sp | sp {sp-a19}
-      - gp | gp
-      - tp | tp
-      - fp | fp
-      - a0 | a0
-      - a1 | a1
-      - s1 | s1
-      - t0 | t0
+      - ra
+      - sp {sp-a19}
+      - gp
+      - tp
+      - fp
+      - a0
+      - a1
+      - s1
+      - t0
     - Marco de llamada RISC-V | RISC-V stack frame
-    - ARM | ARM architecture family
     - Convención de llamada | Calling convention
     - Pila de llamadas | Call stack {pila-de-llamadas-isa}
+      - Llamada y retorno | Subroutine
+      - Dirección de retorno | Return address
+      - Prólogo y epílogo | Function prologue and epilogue
+      - Registros preservados | Calling convention
+      - Recursión en ensamblador | Recursion (computer science)
   - 4 · Extensiones vectoriales | Vector extensions {extensiones-vectoriales}
-    - VLEN | VLEN
-    - LMUL | LMUL
-    - SEW | SEW
+    - VLEN
+    - LMUL
+    - SEW
   - 5 · Comparar densidad de instrucciones | Code density {comparar-densidad-de-instrucciones}
     - Longitud media de instrucción | Average instruction length
     - Bytes por operación | Bytes per operation
-    - CISC | Complex instruction set computer
-    - x86-64 | x86-64
+    - x86-64 | X86-64
+      - Instrucciones de longitud variable | X86 instruction listings
+      - Prefijos y modR/M | ModR/M
+    - ARM | ARM architecture family
+      - AArch64
+      - Thumb | ARM architecture family
 - Rendimiento | Computer performance
   - 1 · Latencia y rendimiento sostenido | Latency and sustained throughput {latencia-y-rendimiento-sostenido}
     - Tiempo de CPU | CPU time
@@ -143,8 +202,12 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Instrucciones por segundo | Instructions per second
     - Ciclos por instrucción | Cycles per instruction
     - Escalado de Dennard | Dennard scaling
+    - Rendimiento del computador | Computer performance
+      - Ecuación clásica del rendimiento | Iron law of processor performance
+      - Ciclos de reloj | Clock rate
+      - Benchmarks | Benchmark (computing)
   - 2 · CPI y frecuencia | CPI and clock frequency {cpi-y-frecuencia}
-    - IPC | IPC
+    - IPC
     - Ciclos de espera | Stall cycles
     - Frecuencia efectiva | Effective frequency
   - 3 · Ley de Amdahl | Amdahl law {ley-de-amdahl}
@@ -152,41 +215,54 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Aceleración máxima | Maximum speedup
     - Ley de Gustafson | Gustafson's law {ley-de-gustafson-a19}
     - Ley de Moore | Moore's law
+    - Ley de Amdahl | Amdahl's law
+      - Aceleración | Speedup
+      - Eficiencia paralela | Parallel efficiency
   - 4 · Contadores y modelo Roofline | Performance counters and roofline model {contadores-y-modelo-roofline}
     - Eventos PMU | PMU events
-      - cycles | cycles
-      - instructions | instructions
-      - branches | branches
-      - branch-misses | branch-misses
-      - cache-references | cache-references
-      - cache-misses | cache-misses
+      - cycles
+      - instructions
+      - branches
+      - branch-misses
+      - cache-references
+      - cache-misses
     - Intensidad aritmética | Arithmetic intensity
     - Techo de cómputo | Compute ceiling
     - Modelo roofline | Roofline model
   - 5 · Validar un cuello de botella | Bottleneck validation {validar-un-cuello-de-botella}
-    - STREAM | STREAM
-    - LINPACK | LINPACK {linpack-a19}
-    - Top-down Microarchitecture Analysis | Top-down Microarchitecture Analysis
+    - STREAM
+    - LINPACK {linpack-a19}
+    - Top-down Microarchitecture Analysis
     - Banco de pruebas de rendimiento | Benchmark (computing)
 - Segmentación | Instruction pipelining
   - 1 · Etapas del cauce | Pipeline stages {etapas-del-cauce}
     - Cauce clásico | Classic RISC pipeline
-      - IF | IF {if-a19}
-      - ID | ID
-      - EX | EX
-      - MEM | MEM
-      - WB | WB
+      - IF {if-a19}
+      - ID
+      - EX
+      - MEM
+      - WB
     - Registro entre etapas | Pipeline register
     - Tiempo de etapa | Stage delay
     - Etapas del pipeline | Classic RISC pipeline
+    - Cauce de cinco etapas | Classic RISC pipeline
+      - Búsqueda IF | Instruction fetch
+      - Decodificación ID | Instruction decode
+      - Ejecución EX | Execution (computing)
+      - Memoria MEM | Memory access
+      - Escritura WB | Write-back
   - 2 · Dependencias y burbujas | Dependencies and pipeline bubbles {dependencias-y-burbujas}
-    - RAW | RAW
-    - WAR | WAR
-    - WAW | WAW
+    - RAW
+    - WAR
+    - WAW
     - Burbuja | Bubble (computing)
+    - Riesgos | Hazard (computer architecture)
+      - Riesgos de datos | Data hazard
+      - Riesgos estructurales | Structural hazard
+      - Riesgos de control | Control hazard
   - 3 · Reenvío y bloqueos | Forwarding and stalls {reenvio-y-bloqueos}
-    - Bypass EX/MEM | Bypass EX/MEM
-    - Bypass MEM/WB | Bypass MEM/WB
+    - Bypass EX/MEM
+    - Bypass MEM/WB
     - Interbloqueo de carga | Load-use interlock
     - Riesgos | Hazard (computer architecture)
       - Riesgo de datos | Data hazard
@@ -196,11 +272,17 @@ materiales: 45, 93, 94, 110, 308, 399, 400
   - 4 · Predicción de saltos | Branch prediction {prediccion-de-saltos}
     - Predictor de dos bits | Saturating counter
     - Búfer de destinos de salto | Branch target predictor
-    - gshare | gshare
-    - TAGE | TAGE
+    - gshare
+    - TAGE
     - Perceptrón de saltos | Perceptron branch predictor
+    - Predicción de saltos | Branch predictor
+      - Predicción estática | Branch predictor
+      - Contador saturado de dos bits | Saturating counter
+      - Historia global y local | Branch predictor
+      - Pila de direcciones de retorno | Return stack buffer
+      - Salto retardado | Delay slot
   - 5 · Simular penalizaciones del cauce | Pipeline penalty simulation {simular-penalizaciones-del-cauce}
-    - MPKI | MPKI
+    - MPKI
     - Vaciado del cauce | Pipeline flush
     - Ciclos perdidos | Lost cycles
     - Ejecución especulativa | Speculative execution
@@ -223,8 +305,8 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Algoritmo de Tomasulo | Tomasulo's algorithm
     - Renombrado de registros | Register renaming {renombrado-de-registros-ejecucion-fuera-de-orden}
     - Búfer de reordenamiento | Re-order buffer
-    - Scoreboarding | Scoreboarding
-    - Tomasulo | Tomasulo
+    - Scoreboarding
+    - Tomasulo
     - Cola de carga y almacenamiento | Load-store queue
   - 5 · Estudiar tamaño de ventana | Instruction window size {estudiar-tamano-de-ventana}
     - Capacidad ROB | ROB capacity
@@ -236,6 +318,11 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Distancia de pila | Stack distance
     - Tamaño de línea | Line size
     - Localidad de referencia | Locality of reference
+      - Localidad temporal | Temporal locality
+      - Localidad espacial | Spatial locality
+    - Niveles de la jerarquía | Memory hierarchy
+      - Registros | Processor register
+      - Cachés L1, L2 y L3 | CPU cache
   - 2 · Cachés y líneas | Caches and cache lines {caches-y-lineas}
     - Etiqueta de caché | Cache tag
     - Índice de conjunto | Set index
@@ -247,21 +334,31 @@ materiales: 45, 93, 94, 110, 308, 399, 400
       - Fallos de caché | Cache miss
       - Coherencia de caché | Cache coherence
         - Protocolo MESI | MESI protocol
+      - Acierto y fallo | Cache hit
+      - Tiempo medio de acceso | Average memory access time
+      - Políticas de escritura | Cache (computing)
+        - Escritura directa | Write-through
+        - Escritura diferida | Write-back
+        - Asignación en escritura | Write allocate
+      - Caché inclusiva y exclusiva | Cache inclusion policy
     - Memoria principal | Computer memory
       - SRAM | Static random-access memory
       - DRAM | Dynamic random-access memory
         - Refresco de memoria | Memory refresh
-        - DDR SDRAM | DDR SDRAM
+        - DDR SDRAM
       - Controlador de memoria | Memory controller
   - 3 · Asociatividad y reemplazo | Associativity and replacement policies {asociatividad-y-reemplazo}
     - Políticas de reemplazo | Replacement policies {politicas-de-reemplazo-a19}
-      - LRU | LRU
-      - PLRU | PLRU
-      - FIFO | FIFO
-      - RRIP | RRIP
-      - LFU | LFU
+      - LRU | Cache replacement policies
+      - PLRU
+      - FIFO
+      - RRIP
+      - LFU
+      - Pseudo-LRU
+      - Aleatorio | Cache replacement policies
     - Mapeo directo | Direct-mapped cache
     - Asociatividad completa | Fully associative cache
+    - Caché asociativa por conjuntos | CPU cache
   - 4 · TLB y precarga | TLB and prefetching {tlb-y-precarga}
     - TLB dividida | Split TLB
     - Precarga por paso | Stride prefetcher
@@ -280,19 +377,19 @@ materiales: 45, 93, 94, 110, 308, 399, 400
         - Memoria flash | Flash memory
 - Entrada y salida | Input/output {entrada-y-salida-arquitectura-y-microarquitectura}
   - 1 · Buses y puertos | Buses and ports {buses-y-puertos}
-    - MMIO | MMIO
-    - PIO | PIO
-    - AMBA | AMBA
-      - AHB | AHB
-      - APB | APB
-      - AXI | AXI
-      - ACE | ACE
-      - CHI | CHI
+    - MMIO
+    - PIO
+    - AMBA
+      - AHB
+      - APB
+      - AXI
+      - ACE
+      - CHI
   - 2 · Interrupciones | Interrupts {interrupciones}
-    - IRQ | IRQ
-    - NMI | NMI
-    - MSI | MSI
-    - MSI-X | MSI-X
+    - IRQ
+    - NMI
+    - MSI
+    - MSI-X
     - Interrupción | Interrupt
       - Excepción de hardware | Exception handling
       - Controlador de interrupciones | Programmable interrupt controller
@@ -303,68 +400,79 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - E/S mapeada en memoria | Memory-mapped I/O
     - Acceso directo a memoria | Direct memory access
   - 4 · PCIe e IOMMU | PCI Express and IOMMU {pcie-e-iommu}
-    - TLP | TLP
-    - DLLP | DLLP
-    - ATS | ATS
-    - PASID | PASID
-    - IOTLB | IOTLB
+    - TLP
+    - DLLP
+    - ATS
+    - PASID
+    - IOTLB
     - Sondeo | Polling (computer science)
-    - PCI Express | PCI Express
+    - PCI Express
   - 5 · Medir coste de transferencias | Cost of data transfers {medir-coste-de-transferencias}
     - Ancho útil | Effective bandwidth
     - Latencia de inicio | Startup latency
     - Copia cero | Zero-copy
-    - USB | USB
+    - USB
 - Multiprocesadores | Multiprocessors
   - 1 · Núcleos e hilos | Cores and hardware threads {nucleos-e-hilos}
-    - SMT | SMT
-    - CMP | CMP
+    - SMT
+    - CMP
     - Hilo de hardware | Hardware thread
     - Procesador multinúcleo | Multi-core processor
   - 2 · Memoria compartida | Shared memory {memoria-compartida}
-    - UMA | UMA
-    - ccNUMA | ccNUMA
+    - UMA
+    - ccNUMA
     - Bus compartido | Shared bus
     - NUMA | Non-uniform memory access
   - 3 · Coherencia y consistencia | Cache coherence and memory consistency {coherencia-y-consistencia}
-    - MESI | MESI
-      - Modified | Modified
-      - Exclusive | Exclusive
-      - Shared | Shared
-      - Invalid | Invalid
-    - MOESI | MOESI
-    - Invalidate protocol | Invalidate protocol
-    - Write-update protocol | Write-update protocol
+    - MESI
+      - Modified
+      - Exclusive
+      - Shared
+      - Invalid
+    - MOESI
+    - Invalidate protocol
+    - Write-update protocol
     - Modelo de consistencia de memoria | Consistency model
+      - Consistencia secuencial | Sequential consistency
+      - Orden total de almacenamiento | Total store order
+      - Consistencia débil | Weak consistency
+      - Barreras de memoria | Memory barrier
     - Instrucciones atómicas | Linearizability
       - Comparar e intercambiar | Compare-and-swap
+      - LL/SC | Load-link/store-conditional
+      - Buscar y sumar | Fetch-and-add
+    - Coherencia de caché | Cache coherence
+      - Protocolo MESI | MESI protocol
+      - Protocolo MOESI | MOESI protocol
+      - Espionaje del bus | Bus snooping
+      - Protocolo de directorio | Directory-based cache coherence
   - 4 · NUMA y directorios | NUMA and directory protocols {numa-y-directorios}
     - Directorio completo | Full-map directory
     - Directorio disperso | Sparse directory
     - Nodo hogar | Home node
   - 5 · Detectar falsa compartición | False sharing {detectar-falsa-comparticion}
-    - perf c2c | perf c2c
+    - perf c2c
     - Alineación de caché | Cache alignment
     - Separación de líneas | Cache line padding
 - Aceleradores | Hardware accelerators
   - 1 · CPU y GPU | CPU versus GPU {cpu-y-gpu}
-    - iGPU | iGPU
-    - dGPU | dGPU
-    - GPGPU | GPGPU {gpgpu-a19}
+    - iGPU
+    - dGPU
+    - GPGPU {gpgpu-a19}
     - GPU | Graphics processing unit
       - Modelo de ejecución SIMT | Single instruction, multiple threads
-      - CUDA | CUDA
+      - CUDA
   - 2 · SIMD y SIMT | SIMD and SIMT {simd-y-simt}
     - Instrucciones vectoriales de CPU | CPU vector extensions
-      - SSE | SSE
-      - SSE2 | SSE2
-      - AVX | AVX
-      - AVX2 | AVX2
-      - AVX-512 | AVX-512
-      - NEON | NEON
-      - SVE | SVE
-    - Wavefront | Wavefront
-    - Warp | Warp {warp-a19}
+      - SSE
+      - SSE2
+      - AVX
+      - AVX2
+      - AVX-512
+      - NEON
+      - SVE
+    - Wavefront
+    - Warp {warp-a19}
     - SIMD | Single instruction, multiple data
   - 3 · Bloques y memoria local | Thread blocks and local memory {bloques-y-memoria-local}
     - Bloque de hilos | Thread block
@@ -372,38 +480,38 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Coalescencia de accesos | Memory coalescing
     - FPGA | Field-programmable gate array {fpga-aceleradores}
   - 4 · Unidades tensoriales | Tensor processing units {unidades-tensoriales}
-    - MMA | MMA
-    - WMMA | WMMA
-    - TF32 | TF32
-    - BF16 | BF16 {bf16-a19}
-    - FP8 | FP8 {fp8-a19}
+    - MMA
+    - WMMA
+    - TF32
+    - BF16 {bf16-a19}
+    - FP8 {fp8-a19}
     - TPU | Tensor Processing Unit
   - 5 · Comparar rendimiento por vatio | Performance per watt {comparar-rendimiento-por-vatio}
-    - GFLOPS/W | GFLOPS/W
-    - TOPS/W | TOPS/W
-    - Green500 | Green500
+    - GFLOPS/W
+    - TOPS/W
+    - Green500
 - Seguridad del hardware | Hardware security
   - 1 · Modos de privilegio | Privilege levels {modos-de-privilegio}
     - Modos RISC-V | RISC-V modes
-      - M-mode | M-mode
-      - S-mode | S-mode
-      - U-mode | U-mode
+      - M-mode
+      - S-mode
+      - U-mode
     - Anillos x86 | x86 rings
-    - ARM EL0 | ARM EL0
+    - ARM EL0
   - 2 · Aislamiento de memoria | Memory isolation {aislamiento-de-memoria}
-    - PMP | PMP
-    - MPU | MPU
-    - SMEP | SMEP
-    - SMAP | SMAP
+    - PMP
+    - MPU
+    - SMEP
+    - SMAP
     - Ataque de canal lateral | Side-channel attack
   - 3 · Arranque verificado | Verified boot {arranque-verificado}
     - Raíz de confianza | Root of trust
     - Medición de arranque | Boot measurement
     - Verificación de firma | Signature verification
   - 4 · Entornos de ejecución confiables | Trusted execution environments {entornos-de-ejecucion-confiables}
-    - TrustZone | TrustZone
-    - Intel TDX | Intel TDX
-    - AMD SEV-SNP | AMD SEV-SNP
+    - TrustZone
+    - Intel TDX
+    - AMD SEV-SNP
   - 5 · Evaluar garantías documentadas | Documented security guarantees {evaluar-garantias-documentadas}
     - Base de cómputo confiable | Trusted computing base
     - Política de atestación | Attestation policy
@@ -412,7 +520,7 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Meltdown | Meltdown (security vulnerability)
 - Energía | Energy and power {energia-arquitectura-y-microarquitectura}
   - 1 · Potencia y calor | Power and heat {potencia-y-calor}
-    - TDP | TDP
+    - TDP
     - Temperatura de unión | Junction temperature
     - Resistencia térmica | Thermal resistance
   - 2 · Consumo dinámico y estático | Dynamic and static power {consumo-dinamico-y-estatico}
@@ -420,9 +528,9 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Factor de actividad | Activity factor
     - Potencia de cortocircuito | Short-circuit power
   - 3 · Escalado de tensión y frecuencia | Dynamic voltage and frequency scaling {escalado-de-tension-y-frecuencia}
-    - DVFS | DVFS
-    - Clock gating | Clock gating
-    - Power gating | Power gating
+    - DVFS
+    - Clock gating
+    - Power gating
     - Escalado dinámico de frecuencia | Dynamic frequency scaling
   - 4 · Límites térmicos | Thermal limits {limites-termicos}
     - Estado P | P-state
@@ -430,8 +538,8 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Limitación térmica | Thermal throttling
     - Disipación térmica | Thermal design power
   - 5 · Medir energía por tarea | Energy per task {medir-energia-por-tarea}
-    - RAPL | RAPL
-    - EDP | EDP
-    - ED²P | ED²P
+    - RAPL
+    - EDP
+    - ED²P
     - Joules por ciclo | Joules per cycle
     - Joules por instrucción | Joules per instruction

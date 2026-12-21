@@ -13,17 +13,42 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
     - Espacio protegido | Kernel space
     - Modo supervisor | Supervisor mode
     - Núcleo | Kernel (operating system) {nucleo-fundamentos}
+      - Funciones del núcleo | Kernel functions
+        - Gestión de procesos | Process management (computing)
+        - Gestión de memoria | Memory management (operating systems)
+        - Gestión de dispositivos | Device management
+        - Sistema de archivos | File system
+        - Red | Network stack
+      - Espacio del núcleo | Kernel space
+      - Imagen del núcleo | Vmlinux
     - Modo usuario y modo núcleo | User space and kernel space
+      - Instrucciones privilegiadas | Privileged instruction
+      - Niveles de privilegio de x86 | Protection ring
+      - Niveles de privilegio de RISC-V | RISC-V privilege levels
+      - Niveles de excepción de ARM | ARM exception levels
     - Llamadas al sistema de Linux | Linux kernel interfaces
   - 2 · Llamadas al sistema | System calls {llamadas-al-sistema}
     - Interfaz de sistema | System interface
-      - syscall | syscall
-      - sysenter | sysenter
-      - svc | svc
-      - ecall | ecall {ecall-a20}
+      - syscall
+      - sysenter
+      - svc
+      - ecall {ecall-a20}
     - Tabla de llamadas | System call table
     - Envoltorio de libc | libc wrapper
     - Llamada al sistema | System call
+      - Mecanismo de entrada | System call entry
+        - syscall y sysret | SYSCALL instruction
+        - ecall en RISC-V | RISC-V
+        - svc en ARM | Supervisor call
+      - Paso de argumentos en registros | System call calling convention
+      - Valor de retorno y errno | Errno.h
+      - Categorías de llamadas | System call categories
+        - Procesos | Process control system calls
+        - Archivos | File management system calls
+        - Dispositivos | Device management system calls
+        - Información | Information maintenance system calls
+        - Comunicación | Communication system calls
+      - Llamar sin libc | Raw system call
     - Arranque | Booting
     - Sistema operativo | Operating system
     - vDSO | VDSO
@@ -34,24 +59,50 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
     - Anillos de protección | Protection ring
     - Interrupción por software | Interrupt
     - Vector de interrupciones | Interrupt vector table
+    - Cambio de contexto | Context switch
+      - Contexto de un proceso | Process context
+        - Registros guardados | Saved registers
+        - Estado de coma flotante | Floating-point state
+        - Espacio de direcciones activo | Address space switch
+      - Coste del cambio de contexto | Context switch overhead
+      - Cambio voluntario e involuntario | Voluntary and involuntary context switch
+    - Excepciones e interrupciones | Interrupt
+      - Interrupción de hardware | Hardware interrupt
+      - Trampa | Trap (computing)
+      - Fallo | Fault (computing)
+      - Aborto | Abort (computing)
+      - Controlador de interrupciones | Interrupt handler
+        - Mitad superior e inferior | Top half and bottom half
+        - softirq y tasklets | Softirq
   - 4 · Micronúcleo y núcleo monolítico | Microkernel and monolithic kernel {micronucleo-y-nucleo-monolitico}
-    - Mach | Mach
-    - L4 | L4
-    - seL4 | seL4 {sel4-a20}
-    - MINIX 3 | MINIX 3
-    - XNU | XNU
+    - Mach
+    - L4
+    - seL4 {sel4-a20}
+    - MINIX 3
+    - XNU
     - Núcleo monolítico y micronúcleo | Microkernel
+    - Arquitecturas de núcleo | Kernel (operating system)
+      - Núcleo monolítico | Monolithic kernel
+        - Linux | Linux kernel
+        - Núcleo monolítico modular | Loadable kernel module
+      - Micronúcleo | Microkernel
+        - Paso de mensajes entre servidores | Message passing
+        - Controladores en espacio de usuario | User-space driver
+      - Núcleo híbrido | Hybrid kernel
+        - Windows NT | Architecture of Windows NT
+      - Exonúcleo | Exokernel
+      - Unikernel
+      - Debate Tanenbaum-Torvalds | Tanenbaum–Torvalds debate
   - 5 · Medir costes de aislamiento | Cost of isolation {medir-costes-de-aislamiento}
-    - lmbench | lmbench
-    - lat_syscall | lat_syscall
-    - lat_ctx | lat_ctx
-    - Exokernel | Exokernel
-    - Unikernel | Unikernel
-    - POSIX | POSIX
+    - lmbench
+    - lat_syscall
+    - lat_ctx
+    - Exokernel
+    - POSIX
 - Procesos | Processes
   - 1 · PID y estados | Process ID and process states {pid-y-estados}
-    - /proc/PID/status | /proc/PID/status
-    - PID namespace | PID namespace
+    - /proc/PID/status
+    - PID namespace
     - Estado de proceso | Process states {estado-de-proceso-a20}
       - R · En ejecución o listo | Running or runnable {r-a20}
       - S · Espera interrumpible | Interruptible sleep {s-a20}
@@ -60,55 +111,99 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
       - Z · Zombi | Zombie process {z}
       - I · Hilo inactivo del núcleo | Idle kernel thread {i-a20}
     - Bloque de control de proceso | Process control block
+      - task_struct | Task struct
+      - Identificadores PID y PPID | Process identifier
+      - Credenciales UID y GID | User identifier
+      - Tabla de descriptores abiertos | File descriptor table
     - Estados de un proceso | Process state
+      - Nuevo | Process state new
+      - Listo | Ready state
+      - En ejecución | Running state
+      - Bloqueado | Blocked state
+      - Terminado | Terminated state
+      - Estados de Linux | Linux process states
+        - R, S y D | Linux process states
+        - T y Z | Linux process states
     - Cambio de contexto | Context switch
+    - Proceso e hilo | Thread (computing)
+      - Hilos del núcleo | Kernel thread
+      - Hilos de usuario | User-level thread
+      - Modelos 1:1, N:1 y M:N | Thread (computing)
   - 2 · Creación, ejecución y espera | Process creation, exec and wait {creacion-ejecucion-y-espera}
     - Familia exec | Exec family
-      - execl | execl
-      - execle | execle
-      - execlp | execlp
-      - execv | execv
-      - execvp | execvp
-      - execve | execve
+      - execl
+      - execle
+      - execlp
+      - execv
+      - execvp
+      - execve
     - Espera de hijos | Child waiting
-      - wait | wait
-      - waitid | waitid
-      - waitpid | waitpid {waitpid-a20}
-      - wait4 | wait4
-    - clone3 | clone3
+      - wait
+      - waitid
+      - waitpid {waitpid-a20}
+      - wait4
+    - clone3
     - fork y exec | Fork (system call)
+      - fork y copia en escritura | Fork (system call)
+      - vfork | Vfork
+      - posix_spawn | Spawn (computing)
+      - clone | Clone (Linux system call)
+      - Herencia de descriptores | File descriptor inheritance
+      - O_CLOEXEC | Close-on-exec
     - Comunicación entre procesos | Inter-process communication
     - Proceso | Process (computing)
     - Proceso huérfano | Orphan process
+    - Terminación de procesos | Exit (system call)
+      - Código de salida | Exit status
+      - exit frente a _exit | Exit (system call)
+      - Recolección con wait | Wait (system call)
   - 3 · Señales y tuberías | Signals and pipes {senales-y-tuberias}
     - Señales de proceso | Process signals
-      - SIGCHLD | SIGCHLD
-      - SIGINT | SIGINT
-      - SIGTERM | SIGTERM
-      - SIGHUP | SIGHUP
-      - SIGSTOP | SIGSTOP
-      - SIGCONT | SIGCONT
-      - SIGPIPE | SIGPIPE
+      - SIGCHLD
+      - SIGINT
+      - SIGTERM
+      - SIGHUP
+      - SIGSTOP
+      - SIGCONT
+      - SIGPIPE
     - Canal anónimo | Anonymous pipe
     - FIFO con nombre | Named pipe
     - Señales de Unix | Signal (IPC)
+      - Señales estándar | POSIX signals
+        - SIGINT y SIGTERM | SIGTERM
+        - SIGKILL y SIGSTOP | SIGKILL
+        - SIGSEGV y SIGBUS | Segmentation fault
+      - Entrega de señales | Signal delivery
+      - Disposición por defecto | Default signal action
+      - Señales y hilos | Signals and threads
     - Demonio | Daemon (computing)
     - Tubería | Pipeline (Unix)
+      - Capacidad de la tubería | Pipe buffer
+      - EOF al cerrar el escritor | End-of-file
+      - Tuberías en la shell | Pipeline (Unix)
     - Tubería con nombre | Named pipe
   - 4 · Sesiones y control de trabajos | Sessions and job control {sesiones-y-control-de-trabajos}
     - Grupos de procesos | Process groups
-      - getpgrp | getpgrp
-      - setpgid | setpgid
-      - getpgid | getpgid
+      - getpgrp
+      - setpgid
+      - getpgid
     - Terminal de control | Controlling terminal
-      - tcgetpgrp | tcgetpgrp
-      - tcsetpgrp | tcsetpgrp
-    - setsid | setsid
+      - tcgetpgrp
+      - tcsetpgrp
+    - setsid
     - Hilos | Thread (computing)
     - Cola de mensajes | Message queue
     - Socket de dominio Unix | Unix domain socket
+    - Sesión | Session (Unix)
+      - Líder de sesión | Session leader
+      - Grupo de procesos en primer plano | Foreground process group
+      - Terminal y pseudoterminal | Pseudoterminal
+      - Control de trabajos en la shell | Job control (Unix)
+        - fg, bg y jobs | Job control (Unix)
+        - Ctrl+Z y SIGTSTP | SIGTSTP
+      - Demonios y doble fork | Daemon (computing)
   - 5 · Reconstruir el ciclo de un proceso | Process lifecycle reconstruction {reconstruir-el-ciclo-de-un-proceso}
-    - /proc/PID/stat | /proc/PID/stat
+    - /proc/PID/stat
     - Huérfano | Orphan process
     - Zombi | Zombie process
     - Árbol de procesos | Process tree
@@ -122,19 +217,35 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
     - Despachador | Dispatcher
     - FCFS | First come, first served
     - SJF | Shortest job next
+    - Objetivos de la planificación | Scheduling (computing)
+      - Rendimiento | Throughput
+      - Tiempo de respuesta | Response time (technology)
+      - Tiempo de espera | Waiting time
+      - Equidad | Fairness (computing)
+    - Tipos de planificación | Scheduling (computing)
+      - Expropiativa | Preemption (computing)
+      - No expropiativa | Cooperative multitasking
+      - Ráfagas de CPU y de E/S | CPU burst
   - 2 · Turnos y prioridades | Round-robin and priority scheduling {turnos-y-prioridades}
-    - Quantum | Quantum
+    - Quantum
     - Políticas POSIX | POSIX policies
-      - SCHED_FIFO | SCHED_FIFO
-      - SCHED_RR | SCHED_RR
-      - SCHED_OTHER | SCHED_OTHER
-    - nice | nice {nice-a20}
+      - SCHED_FIFO
+      - SCHED_RR
+      - SCHED_OTHER
+    - nice {nice-a20}
     - Planificación por turnos | Round-robin scheduling
     - Planificación por prioridades | Fixed-priority pre-emptive scheduling
-    - Completely Fair Scheduler | Completely Fair Scheduler
+    - Completely Fair Scheduler
+      - Tiempo virtual de ejecución | Virtual runtime
+      - Árbol rojinegro de tareas | Red–black tree
+      - Pesos y valor nice | Nice (Unix)
     - Planificación en tiempo real | Real-time computing
+      - SCHED_DEADLINE
+      - Monotónico de tasa | Rate-monotonic scheduling
+      - Primero el plazo más cercano | Earliest deadline first scheduling
+      - Inversión de prioridades | Priority inversion
   - 3 · Colas multinivel | Multilevel feedback queue {colas-multinivel}
-    - MLFQ | MLFQ
+    - MLFQ
     - Promoción de prioridad | Priority boost
     - Envejecimiento de tareas | Aging
     - Cola multinivel con retroalimentación | Multilevel feedback queue
@@ -143,57 +254,92 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
     - Dominios de planificación | Scheduling domains
     - Equilibrio entre núcleos | CPU load balancing
     - Planificación de procesos | Scheduling (computing)
+      - Colas por CPU | Per-CPU run queue
+      - Migración de tareas | Task migration
+      - Robo de trabajo | Work stealing
+      - Planificación consciente de NUMA | Non-uniform memory access
+      - Planificación de núcleos heterogéneos | Heterogeneous computing
+      - Grupos de control de CPU | Cgroups
     - Round-robin | Round-robin scheduling
     - Afinidad de procesador | Processor affinity
   - 5 · Comparar equidad y latencia | Fairness versus latency {comparar-equidad-y-latencia}
-    - CFS | CFS
+    - CFS
     - EEVDF | Earliest eligible virtual deadline first scheduling
-    - SCHED_DEADLINE | SCHED_DEADLINE
     - Índice de Jain | Jain's fairness index
     - Valor nice | Nice (Unix)
     - Desalojo | Preemption (computing)
 - Memoria virtual | Virtual memory
   - 1 · Espacio de direcciones | Address space {espacio-de-direcciones}
     - Segmentos de proceso | Process segments
-      - .text | .text
-      - .rodata | .rodata
-      - .data | .data
-      - .bss | .bss
+      - .text
+      - .rodata
+      - .data
+      - .bss
     - Área VMA | Virtual memory area
     - ASLR | Address space layout randomization
     - Paginación por demanda | Demand paging
     - Espacio de intercambio | Paging
+    - Memoria virtual | Virtual memory
+      - Dirección virtual y física | Virtual address space
+      - Unidad de gestión de memoria | Memory management unit
+      - Aislamiento entre procesos | Memory protection
+      - Mapa de memoria de un proceso | Memory map
+        - /proc/PID/maps | Procfs
+        - Pila, montículo y bibliotecas | Data segment
   - 2 · Páginas y marcos | Pages and frames {paginas-y-marcos}
     - Número de marco | Page frame number
     - Desplazamiento de página | Page offset
-    - Hugetlbfs | Hugetlbfs
+    - Hugetlbfs
     - Paginación | Memory paging {paginacion-memoria-virtual}
     - Tabla de páginas | Page table {tabla-de-paginas-memoria-virtual}
+      - Entrada de tabla de páginas | Page table entry
+        - Bit de presencia | Present bit
+        - Bits de permisos | Page protection bits
+        - Bit de acceso y bit sucio | Dirty bit
+      - TLB | Translation lookaside buffer
+        - Fallo de TLB | TLB miss
+        - Vaciado de TLB | TLB shootdown
+        - PCID y ASID | Address space identifier
     - Fallo de página | Page fault
     - Hiperpaginación | Thrashing (computer science)
     - Páginas enormes | Huge pages
   - 3 · Tablas multinivel y fallos | Multilevel page tables and page faults {tablas-multinivel-y-fallos}
     - Niveles Linux | Linux page table levels
-      - PGD | PGD
-      - P4D | P4D
-      - PUD | PUD
-      - PMD | PMD
-      - PTE | PTE
+      - PGD
+      - P4D
+      - PUD
+      - PMD
+      - PTE
     - Fallo mayor | Major page fault
     - Fallo menor | Minor page fault
     - Fragmentación | Fragmentation (computing)
     - Asignador de bloques | Slab allocation
+    - Tablas de páginas multinivel | Multilevel page table
+      - Cuatro y cinco niveles en x86-64 | Intel 5-level paging
+      - Recorrido de la tabla de páginas | Page table walk
+      - Tablas de páginas invertidas | Inverted page table
+    - Gestión de fallos de página | Page fault
+      - Fallo por paginación bajo demanda | Demand paging
+      - Fallo por copia en escritura | Copy-on-write
+      - Fallo de protección | Segmentation fault
   - 4 · Copia en escritura y reemplazo | Copy-on-write and page replacement {copia-en-escritura-y-reemplazo}
     - Reloj de segunda oportunidad | Second chance algorithm
     - LRU multigeneracional | Multi-gen LRU
     - Intercambio | Swapping
     - Algoritmos de reemplazo de páginas | Page replacement algorithm
+      - Óptimo de Belady | Bélády's anomaly
+      - FIFO | Page replacement algorithm FIFO
+      - LRU | Least recently used
+      - Reloj | Clock page replacement
+      - Conjunto de trabajo | Working set
+      - Listas activa e inactiva de Linux | Page replacement algorithm
+      - Recuperación de memoria | Page reclaim
     - Copia en escritura | Copy-on-write
   - 5 · Medir presión de memoria | Memory pressure {medir-presion-de-memoria}
-    - /proc/meminfo | /proc/meminfo
-    - PSI | PSI
+    - /proc/meminfo
+    - PSI
     - OOM killer | Out of memory
-    - zram | zram
+    - zram
     - Asignador de memoria | Memory management
     - Archivo mapeado en memoria | Memory-mapped file
     - Sistema buddy | Buddy memory allocation
@@ -201,202 +347,274 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
   - 1 · Rutas y permisos | Paths and permissions {rutas-y-permisos}
     - Rutas canónicas | Canonical paths
     - Permisos POSIX | POSIX permissions
-      - rwx | rwx
-      - umask | umask {umask-a20}
-      - chmod | chmod
-      - chown | chown
-      - access | access
-    - ACL | ACL
+      - rwx
+      - umask {umask-a20}
+      - chmod
+      - chown
+      - access
+    - ACL
     - Directorio | Directory (computing)
+      - Ruta absoluta y relativa | Path (computing)
+      - Árbol de directorios | Directory structure
+      - Montaje | Mount (computing)
     - Permisos de archivos | File-system permissions
+      - Lectura, escritura y ejecución | File-system permissions
+      - Propietario, grupo y otros | File-system permissions
+      - Notación octal | Chmod
+      - setuid y setgid | Setuid
+      - Bit pegajoso | Sticky bit
   - 2 · Inodos y enlaces | Inodes and links {inodos-y-enlaces}
-    - dentry | dentry
+    - dentry
     - Enlace duro | Hard link
     - Enlace simbólico | Symbolic link
     - Inodo | Inode
+      - Metadatos del inodo | Inode
+      - Punteros directos e indirectos | Inode pointer structure
+      - Número de inodo | Inode number
+      - Contador de enlaces | Hard link
     - Sistema de archivos virtual | Virtual file system
+      - Superbloque | Superblock
+      - Caché de dentries | Dentry cache
+      - Objeto archivo abierto | Open file description
     - Sistema de archivos | File system
     - Descriptor de archivo | File descriptor
   - 3 · Bloques y caché de página | Blocks and page cache {bloques-y-cache-de-pagina}
-    - Extent | Extent
-    - Readahead | Readahead
-    - Writeback cache | Writeback cache
+    - Extent
+    - Readahead
+    - Writeback cache
     - FAT | File Allocation Table
     - Caché de páginas | Page cache
+      - Lectura anticipada | Readahead
+      - Escritura diferida | Write-back
+      - Páginas sucias | Dirty page
     - FUSE | Filesystem in Userspace
+    - Asignación de bloques | File system block allocation
+      - Asignación contigua | Contiguous allocation
+      - Asignación enlazada | Linked allocation
+      - Asignación indexada | Indexed allocation
+      - Extensiones | Extent (file systems)
+      - Mapas de bits libres | Free space bitmap
   - 4 · Diario y consistencia | Journaling and consistency {diario-y-consistencia}
-    - ext4 | ext4
-      - journal | journal
-      - ordered | ordered
-      - writeback | writeback {writeback-a20}
-    - JBD2 | JBD2
-    - XFS | XFS
-    - Btrfs | Btrfs
+    - ext4
+      - journal
+      - ordered
+      - writeback {writeback-a20}
+    - JBD2
+    - XFS
+    - Btrfs
     - Journaling | Journaling file system
     - Sistema de archivos con registro | Journaling file system
     - fsync | Sync (Unix)
+    - Consistencia ante caídas | Crash consistency
+      - Diario de metadatos | Journaling file system
+      - Copia en escritura en sistemas de archivos | Copy-on-write file system
+      - Sistemas de archivos estructurados en registro | Log-structured file system
+      - Orden de escritura y barreras | Write barrier
+      - fsync y su semántica | Sync (Unix)
   - 5 · Verificar recuperación en imágenes de prueba | Crash recovery testing {verificar-recuperacion-en-imagenes-de-prueba}
-    - fsck | fsck
-    - e2fsck | e2fsck
-    - xfs_repair | xfs_repair
-    - fsfreeze | fsfreeze
+    - fsck
+    - e2fsck
+    - xfs_repair
+    - fsfreeze
 - Entrada y salida | Operating system I/O {entrada-y-salida-sistemas-operativos-y-linux}
   - 1 · Dispositivo y controlador | Device and driver {dispositivo-y-controlador}
     - Dispositivo de carácter | Character device
     - Dispositivo de bloque | Block device
     - Número de dispositivo | Device number
     - Controlador de dispositivo | Device driver
+      - Modelo de dispositivos de Linux | Linux device model
+      - Dispositivos de carácter y de bloque | Device file
+      - Números mayor y menor | Device file
+      - udev | Udev
+      - ioctl | Ioctl
     - Archivo de dispositivo | Device file
   - 2 · Bloqueo y sondeo | Blocking I/O and polling {bloqueo-y-sondeo}
-    - O_NONBLOCK | O_NONBLOCK
-    - O_ASYNC | O_ASYNC
-    - F_SETFL | F_SETFL
+    - O_NONBLOCK
+    - O_ASYNC
+    - F_SETFL
     - select y poll | Select (Unix)
+    - E/S bloqueante y no bloqueante | Non-blocking I/O
+      - Sondeo activo | Polling (computer science)
+      - E/S dirigida por interrupciones | Interrupt-driven I/O
+      - Espera ocupada | Busy waiting
   - 3 · Eventos y multiplexación | Events and multiplexing {eventos-y-multiplexacion}
     - Eventos de sondeo | Poll events
-      - POLLIN | POLLIN
-      - POLLOUT | POLLOUT
-      - POLLHUP | POLLHUP
-      - POLLERR | POLLERR
-      - POLLPRI | POLLPRI
+      - POLLIN
+      - POLLOUT
+      - POLLHUP
+      - POLLERR
+      - POLLPRI
     - Activación por flanco | Edge-triggered mode
     - Activación por nivel | Level-triggered mode
     - Planificación de disco | I/O scheduling
   - 4 · E/S asíncrona y colas | Asynchronous I/O and io_uring {e-s-asincrona-y-colas}
     - io_uring | Io_uring
-      - SQE | SQE
-      - CQE | CQE
-      - io_uring_setup | io_uring_setup
-      - io_uring_enter | io_uring_enter
-      - io_uring_register | io_uring_register
-    - blk-mq | blk-mq
-    - libuv | libuv
-      - uv_loop_t | uv_loop_t
-      - uv_run | uv_run
-      - uv_poll_t | uv_poll_t
-      - uv_fs_t | uv_fs_t
-      - uv_stream_t | uv_stream_t
+      - SQE
+      - CQE
+      - io_uring_setup
+      - io_uring_enter
+      - io_uring_register
+    - blk-mq
+    - libuv
+      - uv_loop_t
+      - uv_run
+      - uv_poll_t
+      - uv_fs_t
+      - uv_stream_t
     - E/S asíncrona | Asynchronous I/O
+      - Colas de envío y finalización | Io uring
+      - Copia cero | Zero-copy
+      - sendfile y splice | Sendfile
+      - Acceso directo O_DIRECT | Direct I/O
     - epoll | Epoll
     - Planificador de E/S | I/O scheduling
   - 5 · Medir latencias extremas | Tail latency {medir-latencias-extremas}
-    - fio | fio
-    - iostat | iostat
-    - blktrace | blktrace
-    - bpftrace | bpftrace
+    - fio
+    - iostat
+    - blktrace
+    - bpftrace
     - Búfer de anillo | Circular buffer
-- Linux | Linux {linux-sistemas-operativos-y-linux}
+- Linux {linux-sistemas-operativos-y-linux}
   - 1 · Jerarquía y shell | Filesystem hierarchy and shell {jerarquia-y-shell}
     - Jerarquía FHS | Filesystem Hierarchy Standard
-      - /etc | /etc
-      - /usr | /usr
-      - /var | /var
-      - /run | /run
-      - /opt | /opt
-      - /dev | /dev
-      - /srv | /srv
-      - /tmp | /tmp
-      - /home | /home
-      - /boot | /boot
+      - /etc
+      - /usr
+      - /var
+      - /run
+      - /opt
+      - /dev
+      - /srv
+      - /tmp
+      - /home
+      - /boot
     - Bash interactivo | Interactive Bash
     - Terminal virtual | Virtual terminal
-    - cgroups | cgroups
+    - cgroups
     - Espacios de nombres | Linux namespaces
     - Jerarquía estándar de archivos | Filesystem Hierarchy Standard
+      - /bin y /usr | Filesystem Hierarchy Standard
+      - /var y /tmp | Filesystem Hierarchy Standard
+      - /dev, /proc y /sys | Filesystem Hierarchy Standard
     - Shell de Unix | Unix shell {shell-de-unix-linux}
       - Bash | Bash (Unix shell) {bash-shell-de-unix}
+      - Redirecciones | Redirection (computing)
+      - Variables de entorno | Environment variable
+      - Expansión de comodines | Glob (programming)
+      - Utilidades básicas | GNU Core Utilities
+        - ls, cp, mv y rm | GNU Core Utilities
+        - grep, sed y awk | Grep
+        - find y xargs | Find (Unix)
+        - ps, top y htop | Ps (Unix)
   - 2 · procfs y sysfs | procfs and sysfs {procfs-y-sysfs}
-    - /proc/PID | /proc/PID
-    - /proc/stat | /proc/stat
-      - user | user
-      - nice | nice {nice-a20-2}
-      - system | system
-      - idle | idle
-      - iowait | iowait
-      - irq | irq {irq-a20}
-      - softirq | softirq
-      - steal | steal
-      - guest | guest
-      - guest_nice | guest_nice
-    - /proc/cpuinfo | /proc/cpuinfo
-    - /sys | /sys {sys-a20}
-      - /sys/class | /sys/class
-      - /sys/block | /sys/block
-      - /sys/devices | /sys/devices
-      - /sys/bus | /sys/bus
-      - /sys/module | /sys/module
+    - /proc/PID
+    - /proc/stat
+      - user
+      - nice {nice-a20-2}
+      - system
+      - idle
+      - iowait
+      - irq {irq-a20}
+      - softirq
+      - steal
+      - guest
+      - guest_nice
+    - /proc/cpuinfo
+    - /sys {sys-a20}
+      - /sys/class
+      - /sys/block
+      - /sys/devices
+      - /sys/bus
+      - /sys/module
     - procfs | Procfs
     - sysfs | Sysfs
     - strace | Strace
     - perf | Perf (Linux)
   - 3 · Arranque y servicios | Boot process and services {arranque-y-servicios}
-    - initramfs | initramfs {initramfs-a20}
-    - systemd | systemd {systemd-a20}
-      - systemctl | systemctl
-      - journalctl | journalctl
-      - systemd-analyze | systemd-analyze
-      - systemd-run | systemd-run
+    - initramfs {initramfs-a20}
+    - systemd | Systemd {systemd-a20}
+      - systemctl | Systemd
+      - journalctl
+      - systemd-analyze
+      - systemd-run
+      - Unidades de servicio | Systemd service unit
+      - Objetivos | Systemd target
+      - journald | Systemd journal
     - Unidades de systemd | systemd units
-      - .service | .service
-      - .socket | .socket
-      - .target | .target
-      - .mount | .mount
-      - .timer | .timer
-      - .path | .path
+      - .service
+      - .socket
+      - .target
+      - .mount
+      - .timer
+      - .path
     - Núcleo Linux | Linux kernel
     - Proceso de arranque de Linux | Linux startup process
-      - UEFI | UEFI
+      - UEFI
       - GRUB | GNU GRUB
+      - Firmware UEFI | UEFI
+      - Cargador de arranque | Bootloader
+        - systemd-boot | Systemd-boot
+      - Carga del núcleo y initramfs | Initial ramdisk
+      - Proceso init | Init
   - 4 · Módulos y trazas del núcleo | Kernel modules and tracing {modulos-y-trazas-del-nucleo}
     - Módulos cargables | Loadable kernel modules
-      - lsmod | lsmod
-      - modinfo | modinfo
-      - modprobe | modprobe
-    - Tracepoints | Tracepoints
+      - lsmod
+      - modinfo
+      - modprobe
+    - Tracepoints
     - ftrace | Ftrace
     - Proceso de desarrollo del kernel | Linux kernel
     - Módulos del kernel | Loadable kernel module
     - Módulo del núcleo | Loadable kernel module
   - 5 · Reproducir una regresión de rendimiento | Performance regression reproduction {reproducir-una-regresion-de-rendimiento}
-    - perf sched | perf sched
-    - KernelShark | KernelShark
-    - trace-cmd | trace-cmd
+    - perf sched
+    - KernelShark
+    - trace-cmd
     - eBPF | EBPF
     - Distribución Linux | Linux distribution
-      - Arch Linux | Arch Linux
+      - Arch Linux
 - Virtualización | Virtualization
   - 1 · Máquina huésped | Guest virtual machine {maquina-huesped}
     - Imagen de disco | Disk image
-      - qcow2 | qcow2
-      - VMDK | VMDK
-      - VHDX | VHDX
+      - qcow2
+      - VMDK
+      - VHDX
     - CPU virtual | Virtual CPU
     - Dispositivo virtual | Virtual device
     - Contenedores | Containerization (computing)
     - Virtualización asistida por hardware | Hardware-assisted virtualization
     - Máquina virtual ligera | Firecracker (software)
+    - Virtualización | Virtualization
+      - Requisitos de Popek y Goldberg | Popek and Goldberg virtualization requirements
+      - Virtualización completa | Full virtualization
+      - Traducción binaria | Binary translation
+      - Contenedores frente a máquinas virtuales | OS-level virtualization
   - 2 · Hipervisor | Hypervisor {hipervisor}
     - KVM | Kernel-based Virtual Machine
-    - QEMU | QEMU
-    - Xen | Xen
-    - bhyve | bhyve
-    - Hyper-V | Hyper-V
+    - QEMU
+    - Xen
+    - bhyve
+    - Hyper-V
+    - Tipos de hipervisor | Hypervisor
+      - Tipo 1 | Bare-metal hypervisor
+      - Tipo 2 | Hosted hypervisor
+      - Extensiones Intel VT-x y AMD-V | X86 virtualization
+      - Salidas de máquina virtual | VM exit
   - 3 · Traducción de direcciones anidada | Nested paging {traduccion-de-direcciones-anidada}
-    - EPT | EPT
-    - NPT | NPT
+    - EPT
+    - NPT
     - Tabla sombra | Shadow page table
     - Tablas de páginas extendidas | Second Level Address Translation
   - 4 · Paravirtualización | Paravirtualization {paravirtualizacion}
-    - Virtio | Virtio
-      - virtio-blk | virtio-blk
-      - virtio-net | virtio-net
-      - virtio-scsi | virtio-scsi
-      - virtio-fs | virtio-fs
-      - virtio-gpu | virtio-gpu
-    - vhost | vhost
-    - Hypercall | Hypercall
+    - Virtio
+      - virtio-blk
+      - virtio-net
+      - virtio-scsi
+      - virtio-fs
+      - virtio-gpu
+    - vhost
+    - Hypercall
     - Emulador | Emulator
   - 5 · Comparar sobrecostes de E/S | I/O virtualization overhead {comparar-sobrecostes-de-e-s}
-    - SR-IOV | SR-IOV
-    - VFIO | VFIO
+    - SR-IOV
+    - VFIO
     - Passthrough PCI | PCI passthrough

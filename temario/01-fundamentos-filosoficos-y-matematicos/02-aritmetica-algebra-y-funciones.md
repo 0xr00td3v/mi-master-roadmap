@@ -20,7 +20,22 @@ materiales: 66, 62, 64, 59, 547
     - Opuesto aditivo | Additive inverse
     - Valor absoluto | Absolute value
     - Números naturales | Natural number
+      - Sucesor y conteo | Successor function
+      - Orden de los naturales | Total order
+      - Inducción como propiedad de los naturales | Mathematical induction
     - Números enteros | Integer
+      - Enteros negativos | Negative number
+      - Reglas de los signos | Sign (mathematics)
+      - Divisibilidad y múltiplos | Divisor
+        - Números primos | Prime number
+        - Máximo común divisor | Greatest common divisor
+        - Mínimo común múltiplo | Least common multiple
+        - División euclídea | Euclidean division
+    - Orden de las operaciones | Order of operations
+      - Paréntesis y jerarquía | Order of operations
+      - Propiedad conmutativa | Commutative property
+      - Propiedad asociativa | Associative property
+      - Propiedad distributiva | Distributive property
   - 2 · Fracciones y decimales | Fractions and decimals {fracciones-y-decimales}
     - Equivalencia de fracciones | Equivalent fractions
     - Denominador común | Common denominator {denominador-comun-ref-1}
@@ -38,7 +53,18 @@ materiales: 66, 62, 64, 59, 547
       - Número mixto | Mixed number
       - Fracción generatriz | Generating fraction
     - Números racionales | Rational number
+      - Fracción | Fraction
+      - Simplificación | Irreducible fraction
+      - Suma y resta de fracciones | Fraction
+      - Multiplicación y división de fracciones | Fraction
+      - Fracciones mixtas | Fraction
     - Números reales | Real number
+      - Números irracionales | Irrational number
+        - Raíz de dos | Square root of 2
+        - Pi
+        - Número e | E (mathematical constant)
+      - Expansión decimal | Decimal representation
+      - Notación científica | Scientific notation
   - 3 · Razones y porcentajes | Ratios and percentages {razones-y-porcentajes}
     - Razón unitaria | Unit rate
     - Regla de tres | Rule of three (mathematics)
@@ -47,8 +73,14 @@ materiales: 66, 62, 64, 59, 547
     - Porcentaje inverso | Reverse percentage
     - Por mil | Per mille
     - Proporcionalidad directa | Direct proportion
+      - Constante de proporcionalidad | Proportionality (mathematics)
+      - Escalas en mapas y planos | Scale (map)
     - Proporcionalidad inversa | Inverse proportion
     - Punto porcentual | Percentage point
+    - Porcentaje | Percentage
+      - Aumentos y descuentos | Percentage
+      - Cambio porcentual | Relative change
+      - Errores comunes con porcentajes | Percentage point
   - 4 · Cotas de redondeo | Rounding error bounds {cotas-de-redondeo}
     - Redondeo dirigido | Directed rounding {redondeo-dirigido-ref-1}
       - Hacia cero | Round toward zero
@@ -86,12 +118,9 @@ materiales: 66, 62, 64, 59, 547
       - Notación de ingeniería | Engineering notation
       - Orden de magnitud | Order of magnitude
       - Factor de conversión | Conversion factor
-    - Potenciación | Exponentiation
   - 2 · Potencias y raíces | Powers and roots {potencias-y-raices}
     - Potencia de exponente cero | Zero exponent
     - Reglas de exponentes | Exponent laws
-      - Producto de potencias | Product of powers
-      - Cociente de potencias | Quotient of powers
       - Potencia de potencia | Power of a power
     - Radicando | Radicand
     - Raíz principal | Principal root
@@ -99,6 +128,14 @@ materiales: 66, 62, 64, 59, 547
     - Exponente negativo | Negative exponent
     - Raíz enésima | Nth root
     - Exponente racional | Rational exponent
+    - Potenciación | Exponentiation
+      - Base y exponente | Exponentiation
+      - Producto de potencias | Exponentiation
+      - Potencia de una potencia | Exponentiation
+      - Cociente de potencias | Exponentiation
+    - Raíz cuadrada | Square root
+      - Raíz cúbica | Cube root
+      - Raíces como exponentes fraccionarios | Nth root
   - 3 · Logaritmos y cambios de base | Logarithms and change of base {logaritmos-y-cambios-de-base}
     - Base logarítmica | Logarithm base
     - Logaritmo de un producto | Product rule for logarithms
@@ -110,6 +147,12 @@ materiales: 66, 62, 64, 59, 547
     - Logaritmo binario | Binary logarithm
     - Logaritmo decimal | Common logarithm
     - Logaritmo | Logarithm
+      - Logaritmo como inverso de la potencia | Logarithm
+      - Propiedades de los logaritmos | List of logarithmic identities
+      - Logaritmo en base dos en computación | Binary logarithm
+      - Escalas logarítmicas | Logarithmic scale
+        - Decibelio | Decibel
+        - Escala de Richter | Richter magnitude scale
   - 4 · Crecimiento exponencial | Exponential growth {crecimiento-exponencial}
     - Factor de crecimiento | Growth factor
     - Decrecimiento exponencial | Exponential decay
@@ -143,6 +186,8 @@ materiales: 66, 62, 64, 59, 547
     - Constante | Constant
     - Coeficiente | Coefficient
     - Expresión algebraica | Algebraic expression
+      - Evaluación de expresiones | Evaluation
+      - Productos notables | Binomial theorem
   - 2 · Ecuaciones lineales | Linear equations {ecuaciones-lineales}
     - Ecuación compatible | Consistent equation
     - Ecuación incompatible | Inconsistent equation
@@ -156,7 +201,18 @@ materiales: 66, 62, 64, 59, 547
     - Ordenada al origen | Y-intercept
     - Despeje | Solving for a variable
     - Ecuación | Equation
+      - Ecuación lineal | Linear equation
+        - Propiedades de la igualdad | Equality (mathematics)
+        - Solución de una ecuación | Equation solving
+      - Ecuación cuadrática | Quadratic equation
+        - Factorización | Factorization
+        - Completar el cuadrado | Completing the square
+        - Fórmula general | Quadratic formula
     - Sistema de ecuaciones | System of equations
+      - Sustitución | System of linear equations
+      - Igualación | System of linear equations
+      - Reducción | Gaussian elimination
+      - Interpretación gráfica | System of linear equations
   - 3 · Polinomios y factorización | Polynomials and factorization {polinomios-y-factorizacion}
     - Grado de un polinomio | Degree of a polynomial
     - Coeficiente principal | Leading coefficient
@@ -173,6 +229,10 @@ materiales: 66, 62, 64, 59, 547
       - Diferencia de cubos | Difference of cubes
       - Teorema del resto | Polynomial remainder theorem
     - Polinomio | Polynomial
+      - Suma y producto de polinomios | Polynomial arithmetic
+      - División de polinomios | Polynomial long division
+      - Regla de Ruffini | Ruffini's rule
+      - Teorema fundamental del álgebra | Fundamental theorem of algebra
   - 4 · Desigualdades y valores absolutos | Inequalities and absolute value {desigualdades-y-valores-absolutos}
     - Intervalo cerrado | Closed interval
     - Semirrecta | Ray (geometry)
@@ -204,6 +264,11 @@ materiales: 66, 62, 64, 59, 547
     - Dominio de definición | Domain of a function
     - Codominio | Codomain
     - Imagen de una función | Image of a function
+    - Función | Function (mathematics)
+      - Variable independiente y dependiente | Dependent and independent variables
+      - Notación f(x) | Function (mathematics)
+      - Tabla de valores | Function (mathematics)
+      - Función como regla de entrada y salida | Function (mathematics)
   - 2 · Gráficas y composición | Function graphs and composition {graficas-y-composicion}
     - Intersecciones con los ejes | Axis intercepts
     - Crecimiento monótono | Monotonically increasing function
@@ -217,6 +282,18 @@ materiales: 66, 62, 64, 59, 547
       - Reflexión axial | Reflection
       - Dilatación vertical | Vertical stretch
       - Compresión horizontal | Horizontal compression
+    - Familias de funciones | List of types of functions
+      - Función lineal | Linear function
+      - Función cuadrática | Quadratic function
+      - Función polinómica | Polynomial function
+      - Función racional | Rational function
+      - Función exponencial | Exponential function
+      - Función logarítmica | Logarithm
+      - Funciones trigonométricas | Trigonometric functions
+    - Transformaciones de gráficas | Graph of a function
+      - Desplazamientos | Translation (geometry)
+      - Reflexiones | Reflection (mathematics)
+      - Estiramientos | Scaling (geometry)
   - 3 · Inversa y funciones por tramos | Inverse and piecewise functions {inversa-y-funciones-por-tramos}
     - Función definida por partes | Piecewise function
     - Función piso | Floor function
@@ -232,7 +309,6 @@ materiales: 66, 62, 64, 59, 547
       - Función inyectiva | Injective function
       - Función sobreyectiva | Surjective function
       - Función biyectiva | Bijection
-    - Función exponencial | Exponential function
   - 4 · Sucesiones y sumatorias | Sequences and summations {sucesiones-y-sumatorias}
     - Índice de sumación | Summation index
     - Límite inferior de suma | Lower summation bound
@@ -243,6 +319,11 @@ materiales: 66, 62, 64, 59, 547
     - Progresión aritmética | Arithmetic progression
     - Progresión geométrica | Geometric progression
     - Suma telescópica | Telescoping series
+    - Sucesión | Sequence
+      - Término general | Sequence
+      - Sucesiones recursivas | Recurrence relation
+      - Notación sigma | Summation
+      - Sucesión de Fibonacci | Fibonacci sequence
   - 5 · Estimar una tasa de crecimiento | Growth rate estimation {estimar-una-tasa-de-crecimiento}
     - Cociente incremental | Difference quotient {cociente-incremental-ref-1}
     - Grado de crecimiento polinómico | Polynomial growth rate
@@ -265,6 +346,14 @@ materiales: 66, 62, 64, 59, 547
     - Distancia euclídea | Euclidean distance {distancia-euclidea-a02}
     - Punto medio | Midpoint
     - Teorema de Pitágoras | Pythagorean theorem
+    - Plano cartesiano | Cartesian coordinate system
+      - Cuadrantes | Quadrant (plane geometry)
+      - Pendiente de una recta | Slope
+      - Ecuación de la recta | Linear equation
+    - Figuras planas | Shape
+      - Triángulos | Triangle
+      - Círculo y circunferencia | Circle
+      - Perímetro y área | Area
   - 2 · Ángulos y trigonometría | Angles and trigonometry {angulos-y-trigonometria}
     - Circunferencia unitaria | Unit circle
     - Conversión entre grados y radianes | Degree–radian conversion
@@ -282,6 +371,9 @@ materiales: 66, 62, 64, 59, 547
       - Ángulo mitad | Half-angle formula
       - Suma de ángulos | Angle addition formula
     - Trigonometría | Trigonometry
+      - Razones en el triángulo rectángulo | Trigonometric functions
+      - Ley de senos | Law of sines
+      - Ley de cosenos | Law of cosines
   - 3 · Coordenadas polares | Polar coordinates {coordenadas-polares}
     - Polo de coordenadas | Polar origin
     - Eje polar | Polar axis
