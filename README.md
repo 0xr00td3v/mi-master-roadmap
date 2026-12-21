@@ -24,6 +24,10 @@ Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de 
 4. **Experimentar.** Compruébalo con tus manos: un programa, un circuito simulado o un cálculo en papel.
 5. **Comprender.** Explícalo con tus palabras, sin mirar, y anota lo que todavía no sabes explicar.
 
+## Investigación documental
+
+Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/investigar.py expediente proc-meminfo`. El expediente reúne lecturas, páginas y referencias para Zotero. Queda en `generado/investigaciones/` y funciona sin conexión por defecto. Consulta la [guía de catálogos, STORM y Co-STORM](docs/plan.md#expedientes-de-investigación).
+
 ## Red de conocimiento
 
 En el lateral, **Red de conocimiento** abre el entorno del tema actual. Desde la portada muestra las conexiones entre las 77 áreas. El mapa completo sigue mostrando la jerarquía. Los apuntes se escriben en Obsidian.
