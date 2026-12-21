@@ -167,8 +167,9 @@ class Obsidian(unittest.TestCase):
                 self.assertEqual(len(notas), len(nodes))
                 nombres = {p.stem for p in notas}
                 rotos = set()
-                for p in notas[:3000]:
-                    for destino in re.findall(r"\[\[([^\]|]+)", p.read_text(encoding="utf8")):
+                for p in notas:
+                    cuerpo = p.read_text(encoding="utf8").split("\n---\n", 1)[-1]  # sin la cabecera YAML
+                    for destino in re.findall(r"(?<!\\)\[\[([^\]|]+)", cuerpo):
                         if not destino.startswith("notas/") and destino not in nombres:
                             rotos.add(destino)
                 self.assertEqual(rotos, set())

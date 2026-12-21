@@ -534,7 +534,7 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
       - Representación de TOML · array | TOML representation · array
       - Operación de TOML · dotted keys | TOML operation · dotted keys
       - Recursos y herramientas de TOML · tomllib · Taplo | TOML resources and tools · tomllib · Taplo
-      - Patrones de TOML · [[products]] | TOML patterns · [[products]]
+      - Patrones de TOML · arreglos de tablas | TOML patterns · arrays of tables
       - Especificaciones y variantes de TOML · TOML 1.0 | TOML specifications and variants · TOML 1.0
     - JSON | JSON {json-a51}
       - Sintaxis de JSON · object | JSON syntax · object
