@@ -114,7 +114,6 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Uniones | Join (SQL) {uniones-sql}
     - Agregación | Aggregate function
     - JOIN | Join (SQL)
-    - GROUP BY | Group by (SQL)
   - 3 · Ventanas y CTE | Window functions and CTE {ventanas-y-cte}
     - Funciones de ventana | Window function (SQL)
       - ROW_NUMBER | ROW_NUMBER
@@ -261,7 +260,6 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Write skew | Write skew
     - Niveles de aislamiento | Isolation (database systems)
     - Aislamiento de transacciones | Isolation (database systems)
-    - Lectura sucia | Dirty read
     - Aislamiento de instantánea | Snapshot isolation
   - 3 · Bloqueos y MVCC | Locking and MVCC {bloqueos-y-mvcc}
     - 2PL | 2PL
@@ -332,7 +330,6 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Documentos | Document-oriented database
     - Columnar | Column-oriented DBMS
     - Base de datos documental | Document-oriented database
-      - MongoDB | MongoDB
   - 3 · Grafos y series temporales | Graph databases and time series databases {grafos-y-series-temporales}
     - Neo4j | Neo4j {neo4j-a23}
     - Cypher | Cypher {cypher-a23}
@@ -342,8 +339,6 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - PromQL | PromQL
     - Grafos | Graph database {grafos-otros-modelos}
     - Base de datos orientada a grafos | Graph database
-      - Neo4j | Neo4j
-      - Cypher | Cypher (query language)
     - Base de datos de series temporales | Time series database
   - 4 · Almacenamiento poliglota | Polyglot persistence {almacenamiento-poliglota}
     - Persistencia políglota | Polyglot persistence

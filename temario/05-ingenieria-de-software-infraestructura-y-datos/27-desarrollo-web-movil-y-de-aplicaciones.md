@@ -207,7 +207,6 @@ materiales: 120, 119, 48, 147, 422, 423
     - Escena iOS | iOS scene
     - Android | Android (operating system)
       - Kotlin | Kotlin (programming language)
-      - Jetpack Compose | Jetpack Compose
   - 3 · Almacenamiento local | Local storage {almacenamiento-local}
     - Room | Room
     - Core Data | Core Data
@@ -215,7 +214,6 @@ materiales: 120, 119, 48, 147, 422, 423
     - SharedPreferences | SharedPreferences
     - iOS | IOS
       - Swift | Swift (programming language)
-      - SwiftUI | SwiftUI
     - Desarrollo multiplataforma | Cross-platform software
       - Flutter | Flutter (software)
       - React Native | React Native
@@ -241,8 +239,6 @@ materiales: 120, 119, 48, 147, 422, 423
     - AppKit | AppKit
     - Interfaz gráfica de usuario | Graphical user interface
     - Toolkit de widgets | Widget toolkit
-      - GTK | GTK
-      - Qt | Qt (software)
   - 2 · Bucle de eventos | Event loop {bucle-de-eventos-escritorio}
     - Cola de eventos | Event queue
     - Hilo de interfaz | UI thread

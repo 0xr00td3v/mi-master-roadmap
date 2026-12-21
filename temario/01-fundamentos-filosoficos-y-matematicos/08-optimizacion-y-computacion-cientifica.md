@@ -25,7 +25,6 @@ materiales: 71, 72, 76, 171, 83, 341, 342, 369, 370, 371, 372, 373, 374, 375, 37
   - 3 · Convexidad y suavidad | Convexity and smoothness {convexidad-y-suavidad}
     - Convexidad fuerte | Strong convexity
     - Gradiente Lipschitz | Lipschitz gradient
-    - Optimización convexa | Convex optimization {optimizacion-convexa-optimizacion-continua}
     - Conjunto convexo | Convex set
     - Función convexa | Convex function
     - Método de Newton en optimización | Newton's method in optimization
@@ -154,8 +153,6 @@ materiales: 71, 72, 76, 171, 83, 341, 342, 369, 370, 371, 372, 373, 374, 375, 37
     - PCG | PCG {pcg-a08}
     - Mersenne Twister | Mersenne Twister {mersenne-twister-a08}
     - Generador de números pseudoaleatorios | Pseudorandom number generator
-      - Mersenne Twister | Mersenne Twister
-      - PCG | Permuted congruential generator
   - 2 · Integración por muestreo | Monte Carlo integration {integracion-por-muestreo}
     - Muestreo uniforme | Uniform sampling
     - Transformada inversa | Inverse transform sampling

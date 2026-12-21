@@ -33,7 +33,6 @@ materiales: 92, 45, 100, 3, 398
     - Significando | Significand
     - Notación posicional | Positional notation
     - Coma flotante | Floating-point arithmetic
-      - IEEE 754 | IEEE 754
       - Error de redondeo | Round-off error
       - Épsilon de máquina | Machine epsilon {epsilon-de-maquina-coma-flotante}
     - Signo y magnitud | Signed number representations
@@ -159,8 +158,6 @@ materiales: 92, 45, 100, 3, 398
     - Máquina de Mealy | Mealy machine {maquina-de-mealy-a18}
     - One-hot | One-hot
     - Máquina de estados finitos | Finite-state machine
-      - Máquina de Moore | Moore machine
-      - Máquina de Mealy | Mealy machine
     - Circuito asíncrono | Asynchronous circuit
   - 4 · Metastabilidad y sincronización | Metastability and synchronization {metastabilidad-y-sincronizacion}
     - Tiempo de establecimiento | Setup time
@@ -217,8 +214,6 @@ materiales: 92, 45, 100, 3, 398
     - DSP slice | DSP slice
     - Bitstream | Bitstream
     - Lenguaje de descripción de hardware | Hardware description language
-      - Verilog | Verilog
-      - VHDL | VHDL
     - Circuito integrado | Integrated circuit {circuito-integrado-diseno-digital}
       - VLSI | Very large-scale integration
       - Fotolitografía | Photolithography {fotolitografia-circuito-integrado}

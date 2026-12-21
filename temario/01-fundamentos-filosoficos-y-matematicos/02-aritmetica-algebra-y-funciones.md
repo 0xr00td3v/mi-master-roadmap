@@ -232,8 +232,6 @@ materiales: 66, 62, 64, 59, 547
       - Función inyectiva | Injective function
       - Función sobreyectiva | Surjective function
       - Función biyectiva | Bijection
-      - Composición de funciones | Function composition
-      - Función inversa | Inverse function
     - Función exponencial | Exponential function
   - 4 · Sucesiones y sumatorias | Sequences and summations {sucesiones-y-sumatorias}
     - Índice de sumación | Summation index

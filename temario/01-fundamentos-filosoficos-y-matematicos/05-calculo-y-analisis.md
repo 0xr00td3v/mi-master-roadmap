@@ -39,7 +39,6 @@ materiales: 63, 64, 65, 76
     - Recta tangente | Tangent line
     - Cociente incremental | Difference quotient
     - Derivada | Derivative
-      - Regla de la cadena | Chain rule
       - Derivada parcial | Partial derivative
       - Gradiente | Gradient
   - 2 · Reglas y cadena | Differentiation rules and chain rule {reglas-y-cadena}
@@ -83,7 +82,6 @@ materiales: 63, 64, 65, 76
     - Integral triple | Triple integral
     - Integral iterada | Iterated integral
     - Integral | Integral
-      - Teorema fundamental del cálculo | Fundamental theorem of calculus
       - Integral múltiple | Multiple integral
     - Integración por partes | Integration by parts
     - Integral impropia | Improper integral

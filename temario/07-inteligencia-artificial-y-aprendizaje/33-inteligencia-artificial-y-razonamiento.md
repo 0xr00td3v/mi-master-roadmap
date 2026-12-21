@@ -71,9 +71,6 @@ materiales: 158, 15, 53, 444, 469
       - Búsqueda de coste uniforme | Uniform-cost search
     - Búsqueda informada | Informed search
       - Búsqueda voraz primero el mejor | Best-first search
-      - Heurística admisible | Admissible heuristic
-      - Heurística consistente | Consistent heuristic
-      - IDA* | Iterative deepening A*
     - Búsqueda local | Local search (optimization)
       - Ascenso de colinas | Hill climbing
       - Recocido simulado | Simulated annealing

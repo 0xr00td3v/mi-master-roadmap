@@ -26,8 +26,6 @@ materiales: 150, 151, 152, 153, 436, 437, 423, 442
     - YCbCr | YCbCr
     - Espacio de color | Color space
       - sRGB | SRGB
-      - CIELAB | CIELAB color space
-      - HSV | HSL and HSV
     - Modelo de color RGB | RGB color model
   - 3 · Interpolación y texturas | Interpolation and textures {interpolacion-y-texturas}
     - Filtrado bilineal | Bilinear interpolation

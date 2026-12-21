@@ -100,9 +100,6 @@ materiales: 103, 102, 100, 488, 489, 490, 491
     - Desviación de Allan | Allan deviation
     - Sesgo constante | Constant bias
     - Unidad de medición inercial | Inertial measurement unit
-      - Acelerómetro | Accelerometer
-      - Giróscopo | Gyroscope
-      - Magnetómetro | Magnetometer
     - Relé | Relay
 - Buses | Embedded buses
   - 1 · Señales y reloj | Signals and clock {senales-y-reloj}
@@ -163,8 +160,6 @@ materiales: 103, 102, 100, 488, 489, 490, 491
     - Herencia de prioridad | Priority inheritance {herencia-de-prioridad-a42}
     - Techo de prioridad | Priority ceiling {techo-de-prioridad-a42}
     - Inversión de prioridades | Priority inversion
-      - Herencia de prioridad | Priority inheritance
-      - Techo de prioridad | Priority ceiling protocol
   - 4 · EDF y análisis de planificabilidad | Earliest deadline first and schedulability analysis {edf-y-analisis-de-planificabilidad}
     - RMS | RMS
     - EDF | EDF

@@ -29,7 +29,6 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Estructuras de control | Control flow
       - Condicional | Conditional (computer programming)
       - Bucle | Control flow
-      - Recursión | Recursion (computer science)
     - Sentencia condicional | Conditional (computer programming)
     - Bucle for | For loop
     - Bucle while | While loop
@@ -53,8 +52,6 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
     - Protocolo iterador | Iterator protocol
       - iter | iter
       - next | next
-      - __iter__ | __iter__ {iter-a10}
-      - __next__ | __next__ {next-a10}
     - yield from | yield from
     - itertools | itertools
       - itertools.chain | itertools.chain
@@ -294,9 +291,7 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
       - alias | alias
       - history | history
     - Control de versiones | Version control
-      - Git | Git
     - Editor de texto | Text editor
-      - Vim | Vim (text editor)
       - Neovim | Neovim
     - Terminal | Terminal emulator
   - 2 · Git y diferencias | Git and diffs {git-y-diferencias}
@@ -361,7 +356,6 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
       - Bash | Bash (Unix shell)
       - Tuberías | Pipeline (Unix)
     - Script de shell | Shell script
-    - grep | Grep
   - 2 · Python y módulos | Python and modules {python-y-modulos}
     - Paquete importable | Import package
     - importlib | importlib

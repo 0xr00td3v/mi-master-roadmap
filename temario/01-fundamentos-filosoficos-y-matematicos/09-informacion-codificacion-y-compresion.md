@@ -123,7 +123,6 @@ materiales: 75, 52, 59
     - Canal de borrado | Binary erasure channel
     - AWGN | AWGN
     - Detección y corrección de errores | Error detection and correction
-      - Bit de paridad | Parity bit
       - Código Hamming | Hamming code
       - Suma de verificación | Checksum
       - CRC | Cyclic redundancy check

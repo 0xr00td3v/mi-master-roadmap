@@ -140,7 +140,6 @@ materiales: 4, 47, 133, 125, 17
     - SAAM | SAAM
     - CBAM | CBAM
     - Árbol de utilidad | Utility tree
-    - CQRS | Command query responsibility segregation
     - Registro de decisiones de arquitectura | Architectural decision
 - Construcción | Software construction
   - 1 · Convenciones | Coding conventions {convenciones}
@@ -182,7 +181,6 @@ materiales: 4, 47, 133, 125, 17
     - Sistema de compilación | Build automation
       - Make | Make (software) {make-sistema-de-compilacion}
       - CMake | CMake
-      - Bazel | Bazel (software)
     - Compilación reproducible | Reproducible builds
   - 5 · Medir reproducibilidad entre equipos | Build reproducibility across teams {medir-reproducibilidad-entre-equipos}
     - diffoscope | diffoscope

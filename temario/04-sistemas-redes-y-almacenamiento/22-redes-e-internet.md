@@ -54,7 +54,6 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
     - Preámbulo | Preamble
     - FCS | FCS
     - Medios de transmisión | Transmission medium
-    - Par trenzado | Twisted pair
     - Fibra óptica | Optical fiber
   - 2 · Ethernet y MAC | Ethernet and MAC address {ethernet-y-mac}
     - EtherType | EtherType
@@ -105,7 +104,6 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
     - Enrutamiento | Routing
       - Vector de distancias | Distance-vector routing protocol
       - Estado de enlace | Link-state routing protocol
-      - BGP | Border Gateway Protocol
     - NAT | Network address translation
   - 2 · Subredes y CIDR | Subnets and CIDR {subredes-y-cidr}
     - Máscara de red | Netmask
@@ -191,7 +189,6 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
       - ECE · Eco de congestión | ECN-Echo {ece}
       - CWR | CWR
     - Estados TCP | TCP states
-      - LISTEN | LISTEN {listen-a22}
       - SYN-SENT | SYN-SENT
       - SYN-RECEIVED | SYN-RECEIVED
       - ESTABLISHED | ESTABLISHED {established-a22}
@@ -206,11 +203,9 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
     - TCP | Transmission Control Protocol
       - Acuerdo en tres pasos | Handshake (computing)
       - Control de flujo | Flow control (data) {control-de-flujo-tcp}
-      - Control de congestión | TCP congestion control
     - Protocolo de control de transmisión | Transmission Control Protocol
       - Apretón de manos en tres pasos | Handshake (computing)
       - Ventana deslizante | Sliding window protocol {ventana-deslizante-protocolo-de-control-de-transmision}
-      - Control de congestión | TCP congestion control {control-de-congestion-protocolo-de-control-de-transmision}
       - CUBIC | CUBIC TCP
       - BBR | TCP congestion control
   - 3 · Ventanas y retransmisión | Sliding window and retransmission {ventanas-y-retransmision}
@@ -222,12 +217,9 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
     - Control de congestión | Congestion control {control-de-congestion-a22}
       - Reno | Reno
       - NewReno | NewReno
-      - CUBIC | CUBIC {cubic-a22}
-      - BBR | BBR {bbr-a22}
       - DCTCP | DCTCP
     - QUIC frames | QUIC frames
       - STREAM | STREAM {stream-a22}
-      - ACK | ACK {ack-a22}
       - CRYPTO | CRYPTO
       - PING | PING
       - MAX_DATA | MAX_DATA
@@ -264,7 +256,6 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
     - Resolución iterativa | Iterative resolution
     - DNS | Domain Name System
     - HTTP | HTTP
-      - Métodos HTTP | HTTP method
       - Códigos de estado HTTP | List of HTTP status codes
       - HTTP/2 | HTTP/2
       - HTTP/3 | HTTP/3
