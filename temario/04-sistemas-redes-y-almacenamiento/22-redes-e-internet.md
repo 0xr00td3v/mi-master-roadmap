@@ -2,7 +2,7 @@
 area: 22
 base: 10
 prueba: Implementa un servidor HTTP local con respuestas, errores y lectura parcial. Verifica el intercambio con un cliente independiente.
-materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412
+materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
 ---
 # Redes e Internet | Computer networks and the Internet
 

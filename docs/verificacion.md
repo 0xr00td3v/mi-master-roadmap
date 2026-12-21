@@ -1,6 +1,6 @@
 # Comprobación de fuentes
 
-Revisión del 20 de diciembre de 2026. Los identificadores corresponden al [catálogo numerado](../temario/_fuentes.md). Cada dirección se cuenta una vez. Se comprobó la disponibilidad en la fecha indicada. Los materiales históricos conservan la edición del curso.
+Revisión de las fuentes 1 a 550 del 20 de diciembre de 2026. Los identificadores corresponden al [catálogo numerado](../temario/_fuentes.md). Cada dirección se cuenta una vez. Se comprobó la disponibilidad en la fecha indicada. Los materiales históricos conservan la edición del curso.
 
 | Vía de comprobación | Fuentes |
 | --- | ---: |
@@ -33,3 +33,5 @@ Las 21 excepciones a la comprobación directa se detallan abajo. Las respuestas 
 | 292 | [ACM e IEEE-CS · Information Technology Curricula 2017](https://www.acm.org/binaries/content/assets/education/curricula-recommendations/it2017.pdf) | 403 | Índice |
 | 293 | [ACM e IEEE-CS · Software Engineering 2014](https://www.acm.org/binaries/content/assets/education/se2014.pdf) | 403 | Índice |
 | 294 | [INCOSE · About Systems Engineering](https://www.incose.org/about-systems-engineering/) | 403 | Página abierta |
+
+Las referencias 551 a 556 se consultaron directamente el 21 de diciembre de 2026. Se incorporaron para los laboratorios de TCP, contraste, mínimo privilegio, paginación, punteros y aritmética binaria.

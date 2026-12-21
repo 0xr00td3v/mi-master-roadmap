@@ -114,7 +114,7 @@ materiales: 183, 184, 213, 500, 501, 502, 503
     - Confusión de fuente | Source confounding
     - Expresión génica | Gene expression
     - Efecto de lote | Batch effect
-  - 5 · Cuantificar sesgos en datos educativos | Sampling bias in datasets {cuantificar-sesgos-en-datos-educativos}
+  - 5 · Cuantificar sesgos de muestreo en cohortes | Cohort sampling bias {cuantificar-sesgos-en-datos-educativos}
     - Marco de referencia | Reference population
     - Sesgo de participación | Participation bias
     - Cobertura por grupo | Subgroup coverage

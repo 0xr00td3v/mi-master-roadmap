@@ -2,7 +2,7 @@
 area: 31
 base: 10
 prueba: Diseña dos vistas de Syswatch y mide cuánto tarda una persona en identificar el recurso saturado. Comprueba teclado, contraste y lectura sin color.
-materiales: 149, 147, 148, 120, 270, 435, 442
+materiales: 149, 147, 148, 120, 270, 435, 442, 552
 ---
 # Interacción humano-computador y visualización | Human-computer interaction and visualization
 

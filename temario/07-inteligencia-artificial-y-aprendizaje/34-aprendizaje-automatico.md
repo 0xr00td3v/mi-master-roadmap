@@ -88,6 +88,9 @@ materiales: 157, 74, 76, 174, 445, 446, 325, 326, 327, 328, 329, 330, 331, 332, 
       - Agrupamiento k-medias | K-means clustering
       - Análisis de componentes principales | Principal component analysis
   - 2 · K-medias | k-means clustering {k-medias}
+    - Actualización de centroides | Centroid update {ref-34-4844-0}
+    - Tratamiento de grupos vacíos | Empty cluster handling {ref-34-4844-1}
+    - Criterio de convergencia de Lloyd | Lloyd convergence criterion {ref-34-4844-2}
     - Inicialización k-means++ | K-means++ initialization
     - Inercia de grupo | Within-cluster sum of squares
   - 3 · PCA y mezclas gaussianas | PCA and Gaussian mixture models {pca-y-mezclas-gaussianas}
@@ -155,6 +158,8 @@ materiales: 157, 74, 76, 174, 445, 446, 325, 326, 327, 328, 329, 330, 331, 332, 
     - Codificación ordinal | Ordinal encoding
     - Codificación por objetivo | Target encoding
   - 2 · Escalado e imputación | Scaling and imputation {escalado-e-imputacion}
+    - Ajuste del escalador solo con entrenamiento | Training-only scaler fitting {ref-34-8899-0}
+    - Valores atípicos y escalado robusto | Robust scaling with outliers {ref-34-8899-1}
     - Imputación múltiple | Multiple imputation
     - Codificación one-hot | One-hot
     - Imputación de datos | Imputation (statistics)

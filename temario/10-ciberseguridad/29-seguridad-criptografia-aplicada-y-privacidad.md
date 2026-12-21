@@ -3,7 +3,7 @@ area: 29
 base: 10, 22
 nota: Para el aislamiento de procesos, añade 20.
 prueba: Modela quién puede leer y cambiar métricas. Configura permisos mínimos y comprueba con datos sintéticos que los registros omitan identificadores.
-materiales: 7, 143, 145, 144, 146, 236, 285, 286
+materiales: 7, 143, 145, 144, 146, 236, 285, 286, 553
 ---
 # Seguridad, criptografía aplicada y privacidad | Security, applied cryptography and privacy
 

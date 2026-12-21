@@ -110,7 +110,7 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Reloj | Clock signal
       - Frecuencia de reloj | Clock rate
       - Retardo de propagación | Propagation delay
-      - Ruta crítica | Critical path method
+      - Ruta crítica | Critical path (digital electronics)
 - ISA | Instruction set architecture
   - 1 · Operaciones y operandos | Operations and operands {operaciones-y-operandos}
     - Campos de instrucción RISC-V | RISC-V instruction fields

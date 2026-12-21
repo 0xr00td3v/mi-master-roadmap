@@ -3,7 +3,7 @@ area: 11
 base: 02, 10
 nota: Para estudiar los contadores de Linux, alterna con las primeras filas de 20.
 prueba: Construye Syswatch con módulos de memoria y CPU. Comprueba unidades, dos muestras, contadores sin cambio y archivos incompletos.
-materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
+materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
 ---
 # C y programación de sistemas | C and systems programming
 
@@ -518,6 +518,7 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Mapeo de memoria | Memory-mapped file
       - mmap y munmap | Mmap
   - 3 · Lecturas parciales y señales | Partial reads and signals {lecturas-parciales-y-senales}
+    - Fin de flujo frente a lectura corta | End of file versus short read {ref-11-24440-0}
     - Lecturas y escrituras parciales | Short read
       - Bucle de lectura completa | Read loop
       - EINTR | EINTR
