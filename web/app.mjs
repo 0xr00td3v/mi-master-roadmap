@@ -216,11 +216,27 @@ function tema(k) {
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${N[k] ? ` · <span class="estado">${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}</span>` : ''}</p>
     ${contenido(k)}
     ${PASOS.map((p, i) => `<h2 id="${norm(p)}"><span class="paso">${i + 1}</span>${p}</h2>
+      ${p === 'Investigar' ? fuentesDelTema(t) : ''}
       ${p === 'Investigar' && materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul><p class="sub">Buscar este tema</p>` : ''}
       ${p === 'Investigar' ? `<ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}
       ${notas[p] ? `<div class="nota">${esc(notas[p])}</div>` : `<p class="vacio">${GUIA[p]}</p>`}`).join('')}
     <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre la biblioteca con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>`
   relacionesDe(k)
+}
+
+// Fuentes resueltas para este tema: artículos exactos de Wikipedia, Wikidata y artículos científicos
+function fuentesDelTema(t) {
+  const f = t.f
+  if (!f) return ''
+  const wiki = (lang, nombre) => `<a href="https://${lang}.wikipedia.org/wiki/${encodeURIComponent(f.w[lang].replace(/ /g, '_'))}" target="_blank" rel="noreferrer">${nombre}: ${esc(f.w[lang])}</a>`
+  const items = []
+  if (f.w?.es) items.push(wiki('es', 'Wikipedia en español'))
+  if (f.w?.en) items.push(wiki('en', 'Wikipedia en inglés'))
+  if (f.q) items.push(`<a href="https://www.wikidata.org/wiki/${esc(f.q)}" target="_blank" rel="noreferrer">Wikidata ${esc(f.q)}</a>`)
+  const papers = (f.p || []).map(([titulo, anio, url, rev]) =>
+    `<li><a href="${esc(url)}" target="_blank" rel="noreferrer">${esc(titulo)}</a> <span class="cuenta">${anio ? `· ${anio}` : ''}${rev ? ' · revisión' : ''}</span></li>`)
+  return `${items.length ? `<p class="sub">Artículos de este tema</p><ul class="materiales">${items.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}
+    ${papers.length ? `<p class="sub">Lecturas científicas</p><ul class="materiales">${papers.join('')}</ul>` : ''}`
 }
 
 function contenido(k) {
