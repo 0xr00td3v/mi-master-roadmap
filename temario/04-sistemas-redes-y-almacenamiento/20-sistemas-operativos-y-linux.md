@@ -347,7 +347,6 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419
     - Proceso de arranque de Linux | Linux startup process
       - UEFI | UEFI
       - GRUB | GNU GRUB
-      - initramfs | Initial ramdisk
   - 4 · Módulos y trazas del núcleo | Kernel modules and tracing {modulos-y-trazas-del-nucleo}
     - Módulos cargables | Loadable kernel modules
       - lsmod | lsmod

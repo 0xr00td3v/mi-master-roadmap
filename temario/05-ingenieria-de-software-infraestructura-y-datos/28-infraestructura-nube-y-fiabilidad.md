@@ -55,7 +55,6 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - Puppet | Puppet
     - Salt | Salt
     - Gestión de configuración | Configuration management
-      - Ansible | Ansible (software)
     - Infraestructura como código | Infrastructure as code
       - Terraform | Terraform (software)
     - NixOS | NixOS
@@ -87,7 +86,6 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
       - none | none
     - Bind mount | Bind mount
     - Volumen persistente | Persistent volume
-    - Docker | Docker (software)
     - Dockerfile | Dockerfile
   - 3 · Espacios de nombres y cgroups | Namespaces and cgroups {espacios-de-nombres-y-cgroups}
     - Namespaces Linux | Linux namespaces
@@ -113,7 +111,6 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - seccomp | seccomp {seccomp-a28}
     - Capabilities | Capabilities
     - RLIMIT | RLIMIT
-    - Podman | Podman
     - Sistema de archivos por capas | Union mount
   - 5 · Medir interferencia entre cargas | Noisy neighbor interference {medir-interferencia-entre-cargas}
     - Noisy neighbor | Noisy neighbor

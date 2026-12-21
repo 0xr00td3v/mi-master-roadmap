@@ -116,7 +116,6 @@ materiales: 138, 140, 139, 118, 390, 312, 313
     - Bloque básico | Basic block
     - Árbol de dominadores | Dominator (graph theory)
   - 4 · SSA y dominadores | Static single assignment and dominators {ssa-y-dominadores}
-    - Función phi | Phi function {funcion-phi-a15}
     - Frontera de dominancia | Dominance frontier
     - Renombrado SSA | SSA renaming
     - MemorySSA | MemorySSA

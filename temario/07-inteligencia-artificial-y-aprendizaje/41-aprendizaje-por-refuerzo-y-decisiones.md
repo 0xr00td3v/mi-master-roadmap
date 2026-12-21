@@ -68,7 +68,6 @@ materiales: 172, 173, 158, 467, 468, 470, 338
     - Inicialización optimista | Optimistic initialization
     - Aprendizaje por refuerzo | Reinforcement learning
       - Proceso de decisión de Márkov | Markov decision process {proceso-de-decision-de-markov-aprendizaje-por-refuerzo}
-      - Q-learning | Q-learning
     - Dilema exploración-explotación | Exploration–exploitation dilemma
   - 2 · Bandidos | Multi-armed bandit {bandidos}
     - UCB1 | UCB1
@@ -76,7 +75,6 @@ materiales: 172, 173, 158, 467, 468, 470, 338
     - Thompson sampling | Thompson sampling
     - EXP3 | EXP3
     - Bandido multibrazo | Multi-armed bandit
-      - Épsilon-voraz | Epsilon-greedy strategy
       - Cota superior de confianza | Upper confidence bound
       - Muestreo de Thompson | Thompson sampling
   - 3 · Monte Carlo y diferencias temporales | Monte Carlo and temporal-difference learning {monte-carlo-y-diferencias-temporales}
@@ -109,7 +107,6 @@ materiales: 172, 173, 158, 467, 468, 470, 338
     - Red de acción | Policy network
   - 2 · DQN | Deep Q-network {dqn}
     - Replay buffer | Replay buffer
-    - Red objetivo | Target network {red-objetivo-a41}
     - Variantes DQN | DQN variants
       - Double DQN | Double DQN
       - Dueling DQN | Dueling DQN
@@ -138,7 +135,6 @@ materiales: 172, 173, 158, 467, 468, 470, 338
     - DDPG | DDPG
     - TD3 | TD3
     - Actor-crítico | Actor-critic algorithm
-      - A2C | Advantage actor critic
       - Estimación de ventaja generalizada | Generalized advantage estimation
   - 5 · Evaluar estabilidad entre semillas | Stability across random seeds {evaluar-estabilidad-entre-semillas}
     - Arcade Learning Environment | Arcade Learning Environment

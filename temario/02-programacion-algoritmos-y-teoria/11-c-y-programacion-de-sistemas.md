@@ -33,7 +33,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Estructuras | Struct (C programming language)
     - Tipos enteros de C | C data types
       - stdint.h | C data types
-      - size_t | C data types
     - Calificadores de tipo | Type qualifier
       - const | Const (computer programming)
       - volatile | Volatile (computer programming)
@@ -68,7 +67,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
       - Macros del preprocesador | C preprocessor
       - Guardas de inclusión | Include guard
     - Directivas del preprocesador | Preprocessor directives
-      - #include | #include {include-a11}
       - #define | #define
       - #undef | #undef
       - #if | #if
@@ -80,7 +78,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
       - #pragma | #pragma
     - Cabeceras de C | C headers
       - stddef.h | stddef.h
-      - stdint.h | stdint.h {stdint-h-a11}
       - inttypes.h | inttypes.h
       - limits.h | limits.h
       - float.h | float.h
@@ -112,7 +109,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - ILP32 | ILP32
     - Proceso de compilación | Compiler
       - Preprocesado | C preprocessor
-      - Archivo objeto | Object file {archivo-objeto-proceso-de-compilacion}
       - Enlace estático y dinámico | Static library
       - Biblioteca compartida | Shared library
     - Interfaz binaria de aplicación | Application binary interface
@@ -134,10 +130,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Puntero a función | Function pointer {puntero-a-funcion-a11}
     - Parámetros VLA | Variable length array parameters
     - Punteros | Pointer (computer programming)
-      - Aritmética de punteros | Pointer (computer programming)
       - Puntero nulo | Null pointer
     - Puntero | Pointer (computer programming)
-    - Puntero nulo | Null pointer {puntero-nulo-memoria}
     - Arreglos multidimensionales | Array (data type)
   - 3 · Duración de almacenamiento | Storage duration {duracion-de-almacenamiento}
     - Inicio de vida del objeto | Object lifetime start
@@ -216,7 +210,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - strtol | C string handling
   - 3 · Conversión numérica, rangos y errores | Numeric conversion, ranges and errors {conversion-numerica-rangos-y-errores}
     - Conversiones de stdlib | Stdlib conversions
-      - strtol | strtol {strtol-a11}
       - strtoul | strtoul
       - strtoll | strtoll
       - strtoull | strtoull
@@ -277,10 +270,8 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
     - Realocación sin pérdida del original | Safe reallocation
     - Tamaño cero de solicitud | Zero-size allocation
     - Reserva en C | C allocation
-      - malloc | malloc {malloc-a11}
       - calloc | calloc
       - realloc | realloc
-      - free | free {free-a11}
     - Inicialización de bloques | Block initialization
       - memset | memset
       - memcpy | memcpy
@@ -289,7 +280,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393
       - posix_memalign | posix_memalign
       - strdup | strdup
       - strndup | strndup
-    - Fuga de memoria | Memory leak {fuga-de-memoria-memoria-dinamica}
     - Doble liberación | Double free
   - 3 · Propiedad y rutas de error | Ownership and error paths {propiedad-y-rutas-de-error}
     - Referencia prestada | Borrowed reference

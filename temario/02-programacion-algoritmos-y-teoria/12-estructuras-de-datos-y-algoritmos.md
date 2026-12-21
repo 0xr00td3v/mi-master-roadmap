@@ -89,7 +89,6 @@ materiales: 81, 58, 82, 83, 394, 301, 304, 311
     - Tabla hash | Hash table
       - Función hash | Hash function
       - Colisión hash | Hash collision
-    - Función hash | Hash function {funcion-hash-diccionarios}
     - Encadenamiento separado | Hash table
     - Hashing de Robin Hood | Hash table
     - Hashing universal | Universal hashing
@@ -242,8 +241,6 @@ materiales: 81, 58, 82, 83, 394, 301, 304, 311
     - Algoritmo de Dijkstra | Dijkstra's algorithm
     - Algoritmo de Floyd-Warshall | Floyd–Warshall algorithm
     - Árbol de expansión mínima | Minimum spanning tree
-      - Algoritmo de Kruskal | Kruskal's algorithm
-      - Algoritmo de Prim | Prim's algorithm
     - Algoritmo de Ford-Fulkerson | Ford–Fulkerson algorithm
     - Ciclo hamiltoniano | Hamiltonian path
   - 4 · Flujo máximo y emparejamiento | Maximum flow and matching {flujo-maximo-y-emparejamiento}

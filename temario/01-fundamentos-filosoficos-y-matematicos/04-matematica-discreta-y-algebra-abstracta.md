@@ -18,7 +18,6 @@ materiales: 67, 68, 57, 201
       - Cardinalidad | Cardinality
       - Conjunto numerable | Countable set
       - Argumento de la diagonal de Cantor | Cantor's diagonal argument
-    - Conjunto potencia | Power set {conjunto-potencia-conjuntos}
   - 2 · Unión y producto cartesiano | Union and Cartesian product {union-y-producto-cartesiano}
     - Intersección | Intersection
     - Diferencia simétrica | Symmetric difference
@@ -127,7 +126,6 @@ materiales: 67, 68, 57, 201
   - 1 · Vértices y aristas | Vertices and edges {vertices-y-aristas}
     - Lazo | Loop
     - Arista múltiple | Multiple edge
-    - Grafo | Graph (discrete mathematics) {grafo-grafos}
   - 2 · Caminos y ciclos | Paths and cycles {caminos-y-ciclos}
     - Camino simple | Simple path
     - Ciclo hamiltoniano | Hamiltonian cycle {ciclo-hamiltoniano-a04}
@@ -141,7 +139,6 @@ materiales: 67, 68, 57, 201
   - 4 · Planaridad y coloración | Planarity and graph coloring {planaridad-y-coloracion}
     - Teorema de Kuratowski | Kuratowski's theorem
     - Número cromático | Chromatic number
-    - Grafo bipartito | Bipartite graph {grafo-bipartito-grafos}
     - Grafo plano | Planar graph
     - Teorema de los cuatro colores | Four color theorem
     - Fórmula de Euler | Euler characteristic
@@ -154,7 +151,6 @@ materiales: 67, 68, 57, 201
       - Grafo dirigido | Directed graph
       - Camino | Path (graph theory)
       - Ciclo | Cycle (graph theory)
-      - Árbol | Tree (graph theory)
       - Grafo bipartito | Bipartite graph
       - Grafo planar | Planar graph
       - Coloración de grafos | Graph coloring
@@ -179,7 +175,6 @@ materiales: 67, 68, 57, 201
     - Aritmética modular | Modular arithmetic
     - Teoría de números | Number theory
       - Algoritmo de Euclides | Euclidean algorithm
-      - Pequeño teorema de Fermat | Fermat's little theorem
       - Teorema chino del resto | Chinese remainder theorem
       - Función phi de Euler | Euler's totient function
     - Algoritmo de Euclides extendido | Extended Euclidean algorithm
