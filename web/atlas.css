@@ -213,3 +213,25 @@ li > .toc > li > a { font-size: 16px; }
   #lateral,#relaciones,.pie,button,select,.barra-discreta {display:none!important}
   h2,h3 {break-after:avoid}
 }
+
+#ver-red { display: block; }
+.red { overflow-wrap: anywhere; }
+.red :is(input, select, button) {
+  font: inherit; padding: .4rem .55rem; background: var(--fondo);
+  color: var(--texto); border: 1px solid var(--linea); border-radius: 4px; max-width: 100%;
+}
+.red button { cursor: pointer; }
+.red-busca input { width: 100%; }
+.red-busca div div { padding: .25rem; border-bottom: 1px solid var(--linea); }
+.red-filtros { display: flex; gap: .8rem; align-items: end; flex-wrap: wrap; margin-top: .8rem; }
+.red-filtros label { max-width: 100%; font-size: .92rem; }
+.red-filtros select { display: block; max-width: min(100%, 23rem); }
+.red-diagrama { position: relative; background: var(--suave); border: 1px solid var(--linea); }
+.red-diagrama canvas { display: block; width: 100%; height: clamp(280px, 44vh, 550px); touch-action: none; }
+.red-diagrama div { position: absolute; top: .4rem; right: .4rem; }
+.red-diagrama button { min-width: 2.4rem; }
+.red-info, .red-pistas, .red small { color: var(--tenue); font-size: .9rem; }
+.red-lista li { padding: .5rem 0; border-bottom: 1px solid var(--linea); }
+.red-lista small { display: block; }
+.red-lista em { margin: 0 .25rem; }
+.red-pasos { border-left: 3px solid var(--enlace); background: var(--suave); padding: .75rem 2rem; }

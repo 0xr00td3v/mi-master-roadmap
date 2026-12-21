@@ -345,6 +345,13 @@ def coincidencias(nodes):
     return data["temas"]
 
 
+def red_semantica(nodes, refs=None, grupos=None):
+    import semantica
+    return semantica.construir(nodes, fuentes(), referencias(nodes) if refs is None else refs,
+                               sentidos(nodes) if grupos is None else grupos,
+                               TEMARIO.parent / "relaciones/grafo.json")
+
+
 def data(local=False):
     nodes, order = load()
     nombres = _nombres(nodes)
@@ -378,6 +385,7 @@ def data(local=False):
             pages[f.stem[1:]] = dict(t=title, html=markdown("\n".join(l for l in text.splitlines()
                                                                          if not l.startswith("# "))))
     payload = dict(generado=datetime.now().isoformat(timespec="minutes"), raiz=RAIZ["id"], orden=order,
+                   red=red_semantica(nodes, directas, grupos_titulos),
                    temas=temas, fuentes=fuentes(), paginas=pages, niveles=NIVELES, notas={}, vault=None)
     if local:
         payload["vault"] = str(ROOT)
@@ -446,9 +454,8 @@ def serve(port):
 
 def validate():
     nodes, _ = load()
-    referencias(nodes)
+    red_semantica(nodes)
     coincidencias(nodes)
-    sentidos(nodes)
     if len({v["u"] for v in fuentes().values()}) != len(fuentes()):
         raise ValueError("URL repetida en el catálogo")
     kinds = {}
@@ -656,7 +663,27 @@ def main():
     sub.add_parser("construir", help="genera web/dist/index.html")
     sub.add_parser("validar", help="comprueba el temario")
     sub.add_parser("obsidian", help="genera explorar/: una nota enlazada por tema para Obsidian")
+    r = sub.add_parser("ruta", help="ordena los requisitos de uno o varios destinos")
+    r.add_argument("temas", nargs="+")
+    r.add_argument("--sugeridas", action="store_true")
+    sub.add_parser("cobertura", help="audita relaciones por concepto en CSV")
     args = ap.parse_args()
+    if args.cmd in ("ruta", "cobertura"):
+        import csv
+        import semantica
+        nodes, _ = load()
+        red = red_semantica(nodes)
+        if args.cmd == "cobertura":
+            salida = csv.writer(sys.stdout)
+            salida.writerow(["area", "id", "requisitos", "fuentes", "cruces"])
+            salida.writerows(semantica.cobertura(nodes, red))
+        else:
+            for k in args.temas:
+                if k not in nodes:
+                    ap.error(f"Tema desconocido · {k}")
+            for i, k in enumerate(semantica.ruta(red["aristas"], args.temas, args.sugeridas), 1):
+                print(f"{i}. {nodes[k]['t']} [{k}]")
+        return
     if args.cmd == "tree":
         tree(args)
     elif args.cmd == "web":
