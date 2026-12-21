@@ -25,6 +25,7 @@ materiales: 225, 226, 285, 289
       - Vigencia documental | Document validity
       - Fuente autorizada | Authoritative source
       - Atributo verificado | Verified attribute
+    - Validación de evidencias de identidad | Identity evidence validation {validacion-de-evidencias-de-identidad}
   - 4 · Garantía de identidad | Identity assurance {garantia-de-identidad}
     - Niveles IAL | Identity assurance levels
       - IAL1 | IAL1

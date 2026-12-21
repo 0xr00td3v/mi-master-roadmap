@@ -17,6 +17,7 @@ materiales: 225, 226, 283
     - Secreto de mensajes | Message secrecy
     - Autenticidad de origen | Data origin authentication
     - Integridad de secuencia | Sequence integrity
+    - Separación de propósitos de clave | Key purpose separation {separacion-de-propositos-de-clave}
   - 3 · Indistinguibilidad | Indistinguishability {indistinguibilidad}
     - Experimentos de seguridad | Security experiments
     - Distribuciones indistinguibles | Indistinguishable distributions

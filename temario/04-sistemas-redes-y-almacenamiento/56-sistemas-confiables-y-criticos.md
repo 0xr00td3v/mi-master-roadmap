@@ -23,6 +23,8 @@ materiales: 3, 238, 263, 284, 420
     - Parámetro de escala | Scale parameter
     - Curva de bañera | Bathtub curve
     - Gráfico de Weibull | Weibull plot
+    - Parámetro de forma de Weibull | Weibull shape parameter {parametro-de-forma-de-weibull}
+    - Vida característica de Weibull | Weibull characteristic life {vida-caracteristica-de-weibull}
   - 4 · Modelos de riesgos proporcionales | Proportional hazards model {modelos-de-riesgos-proporcionales}
     - Modelo de Cox | Cox proportional hazards model
     - Riesgo basal | Baseline hazard

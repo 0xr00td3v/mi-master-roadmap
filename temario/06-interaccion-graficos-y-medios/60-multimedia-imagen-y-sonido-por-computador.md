@@ -27,6 +27,9 @@ materiales: 85, 248, 265, 438, 439, 440, 423
     - Dilatación | Dilation
     - Apertura | Opening
     - Cierre | Closing
+    - Elemento estructurante plano | Flat structuring element {elemento-estructurante-plano}
+    - Gradiente morfológico interno | Internal morphological gradient {gradiente-morfologico-interno}
+    - Gradiente morfológico externo | External morphological gradient {gradiente-morfologico-externo}
   - 4 · Restauración de imagen | Image restoration {restauracion-de-imagen}
     - Deconvolución de Wiener | Wiener deconvolution
     - Richardson-Lucy | Richardson-Lucy

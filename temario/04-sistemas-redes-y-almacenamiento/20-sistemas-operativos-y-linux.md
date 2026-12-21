@@ -18,7 +18,7 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419, 554
         - Gestión de memoria | Memory management (operating systems)
         - Gestión de dispositivos | Device management
         - Sistema de archivos | File system
-        - Red | Network stack
+        - Red | Kernel network stack {red}
       - Espacio del núcleo | Kernel space
       - Imagen del núcleo | Vmlinux
     - Modo usuario y modo núcleo | User space and kernel space
@@ -295,11 +295,20 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419, 554
       - Entrada de tabla de páginas | Page table entry
         - Bit de presencia | Present bit
         - Bits de permisos | Page protection bits
-        - Bit de acceso y bit sucio | Dirty bit
+        - Bit de acceso y bit sucio | Accessed and dirty bits {bit-de-acceso-y-bit-sucio}
+          - Bit de página accedida | Page accessed bit {bit-de-pagina-accedida}
+          - Bit de página modificada | Page dirty bit {bit-de-pagina-modificada}
+        - Permiso de ejecución de página | Page execute permission {permiso-de-ejecucion-de-pagina}
+        - Permiso de escritura de página | Page write permission {permiso-de-escritura-de-pagina}
+        - Protección de página por privilegio | Page privilege protection {proteccion-de-pagina-por-privilegio}
       - TLB | Translation lookaside buffer
         - Fallo de TLB | TLB miss
         - Vaciado de TLB | TLB shootdown
         - PCID y ASID | Address space identifier
+        - Acierto de TLB | TLB hit {acierto-de-tlb}
+        - Alcance de la invalidación de traducciones | TLB invalidation scope {alcance-de-la-invalidacion-de-traducciones}
+        - Relleno de TLB por hardware | Hardware-managed TLB refill {relleno-de-tlb-por-hardware}
+        - Relleno de TLB por software | Software-managed TLB refill {relleno-de-tlb-por-software}
     - Fallo de página | Page fault
     - Hiperpaginación | Thrashing (computer science)
     - Páginas enormes | Huge pages
@@ -318,6 +327,8 @@ materiales: 90, 91, 95, 96, 112, 307, 402, 403, 419, 554
       - Cuatro y cinco niveles en x86-64 | Intel 5-level paging
       - Recorrido de la tabla de páginas | Page table walk
       - Tablas de páginas invertidas | Inverted page table
+      - Plegado de niveles de paginación | Page table folding {plegado-de-niveles-de-paginacion}
+      - Asignación dispersa de tablas | Sparse page table allocation {asignacion-dispersa-de-tablas}
     - Gestión de fallos de página | Page fault
       - Fallo por paginación bajo demanda | Demand paging
       - Fallo por copia en escritura | Copy-on-write

@@ -288,15 +288,36 @@ def referencias(nodes):
     refs = json.loads(path.read_text(encoding="utf8")) if path.exists() else {}
     src = fuentes()
     for k, nums in refs.items():
-        if k not in nodes or not nums or any(str(i) not in src for i in nums):
+        if k not in nodes or not nums or len(set(nums)) != len(nums) or any(str(i) not in src for i in nums):
             raise ValueError(f"Referencia sin destino en {k}")
     return refs
+
+
+def coincidencias(nodes):
+    """Menciones literales. Los números de página corresponden al PDF físico."""
+    path = TEMARIO.parent / "relaciones" / "paginas.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf8"))
+    src = fuentes()
+    for f, (total, huella) in data["documentos"].items():
+        if f not in src or src[f]["k"] != "PDF" or total < 1 or not re.fullmatch("[0-9a-f]{64}", huella):
+            raise ValueError(f"PDF inconsistente {f}")
+    for k, filas in data["temas"].items():
+        if k not in nodes or not filas or len(filas) != len({f for f, _ in filas}):
+            raise ValueError(f"Coincidencia sin destino o repetida en {k}")
+        for f, pp in filas:
+            if (f not in data["documentos"] or not pp or pp != sorted(set(pp))
+                    or any(type(i) is not int or not 1 <= i <= data["documentos"][f][0] for i in pp)):
+                raise ValueError(f"Página inválida en {k} para PDF {f}")
+    return data["temas"]
 
 
 def data(local=False):
     nodes, order = load()
     nombres = _nombres(nodes)
     directas = referencias(nodes)
+    menciones = coincidencias(nodes)
     por_tema = fuentes_temas()
     temas = {}
     for k, n in nodes.items():
@@ -311,6 +332,8 @@ def data(local=False):
             t["f"] = por_tema[k]
         if k in directas:
             t["lecturas"] = directas[k]
+        if k in menciones:
+            t["pdf"] = menciones[k]
         temas[k] = t
     pages = {}
     for f in sorted(TEMARIO.glob("_*.md")):
@@ -389,6 +412,9 @@ def serve(port):
 def validate():
     nodes, _ = load()
     referencias(nodes)
+    coincidencias(nodes)
+    if len({v["u"] for v in fuentes().values()}) != len(fuentes()):
+        raise ValueError("URL repetida en el catálogo")
     kinds = {}
     for n in nodes.values():
         kinds[n["k"]] = kinds.get(n["k"], 0) + 1
@@ -445,6 +471,7 @@ def obsidian():
     src = fuentes()
     mias = notes()
     directas = referencias(nodes)
+    menciones = coincidencias(nodes)
     por_tema = fuentes_temas()
     nombre = _nombres(nodes)
     marca = EXPLORAR/".generado-por-atlas"
@@ -525,6 +552,13 @@ def obsidian():
             for i in directas[k]:
                 f = src[str(i)]
                 cuerpo.append(f'- [{f["t"]}]({f["u"]})')
+            cuerpo.append("")
+        if k in menciones:
+            cuerpo.extend(["### Coincidencias de texto en PDF", "", "Verifica el contexto de la página antes de citar.", ""])
+            for f, pp in menciones[k]:
+                url = src[f]["u"].split("#")[0]
+                links = " · ".join(f"[{i}]({url}#page={i})" for i in pp)
+                cuerpo.append(f'- {texto(src[f]["t"])} · pág. {links}')
             cuerpo.append("")
         ft = por_tema.get(k, {})
         exactas = []

@@ -31,6 +31,8 @@ materiales: 4, 47, 133, 125, 17
       - But | But
     - Historia de usuario | User story
     - Criterios de aceptación | Acceptance testing
+    - Criterio de aceptación verificable | Verifiable acceptance criterion {criterio-de-aceptacion-verificable}
+    - Prueba de aceptación por el usuario | User acceptance testing {prueba-de-aceptacion-por-el-usuario}
   - 3 · Restricciones no funcionales | Non-functional requirements {restricciones-no-funcionales}
     - Atributo medible | Measurable attribute
     - Escenario de calidad | Quality attribute scenario

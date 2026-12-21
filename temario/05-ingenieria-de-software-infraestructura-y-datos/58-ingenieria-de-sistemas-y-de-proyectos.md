@@ -18,6 +18,8 @@ materiales: 3, 4, 238, 264, 284
     - Escenario operativo | Operational scenario
     - Entorno de misión | Mission environment
     - Perfil de utilización previsto | Intended usage profile
+    - Escenario operativo nominal | Nominal operational scenario {escenario-operativo-nominal}
+    - Escenario operativo degradado | Degraded operational scenario {escenario-operativo-degradado}
   - 3 · Modelo en V | V-model {modelo-en-v}
     - Definición de sistema | System definition
     - Realización del sistema | System realization

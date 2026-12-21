@@ -197,6 +197,8 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Plan físico | Physical plan
     - EXPLAIN ANALYZE | EXPLAIN ANALYZE
     - Plan de consulta | Query plan
+      - Recorrido por índice de cobertura | Covering index scan {recorrido-por-indice-de-cobertura}
+      - Árbol temporal para ordenamiento | Temporary sorting B-tree {arbol-temporal-para-ordenamiento}
     - Procesamiento de consultas | Query processing
     - Plan de ejecución | Query plan
   - 2 · Índices y selectividad | Indexes and selectivity {indices-y-selectividad}
@@ -261,6 +263,9 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Niveles de aislamiento | Isolation (database systems)
     - Aislamiento de transacciones | Isolation (database systems)
     - Aislamiento de instantánea | Snapshot isolation
+    - Anomalía de serialización | Serialization anomaly {anomalia-de-serializacion}
+    - Instantánea a nivel de sentencia | Statement-level snapshot {instantanea-a-nivel-de-sentencia}
+    - Instantánea a nivel de transacción | Transaction-level snapshot {instantanea-a-nivel-de-transaccion}
   - 3 · Bloqueos y MVCC | Locking and MVCC {bloqueos-y-mvcc}
     - 2PL | 2PL
     - SS2PL | SS2PL

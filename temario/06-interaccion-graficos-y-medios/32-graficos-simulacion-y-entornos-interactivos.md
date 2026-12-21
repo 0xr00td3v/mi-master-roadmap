@@ -131,6 +131,9 @@ materiales: 150, 151, 152, 153, 436, 437, 423, 442
       - GPURequestAdapterOptions | GPURequestAdapterOptions
     - Sombreador de cómputo | Compute kernel
     - WebGPU | WebGPU
+      - Grupo de enlaces de recursos | GPUBindGroup {grupo-de-enlaces-de-recursos}
+      - Codificador de comandos de GPU | GPUCommandEncoder {codificador-de-comandos-de-gpu}
+      - Cola de envío de trabajo | GPUQueue {cola-de-envio-de-trabajo}
 - Iluminación | Lighting and rendering
   - 1 · Luz y sombra | Light and shadow {luz-y-sombra}
     - Luz puntual | Point light

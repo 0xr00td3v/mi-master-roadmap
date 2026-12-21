@@ -29,6 +29,8 @@ materiales: 103, 102, 100, 488, 489, 490, 491
       - gpio_set_level | gpio_set_level
       - gpio_get_level | gpio_get_level
       - gpio_reset_pin | gpio_reset_pin
+      - Máscara de selección de pines | GPIO pin bit mask {mascara-de-seleccion-de-pines}
+      - Retención del estado de GPIO | GPIO pad hold {retencion-del-estado-de-gpio}
     - Sistema operativo de tiempo real | Real-time operating system
     - Firmware | Firmware
     - ESP32 | ESP32

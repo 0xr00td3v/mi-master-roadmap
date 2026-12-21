@@ -554,3 +554,69 @@
 554. [OSTEP · Paging Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) — PDF · Inglés
 555. [Beej · Pointers](https://beej.us/guide/bgc/html/split/pointers.html) — libro · Inglés
 556. [Nand2Tetris · Boolean Arithmetic](https://www.nand2tetris.org/project02) — curso · Inglés
+557. [Linux Kernel · Page Tables](https://docs.kernel.org/mm/page_tables.html) — web · Inglés
+558. [OSTEP · Faster Translations (TLBs)](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf) — PDF · Inglés
+559. [OSTEP · Advanced Page Tables](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf) — PDF · Inglés
+560. [Linux Kernel · Cache and TLB Flushing](https://docs.kernel.org/core-api/cachetlb.html) — web · Inglés
+561. [PostgreSQL · Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — web · Inglés
+562. [Python · Floating-Point Arithmetic](https://docs.python.org/es/3/tutorial/floatingpoint.html) — web · Español
+563. [W3C · Keyboard](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html) — web · Inglés
+564. [Google OR-Tools · Job Shop](https://developers.google.com/optimization/scheduling/job_shop) — web · Inglés
+565. [Stanford · CS231n Convolutional Networks](https://cs231n.github.io/convolutional-networks/) — web · Inglés
+566. [PostGIS · ST_Transform](https://postgis.net/docs/ST_Transform.html) — web · Inglés
+567. [NetworkX · Betweenness Centrality](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html) — web · Inglés
+568. [NIST · Digital Identity Proofing](https://pages.nist.gov/800-63-4/sp800-63a.html) — web · Inglés
+569. [Google SRE · Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — web · Inglés
+570. [Git · git-rebase](https://git-scm.com/docs/git-rebase) — web · Inglés
+571. [PyTorch · Automatic Differentiation](https://docs.pytorch.org/docs/stable/notes/autograd.html) — web · Inglés
+572. [SQLite · EXPLAIN QUERY PLAN](https://sqlite.org/eqp.html) — web · Inglés
+573. [W3C · SKOS Primer](https://www.w3.org/TR/skos-primer/) — web · Inglés
+574. [Python · Errores y excepciones](https://docs.python.org/es/3/tutorial/errors.html) — web · Español
+575. [Linux man-pages · stdio(3)](https://man7.org/linux/man-pages/man3/stdio.3.html) — web · Inglés
+576. [Stanford · The Church-Turing Thesis](https://plato.stanford.edu/entries/church-turing/) — web · Inglés
+577. [ETH Zürich · Queueing Theory](https://disco.ethz.ch/courses/hs22/des/lectures/des_w2_queue.pdf) — PDF · Inglés
+578. [University of Southampton · Lithography](https://www.southampton.ac.uk/research/institutes-centres/zepler-cleanrooms/lithography) — web · Inglés
+579. [ACM CHI · Code of conduct in review](https://chi2025.acm.org/acm-code-of-conduct-in-review/) — web · Inglés
+580. [scikit-image · Morphological operations](https://scikit-image.org/skimage-tutorials/lectures/3_morphological_operations.html) — web · Inglés
+581. [SciPy · solve_ivp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html) — web · Inglés
+582. [Microsoft Learn · Service-Level Agreements](https://learn.microsoft.com/azure/reliability/concept-service-level-agreements) — web · Inglés
+583. [OpenStax · Attention, sección 19.1](https://openstax.org/books/introduction-behavioral-neuroscience/pages/19-1-what-are-the-different-psychological-processes-associated-with-attention) — web · Inglés
+584. [snnTorch · Spike Encoding](https://snntorch.readthedocs.io/en/latest/tutorials/tutorial_1.html) — web · Inglés
+585. [Oracle · Java Virtual Machine Specification](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html) — web · Inglés
+586. [Julia · Manual](https://docs.julialang.org/en/v1/manual/getting-started/) — web · Inglés
+587. [W3C · XML 1.0](https://www.w3.org/TR/xml/) — web · Inglés
+588. [Stanford Encyclopedia of Philosophy · Social Choice Theory](https://plato.stanford.edu/entries/social-choice/) — web · Inglés
+589. [SkyWater · Design Rules](https://skywater-pdk.readthedocs.io/en/main/rules.html) — web · Inglés
+590. [Linux Kernel · KVM API](https://docs.kernel.org/virt/kvm/api.html) — web · Inglés
+591. [FFmpeg · Formats](https://ffmpeg.org/ffmpeg-formats.html) — web · Inglés
+592. [IETF · HTTP Live Streaming](https://www.rfc-editor.org/rfc/rfc8216.html) — web · Inglés
+593. [Yjs · Shared editing](https://docs.yjs.dev/) — web · Inglés
+594. [Google · MLOps](https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning) — web · Inglés
+595. [OpenCV · Camera Calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html) — web · Inglés
+596. [OpenCV · Optical Flow](https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html) — web · Inglés
+597. [Radford y colaboradores · CLIP](https://proceedings.mlr.press/v139/radford21a.html) — web · Inglés
+598. [IBM Quantum · Noise models](https://quantum.cloud.ibm.com/docs/en/guides/build-noise-models) — web · Inglés
+599. [NOAA · Remote sensing](https://oceanservice.noaa.gov/facts/remotesensing.html) — web · Inglés
+600. [OGC · Web Map Service](https://www.ogc.org/standards/wms/) — web · Inglés
+601. [TEI · Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html) — web · Inglés
+602. [OASIS · Akoma Ntoso](https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part1-vocabulary/akn-core-v1.0-os-part1-vocabulary.html) — web · Inglés
+603. [NIST · Authentication and Authenticator Management](https://pages.nist.gov/800-63-4/sp800-63b.html) — web · Inglés
+604. [IETF · OAuth 2.0](https://www.rfc-editor.org/rfc/rfc6749.html) — web · Inglés
+605. [OWASP · MASVS-STORAGE](https://mas.owasp.org/MASVS/05-MASVS-STORAGE/) — web · Inglés
+606. [Android Developers · Wear OS](https://developer.android.com/training/wearables) — web · Inglés
+607. [Stanford · CS336 Spring 2025](https://stanford-cs336.github.io/spring2025/) — curso · Inglés
+608. [Arizona State University · MAT 117](https://math.asu.edu/mat117) — curso · Inglés
+609. [MIT OCW · Electrical Engineering Lab Skills](https://ocw.mit.edu/courses/6-091-hands-on-introduction-to-electrical-engineering-lab-skills-january-iap-2008/) — curso · Inglés
+610. [NIST · Advancements in Spintronics](https://www.nist.gov/publications/advancements-spintronics) — web · Inglés
+611. [IBM Research · Analog In-Memory Computing](https://research.ibm.com/publications/digital-assisted-analog-in-memory-computing-with-rram-devices) — web · Inglés
+612. [CMU · Performance Modeling](https://www.cs.cmu.edu/~harchol/Perfclass/classtheory.html) — curso · Inglés
+613. [Tesseract · OCR](https://tesseract-ocr.github.io/tessdoc/) — web · Inglés
+614. [Unión Europea · Identidad digital](https://digital-strategy.ec.europa.eu/es/policies/eudi-regulation) — web · Español
+615. [IETF · DNS Security Introduction](https://www.rfc-editor.org/rfc/rfc4033.html) — web · Inglés
+616. [IEC · Electromagnetic compatibility](https://www.iec.ch/emc) — web · Inglés
+617. [BOE · Ley Orgánica 3/2018](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673) — web · Español
+618. [Richard Feynman · Electromagnetism and Matter](https://www.feynmanlectures.caltech.edu/II_toc.html) — web · Inglés
+619. [MIT OCW · Microelectronic Devices and Circuits](https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/) — curso · Inglés
+620. [D. Easley y J. Kleinberg · Auctions](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch09.pdf) — PDF · Inglés
+621. [D. Easley y J. Kleinberg · Information Cascades](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch16.pdf) — PDF · Inglés
+622. [D. Easley y J. Kleinberg · The Structure of the Web](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch13.pdf) — PDF · Inglés

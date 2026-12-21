@@ -20,6 +20,8 @@ materiales: 7, 143, 145, 144, 146, 236, 285, 286, 553
       - STRIDE | STRIDE model
     - Superficie de ataque | Attack surface
     - Inventario de amenazas | Threat inventory
+    - Inventario de servicios externos | External service inventory {inventario-de-servicios-externos}
+    - Priorización de activos por criticidad | Asset criticality prioritization {priorizacion-de-activos-por-criticidad}
   - 3 · Límites de confianza | Trust boundaries {limites-de-confianza}
     - Mínimo privilegio | Principle of least privilege
     - Principio de mínimo privilegio | Principle of least privilege

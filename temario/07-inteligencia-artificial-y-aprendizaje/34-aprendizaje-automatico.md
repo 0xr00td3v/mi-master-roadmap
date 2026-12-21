@@ -93,6 +93,8 @@ materiales: 157, 74, 76, 174, 445, 446, 325, 326, 327, 328, 329, 330, 331, 332, 
     - Criterio de convergencia de Lloyd | Lloyd convergence criterion {ref-34-4844-2}
     - Inicialización k-means++ | K-means++ initialization
     - Inercia de grupo | Within-cluster sum of squares
+    - Distorsión intragrupo | Within-cluster distortion {distorsion-intragrupo}
+    - Inicialización por partición aleatoria | Random partition initialization {inicializacion-por-particion-aleatoria}
   - 3 · PCA y mezclas gaussianas | PCA and Gaussian mixture models {pca-y-mezclas-gaussianas}
     - Esperanza-maximización | Expectation–maximization algorithm
     - Modelo de mezcla gaussiana | Mixture model

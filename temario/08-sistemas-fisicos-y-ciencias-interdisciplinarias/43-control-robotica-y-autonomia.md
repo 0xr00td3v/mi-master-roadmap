@@ -24,6 +24,8 @@ materiales: 187, 185, 186, 188, 182, 492, 493, 494, 319, 320, 321, 322, 323, 324
     - Controlador PID | Proportional–integral–derivative controller
       - Sintonización de Ziegler-Nichols | Ziegler–Nichols method
       - Saturación integral | Integral windup
+      - Derivada sobre la medida | Derivative on measurement {derivada-sobre-la-medida}
+      - Integración condicional del error | Conditional integration {integracion-condicional-del-error}
   - 3 · Espacio de estados | State-space representation {espacio-de-estados-control}
     - Matrices de estado | State-space matrices
       - Matriz de estado A | State matrix {a-a43}
@@ -31,7 +33,7 @@ materiales: 187, 185, 186, 188, 182, 492, 493, 494, 319, 320, 321, 322, 323, 324
       - Matriz de salida C | Output matrix {c-a43}
       - Matriz de transmisión directa D | Feedthrough matrix {d-a43}
     - Controlabilidad | Controllability
-    - Observabilidad | Observability {observabilidad-control}
+    - Observabilidad | State observability {observabilidad-control}
     - Control · Matrix Computations | Control · Matrix Computations
     - Diagrama de bloques | Block diagram
     - Lugar de las raíces | Root locus analysis

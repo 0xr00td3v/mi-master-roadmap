@@ -1,6 +1,6 @@
 # Universidades
 
-[Volver a cobertura](../cobertura.md) · Fuentes 8–12, 26, 27, 32–37, 45, 230–232, 281 del [catálogo](../../temario/_fuentes.md).
+[Volver a cobertura](../cobertura.md) · Fuentes 8–12, 26, 27, 32–37, 45, 230–232, 281, 607 y 608 del [catálogo](../../temario/_fuentes.md).
 
 | Identificador | Destino | Criterio o referencia |
 | --- | --- | --- |
@@ -29,3 +29,5 @@
 | Duke 531 · geometría | 12 | contraste |
 | Duke 531 · álgebra | 12 | contraste |
 | Duke 531 · intratabilidad | 13 | contraste |
+| Arizona State University · MAT 117 | 02 | Álgebra universitaria · [608](https://math.asu.edu/mat117) |
+| Stanford · CS336 (2025) | 37 | Arquitectura Transformer · [607](https://stanford-cs336.github.io/spring2025/) |

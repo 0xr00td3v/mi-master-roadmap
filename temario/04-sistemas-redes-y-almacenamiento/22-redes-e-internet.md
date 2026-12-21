@@ -21,9 +21,9 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
     - Capas OSI | OSI layers
       - Física | Physical layer
       - Enlace | Data link layer
-      - Red | Network layer {red-a22}
+      - Red | OSI network layer {red-a22}
       - Transporte | Transport layer {transporte-a22}
-      - Sesión | Session layer
+      - Sesión | OSI session layer {sesion-capas-osi}
       - Presentación | Presentation layer
       - Aplicación | Application layer {aplicacion-a22}
     - Suite Internet | Internet protocol suite
@@ -203,6 +203,9 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
     - TCP | Transmission Control Protocol
       - Acuerdo en tres pasos | Handshake (computing)
       - Control de flujo | Flow control (data) {control-de-flujo-tcp}
+      - Apertura simultánea de TCP | TCP simultaneous open {apertura-simultanea-de-tcp}
+      - Cierre simultáneo de TCP | TCP simultaneous close {cierre-simultaneo-de-tcp}
+      - Espacio de secuencia del emisor | Send sequence space {espacio-de-secuencia-del-emisor}
     - Protocolo de control de transmisión | Transmission Control Protocol
       - Apretón de manos en tres pasos | Handshake (computing)
       - Ventana deslizante | Sliding window protocol {ventana-deslizante-protocolo-de-control-de-transmision}
@@ -322,7 +325,7 @@ materiales: 104, 105, 106, 108, 404, 405, 406, 411, 412, 551
       - DATA | DATA {data-a22}
       - QUIT | QUIT
     - IMAP | Internet Message Access Protocol
-      - SELECT | SELECT {select-a22}
+      - SELECT | IMAP SELECT command {select-a22}
       - FETCH | FETCH
       - STORE | STORE {store-a22}
       - SEARCH | SEARCH

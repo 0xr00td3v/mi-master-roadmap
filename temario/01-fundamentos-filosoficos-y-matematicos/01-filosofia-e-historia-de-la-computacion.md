@@ -29,6 +29,8 @@ materiales: 49, 50, 52, 61, 55
     - Isomorfismo causal | Causal isomorphism
     - Computación mecánica | Mechanical computation
     - Computadora analógica | Analog computer
+    - Implementación de una computación | Implementation of a computation {implementacion-de-una-computacion}
+    - Criterio contrafáctico de implementación | Counterfactual implementation criterion {criterio-contrafactico-de-implementacion}
   - 4 · Computación analógica y digital | Analog and digital computation {computacion-analogica-y-digital}
     - Magnitud continua | Continuous quantity {magnitud-continua-a01}
     - Discretización | Discretization

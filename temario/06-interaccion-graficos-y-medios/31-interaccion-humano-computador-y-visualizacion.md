@@ -117,6 +117,8 @@ materiales: 149, 147, 148, 120, 270, 435, 442, 552
     - Estados y propiedades ARIA | ARIA states and properties
     - Trampa de teclado | Keyboard trap
     - Índice de tabulación | Tab order
+    - Equivalencia funcional por teclado | Keyboard equivalence {equivalencia-funcional-por-teclado}
+    - Interacción dependiente de la trayectoria | Path-dependent input {interaccion-dependiente-de-la-trayectoria}
   - 3 · Lectores de pantalla | Screen readers {lectores-de-pantalla}
     - NVDA | NVDA
     - VoiceOver | VoiceOver

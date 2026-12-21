@@ -30,6 +30,8 @@ materiales: 75, 52, 59
     - Regla de la cadena de entropía | Chain rule for entropy
     - Tasa de entropía | Entropy rate
     - Equivocación | Equivocation
+    - Regla de la cadena de la entropía | Entropy chain rule {regla-de-la-cadena-de-la-entropia}
+    - Reducción de entropía por condicionamiento | Conditioning reduces entropy {reduccion-de-entropia-por-condicionamiento}
   - 4 · Información mutua y divergencia KL | Mutual information and KL divergence {informacion-mutua-y-divergencia-kl}
     - Divergencia de Jensen-Shannon | Jensen–Shannon divergence
     - Información mutua condicional | Conditional mutual information

@@ -236,6 +236,9 @@ materiales: 111, 132, 133, 130, 131, 424, 425, 426
     - Ingeniería de fiabilidad de sitios | Site reliability engineering
     - Observabilidad | Observability (software) {observabilidad-sre}
     - Grafana | Grafana
+    - Señales de oro de monitorización | Four golden signals {senales-de-oro-de-monitorizacion}
+    - Monitorización de caja blanca | White-box monitoring {monitorizacion-de-caja-blanca}
+    - Monitorización de caja negra | Black-box monitoring {monitorizacion-de-caja-negra}
   - 2 · SLI y SLO | SLI and SLO {sli-y-slo}
     - Indicador de latencia | Latency SLI
     - Indicador de servicio correcto | Success SLI

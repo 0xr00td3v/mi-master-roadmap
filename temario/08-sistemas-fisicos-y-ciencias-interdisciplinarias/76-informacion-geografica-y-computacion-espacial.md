@@ -29,6 +29,8 @@ materiales: 223, 266, 269, 513, 514
     - Lambert conforme | Lambert conformal conic
     - UTM | UTM
     - Albers | Albers
+    - Transformación entre sistemas de referencia | Coordinate reference system transformation {transformacion-entre-sistemas-de-referencia}
+    - Transformación por rejilla geodésica | Geodetic grid shift {transformacion-por-rejilla-geodesica}
   - 4 · Transformación geodésica | Datum transformation {transformacion-geodesica}
     - EPSG:4326 | EPSG:4326
     - EPSG:3857 | EPSG:3857

@@ -16,8 +16,8 @@ materiales: 163, 164, 170, 165, 447, 448
     - Funciones rectificadas | Rectifiers
       - ReLU | ReLU {relu-a35}
       - PReLU | PReLU
-      - GELU | GELU {gelu-a35}
-      - SiLU | SiLU {silu-a35}
+      - GELU | Gaussian error linear unit {gelu-a35}
+      - SiLU | Sigmoid linear unit {silu-a35}
     - Neurona artificial | Artificial neuron
     - Red neuronal prealimentada | Feedforward neural network
     - Función de activación | Activation function
@@ -30,6 +30,8 @@ materiales: 163, 164, 170, 165, 447, 448
     - Regla de cadena vectorial | Vector chain rule
     - Gradiente de pesos | Weight gradient
     - Gradiente de sesgo | Bias gradient
+    - Acumulación de gradientes en hojas | Leaf gradient accumulation {acumulacion-de-gradientes-en-hojas}
+    - Tensores guardados para el paso inverso | Saved tensors for backward {tensores-guardados-para-el-paso-inverso}
   - 4 · Propagación de gradientes profundos | Vanishing and exploding gradients {propagacion-de-gradientes-profundos}
     - Gradiente desvanecido | Vanishing gradient
     - Gradiente explosivo | Exploding gradient problem
@@ -117,6 +119,8 @@ materiales: 163, 164, 170, 165, 447, 448
       - AlexNet | AlexNet
       - ResNet | Residual neural network
       - U-Net | U-Net
+      - Conectividad local entre mapas | Local connectivity between feature maps {conectividad-local-entre-mapas}
+      - Campo receptivo acumulado | Effective receptive field across layers {campo-receptivo-acumulado}
   - 3 · RNN, LSTM y GRU | RNN, LSTM and GRU {rnn-lstm-y-gru}
     - BPTT | BPTT
     - Puertas LSTM | LSTM gates

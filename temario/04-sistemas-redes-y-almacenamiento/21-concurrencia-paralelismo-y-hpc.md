@@ -34,6 +34,8 @@ materiales: 90, 109, 110, 94, 314, 407, 408, 417
     - Peterson | Peterson
     - Panadería de Lamport | Lamport's bakery algorithm
     - Corrutina | Coroutine
+    - Propietario de un mutex | Mutex owner {propietario-de-un-mutex}
+    - Cesión activa del procesador | Processor yielding {cesion-activa-del-procesador}
   - 4 · Interbloqueo e inanición | Deadlock and starvation {interbloqueo-e-inanicion}
     - Condiciones de Coffman | Deadlock (computer science)
       - Exclusión de recurso | Mutual exclusion
@@ -190,7 +192,7 @@ materiales: 90, 109, 110, 94, 314, 407, 408, 417
       - gridDim | gridDim
     - SM | SM
     - CTA | CTA
-    - Warp | Single instruction, multiple threads
+    - Warp | CUDA warp {warp}
     - Divergencia de hilos | Thread divergence
   - 2 · Transferencias | Host-device transfers {transferencias}
     - CUDA Runtime | CUDA Runtime
@@ -234,7 +236,7 @@ materiales: 90, 109, 110, 94, 314, 407, 408, 417
       - scancel | scancel
     - MPI · Grupos | MPI groups
     - MPI · Comunicadores | MPI communicators
-    - LINPACK | LINPACK benchmarks
+    - LINPACK | LINPACK {linpack}
   - 2 · Mensajes MPI | MPI message passing {mensajes-mpi}
     - MPI · Envío | MPI send
       - MPI_BSEND_OVERHEAD | MPI_BSEND_OVERHEAD

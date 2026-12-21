@@ -16,6 +16,8 @@ materiales: 225, 226, 259, 289
     - Segmentación lógica | Logical segmentation
     - Segmentación física | Physical segmentation
     - Microsegmentación | Microsegmentation
+    - Perímetro de un recurso protegido | Protected resource boundary {perimetro-de-un-recurso-protegido}
+    - Política de acceso por recurso | Per-resource access policy {politica-de-acceso-por-recurso}
   - 3 · Filtrado con estado | Stateful firewall {filtrado-con-estado}
     - Tabla de estados | State table
     - Política de entrada | Inbound policy

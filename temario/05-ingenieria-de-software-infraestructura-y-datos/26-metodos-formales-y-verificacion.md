@@ -19,6 +19,8 @@ materiales: 116, 117, 79, 27, 430
     - Invariante de clase | Class invariant
     - Diseño por contrato | Design by contract
     - Especificación formal | Formal specification
+    - Fortalecimiento de precondiciones | Precondition strengthening {fortalecimiento-de-precondiciones}
+    - Debilitamiento de poscondiciones | Postcondition weakening {debilitamiento-de-poscondiciones}
   - 3 · Modelo de estados | State-based models {modelo-de-estados}
     - Estado de arranque | Initial state
     - Relación de transición | Transition relation

@@ -27,6 +27,8 @@ materiales: 222, 229, 253, 416, 421
     - Probabilidad de vacío | Idle probability
     - Distribución estacionaria de cola | Stationary queue length
     - Tiempo de espera en cola | Queue waiting time
+    - Probabilidad de sistema vacío | Empty-system probability {probabilidad-de-sistema-vacio}
+    - Distribución estacionaria del número en cola | Stationary queue length distribution {distribucion-estacionaria-del-numero-en-cola}
   - 4 · Redes de Jackson | Jackson network {redes-de-jackson}
     - Red abierta | Open network
     - Red cerrada | Closed network

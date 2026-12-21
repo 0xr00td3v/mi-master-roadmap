@@ -21,6 +21,8 @@ materiales: 225, 236, 287
       - Registro de aplicación web | Web application log
       - Registro de servicio | Service log
       - Registro de cambios | Change log
+    - Procedencia de un evento registrado | Log event provenance {procedencia-de-un-evento-registrado}
+    - Desfase horario entre registros | Inter-log clock skew {desfase-horario-entre-registros}
   - 3 · Correlación de eventos | Event correlation {correlacion-de-eventos}
     - Normalización de eventos | Event normalization
     - Ventana de correlación | Correlation window

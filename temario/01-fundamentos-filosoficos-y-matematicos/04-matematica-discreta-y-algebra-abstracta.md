@@ -30,6 +30,8 @@ materiales: 67, 68, 57, 201
     - Clase de equivalencia | Equivalence class
     - Clausura transitiva | Transitive closure
     - Paradoja de Russell | Russell's paradox
+    - Representante de una clase de equivalencia | Equivalence class representative {representante-de-una-clase-de-equivalencia}
+    - Proyección al conjunto cociente | Quotient map of sets {proyeccion-al-conjunto-cociente}
   - 4 · Órdenes parciales y retículos | Partial orders and lattices {ordenes-parciales-y-reticulos}
     - Diagrama de Hasse | Hasse diagram
     - Cadena de orden | Chain

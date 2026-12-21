@@ -20,6 +20,8 @@ materiales: 145, 225, 235, 256, 286
     - Patrón seguro | Secure design pattern
     - Valor predeterminado seguro | Secure default
     - Revisión de arquitectura | Architecture review
+    - Registro de decisiones de seguridad | Security design decision record {registro-de-decisiones-de-seguridad}
+    - Trazabilidad de requisitos de seguridad | Security requirements traceability {trazabilidad-de-requisitos-de-seguridad}
   - 4 · Marco SSDF | Secure Software Development Framework {marco-ssdf}
     - Preparación organizativa | Prepare the organization
     - Protección del software | Protect the software

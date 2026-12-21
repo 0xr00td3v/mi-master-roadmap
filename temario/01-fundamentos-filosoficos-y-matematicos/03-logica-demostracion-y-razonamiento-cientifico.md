@@ -24,9 +24,11 @@ materiales: 78, 79, 53, 68
     - Forma normal conjuntiva | Conjunctive normal form
     - Deducción natural | Natural deduction
     - Forma normal disyuntiva | Disjunctive normal form
+    - Cláusula unitaria | Unit clause {clausula-unitaria}
+    - Cláusula vacía | Empty clause {clausula-vacia}
   - 4 · Satisfacibilidad y resolución | Satisfiability and resolution {satisfacibilidad-y-resolucion}
-    - DPLL | DPLL {dpll-a03}
-    - CDCL | CDCL {cdcl-a03}
+    - DPLL | Davis-Putnam-Logemann-Loveland algorithm {dpll-a03}
+    - CDCL | Conflict-driven clause learning {cdcl-a03}
     - Satisfacibilidad | Boolean satisfiability problem
     - Modus ponens | Modus ponens
     - Resolución | Resolution (logic)

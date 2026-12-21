@@ -35,3 +35,21 @@ Las 21 excepciones a la comprobación directa se detallan abajo. Las respuestas 
 | 294 | [INCOSE · About Systems Engineering](https://www.incose.org/about-systems-engineering/) | 403 | Página abierta |
 
 Las referencias 551 a 556 se consultaron directamente el 21 de diciembre de 2026. Se incorporaron para los laboratorios de TCP, contraste, mínimo privilegio, paginación, punteros y aritmética binaria.
+
+## Localizar un término en PDF
+
+En «Investigar» abre «Coincidencias de texto en PDF». El número indica la página física desde 1, incluida la portada. En lectores que ignoran `#page=`, salta al número manualmente. La numeración impresa puede ser distinta. El texto de tus notas se mantiene aparte.
+
+En esta revisión se consultaron los enlaces nuevos 557–622. Las fuentes 607 y 608 amplían la matriz universitaria. El documento 346 se excluyó del índice de páginas por un error de descompresión. El 227 produjo un aviso de tipografía durante la extracción. Los enlaces históricos pueden cambiar y la verificación anterior del catálogo se conserva con su fecha.
+
+Para reproducir el índice se necesitan los PDF de la edición analizada, nombrados con su ID, por ejemplo `222.pdf`. La sección `documentos` de [paginas.json](../relaciones/paginas.json) registra la cantidad de páginas y el SHA-256 de cada archivo local. No se redistribuyen los PDF. Cada regeneración sustituye el índice completo, así que usa un directorio con todas las fuentes que deseas mantener.
+
+```sh
+python3 herramientas/paginas.py generado/pdf
+python3 herramientas/recuento.py
+python3 herramientas/auditar.py
+python3 atlas.py validar
+python3 -B -m unittest discover -s tests
+```
+
+El índice usa pdftotext de Poppler. Busca secuencias de dos a siete palabras inglesas, sin distinguir mayúsculas, con al menos diez caracteres en el título. Normaliza separadores y une palabras partidas con guion entre líneas. La coincidencia puede proceder de un índice o de una cita. Tampoco detecta sinónimos, texto en imágenes ni todas las variantes ortográficas. [Las referencias seleccionadas](../relaciones/referencias.json) se registran y cuentan por separado.

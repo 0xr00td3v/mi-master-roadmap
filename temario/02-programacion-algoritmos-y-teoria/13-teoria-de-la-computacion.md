@@ -26,6 +26,8 @@ materiales: 80, 51, 68, 197
     - Gramática ambigua | Ambiguous grammar
     - Lenguaje sensible al contexto | Context-sensitive language
     - Lenguaje recursivamente enumerable | Recursively enumerable language
+    - Forma sentencial izquierda | Left sentential form {forma-sentencial-izquierda}
+    - Símbolo improductivo | Non-generating symbol {simbolo-improductivo}
   - 4 · Jerarquía de Chomsky | Chomsky hierarchy {jerarquia-de-chomsky}
     - Gramática irrestricta | Unrestricted grammar
     - Gramática lineal | Linear grammar
@@ -73,6 +75,8 @@ materiales: 80, 51, 68, 197
     - Cabezal de lectura | Read head
     - Función de transición | Transition function
     - Tesis de Church-Turing | Church–Turing thesis
+      - Calculabilidad efectiva | Effective calculability {calculabilidad-efectiva}
+      - Tesis de Church frente a tesis de Turing | Church thesis and Turing thesis {tesis-de-church-frente-a-tesis-de-turing}
     - Máquina de Turing universal | Universal Turing machine
     - Teoría de la computabilidad | Computability theory
     - Grados de Turing | Turing degree

@@ -30,6 +30,8 @@ materiales: 153, 154, 163, 450, 465, 466
     - Detección de objetos | Object detection
     - Procesamiento digital de imágenes | Digital image processing
     - Detector de esquinas de Harris | Harris corner detector
+    - Supresión de no máximos en Canny | Canny non-maximum suppression {supresion-de-no-maximos-en-canny}
+    - Umbral de histéresis en Canny | Canny hysteresis thresholding {umbral-de-histeresis-en-canny}
   - 3 · Puntos clave y descriptores | Keypoints and descriptors {puntos-clave-y-descriptores}
     - Detectores locales | Local detectors
       - Harris | Harris

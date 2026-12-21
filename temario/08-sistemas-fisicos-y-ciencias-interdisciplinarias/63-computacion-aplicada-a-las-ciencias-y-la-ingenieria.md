@@ -18,6 +18,8 @@ materiales: 86, 228, 269, 284, 506, 507, 508
     - Esquema explícito | Explicit scheme {esquema-explicito-a63}
     - Esquema implícito | Implicit scheme
     - Estabilidad de paso | Step stability
+    - Error de fase del integrador | Integrator phase error {error-de-fase-del-integrador}
+    - Deriva numérica de la energía | Numerical energy drift {deriva-numerica-de-la-energia}
   - 3 · Simulación de partículas | Particle simulation {simulacion-de-particulas}
     - Partícula puntual | Point particle
     - Potencial de pares | Pair potential

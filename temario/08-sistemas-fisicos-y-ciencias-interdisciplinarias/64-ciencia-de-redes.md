@@ -49,6 +49,8 @@ materiales: 84, 224, 247, 509, 510, 511, 512
     - Caminos geodésicos | Geodesic paths
     - Brandes | Brandes
     - Intermediación de flujo | Flow betweenness
+    - Normalización de intermediación | Betweenness normalization {normalizacion-de-intermediacion}
+    - Intermediación con extremos incluidos | Endpoint-inclusive betweenness {intermediacion-con-extremos-incluidos}
   - 4 · Centralidad espectral | Eigenvector centrality {centralidad-espectral}
     - Vector propio principal | Principal eigenvector
     - Centralidad Katz | Katz centrality

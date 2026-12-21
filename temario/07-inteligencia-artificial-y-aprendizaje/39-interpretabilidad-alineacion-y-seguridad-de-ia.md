@@ -21,6 +21,8 @@ materiales: 174, 166, 167, 216, 217, 176, 175, 169, 461, 462, 463, 464, 473, 474
     - ALE de efectos | Accumulated local effects
     - Importancia de características | Feature importance
     - Gráficos de dependencia parcial | Partial dependence plot
+    - Permutación conjunta de atributos | Grouped permutation importance {permutacion-conjunta-de-atributos}
+    - Importancia condicional por permutación | Conditional permutation importance {importancia-condicional-por-permutacion}
   - 3 · SHAP y atribución por gradientes | SHAP and gradient attribution {shap-y-atribucion-por-gradientes}
     - Valores de Shapley | Shapley values
     - Gradientes integrados | Integrated gradients
@@ -74,7 +76,7 @@ materiales: 174, 166, 167, 216, 217, 176, 175, 169, 461, 462, 463, 464, 473, 474
     - Circuito IOI | Indirect object identification circuit
     - Grafo de atribución | Attribution graph
     - Circuito de un modelo | Neural circuit (interpretability)
-    - Superposición | Superposition (neural networks)
+    - Superposición | Feature superposition in neural networks {superposicion}
     - Polisemanticidad | Polysemantic neuron
     - Transformers de juguete | Toy models of superposition
   - 5 · Contrastar una hipótesis causal con controles | Causal hypothesis testing with controls {contrastar-una-hipotesis-causal-con-controles}

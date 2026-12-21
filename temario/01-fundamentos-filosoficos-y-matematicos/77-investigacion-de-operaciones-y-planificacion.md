@@ -70,6 +70,8 @@ materiales: 71, 229, 273
     - EDD | EDD
     - FCFS | FCFS {fcfs-a77}
     - WSPT | WSPT
+    - Precedencia entre operaciones de taller | Job shop precedence constraint {precedencia-entre-operaciones-de-taller}
+    - Restricción de no solapamiento en máquina | Machine no-overlap constraint {restriccion-de-no-solapamiento-en-maquina}
   - 3 · Taller de flujo | Flow-shop scheduling {taller-de-flujo}
     - Regla de Johnson | Johnson's rule
     - Flow shop permutacional | Permutation flow shop

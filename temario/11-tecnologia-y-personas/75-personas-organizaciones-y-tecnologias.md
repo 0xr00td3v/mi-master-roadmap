@@ -28,6 +28,8 @@ materiales: 61, 223, 258, 274, 538, 539, 540, 541, 542, 543, 544, 545, 546
       - Basile Bouchon | Basile Bouchon
       - Jacques de Vaucanson | Jacques de Vaucanson
       - Joseph Marie Jacquard | Joseph Marie Jacquard
+    - Rueda de Leibniz | Leibniz wheel {rueda-de-leibniz}
+    - Mecanismo de acarreo de la Pascalina | Pascaline carry mechanism {mecanismo-de-acarreo-de-la-pascalina}
   - 2 · Computación humana | Human computer {computacion-humana}
     - Tablas matemáticas | Mathematical tables
       - Gaspard de Prony | Gaspard de Prony
