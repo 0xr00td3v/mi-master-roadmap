@@ -1,6 +1,6 @@
 # Criterio de la biblioteca
 
-El índice organiza conceptos y fuentes. Solo el estudiante redacta definiciones, explicaciones, respuestas y conclusiones en Obsidian. Conserva las cinco secciones vacías al crear una nota. Cualquier herramienta de búsqueda debe funcionar por separado de las hojas.
+El índice organiza conceptos y fuentes. Solo el estudiante redacta definiciones, explicaciones, respuestas y conclusiones en Obsidian. Cada nota admite texto libre y los encabezados que el estudiante decida usar, en su propio orden. Cualquier herramienta de búsqueda debe funcionar por separado de las hojas.
 
 La web guarda únicamente la preferencia visual. Los datos de versiones anteriores permanecen en el navegador de origen. No se sincronizan con Obsidian. Antes de regenerar el índice, mueve cualquier edición manual de `explorar/` a `notas/`.
 

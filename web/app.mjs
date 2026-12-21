@@ -1,5 +1,5 @@
-// Atlas · biblioteca de investigación. El temario es un árbol; cada tema se estudia en cinco
-// pasos (observar, cuestionar, investigar, experimentar, comprender) y tus notas viven en Obsidian.
+// Atlas · el contenido personal se escribe en Obsidian.
+import { renderNota } from './notas.mjs'
 import { grafo, colorDe } from './grafo.mjs'
 import { explorador } from './explorador.mjs'
 import { crearBusqueda } from './busqueda.mjs'
@@ -7,7 +7,15 @@ import { mapa } from './mapa.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
 const T = D.temas
-const N = D.notas || {}
+const privado = document.getElementById('datos-locales')
+if (privado) Object.assign(D, JSON.parse(privado.textContent))
+const N = Object.assign(Object.create(null), D.notas)
+let nombresNotas
+function resolverNota(nombre) {
+  if (Object.hasOwn(T, nombre)) return nombre
+  nombresNotas ??= new Map(Object.entries(T).map(([id,t]) => [t.o || t.t, id]))
+  return nombresNotas.get(nombre)
+}
 const anio = document.getElementById('anio')
 if (anio) anio.textContent = new Date().getFullYear()
 const $ = (s) => document.querySelector(s)
@@ -30,7 +38,6 @@ const cita = f => {
   return `<span class="cuenta">· ${esc(campos.join(' · '))}${doi}</span>`
 }
 const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}" target="_blank" rel="noreferrer">${esc(F[n].titulo || F[n].t)}</a> ${cita(F[n])}` : esc(n)
-const PASOS = ['Observar', 'Cuestionar', 'Investigar', 'Experimentar', 'Comprender']
 const arbol = $('#arbol'), pagina = $('#pagina'), relaciones = $('#relaciones')
 
 const camino = (k) => {
@@ -173,17 +180,6 @@ const toc = (k, nivel = 2, hijos = T[k].h) =>
   hijos.length
     ? `<ul class="toc">${hijos.map((h) => `<li>${enlace(h)}${marca(h)}${T[h].h.length ? ` <span class="cuenta">· ${total(h)}</span>` : ''}${nivel > 1 ? toc(h, nivel - 1) : ''}</li>`).join('')}</ul>`
     : ''
-function secciones(texto) {
-  const out = {}
-  let actual = null
-  for (const l of (texto || '').split('\n')) {
-    const m = l.match(/^##\s+(.+?)\s*$/)
-    if (m) actual = PASOS.find((p) => norm(m[1]).startsWith(norm(p))) || null
-    else if (actual) out[actual] = (out[actual] || '') + l + '\n'
-  }
-  for (const k in out) out[k] = out[k].trim()
-  return out
-}
 const busca = (base, q) => base + encodeURIComponent(q)
 function fuentes(t) {
   const es = t.t, en = t.en
@@ -198,7 +194,7 @@ function fuentes(t) {
     ['YouTube · conferencias', busca('https://www.youtube.com/results?search_query=', en + ' lecture')],
   ]
 }
-const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${T[k].t}\n\nTema: [[${T[k].o || T[k].t}]]\n\n## Observar\n\n## Cuestionar\n\n## Investigar\n\n## Experimentar\n\n## Comprender\n`
+const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${T[k].t}\n\nTema: [[${T[k].o || T[k].t}]]\n\n`
 const obsidian = (k) =>
   D.vault
     ? N[k]
@@ -206,32 +202,24 @@ const obsidian = (k) =>
       : `obsidian://new?path=${encodeURIComponent(`${D.vault}/notas/${k}.md`)}&content=${encodeURIComponent(plantilla(k))}`
     : null
 
-const GUIA = {
-  Observar: 'Mira el fenómeno antes de leer la teoría: una imagen, un diagrama, una demostración interactiva o algo en tu propio Linux.',
-  Cuestionar: 'Escribe tus preguntas: qué no entiendes, por qué funciona así, qué pasaría si cambiara algo.',
-  Investigar: 'Busca respuestas en las fuentes. Anota cuál usaste y qué aportó cada una.',
-  Experimentar: 'Comprueba algo con tus manos: un programa, un circuito simulado, una medición o un cálculo en papel.',
-  Comprender: 'Explícalo con tus palabras, sin mirar. Anota lo que todavía no sabes explicar.',
-}
-
 function tema(k) {
   const t = T[k]
   const ruta = camino(k)
-  const notas = secciones(N[k]?.texto)
+  const nota = renderNota(N[k]?.texto, t, resolverNota)
   const obs = obsidian(k)
   const ak = areaDe(k)
   const materiales = ak ? T[ak].m?.materiales || [] : []
   pagina.innerHTML = `
     <h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${N[k] ? ` · <span class="estado">${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}</span>` : ''}</p>
+    ${nota ? `<article class="nota md">${nota}</article>` : ''}
+    <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre la biblioteca con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>
     ${contenido(k)}
-    ${PASOS.map((p, i) => `<h2 id="${norm(p)}"><span class="paso">${i + 1}</span>${p}</h2>
-      ${p === 'Investigar' && t.lecturas ? '<ul>'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
-      ${p === 'Investigar' ? fuentesDelTema(t) + paginasPDF(t) : ''}
-      ${p === 'Investigar' && materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul><p class="sub">Buscar este tema</p>` : ''}
-      ${p === 'Investigar' ? `<ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}
-      ${notas[p] ? `<div class="nota">${esc(notas[p])}</div>` : ``}`).join('')}
-    <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre la biblioteca con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>`
+    ${t.lecturas ? '<p class="sub">Referencias del tema</p><ul>'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
+    ${fuentesDelTema(t)}${paginasPDF(t)}
+    ${materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul>` : ''}
+    <p class="sub">Buscar este tema</p>
+    <ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>`
   relacionesDe(k)
 }
 
@@ -295,8 +283,7 @@ function portada() {
   pagina.innerHTML = `
     <h1>Ciencias de la computación</h1>
     <p class="en">Computer science · ${cuenta('area')} áreas · ${cuenta('subtema')} subtemas · ${cuenta('nivel')} entradas por nivel · ${cuenta('concepto')} conceptos${conNotas ? ` · ${conNotas} con tus notas` : ''}</p>
-    <div class="metodo"><strong>Cómo se estudia aquí.</strong> Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de Obsidian:
-      <ol>${PASOS.map((p) => `<li><strong>${p}.</strong> ${GUIA[p]}</li>`).join('')}</ol>
+    <div class="metodo">Escribe con tu propia estructura en Obsidian y recarga la página local para ver los cambios.
       Cada subtema sube por cinco niveles: ${[1, 2, 3, 4, 5].map((n) => `<span class="niv n${n}">${n}</span> ${esc(NIV[n])}`).join(' · ')}. Lee <a href="#/-/itinerario">el itinerario</a> para ver qué evidencia pide cada nivel, los proyectos y las rutas.</div>
     ${grupos.map((g) => `<h2>${esc(T[g].t)} <span class="cuenta">· ${total(g)} temas</span></h2>
       <ul class="ramas-portada">${T[g].h.map((a) => `<li>${enlace(a)} <span class="cuenta">· ${total(a)}</span><br><small class="en">${esc(T[a].en)}</small></li>`).join('')}</ul>`).join('')}
