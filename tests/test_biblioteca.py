@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 import atlas
@@ -37,9 +38,30 @@ class Biblioteca(unittest.TestCase):
         self.assertFalse(datos["notas"])
 
     def test_plantilla_vacia(self):
-        secciones = atlas.PLANTILLA.split("## ")[1:]
-        self.assertEqual([s.strip() for s in secciones],
-                         ["Observar", "Cuestionar", "Investigar", "Experimentar", "Comprender"])
+        self.assertNotIn("## ", atlas.PLANTILLA)
+        self.assertIn("tema: {id}", atlas.PLANTILLA)
+
+    def test_recarga_notas_sin_recompilar(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(atlas, "NOTAS", Path(tmp)):
+            def compilar(out):
+                out.write_bytes(b'<script id="datos" type="application/json">{}</script>')
+                return out
+
+            with patch.object(atlas, "build", side_effect=compilar) as construir:
+                web = atlas.PaginaLocal()
+                self.assertNotIn(b"prueba-privada", web.render())
+                f = Path(tmp)/"tcp.md"
+                f.write_text("---\nestado: comprendido\n---\nprueba-privada </script> Á")
+                html = web.render().decode()
+                self.assertIn("prueba-privada", html)
+                self.assertIn("comprendido", html)
+                self.assertNotIn("prueba-privada </script>", html)
+                f.write_text("estado: comprendido\nTexto cambiado")
+                self.assertEqual(atlas.notes()["tcp"]["estado"], "anotado")
+                self.assertIn(b"Texto cambiado", web.render())
+                f.unlink()
+                self.assertNotIn(b"Texto cambiado", web.render())
+                construir.assert_called_once()
 
     def test_indice_privado(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -4,7 +4,7 @@ Una biblioteca de investigación: un mapa en desarrollo de una carrera de Cienci
 
 ## Investigar en Obsidian
 
-La web sirve para recorrer el árbol y encontrar fuentes. En cada hoja, los apartados se dejan en blanco para tus propias conclusiones. Con `python3 atlas.py web` puedes crear o abrir tu nota en Obsidian. Escribe en `notas/` y reserva `explorar/` para el índice regenerable.
+La web sirve para recorrer el árbol y encontrar fuentes. Cada apunte conserva los títulos y el orden que elijas. Con `python3 atlas.py web` puedes crear o abrir tu nota en Obsidian. Escribe en `notas/` y reserva `explorar/` para el índice regenerable.
 
 Busca con Ctrl+K o Cmd+K. En la barra lateral puedes elegir Sistema, Claro, Noche u OLED.
 
@@ -14,15 +14,14 @@ Busca con Ctrl+K o Cmd+K. En la barra lateral puedes elegir Sistema, Claro, Noch
 
 Para distinguir títulos repetidos añade el contexto al buscador, por ejemplo `NS DNS` o `NS ICMPv6`. Los encabezados de subtema tienen bibliografía propia. En las coincidencias de PDF comprueba la página antes de citar. [Metadatos](relaciones/bibliografia.json) · [Criterios de revisión](docs/verificacion.md#contraste-documental-y-alcance).
 
-## Cómo se estudia
+## Escribir y ver los cambios
 
-Elige un tema del árbol y recórrelo en cinco pasos, escribiendo en tu nota de Obsidian:
+1. Arranca `python3 atlas.py web` y abre el tema en la web local.
+2. Pulsa **Crear mi nota en Obsidian** o **Abrir mi nota en Obsidian**. Si estás en el índice de Obsidian, utiliza el enlace **Mi nota** del tema.
+3. Escribe en `notas/<id>.md`. Puedes comenzar con texto libre y añadir títulos, listas, tablas, enlaces y bloques de código. La plantilla solo identifica el tema y su estado, con un enlace de vuelta al índice.
+4. Guarda el archivo y recarga la página local. El servidor vuelve a leer tus notas en cada petición. No necesitas regenerar el índice ni reiniciar el servidor al editar.
 
-1. **Observar.** Mira el fenómeno antes de la teoría: un diagrama, una demostración o algo en tu propio Linux.
-2. **Cuestionar.** Escribe tus preguntas.
-3. **Investigar.** Busca respuestas en las fuentes enlazadas (Wikipedia, arXiv, MIT OCW, libros abiertos) y anota cuáles usaste.
-4. **Experimentar.** Compruébalo con tus manos: un programa, un circuito simulado o un cálculo en papel.
-5. **Comprender.** Explícalo con tus palabras, sin mirar, y anota lo que todavía no sabes explicar.
+La web respeta el orden de la nota y separa las fuentes del Atlas. Los apartados vacíos de la antigua plantilla completa se ocultan en la vista sin alterar el archivo. Los enlaces internos a temas conocidos funcionan con `[[TCP]]` o `[[TCP|Transporte]]`. Los complementos de Obsidian, las incrustaciones y las imágenes quedan fuera de esta vista. El HTML público excluye los apuntes.
 
 ## Buscar y explorar
 
@@ -92,7 +91,7 @@ python3 atlas.py construir           # web/dist/index.html, un archivo suelto
 python3 atlas.py obsidian            # una nota enlazada por tema en explorar/, para el grafo de Obsidian
 ```
 
-La web necesita Node.js 22+ la primera vez, para instalar sus dos dependencias. Abre esta carpeta en Obsidian como bóveda: tus notas van en `notas/`.
+La web necesita Node.js 22+ la primera vez, para instalar sus dependencias. Abre esta carpeta en Obsidian como bóveda: tus notas van en `notas/`.
 
 ## Cobertura y trazabilidad
 
@@ -100,7 +99,7 @@ Consulta la [matriz de cobertura](docs/cobertura.md), la [guía de Stanford](doc
 
 ## Fuentes por tema
 
-`herramientas/resolver_fuentes.py` busca para cada tema su artículo exacto de Wikipedia (español e inglés), su elemento de Wikidata y hasta tres artículos científicos de OpenAlex (revisiones primero, luego los más citados). Guarda sugerencias que requieren revisión en `datos/fuentes-temas.json`. La web lo muestra en «Investigar → Artículos de este tema / Lecturas científicas» y `python3 atlas.py obsidian` lo pone en cada nota como «Fuentes de este tema». Necesita internet:
+`herramientas/resolver_fuentes.py` busca para cada tema su artículo exacto de Wikipedia (español e inglés), su elemento de Wikidata y hasta tres artículos científicos de OpenAlex (revisiones primero, luego los más citados). Guarda sugerencias que requieren revisión en `datos/fuentes-temas.json`. La web lo muestra en «Artículos de este tema / Lecturas científicas» y `python3 atlas.py obsidian` lo pone en cada nota como «Fuentes de este tema». Necesita internet:
 
 ```sh
 python3 herramientas/resolver_fuentes.py --limite 300   # prueba corta
@@ -126,7 +125,7 @@ Empieza por `explorar/Ciencias de la computación.md`. La carpeta se rehace ente
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
 | `temario/_fuentes.md` | Las 718 fuentes numeradas del catálogo |
-| `notas/<id>.md` | Tus notas, una por tema, con las cinco secciones |
+| `notas/<id>.md` | Tus notas en Markdown libre, una por tema |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |
 

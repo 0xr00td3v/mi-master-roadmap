@@ -4,6 +4,7 @@
   "type": "module",
   "dependencies": {
     "d3-force": "3.0.1",
-    "esbuild": "0.28.2"
+    "esbuild": "0.28.2",
+    "markdown-it": "15.2.0"
   }
 }

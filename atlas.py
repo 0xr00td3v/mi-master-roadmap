@@ -226,12 +226,18 @@ def fuentes_temas():
         return {}
 
 
-def notes():
+def notes(ids=None):
     """Tus notas de Obsidian: notas/<id>.md. El estado sale de `estado:` en su cabecera."""
     out = {}
     for f in sorted(p for p in NOTAS.glob("*.md") if p.stem != "README"):
-        text = f.read_text(encoding="utf8")
-        m = re.search(r"^estado:\s*(\S+)", text, re.M)
+        if (ids is not None and f.stem not in ids) or f.is_symlink() or not f.is_file():
+            continue
+        try:
+            text = f.read_text(encoding="utf-8-sig")
+        except FileNotFoundError:
+            continue  # Obsidian puede sustituir el archivo durante el guardado.
+        cabecera = re.match(r"^---[ \t]*\n(.*?)^---[ \t]*(?:\n|$)", text, re.M | re.S)
+        m = re.search(r"^estado:[ \t]*(\S+)", cabecera[1], re.M) if cabecera else None
         out[f.stem] = dict(estado=(m.group(1) if m else "anotado"), texto=text)
     return out
 
@@ -389,26 +395,27 @@ def data(local=False):
                    temas=temas, fuentes=fuentes(), paginas=pages, niveles=NIVELES, notas={}, vault=None)
     if local:
         payload["vault"] = str(ROOT)
-        payload["notas"] = {k: v for k, v in notes().items() if k in nodes}
+        payload["notas"] = notes(nodes)
     return payload
 
 
 def build(local=False, out=None):
     if not shutil.which("node"):
         raise SystemExit("Instala Node.js 22+ para construir la web.")
-    if not all((WEB/"node_modules"/d/"package.json").exists() for d in ("esbuild", "d3-force")):
+    if not all((WEB/"node_modules"/d/"package.json").exists() for d in ("esbuild", "d3-force", "markdown-it")):
         subprocess.run(["npm", "ci", "--ignore-scripts", "--no-fund", "--no-audit"], cwd=WEB, check=True)
     target = out or WEB/"dist"/("local.html" if local else "index.html")
     target.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=WEB, prefix=".build-") as tmp:
-        (Path(tmp)/"data.json").write_text(json.dumps(data(local), ensure_ascii=False, separators=(",", ":")),
+        datos = data(local)
+        (Path(tmp)/"data.json").write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")),
                                          encoding="utf8")
         subprocess.run(["node", "compilar.mjs", tmp, str(target)], cwd=WEB, check=True)
     return target
 
 
 def stamp():
-    files = [FUENTES_TEMAS, *(ROOT/"relaciones").glob("*.json"), *TEMARIO.rglob("*.md"), *NOTAS.glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
+    files = [FUENTES_TEMAS, *(ROOT/"relaciones").glob("*.json"), *TEMARIO.rglob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
     return tuple(sorted((str(p), p.stat().st_mtime_ns) for p in files if p.exists()))
 
 
@@ -424,11 +431,34 @@ def buscar_corpus(consulta, db):
     return resultados
 
 
+class PaginaLocal:
+    """Compila solo si cambia el catálogo o la web. Las notas se leen en cada petición."""
+    def __init__(self, corpus=False):
+        self.corpus = corpus
+        self.firma = None
+
+    def render(self):
+        firma = stamp()
+        if firma != self.firma:
+            with tempfile.TemporaryDirectory(dir=WEB, prefix=".build-") as tmp:
+                pagina = build(out=Path(tmp)/"base.html").read_bytes()
+            if self.corpus:
+                pagina = pagina.replace(b"<body>", b'<body data-corpus="local">', 1)
+                pagina = pagina.replace(b"base-uri ", b"connect-src 'self'; base-uri ", 1)
+            self.ids = set(load()[0])
+            self.inicio, self.fin = pagina.split(b'<script id="datos" type="application/json">', 1)
+            self.firma = firma
+        privado = json.dumps(dict(vault=str(ROOT), notas=notes(self.ids)), ensure_ascii=False)
+        seguro = privado.replace("<", r"\u003c").encode("utf8")
+        return b"".join((self.inicio, b'<script id="datos-locales" type="application/json">', seguro,
+                         b'</script><script id="datos" type="application/json">', self.fin))
+
+
 def serve(port, corpus=False):
     db = ROOT / "generado/investigacion.sqlite"
     if corpus and not db.is_file():
         raise SystemExit("Crea primero el índice con herramientas/investigar.py indexar")
-    state = dict(stamp=None)
+    pagina = PaginaLocal(corpus)
     lock = threading.Lock()
 
     class Handler(BaseHTTPRequestHandler):
@@ -462,14 +492,8 @@ def serve(port, corpus=False):
                 return self.send_error(404)
             try:
                 with lock:
-                    if stamp() != state["stamp"]:
-                        build(local=True)
-                        state["stamp"] = stamp()
-                    body = (WEB/"dist/local.html").read_bytes()
-                    if corpus:
-                        body = body.replace(b"<body>", b'<body data-corpus="local">', 1)
-                        body = body.replace(b"base-uri ", b"connect-src 'self'; base-uri ", 1)
-            except (SystemExit, subprocess.CalledProcessError, OSError) as exc:
+                    body = pagina.render()
+            except (SystemExit, subprocess.CalledProcessError, OSError, ValueError) as exc:
                 print(exc, flush=True)
                 return self.send_error(503, "Revisa la terminal")
             self.send_response(200)
@@ -517,7 +541,7 @@ def validate():
 PALETA = ["#3366cc", "#14866d", "#ac6600", "#9c27b0", "#dd3333", "#00838f",
           "#6d4c41", "#5c6bc0", "#7cb342", "#c2185b", "#455a64", "#ef6c00"]
 PROHIBIDOS = re.compile(r'[\\/:*?"<>|#^\[\]]')
-PLANTILLA = "---\ntema: {id}\nestado: investigando\n---\n# {t}\n\nTema: [[{o}]]\n\n## Observar\n\n## Cuestionar\n\n## Investigar\n\n## Experimentar\n\n## Comprender\n"
+PLANTILLA = "---\ntema: {id}\nestado: investigando\n---\n# {t}\n\nTema: [[{o}]]\n\n"
 
 
 def _nombres(nodes):
@@ -613,6 +637,11 @@ def obsidian(puerto=4321):
         cuerpo = [f"# {texto(titulo)}", ""]
         if n["en"] and n["en"] != n["t"]:
             cuerpo += [f"*{texto(n['en'])}*", ""]
+        if k in mias:
+            cuerpo += [f"**Mi nota** · [[notas/{k}|Abrir mi nota]] · estado: {mias[k]['estado']}", ""]
+        elif n["k"] != "raiz":
+            contenido = quote(PLANTILLA.format(id=k, t=n["t"], o=nombre[k]))
+            cuerpo += [f"**Mi nota** · [Crear mi nota](obsidian://new?vault={vault}&file=notas%2F{quote(k)}&content={contenido})", ""]
         cuerpo += [f"[Abrir en el Atlas local](http://127.0.0.1:{puerto}/#/{quote(k)})", ""]
         if ruta:
             cuerpo += ["Ruta: " + " › ".join(enlace(r) for r in ruta), ""]
@@ -668,11 +697,6 @@ def obsidian(puerto=4321):
                    f"[Wikipedia en inglés](https://en.wikipedia.org/w/index.php?search={q}) · "
                    f"[arXiv](https://arxiv.org/search/?query={q}&searchtype=all) · "
                    f"[Semantic Scholar](https://www.semanticscholar.org/search?q={q})", ""]
-        if k in mias:
-            cuerpo += [f"**Mi nota** · [[notas/{k}|Abrir mi nota]] · estado: {mias[k]['estado']}", ""]
-        elif n["k"] != "raiz":
-            contenido = quote(PLANTILLA.format(id=k, t=n["t"], o=nombre[k]))
-            cuerpo += [f"**Mi nota** · [Crear mi nota](obsidian://new?vault={vault}&file=notas%2F{quote(k)}&content={contenido})", ""]
         (d/f"{nombre[k]}.md").write_text("\n".join(front + cuerpo), encoding="utf8")
     marca.write_text("Carpeta generada por `python3 atlas.py obsidian`. Se borra y se rehace entera; no escribas aquí.\n")
     _colores_obsidian(nodes)
