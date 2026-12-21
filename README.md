@@ -1,14 +1,14 @@
 # Biblioteca de investigación de Ciencias de la Computación
 
-Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 18.722 temas en total, con 556 fuentes. El árbol sirve de índice. Los laboratorios desarrollan preguntas concretas con explicaciones, lecturas y pruebas de dominio.
+Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 18.722 temas en total, con 556 fuentes. El árbol sirve de índice.
 
-## Mesa de estudio
+## Investigar en Obsidian
 
-En la barra lateral elige Sistema, Claro, Noche u OLED. Busca con Ctrl+K o Cmd+K. Abre un laboratorio y ensaya tu respuesta antes de pulsar «Ver explicación y resultados». Las notas del navegador y las de Obsidian son independientes.
+La web sirve para recorrer el árbol y encontrar fuentes. En cada hoja, los apartados se dejan en blanco para tus propias conclusiones. Con `python3 atlas.py web` puedes crear o abrir tu nota en Obsidian. Escribe en `notas/` y reserva `explorar/` para el índice regenerable.
 
-Fija pestañas para mantener temas a mano. En Comparar puedes ajustar el ancho de las columnas cuando hay espacio. En Mi biblioteca exporta una copia privada en JSON antes de cambiar de navegador. Importar añade favoritos y notas de temas conocidos y conserva los apuntes existentes. Borrar toda la evidencia de un tema reduce su autoevaluación como máximo a 1/7.
+Busca con Ctrl+K o Cmd+K. En la barra lateral puedes elegir Sistema, Claro, Noche u OLED.
 
-[Laboratorios y plan de trabajo](docs/plan.md) · [Recuento actual](docs/conteos.md) · [Fichas](conocimiento/) · [Referencias directas](relaciones/referencias.json)
+[Investigación documental](docs/plan.md) · [Recuento actual](docs/conteos.md) · [Referencias directas](relaciones/referencias.json)
 
 ## Cómo se estudia
 

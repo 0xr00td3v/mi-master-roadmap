@@ -62,5 +62,19 @@
   "perdido-en-el-medio": [483],
   "longbench": [548],
   "ruler": [549],
-  "switch-transformer": [485]
+  "switch-transformer": [485],
+  "binario-y-hexadecimal": [92,556],
+  "punteros-punteros-y-arreglos": [555,142],
+  "paginacion-memoria-virtual": [554,90],
+  "tcp": [551,405],
+  "autoatencion": [215,549],
+  "probabilidad-condicional": [73,77],
+  "proc-meminfo": [98,403],
+  "proc-stat": [97,403],
+  "prueba-unitaria": [133,4],
+  "contraste-minimo": [552,147],
+  "cinematica-directa": [185],
+  "estudio-de-ablacion": [127,215],
+  "minimo-privilegio": [553,143],
+  "historia-oral": [539,61]
 }

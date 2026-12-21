@@ -293,50 +293,9 @@ def referencias(nodes):
     return refs
 
 
-def didactica(nodes):
-    """Cruza rutas explícitas y fichas revisables sin tocar las notas del alumno."""
-    areas = {v["a"]: k for k, v in nodes.items() if v["k"] == "area"}
-    bases = {k: [areas[x] for x in nodes[k]["meta"].get("base", [])] for k in areas.values()}
-    fichas, sigue = {}, {}
-    carpeta = TEMARIO.parent / "conocimiento"
-    archivo = TEMARIO.parent / "relaciones" / "lecturas.json"
-    links = json.loads(archivo.read_text(encoding="utf8")) if archivo.exists() else {}
-    if set(links) != {p.stem for p in carpeta.glob("*.md")}:
-        raise ValueError("Faltan fichas o referencias en relaciones/lecturas.json")
-    src = fuentes()
-    for k, info in links.items():
-        if k not in nodes or not info["refs"] or any(r["id"] not in src or not r["seccion"].strip() for r in info["refs"]):
-            raise ValueError(f"Ficha o fuente desconocida en {k}")
-        bases[k] = list(dict.fromkeys(bases.get(k, []) + info["bases"]))
-        raw = (carpeta / (k + ".md")).read_text(encoding="utf8").strip()
-        pregunta, reto, texto = raw.split("\n\n", 2)
-        cuerpo, prueba = texto.split("## Evidencia de dominio\n\n")
-        if not pregunta.startswith("# ") or not all(x.strip() for x in (reto, cuerpo, prueba)):
-            raise ValueError(f"Ficha incompleta en {k}")
-        fichas[k] = dict(pregunta=pregunta[2:], reto=reto, prueba=prueba, html=markdown(cuerpo),
-                         area=nodes[areas[nodes[k]["a"]]]["t"], refs=info["refs"], original=raw)
-    visitados = set()
-
-    def recorrer(k, ruta):
-        if k in ruta or k not in nodes:
-            raise ValueError("Ruta circular o ausente " + " → ".join((*ruta, k)))
-        if k in visitados:
-            return
-        for b in bases.get(k, []):
-            recorrer(b, (*ruta, k))
-            sigue.setdefault(b, []).append(k)
-        visitados.add(k)
-
-    for k in bases:
-        recorrer(k, ())
-    return fichas, bases, sigue
-
-
-
 def data(local=False):
     nodes, order = load()
     nombres = _nombres(nodes)
-    fichas, bases, sigue = didactica(nodes)
     directas = referencias(nodes)
     por_tema = fuentes_temas()
     temas = {}
@@ -345,17 +304,11 @@ def data(local=False):
         if "n" in n:
             t["n"] = n["n"]
         if "meta" in n:
-            t["m"] = n["meta"]
+            t["m"] = {campo: valor for campo, valor in n["meta"].items() if campo != "prueba"}
         if nombres[k] != n["t"]:
             t["o"] = nombres[k]
         if k in por_tema:
             t["f"] = por_tema[k]
-        if k in fichas:
-            t["ficha"] = {i: x for i, x in fichas[k].items() if i != "original"}
-        if bases.get(k):
-            t["bases"] = bases[k]
-        if sigue.get(k):
-            t["sigue"] = sigue[k]
         if k in directas:
             t["lecturas"] = directas[k]
         temas[k] = t
@@ -389,7 +342,7 @@ def build(local=False, out=None):
 
 
 def stamp():
-    files = [FUENTES_TEMAS, *(ROOT/"relaciones").glob("*.json"), *(ROOT/"conocimiento").glob("*.md"), *TEMARIO.rglob("*.md"), *NOTAS.glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
+    files = [FUENTES_TEMAS, *(ROOT/"relaciones").glob("*.json"), *TEMARIO.rglob("*.md"), *NOTAS.glob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
     return tuple(sorted((str(p), p.stat().st_mtime_ns) for p in files if p.exists()))
 
 
@@ -435,7 +388,6 @@ def serve(port):
 
 def validate():
     nodes, _ = load()
-    didactica(nodes)
     referencias(nodes)
     kinds = {}
     for n in nodes.values():
@@ -492,7 +444,6 @@ def obsidian():
     nodes, order = load()
     src = fuentes()
     mias = notes()
-    fichas, bases, sigue = didactica(nodes)
     directas = referencias(nodes)
     por_tema = fuentes_temas()
     nombre = _nombres(nodes)
@@ -558,8 +509,6 @@ def obsidian():
             areas = {nodes[x]["a"]: x for x in nodes if nodes[x]["k"] == "area"}
             base = " · ".join(enlace(areas[b]) for b in m.get("base", []) if b in areas) or "Entrada libre"
             cuerpo += [f"**Base recomendada** · {base}" + (f". {m['nota']}" if m.get("nota") else ""), ""]
-            if m.get("prueba"):
-                cuerpo += [f"**Prueba de dominio** · {m['prueba']}", ""]
             mats = [f"- [{src[s]['t']}]({src[s]['u']})" for s in m.get("materiales", []) if s in src]
             if mats:
                 cuerpo += ["## Materiales", "", *mats, ""]
@@ -571,16 +520,6 @@ def obsidian():
             if otros:
                 cuerpo += ["## Contenido", ""] + [f"- {enlace(c)}" for c in otros] + [""]
         q = quote(n["en"] or n["t"])
-        if k in fichas:
-            ficha = fichas[k]
-            cuerpo += ["## Laboratorio", "", ficha["original"].replace("# ", "### ", 1), "", "### Bibliografía específica", ""]
-            for ref in ficha["refs"]:
-                libro = src[ref["id"]]
-                cuerpo.append(f'- [{libro["t"]}]({libro["u"]}) · {ref["seccion"]}')
-            cuerpo.append("")
-        for titulo_rel, red in (("Estudia antes", bases), ("Se aplica en", sigue)):
-            if red.get(k):
-                cuerpo += [f"**{titulo_rel}** · " + " · ".join(enlace(i) for i in red[k]), ""]
         if k in directas:
             cuerpo.extend(["### Referencias directas", ""])
             for i in directas[k]:
