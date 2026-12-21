@@ -2,6 +2,7 @@
 // pasos (observar, cuestionar, investigar, experimentar, comprender) y tus notas viven en Obsidian.
 import { grafo, colorDe } from './grafo.mjs'
 import { explorador } from './explorador.mjs'
+import { crearBusqueda } from './busqueda.mjs'
 import { mapa } from './mapa.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
@@ -57,6 +58,7 @@ function fila(k) {
 /* Pinta el árbol sin mover la barra: solo se reconstruye si hay que abrir ramas nuevas,
    y solo se desplaza si el tema actual queda fuera de la vista. */
 function pintarArbol(actual) {
+  arbol.querySelector('[aria-current]')?.removeAttribute('aria-current')
   const ruta = camino(actual)
   const nuevas = ruta.slice(0, -1).some((k) => !abiertos.has(k))
   for (const k of ruta.slice(0, -1)) abiertos.add(k)
@@ -73,6 +75,7 @@ function pintarArbol(actual) {
   const a = arbol.querySelector(`a[data-k="${CSS.escape(actual)}"]`)
   if (!a) return
   a.classList.add('actual')
+  a.setAttribute('aria-current','page')
   const r = a.getBoundingClientRect(), v = lateral.getBoundingClientRect()
   if (lateral.scrollHeight > lateral.clientHeight && (r.top < v.top + 8 || r.bottom > v.bottom - 8)) {
     a.scrollIntoView({ block: 'center', behavior: suave ? 'smooth' : 'auto' })
@@ -94,6 +97,7 @@ function abrir(li, k) {
 function cerrar(li, k) {
   const ul = li.querySelector(':scope > ul')
   if (!ul) return
+  ul.inert = true
   if (!suave) return ul.remove()
   const h = ul.offsetHeight
   ul.style.overflow = 'hidden'
@@ -354,10 +358,11 @@ function paginaFija(nombre) {
     return
   }
   if (nombre === 'mapa') return paginaMapa()
+  if (nombre === 'buscar') return paginaBusqueda()
   if (nombre === 'fuentes') {
     pagina.innerHTML = `<h1>Fuentes</h1>
       <p class="en">Planes de estudio, cursos abiertos, libros, enciclopedias y artículos. ⭐ marca los recursos de acceso abierto destacados.</p>
-      <ol class="biblio">${Object.entries(F).map(([n, f]) => `<li value="${n}">${f.s ? '⭐ ' : ''}${fuente(n)}${f.autores ? `<br><small>${esc(f.autores.join(' · '))}</small>` : ''}${usos[n] ? `<br><small>${usos[n].map((a) => enlace(a)).join(' · ')}</small>` : ''}</li>`).join('')}</ol>`
+      <ol class="biblio">${Object.entries(F).map(([n, f]) => `<li tabindex="-1" id="fuente-${n}" value="${n}">${f.s ? '⭐ ' : ''}${fuente(n)}${f.autores ? `<br><small>${esc(f.autores.join(' · '))}</small>` : ''}${usos[n] ? `<br><small>${usos[n].map((a) => enlace(a)).join(' · ')}</small>` : ''}</li>`).join('')}</ol>`
   } else {
     const p = D.paginas?.[nombre]
     pagina.innerHTML = `<h1>${esc(p?.t || nombre)}</h1><div class="md">${p?.html || ''}</div>`
@@ -397,43 +402,171 @@ function relacionesDe(k) {
 
 /* ---------- Búsqueda ---------- */
 const q = $('#q'), res = $('#resultados')
-const indice = Object.entries(T).map(([k, t]) => {
-  const titulo = norm(t.t)
-  const contexto = t.contexto ? norm(t.contexto + ' ' + T[AREA[t.a]].t) : ''
-  return [k, titulo + ' ' + norm(t.en) + (t.k === 'area' ? ' ' + t.a : ''), titulo, contexto]
-})
-q.addEventListener('input', () => {
-  const v = norm(q.value.trim())
-  if (!v) return (res.hidden = true)
-  const puntuacion = ([, texto, titulo, contexto]) => {
-    if (titulo === v) return 4
-    if (contexto && v.startsWith(titulo + ' ') && contexto.includes(v.slice(titulo.length + 1))) return 3
-    if (titulo.startsWith(v)) return 2
-    return texto.includes(v) ? 1 : 0
-  }
-  const hits = indice.filter(puntuacion)
-    .sort((a,b) => puntuacion(b) - puntuacion(a)).slice(0,30)
-  res.innerHTML = hits.length
-    ? hits.map(([k], i) => `<a href="#/${k}" aria-selected="${i === 0}">${etiqueta(k)}<small>${esc(camino(k).slice(1, -1).map((x) => T[x].t).join(' / ') || 'rama')}</small></a>`).join('')
-    : '<p class="vacio" style="padding:4px 8px">Sin resultados</p>'
-  res.hidden = false
-})
-$('#buscar').addEventListener('submit', (ev) => {
-  ev.preventDefault()
-  const a = res.querySelector('a')
-  if (a && !res.hidden) a.click()
-})
-res.addEventListener('click', () => {
+const indice = Object.entries(T).map(([k,t]) => [k, norm(t.t+' '+t.en)])
+let motor, activo = -1
+if (window.requestIdleCallback) window.requestIdleCallback(() => { motor ??= crearBusqueda(D) })
+function buscar(texto) {
+  motor ??= crearBusqueda(D)
+  return motor(texto)
+}
+const rutaBusqueda = (texto, inicio = 0) => '#/-/buscar?' + new URLSearchParams({ q:texto, inicio })
+const destino = r => r.esFuente ? '#/-/fuentes?ref='+r.id : '#/'+r.id
+const tituloResultado = r => r.esFuente ? esc(F[r.id].titulo || F[r.id].t) : etiqueta(r.id)
+function detalle(r) {
+  if (r.esFuente) return ['Fuente '+r.id, F[r.id].k, F[r.id].anio, F[r.id].institucion].filter(Boolean).join(' · ')
+  return camino(r.id).slice(1,-1).map(x => T[x].t).join(' / ') || 'Temario'
+}
+function cerrarBusqueda() {
   res.hidden = true
+  q.setAttribute('aria-expanded','false')
+  q.removeAttribute('aria-activedescendant')
+  $('#estado-busqueda').textContent = ''
+  activo = -1
+}
+function elegir(i) {
+  const opciones = res.children
+  if (!opciones.length) return
+  opciones[activo]?.setAttribute('aria-selected','false')
+  activo = (i + opciones.length) % opciones.length
+  const el = opciones[activo]
+  el.setAttribute('aria-selected','true')
+  q.setAttribute('aria-activedescendant',el.id)
+  if (i !== 0 || res.scrollTop) el.scrollIntoView({block:'nearest'})
+}
+function sugerir() {
+  const texto = q.value.trim()
+  if (!texto) return cerrarBusqueda()
+  const hits = buscar(texto)
+  const opciones = hits.slice(0,12).map(({r, aproximado}) => [destino(r), tituloResultado(r), (aproximado ? 'Aproximado · ' : '') + detalle(r)])
+  opciones.push([rutaBusqueda(texto), hits.length ? 'Ver todos los resultados ('+hits.length+')' : 'Sin resultados · Consultar filtros', 'Mayús + Intro'])
+  res.innerHTML = opciones.map(([url,t,d],i) => `<a role="option" aria-selected="false" tabindex="-1" id="op-${i}" href="${esc(url)}">${t}<small>${esc(d)}</small></a>`).join('')
+  res.hidden = false
+  res.scrollTop = 0
+  q.setAttribute('aria-expanded','true')
+  $('#estado-busqueda').textContent = hits.length+' resultados'
+  activo = -1
+  elegir(0)
+}
+q.addEventListener('input', sugerir)
+q.addEventListener('keydown', ev => {
+  if (ev.isComposing) return
+  if (ev.key === 'Enter' && ev.shiftKey) {
+    ev.preventDefault()
+    location.hash = rutaBusqueda(q.value)
+    cerrarBusqueda()
+  } else if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+    ev.preventDefault()
+    if (res.hidden) sugerir()
+    else elegir(activo + (ev.key === 'ArrowDown' ? 1 : -1))
+  } else if (ev.key === 'Escape' && !res.hidden) {
+    ev.preventDefault()
+    ev.stopPropagation()
+    cerrarBusqueda()
+  } else if (ev.key === 'Tab') cerrarBusqueda()
+})
+$('#buscar').addEventListener('submit', ev => {
+  ev.preventDefault()
+  if (!res.hidden) res.children[activo]?.click()
+  else location.hash = rutaBusqueda(q.value)
+})
+res.addEventListener('click', ev => {
+  const a = ev.target.closest('a')
+  if (!a) return
+  cerrarBusqueda()
   q.value = ''
+  if (location.hash === a.hash) mostrar()
+})
+document.addEventListener('pointerdown', ev => {
+  if (!res.hidden && !res.contains(ev.target) && ev.target !== q) cerrarBusqueda()
+})
+
+function paginaBusqueda() {
+  const params = new URLSearchParams(location.hash.split('?')[1])
+  const texto = (params.get('q') || '').slice(0,256)
+  const hits = buscar(texto)
+  const inicio = Math.min(Math.max(0, parseInt(params.get('inicio'),10) || 0), Math.max(0,hits.length-1))
+  const ejemplos = ['id:proc-meminfo','area:20 nivel:2','tipo:concepto "memoria virtual"','autor:Vaswani','universidad:Stanford','publicacion:algorithms','doi:10.48550/arxiv.1706.03762','tipo:libro idioma:español','pdf:215 atención','fuente:98','tcp -udp']
+  const paso = (i,t) => `<a href="${esc(rutaBusqueda(texto,i))}">${t}</a>`
+  pagina.innerHTML = `<h1>Búsqueda</h1>
+    <form id="consulta"><input type="search" aria-label="Buscar temas y fuentes" maxlength="256" value="${esc(texto)}"><button>Buscar</button></form>
+    <details ${!hits.length ? 'open' : ''}><summary>Filtros y ejemplos</summary>
+    <p>Combina palabras, usa comillas para frases y un signo menos para excluir. El filtro PDF busca temas con páginas identificadas en el catálogo. Usa <code>pdf:*</code> para todos los documentos indexados.</p>
+    <ul>${ejemplos.map(s => `<li><a href="${esc(rutaBusqueda(s))}"><code>${esc(s)}</code></a></li>`).join('')}</ul></details>
+    ${texto ? `<h2>${hits.length} resultados ${hits[0]?.aproximado ? 'aproximados' : ''}</h2>` : ''}
+    <ol class="hallazgos" start="${inicio+1}">${hits.slice(inicio,inicio+40).map(({r}) => {
+      const pdf = r.pdf?.map(([id,pp]) => {
+        const f = F[id], base = (f.pdf || f.u).split('#')[0]
+        return `<li>${esc(f.t)} · pág. ${pp.map(n => `<a href="${esc(base)}#page=${n}" target="_blank" rel="noreferrer">${n}</a>`).join(' · ')}</li>`
+      }).join('')
+      return `<li><a href="${destino(r)}">${tituloResultado(r)}</a><small>${esc(detalle(r))}</small>
+        ${pdf ? `<details><summary>Coincidencias PDF · ${r.pdf.length}</summary><ul>${pdf}</ul></details>` : ''}</li>`
+    }).join('')}</ol>
+    <nav aria-label="Páginas de resultados">${inicio ? paso(Math.max(0,inicio-40),'Anterior') : ''} ${inicio+40 < hits.length ? paso(inicio+40,'Siguiente') : ''}</nav>`
+  if (document.body.dataset.corpus === 'local') {
+    $('#consulta').insertAdjacentHTML('afterend', `<details><summary>Buscar una frase en mis documentos locales</summary>
+      <form id="consulta-local"><input type="search" autocomplete="off" required minlength="2" maxlength="256" aria-label="Frase del corpus">
+      <button>Buscar páginas</button></form><div role="status" id="paginas-locales"></div></details>`)
+    const local = $('#consulta-local'), salida = $('#paginas-locales')
+    let ultima = 0
+    local.onsubmit = async ev => {
+      ev.preventDefault()
+      const turno = ++ultima
+      salida.textContent = 'Buscando…'
+      try {
+        const respuesta = await fetch('/corpus', {method:'POST', headers:{'Content-Type':'application/json'},
+          body:JSON.stringify(local.querySelector('input').value.trim()), cache:'no-store'})
+        if (!respuesta.ok) throw new Error()
+        const paginas = await respuesta.json()
+        if (turno === ultima) salida.innerHTML = paginas.length
+          ? '<p>Coincidencias en los primeros 80 fragmentos</p><ul>'+paginas.map(p => `<li>${esc(p.documento)} · pág. ${esc(p.pagina)}</li>`).join('')+'</ul>'
+          : 'Sin coincidencias en el índice local.'
+      } catch {
+        if (turno === ultima) salida.textContent = 'No se pudo consultar el índice. Revisa la frase y el servidor local.'
+      }
+    }
+  }
+  $('#consulta').onsubmit = ev => {
+    ev.preventDefault()
+    location.hash = rutaBusqueda($('#consulta input').value)
+  }
+  relaciones.innerHTML = '<h2>Teclado</h2><p>Ctrl + K abre el buscador. Usa ↑ y ↓ para elegir, Intro para abrir y Mayús + Intro para ver la lista completa.</p>'
+}
+
+arbol.addEventListener('keydown', ev => {
+  const a = ev.target.closest('a[data-k]')
+  if (!a || ev.ctrlKey || ev.metaKey || ev.altKey) return
+  const k = a.dataset.k
+  const enlaces = [...arbol.querySelectorAll('.fila a[data-k]')].filter(x => !x.closest('[inert]'))
+  const pos = enlaces.indexOf(a)
+  let siguiente
+  switch (ev.key) {
+    case 'ArrowDown': siguiente = enlaces[pos+1]; break
+    case 'ArrowUp': siguiente = enlaces[pos-1]; break
+    case 'Home': siguiente = enlaces[0]; break
+    case 'End': siguiente = enlaces.at(-1); break
+    case 'ArrowLeft':
+      if (abiertos.has(k)) a.previousElementSibling.click()
+      else siguiente = lineaDe(T[k].p)?.querySelector('.fila a')
+      break
+    case 'ArrowRight':
+      if (!abiertos.has(k)) a.previousElementSibling.click()
+      else siguiente = enlaces[pos+1]
+      break
+    default: return
+  }
+  ev.preventDefault()
+  siguiente?.focus()
 })
 
 /* ---------- Navegación ---------- */
 const actualId = () => {
-  const k = decodeURIComponent(location.hash.replace(/^#\/?/, ''))
-  return T[k] ? k : D.raiz
+  try {
+    const k = decodeURIComponent(location.hash.replace(/^#\/?/, ''))
+    return Object.hasOwn(T,k) ? k : D.raiz
+  } catch { return D.raiz }
 }
 function mostrar() {
+  cerrarBusqueda()
   const fija = location.hash.match(/^#\/-\/(.+)$/)
   if (fija) {
     $('#ver-red').href = "#/-/red"
@@ -446,6 +579,13 @@ function mostrar() {
     document.title = 'Biblioteca de investigación de Ciencias de la Computación'
     pintarArbol(D.raiz)
     window.scrollTo(0, 0)
+    const ref = new URLSearchParams(location.hash.split('?')[1]).get('ref')
+    const item = ref && document.getElementById('fuente-'+ref)
+    if (item) {
+      item.classList.add('destacada')
+      item.focus({preventScroll:true})
+      item.scrollIntoView({block:'center'})
+    }
     return
   }
   document.body.classList.remove('modo-mapa')
@@ -492,10 +632,16 @@ addEventListener('keydown', e => {
     q.select()
   }
   if (e.key === 'Escape') {
-    res.hidden = true
+    cerrarBusqueda()
+    if (lateral.contains(document.activeElement) && matchMedia('(max-width:760px)').matches) $('#ver-arbol').focus()
     document.body.classList.remove('arbol-abierto')
     $('#ver-arbol').setAttribute('aria-expanded','false')
   }
 })
+$('#saltar').onclick = () => {
+  document.body.classList.remove('arbol-abierto')
+  $('#ver-arbol').setAttribute('aria-expanded','false')
+  pagina.focus()
+}
 aplicarTema()
 mostrar()

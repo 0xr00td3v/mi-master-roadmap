@@ -412,11 +412,49 @@ def stamp():
     return tuple(sorted((str(p), p.stat().st_mtime_ns) for p in files if p.exists()))
 
 
-def serve(port):
+def buscar_corpus(consulta, db):
+    from herramientas.investigar import buscar
+    if not isinstance(consulta, str) or not 2 <= len(consulta.strip()) <= 256:
+        raise ValueError("Consulta inválida")
+    vistas, resultados = set(), []
+    for _, titulo, pagina, _, _ in buscar(consulta, db=db, limite=80, exacta=True):
+        if (titulo, pagina) not in vistas:
+            vistas.add((titulo, pagina))
+            resultados.append(dict(documento=titulo, pagina=pagina))
+    return resultados
+
+
+def serve(port, corpus=False):
+    db = ROOT / "generado/investigacion.sqlite"
+    if corpus and not db.is_file():
+        raise SystemExit("Crea primero el índice con herramientas/investigar.py indexar")
     state = dict(stamp=None)
     lock = threading.Lock()
 
     class Handler(BaseHTTPRequestHandler):
+        def do_POST(self):
+            import sqlite3
+            if not corpus or self.path != "/corpus":
+                return self.send_error(404)
+            host = self.headers.get("Host")
+            if (host not in (f"127.0.0.1:{port}", f"localhost:{port}")
+                    or self.headers.get("Origin") != f"http://{host}"
+                    or self.headers.get_content_type() != "application/json"):
+                return self.send_error(403)
+            try:
+                n = int(self.headers.get("Content-Length", 0))
+                if not 0 < n <= 2048:
+                    return self.send_error(413)
+                consulta = json.loads(self.rfile.read(n))
+                body = json.dumps(buscar_corpus(consulta, db)).encode()
+            except (ValueError, RecursionError, sqlite3.Error):
+                return self.send_error(400)
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(body)
+
         def do_GET(self):
             if self.headers.get("Host") not in (f"127.0.0.1:{port}", f"localhost:{port}"):
                 return self.send_error(403)
@@ -428,6 +466,9 @@ def serve(port):
                         build(local=True)
                         state["stamp"] = stamp()
                     body = (WEB/"dist/local.html").read_bytes()
+                    if corpus:
+                        body = body.replace(b"<body>", b'<body data-corpus="local">', 1)
+                        body = body.replace(b"base-uri ", b"connect-src 'self'; base-uri ", 1)
             except (SystemExit, subprocess.CalledProcessError, OSError) as exc:
                 print(exc, flush=True)
                 return self.send_error(503, "Revisa la terminal")
@@ -507,7 +548,7 @@ def _nombres(nodes):
     return nombres
 
 
-def obsidian():
+def obsidian(puerto=4321):
     """Genera explorar/: una nota por tema con [[enlaces]] al padre y a los hijos, para el grafo de Obsidian."""
     from urllib.parse import quote
     nodes, order = load()
@@ -572,6 +613,7 @@ def obsidian():
         cuerpo = [f"# {texto(titulo)}", ""]
         if n["en"] and n["en"] != n["t"]:
             cuerpo += [f"*{texto(n['en'])}*", ""]
+        cuerpo += [f"[Abrir en el Atlas local](http://127.0.0.1:{puerto}/#/{quote(k)})", ""]
         if ruta:
             cuerpo += ["Ruta: " + " › ".join(enlace(r) for r in ruta), ""]
         if n["k"] == "area":
@@ -659,15 +701,26 @@ def main():
     t.add_argument("--nivel", "-L", type=int, help="profundidad máxima que se muestra")
     t.add_argument("--hasta", type=int, choices=range(1, 6), help="oculta los niveles de estudio superiores")
     w = sub.add_parser("web", help="abre la biblioteca en el navegador local")
+    w.add_argument("--corpus", action="store_true", help="buscar en el índice local de documentos")
     w.add_argument("--puerto", type=int, default=4321)
     sub.add_parser("construir", help="genera web/dist/index.html")
     sub.add_parser("validar", help="comprueba el temario")
-    sub.add_parser("obsidian", help="genera explorar/: una nota enlazada por tema para Obsidian")
+    obs = sub.add_parser("obsidian", help="genera explorar/: una nota enlazada por tema para Obsidian")
+    obs.add_argument("--puerto", type=int, default=4321)
     r = sub.add_parser("ruta", help="ordena los requisitos de uno o varios destinos")
     r.add_argument("temas", nargs="+")
     r.add_argument("--sugeridas", action="store_true")
     sub.add_parser("cobertura", help="audita relaciones por concepto en CSV")
+    ex = sub.add_parser("exportar", help="exporta el índice público en JSON, Markdown, CSV y GraphML")
+    ex.add_argument("tema", nargs="?", help="identificador de una rama opcional")
     args = ap.parse_args()
+    if args.cmd == "exportar":
+        import exportar
+        try:
+            print(exportar.generar(sys.modules[__name__], args.tema, ROOT / "generado/exportaciones"))
+        except ValueError as exc:
+            ap.error(str(exc))
+        return
     if args.cmd in ("ruta", "cobertura"):
         import csv
         import semantica
@@ -687,13 +740,13 @@ def main():
     if args.cmd == "tree":
         tree(args)
     elif args.cmd == "web":
-        serve(args.puerto)
+        serve(args.puerto, args.corpus)
     elif args.cmd == "construir":
         print(f"Web lista · {build().relative_to(ROOT)}")
     elif args.cmd == "validar":
         validate()
     elif args.cmd == "obsidian":
-        obsidian()
+        obsidian(args.puerto)
     else:
         ap.print_help()
 

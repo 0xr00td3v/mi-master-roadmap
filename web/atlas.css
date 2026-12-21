@@ -235,3 +235,21 @@ li > .toc > li > a { font-size: 16px; }
 .red-lista small { display: block; }
 .red-lista em { margin: 0 .25rem; }
 .red-pasos { border-left: 3px solid var(--enlace); background: var(--suave); padding: .75rem 2rem; }
+
+/* Búsqueda y navegación por teclado */
+#saltar, #estado-busqueda { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+#saltar:focus { width:auto; height:auto; clip-path:none; z-index:20; padding:10px; }
+#arbol .fila button { width:24px; min-height:24px; }
+#arbol .fila a { min-height:24px; min-width:0; overflow-wrap:anywhere; }
+#q, :is(#consulta, #consulta-local) input, :is(#consulta, #consulta-local) button { background:var(--fondo); color:var(--texto); border:1px solid var(--tenue); font:inherit; padding:7px; }
+#q::placeholder { color:var(--tenue); opacity:1; }
+#resultados a { overflow-wrap:anywhere; border-left:3px solid transparent; }
+#resultados a[aria-selected=true] { border-left-color:var(--enlace); text-decoration:underline; }
+.avanzada { display:block; font-size:.9rem; padding:4px 0; }
+:is(#consulta, #consulta-local) { display:flex; flex-wrap:wrap; gap:6px; margin:1em 0; }
+:is(#consulta, #consulta-local) input { flex:1; min-width:0; }
+.hallazgos > li, .biblio li.destacada { padding:10px 6px; border-bottom:1px solid var(--linea); }
+.hallazgos small { display:block; color:var(--tenue); }
+.biblio li.destacada { background:var(--suave); border-left:3px solid var(--enlace); }
+#relaciones li > a, .toc li > a, .hallazgos li a { display:inline-block; min-height:24px; min-width:24px; max-width:100%; overflow-wrap:anywhere; }
+#arbol .colapsar { min-height:24px; }

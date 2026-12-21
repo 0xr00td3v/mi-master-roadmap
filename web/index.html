@@ -10,6 +10,7 @@
 <style>/*ESTILOS*/</style>
 </head>
 <body>
+<button id="saltar">Saltar al contenido</button>
 <button type="button" id="ver-arbol" aria-controls="lateral" aria-expanded="false">☰ Temario</button>
 <div class="documento">
   <nav id="lateral" aria-label="Temario">
@@ -21,8 +22,10 @@
       <option value="auto">Sistema</option><option value="claro">Claro</option>
       <option value="noche">Noche</option><option value="oled">OLED</option>
     </select>
-    <form id="buscar" role="search"><input id="q" type="search" placeholder="Buscar tema…" aria-label="Buscar tema" autocomplete="off"></form>
-    <div id="resultados" hidden></div>
+    <form id="buscar" role="search"><input id="q" type="text" role="combobox" aria-controls="resultados" aria-autocomplete="list" aria-expanded="false" maxlength="256" placeholder="Buscar temas y fuentes…" aria-label="Buscar temas y fuentes" autocomplete="off"></form>
+    <div id="resultados" role="listbox" aria-label="Resultados" hidden></div>
+    <span id="estado-busqueda" role="status"></span>
+    <a href="#/-/buscar" class="avanzada">Búsqueda avanzada</a>
     <a href="#/-/mapa" class="ver-mapa">◎ Mapa completo</a>
     <a href="#/-/red" id="ver-red" class="ver-mapa">↗ Red de conocimiento</a>
     <div id="arbol"></div>
