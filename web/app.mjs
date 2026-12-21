@@ -188,7 +188,7 @@ function fuentes(t) {
     ['YouTube · conferencias', busca('https://www.youtube.com/results?search_query=', en + ' lecture')],
   ]
 }
-const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${T[k].t}\n\n## Observar\n\n## Cuestionar\n\n## Investigar\n\n## Experimentar\n\n## Comprender\n`
+const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${T[k].t}\n\nTema: [[${T[k].o || T[k].t}]]\n\n## Observar\n\n## Cuestionar\n\n## Investigar\n\n## Experimentar\n\n## Comprender\n`
 const obsidian = (k) =>
   D.vault
     ? N[k]

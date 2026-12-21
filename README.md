@@ -21,6 +21,7 @@ python3 atlas.py tree 19 -L 2           # un área por su número
 python3 atlas.py tree CPU --hasta 2     # solo los niveles 1 y 2 de estudio
 python3 atlas.py validar             # comprueba el temario
 python3 atlas.py construir           # web/dist/index.html, un archivo suelto
+python3 atlas.py obsidian            # una nota enlazada por tema en explorar/, para el grafo de Obsidian
 ```
 
 La web necesita Node.js 22+ la primera vez, para instalar sus dos dependencias. Abre esta carpeta en Obsidian como bóveda: tus notas van en `notas/`.
@@ -28,6 +29,18 @@ La web necesita Node.js 22+ la primera vez, para instalar sus dos dependencias. 
 ## Cobertura y trazabilidad
 
 Consulta la [matriz de cobertura](docs/cobertura.md), la [guía de Stanford](docs/stanford.md), el [índice de lenguajes y formatos](docs/lenguajes.md) y el [informe del temario](docs/informe-temario.md).
+
+## En Obsidian
+
+Abre esta carpeta como bóveda y ejecuta `python3 atlas.py obsidian`. Crea `explorar/`, con una nota por tema (18.806):
+
+- carpetas por grupo, área y subtema;
+- `[[enlaces]]` a la ruta completa y a los subtemas, que forman el árbol en el grafo;
+- el nombre en inglés como alias;
+- etiquetas `#grupo/…`, `#area/NN` y `#nivel/N-…`, con un color por grupo en el grafo;
+- enlaces para investigar y un botón para crear tu nota en `notas/`.
+
+Empieza por `explorar/Ciencias de la computación.md`. La carpeta se rehace entera cada vez que ejecutas el comando y no se sube a git, así que no escribas en ella: tus notas van en `notas/`, y cada una enlaza de vuelta a su tema. Con casi 19.000 notas, el grafo global es pesado; el grafo local de una nota (con profundidad 2 o 3) es la forma cómoda de explorarlo.
 
 ## Estructura
 

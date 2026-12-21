@@ -18,6 +18,7 @@ Tus notas viven en notas/<id>.md (Obsidian). La web solo presenta.
     python3 atlas.py web [--puerto N]                    la biblioteca en http://127.0.0.1:4321/
     python3 atlas.py construir                           web/dist/index.html, un archivo suelto
     python3 atlas.py validar                             comprueba el temario
+    python3 atlas.py obsidian                            una nota enlazada por tema en explorar/
 """
 import argparse
 import signal
@@ -38,6 +39,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 TEMARIO = ROOT/"temario"
 NOTAS = ROOT/"notas"
+EXPLORAR = ROOT/"explorar"
 WEB = ROOT/"web"
 RAIZ = dict(id="ciencias-de-la-computacion", t="Ciencias de la computación", en="Computer science")
 ITEM = re.compile(r"^( *)- (.+?)\s*$")
@@ -272,6 +274,7 @@ def markdown(text):
 
 def data(local=False):
     nodes, order = load()
+    nombres = _nombres(nodes)
     temas = {}
     for k, n in nodes.items():
         t = dict(t=n["t"], en=n["en"], p=n["padre"], h=n["hijos"], d=n["prof"], k=n["k"], a=n["a"])
@@ -279,6 +282,8 @@ def data(local=False):
             t["n"] = n["n"]
         if "meta" in n:
             t["m"] = n["meta"]
+        if nombres[k] != n["t"]:
+            t["o"] = nombres[k]
         temas[k] = t
     pages = {}
     for f in sorted(TEMARIO.glob("_*.md")):
@@ -369,6 +374,151 @@ def validate():
     return nodes
 
 
+# ---------- Vista para Obsidian: una nota por tema, enlazada con su padre y sus hijos ----------
+
+PALETA = ["#3366cc", "#14866d", "#ac6600", "#9c27b0", "#dd3333", "#00838f",
+          "#6d4c41", "#5c6bc0", "#7cb342", "#c2185b", "#455a64", "#ef6c00"]
+PROHIBIDOS = re.compile(r'[\\/:*?"<>|#^\[\]]')
+PLANTILLA = "---\ntema: {id}\nestado: investigando\n---\n# {t}\n\nTema: [[{o}]]\n\n## Observar\n\n## Cuestionar\n\n## Investigar\n\n## Experimentar\n\n## Comprender\n"
+
+
+def _nombres(nodes):
+    """Un nombre de archivo legible y único por tema: el título, y si se repite, «Título (Padre)»."""
+    def base(n):
+        t = PROHIBIDOS.sub("-", n["t"]).strip(" .")
+        if n["k"] == "area":
+            return f"{n['a']} {t}"
+        if n["k"] == "grupo":
+            return f"{n['orden']:02d} {t}"
+        return t
+    grupos = nodes[RAIZ["id"]]["hijos"]
+    for i, g in enumerate(grupos, 1):
+        nodes[g]["orden"] = i
+    limpio = {k: base(n) or k for k, n in nodes.items()}
+    cuenta = {}
+    for v in limpio.values():
+        cuenta[v.lower()] = cuenta.get(v.lower(), 0) + 1
+    nombres, usados = {}, set()
+    for k, n in nodes.items():
+        nombre = limpio[k]
+        if cuenta[nombre.lower()] > 1 and n["padre"]:
+            nombre = f"{nombre} ({limpio[n['padre']]})"
+        if nombre.lower() in usados:
+            nombre = f"{nombre} · {k}"
+        usados.add(nombre.lower())
+        nombres[k] = nombre
+    return nombres
+
+
+def obsidian():
+    """Genera explorar/: una nota por tema con [[enlaces]] al padre y a los hijos, para el grafo de Obsidian."""
+    from urllib.parse import quote
+    nodes, order = load()
+    src = fuentes()
+    mias = notes()
+    nombre = _nombres(nodes)
+    marca = EXPLORAR/".generado-por-atlas"
+    if EXPLORAR.exists():
+        if not marca.exists():
+            raise SystemExit(f"{EXPLORAR} existe y no lo generó atlas.py; no lo toco.")
+        shutil.rmtree(EXPLORAR)
+    vault = quote(ROOT.name)
+    grupo_de, carpeta = {}, {}
+    for k in order:
+        n = nodes[k]
+        if n["k"] == "grupo":
+            grupo_de[k] = len([x for x in grupo_de if nodes[x]["k"] == "grupo"]) + 1
+        elif n["padre"]:
+            grupo_de[k] = grupo_de.get(n["padre"], 0)
+        # carpetas hasta el subtema; lo que hay debajo vive en la carpeta de su subtema
+        if n["k"] in ("raiz",):
+            carpeta[k] = EXPLORAR
+        elif n["k"] in ("grupo", "area", "subtema"):
+            carpeta[k] = carpeta[n["padre"]]/nombre[k]
+        else:
+            carpeta[k] = carpeta[n["padre"]]
+    enlace = lambda k: f"[[{nombre[k]}]]"
+
+    def tag(t):
+        return slug(t)[:60]
+    for k in order:
+        n = nodes[k]
+        d = carpeta[k]
+        d.mkdir(parents=True, exist_ok=True)
+        ruta, x = [], n["padre"]
+        while x:
+            ruta.insert(0, x)
+            x = nodes[x]["padre"]
+        tags = []
+        if grupo_de.get(k):
+            g = next(r for r in ruta + [k] if nodes[r]["k"] == "grupo")
+            tags.append(f"grupo/{tag(nodes[g]['t'])}")
+        if n.get("a"):
+            tags.append(f"area/{n['a']}")
+        if n["k"] == "nivel":
+            tags.append(f"nivel/{n['n']}-{tag(NIVELES[n['n']])}")
+        tags.append(f"tipo/{n['k']}")
+        front = ["---", f"tema: {k}", f"tipo: {n['k']}"]
+        if n["en"] and n["en"] != n["t"]:
+            front.append(f"aliases: [{json.dumps(n['en'], ensure_ascii=False)}]")
+        if "n" in n:
+            front.append(f"nivel: {n['n']} {NIVELES[n['n']]}")
+        if k in mias:
+            front.append(f"estado: {mias[k]['estado']}")
+        front.append("tags: [" + ", ".join(tags) + "]")
+        front.append("---")
+        titulo = n["t"] if n["k"] != "area" else f"{n['a']} · {n['t']}"
+        cuerpo = [f"# {titulo}", ""]
+        if n["en"] and n["en"] != n["t"]:
+            cuerpo += [f"*{n['en']}*", ""]
+        if ruta:
+            cuerpo += ["Ruta: " + " › ".join(enlace(r) for r in ruta), ""]
+        if n["k"] == "area":
+            m = n.get("meta", {})
+            areas = {nodes[x]["a"]: x for x in nodes if nodes[x]["k"] == "area"}
+            base = " · ".join(enlace(areas[b]) for b in m.get("base", []) if b in areas) or "Entrada libre"
+            cuerpo += [f"**Base recomendada** · {base}" + (f". {m['nota']}" if m.get("nota") else ""), ""]
+            if m.get("prueba"):
+                cuerpo += [f"**Prueba de dominio** · {m['prueba']}", ""]
+            mats = [f"- [{src[s]['t']}]({src[s]['u']})" for s in m.get("materiales", []) if s in src]
+            if mats:
+                cuerpo += ["## Materiales", "", *mats, ""]
+        if n["hijos"]:
+            niveles = [c for c in n["hijos"] if nodes[c]["k"] == "nivel"]
+            otros = [c for c in n["hijos"] if nodes[c]["k"] != "nivel"]
+            if niveles:
+                cuerpo += ["## Itinerario", ""] + [f"{nodes[c]['n']}. {enlace(c)}" for c in niveles] + [""]
+            if otros:
+                cuerpo += ["## Contenido", ""] + [f"- {enlace(c)}" for c in otros] + [""]
+        q = quote(n["en"] or n["t"])
+        cuerpo += ["## Investigar", "",
+                   f"[Wikipedia en español](https://es.wikipedia.org/w/index.php?search={quote(n['t'])}) · "
+                   f"[Wikipedia en inglés](https://en.wikipedia.org/w/index.php?search={q}) · "
+                   f"[arXiv](https://arxiv.org/search/?query={q}&searchtype=all) · "
+                   f"[Semantic Scholar](https://www.semanticscholar.org/search?q={q})", ""]
+        if k in mias:
+            cuerpo += [f"**Mi nota** · [[notas/{k}|Abrir mi nota]] · estado: {mias[k]['estado']}", ""]
+        elif n["k"] != "raiz":
+            contenido = quote(PLANTILLA.format(id=k, t=n["t"], o=nombre[k]))
+            cuerpo += [f"**Mi nota** · [Crear mi nota](obsidian://new?vault={vault}&file=notas%2F{quote(k)}&content={contenido})", ""]
+        (d/f"{nombre[k]}.md").write_text("\n".join(front + cuerpo), encoding="utf8")
+    marca.write_text("Carpeta generada por `python3 atlas.py obsidian`. Se borra y se rehace entera; no escribas aquí.\n")
+    _colores_obsidian(nodes)
+    print(f"Obsidian · {len(order)} notas en {EXPLORAR.relative_to(ROOT)}/ · ábrelas desde «{nombre[RAIZ['id']]}»")
+
+
+def _colores_obsidian(nodes):
+    """Un color por grupo en el grafo de Obsidian (si existe .obsidian/graph.json)."""
+    f = ROOT/".obsidian"/"graph.json"
+    if not f.exists():
+        return
+    cfg = json.loads(f.read_text(encoding="utf8"))
+    grupos = [nodes[g]["t"] for g in nodes[RAIZ["id"]]["hijos"]]
+    cfg["colorGroups"] = [{"query": f"tag:#grupo/{slug(t)[:60]}", "color": {"a": 1, "rgb": int(PALETA[i % len(PALETA)][1:], 16)}}
+                          for i, t in enumerate(grupos)]
+    f.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+
+
 def main():
     if hasattr(signal, "SIGPIPE"):
         signal.signal(signal.SIGPIPE, signal.SIG_DFL)
@@ -382,6 +532,7 @@ def main():
     w.add_argument("--puerto", type=int, default=4321)
     sub.add_parser("construir", help="genera web/dist/index.html")
     sub.add_parser("validar", help="comprueba el temario")
+    sub.add_parser("obsidian", help="genera explorar/: una nota enlazada por tema para Obsidian")
     args = ap.parse_args()
     if args.cmd == "tree":
         tree(args)
@@ -391,6 +542,8 @@ def main():
         print(f"Web lista · {build().relative_to(ROOT)}")
     elif args.cmd == "validar":
         validate()
+    elif args.cmd == "obsidian":
+        obsidian()
     else:
         ap.print_help()
 
