@@ -468,9 +468,10 @@ def obsidian():
         front.append("tags: [" + ", ".join(tags) + "]")
         front.append("---")
         titulo = n["t"] if n["k"] != "area" else f"{n['a']} · {n['t']}"
-        cuerpo = [f"# {titulo}", ""]
+        texto = lambda x: x.replace("[", "\\[").replace("]", "\\]")  # que «[[…]]» de un título no sea un enlace
+        cuerpo = [f"# {texto(titulo)}", ""]
         if n["en"] and n["en"] != n["t"]:
-            cuerpo += [f"*{n['en']}*", ""]
+            cuerpo += [f"*{texto(n['en'])}*", ""]
         if ruta:
             cuerpo += ["Ruta: " + " › ".join(enlace(r) for r in ruta), ""]
         if n["k"] == "area":
