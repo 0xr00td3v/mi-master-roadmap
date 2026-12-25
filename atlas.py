@@ -21,6 +21,7 @@ Tus notas viven en notas/ (Obsidian). La web solo presenta.
     python3 atlas.py obsidian                            índice compacto en explorar/
 """
 import argparse
+import base64
 import signal
 import html
 import json
@@ -383,7 +384,7 @@ def data():
 def build(out=None):
     if not shutil.which("node"):
         raise SystemExit("Instala Node.js 22+ para construir la web.")
-    if not all((WEB/"node_modules"/d/"package.json").exists() for d in ("esbuild", "d3-force", "markdown-it")):
+    if not all((WEB/"node_modules"/d/"package.json").exists() for d in json.loads((WEB/"package.json").read_text())["dependencies"]):
         subprocess.run(["npm", "ci", "--ignore-scripts", "--no-fund", "--no-audit"], cwd=WEB, check=True)
     target = out or WEB/"dist"/"index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -412,6 +413,38 @@ def buscar_corpus(consulta, db):
     return resultados
 
 
+def vista_datos(tipo, body):
+    import csv
+    import io
+    from itertools import islice
+    if len(body) > 2000000:
+        raise ValueError("Archivo demasiado grande para la vista previa")
+    texto = body.decode("utf-8-sig")
+    if tipo == "text/csv":
+        try:
+            filas = list(islice(csv.reader(io.StringIO(texto)), 51))
+        except csv.Error as exc:
+            raise ValueError("CSV inválido") from exc
+    else:
+        datos = json.loads(texto)
+        if isinstance(datos, dict):
+            filas = [["Propiedad", "Valor"], *list(datos.items())[:50]]
+        elif isinstance(datos, list):
+            filas = [["Índice", "Valor"], *list(enumerate(datos[:50]))]
+        else:
+            raise ValueError("Se esperaba tabla")
+    return json.dumps([[str(x)[:500] for x in fila[:20]] for fila in filas]).encode()
+
+
+def estilos_matematicos():
+    dist = WEB / "node_modules/katex/dist"
+    def fuente(m):
+        data = base64.b64encode((dist / "fonts" / m[1]).read_bytes()).decode()
+        return f'src:url(data:font/woff2;base64,{data}) format("woff2")'
+    css = (dist / "katex.min.css").read_text(encoding="utf8")
+    return re.sub(r"src:url\(fonts/([\w-]+\.woff2)\)[^}]*", fuente, css).encode()
+
+
 class PaginaLocal:
     """La página base nunca recibe textos. Las rutas privadas leen por identidad."""
     def __init__(self, corpus=False):
@@ -428,7 +461,8 @@ class PaginaLocal:
                 pagina = build(out=Path(tmp)/"base.html").read_bytes()
             atributos = b' data-corpus="local"' if self.corpus else b''
             pagina = pagina.replace(b"<body>", b'<body data-local="true"' + atributos + b'>', 1)
-            pagina = pagina.replace(b"base-uri ", b"connect-src 'self'; base-uri ", 1)
+            pagina = pagina.replace(b"base-uri ", b"connect-src 'self'; font-src data:; base-uri ", 1)
+            pagina = pagina.replace(b"</style>", estilos_matematicos() + b"</style>", 1)
             pagina = pagina.replace(b"img-src data:", b"img-src data: 'self'", 1)
             if firma != stamp():
                 raise OSError("Catálogo en actualización")
@@ -441,6 +475,21 @@ class PaginaLocal:
             self.pagina = pagina
             self.firma = firma
         return self.pagina
+
+    def red_personal(self):
+        from vault import propiedades
+        inv = self.inventario
+        if getattr(inv, "red_version", None) != inv.version:
+            notas = [dict(n, cuerpo=propiedades(inv.documento(n["id"]))[1])
+                     for n in inv.notas.values()]
+            datos = dict(notas=notas, recursos=list(inv.adjuntos.values()), catalogo=list(self.destinos))
+            proceso = subprocess.run(["node", "indexar.mjs"], cwd=WEB, timeout=25, check=True,
+                                     input=json.dumps(datos).encode(), capture_output=True)
+            if inv.archivos() != inv.firmas:
+                raise OSError("Inventario en actualización")
+            inv.red = json.loads(proceso.stdout)
+            inv.red_version = inv.version
+        return inv.red
 
     def articulo(self, ident):
         inv = self.inventario
@@ -472,7 +521,7 @@ class PaginaLocal:
             return revision
         if ruta == "/api/indice":
             return dict(**revision, vault=ROOT.name, notas=list(inv.notas.values()),
-                        errores=inv.errores)
+                        errores=inv.errores, red=self.red_personal())
         if ruta.startswith("/api/notas/"):
             return dict(**revision, html=self.articulo(ruta.removeprefix("/api/notas/")))
         if ruta.startswith("/api/recursos/"):
@@ -550,6 +599,9 @@ def serve(port, corpus=False):
                 with lock:
                     if recurso:
                         tipo, body = pagina.consultar(ruta)
+                        if urlsplit(self.path).query == "vista=1" and tipo in ("text/csv", "application/json"):
+                            body = vista_datos(tipo, body)
+                            tipo = "application/json"
                     elif ruta.startswith("/api/"):
                         tipo = "application/json; charset=utf-8"
                         body = json.dumps(pagina.consultar(ruta), ensure_ascii=False).encode()
@@ -558,7 +610,7 @@ def serve(port, corpus=False):
                         body = pagina.render()
             except KeyError:
                 return self.send_error(404)
-            except (SystemExit, subprocess.SubprocessError, OSError, ValueError):
+            except (SystemExit, subprocess.SubprocessError, OSError, ValueError, RecursionError):
                 return self.send_error(503, "No se pudo completar la lectura")
             self.send_response(200)
             self.send_header("Content-Type", tipo)

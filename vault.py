@@ -10,7 +10,7 @@ from pathlib import Path
 import yaml
 
 CABECERA = re.compile(r"\A---[ \t]*\r?\n(.*?)^---[ \t]*(?:\r?\n|$)", re.M | re.S)
-RECURSOS = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+RECURSOS = {".excalidraw": "application/x-excalidraw", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
             ".webp": "image/webp", ".gif": "image/gif", ".csv": "text/csv",
             ".json": "application/json", ".pdf": "application/pdf"}
 
@@ -114,10 +114,10 @@ class Inventario:
                 dirs[:] = sorted(x for x in dirs if not x.startswith(".") and not (d/x).is_symlink())
                 for nombre in sorted(nombres):
                     p = d/nombre
-                    nota = base == self.raiz and p.suffix.lower() == ".md"
-                    if p == self.raiz/"README.md" or nombre.endswith(".excalidraw.md"):
+                    nota = base == self.raiz and p.suffix.lower() == ".md" and not nombre.endswith(".excalidraw.md")
+                    if p == self.raiz/"README.md":
                         continue
-                    if (nota or p.suffix.lower() in RECURSOS) and autorizado(p, base):
+                    if (nota or nombre.endswith(".excalidraw.md") or p.suffix.lower() in RECURSOS) and autorizado(p, base):
                         resultado[p] = (base, firma(p))
         return resultado
 
@@ -129,9 +129,10 @@ class Inventario:
         notas, adjuntos, errores, cache = [], {}, [], {}
         for p, (base, marca) in archivos.items():
             ruta = p.relative_to(base).as_posix()
-            if p.suffix.lower() != ".md":
+            extension = ".excalidraw" if ruta.endswith(".excalidraw.md") else p.suffix.lower()
+            if extension != ".md":
                 clave = huella(f"{base.name}/{ruta}/{marca}".encode())
-                adjuntos[clave] = dict(id=clave, ruta=f"{base.name}/{ruta}", tipo=RECURSOS[p.suffix.lower()])
+                adjuntos[clave] = dict(id=clave, ruta=f"{base.name}/{ruta}", tipo=RECURSOS[extension], fecha=marca[3]//1000000)
                 continue
             try:
                 llave = (p, marca)

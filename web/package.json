@@ -5,6 +5,11 @@
   "dependencies": {
     "d3-force": "3.0.1",
     "esbuild": "0.28.2",
-    "markdown-it": "15.2.0"
+    "highlight.js": "11.13.0",
+    "katex": "0.19.2",
+    "lz-string": "1.5.0",
+    "markdown-it": "15.2.0",
+    "markdown-it-footnote": "4.1.0",
+    "markdown-it-texmath": "1.0.0"
   }
 }

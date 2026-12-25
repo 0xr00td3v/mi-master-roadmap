@@ -1,6 +1,8 @@
+import { ciencia } from './ciencia.mjs'
 import MarkdownIt from 'markdown-it'
 
 const md = new MarkdownIt({ html: false, breaks: true, linkify: false })
+ciencia(md)
 // Los enlaces locales solo pueden apuntar a resultados del índice autorizado.
 const externo = url => /^(?:https?:\/\/|mailto:)/i.test(url)
 md.validateLink = url => externo(url) || !/^(?:[a-z][\w+.-]*:|\/\/)/i.test(url)
@@ -38,13 +40,16 @@ md.inline.ruler.before('link', 'enlace_atlas', (estado, silencio) => {
   const id = !r && estado.env.resolver(nombre)
   if (!id && !r?.href) return false
   if (!silencio) {
-    if (m[1] && r?.imagen) {
+    if (m[1] && r?.tipo && !r.imagen) {
+      const ficha = estado.push('recurso','span',0)
+      ficha.meta = {href:r.href, tipo:r.tipo, nombre}
+    } else if (m[1] && r?.imagen) {
       const img = estado.push('image','img',0)
       img.attrSet('src',m[2])
       img.content = m[3] || nombre
     } else {
       const link = estado.push('link_open', 'a', 1)
-      link.meta = {interno:true}
+      link.meta = {interno:true, original:m[2]}
       link.attrSet('href',r?.href || '#/'+encodeURIComponent(id))
       estado.push('text', '', 0).content = m[3] || nombre
       estado.push('link_close', 'a', -1)
@@ -53,6 +58,11 @@ md.inline.ruler.before('link', 'enlace_atlas', (estado, silencio) => {
   estado.pos += m[0].length
   return true
 })
+
+md.renderer.rules.recurso = (tokens,i) => {
+  const {href,tipo,nombre} = tokens[i].meta
+  return `<span class="adjunto" data-tipo="${esc(tipo)}"><a href="${esc(href)}">${esc(nombre)}</a></span>`
+}
 
 export function cuerpoNota(texto, tema) {
   const titulo = '# ' + tema.t
@@ -85,4 +95,9 @@ export function renderNota(texto, tema, resolver, archivo) {
     }
   }
   return md.renderer.render(tokens, md.options, env)
+}
+
+// Solo la estructura del Markdown. No se renderizan ni ejecutan bloques de código.
+export function tokensNota(cuerpo) {
+  return md.parse(cuerpo, {resolver:()=> 'pendiente'})
 }

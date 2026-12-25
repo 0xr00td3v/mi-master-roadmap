@@ -260,3 +260,14 @@ li > .toc > li > a { font-size: 16px; }
 .nota blockquote { margin-inline:0; padding-left:1rem; border-left:3px solid var(--enlace); }
 .nota :is(h1,h2,h3,h4,h5,h6) { margin:1.4em 0 .4em; }
 .nota img { max-width:100%; height:auto; }
+.nota .katex-display, .nota details { overflow:auto; }
+.nota .hljs-keyword,.nota .hljs-title { color:var(--enlace); font-weight:bold }
+.nota .hljs-string,.nota .hljs-number { color:var(--ok) }
+.nota .hljs-comment { color:var(--tenue); font-style:italic }
+.nota figure { margin:1.2rem 0; padding:1rem; border-block:1px solid var(--linea) }
+.nota canvas { display:block; max-width:100%; margin:auto }
+.nota canvas.ampliada { max-width:none }
+.nota .modelo label { display:inline-block; margin:.2rem }
+.nota .modelo input { width:6rem }
+.nota .adjunto + table { display:block; max-height:20rem; overflow:auto }
+.nota figcaption, .nota summary { color:var(--enlace); font-weight:bold }

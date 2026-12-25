@@ -1,3 +1,5 @@
+import { activar } from './experimentos.mjs'
+import { tipos } from './vocabulario.mjs'
 const url = id => '#/-/nota?id=' + encodeURIComponent(id)
 const api = async (ruta, signal) => {
   const respuesta = await fetch('/api/' + ruta, {
@@ -102,6 +104,18 @@ export function documentos({T, N, esc, enlace, actualizar}) {
     if (activo) input.focus({preventScroll:true})
   }
 
+  function conexiones(n) {
+    const filas = indice.red.aristas.filter(e=>e.a===n.id || e.b===n.id).map(e=>{
+      const directa=e.a===n.id
+      const otra=indice.notas.find(x=>x.id===(directa?e.b:e.a))
+      const tipo=tipos[e.r]
+      return `<li><span title="${esc(tipo.definicion)}">${esc(directa?tipo.directa:tipo.inversa)}</span> · ${vinculo(otra)}${e.contexto?' — '+esc(e.contexto):''}</li>`
+    })
+    const avisos=indice.red.avisos.filter(a=>a.id===n.id).map(a=>'<li>'+esc(a.mensaje)+'</li>')
+    return (filas.length?'<h2>Relaciones y enlaces entrantes</h2><ul>'+filas.join('')+'</ul>':'') +
+      (avisos.length?'<details open><summary>Por revisar</summary><ul>'+avisos.join('')+'</ul></details>':'')
+  }
+
   async function ver(panel, tema, plantilla, cambio=false) {
     peticion?.abort()
     if (!panel || !indice) return
@@ -141,6 +155,8 @@ export function documentos({T, N, esc, enlace, actualizar}) {
       panel.innerHTML = (tema ? '<p class="en">Apunte · '+vinculo(n)+'</p>' :
         '<h1>'+esc(n.titulo)+'</h1><p class="en">'+temas+'</p>') +
         '<article class="nota md">'+html+'</article><p><a class="boton" href="'+esc(abrir(n))+'">Abrir mi nota en Obsidian</a></p>'
+      panel.insertAdjacentHTML('beforeend',conexiones(n))
+      activar(panel,controller.signal)
       if (!tema) document.title = n.titulo + ' · Atlas'
       const seccion = params.get('seccion')
       if (cambio && !seccion) scrollTo(0,y)
