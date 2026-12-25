@@ -16,12 +16,12 @@ Para distinguir títulos repetidos añade el contexto al buscador, por ejemplo `
 
 ## Escribir y ver los cambios
 
-1. Arranca `python3 atlas.py web` y abre el tema en la web local.
-2. Pulsa **Crear mi nota en Obsidian** o **Abrir mi nota en Obsidian**. Si estás en el índice de Obsidian, utiliza el enlace **Mi nota** del tema.
-3. Escribe en `notas/<id>.md`. Puedes comenzar con texto libre y añadir títulos, listas, tablas, enlaces y bloques de código. La plantilla solo identifica el tema y su estado, con un enlace de vuelta al índice.
-4. Guarda el archivo y recarga la página local. El servidor vuelve a leer tus notas en cada petición. No necesitas regenerar el índice ni reiniciar el servidor al editar.
+1. Con Python 3.10+ y Node 22+, instala el lector YAML en tu entorno con `python3 -m pip install -r requirements.txt`. Ejecuta `npm ci --prefix web --ignore-scripts` si faltan dependencias web.
+2. Abre esta carpeta como bóveda en Obsidian. Arranca `python3 atlas.py web` y abre el enlace local. **Apuntes** muestra también los documentos sin tema. En un tema puedes abrir la nota vinculada o crearla en Obsidian.
+3. Escribe libremente en `notas/` o sus subcarpetas. Guarda para actualizar la vista local. El nombre del archivo sigue vinculando las notas antiguas en la raíz. La propiedad opcional `tema: [tcp, udp]` asocia un artículo a varias entradas sin duplicarlo.
+4. Para comprobar la asignación de identidad estable ejecuta `python3 atlas.py identificar "carpeta/nota.md"`. Solo escribe si añades `--aplicar`. Revisa antes la [guía de almacenamiento, privacidad y recuperación](docs/documentos.md).
 
-La web respeta el orden de la nota y separa las fuentes del Atlas. Los apartados vacíos de la antigua plantilla completa se ocultan en la vista sin alterar el archivo. Los enlaces internos a temas conocidos funcionan con `[[TCP]]` o `[[TCP|Transporte]]`. Los complementos de Obsidian, las incrustaciones y las imágenes quedan fuera de esta vista. El HTML público excluye los apuntes.
+El HTML público contiene únicamente el catálogo. Los archivos de apuntes ya versionados siguen visibles para quienes tienen acceso al repositorio. No publiques la bóveda completa.
 
 ## Buscar y explorar
 
@@ -56,7 +56,7 @@ Cada ejecución crea una carpeta fechada en `generado/exportaciones/`. Incluye J
 
 ## Investigación documental
 
-Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/investigar.py expediente proc-meminfo`. El expediente reúne lecturas, páginas y referencias para Zotero. Queda en `generado/investigaciones/` y funciona sin conexión por defecto. Consulta la [guía de catálogos, STORM y Co-STORM](docs/plan.md#expedientes-de-investigación).
+Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/investigar.py expediente proc-meminfo`. El expediente reúne lecturas, páginas y referencias para Zotero. Queda en `generado/investigaciones/` y funciona sin conexión por defecto. Consulta la [guía de catálogos](docs/plan.md#expedientes-de-investigación).
 
 ## Red de conocimiento
 
@@ -88,7 +88,7 @@ python3 atlas.py cobertura > cobertura.csv
 python3 atlas.py validar             # comprueba el temario
 python3 -m unittest discover -s tests # pruebas del cargador, la web y la vista de Obsidian
 python3 atlas.py construir           # web/dist/index.html, un archivo suelto
-python3 atlas.py obsidian            # una nota enlazada por tema en explorar/, para el grafo de Obsidian
+python3 atlas.py obsidian            # índice compacto en explorar/
 ```
 
 La web necesita Node.js 22+ la primera vez, para instalar sus dependencias. Abre esta carpeta en Obsidian como bóveda: tus notas van en `notas/`.
@@ -99,7 +99,7 @@ Consulta la [matriz de cobertura](docs/cobertura.md), la [guía de Stanford](doc
 
 ## Fuentes por tema
 
-`herramientas/resolver_fuentes.py` busca para cada tema su artículo exacto de Wikipedia (español e inglés), su elemento de Wikidata y hasta tres artículos científicos de OpenAlex (revisiones primero, luego los más citados). Guarda sugerencias que requieren revisión en `datos/fuentes-temas.json`. La web lo muestra en «Artículos de este tema / Lecturas científicas» y `python3 atlas.py obsidian` lo pone en cada nota como «Fuentes de este tema». Necesita internet:
+`herramientas/resolver_fuentes.py` busca para cada tema su artículo exacto de Wikipedia (español e inglés), su elemento de Wikidata y hasta tres artículos científicos de OpenAlex (revisiones primero, luego los más citados). Guarda sugerencias que requieren revisión en `datos/fuentes-temas.json`. La web lo muestra en «Artículos de este tema / Lecturas científicas» y `python3 atlas.py obsidian` enlaza a los temas desde el índice. Necesita internet:
 
 ```sh
 python3 herramientas/resolver_fuentes.py --limite 300   # prueba corta
@@ -108,15 +108,7 @@ python3 herramientas/resolver_fuentes.py --correo tu@correo   # todos los temas 
 
 ## En Obsidian
 
-Abre esta carpeta como bóveda y ejecuta `python3 atlas.py obsidian`. Crea `explorar/`, con una nota por tema (19.054 incluyendo la raíz):
-
-- carpetas por grupo, área y subtema;
-- `[[enlaces]]` a la ruta completa y a los subtemas, que forman el árbol en el grafo;
-- el nombre en inglés como alias;
-- etiquetas `#grupo/…`, `#area/NN` y `#nivel/N-…`, con un color por grupo en el grafo;
-- enlaces para investigar y un botón para crear tu nota en `notas/`.
-
-Empieza por `explorar/Ciencias de la computación.md`. La carpeta se rehace entera cada vez que ejecutas el comando y no se sube a git, así que no escribas en ella: tus notas van en `notas/`, y cada una enlaza de vuelta a su tema. Con más de 19.000 notas, el grafo global es pesado; el grafo local de una nota (con profundidad 2 o 3) es la forma cómoda de explorarlo.
+El comando opcional `python3 atlas.py obsidian` crea un índice compacto en `explorar/Atlas.md`. Conserva directorios antiguos y personalizaciones del grafo. Si el archivo contiene cambios manuales, la actualización se detiene.
 
 ## Estructura
 
@@ -125,7 +117,7 @@ Empieza por `explorar/Ciencias de la computación.md`. La carpeta se rehace ente
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
 | `temario/_fuentes.md` | Las 718 fuentes numeradas del catálogo |
-| `notas/<id>.md` | Tus notas en Markdown libre, una por tema |
+| `notas/` | Documentos Markdown, con cero, una o varias asociaciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |
 

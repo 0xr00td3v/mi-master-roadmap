@@ -33,3 +33,22 @@ test('los apuntes no ejecutan HTML ni cargan imágenes externas', () => {
   const html = ver('<script>alert(1)</script>\n\n[x](javascript:alert)\n\n![img](https://example.org/i.png)')
   assert.doesNotMatch(html, /<script|href="javascript:|<img/)
 })
+
+import { resolverArchivo } from '../web/enlaces.mjs'
+const actual = {id:'a', ruta:'grupo/actual.md'}
+const indice = {notas:[actual, {id:'b', ruta:'grupo/dos.md',aliases:['Otro']}],
+  recursos:[{id:'imagen', ruta:'recursos/x.png', tipo:'image/png'}]}
+const personal = texto => renderNota(texto,tema,()=>null,n=>resolverArchivo(n,actual,indice))
+
+test('rutas individuales, encabezados, alias y recursos del índice', () => {
+  const html = personal('[[Otro#Título|leer]] [dos](dos.md) ![[recursos/x.png]]')
+  assert.match(html,/nota\?id=b&amp;seccion=T%C3%ADtulo/)
+  assert.match(html,/href="#\/-\/nota\?id=b"/)
+  assert.match(html,/<img src="\/api\/recursos\/imagen"/)
+  assert.doesNotMatch(personal('![[desconocido.png]] [enlace](privado.md) [x](file:///home)'),/href=|src=/)
+})
+test('no decidir entre dos alias iguales', () => {
+  const notas = [...indice.notas, {id:'c',ruta:'tres.md',aliases:['Otro']}]
+  assert.equal(resolverArchivo('Otro',actual,{...indice,notas}).ambiguo,true)
+  assert.match(personal('[[grupo/dos.md]]'),/nota\?id=b/)
+})

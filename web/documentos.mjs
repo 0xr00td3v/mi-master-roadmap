@@ -1,0 +1,160 @@
+const url = id => '#/-/nota?id=' + encodeURIComponent(id)
+const api = async (ruta, signal) => {
+  const respuesta = await fetch('/api/' + ruta, {
+    signal, cache:'no-store', headers:{'X-Atlas':'local'}
+  })
+  if (!respuesta.ok) throw new Error('Lectura no disponible')
+  return respuesta.json()
+}
+
+export function documentos({T, N, esc, enlace, actualizar}) {
+  let indice, peticion, busqueda, ocupado = false
+  const porTema = new Map()
+  const menu = document.createElement('a')
+  menu.className = 'ver-mapa'
+  menu.href = '#/-/apuntes'
+  menu.textContent = 'Apuntes'
+  document.querySelector('#arbol').before(menu)
+  const vinculo = n => `<a href="${url(n.id)}">${esc(n.titulo)}</a>`
+  const abrir = n => 'obsidian://open?' + new URLSearchParams({
+    vault:indice.vault, file:'notas/' + n.ruta
+  }).toString().replaceAll('+','%20')
+
+  async function sincronizar() {
+    if (ocupado || document.hidden) return
+    ocupado = true
+    try {
+      const v = await api('version')
+      if (indice?.catalogo && v.catalogo !== indice.catalogo) {
+        menu.title = 'Catálogo actualizado. Recarga para ver los cambios de la aplicación.'
+        menu.dataset.cambio = 'true'
+      }
+      if (indice?.version === v.version && indice.catalogo === v.catalogo) return
+      indice = await api('indice')
+      porTema.clear()
+      for (const k of Object.keys(N)) delete N[k]
+      for (const n of indice.notas) {
+        for (const k of n.temas) {
+          if (!Object.hasOwn(T,k)) continue
+          if (!porTema.has(k)) porTema.set(k, [])
+          porTema.get(k).push(n)
+          N[k] = porTema.get(k).length === 1 ? n : {estado:'anotado'}
+        }
+      }
+      menu.textContent = 'Apuntes (' + indice.notas.length + ')' + (indice.errores.length ? ' · Revisar' : '')
+      if (menu.dataset.cambio) menu.textContent += ' · Recargar catálogo'
+      actualizar()
+    } catch {
+      if (indice) indice.version = null
+      menu.textContent = 'Apuntes · Sin sincronizar'
+    } finally {
+      ocupado = false
+    }
+  }
+  setInterval(sincronizar, 2000)
+  window.addEventListener('focus', sincronizar)
+  document.addEventListener('visibilitychange', sincronizar)
+
+  function lista(pagina) {
+    const filtro = pagina.querySelector('#filtrar-notas')
+    const valor = filtro?.value || ''
+    const activo = document.activeElement === filtro
+    const texto = pagina.querySelector('#texto-notas')?.checked
+    pagina.innerHTML = '<h1>Apuntes</h1><p class="en">Documentos locales de Obsidian</p>'
+    if (!indice) return
+    pagina.innerHTML += indice.errores.map(e => '<p role="alert">'+esc(e)+'</p>').join('') +
+      '<label>Filtrar por título, alias o ruta <input id="filtrar-notas" type="search" autocomplete="off" maxlength="256"></label> <label><input type="checkbox" id="texto-notas"> Incluir contenido</label><p role="status"></p><ul></ul>'
+    const input = pagina.querySelector('input')
+    input.value = valor
+    const incluir = pagina.querySelector('#texto-notas')
+    incluir.checked = !!texto
+    const estado = pagina.querySelector('[role="status"]')
+    const lista = pagina.querySelector('ul')
+    const pintar = filas => {
+      lista.innerHTML = filas.map(n =>
+        `<li>${vinculo(n)} <small>${esc(n.ruta)}</small></li>`).join('')
+    }
+    input.oninput = incluir.onchange = () => {
+      busqueda?.abort()
+      const q = input.value.trim().toLocaleLowerCase()
+      const coincide = n => [n.titulo,n.ruta,...n.aliases].some(x=>x.toLocaleLowerCase().includes(q))
+      pintar(indice.notas.filter(coincide))
+      estado.textContent = ''
+      if (!incluir.checked || q.length < 2) return
+      const controller = busqueda = new AbortController()
+      const signal = controller.signal
+      setTimeout(async () => {
+        if (signal.aborted || !lista.isConnected) return
+        try {
+          const r = await fetch('/api/buscar', {method:'POST', signal, cache:'no-store',
+            headers:{'X-Atlas':'local','Content-Type':'application/json'},body:JSON.stringify(q)})
+          if (!r.ok) throw new Error()
+          const datos = await r.json()
+          if (signal.aborted || datos.version !== indice.version) return
+          const ids = new Set(datos.ids)
+          pintar(indice.notas.filter(n=>coincide(n) || ids.has(n.id)))
+        } catch {
+          if (!signal.aborted) estado.textContent = 'No se pudo consultar el texto.'
+        }
+      },300)
+    }
+    input.oninput()
+    if (activo) input.focus({preventScroll:true})
+  }
+
+  async function ver(panel, tema, plantilla, cambio=false) {
+    peticion?.abort()
+    if (!panel || !indice) return
+    const params = new URLSearchParams(location.hash.split('?')[1])
+    const notas = tema ? porTema.get(tema) || [] : indice.notas.filter(x => x.id === params.get('id'))
+    if (!notas.length) {
+      if (!tema) {
+        document.title = 'Apuntes · Atlas'
+        panel.textContent = 'Apunte no disponible. Revisa el índice de apuntes.'
+        return
+      }
+      const ruta = tema + '.md'
+      if (indice.errores.length || indice.notas.some(x=>x.ruta === ruta)) {
+        panel.innerHTML = '<a href="#/-/apuntes">Revisar apuntes antes de crear otro</a>'
+        return
+      }
+      const u = new URLSearchParams({vault:indice.vault,file:'notas/'+ruta,content:plantilla(tema)})
+      panel.innerHTML = `<p><a class="boton" href="obsidian://new?${esc(u.toString().replaceAll('+','%20'))}">Crear mi nota en Obsidian</a></p>`
+      return
+    }
+    if (notas.length > 1) {
+      panel.innerHTML = '<h2>Apuntes</h2><ul>' + notas.map(n=>'<li>'+vinculo(n)+'</li>').join('') + '</ul>'
+      return
+    }
+    const n = notas[0]
+    const controller = peticion = new AbortController()
+    try {
+      const datos = await api('notas/'+n.id, controller.signal)
+      if (controller.signal.aborted || !panel.isConnected) return
+      if (datos.version !== indice.version) {
+        indice.version = null
+        return
+      }
+      const html = datos.html
+      const temas = n.temas.filter(k=>Object.hasOwn(T,k)).map(k=>enlace(k)).join(' · ')
+      const y = scrollY
+      panel.innerHTML = (tema ? '<p class="en">Apunte · '+vinculo(n)+'</p>' :
+        '<h1>'+esc(n.titulo)+'</h1><p class="en">'+temas+'</p>') +
+        '<article class="nota md">'+html+'</article><p><a class="boton" href="'+esc(abrir(n))+'">Abrir mi nota en Obsidian</a></p>'
+      if (!tema) document.title = n.titulo + ' · Atlas'
+      const seccion = params.get('seccion')
+      if (cambio && !seccion) scrollTo(0,y)
+      else if (seccion) {
+        const destinos = [...panel.querySelectorAll('h1,h2,h3,h4,h5,h6')].filter(h=>h.textContent===seccion)
+        if (destinos.length === 1) destinos[0].scrollIntoView()
+        else panel.insertAdjacentHTML('afterbegin','<p role="status">Encabezado ambiguo o ausente.</p>')
+      }
+    } catch {
+      if (!controller.signal.aborted) {
+        panel.textContent = 'Apunte no disponible. Reintentando la lectura.'
+        indice.version = null
+      }
+    }
+  }
+  return {sincronizar, lista, ver, cancelar:()=>{ peticion?.abort(); busqueda?.abort() }}
+}

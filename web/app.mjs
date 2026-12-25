@@ -1,5 +1,5 @@
 // Atlas · el contenido personal se escribe en Obsidian.
-import { renderNota } from './notas.mjs'
+import { documentos } from './documentos.mjs'
 import { grafo, colorDe } from './grafo.mjs'
 import { explorador } from './explorador.mjs'
 import { crearBusqueda } from './busqueda.mjs'
@@ -7,15 +7,7 @@ import { mapa } from './mapa.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
 const T = D.temas
-const privado = document.getElementById('datos-locales')
-if (privado) Object.assign(D, JSON.parse(privado.textContent))
 const N = Object.assign(Object.create(null), D.notas)
-let nombresNotas
-function resolverNota(nombre) {
-  if (Object.hasOwn(T, nombre)) return nombre
-  nombresNotas ??= new Map(Object.entries(T).map(([id,t]) => [t.o || t.t, id]))
-  return nombresNotas.get(nombre)
-}
 const anio = document.getElementById('anio')
 if (anio) anio.textContent = new Date().getFullYear()
 const $ = (s) => document.querySelector(s)
@@ -194,26 +186,15 @@ function fuentes(t) {
     ['YouTube · conferencias', busca('https://www.youtube.com/results?search_query=', en + ' lecture')],
   ]
 }
-const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${T[k].t}\n\nTema: [[${T[k].o || T[k].t}]]\n\n`
-const obsidian = (k) =>
-  D.vault
-    ? N[k]
-      ? `obsidian://open?path=${encodeURIComponent(`${D.vault}/notas/${k}.md`)}`
-      : `obsidian://new?path=${encodeURIComponent(`${D.vault}/notas/${k}.md`)}&content=${encodeURIComponent(plantilla(k))}`
-    : null
-
+const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${T[k].t}\n\n`
 function tema(k) {
   const t = T[k]
-  const ruta = camino(k)
-  const nota = renderNota(N[k]?.texto, t, resolverNota)
-  const obs = obsidian(k)
   const ak = areaDe(k)
   const materiales = ak ? T[ak].m?.materiales || [] : []
   pagina.innerHTML = `
     <h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
-    <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${N[k] ? ` · <span class="estado">${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}</span>` : ''}</p>
-    ${nota ? `<article class="nota md">${nota}</article>` : ''}
-    <p>${obs ? `<a class="boton" href="${esc(obs)}">${N[k] ? 'Abrir mi nota en Obsidian' : 'Crear mi nota en Obsidian'}</a>` : `<span class="vacio">Tus notas van en <code>notas/${k}.md</code>. Abre la biblioteca con <code>python3 atlas.py web</code> para crearlas desde aquí.</span>`}</p>
+    <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${local ? '<span class="estado" id="estado-apunte">' : ''}${N[k] ? ` · ${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}` : ''}${local ? '</span>' : ''}</p>
+    ${local ? '<section id="lector"></section>' : '<p><span class="vacio">Abre la biblioteca con <code>python3 atlas.py web</code> para consultar tus apuntes personales en Obsidian.</span></p>'}
     ${contenido(k)}
     ${t.lecturas ? '<p class="sub">Referencias del tema</p><ul>'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
     ${fuentesDelTema(t)}${paginasPDF(t)}
@@ -221,6 +202,7 @@ function tema(k) {
     <p class="sub">Buscar este tema</p>
     <ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>`
   relacionesDe(k)
+  local?.ver($('#lector'), k, plantilla)
 }
 
 // Fuentes resueltas para este tema: artículos exactos de Wikipedia, Wikidata y artículos científicos
@@ -282,8 +264,8 @@ function portada() {
   const conNotas = Object.keys(N).length
   pagina.innerHTML = `
     <h1>Ciencias de la computación</h1>
-    <p class="en">Computer science · ${cuenta('area')} áreas · ${cuenta('subtema')} subtemas · ${cuenta('nivel')} entradas por nivel · ${cuenta('concepto')} conceptos${conNotas ? ` · ${conNotas} con tus notas` : ''}</p>
-    <div class="metodo">Escribe con tu propia estructura en Obsidian y recarga la página local para ver los cambios.
+    <p class="en">Computer science · ${cuenta('area')} áreas · ${cuenta('subtema')} subtemas · ${cuenta('nivel')} entradas por nivel · ${cuenta('concepto')} conceptos<span id="cuenta-notas">${conNotas ? ` · ${conNotas} con tus notas` : ''}</span></p>
+    <div class="metodo">Escribe libremente en Obsidian. La web local se actualiza cuando guardas tus apuntes.
       Cada subtema sube por cinco niveles: ${[1, 2, 3, 4, 5].map((n) => `<span class="niv n${n}">${n}</span> ${esc(NIV[n])}`).join(' · ')}. Lee <a href="#/-/itinerario">el itinerario</a> para ver qué evidencia pide cada nivel, los proyectos y las rutas.</div>
     ${grupos.map((g) => `<h2>${esc(T[g].t)} <span class="cuenta">· ${total(g)} temas</span></h2>
       <ul class="ramas-portada">${T[g].h.map((a) => `<li>${enlace(a)} <span class="cuenta">· ${total(a)}</span><br><small class="en">${esc(T[a].en)}</small></li>`).join('')}</ul>`).join('')}
@@ -340,6 +322,15 @@ function paginaMapa() {
 
 function paginaFija(nombre) {
   document.body.classList.toggle('modo-mapa', nombre === 'mapa' || nombre === 'red')
+  if (local && ['apuntes','nota'].includes(nombre)) {
+    relaciones.innerHTML = '<a href="#/-/apuntes">Todos los apuntes</a>'
+    if (nombre === 'apuntes') local.lista(pagina)
+    else {
+      pagina.innerHTML = '<section id="lector"></section>'
+      local.ver($('#lector'))
+    }
+    return
+  }
   if (nombre === 'red') {
     vistaMapa = explorador(pagina, D, AREA, esc, norm, enlace)
     return
@@ -553,6 +544,7 @@ const actualId = () => {
   } catch { return D.raiz }
 }
 function mostrar() {
+  local?.cancelar()
   cerrarBusqueda()
   const fija = location.hash.match(/^#\/-\/(.+)$/)
   if (fija) {
@@ -630,5 +622,20 @@ $('#saltar').onclick = () => {
   $('#ver-arbol').setAttribute('aria-expanded','false')
   pagina.focus()
 }
+const local = document.body.dataset.local ? documentos({T,N,esc,enlace,actualizar() {
+  // Actualizar el lector sin desmontar el lienzo ni reconstruir la navegación.
+  if (location.hash.startsWith('#/-/apuntes')) local.lista(pagina)
+  const panel = $('#lector')
+  if (panel) local.ver(panel,location.hash.startsWith('#/-/nota?') ? null : actualId(),plantilla,true)
+  for (const a of arbol.querySelectorAll('a[data-k]')) {
+    a.parentElement.querySelector('.marca')?.remove()
+    a.insertAdjacentHTML('afterend',marca(a.dataset.k))
+  }
+  const estado = $('#estado-apunte')
+  if (estado) estado.textContent = N[actualId()] ? (N[actualId()].estado === 'comprendido' ? ' · ✓ comprendido' : ' · con notas') : ''
+  const cuenta = $('#cuenta-notas')
+  if (cuenta) cuenta.textContent = Object.keys(N).length ? ' · '+Object.keys(N).length+' con tus notas' : ''
+}}) : null
 aplicarTema()
 mostrar()
+local?.sincronizar()

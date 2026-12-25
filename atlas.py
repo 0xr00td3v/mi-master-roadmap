@@ -12,13 +12,13 @@ inglés, que sirve para buscar fuentes:
       - Ruta de datos | Datapath
         - Unidad aritmético-lógica | Arithmetic logic unit
 
-Tus notas viven en notas/<id>.md (Obsidian). La web solo presenta.
+Tus notas viven en notas/ (Obsidian). La web solo presenta.
 
     python3 atlas.py tree [tema] [-L N] [--hasta 1-5]   el árbol, como `tree` en Unix
     python3 atlas.py web [--puerto N]                    la biblioteca en http://127.0.0.1:4321/
     python3 atlas.py construir                           web/dist/index.html, un archivo suelto
     python3 atlas.py validar                             comprueba el temario
-    python3 atlas.py obsidian                            una nota enlazada por tema en explorar/
+    python3 atlas.py obsidian                            índice compacto en explorar/
 """
 import argparse
 import signal
@@ -226,22 +226,6 @@ def fuentes_temas():
         return {}
 
 
-def notes(ids=None):
-    """Tus notas de Obsidian: notas/<id>.md. El estado sale de `estado:` en su cabecera."""
-    out = {}
-    for f in sorted(p for p in NOTAS.glob("*.md") if p.stem != "README"):
-        if (ids is not None and f.stem not in ids) or f.is_symlink() or not f.is_file():
-            continue
-        try:
-            text = f.read_text(encoding="utf-8-sig")
-        except FileNotFoundError:
-            continue  # Obsidian puede sustituir el archivo durante el guardado.
-        cabecera = re.match(r"^---[ \t]*\n(.*?)^---[ \t]*(?:\n|$)", text, re.M | re.S)
-        m = re.search(r"^estado:[ \t]*(\S+)", cabecera[1], re.M) if cabecera else None
-        out[f.stem] = dict(estado=(m.group(1) if m else "anotado"), texto=text)
-    return out
-
-
 def label(n):
     if n["k"] == "area":
         return f"{n['a']} · {n['t']}"
@@ -358,7 +342,7 @@ def red_semantica(nodes, refs=None, grupos=None):
                                TEMARIO.parent / "relaciones/grafo.json")
 
 
-def data(local=False):
+def data():
     nodes, order = load()
     nombres = _nombres(nodes)
     directas = referencias(nodes)
@@ -393,21 +377,18 @@ def data(local=False):
     payload = dict(generado=datetime.now().isoformat(timespec="minutes"), raiz=RAIZ["id"], orden=order,
                    red=red_semantica(nodes, directas, grupos_titulos),
                    temas=temas, fuentes=fuentes(), paginas=pages, niveles=NIVELES, notas={}, vault=None)
-    if local:
-        payload["vault"] = str(ROOT)
-        payload["notas"] = notes(nodes)
     return payload
 
 
-def build(local=False, out=None):
+def build(out=None):
     if not shutil.which("node"):
         raise SystemExit("Instala Node.js 22+ para construir la web.")
     if not all((WEB/"node_modules"/d/"package.json").exists() for d in ("esbuild", "d3-force", "markdown-it")):
         subprocess.run(["npm", "ci", "--ignore-scripts", "--no-fund", "--no-audit"], cwd=WEB, check=True)
-    target = out or WEB/"dist"/("local.html" if local else "index.html")
+    target = out or WEB/"dist"/"index.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=WEB, prefix=".build-") as tmp:
-        datos = data(local)
+        datos = data()
         (Path(tmp)/"data.json").write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")),
                                          encoding="utf8")
         subprocess.run(["node", "compilar.mjs", tmp, str(target)], cwd=WEB, check=True)
@@ -432,26 +413,71 @@ def buscar_corpus(consulta, db):
 
 
 class PaginaLocal:
-    """Compila solo si cambia el catálogo o la web. Las notas se leen en cada petición."""
+    """La página base nunca recibe textos. Las rutas privadas leen por identidad."""
     def __init__(self, corpus=False):
         self.corpus = corpus
         self.firma = None
+        self.catalogo = None
+        self.pagina = None
 
     def render(self):
         firma = stamp()
         if firma != self.firma:
+            from vault import Inventario, huella
             with tempfile.TemporaryDirectory(dir=WEB, prefix=".build-") as tmp:
                 pagina = build(out=Path(tmp)/"base.html").read_bytes()
-            if self.corpus:
-                pagina = pagina.replace(b"<body>", b'<body data-corpus="local">', 1)
-                pagina = pagina.replace(b"base-uri ", b"connect-src 'self'; base-uri ", 1)
-            self.ids = set(load()[0])
-            self.inicio, self.fin = pagina.split(b'<script id="datos" type="application/json">', 1)
+            atributos = b' data-corpus="local"' if self.corpus else b''
+            pagina = pagina.replace(b"<body>", b'<body data-local="true"' + atributos + b'>', 1)
+            pagina = pagina.replace(b"base-uri ", b"connect-src 'self'; base-uri ", 1)
+            pagina = pagina.replace(b"img-src data:", b"img-src data: 'self'", 1)
+            if firma != stamp():
+                raise OSError("Catálogo en actualización")
+            nodes, _ = load()
+            self.nombres = _nombres(nodes)
+            self.destinos = {v: k for k, v in self.nombres.items()}
+            self.destinos.update({k: k for k in nodes})
+            self.inventario = Inventario(NOTAS, set(nodes), ROOT/"recursos")
+            self.catalogo = huella(repr(firma).encode())
+            self.pagina = pagina
             self.firma = firma
-        privado = json.dumps(dict(vault=str(ROOT), notas=notes(self.ids)), ensure_ascii=False)
-        seguro = privado.replace("<", r"\u003c").encode("utf8")
-        return b"".join((self.inicio, b'<script id="datos-locales" type="application/json">', seguro,
-                         b'</script><script id="datos" type="application/json">', self.fin))
+        return self.pagina
+
+    def articulo(self, ident):
+        inv = self.inventario
+        texto = inv.documento(ident)
+        nota = inv.notas[ident]
+        # El renderer solo recibe el cuerpo solicitado y datos para resolver enlaces.
+        nombres = {m.split("/")[-1].removesuffix(".md")
+                   for m in re.findall(r"\[\[([^|#\]\n]+)", texto)}
+        destinos = {n: self.destinos[n] for n in nombres if n in self.destinos}
+        tema = nota["temas"][0] if len(nota["temas"]) == 1 else None
+        datos = dict(texto=texto, nota=nota, nombre=self.nombres.get(tema), destinos=destinos,
+                     notas=list(inv.notas.values()), recursos=list(inv.adjuntos.values()))
+        salida = subprocess.run(["node", "articulo.mjs"], cwd=WEB, check=True,
+                                input=json.dumps(datos).encode(), capture_output=True, timeout=10)
+        if inv.firmas != inv.archivos():
+            raise OSError("Documento actualizado durante la lectura")
+        return salida.stdout.decode()
+
+    def consultar(self, ruta, consulta=None):
+        self.render()
+        inv = self.inventario
+        inv.actualizar()
+        revision = dict(version=inv.version, catalogo=self.catalogo)
+        if ruta == "/api/buscar":
+            if not isinstance(consulta, str) or not 2 <= len(consulta.strip()) <= 256:
+                raise ValueError("Consulta inválida")
+            return dict(**revision, ids=inv.buscar(consulta))
+        if ruta == "/api/version":
+            return revision
+        if ruta == "/api/indice":
+            return dict(**revision, vault=ROOT.name, notas=list(inv.notas.values()),
+                        errores=inv.errores)
+        if ruta.startswith("/api/notas/"):
+            return dict(**revision, html=self.articulo(ruta.removeprefix("/api/notas/")))
+        if ruta.startswith("/api/recursos/"):
+            return inv.recurso(ruta.removeprefix("/api/recursos/"))
+        raise KeyError(ruta)
 
 
 def serve(port, corpus=False):
@@ -462,13 +488,23 @@ def serve(port, corpus=False):
     lock = threading.Lock()
 
     class Handler(BaseHTTPRequestHandler):
+        def handle(self):
+            try:
+                super().handle()
+            except (BrokenPipeError, ConnectionResetError):
+                # El navegador abandonó esta lectura.
+                return
+
         def do_POST(self):
             import sqlite3
-            if not corpus or self.path != "/corpus":
+            personal = self.path == "/api/buscar"
+            if not personal and (not corpus or self.path != "/corpus"):
                 return self.send_error(404)
             host = self.headers.get("Host")
             if (host not in (f"127.0.0.1:{port}", f"localhost:{port}")
                     or self.headers.get("Origin") != f"http://{host}"
+                    or (personal and (self.headers.get("Sec-Fetch-Site") != "same-origin"
+                                      or self.headers.get("X-Atlas") != "local"))
                     or self.headers.get_content_type() != "application/json"):
                 return self.send_error(403)
             try:
@@ -476,29 +512,61 @@ def serve(port, corpus=False):
                 if not 0 < n <= 2048:
                     return self.send_error(413)
                 consulta = json.loads(self.rfile.read(n))
-                body = json.dumps(buscar_corpus(consulta, db)).encode()
+                if personal:
+                    with lock:
+                        body = json.dumps(pagina.consultar(self.path, consulta)).encode()
+                else:
+                    body = json.dumps(buscar_corpus(consulta, db)).encode()
+            except (OSError, subprocess.SubprocessError, SystemExit):
+                return self.send_error(503)
             except (ValueError, RecursionError, sqlite3.Error):
                 return self.send_error(400)
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
-            self.send_header("Cache-Control", "no-store")
             self.end_headers()
             self.wfile.write(body)
 
+        def end_headers(self):
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("Cross-Origin-Resource-Policy", "same-origin")
+            self.send_header("X-Frame-Options", "DENY")
+            self.send_header("Cache-Control", "no-store")
+            super().end_headers()
+
         def do_GET(self):
-            if self.headers.get("Host") not in (f"127.0.0.1:{port}", f"localhost:{port}"):
+            host = self.headers.get("Host")
+            if host not in (f"127.0.0.1:{port}", f"localhost:{port}"):
                 return self.send_error(403)
-            if urlsplit(self.path).path not in ("/", "/index.html"):
+            ruta = urlsplit(self.path).path
+            recurso = ruta.startswith("/api/recursos/")
+            if ruta.startswith("/api/"):
+                if (self.headers.get("Sec-Fetch-Site") != "same-origin"
+                        or self.headers.get("Origin", f"http://{host}") != f"http://{host}"
+                        or (not recurso and self.headers.get("X-Atlas") != "local")):
+                    return self.send_error(403)
+            elif ruta not in ("/", "/index.html"):
                 return self.send_error(404)
             try:
                 with lock:
-                    body = pagina.render()
-            except (SystemExit, subprocess.CalledProcessError, OSError, ValueError) as exc:
-                print(exc, flush=True)
-                return self.send_error(503, "Revisa la terminal")
+                    if recurso:
+                        tipo, body = pagina.consultar(ruta)
+                    elif ruta.startswith("/api/"):
+                        tipo = "application/json; charset=utf-8"
+                        body = json.dumps(pagina.consultar(ruta), ensure_ascii=False).encode()
+                    else:
+                        tipo = "text/html; charset=utf-8"
+                        body = pagina.render()
+            except KeyError:
+                return self.send_error(404)
+            except (SystemExit, subprocess.SubprocessError, OSError, ValueError):
+                return self.send_error(503, "No se pudo completar la lectura")
             self.send_response(200)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Type", tipo)
+            if recurso:
+                self.send_header("Content-Security-Policy", "default-src 'none'; sandbox")
+                if not tipo.startswith("image/"):
+                    self.send_header("Content-Disposition", "attachment")
+            self.send_header("Content-Length", str(len(body)))
             self.end_headers()
             self.wfile.write(body)
 
@@ -527,21 +595,16 @@ def validate():
     for n in nodes.values():
         kinds[n["k"]] = kinds.get(n["k"], 0) + 1
     deep = max(n["prof"] for n in nodes.values())
-    orphan = [k for k in notes() if k not in nodes and not k.startswith("_")]
+
     print(f"Temario correcto · {len(nodes)} temas · {kinds.get('grupo', 0)} grupos · {kinds.get('area', 0)} áreas · "
           f"{kinds.get('subtema', 0)} subtemas · {kinds.get('nivel', 0)} entradas por nivel · "
           f"{kinds.get('concepto', 0)} conceptos · {len(fuentes())} fuentes · profundidad máxima {deep}")
-    if orphan:
-        print("Notas cuyo tema ya no existe (no se borran): " + ", ".join(orphan))
+
     return nodes
 
 
-# ---------- Vista para Obsidian: una nota por tema, enlazada con su padre y sus hijos ----------
-
-PALETA = ["#3366cc", "#14866d", "#ac6600", "#9c27b0", "#dd3333", "#00838f",
-          "#6d4c41", "#5c6bc0", "#7cb342", "#c2185b", "#455a64", "#ef6c00"]
 PROHIBIDOS = re.compile(r'[\\/:*?"<>|#^\[\]]')
-PLANTILLA = "---\ntema: {id}\nestado: investigando\n---\n# {t}\n\nTema: [[{o}]]\n\n"
+PLANTILLA = "---\ntema: {id}\nestado: investigando\n---\n# {t}\n\n"
 
 
 def _nombres(nodes):
@@ -573,113 +636,45 @@ def _nombres(nodes):
 
 
 def obsidian(puerto=4321):
-    """Genera explorar/: una nota por tema con [[enlaces]] al padre y a los hijos, para el grafo de Obsidian."""
+    """Actualiza solo el índice compacto cuando se conserva su huella."""
+    from hashlib import sha256
     from urllib.parse import quote
     nodes, order = load()
-    src = fuentes()
-    mias = notes()
-    directas = referencias(nodes)
-    menciones = coincidencias(nodes)
     por_tema = fuentes_temas()
-    nombre = _nombres(nodes)
-    marca = EXPLORAR/".generado-por-atlas"
+    destino = EXPLORAR / "Atlas.md"
+    marca = EXPLORAR / ".atlas-compacto"
+    if EXPLORAR.is_symlink() or destino.is_symlink() or marca.is_symlink():
+        raise SystemExit("Ruta de índice no válida")
     if EXPLORAR.exists():
-        if not marca.exists():
-            raise SystemExit(f"{EXPLORAR} existe y no lo generó atlas.py; no lo toco.")
-        shutil.rmtree(EXPLORAR)
-    vault = quote(ROOT.name)
-    grupo_de, carpeta = {}, {}
+        if not marca.is_file() or not destino.is_file():
+            raise SystemExit("Carpeta previa sin índice compacto verificado. Se conserva íntegra.")
+        if marca.stat().st_nlink != 1 or destino.stat().st_nlink != 1:
+            raise SystemExit("No se reemplazan archivos compartidos")
+        if marca.read_text() != sha256(destino.read_bytes()).hexdigest():
+            raise SystemExit("Se detectaron cambios en Atlas.md. Se conserva el archivo.")
+
+    def texto(s):
+        return s.replace("[", r"\[").replace("]", r"\]")
+
+    base = f"http://127.0.0.1:{puerto}/#/"
+    cuerpo = ["# Atlas", "", f"[Biblioteca local]({base})", "", "## Apuntes", ""]
+    from vault import Inventario
+    inventario = Inventario(NOTAS, nodes)
+    inventario.actualizar()
+    if inventario.errores:
+        raise SystemExit("Revisa los diagnósticos de apuntes antes de generar el índice")
+    mias = {k for f in inventario.notas.values() for k in f["temas"]}
+    for f in inventario.notas.values():
+        cuerpo.append(f'- [[notas/{f["ruta"][:-3]}]]')
+    cuerpo.extend(["", "## Temario", ""])
     for k in order:
         n = nodes[k]
         if n["k"] == "grupo":
-            grupo_de[k] = len([x for x in grupo_de if nodes[x]["k"] == "grupo"]) + 1
-        elif n["padre"]:
-            grupo_de[k] = grupo_de.get(n["padre"], 0)
-        # carpetas hasta el subtema; lo que hay debajo vive en la carpeta de su subtema
-        if n["k"] in ("raiz",):
-            carpeta[k] = EXPLORAR
-        elif n["k"] in ("grupo", "area", "subtema"):
-            carpeta[k] = carpeta[n["padre"]]/nombre[k]
-        else:
-            carpeta[k] = carpeta[n["padre"]]
-    enlace = lambda k: f"[[{nombre[k]}]]"
-
-    def tag(t):
-        return slug(t)[:60]
-    for k in order:
-        n = nodes[k]
-        d = carpeta[k]
-        d.mkdir(parents=True, exist_ok=True)
-        ruta, x = [], n["padre"]
-        while x:
-            ruta.insert(0, x)
-            x = nodes[x]["padre"]
-        tags = []
-        if grupo_de.get(k):
-            g = next(r for r in ruta + [k] if nodes[r]["k"] == "grupo")
-            tags.append(f"grupo/{tag(nodes[g]['t'])}")
-        if n.get("a"):
-            tags.append(f"area/{n['a']}")
-        if n["k"] == "nivel":
-            tags.append(f"nivel/{n['n']}-{tag(NIVELES[n['n']])}")
-        tags.append(f"tipo/{n['k']}")
-        front = ["---", f"tema: {k}", f"tipo: {n['k']}"]
-        if n["en"] and n["en"] != n["t"]:
-            front.append(f"aliases: [{json.dumps(n['en'], ensure_ascii=False)}]")
-        if "n" in n:
-            front.append(f"nivel: {n['n']} {NIVELES[n['n']]}")
-        if k in mias:
-            front.append(f"estado: {mias[k]['estado']}")
-        front.append("tags: [" + ", ".join(tags) + "]")
-        front.append("---")
-        titulo = n["t"] if n["k"] != "area" else f"{n['a']} · {n['t']}"
-        texto = lambda x: x.replace("[", "\\[").replace("]", "\\]")  # que «[[…]]» de un título no sea un enlace
-        cuerpo = [f"# {texto(titulo)}", ""]
-        if n["en"] and n["en"] != n["t"]:
-            cuerpo += [f"*{texto(n['en'])}*", ""]
-        if k in mias:
-            cuerpo += [f"**Mi nota** · [[notas/{k}|Abrir mi nota]] · estado: {mias[k]['estado']}", ""]
-        elif n["k"] != "raiz":
-            contenido = quote(PLANTILLA.format(id=k, t=n["t"], o=nombre[k]))
-            cuerpo += [f"**Mi nota** · [Crear mi nota](obsidian://new?vault={vault}&file=notas%2F{quote(k)}&content={contenido})", ""]
-        cuerpo += [f"[Abrir en el Atlas local](http://127.0.0.1:{puerto}/#/{quote(k)})", ""]
-        if ruta:
-            cuerpo += ["Ruta: " + " › ".join(enlace(r) for r in ruta), ""]
-        if n["k"] == "area":
-            m = n.get("meta", {})
-            areas = {nodes[x]["a"]: x for x in nodes if nodes[x]["k"] == "area"}
-            base = " · ".join(enlace(areas[b]) for b in m.get("base", []) if b in areas) or "Entrada libre"
-            cuerpo += [f"**Base recomendada** · {base}" + (f". {m['nota']}" if m.get("nota") else ""), ""]
-            mats = [f"- [{src[s]['t']}]({src[s]['u']})" for s in m.get("materiales", []) if s in src]
-            if mats:
-                cuerpo += ["## Materiales", "", *mats, ""]
-        if n["hijos"]:
-            niveles = [c for c in n["hijos"] if nodes[c]["k"] == "nivel"]
-            otros = [c for c in n["hijos"] if nodes[c]["k"] != "nivel"]
-            if niveles:
-                cuerpo += ["## Itinerario", ""] + [f"{nodes[c]['n']}. {enlace(c)}" for c in niveles] + [""]
-            if otros:
-                cuerpo += ["## Contenido", ""] + [f"- {enlace(c)}" for c in otros] + [""]
-        q = quote(n["en"] or n["t"])
-        if k in directas:
-            cuerpo.extend(["### Referencias directas", ""])
-            for i in directas[k]:
-                f = src[str(i)]
-                cita = f'- [{f["t"]}]({f["u"]})'
-                detalles = [str(f[c]) for c in ("anio", "parte") if f.get(c)]
-                if detalles:
-                    cita += " · " + " · ".join(detalles)
-                if f.get("doi"):
-                    cita += f' · [DOI {f["doi"]}](https://doi.org/{f["doi"]})'
-                cuerpo.append(cita)
-            cuerpo.append("")
-        if k in menciones:
-            cuerpo.extend(["### Coincidencias de texto en PDF", "", "Verifica el contexto de la página antes de citar.", ""])
-            for f, pp in menciones[k]:
-                url = src[f].get("pdf",src[f]["u"]).split("#")[0]
-                links = " · ".join(f"[{i}]({url}#page={i})" for i in pp)
-                cuerpo.append(f'- {texto(src[f]["t"])} · pág. {links}')
-            cuerpo.append("")
+            cuerpo.extend(["", "### " + texto(n["t"]), ""])
+        if n["k"] == "area" or k in mias:
+            cuerpo.append(f'- [{texto(n["t"])}]({base}{quote(k)})')
+        if k not in mias:
+            continue
         ft = por_tema.get(k, {})
         exactas = []
         for lang, nom in (("es", "Wikipedia en español"), ("en", "Wikipedia en inglés")):
@@ -691,33 +686,20 @@ def obsidian(puerto=4321):
         for titulo_p, anio, url, rev in ft.get("p", []):
             exactas.append(f"- [{texto(titulo_p)}]({url})" + (f" ({anio})" if anio else "") + (" · revisión" if rev else ""))
         if exactas:
-            cuerpo += ["## Fuentes de este tema", "", *exactas, ""]
-        cuerpo += ["## Investigar", "",
-                   f"[Wikipedia en español](https://es.wikipedia.org/w/index.php?search={quote(n['t'])}) · "
-                   f"[Wikipedia en inglés](https://en.wikipedia.org/w/index.php?search={q}) · "
-                   f"[arXiv](https://arxiv.org/search/?query={q}&searchtype=all) · "
-                   f"[Semantic Scholar](https://www.semanticscholar.org/search?q={q})", ""]
-        (d/f"{nombre[k]}.md").write_text("\n".join(front + cuerpo), encoding="utf8")
-    marca.write_text("Carpeta generada por `python3 atlas.py obsidian`. Se borra y se rehace entera; no escribas aquí.\n")
-    _colores_obsidian(nodes)
-    print(f"Obsidian · {len(order)} notas en {EXPLORAR.relative_to(ROOT)}/ · ábrelas desde «{nombre[RAIZ['id']]}»")
-
-
-def _colores_obsidian(nodes):
-    """Un color por grupo en el grafo de Obsidian (si existe .obsidian/graph.json)."""
-    f = ROOT/".obsidian"/"graph.json"
-    if not f.exists():
-        return
-    cfg = json.loads(f.read_text(encoding="utf8"))
-    grupos = [nodes[g]["t"] for g in nodes[RAIZ["id"]]["hijos"]]
-    cfg["colorGroups"] = [{"query": f"tag:#grupo/{slug(t)[:60]}", "color": {"a": 1, "rgb": int(PALETA[i % len(PALETA)][1:], 16)}}
-                          for i, t in enumerate(grupos)]
-    f.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+            cuerpo += ["#### Fuentes de este tema", "", *exactas, ""]
+    contenido = ("\n".join(cuerpo) + "\n").encode()
+    EXPLORAR.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=EXPLORAR) as tmp:
+        archivo = Path(tmp) / "indice"
+        archivo.write_bytes(contenido)
+        archivo.replace(destino)
+        sello = Path(tmp) / "sello"
+        sello.write_text(sha256(contenido).hexdigest())
+        sello.replace(marca)
+    print("Índice actualizado en explorar/Atlas.md")
 
 
 def main():
-    if hasattr(signal, "SIGPIPE"):
-        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd")
     t = sub.add_parser("tree", help="muestra el árbol del temario")
@@ -727,9 +709,12 @@ def main():
     w = sub.add_parser("web", help="abre la biblioteca en el navegador local")
     w.add_argument("--corpus", action="store_true", help="buscar en el índice local de documentos")
     w.add_argument("--puerto", type=int, default=4321)
+    identificar = sub.add_parser("identificar", help="asigna atlas_id a un apunte con respaldo")
+    identificar.add_argument("archivo", help="ruta relativa a notas/")
+    identificar.add_argument("--aplicar", action="store_true")
     sub.add_parser("construir", help="genera web/dist/index.html")
     sub.add_parser("validar", help="comprueba el temario")
-    obs = sub.add_parser("obsidian", help="genera explorar/: una nota enlazada por tema para Obsidian")
+    obs = sub.add_parser("obsidian", help="genera explorar/: índice compacto para Obsidian")
     obs.add_argument("--puerto", type=int, default=4321)
     r = sub.add_parser("ruta", help="ordena los requisitos de uno o varios destinos")
     r.add_argument("temas", nargs="+")
@@ -738,6 +723,16 @@ def main():
     ex = sub.add_parser("exportar", help="exporta el índice público en JSON, Markdown, CSV y GraphML")
     ex.add_argument("tema", nargs="?", help="identificador de una rama opcional")
     args = ap.parse_args()
+    # Una navegación puede cancelar una petición sin cerrar el servidor.
+    if args.cmd != "web" and hasattr(signal, "SIGPIPE"):
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
+    if args.cmd == "identificar":
+        from vault import identificar
+        try:
+            print(identificar(NOTAS, args.archivo, args.aplicar))
+        except (ValueError, OSError) as exc:
+            ap.error(str(exc))
+        return
     if args.cmd == "exportar":
         import exportar
         try:

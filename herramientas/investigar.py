@@ -1,6 +1,5 @@
-"""Índice privado por página, búsqueda y preparación de esquemas. Python 3.10+."""
+"""Índice privado por página, búsqueda y referencias. Python 3.10+."""
 import argparse
-import json
 import re
 import sqlite3
 import subprocess
@@ -97,69 +96,6 @@ class ArchivoLocal:
         return list(result.values())[:4]
 
 
-def esquema(k, modelo):
-    nodes, _ = atlas.load()
-    if k not in nodes:
-        raise ValueError("ID de tema desconocido")
-    if not DB.exists():
-        raise ValueError("Falta el índice local")
-    verificar_modelo(modelo)
-    from knowledge_storm import STORMWikiRunner, STORMWikiRunnerArguments, STORMWikiLMConfigs
-    from knowledge_storm.lm import OllamaClient
-    config = STORMWikiLMConfigs()
-    for name in ("conv_simulator", "question_asker", "outline_gen", "article_gen", "article_polish"):
-        lm = OllamaClient(model=modelo, url="http://localhost", port=11434, max_tokens=1000,
-                          stop=("\n\n---",))
-        getattr(config, "set_"+name+"_lm")(lm)
-    destino = LOCAL / "borradores" / k
-    destino.mkdir(exist_ok=True, parents=True)
-    args = STORMWikiRunnerArguments(output_dir=str(destino), max_conv_turn=2, max_perspective=3,
-                                    search_top_k=4, max_thread_num=1)
-    runner = STORMWikiRunner(args, config, ArchivoLocal())
-    runner.run(topic=re.sub(r"[^\w -]", " ", nodes[k]["en"]).strip() or k, do_research=True,
-               do_generate_outline=True, do_generate_article=False, do_polish_article=False)
-    print("Esquema pendiente de revisión", destino)
-
-
-def verificar_modelo(modelo):
-    from urllib.request import ProxyHandler, build_opener
-    from herramientas.catalogos import SinRedireccion
-    try:
-        cliente = build_opener(ProxyHandler({}), SinRedireccion)
-        with cliente.open("http://127.0.0.1:11434/api/tags", timeout=5) as r:
-            modelos = {m["name"] for m in json.load(r)["models"]}
-    except (OSError, ValueError, KeyError, TypeError) as exc:
-        raise ValueError("No se pudo consultar Ollama en 127.0.0.1:11434.") from exc
-    if modelo not in modelos and modelo + ":latest" not in modelos:
-        raise ValueError("Modelo ausente. Consulta ollama list.")
-
-
-def recuperar_storm(tema, pregunta, lm, archivo):
-    import dspy
-    from knowledge_storm.storm_wiki.modules.knowledge_curation import QuestionToQuery
-    with dspy.settings.context(lm=lm, show_guidelines=False):
-        texto = dspy.Predict(QuestionToQuery)(topic=tema, question=pregunta).queries
-    queries = [q.lstrip(" -•").strip() for q in texto.splitlines() if q.strip()][:4]
-    return dict(consultas=queries, corpus=[dict(titulo=r["title"], url=r["url"])
-                                         for r in archivo(queries)])
-
-
-def recuperar_costorm(tema, pregunta, lm, archivo):
-    """Usa solo la etapa de recuperación de Co-STORM. Descarta los fragmentos al exportar."""
-    from knowledge_storm.collaborative_storm.engine import CollaborativeStormLMConfigs
-    from knowledge_storm.collaborative_storm.modules.grounded_question_answering import AnswerQuestionModule
-    from knowledge_storm.interface import Retriever
-    from knowledge_storm.logging_wrapper import LoggingWrapper
-    config = CollaborativeStormLMConfigs()
-    config.set_question_answering_lm(lm)
-    log = LoggingWrapper(config)
-    modulo = AnswerQuestionModule(Retriever(archivo), 4, lm, log)
-    with log.log_pipeline_stage("consulta"):
-        queries, resultados = modulo.retrieve_information(tema, pregunta)
-    return dict(consultas=queries, corpus=[dict(titulo=r.title, url=r.url, consulta=r.meta["query"])
-                                         for r in resultados])
-
-
 def ubicaciones(consultas, db=DB):
     if not db.is_file():
         return []
@@ -182,18 +118,6 @@ def dossier(args):
     rutas = ubicaciones(consultas)
     informe = armar(k, nodes, args.red, args.limite, args.consulta, rutas)
     informe["indice_local"] = DB.is_file()
-    if args.op in ("storm", "costorm"):
-        if not DB.is_file():
-            raise ValueError("Primero ejecuta indexar")
-        verificar_modelo(args.modelo)
-        from knowledge_storm.lm import OllamaClient
-        lm = OllamaClient(model=args.modelo, url="http://127.0.0.1", port=11434, max_tokens=240)
-        recuperar = recuperar_costorm if args.op == "costorm" else recuperar_storm
-        informe[args.op] = recuperar(informe["consulta"], args.pregunta, lm, ArchivoLocal())
-        informe[args.op]["modelo"] = args.modelo
-        informe[args.op]["pregunta"] = args.pregunta
-        for f in informe[args.op]["corpus"]:
-            print(f["titulo"], f["url"])
     carpeta = guardar(informe, LOCAL / "investigaciones")
     for api, datos in informe["proveedores"].items():
         print(api, datos.get("error", datos.get("resultados")))
@@ -230,27 +154,19 @@ def main():
     modo.add_argument("--hibrida", action="store_true")
     modo.add_argument("--exacta", action="store_true")
     from herramientas.catalogos import APIS
-    for nombre in ("expediente", "storm", "costorm"):
-        d = sub.add_parser(nombre)
-        d.add_argument("id")
-        d.add_argument("--consulta", help="reemplaza el nombre público del tema")
-        d.add_argument("--limite", type=int, choices=range(1, 21), default=5)
-        if nombre in ("costorm", "storm"):
-            d.set_defaults(red=[])
-            d.add_argument("--modelo", required=True)
-            d.add_argument("--pregunta", required=nombre == "costorm")
-        else:
-            d.add_argument("--red", nargs="+", choices=APIS, default=[], help="envía la consulta a estos catálogos")
+    d = sub.add_parser("expediente")
+    d.add_argument("id")
+    d.add_argument("--consulta", help="reemplaza el nombre público del tema")
+    d.add_argument("--limite", type=int, choices=range(1, 21), default=5)
+    d.add_argument("--red", nargs="+", choices=APIS, default=[], help="envía la consulta a estos catálogos")
     args = p.parse_args()
-    if args.op in ("expediente", "costorm") or (args.op == "storm" and args.pregunta):
+    if args.op == "expediente":
         return dossier(args)
     if args.op == "indexar":
         print(indexar(args.carpeta), "fragmentos")
     elif args.op == "buscar":
         for _, title, page, url, text in buscar(args.consulta, hibrida=args.hibrida, exacta=args.exacta):
             print(f"{title} · p. {page} · {url}\n{text[:280]}\n")
-    else:
-        esquema(args.id, args.modelo)
 
 
 if __name__ == "__main__":

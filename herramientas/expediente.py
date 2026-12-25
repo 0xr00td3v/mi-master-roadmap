@@ -200,11 +200,6 @@ def resumen(informe):
         bloque.append("")
     for titulo, lineas_seccion in secciones.items():
         lineas.extend(["", titulo, "", *lineas_seccion])
-    for motor in ("storm", "costorm"):
-        if motor in informe:
-            lineas.extend([motor, *informe[motor]["consultas"]])
-            for lugar in informe[motor]["corpus"]:
-                lineas.append("Corpus local · " + lugar["url"])
     for lugar in informe["corpus"]:
         lineas.append("Corpus local · " + lugar["url"])
     for termino in informe["posibles_terminos"]:

@@ -41,7 +41,7 @@ class Exploracion(unittest.TestCase):
         subprocess.run(["node", "--input-type=module", "-e", prueba], cwd=atlas.ROOT, check=True,
                        input=json.dumps(atlas.data()), text=True)
 
-    @patch("atlas.notes", side_effect=AssertionError("No leer notas"))
+    @patch("vault.Inventario.actualizar", side_effect=AssertionError("No leer notas"))
     def test_exportacion_privada_excluida(self, _):
         with tempfile.TemporaryDirectory() as tmp:
             carpeta = exportar.generar(atlas, "autoatencion", Path(tmp))

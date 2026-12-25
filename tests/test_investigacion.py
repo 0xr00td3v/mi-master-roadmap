@@ -1,9 +1,8 @@
-import importlib.util
 import json
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import Mock, patch
+from unittest.mock import patch
 from urllib.error import HTTPError
 
 import atlas
@@ -91,24 +90,3 @@ class Investigacion(unittest.TestCase):
             self.assertIn("coincidencia PDF", texto)
             self.assertIn("DO  - 10.48550/arxiv.1706.03762", (carpeta/"zotero.ris").read_text())
             self.assertEqual(informe, json.loads((carpeta/"expediente.json").read_text()))
-
-    @unittest.skipUnless(importlib.util.find_spec("knowledge_storm"), "STORM opcional")
-    def test_costorm_solo_recupera(self):
-        from knowledge_storm.lm import OllamaClient
-        lm = OllamaClient(model="test", url="http://127.0.0.1", port=11434, max_tokens=240)
-        respuesta = Mock(status_code=200, json=lambda: dict(response="- curriculum", eval_count=10,
-                                                             prompt_eval_count=9))
-        with tempfile.TemporaryDirectory() as tmp, patch("requests.post", return_value=respuesta) as post:
-            raiz = Path(tmp)
-            (raiz/"documento.txt").write_text("Curriculum · secreto")
-            inv.indexar(raiz, raiz/"indice")
-            resultado = inv.recuperar_costorm("education", "Which curriculum?", lm,
-                                              inv.ArchivoLocal(raiz/"indice"))
-            self.assertEqual(post.call_count, 1)
-            self.assertTrue(resultado["corpus"])
-            self.assertNotIn("secreto", str(resultado))
-            otro = inv.recuperar_storm("education", "Which curriculum?", lm,
-                                         inv.ArchivoLocal(raiz/"indice"))
-            self.assertEqual(post.call_count, 2)
-            self.assertTrue(otro["corpus"])
-            self.assertNotIn("secreto", str(otro))

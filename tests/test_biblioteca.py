@@ -53,14 +53,19 @@ class Biblioteca(unittest.TestCase):
                 f = Path(tmp)/"tcp.md"
                 f.write_text("---\nestado: comprendido\n---\nprueba-privada </script> Á")
                 html = web.render().decode()
-                self.assertIn("prueba-privada", html)
-                self.assertIn("comprendido", html)
-                self.assertNotIn("prueba-privada </script>", html)
+                self.assertNotIn("prueba-privada", html)
+                indice = web.consultar("/api/indice")
+                nota = indice["notas"][0]
+                self.assertEqual(nota["estado"], "comprendido")
+                self.assertNotIn("texto", nota)
+                ruta = "/api/notas/" + nota["id"]
+                self.assertIn("prueba-privada", web.consultar(ruta)["html"])
                 f.write_text("estado: comprendido\nTexto cambiado")
-                self.assertEqual(atlas.notes()["tcp"]["estado"], "anotado")
-                self.assertIn(b"Texto cambiado", web.render())
+                self.assertEqual(web.consultar("/api/indice")["notas"][0]["estado"], "anotado")
+                self.assertIn("Texto cambiado", web.consultar(ruta)["html"])
                 f.unlink()
-                self.assertNotIn(b"Texto cambiado", web.render())
+                with self.assertRaises(KeyError):
+                    web.consultar(ruta)
                 construir.assert_called_once()
 
     def test_indice_privado(self):
@@ -142,3 +147,32 @@ class Biblioteca(unittest.TestCase):
                                            b"virtual unrelated memory\fvirtual memory\f"]):
                 datos = paginas.generar(carpeta)
                 self.assertEqual(datos["temas"]["memoria-virtual"], [["222",[2]]])
+
+
+class Aislamiento(unittest.TestCase):
+    def test_compilacion_sin_boveda(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(atlas, 'NOTAS', Path(tmp)):
+            (Path(tmp)/'tcp.md').write_text('# TEST-TITULO-4882\n\nTEST-CUERPO-4882')
+            with patch('vault.Inventario.actualizar', side_effect=AssertionError('Acceso a la bóveda')):
+                pagina = atlas.build(out=Path(tmp)/'publico.html').read_text()
+            for marca in ('TEST-TITULO-4882', 'TEST-CUERPO-4882', 'id="datos-locales"', str(atlas.ROOT)):
+                self.assertTrue(marca not in pagina, marca)
+
+    def test_articulo_solo_documento_pedido(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(atlas, 'NOTAS', Path(tmp)):
+            p = Path(tmp)/'tcp.md'
+            p.write_text('---\ntema: tcp\nextra: MARCA-CABECERA\n---\n# TCP\n\n[[otro]]\n\nMARCA-TCP')
+            (Path(tmp)/'otro.md').write_text('MARCA-OTRO')
+            web = atlas.PaginaLocal()
+            indice = web.consultar('/api/indice')
+            self.assertNotIn('MARCA-', json.dumps(indice))
+            ruta = '/api/notas/' + next(n['id'] for n in indice['notas'] if n['temas'])
+            art = web.consultar(ruta)['html']
+            self.assertIn('MARCA-TCP', art)
+            self.assertIn('#/-/nota?id=', art)
+            self.assertNotIn('MARCA-OTRO', art)
+            self.assertNotIn('MARCA-CABECERA', art)
+            p.rename(Path(tmp)/'.retirada.md')
+            with self.assertRaises(KeyError):
+                web.consultar(ruta)
+            self.assertEqual(web.consultar('/api/buscar', 'MARCA-TCP')['ids'], [])

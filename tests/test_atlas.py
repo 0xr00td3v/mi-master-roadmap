@@ -6,6 +6,7 @@ import json
 import re
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -163,16 +164,12 @@ class Obsidian(unittest.TestCase):
                     atlas.obsidian()
                     atlas.obsidian()  # rehacerla no falla
                 notas = list(atlas.EXPLORAR.rglob("*.md"))
-                nodes, _ = atlas.load()
-                self.assertEqual(len(notas), len(nodes))
-                nombres = {p.stem for p in notas}
-                rotos = set()
-                for p in notas:
-                    cuerpo = p.read_text(encoding="utf8").split("\n---\n", 1)[-1]  # sin la cabecera YAML
-                    for destino in re.findall(r"(?<!\\)\[\[([^\]|]+)", cuerpo):
-                        if not destino.startswith("notas/") and destino not in nombres:
-                            rotos.add(destino)
-                self.assertEqual(rotos, set())
+                self.assertEqual(len(notas), 1)
+                self.assertIn("127.0.0.1", notas[0].read_text())
+                notas[0].write_text("edición propia")
+                with self.assertRaises(SystemExit):
+                    atlas.obsidian()
+                self.assertEqual(notas[0].read_text(), "edición propia")
             finally:
                 atlas.EXPLORAR, atlas.ROOT = original
 
@@ -204,7 +201,8 @@ class FuentesPorTema(unittest.TestCase):
                 datos = atlas.data()
                 temas = datos["temas"]
                 self.assertEqual(temas[k]["f"], muestra[k])
-                with contextlib.redirect_stdout(io.StringIO()):
+                with patch.object(atlas, "NOTAS", Path(d)):
+                    (Path(d)/f"{k}.md").write_text("original")
                     atlas.obsidian()
                 texto = "\n".join(p.read_text(encoding="utf8") for p in atlas.EXPLORAR.rglob("*.md")
                                   if "Fuentes de este tema" in p.read_text(encoding="utf8"))

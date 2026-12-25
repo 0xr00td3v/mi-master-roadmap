@@ -1,26 +1,54 @@
 import MarkdownIt from 'markdown-it'
 
 const md = new MarkdownIt({ html: false, breaks: true, linkify: false })
-md.validateLink = url => /^(?:https?:\/\/|mailto:)/i.test(url)
-// No solicitar recursos incrustados al abrir un apunte privado.
-md.renderer.rules.image = (tokens, i) => md.utils.escapeHtml(tokens[i].content || tokens[i].attrGet('src'))
+// Los enlaces locales solo pueden apuntar a resultados del índice autorizado.
+const externo = url => /^(?:https?:\/\/|mailto:)/i.test(url)
+md.validateLink = url => externo(url) || !/^(?:[a-z][\w+.-]*:|\/\/)/i.test(url)
+const esc = md.utils.escapeHtml
+function destino(env, original) {
+  try { return env.archivo?.(decodeURIComponent(original)) } catch { return null }
+}
+md.renderer.rules.image = (tokens, i, opciones, env) => {
+  const src = tokens[i].attrGet('src')
+  const alt = esc(tokens[i].content || src)
+  const r = !externo(src) && destino(env,src)
+  return r?.imagen ? `<img src="${esc(r.href)}" alt="${alt}">` : alt
+}
 md.renderer.rules.link_open = (tokens, i, opciones, env, renderer) => {
-  tokens[i].attrSet('rel', 'noreferrer')
+  const t = tokens[i]
+  const href = t.attrGet('href')
+  if (!externo(href) && !t.meta?.interno) {
+    const r = destino(env,href)
+    if (r?.href) t.attrSet('href',r.href)
+    else {
+      t.attrs = []
+      t.attrSet('title','Destino no disponible o ambiguo')
+    }
+  }
+  t.attrSet('rel', 'noreferrer')
   return renderer.renderToken(tokens, i, opciones)
 }
 
-// Resolver enlaces del índice y de notas/<id>.md sin tocar el código literal.
 md.inline.ruler.before('link', 'enlace_atlas', (estado, silencio) => {
-  if (estado.linkLevel || !estado.src.startsWith('[[',estado.pos)) return false
-  const m = /^\[\[([^\]\n|]+)(?:\|([^\]\n]+))?\]\]/.exec(estado.src.slice(estado.pos))
+  if (estado.linkLevel) return false
+  const m = /^(!?)\[\[([^\]\n|]+)(?:\|([^\]\n]+))?\]\]/.exec(estado.src.slice(estado.pos))
   if (!m) return false
-  const nombre = m[1].split('#')[0].split('/').pop().replace(/\.md$/i,'')
-  const id = estado.env.resolver(nombre)
-  if (!id) return false
+  const nombre = m[2].split('#')[0].split('/').pop().replace(/\.md$/i,'')
+  const r = estado.env.archivo?.(m[2])
+  const id = !r && estado.env.resolver(nombre)
+  if (!id && !r?.href) return false
   if (!silencio) {
-    estado.push('link_open', 'a', 1).attrSet('href','#/'+encodeURIComponent(id))
-    estado.push('text', '', 0).content = m[2] || nombre
-    estado.push('link_close', 'a', -1)
+    if (m[1] && r?.imagen) {
+      const img = estado.push('image','img',0)
+      img.attrSet('src',m[2])
+      img.content = m[3] || nombre
+    } else {
+      const link = estado.push('link_open', 'a', 1)
+      link.meta = {interno:true}
+      link.attrSet('href',r?.href || '#/'+encodeURIComponent(id))
+      estado.push('text', '', 0).content = m[3] || nombre
+      estado.push('link_close', 'a', -1)
+    }
   }
   estado.pos += m[0].length
   return true
@@ -38,11 +66,11 @@ export function cuerpoNota(texto, tema) {
   return lineas.join('\n').replace(/^\n+/, '').trimEnd()
 }
 
-export function renderNota(texto, tema, resolver) {
+export function renderNota(texto, tema, resolver, archivo) {
   if (!texto) return ''
   const cuerpo = cuerpoNota(texto, tema)
   if (!cuerpo) return ''
-  const env = { resolver }
+  const env = { resolver, archivo }
   const tokens = md.parse(cuerpo, env)
   // Ocultar solo huecos de la plantilla antigua completa, sin editar el archivo.
   const encabezados = tokens.flatMap((token, i) =>

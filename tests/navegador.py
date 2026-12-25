@@ -1,0 +1,121 @@
+"""Prueba opcional con Playwright y Chromium. Solo usa una bóveda temporal."""
+import base64
+import shutil
+import socket
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+ID = '382ec476-f32b-418b-b5e6-92deef237118'
+MARCA = "control-privado-7482"
+
+
+def comprobar(raiz, origen):
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=shutil.which("chromium"), args=["--no-sandbox"])
+        page = browser.new_page(reduced_motion="reduce")
+        page.set_default_timeout(12000)
+        errores, solicitudes = [], []
+        page.on('pageerror', lambda exc: errores.append(str(exc)))
+        page.on('request', lambda r: solicitudes.append(r.url))
+        respuesta = page.goto(origen + '/#/tcp')
+        assert MARCA not in respuesta.text() and str(raiz) not in respuesta.text()
+        page.locator('.nota').get_by_text("primera línea").wait_for()
+        assert [u for u in solicitudes if '/api/notas/' in u] == [origen+'/api/notas/'+ID]
+        assert page.locator('article a').first.inner_text() == 'Otro'
+        page.wait_for_function('document.querySelector("article img")?.naturalWidth === 1')
+        # Varias peticiones canceladas al volver a pintar o cambiar de ruta.
+        for modo in ("noche", "oled", "claro"):
+            page.select_option("#tema", modo)
+        page.locator('article').get_by_text('primera línea').wait_for()
+        page.wait_for_function('document.querySelector("article img")?.naturalWidth === 1')
+        imagen = page.locator("article img").get_attribute("src")
+        page.evaluate("window.lienzo = document.querySelector('canvas'); scrollTo(0,300)")
+        f = raiz/'notas'/'prueba.md'
+        destino = raiz/'notas'/'carpeta'/'renombrada.md'
+        destino.parent.mkdir()
+        f.rename(destino)
+        destino.write_text(destino.read_text().replace("primera línea", "segunda línea"))
+        pic = raiz/'recursos'/'figura.png'
+        pic.write_bytes(pic.read_bytes()+b"\x00")
+        inicio = time.monotonic()
+        page.locator('article').get_by_text('segunda línea').wait_for()
+        print(f"Guardado a vista actualizada: {time.monotonic()-inicio:.2f} s")
+        assert page.evaluate("window.lienzo === document.querySelector('canvas') && scrollY > 200")
+        assert page.locator('article img').get_attribute('src') != imagen
+        assert 'renombrada' in page.locator('#lector a.boton').get_attribute('href')
+        page.locator('#lector a').first.click()
+        page.wait_for_url('**/#/-/nota?id='+ID)
+        page.locator('article').get_by_text('segunda línea').wait_for()
+        page.locator('article a').first.click()
+        page.locator('article').get_by_text(MARCA).wait_for()
+        (raiz/'notas'/'otro.md').rename(raiz/'fuera.md')
+        page.get_by_text('Apunte no disponible.', exact=False).wait_for()
+        assert MARCA not in page.locator("body").inner_text()
+        page.goto(origen+'/#/-/apuntes')
+        page.locator('#filtrar-notas').wait_for()
+        assert page.locator('main li').count() == 1
+        page.locator('#texto-notas').check()
+        page.locator('#filtrar-notas').fill("segunda línea")
+        page.locator('main li a').wait_for()
+        assert not any('segunda' in u for u in solicitudes)
+        page.goto(origen+'/#/udp')
+        page.locator('article').get_by_text('segunda línea').wait_for()
+        page.goto(origen+'/#/-/red')
+        page.wait_for_timeout(500)
+        page.evaluate("window.red = document.querySelector('canvas')")
+        # Cambia la firma editorial en el entorno de prueba, nunca en el repositorio.
+        (raiz/"relaciones").mkdir()
+        (raiz/"relaciones"/"cambio.json").write_text("{}")
+        destino.write_text(destino.read_text()+'\n\nNuevos datos')
+        page.get_by_text("Recargar catálogo", exact=False).wait_for()
+        assert page.evaluate("window.red && window.red === document.querySelector('canvas')")
+        assert not errores, errores
+        browser.close()
+
+
+def main():
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root/"notas").mkdir()
+        (root/"recursos").mkdir()
+        (root/"notas"/"prueba.md").write_text(
+            f"---\natlas_id: {ID}\ntema: [tcp, udp]\n---\n# Uno\n\nprimera línea\n\n"
+            "[[otro|Otro]]\n\n![[recursos/figura.png]]\n\n" + "texto\n\n"*80)
+        (root/"notas"/"otro.md").write_text("# Otro\n\n"+MARCA)
+        (root/"recursos"/"figura.png").write_bytes(base64.b64decode(
+            "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="))
+        with socket.socket() as s:
+            s.bind(('127.0.0.1', 0))
+            puerto = s.getsockname()[1]
+        origen = f'http://127.0.0.1:{puerto}'
+        cmd = ('import atlas,sys; atlas.ROOT=atlas.Path(sys.argv[1]); '
+               'atlas.NOTAS=atlas.ROOT/"notas"; '
+               'sys.argv=["atlas.py","web","--puerto",sys.argv[2]]; atlas.main()')
+        proc = subprocess.Popen([sys.executable,'-c',cmd,tmp,str(puerto)], cwd=ROOT)
+        try:
+            for _ in range(60):
+                try:
+                    urllib.request.urlopen(origen+'/api/indice')
+                except urllib.error.HTTPError as exc:
+                    assert exc.code == 403
+                    break
+                except OSError:
+                    time.sleep(.1)
+                else:
+                    raise AssertionError("API disponible sin contexto del navegador")
+            comprobar(root, origen)
+        finally:
+            proc.terminate()
+            proc.wait()
+
+
+if __name__ == "__main__":
+    main()

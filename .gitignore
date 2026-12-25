@@ -9,3 +9,7 @@ web/.build-*/
 .obsidian/workspace*.json
 generado/
 explorar/
+
+# Documentos locales nuevos. Los ya versionados mantienen su historial.
+/notas/**
+/recursos/**
