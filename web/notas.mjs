@@ -49,6 +49,7 @@ md.inline.ruler.before('link', 'enlace_atlas', (estado, silencio) => {
       img.content = m[3] || nombre
     } else {
       const link = estado.push('link_open', 'a', 1)
+      if (m[1] && r?.href) link.attrSet('data-incluir','nota')
       link.meta = {interno:true, original:m[2]}
       link.attrSet('href',r?.href || '#/'+encodeURIComponent(id))
       estado.push('text', '', 0).content = m[3] || nombre

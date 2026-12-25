@@ -322,13 +322,18 @@ function paginaMapa() {
 
 function paginaFija(nombre) {
   document.body.classList.toggle('modo-mapa', nombre === 'mapa' || nombre === 'red')
-  if (local && ['apuntes','nota'].includes(nombre)) {
+  if (local && ['apuntes','nota','cobertura'].includes(nombre)) {
     relaciones.innerHTML = '<a href="#/-/apuntes">Todos los apuntes</a>'
-    if (nombre === 'apuntes') local.lista(pagina)
+    if (nombre === 'cobertura') local.cobertura(pagina)
+    else if (nombre === 'apuntes') local.lista(pagina)
     else {
       pagina.innerHTML = '<section id="lector"></section>'
       local.ver($('#lector'))
     }
+    return
+  }
+  if (nombre === 'red' && local && new URLSearchParams(location.hash.split('?')[1]).has('personal')) {
+    vistaMapa=local.red(pagina)
     return
   }
   if (nombre === 'red') {
@@ -622,8 +627,10 @@ $('#saltar').onclick = () => {
   $('#ver-arbol').setAttribute('aria-expanded','false')
   pagina.focus()
 }
-const local = document.body.dataset.local ? documentos({T,N,esc,enlace,actualizar() {
+const local = document.body.dataset.local ? documentos({T,N,esc,enlace,actualizar(indice) {
+  vistaMapa?.actualizar?.(indice)
   // Actualizar el lector sin desmontar el lienzo ni reconstruir la navegación.
+  if (location.hash.startsWith('#/-/cobertura')) local.cobertura(pagina)
   if (location.hash.startsWith('#/-/apuntes')) local.lista(pagina)
   const panel = $('#lector')
   if (panel) local.ver(panel,location.hash.startsWith('#/-/nota?') ? null : actualId(),plantilla,true)

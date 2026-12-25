@@ -271,3 +271,12 @@ li > .toc > li > a { font-size: 16px; }
 .nota .modelo input { width:6rem }
 .nota .adjunto + table { display:block; max-height:20rem; overflow:auto }
 .nota figcaption, .nota summary { color:var(--enlace); font-weight:bold }
+.fisica { margin:.6rem 0; color:var(--texto) }
+.fisica summary, .tabla-marco summary { cursor:pointer; color:var(--enlace) }
+.fisica input { display:block; accent-color:var(--enlace) }
+.tabla-marco { overflow:auto; max-height:62vh; margin-top:1rem }
+.tabla-marco table { width:100%; border-collapse:collapse; font-size:.93em }
+.tabla-marco th { position:sticky; top:0; background:var(--suave); text-align:left }
+.tabla-marco :is(th,td) { padding:.6em; vertical-align:top; border-bottom:1px solid var(--linea) }
+.red .enfocar { color:var(--enlace); background:transparent; border:0; cursor:pointer }
+.red .inspeccion { min-height:1.5em }

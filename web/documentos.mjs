@@ -1,3 +1,5 @@
+import { cobertura } from './cobertura.mjs'
+import {redPersonal} from './red-personal.mjs'
 import { activar } from './experimentos.mjs'
 import { tipos } from './vocabulario.mjs'
 const url = id => '#/-/nota?id=' + encodeURIComponent(id)
@@ -45,7 +47,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
       }
       menu.textContent = 'Apuntes (' + indice.notas.length + ')' + (indice.errores.length ? ' · Revisar' : '')
       if (menu.dataset.cambio) menu.textContent += ' · Recargar catálogo'
-      actualizar()
+      actualizar(indice)
     } catch {
       if (indice) indice.version = null
       menu.textContent = 'Apuntes · Sin sincronizar'
@@ -62,7 +64,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
     const valor = filtro?.value || ''
     const activo = document.activeElement === filtro
     const texto = pagina.querySelector('#texto-notas')?.checked
-    pagina.innerHTML = '<h1>Apuntes</h1><p class="en">Documentos locales de Obsidian</p>'
+    pagina.innerHTML = '<h1>Apuntes</h1><p class="en">Documentos locales de Obsidian · <a href="#/-/red?personal=1">Red de apuntes</a> · <a href="#/-/cobertura">Cobertura académica</a></p>'
     if (!indice) return
     pagina.innerHTML += indice.errores.map(e => '<p role="alert">'+esc(e)+'</p>').join('') +
       '<label>Filtrar por título, alias o ruta <input id="filtrar-notas" type="search" autocomplete="off" maxlength="256"></label> <label><input type="checkbox" id="texto-notas"> Incluir contenido</label><p role="status"></p><ul></ul>'
@@ -112,8 +114,42 @@ export function documentos({T, N, esc, enlace, actualizar}) {
       return `<li><span title="${esc(tipo.definicion)}">${esc(directa?tipo.directa:tipo.inversa)}</span> · ${vinculo(otra)}${e.contexto?' — '+esc(e.contexto):''}</li>`
     })
     const avisos=indice.red.avisos.filter(a=>a.id===n.id).map(a=>'<li>'+esc(a.mensaje)+'</li>')
-    return (filas.length?'<h2>Relaciones y enlaces entrantes</h2><ul>'+filas.join('')+'</ul>':'') +
+    return '<p><a href="#/-/red?personal=1&id='+n.id+'">Explorar conexiones</a></p>' + (filas.length?'<h2>Relaciones y enlaces entrantes</h2><ul>'+filas.join('')+'</ul>':'') +
       (avisos.length?'<details open><summary>Por revisar</summary><ul>'+avisos.join('')+'</ul></details>':'')
+  }
+
+  async function incluir(panel, camino, signal, limite) {
+    for (const a of panel.querySelectorAll('a[data-incluir]')) {
+      const parametros = new URLSearchParams(a.hash.split('?')[1])
+      const id=parametros.get('id')
+      if (camino.includes(id) || camino.length>3 || limite.restantes--<=0) {
+        a.after(' · Inclusión limitada')
+        continue
+      }
+      try {
+        const datos=await api('notas/'+encodeURIComponent(id), signal)
+        if (signal.aborted || datos.version!==indice.version) return
+        const bloque=document.createElement('blockquote')
+        bloque.className='nota'
+        bloque.innerHTML=datos.html
+        const seccion=parametros.get('seccion')
+        if (seccion) {
+          const cabeceras=[...bloque.querySelectorAll('h1,h2,h3,h4,h5,h6')].filter(e=>e.textContent===seccion)
+          if (cabeceras.length!==1) throw Error()
+          const inicio=cabeceras[0]
+          let fin=inicio.nextElementSibling
+          while (fin && (!/^H[1-6]$/.test(fin.tagName) || fin.tagName>inicio.tagName)) fin=fin.nextElementSibling
+          const rango=document.createRange()
+          rango.selectNodeContents(bloque)
+          rango.setStartBefore(inicio)
+          if (fin) rango.setEndBefore(fin)
+          bloque.replaceChildren(rango.cloneContents())
+        }
+        a.after(bloque)
+        activar(bloque, signal)
+        await incluir(bloque,[...camino,id],signal,limite)
+      } catch { if (!signal.aborted) a.after(' · Inclusión no disponible') }
+    }
   }
 
   async function ver(panel, tema, plantilla, cambio=false) {
@@ -157,6 +193,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
         '<article class="nota md">'+html+'</article><p><a class="boton" href="'+esc(abrir(n))+'">Abrir mi nota en Obsidian</a></p>'
       panel.insertAdjacentHTML('beforeend',conexiones(n))
       activar(panel,controller.signal)
+      incluir(panel,[n.id],controller.signal,{restantes:12})
       if (!tema) document.title = n.titulo + ' · Atlas'
       const seccion = params.get('seccion')
       if (cambio && !seccion) scrollTo(0,y)
@@ -172,5 +209,5 @@ export function documentos({T, N, esc, enlace, actualizar}) {
       }
     }
   }
-  return {sincronizar, lista, ver, cancelar:()=>{ peticion?.abort(); busqueda?.abort() }}
+  return {sincronizar, lista, ver, cobertura:pagina=>cobertura(pagina,esc,vinculo,indice), red:pagina=>redPersonal(pagina,indice,esc,vinculo), cancelar:()=>{ peticion?.abort(); busqueda?.abort() }}
 }

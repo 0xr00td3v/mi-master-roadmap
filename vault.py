@@ -34,13 +34,13 @@ def propiedades(texto):
             raise ValueError("Se esperaba un mapa YAML")
         datos = {}
         for clave, valor in nodo.value:
-            if clave.value not in ("atlas_id", "tema", "estado", "aliases", "alias"):
+            if clave.value not in ("atlas_id", "tema", "estado", "aliases", "alias", "cobertura"):
                 continue
             if clave.value in datos:
                 raise ValueError("Propiedad duplicada")
             if isinstance(valor, yaml.ScalarNode):
                 datos[clave.value] = valor.value
-            elif (clave.value in ("tema", "aliases", "alias")
+            elif (clave.value in ("tema", "aliases", "alias", "cobertura")
                   and isinstance(valor, yaml.SequenceNode)
                   and all(isinstance(x, yaml.ScalarNode) for x in valor.value)):
                 datos[clave.value] = [x.value for x in valor.value]
@@ -92,7 +92,7 @@ def ficha(p, ruta, texto, temas):
     titulo = re.search(r"^#\s+(.+)$", cuerpo, re.M)
     legado = p.stem if "/" not in ruta and p.stem in temas else ""
     return dict(id=ident, ruta=ruta, titulo=titulo[1].strip() if titulo else p.stem,
-                estado=meta.get("estado") or "anotado", temas=lista(meta.get("tema", legado)),
+                cobertura=lista(meta.get("cobertura", [])), estado=meta.get("estado") or "anotado", temas=lista(meta.get("tema", legado)),
                 aliases=lista(meta.get("aliases", meta.get("alias", []))))
 
 

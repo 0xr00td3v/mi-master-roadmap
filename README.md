@@ -14,6 +14,10 @@ Busca con Ctrl+K o Cmd+K. En la barra lateral puedes elegir Sistema, Claro, Noch
 
 Para distinguir títulos repetidos añade el contexto al buscador, por ejemplo `NS DNS` o `NS ICMPv6`. Los encabezados de subtema tienen bibliografía propia. En las coincidencias de PDF comprueba la página antes de citar. [Metadatos](relaciones/bibliografia.json) · [Criterios de revisión](docs/verificacion.md#contraste-documental-y-alcance).
 
+[Guía de investigación en Obsidian](docs/investigar.md) · [Identidad, privacidad y recuperación](docs/documentos.md)
+
+Desde **Apuntes** puedes consultar las conexiones entre documentos, revisar la cobertura académica y leer fórmulas, figuras y experimentos. El servidor local utiliza Markdown como fuente de los artículos. Las plantillas son opcionales.
+
 ## Escribir y ver los cambios
 
 1. Con Python 3.10+ y Node 22+, instala el lector YAML en tu entorno con `python3 -m pip install -r requirements.txt`. Ejecuta `npm ci --prefix web --ignore-scripts` si faltan dependencias web.

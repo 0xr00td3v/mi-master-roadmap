@@ -1,4 +1,4 @@
-import { grafo, colorDe } from './grafo.mjs'
+import { grafo, colorDe, controles } from './grafo.mjs'
 import { indexar, explorar, ordenar } from './red.mjs'
 
 let indice
@@ -45,6 +45,7 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
     `<a href="${url({ tema:k, vista:global ? 'local' : vista, area:'', nivel:'' })}">${esc(nombre(k))}</a>`)
   pagina.innerHTML = `<section class="red">
     <h1>Red de conocimiento</h1>
+    ${document.body.dataset.local ? '<p><a href="#/-/red?personal=1">Explorar la red de apuntes</a></p>' : ''}
     <form class="red-busca"><input type="search" aria-label="Centrar en un tema" placeholder="Buscar por tema, nombre en inglés o identificador…" autocomplete="off">
     <div aria-live="polite"></div></form>
     <div class="red-filtros">
@@ -64,7 +65,7 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
     <h3>${filas.length} relaciones ${area || (!global && nivel) ? `· <a href="${url({area:'',nivel:''})}">Quitar filtros</a>` : ''}</h3>
     <div class="red-diagrama" hidden><canvas aria-label="Red interactiva. Todas las relaciones figuran en la lista siguiente."></canvas>
       <div><button aria-label="Acercar">+</button><button aria-label="Alejar">−</button></div></div>
-    <p class="red-info"></p>
+    <details class="fisica" hidden></details><p class="red-info"></p>
     <ol class="red-lista"></ol><button class="red-mas" hidden>Ver más relaciones</button></section>`
 
   const $ = s => pagina.querySelector(s)
@@ -114,5 +115,7 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
     etiquetas: global || ids.size <= 12 ? 'todas' : 'auto', alAbrir: id => { location.hash = centrar(id) } })
   $('.red-diagrama button').onclick = () => dibujo.zoom(1.4)
   $('.red-diagrama button:last-child').onclick = () => dibujo.zoom(1/1.4)
+  $('.fisica').hidden = false
+  controles($('.fisica'), dibujo)
   return dibujo
 }

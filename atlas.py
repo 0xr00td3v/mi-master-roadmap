@@ -396,8 +396,30 @@ def build(out=None):
     return target
 
 
+MATRICES = ROOT/"docs/matrices"
+MARCOS = {"CS2023": [1, 222], "CE2016": [3]}
+
+
+def marcos():
+    from hashlib import sha256
+    resultados = []
+    for clave, fuentes in MARCOS.items():
+        contenido = (MATRICES/(clave.lower()+".md")).read_bytes()
+        elementos = []
+        for fila in contenido.decode().splitlines():
+            if not fila.startswith("| ") or fila.startswith(("| Identificador ", "| ---")):
+                continue
+            ident, area, criterio = (x.strip() for x in fila.strip("|").split("|", 2))
+            elementos.append(dict(id=ident, area=area, criterio=criterio))
+        if len({x["id"] for x in elementos}) != len(elementos):
+            raise ValueError("ID repetido en " + clave)
+        resultados.append(dict(id=clave, fuentes=fuentes, elementos=elementos,
+                               version=sha256(contenido).hexdigest()[:12]))
+    return resultados
+
+
 def stamp():
-    files = [FUENTES_TEMAS, *(ROOT/"relaciones").glob("*.json"), *TEMARIO.rglob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
+    files = [FUENTES_TEMAS, *(MATRICES/(k.lower()+".md") for k in MARCOS), *(ROOT/"relaciones").glob("*.json"), *TEMARIO.rglob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
     return tuple(sorted((str(p), p.stat().st_mtime_ns) for p in files if p.exists()))
 
 
@@ -521,7 +543,7 @@ class PaginaLocal:
             return revision
         if ruta == "/api/indice":
             return dict(**revision, vault=ROOT.name, notas=list(inv.notas.values()),
-                        errores=inv.errores, red=self.red_personal())
+                        errores=inv.errores, red=self.red_personal(), marcos=marcos())
         if ruta.startswith("/api/notas/"):
             return dict(**revision, html=self.articulo(ruta.removeprefix("/api/notas/")))
         if ruta.startswith("/api/recursos/"):

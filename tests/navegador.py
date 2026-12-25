@@ -77,8 +77,61 @@ def comprobar(raiz, origen):
         destino.write_text(destino.read_text()+'\n\nNuevos datos')
         page.get_by_text("Recargar catálogo", exact=False).wait_for()
         assert page.evaluate("window.red && window.red === document.querySelector('canvas')")
+        ciencia(raiz, origen, page)
         assert not errores, errores
         browser.close()
+
+
+def ciencia(raiz, origen, page):
+    (raiz/"recursos"/"datos.csv").write_text("t,x\n0,13\n1,20")
+    (raiz/"recursos"/"plano.excalidraw").write_text(
+        '{"elements":[{"type":"rectangle","x":0,"y":0,"width":60,"height":40}]}')
+    (raiz/"notas"/"base.md").write_text("# Base\n\n## Datos\n\nControl de inclusión")
+    ejemplo = """---
+cobertura: [CS2023/AI-Search confirmada]
+---
+# Ensayo
+
+$x^2$ y texto
+
+![[base#Datos]]
+
+![[recursos/datos.csv]]
+
+![[recursos/plano.excalidraw]]
+
+~~~atlas-modelo
+{"modelo":"lineal-v1","pendiente":2,"intercepto":1,"desde":0,"hasta":10,"pasos":10}
+~~~
+
+## Relaciones
+
+- requiere:: [[base]] — formal
+"""
+    (raiz/"notas"/"ensayo.md").write_text(ejemplo)
+    page.goto(origen+"/#/-/apuntes")
+    page.get_by_role("link", name="Ensayo", exact=True).click()
+    page.locator("article .katex").wait_for()
+    page.locator("blockquote").get_by_text("Control de inclusión").wait_for()
+    page.locator("article .adjunto + table td").get_by_text("13",exact=True).wait_for()
+    page.locator("article canvas[aria-label*=Excalidraw]").wait_for()
+    page.locator(".modelo canvas").wait_for()
+    page.locator(".modelo input").last.fill("501")
+    page.get_by_text("Comprueba el intervalo",exact=False).wait_for()
+    page.locator(".modelo input").last.fill("12")
+    page.locator(".modelo canvas").wait_for()
+    page.get_by_text("Explorar conexiones").click()
+    page.locator(".red-lista").get_by_text("requiere",exact=True).wait_for()
+    page.locator(".fisica summary").click()
+    page.get_by_role("button",name="Pausar").click()
+    page.get_by_role("button",name="Reanudar").click()
+    page.get_by_role("button",name="Encuadrar").click()
+    page.locator(".red-filtros select").first.select_option(label="Pedagógica")
+    assert page.locator(".red-lista li").count()==1
+    page.goto(origen+"/#/-/cobertura")
+    page.get_by_text("1 de 162 en alcance",exact=False).wait_for()
+    page.locator("select[data-filtro]").first.select_option(label="CE2016")
+    page.get_by_text("0 de 135 en alcance",exact=False).wait_for()
 
 
 def main():
