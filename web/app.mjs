@@ -646,3 +646,60 @@ const local = document.body.dataset.local ? documentos({T,N,esc,enlace,actualiza
 aplicarTema()
 mostrar()
 local?.sincronizar()
+
+// Inercia vertical de la rueda. Un destino por panel y amortiguación independiente de los Hz.
+function instalarInercia() {
+  const reducido = matchMedia('(prefers-reduced-motion: reduce)')
+  let panel, destino, posicion, tiempo, frame
+
+  function detener() {
+    cancelAnimationFrame(frame)
+    panel = null
+  }
+
+  function avanzar(ahora) {
+    if (!panel?.isConnected || Math.abs(panel.scrollTop - posicion) > 1) return detener()
+    const dt = Math.max(1, Math.min(64, ahora - tiempo))
+    tiempo = ahora
+    const falta = destino - posicion
+    const paso = Math.sign(falta) * Math.max(1, Math.abs(falta) * (1 - Math.exp(-dt / 105)))
+    panel.scrollTop = Math.abs(falta) <= 1 ? destino : posicion + paso
+    if (panel.scrollTop === posicion || Math.abs(panel.scrollTop - destino) < 1) return detener()
+    posicion = panel.scrollTop
+    frame = requestAnimationFrame(avanzar)
+  }
+
+  function desplazar(ev) {
+    if (reducido.matches || ev.defaultPrevented || !ev.cancelable || ev.ctrlKey || ev.metaKey ||
+        ev.shiftKey || !ev.deltaY || Math.abs(ev.deltaX) >= Math.abs(ev.deltaY) ||
+        ev.target.closest?.('input, textarea, select, [contenteditable]')) return
+    const raiz = document.scrollingElement
+    for (const el of ev.composedPath()) {
+      if (!(el instanceof HTMLElement)) continue
+      const max = el.scrollHeight - el.clientHeight
+      if (max <= 0 || (el !== raiz && !/^(auto|scroll)$/.test(getComputedStyle(el).overflowY))) continue
+      if (ev.deltaY < 0 ? el.scrollTop <= 0 : el.scrollTop >= max - 0.5) {
+        if (getComputedStyle(el).overscrollBehaviorY !== 'auto') return
+        continue
+      }
+      ev.preventDefault()
+      if (panel !== el || Math.abs(el.scrollTop - posicion) > 1) {
+        detener()
+        panel = el
+        posicion = destino = el.scrollTop
+        tiempo = performance.now()
+        frame = requestAnimationFrame(avanzar)
+      }
+      const unidad = ev.deltaMode === 1 ? 32 : ev.deltaMode === 2 ? el.clientHeight : 1
+      const delta = ev.deltaY * unidad * 0.78
+      if ((destino - posicion) * delta < 0) destino = posicion
+      destino = Math.max(0, Math.min(max, destino + delta))
+      return
+    }
+  }
+
+  addEventListener('wheel', desplazar, {passive:false})
+  for (const evento of ['pointerdown','keydown','hashchange','blur']) addEventListener(evento, detener, true)
+  reducido.addEventListener('change', detener)
+}
+instalarInercia()
