@@ -159,8 +159,20 @@ def laboratorio(raiz, origen, page):
     archivo = next((raiz/"recursos").glob("dibujo-*.excalidraw"))
     assert json.loads(archivo.read_text())["elements"][0]["type"] == "rectangle"
     assert archivo.name in nota.read_text()
+    nota.write_text(nota.read_text()+'\n```atlas-lab\n{"tipo":"geometria","valor":"[[-3,-2],[0,3],[3,-2]]"}\n```\n')
     page.reload()
-    page.get_by_text("Laboratorio", exact=True).first.click()
+    page.select_option("#tema","oled")
+    page.locator(".recurso-inline.dibujo canvas").wait_for()
+    assert archivo.name not in page.locator("article.nota").inner_text()
+    assert not page.locator("article.nota pre").count()
+    figura = page.frame_locator(".recurso-inline.geometria iframe")
+    figura.locator("#vista svg").first.wait_for()
+    assert figura.locator("html").get_attribute("data-tema") is None
+    page.locator(".geometria button[aria-label^=Editar]").click()
+    marco.locator("#guardar:enabled").wait_for()
+    assert marco.locator("#opciones").input_value()=="1"
+    assert marco.locator("html").get_attribute("data-tema")=="oled"
+    assert page.locator(".taller").bounding_box()["width"]==page.viewport_size["width"]
     marco.locator("#opciones").select_option("0")
     campo = marco.locator("math-field")
     campo.wait_for()

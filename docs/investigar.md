@@ -30,7 +30,7 @@ Las líneas discontinuas indican menciones y las flechas muestran la dirección 
 
 - Usa dólares sencillos para fórmulas en línea y dobles para bloques. KaTeX y las fuentes se sirven localmente. Las expresiones incompatibles quedan visibles para corregirlas. Se admiten notas al pie Markdown y resaltado de los lenguajes comunes de highlight.js. Los bloques de código ordinario permanecen como texto.
 - `![[recursos/figura.png]]` muestra una imagen. `![[recursos/datos.csv]]` muestra una vista previa de hasta 50 filas de datos y una cabecera. Se admiten CSV separados por comas y JSON de tipo objeto o lista. Las vistas tabulares se limitan a 2 MB, 20 columnas y 500 caracteres por celda. Usa el enlace para obtener el original.
-- `![[recursos/plano.excalidraw]]` y `![[recursos/plano.excalidraw.md]]` usan la escena original, incluido el bloque compressed-json del complemento. Se prefiere una exportación hermana `plano.excalidraw.png` al menos tan reciente como la fuente. Sin ella, el visor integrado interpreta texto, rectángulos, elipses, rombos, líneas, trazos y flechas. Es una vista aproximada. Para conservar imágenes incrustadas, estilos de trazo, tipografía, máscaras y otros detalles del editor, exporta el PNG desde Obsidian al guardar. La vista de lectura conserva intacto el original. Las escenas se limitan a 3.000 elementos y los bloques comprimidos a 500.000 caracteres. Pulsa el dibujo para ampliarlo.
+- `![[recursos/plano.excalidraw]]` y `![[recursos/plano.excalidraw.md]]` usan la escena original, incluido el bloque compressed-json del complemento. Se prefiere una exportación hermana `plano.excalidraw.png` al menos tan reciente como la fuente. Sin ella, Atlas usa el motor local de Excalidraw y, si falta, una vista simplificada. Las escenas admiten hasta 3.000 elementos y los bloques comprimidos hasta 500.000 caracteres.
 
 ## Ensayo reproducible
 
@@ -72,7 +72,9 @@ python3 atlas.py web
 
 La preparación necesita Internet. Repite los dos pasos de npm tras actualizar el laboratorio. El proceso obtiene [CircuitJS](https://github.com/pfalstad/circuitjs1/tree/602b43ac2c3b17ca7afcd6a2649ead84bec6054f) con su licencia y comprueba las sumas de SymPy y mpmath del registro de Pyodide. Los recursos compilados quedan en web/.lab y los originales externos en web/.motores. Ninguna de estas carpetas forma parte del catálogo público.
 
-Abre un apunte y pulsa **Laboratorio**. El selector permite crear un recurso o editar uno ya reconocido. Solo **Guardar en el vault** modifica archivos. Los recursos nuevos se añaden al final de la nota.
+Las figuras aparecen en el artículo con fondo blanco. Al acercar el puntero o usar Tab aparecen los iconos para ampliar y, cuando es posible, editar. En pantallas táctiles se mantienen visibles. Los cambios exploratorios de la vista previa son temporales.
+
+Abre un apunte y pulsa **Laboratorio**. Ocupa toda la ventana y usa el tema activo de Atlas. El selector permite crear un recurso o editar uno ya reconocido. Solo **Guardar en el vault** modifica archivos. Los recursos nuevos se añaden al final de la nota.
 
 - Excalidraw crea un archivo .excalidraw en recursos/ y añade el enlace de Obsidian. El selector reconoce dibujos editables enlazados con la ruta completa del vault entre corchetes dobles. Si varias notas usan el mismo archivo, la edición afecta a todas. Los documentos .excalidraw.md del complemento se visualizan en Atlas y se editan en Obsidian para preservar los datos específicos del complemento.
 - MathLive edita LaTeX entre dólares. KaTeX lo presenta en el artículo. La edición directa admite fórmulas de una línea. Conserva las expresiones complejas en Obsidian si MathLive no reconoce su sintaxis.

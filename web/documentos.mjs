@@ -148,6 +148,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
         }
         a.after(bloque)
         activar(bloque, signal)
+        laboratorio(bloque,id,datos.version,sincronizar,signal)
         await incluir(bloque,[...camino,id],signal,limite)
       } catch { if (!signal.aborted) a.after(' · Inclusión no disponible') }
     }
@@ -194,7 +195,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
         '<article class="nota md">'+html+'</article><p><a class="boton" href="'+esc(abrir(n))+'">Abrir mi nota en Obsidian</a></p>'
       panel.insertAdjacentHTML('beforeend',conexiones(n))
       activar(panel,controller.signal)
-      laboratorio(panel,n.id,datos.version,sincronizar)
+      laboratorio(panel,n.id,datos.version,sincronizar,controller.signal)
       incluir(panel,[n.id],controller.signal,{restantes:12})
       if (!tema) document.title = n.titulo + ' · Atlas'
       const seccion = params.get('seccion')

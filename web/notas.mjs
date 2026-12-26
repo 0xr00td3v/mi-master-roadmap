@@ -42,7 +42,7 @@ md.inline.ruler.before('link', 'enlace_atlas', (estado, silencio) => {
   if (!silencio) {
     if (m[1] && r?.tipo && !r.imagen) {
       const ficha = estado.push('recurso','span',0)
-      ficha.meta = {href:r.href, tipo:r.tipo, nombre}
+      ficha.meta = {href:r.href, tipo:r.tipo, nombre,editable:m[2].endsWith('.excalidraw') && /^(notas|recursos)\//.test(m[2])}
     } else if (m[1] && r?.imagen) {
       const img = estado.push('image','img',0)
       img.attrSet('src',m[2])
@@ -61,8 +61,8 @@ md.inline.ruler.before('link', 'enlace_atlas', (estado, silencio) => {
 })
 
 md.renderer.rules.recurso = (tokens,i) => {
-  const {href,tipo,nombre} = tokens[i].meta
-  return `<span class="adjunto" data-tipo="${esc(tipo)}"><a href="${esc(href)}">${esc(nombre)}</a></span>`
+  const {href,tipo,nombre,editable} = tokens[i].meta
+  return `<span class="adjunto" data-editable="${!!editable}" data-tipo="${esc(tipo)}"><a href="${esc(href)}">${esc(nombre)}</a></span>`
 }
 
 export function cuerpoNota(texto, tema) {

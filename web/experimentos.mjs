@@ -83,7 +83,7 @@ function ensayo(figura) {
   dibujar()
 }
 
-export function escena(texto) {
+export function documentoDibujo(texto) {
   const bloque = /```(compressed-json|json)\s+([\s\S]*?)```/.exec(texto)
   let json = bloque ? bloque[2] : texto
   if (bloque?.[1]==='compressed-json') {
@@ -94,10 +94,12 @@ export function escena(texto) {
   const trazos=datos.elements.filter(e=>!e.isDeleted)
   if (!trazos.length || trazos.length>3000 || trazos.some(e=>![e.x,e.y,e.width,e.height].every(Number.isFinite)))
     throw Error('Escena vacía, inválida o demasiado extensa')
-  return trazos
+  return {...datos,elements:trazos}
 }
 
-function dibujo(texto) {
+export function escena(texto) { return documentoDibujo(texto).elements }
+
+export function dibujo(texto) {
   const elementos=escena(texto)
   const canvas=elemento('canvas')
   const c=canvas.getContext('2d')
@@ -148,12 +150,8 @@ function dibujo(texto) {
     c.stroke()
     c.restore()
   }
-  const detalle=elemento('details')
-  detalle.open=true
-  detalle.append(elemento('summary','Vista simplificada de Excalidraw'+(omitidos?' · elementos omitidos: '+omitidos:'')),canvas)
   canvas.setAttribute('aria-label','Dibujo de Excalidraw')
-  canvas.onclick=()=>canvas.classList.toggle('ampliada')
-  return detalle
+  return canvas
 }
 
 export async function activar(panel,signal) {
@@ -166,11 +164,11 @@ export async function activar(panel,signal) {
   }
   for (const ficha of panel.querySelectorAll('.adjunto')) {
     const tipo=ficha.dataset.tipo
-    if (!['application/x-excalidraw','text/csv','application/json'].includes(tipo)) continue
+    if (!['text/csv','application/json'].includes(tipo)) continue
     try {
       const r=await fetch(ficha.querySelector('a').href+'?vista=1',{signal,cache:'no-store'})
       if (!r.ok) throw Error()
-      const vista=tipo==='application/x-excalidraw'?dibujo(await r.text()):tabla(await r.json())
+      const vista=tabla(await r.json())
       if (!signal.aborted) ficha.after(vista)
     } catch {
       if (!signal.aborted) ficha.after(elemento('small',' · Vista no disponible. Revisa el archivo original.'))
