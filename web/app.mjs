@@ -1,6 +1,7 @@
 // Atlas · el contenido personal se escribe en Obsidian.
 import { documentos } from './documentos.mjs'
-import { grafo, colorDe } from './grafo.mjs'
+import { iconoRama, colorRama, lupa } from './ramas.mjs'
+import { grafo } from './grafo.mjs'
 import { explorador } from './explorador.mjs'
 import { crearBusqueda } from './busqueda.mjs'
 import { mapa } from './mapa.mjs'
@@ -51,7 +52,7 @@ function fila(k) {
   const abierto = abiertos.has(k)
   const hijos = abierto && t.h.length ? `<ul>${t.h.map(fila).join('')}</ul>` : ''
   const clase = [t.d === 1 ? 'rama-raiz' : '', enCamino.has(k) ? 'camino' : ''].filter(Boolean).join(' ')
-  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">▸</button>${enlace(k)}${marca(k)}</div>${hijos}</li>`
+  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${t.d===1?iconoRama(k):"▸"}</button>${enlace(k)}${marca(k)}</div>${hijos}</li>`
 }
 
 /* Pinta el árbol sin mover la barra: solo se reconstruye si hay que abrir ramas nuevas,
@@ -286,51 +287,144 @@ function portada() {
 
 let vistaMapa = null
 function paginaMapa() {
+  const grupos=T[D.raiz].h
+  const oscuro=['noche','oled'].includes(document.documentElement.dataset.tema)
+  const colorDe=i=>colorRama(grupos[i],oscuro)
   pagina.innerHTML = `<div class="mapa-barra">
-      <strong>Mapa completo</strong>
-      <span class="cuenta">${Object.keys(T).length - 1} temas · rueda o doble clic para acercar · arrastra para moverte · clic para abrir</span>
-      <form id="mapa-buscar"><input type="search" placeholder="Resaltar en el mapa…" aria-label="Resaltar en el mapa" autocomplete="off"></form>
-      <span class="mapa-botones"><button data-z="1.6" title="Acercar">+</button><button data-z="0.625" title="Alejar">−</button><button data-z="0" title="Ver todo">Ver todo</button></span>
+    <div class="mapa-titulo"><strong>Mapa completo</strong><small>${(Object.keys(T).length-1).toLocaleString('es-ES')} temas</small></div>
+    <form id="mapa-buscar" role="search">
+      ${lupa}<input type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="destinos" maxlength="128" placeholder="Buscar en el mapa…" aria-label="Buscar en el mapa" autocomplete="off">
+      <button aria-label="Centrar resultado">↵</button>
+      <div id="destinos" role="listbox" aria-label="Temas del mapa" hidden></div>
+    </form>
+    <div class="mapa-botones">
+      <div class="ayuda-mapa">
+        <button type="button" aria-label="Leyenda de ramas" aria-expanded="false" aria-controls="ramas-mapa">!</button>
+        <div class="mapa-leyenda" id="ramas-mapa" hidden>${grupos.map(g=>`<button data-rama="${g}">${iconoRama(g)}${esc(T[g].t)}</button>`).join('')}</div>
+      </div>
+      <button data-z="0.625" aria-label="Alejar">−</button><button data-z="1.6" aria-label="Acercar">+</button>
+      <button data-z="0">Ver todo</button>
     </div>
-    <div class="mapa-lienzo"><canvas aria-label="Mapa de todos los temas"></canvas><div class="mapa-ficha" hidden></div></div>
-    <p class="mapa-leyenda">${T[D.raiz].h.map((g, i) => `<span><i style="background:${colorDe(i)}"></i>${esc(T[g].t)}</span>`).join('')}</p>`
-  const ficha = pagina.querySelector('.mapa-ficha')
+  </div>
+  <div class="mapa-lienzo"><canvas aria-label="Mapa de todos los temas"></canvas><div class="mapa-ficha" hidden></div>
+  <a class="mapa-destino" hidden></a></div>`
+  const ficha=$('.mapa-ficha'), enlace=$('.mapa-destino')
+  const form=$('#mapa-buscar'), campo=form.querySelector('input'), lista=$('#destinos')
+  const ayuda=$('.ayuda-mapa'), leyenda=$('#ramas-mapa'), info=ayuda.querySelector('button')
+  let espera, cierre, opciones=[], seleccionado=0
+  const eventos=new AbortController()
   vistaMapa?.destruir()
-  vistaMapa = mapa(pagina.querySelector('canvas'), {
-    T, raiz: D.raiz, notas: N, colorDe,
-    alAbrir: (k) => (location.hash = '#/' + k),
-    alPasar: (k, x, y) => {
-      if (!k) return (ficha.hidden = true)
-      const ruta = camino(k).slice(1).map((x) => T[x].t)
-      ficha.innerHTML = `<strong>${etiqueta(k)}</strong><br><small>${esc(ruta.slice(0, -1).join(' › '))}</small>${T[k].h.length ? `<br><small>${total(k)} temas dentro</small>` : ''}`
-      ficha.hidden = false
-      ficha.style.left = Math.min(x + 16, ficha.parentElement.clientWidth - ficha.offsetWidth - 8) + 'px'
-      ficha.style.top = y + 16 + 'px'
-    },
+  const editor=mapa(pagina.querySelector('canvas'),{
+    T,raiz:D.raiz,notas:N,colorDe,
+    alAbrir:k=>location.hash='#/'+k,
+    alPasar:(k,x,y)=>{
+      if(!k){ficha.hidden=true;return}
+      if(ficha.dataset.id!==k){
+        ficha.dataset.id=k
+        ficha.innerHTML=`<strong>${etiqueta(k)}</strong><br><small>${esc(camino(k).slice(1,-1).map(x=>T[x].t).join(' › '))}</small>`
+      }
+      ficha.hidden=false
+      ficha.style.left=Math.max(6,Math.min(x+14,ficha.parentElement.clientWidth-ficha.offsetWidth-6))+'px'
+      ficha.style.top=Math.max(6,Math.min(y+14,ficha.parentElement.clientHeight-ficha.offsetHeight-6))+'px'
+    }
   })
-  pagina.querySelector('.mapa-botones').addEventListener('click', (ev) => {
-    const z = ev.target.closest('button')?.dataset.z
-    if (z === undefined) return
-    Number(z) ? vistaMapa.zoom(Number(z)) : vistaMapa.ajustar()
-  })
-  const campo = pagina.querySelector('#mapa-buscar input')
-  pagina.querySelector('#mapa-buscar').addEventListener('submit', (ev) => ev.preventDefault())
-  campo.addEventListener('input', () => {
-    const q = norm(campo.value.trim())
-    if (q.length < 2) return vistaMapa.resaltar([])
-    const hits = indice.filter(([, txt]) => txt.includes(q)).map(([k]) => k)
-    vistaMapa.resaltar(hits)
-  })
-  campo.addEventListener('keydown', (ev) => {
-    if (ev.key !== 'Enter') return
-    const q = norm(campo.value.trim())
-    const peso = (k) => { const t = norm(T[k].t); return (t === q ? 0 : t.startsWith(q) ? 1 : 2) * 100 + T[k].d }
-    const k = indice.filter(([, txt]) => txt.includes(q)).map(([k]) => k).sort((a, b) => peso(a) - peso(b))[0]
-    if (k) vistaMapa.centrar(k)
-  })
-  relaciones.innerHTML = ''
+  vistaMapa={destruir(){
+    eventos.abort()
+    clearTimeout(espera)
+    clearTimeout(cierre)
+    editor.destruir()
+  }}
+  function leyendaVisible(ver) {
+    clearTimeout(cierre)
+    leyenda.hidden=!ver
+    info.setAttribute('aria-expanded',String(ver))
+    if(ver) cerrarLista()
+  }
+  ayuda.onfocusout=e=>{if(!ayuda.contains(e.relatedTarget)) leyendaVisible(false)}
+  ayuda.onpointerenter=e=>{if(e.pointerType==='mouse') leyendaVisible(true)}
+  ayuda.onpointerleave=()=>{cierre=setTimeout(()=>leyendaVisible(false),180)}
+  info.onclick=e=>leyendaVisible(e.detail && e.pointerType==='mouse' ? true : leyenda.hidden)
+  leyenda.onclick=e=>{
+    const id=e.target.closest('button')?.dataset.rama
+    if(id){ir(id);leyendaVisible(false)}
+  }
+  function cerrarLista(){
+    lista.hidden=true
+    campo.setAttribute('aria-expanded','false')
+    campo.removeAttribute('aria-activedescendant')
+  }
+  function ir(k,conservar=false){
+    clearTimeout(espera)
+    cerrarLista()
+    if(!k) return
+    if(!conservar) campo.value=T[k].t
+    opciones=[k]
+    seleccionado=0
+    editor.resaltar([k])
+    editor.centrar(k)
+    enlace.hidden=false
+    enlace.href='#/'+k
+    enlace.textContent=T[k].t+' ↗'
+    animar(enlace,10)
+  }
+  $('.mapa-botones').onclick=e=>{
+    const z=e.target.closest('[data-z]')?.dataset.z
+    if(z===undefined) return
+    if(+z) editor.zoom(+z)
+    else {campo.value='';opciones=[];enlace.hidden=true;editor.ajustar()}
+  }
+  function seleccionar(i){
+    seleccionado=(i+opciones.length)%opciones.length
+    for(const [n,a] of [...lista.children].entries()) a.setAttribute('aria-selected',String(n===seleccionado))
+    const actual=lista.children[seleccionado]
+    campo.setAttribute('aria-activedescendant',actual.id)
+    actual.scrollIntoView({block:'nearest'})
+  }
+  function sugerenciasMapa(){
+    clearTimeout(espera)
+    leyendaVisible(false)
+    const q=norm(campo.value.trim())
+    opciones=[]
+    enlace.hidden=true
+    cerrarLista()
+    if(!q) return editor.ajustar()
+    const hits=indice.filter(([,txt])=>txt.includes(q)).map(([k])=>k)
+    const peso=k=>{const t=norm(T[k].t); return (t===q?0:t.startsWith(q)?1:2)*100+T[k].d}
+    const pesos=new Map(hits.map(k=>[k,peso(k)]))
+    opciones=hits.sort((a,b)=>pesos.get(a)-pesos.get(b)).slice(0,8)
+    editor.resaltar(hits.slice(0,100))
+    lista.innerHTML=opciones.map((k,i)=>`<button type="button" tabindex="-1" id="ir-${i}" role="option" data-id="${esc(k)}">${esc(T[k].t)}<small>${esc(camino(k).slice(1,-1).map(x=>T[x].t).join(' › '))}</small></button>`).join('')||'<p>Sin coincidencias</p>'
+    lista.hidden=false
+    campo.setAttribute('aria-expanded','true')
+    if(opciones.length){
+      seleccionar(0)
+      if(hits.length===1 || (norm(T[opciones[0]].t)===q && norm(T[opciones[1]].t)!==q)){
+        espera=setTimeout(()=>{if(!lista.matches(':hover')) ir(opciones[0],true)},600)
+      }
+    }
+    animar(lista,6)
+  }
+  campo.onfocus=()=>leyendaVisible(false)
+  campo.oninput=sugerenciasMapa
+  campo.onclick=()=>{if(lista.hidden && campo.value) sugerenciasMapa()}
+  form.onsubmit=e=>{e.preventDefault();ir(opciones[seleccionado])}
+  lista.onclick=e=>ir(e.target.closest('button')?.dataset.id)
+  campo.onkeydown=e=>{
+    if(!['ArrowDown','ArrowUp'].includes(e.key)) return
+    e.preventDefault()
+    clearTimeout(espera)
+    if(lista.hidden) return sugerenciasMapa()
+    if(opciones.length) seleccionar(seleccionado+(e.key==='ArrowDown'?1:-1))
+  }
+  document.addEventListener('pointerdown',e=>{
+    if(!form.contains(e.target)){clearTimeout(espera);cerrarLista()}
+    if(!ayuda.contains(e.target)) leyendaVisible(false)
+  },{signal:eventos.signal})
+  pagina.addEventListener("keydown",e=>{
+    if(e.key==='Escape'){clearTimeout(espera);cerrarLista();leyendaVisible(false)}
+  },{signal:eventos.signal})
+  relaciones.innerHTML=''
 }
-
 function paginaFija(nombre) {
   document.body.classList.toggle('modo-mapa', nombre === 'mapa' || nombre === 'red')
   if (local && ['apuntes','nota','cobertura'].includes(nombre)) {
@@ -574,20 +668,26 @@ function paginaBusqueda() {
   const texto = (params.get('q') || '').slice(0,256)
   const hits = buscar(texto)
   const inicio = Math.min(Math.max(0, parseInt(params.get('inicio'),10) || 0), Math.max(0,hits.length-1))
-  const ejemplos = ['id:proc-meminfo','area:20 nivel:2','tipo:concepto "memoria virtual"','autor:Vaswani','universidad:Stanford','publicacion:algorithms','doi:10.48550/arxiv.1706.03762','tipo:libro idioma:español','pdf:215 atención','fuente:98','tcp -udp']
+  const ejemplos=[
+    ['Temario',['id:proc-meminfo','area:20 nivel:2','tipo:concepto "memoria virtual"','tcp -udp']],
+    ['Bibliografía',['autor:Vaswani','universidad:Stanford','publicacion:algorithms','tipo:libro idioma:español']],
+    ['Referencias y PDF',['doi:10.48550/arxiv.1706.03762','fuente:98','pdf:215 atención','pdf:*']]
+  ]
   const paso = (i,t) => `<a href="${esc(rutaBusqueda(texto,i))}">${t}</a>`
-  pagina.innerHTML = `<h1>Búsqueda</h1>
-    <form id="consulta"><input type="search" aria-label="Buscar temas y fuentes" maxlength="256" value="${esc(texto)}"><button>Buscar</button></form>
-    <details ${!hits.length ? 'open' : ''}><summary>Filtros y ejemplos</summary>
-    <p>Combina palabras, usa comillas para frases y un signo menos para excluir. El filtro PDF busca temas con páginas identificadas en el catálogo. Usa <code>pdf:*</code> para todos los documentos indexados.</p>
-    <ul>${ejemplos.map(s => `<li><a href="${esc(rutaBusqueda(s))}"><code>${esc(s)}</code></a></li>`).join('')}</ul></details>
-    ${texto ? `<h2>${hits.length} resultados ${hits[0]?.aproximado ? 'aproximados' : ''}</h2>` : ''}
+  const cantidad=hits.length===1?'1 resultado':hits.length.toLocaleString('es-ES')+' resultados'
+  pagina.innerHTML = `<h1>Búsqueda avanzada</h1>
+    <form id="consulta" role="search">${lupa}<input type="search" aria-label="Buscar temas y fuentes" placeholder="Tema, autor, publicación o DOI…" maxlength="256" value="${esc(texto)}"><button>Buscar</button></form>
+    <details class="filtros-catalogo" ${!hits.length ? 'open' : ''}><summary>Filtros y ejemplos</summary>
+    <p>Combina filtros, usa comillas para buscar una frase o escribe un signo menos para excluir términos. Elige un ejemplo para probarlo.</p>
+    ${ejemplos.map(([titulo,grupo])=>`<section><h3>${titulo}</h3><div>${grupo.map(s=>`<a href="${esc(rutaBusqueda(s))}"><code>${esc(s)}</code></a>`).join('')}</div></section>`).join('')}
+    <p>El filtro PDF busca páginas identificadas en el catálogo. <code>pdf:*</code> incluye todos los documentos indexados.</p></details>
+    ${texto ? `<h2 class="total-busqueda">${cantidad}${hits[0]?.aproximado ? (hits.length===1?' aproximado':' aproximados') : ''}</h2>` : ''}
     <ol class="hallazgos" start="${inicio+1}">${hits.slice(inicio,inicio+40).map(({r}) => {
       const pdf = r.pdf?.map(([id,pp]) => {
         const f = F[id], base = (f.pdf || f.u).split('#')[0]
         return `<li>${esc(f.t)} · pág. ${pp.map(n => `<a href="${esc(base)}#page=${n}" target="_blank" rel="noreferrer">${n}</a>`).join(' · ')}</li>`
       }).join('')
-      return `<li><a href="${destino(r)}">${tituloResultado(r)}</a><small>${esc(detalle(r))}</small>
+      return `<li><a href="${esc(destino(r))}"><span>${tituloResultado(r)}</span><small>${esc(detalle(r))}</small></a>
         ${pdf ? `<details><summary>Coincidencias PDF · ${r.pdf.length}</summary><ul>${pdf}</ul></details>` : ''}</li>`
     }).join('')}</ol>
     <nav aria-label="Páginas de resultados">${inicio ? paso(Math.max(0,inicio-40),'Anterior') : ''} ${inicio+40 < hits.length ? paso(inicio+40,'Siguiente') : ''}</nav>`
@@ -614,6 +714,8 @@ function paginaBusqueda() {
       }
     }
   }
+  animar($('#consulta'),8)
+  animar($('.hallazgos'),12)
   $('#consulta').onsubmit = ev => {
     ev.preventDefault()
     location.hash = rutaBusqueda($('#consulta input').value)

@@ -90,8 +90,34 @@ def comprobar(raiz, origen):
         ciencia(raiz, origen, page)
         if "--laboratorio" in sys.argv:
             laboratorio(raiz, origen, page)
+        navegacion_mapa(page, origen)
         assert not errores, errores
         browser.close()
+
+
+def navegacion_mapa(page, origen):
+    page.goto(origen+"/#/-/mapa")
+    page.locator("#mapa-buscar").wait_for()
+    assert page.locator(".rama-raiz > .fila svg").count()==11
+    ayuda=page.get_by_role("button",name="Leyenda de ramas")
+    assert not page.locator("#ramas-mapa").is_visible()
+    ayuda.hover()
+    page.locator("#ramas-mapa").wait_for()
+    assert page.locator("#ramas-mapa button").count()==11
+    campo=page.get_by_role("combobox",name="Buscar en el mapa")
+    campo.fill("tcp")
+    assert not page.locator("#ramas-mapa").is_visible()
+    campo.press("ArrowDown")
+    assert campo.get_attribute("aria-activedescendant")=="ir-1"
+    campo.press("ArrowUp")
+    campo.press("Enter")
+    assert page.locator(".mapa-destino").get_attribute("href")=="#/tcp"
+    page.get_by_role("button",name="Ver todo").click()
+    assert not campo.input_value()
+    page.goto(origen+"/#/-/buscar")
+    page.locator(".filtros-catalogo").get_by_text("fuente:98",exact=True).click()
+    page.get_by_text("1 resultado",exact=True).wait_for()
+    assert page.locator(".hallazgos a").first.get_attribute("href")=="#/-/fuentes?ref=98"
 
 
 def ciencia(raiz, origen, page):

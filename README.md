@@ -66,7 +66,7 @@ Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/
 
 ## Red de conocimiento
 
-En el lateral, **Red de conocimiento** abre el entorno del tema actual. Desde la portada muestra las conexiones entre las 77 áreas. El mapa completo sigue mostrando la jerarquía. Los apuntes se escriben en Obsidian.
+En el lateral, **Red de conocimiento** abre el entorno del tema actual. Desde la portada muestra las conexiones entre las 77 áreas. En **Mapa completo**, los iconos y colores corresponden a las once ramas del árbol. Pasa el puntero por **!** o tócalo para desplegar la leyenda. Selecciona una rama para centrarla. Busca un tema en el campo central y elige una coincidencia con las flechas e Intro. El enlace inferior abre el tema. **Ver todo** recupera el encuadre inicial. El mapa respeta la preferencia de movimiento reducido del sistema. Los apuntes se escriben en Obsidian.
 
 - Busca por título, traducción inglesa o identificador. Al pulsar un nodo se abre su entorno local. **Abrir en el temario** vuelve a la hoja.
 - En **Prerrequisitos**, el orden completo incluye el destino y visita cada requisito una sola vez. Activa las sugerencias para incorporar las bases recomendadas y la progresión por niveles. Desde un concepto puedes abrir los cinco niveles de su subtema.
