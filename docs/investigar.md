@@ -1,6 +1,6 @@
 # Escribir y consultar una investigación
 
-Abre la carpeta del proyecto como bóveda de Obsidian y ejecuta `python3 atlas.py web`. La entrada **Apuntes** de la web local conduce a las notas, a su red y a la cobertura. La edición se hace siempre en Obsidian. Guarda los documentos de trabajo en `notas/` y los recursos en `recursos/` o junto al documento. Consulta también [identidad, privacidad y restauración](documentos.md).
+Abre la carpeta del proyecto como bóveda de Obsidian y ejecuta `python3 atlas.py web`. La entrada **Apuntes** de la web local conduce a las notas, a su red y a la cobertura. Puedes escribir en Obsidian y editar recursos en el laboratorio local de Atlas. Guarda los documentos de trabajo en `notas/` y los recursos en `recursos/` o junto al documento. Consulta también [identidad, privacidad y restauración](documentos.md).
 
 ## Escritura libre y plantillas
 
@@ -30,7 +30,7 @@ Las líneas discontinuas indican menciones y las flechas muestran la dirección 
 
 - Usa dólares sencillos para fórmulas en línea y dobles para bloques. KaTeX y las fuentes se sirven localmente. Las expresiones incompatibles quedan visibles para corregirlas. Se admiten notas al pie Markdown y resaltado de los lenguajes comunes de highlight.js. Los bloques de código ordinario permanecen como texto.
 - `![[recursos/figura.png]]` muestra una imagen. `![[recursos/datos.csv]]` muestra una vista previa de hasta 50 filas de datos y una cabecera. Se admiten CSV separados por comas y JSON de tipo objeto o lista. Las vistas tabulares se limitan a 2 MB, 20 columnas y 500 caracteres por celda. Usa el enlace para obtener el original.
-- `![[recursos/plano.excalidraw]]` y `![[recursos/plano.excalidraw.md]]` usan la escena original, incluido el bloque compressed-json del complemento. Se prefiere una exportación hermana `plano.excalidraw.png` al menos tan reciente como la fuente. Sin ella, el visor integrado interpreta texto, rectángulos, elipses, rombos, líneas, trazos y flechas. Es una vista aproximada. Para conservar imágenes incrustadas, estilos de trazo, tipografía, máscaras y otros detalles del editor, exporta el PNG desde Obsidian al guardar. Atlas no modifica la configuración ni el dibujo. Las escenas se limitan a 3.000 elementos y los bloques comprimidos a 500.000 caracteres. Pulsa el dibujo para ampliarlo.
+- `![[recursos/plano.excalidraw]]` y `![[recursos/plano.excalidraw.md]]` usan la escena original, incluido el bloque compressed-json del complemento. Se prefiere una exportación hermana `plano.excalidraw.png` al menos tan reciente como la fuente. Sin ella, el visor integrado interpreta texto, rectángulos, elipses, rombos, líneas, trazos y flechas. Es una vista aproximada. Para conservar imágenes incrustadas, estilos de trazo, tipografía, máscaras y otros detalles del editor, exporta el PNG desde Obsidian al guardar. La vista de lectura conserva intacto el original. Las escenas se limitan a 3.000 elementos y los bloques comprimidos a 500.000 caracteres. Pulsa el dibujo para ampliarlo.
 
 ## Ensayo reproducible
 
@@ -59,3 +59,29 @@ cobertura:
 Copia la clave exacta de la unidad. Cambia el último término a **confirmada** cuando hayas revisado la correspondencia. **Parcial** identifica una relación incompleta, **rechazada** descarta la vinculación de ese documento y **excluida** retira la unidad del alcance. Una exclusión junto a otra decisión o dos decisiones incompatibles para un mismo documento requieren revisión. Las unidades sin decisión son pendientes. El numerador cuenta unidades con al menos una correspondencia confirmada sin conflicto. El denominador cuenta las unidades del marco no excluidas. No se suman los porcentajes de marcos distintos.
 
 La huella de la matriz identifica la revisión consultada. Conserva las matrices anteriores al incorporar otra edición. Para añadir una edición revisada, crea su matriz en docs/matrices con las mismas tres columnas y registra su clave y fuentes en MARCOS de atlas.py. Usa una clave de edición nueva y revisa sus correspondencias manualmente. No se crean artículos ni se trasladan confirmaciones entre ediciones. Las decisiones permanecen en los documentos y se recuperan al reconstruir el inventario.
+
+## Laboratorio local
+
+Desde la raíz del proyecto, con Git, Node 22+ y Python 3 instalado con las dependencias de Atlas, prepara los motores y arranca el servidor.
+
+```sh
+npm ci --prefix web --ignore-scripts
+npm run laboratorio --prefix web
+python3 atlas.py web
+```
+
+La preparación necesita Internet. Repite los dos pasos de npm tras actualizar el laboratorio. El proceso obtiene [CircuitJS](https://github.com/pfalstad/circuitjs1/tree/602b43ac2c3b17ca7afcd6a2649ead84bec6054f) con su licencia y comprueba las sumas de SymPy y mpmath del registro de Pyodide. Los recursos compilados quedan en web/.lab y los originales externos en web/.motores. Ninguna de estas carpetas forma parte del catálogo público.
+
+Abre un apunte y pulsa **Laboratorio**. El selector permite crear un recurso o editar uno ya reconocido. Solo **Guardar en el vault** modifica archivos. Los recursos nuevos se añaden al final de la nota.
+
+- Excalidraw crea un archivo .excalidraw en recursos/ y añade el enlace de Obsidian. El selector reconoce dibujos editables enlazados con la ruta completa del vault entre corchetes dobles. Si varias notas usan el mismo archivo, la edición afecta a todas. Los documentos .excalidraw.md del complemento se visualizan en Atlas y se editan en Obsidian para preservar los datos específicos del complemento.
+- MathLive edita LaTeX entre dólares. KaTeX lo presenta en el artículo. La edición directa admite fórmulas de una línea. Conserva las expresiones complejas en Obsidian si MathLive no reconoce su sintaxis.
+- Plotly permite cambiar la amplitud y la función o introducir pares numéricos x,y separados por saltos de línea. JSXGraph conserva los vértices del triángulo al arrastrarlos. Three.js necesita WebGL 2 y guarda el parámetro de la superficie radial. Las vistas de cámara y zoom son temporales.
+- Mermaid representa el texto del bloque al pulsar **Representar**. CircuitJS permite simular y guardar la descripción del circuito. Los modelos lineales conservan el formato atlas-modelo.
+- SymPy admite expresiones en x con operadores aritméticos, potencias, sin, cos, exp, log y sqrt. Python usa Pyodide. Pulsa **Ejecutar** solo con código que hayas revisado y en el que confíes. Cada ejecución comienza en un trabajador nuevo, con un límite de 60 segundos y acceso de red limitado por CSP a los archivos locales del motor. Puedes detenerla antes. Guarda la entrada, sin incorporar los resultados al texto.
+
+Los bloques python y mermaid permanecen como código Markdown. Los parámetros interactivos y los circuitos usan un bloque atlas-lab con tipo y valor. El límite de la solicitud de guardado es de 12 MiB.
+
+Antes de reemplazar un archivo Atlas escribe una copia oculta .atlas-*.bak a su lado. Si cambia el inventario del vault, incluso en otra nota, se rechaza el guardado desactualizado. Conserva tu trabajo antes de cerrar y vuelve a abrir la versión actual. Evita editar el mismo archivo simultáneamente en las dos aplicaciones. Para restaurarlo, cierra los editores, conserva la versión actual y comprueba el contenido de la copia antes de recuperar el archivo. Las copias permanecen en tu equipo y pueden sincronizarse con el resto del vault.
+
+Si falla el guardado, **Descargar borrador** permite conservar una copia del recurso fuera del vault antes de volver a abrir el artículo. Para comprobar el recorrido de dibujo y fórmula con Chromium y Playwright, ejecuta `python3 tests/navegador.py --laboratorio`. La prueba prepara una bóveda temporal.

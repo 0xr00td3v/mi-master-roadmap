@@ -483,7 +483,7 @@ class PaginaLocal:
                 pagina = build(out=Path(tmp)/"base.html").read_bytes()
             atributos = b' data-corpus="local"' if self.corpus else b''
             pagina = pagina.replace(b"<body>", b'<body data-local="true"' + atributos + b'>', 1)
-            pagina = pagina.replace(b"base-uri ", b"connect-src 'self'; font-src data:; base-uri ", 1)
+            pagina = pagina.replace(b"base-uri ", b"frame-src 'self'; connect-src 'self'; font-src data:; base-uri ", 1)
             pagina = pagina.replace(b"</style>", estilos_matematicos() + b"</style>", 1)
             pagina = pagina.replace(b"img-src data:", b"img-src data: 'self'", 1)
             if firma != stamp():
@@ -568,7 +568,8 @@ def serve(port, corpus=False):
 
         def do_POST(self):
             import sqlite3
-            personal = self.path == "/api/buscar"
+            lab = self.path == "/api/laboratorio"
+            personal = lab or self.path == "/api/buscar"
             if not personal and (not corpus or self.path != "/corpus"):
                 return self.send_error(404)
             host = self.headers.get("Host")
@@ -580,17 +581,24 @@ def serve(port, corpus=False):
                 return self.send_error(403)
             try:
                 n = int(self.headers.get("Content-Length", 0))
-                if not 0 < n <= 2048:
+                if not 0 < n <= (12 * 1024**2 if lab else 2048):
                     return self.send_error(413)
                 consulta = json.loads(self.rfile.read(n))
                 if personal:
                     with lock:
-                        body = json.dumps(pagina.consultar(self.path, consulta)).encode()
+                        if lab:
+                            from laboratorio import operar
+                            pagina.render()
+                            body = json.dumps(operar(pagina.inventario, consulta)).encode()
+                        else:
+                            body = json.dumps(pagina.consultar(self.path, consulta)).encode()
                 else:
                     body = json.dumps(buscar_corpus(consulta, db)).encode()
+            except FileExistsError:
+                return self.send_error(409)
             except (OSError, subprocess.SubprocessError, SystemExit):
                 return self.send_error(503)
-            except (ValueError, RecursionError, sqlite3.Error):
+            except (ValueError, KeyError, TypeError, RecursionError, sqlite3.Error):
                 return self.send_error(400)
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
@@ -600,15 +608,45 @@ def serve(port, corpus=False):
         def end_headers(self):
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Cross-Origin-Resource-Policy", "same-origin")
-            self.send_header("X-Frame-Options", "DENY")
+            self.send_header("X-Frame-Options", "SAMEORIGIN" if getattr(self,"lab",False) else "DENY")
             self.send_header("Cache-Control", "no-store")
             super().end_headers()
+
+        def do_HEAD(self):
+            if not self.path.startswith("/lab/"):
+                return self.send_error(404)
+            self.do_GET()
 
         def do_GET(self):
             host = self.headers.get("Host")
             if host not in (f"127.0.0.1:{port}", f"localhost:{port}"):
                 return self.send_error(403)
             ruta = urlsplit(self.path).path
+            if ruta.startswith("/lab/"):
+                import mimetypes
+                base = WEB / ".lab"
+                archivo = (base / ruta[5:]).resolve()
+                if not archivo.is_relative_to(base) or not archivo.is_file():
+                    return self.send_error(404, "Ejecuta npm run laboratorio --prefix web")
+                self.lab = True
+                body = archivo.read_bytes()
+                tipo = mimetypes.guess_type(archivo.name)[0] or "application/octet-stream"
+                politica = ("default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; "
+                            "style-src 'self' 'unsafe-inline'; img-src data: blob: 'self'; "
+                            "font-src data: 'self'; connect-src 'self'; worker-src 'self' blob:; "
+                            "frame-src 'self'; frame-ancestors 'self'; base-uri 'none'; form-action 'none'")
+                if ruta == "/lab/python.js":
+                    py = f"http://{host}/lab/py/"
+                    politica = (f"default-src 'none'; script-src {py} 'wasm-unsafe-eval' 'unsafe-eval'; "
+                                f"connect-src {py}; worker-src 'none'")
+                self.send_response(200)
+                self.send_header("Content-Type", tipo+"; charset=utf-8" if tipo.startswith("text/") else tipo)
+                self.send_header("Content-Security-Policy", politica)
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                if self.command != "HEAD":
+                    self.wfile.write(body)
+                return
             recurso = ruta.startswith("/api/recursos/")
             if ruta.startswith("/api/"):
                 if (self.headers.get("Sec-Fetch-Site") != "same-origin"

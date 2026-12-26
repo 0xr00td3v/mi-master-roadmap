@@ -27,6 +27,8 @@ Desde **Apuntes** puedes consultar las conexiones entre documentos, revisar la c
 
 El HTML público contiene únicamente el catálogo. Los archivos de apuntes ya versionados siguen visibles para quienes tienen acceso al repositorio. No publiques la bóveda completa.
 
+Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las dependencias del paso 1 y ejecuta `npm run laboratorio --prefix web`. Abre **Laboratorio** en el artículo local. Consulta la [guía del laboratorio](docs/investigar.md#laboratorio-local) para conocer los formatos y las copias de seguridad.
+
 ## Buscar y explorar
 
 Pulsa **Ctrl + K** o **⌘ + K**. Elige con ↑ y ↓, abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra las sugerencias. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.

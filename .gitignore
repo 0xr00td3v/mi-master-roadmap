@@ -13,3 +13,6 @@ explorar/
 # Documentos locales nuevos. Los ya versionados mantienen su historial.
 /notas/**
 /recursos/**
+
+/web/.motores/
+/web/.lab/

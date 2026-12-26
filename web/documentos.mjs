@@ -1,3 +1,4 @@
+import { laboratorio } from './laboratorio.mjs'
 import { cobertura } from './cobertura.mjs'
 import {redPersonal} from './red-personal.mjs'
 import { activar } from './experimentos.mjs'
@@ -193,6 +194,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
         '<article class="nota md">'+html+'</article><p><a class="boton" href="'+esc(abrir(n))+'">Abrir mi nota en Obsidian</a></p>'
       panel.insertAdjacentHTML('beforeend',conexiones(n))
       activar(panel,controller.signal)
+      laboratorio(panel,n.id,datos.version,sincronizar)
       incluir(panel,[n.id],controller.signal,{restantes:12})
       if (!tema) document.title = n.titulo + ' · Atlas'
       const seccion = params.get('seccion')

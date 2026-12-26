@@ -78,6 +78,8 @@ def comprobar(raiz, origen):
         page.get_by_text("Recargar catálogo", exact=False).wait_for()
         assert page.evaluate("window.red && window.red === document.querySelector('canvas')")
         ciencia(raiz, origen, page)
+        if "--laboratorio" in sys.argv:
+            laboratorio(raiz, origen, page)
         assert not errores, errores
         browser.close()
 
@@ -132,6 +134,40 @@ $x^2$ y texto
     page.get_by_text("1 de 162 en alcance",exact=False).wait_for()
     page.locator("select[data-filtro]").first.select_option(label="CE2016")
     page.get_by_text("0 de 135 en alcance",exact=False).wait_for()
+
+
+def laboratorio(raiz, origen, page):
+    import json
+    nota = raiz/"notas"/"tcp.md"
+    nota.write_text("# Experimento temporal\n\n$x$\n")
+    page.goto(origen+"/#/-/apuntes")
+    page.reload()
+    page.get_by_role("link",name="Experimento temporal",exact=True).click()
+    page.on("dialog", lambda d: d.accept())
+    page.get_by_text("Laboratorio", exact=True).first.click()
+    marco = page.frame_locator(".taller iframe")
+    rect = marco.locator('label[title^="Rect"]')
+    rect.click()
+    caja = marco.locator("canvas.interactive").bounding_box()
+    x, y = caja["x"]+350, caja["y"]+200
+    page.mouse.move(x,y)
+    page.mouse.down()
+    page.mouse.move(x+100,y+100,steps=8)
+    page.mouse.up()
+    marco.locator("#guardar").click()
+    page.locator(".taller").wait_for(state="detached")
+    archivo = next((raiz/"recursos").glob("dibujo-*.excalidraw"))
+    assert json.loads(archivo.read_text())["elements"][0]["type"] == "rectangle"
+    assert archivo.name in nota.read_text()
+    page.reload()
+    page.get_by_text("Laboratorio", exact=True).first.click()
+    marco.locator("#opciones").select_option("0")
+    campo = marco.locator("math-field")
+    campo.wait_for()
+    campo.evaluate('el=>el.value="x^3"')
+    marco.locator("#guardar").click()
+    page.locator(".taller").wait_for(state="detached")
+    assert "$x^3$" in nota.read_text() and archivo.name in nota.read_text()
 
 
 def main():

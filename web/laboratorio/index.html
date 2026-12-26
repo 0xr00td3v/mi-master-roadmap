@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratorio · Atlas</title>
+<style>
+body{margin:0;display:flex;flex-direction:column;height:100dvh;color:#202122;font:15px system-ui}
+header,nav{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.6rem 1rem}
+header{background:#f8f9fa;border-bottom:1px solid #a2a9b1}
+strong{font:1.4rem Georgia,serif}
+button,select,input,textarea{font:inherit;padding:.38rem;background:white;border:1px solid #72777d;border-radius:2px;max-width:100%}
+button{cursor:pointer;color:#254e90}#guardar{background:#365d9e;color:white;margin-left:auto}
+button:disabled{opacity:.45}#estado{padding:.3rem 1rem;font-size:.88rem;color:#54595d}
+main{display:flex;flex:1;flex-direction:column;min-height:0;overflow:auto}
+#vista,iframe{flex:1;min-height:240px;border:0;position:relative;overflow:hidden}
+textarea,math-field,pre{margin:.6rem 1rem;padding:.6rem;white-space:pre-wrap;overflow:auto}
+textarea{font:15px monospace;min-height:7rem}math-field{font-size:1.7rem}
+#vista>img{max-width:100%;max-height:100%}#vista>iframe{width:100%;height:100%}
+</style>
+<header><strong>Laboratorio</strong><select aria-label="Recurso" id="opciones"></select>
+<button id="guardar" disabled>Guardar en el vault</button><button id="cerrar">Cerrar</button></header>
+<div id="estado" role="status">Abriendo el apunte…</div>
+<main><div id="vista"></div></main>
+<script type="module" src="editor.js"></script></html>
