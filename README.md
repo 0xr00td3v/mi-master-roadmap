@@ -31,7 +31,7 @@ Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las d
 
 ## Buscar y explorar
 
-Pulsa **Ctrl + K** o **⌘ + K**. Elige con ↑ y ↓, abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra las sugerencias. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.
+Pulsa **Ctrl + K** o **⌘ + K**. La búsqueda rápida se abre en el centro. Pasa el puntero por un resultado o usa ↑ y ↓ para ver su ficha. Abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra el buscador. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.
 
 | Consulta | Resultado |
 |---|---|

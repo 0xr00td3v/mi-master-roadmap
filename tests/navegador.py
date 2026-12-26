@@ -31,6 +31,16 @@ def comprobar(raiz, origen):
         assert [u for u in solicitudes if '/api/notas/' in u] == [origen+'/api/notas/'+ID]
         assert page.locator('article a').first.inner_text() == 'Otro'
         page.wait_for_function('document.querySelector("article img")?.naturalWidth === 1')
+        assert not page.locator("#lateral #q").count()
+        assert page.locator("#accesos a").count()==4
+        page.keyboard.press("Control+k")
+        page.locator("#q").fill("tcp")
+        page.locator("#op-1").hover()
+        assert page.locator("#q").get_attribute("aria-activedescendant")=="op-1"
+        page.keyboard.press("ArrowUp")
+        assert page.locator("#previa h3").inner_text()=="TCP"
+        page.keyboard.press("Escape")
+        assert not page.locator("#paleta").is_visible()
         # Varias peticiones canceladas al volver a pintar o cambiar de ruta.
         for modo in ("noche", "oled", "claro"):
             page.select_option("#tema", modo)
@@ -145,6 +155,12 @@ def laboratorio(raiz, origen, page):
     page.get_by_role("link",name="Experimento temporal",exact=True).click()
     page.on("dialog", lambda d: d.accept())
     page.get_by_text("Laboratorio", exact=True).first.click()
+    assert page.locator(".insertar button").count()==11
+    assert not page.locator(".taller").count()
+    page.keyboard.press("Escape")
+    assert not page.locator(".insertar").is_visible()
+    page.get_by_text("Laboratorio", exact=True).first.click()
+    page.locator(".insertar button").filter(has_text="Excalidraw").click()
     marco = page.frame_locator(".taller iframe")
     rect = marco.locator('label[title^="Rect"]')
     rect.click()
@@ -168,6 +184,13 @@ def laboratorio(raiz, origen, page):
     figura = page.frame_locator(".recurso-inline.geometria iframe")
     figura.locator("#vista svg").first.wait_for()
     assert figura.locator("html").get_attribute("data-tema") is None
+    page.evaluate("window.print=()=>window.impreso=true")
+    page.get_by_role("button",name="Imprimir",exact=True).click()
+    page.wait_for_function("window.impreso")
+    page.emulate_media(media="print")
+    assert not page.locator(".acciones-apunte").is_visible()
+    assert page.locator(".recurso-inline.dibujo canvas").is_visible()
+    page.emulate_media(media="screen")
     page.locator(".geometria button[aria-label^=Editar]").click()
     marco.locator("#guardar:enabled").wait_for()
     assert marco.locator("#opciones").input_value()=="1"

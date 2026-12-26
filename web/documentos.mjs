@@ -16,10 +16,10 @@ export function documentos({T, N, esc, enlace, actualizar}) {
   let indice, peticion, busqueda, ocupado = false
   const porTema = new Map()
   const menu = document.createElement('a')
-  menu.className = 'ver-mapa'
   menu.href = '#/-/apuntes'
-  menu.textContent = 'Apuntes'
-  document.querySelector('#arbol').before(menu)
+  menu.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v18H5zM3 7h4m-4 5h4m-4 5h4m3-10h7m-7 4h5"/></svg><span>Apuntes</span><small hidden></small>'
+  const [,tituloMenu,contador]=menu.children
+  document.querySelector('#accesos').append(menu)
   const vinculo = n => `<a href="${url(n.id)}">${esc(n.titulo)}</a>`
   const abrir = n => 'obsidian://open?' + new URLSearchParams({
     vault:indice.vault, file:'notas/' + n.ruta
@@ -46,12 +46,15 @@ export function documentos({T, N, esc, enlace, actualizar}) {
           N[k] = porTema.get(k).length === 1 ? n : {estado:'anotado'}
         }
       }
-      menu.textContent = 'Apuntes (' + indice.notas.length + ')' + (indice.errores.length ? ' · Revisar' : '')
-      if (menu.dataset.cambio) menu.textContent += ' · Recargar catálogo'
+      contador.textContent = String(indice.notas.length)
+      contador.hidden = false
+      tituloMenu.textContent = 'Apuntes' + (indice.errores.length ? ' · Revisar' : '')
+      if (menu.dataset.cambio) tituloMenu.textContent += ' · Recargar catálogo'
       actualizar(indice)
     } catch {
       if (indice) indice.version = null
-      menu.textContent = 'Apuntes · Sin sincronizar'
+      contador.hidden = true
+      tituloMenu.textContent = 'Apuntes · Sin sincronizar'
     } finally {
       ocupado = false
     }

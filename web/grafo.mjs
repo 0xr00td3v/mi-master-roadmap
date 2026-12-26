@@ -6,7 +6,7 @@ const PALETA = ['#3366cc', '#14866d', '#ac6600', '#9c27b0', '#d33', '#00838f', '
 export const colorDe = (i) => PALETA[i % PALETA.length]
 const quieto = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 
-export function grafo(canvas, { nodos, enlaces, centro = null, alAbrir, etiquetas = 'auto', fuerza = 1, inicial, alPasar }) {
+export function grafo(canvas, { nodos, enlaces, centro = null, alAbrir, etiquetas = 'auto', fuerza = 1, inicial, alPasar, local = false }) {
   const ctx = canvas.getContext('2d')
   const css = getComputedStyle(document.documentElement)
   const tinta = css.getPropertyValue('--fg').trim()
@@ -39,6 +39,7 @@ export function grafo(canvas, { nodos, enlaces, centro = null, alAbrir, etiqueta
     .force('collide', forceCollide((d) => d.r + 6))
     .on('tick', dibujar)
   if (centro && porId.get(centro)) Object.assign(porId.get(centro), { fx: 0, fy: 0 })
+  if (local && !quieto()) sim.tick(150)
   if (pausa) sim.stop()
   else if (quieto()) {
     sim.stop()
@@ -75,10 +76,10 @@ export function grafo(canvas, { nodos, enlaces, centro = null, alAbrir, etiqueta
     for (const e of enlaces) {
       const s = e.source, t = e.target
       const activo = foco && (s === foco || t === foco)
-      ctx.globalAlpha = foco && !activo ? opacidad * .22 : opacidad
-      ctx.strokeStyle = activo ? tinta : linea
-      ctx.lineWidth = (e.tipo === 'req' ? 1.3 : 0.9) / Math.sqrt(vista.k)
-      ctx.setLineDash(e.tipo === 'req' ? [] : [4, 3])
+      ctx.globalAlpha = foco && !activo ? opacidad * (local ? .82 : .22) : opacidad
+      ctx.strokeStyle = local ? t.color : activo ? tinta : linea
+      ctx.lineWidth = local ? (activo ? 1.7 : 1.25) / vista.k : (e.tipo === 'req' ? 1.3 : 0.9) / Math.sqrt(vista.k)
+      ctx.setLineDash(local || e.tipo === 'req' ? [] : [4, 3])
       ctx.beginPath()
       ctx.moveTo(s.x, s.y)
       ctx.lineTo(t.x, t.y)
@@ -89,7 +90,7 @@ export function grafo(canvas, { nodos, enlaces, centro = null, alAbrir, etiqueta
     ctx.setLineDash([])
     for (const n of nodos) {
       const atenuado = foco && n !== foco && !cerca.has(n.id)
-      ctx.globalAlpha = atenuado ? 0.25 : 1
+      ctx.globalAlpha = atenuado ? (local ? .85 : .25) : 1
       ctx.beginPath()
       ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2)
       ctx.fillStyle = n.color
@@ -113,11 +114,19 @@ export function grafo(canvas, { nodos, enlaces, centro = null, alAbrir, etiqueta
     ctx.textAlign = 'center'
     for (const n of nodos) {
       const ver = etiquetas !== 'ninguna' && (etiquetas === 'todas' || n.id === centro || n === encima || (cerca && cerca.has(n.id)) || vista.k > 1.6 || n.grande)
-      if (!ver) continue
+      if (!ver || (local && vista.k<1.6 && n!==foco && n.id!==centro && !n.grande)) continue
       const atenuado = foco && n !== foco && !cerca.has(n.id)
       ctx.globalAlpha = atenuado ? 0.3 : 1
-      ctx.fillStyle = n === foco ? tinta : tenue
-      ctx.fillText(n.label, n.x, n.y - n.r - 4 / vista.k)
+      ctx.fillStyle = local ? n.color : n === foco ? tinta : tenue
+      if (local) {
+        const margen=Math.min(ancho*.44,ctx.measureText(n.label).width*vista.k/2+4)
+        const x=Math.max(margen,Math.min(ancho-margen,n.x*vista.k+vista.x))
+        const y=Math.max(14,(n.y-n.r)*vista.k+vista.y-5)
+        ctx.strokeStyle=fondo
+        ctx.lineWidth=3/vista.k
+        ctx.strokeText(n.label,(x-vista.x)/vista.k,(y-vista.y)/vista.k,ancho*.86/vista.k)
+        ctx.fillText(n.label,(x-vista.x)/vista.k,(y-vista.y)/vista.k,ancho*.86/vista.k)
+      } else ctx.fillText(n.label, n.x, n.y - n.r - 4 / vista.k)
     }
     ctx.globalAlpha = 1
   }

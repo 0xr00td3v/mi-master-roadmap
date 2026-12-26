@@ -127,7 +127,9 @@ arbol.addEventListener('click', (ev) => {
 })
 
 /* Barra de desplazamiento discreta: solo aparece mientras te desplazas y se desvanece enseguida. */
-function barraDiscreta(el) {
+function barraDiscreta(el,contenido=null) {
+  const zona=contenido||el
+  const altura=()=>contenido?el.clientHeight:el.getBoundingClientRect().height
   const barra = document.createElement('div')
   barra.className = 'barra-discreta'
   document.body.append(barra)
@@ -135,9 +137,9 @@ function barraDiscreta(el) {
   const medir = () => {
     const { scrollTop, scrollHeight, clientHeight } = el
     if (scrollHeight <= clientHeight + 1) return false
-    const r = el.getBoundingClientRect()
-    const alto = Math.max(32, r.height * clientHeight / scrollHeight)
-    const y = r.top + (scrollTop / (scrollHeight - clientHeight)) * (r.height - alto)
+    const r = zona.getBoundingClientRect()
+    const alto = Math.max(32, altura() * clientHeight / scrollHeight)
+    const y = (contenido?0:r.top) + (scrollTop / (scrollHeight - clientHeight)) * (altura() - alto)
     barra.style.cssText = `top:${y}px;left:${r.right - 8}px;height:${alto}px`
     return true
   }
@@ -147,7 +149,21 @@ function barraDiscreta(el) {
     clearTimeout(oculta)
     if (!arrastre) oculta = setTimeout(() => barra.classList.remove('visible'), 650)
   }
-  el.addEventListener('scroll', mostrar, { passive: true })
+  if(contenido){
+    barra.classList.add('barra-contenido')
+    const actualizar=()=>{
+      const activa=arrastre || zona.matches(':hover') || barra.matches(':hover')
+      barra.classList.toggle('visible',Boolean(activa && medir()))
+    }
+    for(const nodo of [zona,barra]){
+      nodo.addEventListener('pointerenter',actualizar)
+      nodo.addEventListener('pointerleave',()=>requestAnimationFrame(actualizar))
+    }
+    window.addEventListener('scroll',actualizar,{passive:true})
+    window.addEventListener('resize',actualizar)
+    new ResizeObserver(actualizar).observe(zona)
+    barra.addEventListener('lostpointercapture',actualizar)
+  }else el.addEventListener('scroll', mostrar, { passive: true })
   barra.addEventListener('pointerdown', (ev) => {
     arrastre = { y: ev.clientY, top: el.scrollTop }
     barra.setPointerCapture(ev.pointerId)
@@ -156,16 +172,16 @@ function barraDiscreta(el) {
   })
   barra.addEventListener('pointermove', (ev) => {
     if (!arrastre) return
-    const r = el.getBoundingClientRect()
-    const escala = (el.scrollHeight - el.clientHeight) / (r.height - barra.offsetHeight)
+    const escala = (el.scrollHeight - el.clientHeight) / (altura() - barra.offsetHeight)
     el.scrollTop = arrastre.top + (ev.clientY - arrastre.y) * escala
   })
-  const soltar = () => { arrastre = null; barra.classList.remove('activa'); mostrar() }
+  const soltar = () => { arrastre = null; barra.classList.remove('activa'); if(!contenido) mostrar() }
   barra.addEventListener('pointerup', soltar)
   barra.addEventListener('pointercancel', soltar)
 }
 barraDiscreta(lateral)
 barraDiscreta(relaciones)
+barraDiscreta(document.scrollingElement,$('#pagina'))
 
 /* ---------- Página de un tema ---------- */
 const toc = (k, nivel = 2, hijos = T[k].h) =>
@@ -260,13 +276,8 @@ function contenido(k) {
 
 function portada() {
   const grupos = T[D.raiz].h
-  const cuenta = (tipo) => Object.values(T).filter((t) => t.k === tipo).length
-  const conNotas = Object.keys(N).length
   pagina.innerHTML = `
     <h1>Ciencias de la computación</h1>
-    <p class="en">Computer science · ${cuenta('area')} áreas · ${cuenta('subtema')} subtemas · ${cuenta('nivel')} entradas por nivel · ${cuenta('concepto')} conceptos<span id="cuenta-notas">${conNotas ? ` · ${conNotas} con tus notas` : ''}</span></p>
-    <div class="metodo">Escribe libremente en Obsidian. La web local se actualiza cuando guardas tus apuntes.
-      Cada subtema sube por cinco niveles: ${[1, 2, 3, 4, 5].map((n) => `<span class="niv n${n}">${n}</span> ${esc(NIV[n])}`).join(' · ')}. Lee <a href="#/-/itinerario">el itinerario</a> para ver qué evidencia pide cada nivel, los proyectos y las rutas.</div>
     ${grupos.map((g) => `<h2>${esc(T[g].t)} <span class="cuenta">· ${total(g)} temas</span></h2>
       <ul class="ramas-portada">${T[g].h.map((a) => `<li>${enlace(a)} <span class="cuenta">· ${total(a)}</span><br><small class="en">${esc(T[a].en)}</small></li>`).join('')}</ul>`).join('')}
     <p><a href="#/-/mapa">Mapa completo de los temas</a> · <a href="#/-/itinerario">Itinerario, proyectos y rutas</a> · <a href="#/-/fuentes">Las ${Object.keys(F).length} fuentes</a></p>`
@@ -367,20 +378,42 @@ function relacionesDe(k) {
     ids.add(t.p)
     for (const s of T[t.p].h) ids.add(s)
   }
+  const rol=x=>x===k?'actual':x===t.p?'padre':T[x].p===k?'hijo':'hermano'
+  const nombres={actual:'Tema actual',padre:'Tema padre',hermano:'Tema hermano',hijo:'Subtema'}
+  const estilos=getComputedStyle(relaciones)
+  const color=x=>estilos.getPropertyValue('--rama-'+rol(x)).trim()
+  const roles=[...new Set([...ids].map(rol))]
   const nodos = [...ids].map((x) => ({
     id: x,
     label: T[x].k === 'area' ? `${T[x].a} · ${T[x].t}` : T[x].k === 'nivel' ? `${T[x].n} · ${T[x].t}` : T[x].t,
     r: x === k ? 8 : x === t.p ? 6 : 3 + Math.min(5, Math.sqrt(T[x].h.length) * 1.5),
-    color: x === k ? '#004b6b' : x === t.p ? '#6d4100' : T[x].h.length ? '#5b8299' : '#9aa5ab',
-    marca: N[x] ? '#2b7a3d' : null,
+    color: color(x),
+    marca: N[x] ? estilos.getPropertyValue('--ok').trim() : null,
     grande: x === t.p,
   }))
   const enlaces = [...ids].filter((x) => T[x].p && ids.has(T[x].p)).map((x) => ({ source: T[x].p, target: x, tipo: 'rel' }))
   relaciones.innerHTML = `<a href="#/-/red?tema=${k}">Explorar relaciones</a><h4>Mapa local</h4><canvas class="lienzo" aria-label="Mapa de ${esc(t.t)}"></canvas>
-    <p class="leyenda">Arrastra, acerca con la rueda, clic para abrir.</p>
-    ${t.p ? `<h4>Está dentro de</h4><ul><li>${enlace(t.p)}</li></ul>` : ''}
-    ${t.p && T[t.p].h.length > 1 ? `<h4>Temas hermanos</h4><ul>${T[t.p].h.filter((x) => x !== k).map((x) => `<li>${enlace(x)}${marca(x)}</li>`).join('')}</ul>` : ''}`
-  g = grafo(relaciones.querySelector('canvas'), { nodos, enlaces, centro: k, alAbrir: (x) => (location.hash = '#/' + x) })
+    <div class="clave-mapa">${roles.map(r=>`<span data-rol="${r}">${nombres[r]}</span>`).join('')}</div>
+    <div class="destino-mapa" aria-live="polite"></div>
+    <p class="leyenda">Arrastra para mover, usa la rueda para acercar y pulsa un nodo para abrirlo.</p>
+    ${t.p ? `<h4>En el temario</h4><div class="familia"><div data-rol="padre">${enlace(t.p)}</div>
+      <ul>${T[t.p].h.map(x=>`<li data-rol="${rol(x)}"${x===k?' aria-current="page"':''}>${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}
+    ${t.h.length ? `<h4>Subtemas</h4><div class="familia"><ul>${t.h.map(x=>`<li data-rol="hijo">${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}`
+  const destino=relaciones.querySelector('.destino-mapa')
+  const indicar=(x)=>{
+    x ??= k
+    destino.dataset.rol=rol(x)
+    destino.innerHTML=`<strong>${nombres[rol(x)]}</strong> · ${esc(T[x].t)}`
+  }
+  indicar()
+  g = grafo(relaciones.querySelector('canvas'), { nodos, enlaces, centro: k, local:true, alPasar:indicar, alAbrir: (x) => (location.hash = '#/' + x) })
+  g.encuadrar()
+  for (const a of relaciones.querySelectorAll('.familia a')) {
+    const x=decodeURIComponent(a.hash.slice(2))
+    a.title=nombres[rol(x)]+' · '+T[x].t
+    a.onmouseenter=a.onfocus=()=>{g.resaltar(x);indicar(x)}
+    a.onmouseleave=a.onblur=()=>{g.resaltar(null);indicar()}
+  }
 }
 
 /* ---------- Búsqueda ---------- */
@@ -399,14 +432,71 @@ function detalle(r) {
   if (r.esFuente) return ['Fuente '+r.id, F[r.id].k, F[r.id].anio, F[r.id].institucion].filter(Boolean).join(' · ')
   return camino(r.id).slice(1,-1).map(x => T[x].t).join(' / ') || 'Temario'
 }
-function cerrarBusqueda() {
-  res.hidden = true
+const paleta=$('#paleta'), previa=$('#previa')
+let sugerencias=[]
+// Respuesta de un resorte amortiguado. Las filas conservadas parten de su posición anterior.
+const resorte=Array.from({length:31},(_,i)=>{
+  const t=i/30
+  return i===30?0:Math.exp(-7*t)*(Math.cos(11*t)+7/11*Math.sin(11*t))
+})
+function animar(el,dy,escala=0){
+  if(!suave || !dy) return
+  el.getAnimations().forEach(a=>a.cancel())
+  el.animate(resorte.map((v,i)=>({
+    transform:`translateY(${dy*v}px) scale(${1-escala*v})`,
+    opacity:Math.min(1,.35+i/6)
+  })),{duration:340})
+}
+function vistaPrevia(r){
+  if(!r){
+    previa.innerHTML='<strong>Búsqueda avanzada</strong><p>Consulta la lista completa y combina filtros por área, nivel, autor o fuente.</p>'
+  }else if(r.esFuente){
+    const f=F[r.id]
+    const datos=[f.autores?.join(', '),f.institucion,f.publicacion,f.edicion,f.anio,f.doi].filter(Boolean)
+    previa.innerHTML=`<small>Fuente · ${esc(f.k||'Bibliografía')}</small><h3>${tituloResultado(r)}</h3>
+      ${datos.map(d=>`<p>${esc(d)}</p>`).join('')}<small>${esc(f.u||'')}</small>`
+  }else{
+    const t=T[r.id]
+    const hijos=t.h.slice(0,6).map(x=>T[x].t)
+    const refs=[...new Set([...(t.lecturas||[]),...(t.m?.materiales||[]),...(r.pdf||[]).map(([id])=>id)])].slice(0,3)
+    previa.innerHTML=`<small>${esc(t.k)}${r.nivel?' · '+esc(NIV[r.nivel]):''}</small>
+      <h3>${tituloResultado(r)}</h3>${t.en?`<em>${esc(t.en)}</em>`:''}
+      <p>${esc(detalle(r))}</p>
+      ${hijos.length?`<strong>Contenido</strong><ul>${hijos.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:''}
+      ${refs.length?`<strong>Referencias</strong><ul>${refs.map(id=>`<li>${esc(F[id]?.t||id)}</li>`).join('')}</ul>`:''}
+      ${N[r.id]?'<small>Con apuntes</small>':''}`
+  }
+  previa.scrollTop=0
+  animar(previa,6)
+}
+function expandir(visible){
+  if(res.hidden===!visible) return
+  const zona=res.parentElement
+  const inicial=zona.getBoundingClientRect().height
+  zona.getAnimations().forEach(a=>a.cancel())
+  res.hidden=!visible
+  if(!suave || !paleta.open) return
+  const final=zona.getBoundingClientRect().height
+  zona.animate(resorte.map(v=>({height:Math.max(0,final+(inicial-final)*v)+'px'})),
+    {duration:320})
+}
+function limpiarBusqueda(){
+  sugerencias=[]
+  previa.replaceChildren()
+  res.replaceChildren()
+  expandir(false)
   q.setAttribute('aria-expanded','false')
   q.removeAttribute('aria-activedescendant')
   $('#estado-busqueda').textContent = ''
   activo = -1
 }
-function elegir(i) {
+function cerrarBusqueda(){
+  res.parentElement.getAnimations().forEach(a=>a.cancel())
+  if(paleta.open) paleta.close()
+  limpiarBusqueda()
+  q.value=''
+}
+function elegir(i,teclado=true) {
   const opciones = res.children
   if (!opciones.length) return
   opciones[activo]?.setAttribute('aria-selected','false')
@@ -414,21 +504,41 @@ function elegir(i) {
   const el = opciones[activo]
   el.setAttribute('aria-selected','true')
   q.setAttribute('aria-activedescendant',el.id)
-  if (i !== 0 || res.scrollTop) el.scrollIntoView({block:'nearest'})
+  vistaPrevia(sugerencias[activo]?.r)
+  if (teclado && (i !== 0 || res.scrollTop)) el.scrollIntoView({block:'nearest'})
 }
 function sugerir() {
   const texto = q.value.trim()
-  if (!texto) return cerrarBusqueda()
+  if (!texto) return limpiarBusqueda()
   const hits = buscar(texto)
-  const opciones = hits.slice(0,12).map(({r, aproximado}) => [destino(r), tituloResultado(r), (aproximado ? 'Aproximado · ' : '') + detalle(r)])
+  const antes=new Map([...res.children].map(a=>[a.hash,a.getBoundingClientRect().top]))
+  sugerencias=hits.slice(0,12)
+  const opciones = sugerencias.map(({r, aproximado}) => [destino(r), tituloResultado(r), (aproximado ? 'Aproximado · ' : '') + detalle(r)])
   opciones.push([rutaBusqueda(texto), hits.length ? 'Ver todos los resultados ('+hits.length+')' : 'Sin resultados · Consultar filtros', 'Mayús + Intro'])
   res.innerHTML = opciones.map(([url,t,d],i) => `<a role="option" aria-selected="false" tabindex="-1" id="op-${i}" href="${esc(url)}">${t}<small>${esc(d)}</small></a>`).join('')
-  res.hidden = false
+  expandir(true)
   res.scrollTop = 0
   q.setAttribute('aria-expanded','true')
   $('#estado-busqueda').textContent = hits.length+' resultados'
   activo = -1
   elegir(0)
+  if(suave) {
+    const filas=[...res.children].map(a=>[a,a.getBoundingClientRect().top])
+    for(const [a,y] of filas) animar(a,antes.has(a.hash)?Math.max(-32,Math.min(32,antes.get(a.hash)-y)):12)
+  }
+}
+res.addEventListener('pointermove',ev=>{
+  const a=ev.target.closest('a')
+  if(!a || ev.pointerType==='touch') return
+  const i=Number(a.id.slice(3))
+  if(i!==activo) elegir(i,false)
+})
+$('#buscar button').onclick=cerrarBusqueda
+paleta.oncancel=e=>{e.preventDefault();cerrarBusqueda()}
+paleta.onclick=e=>{
+  if(e.target!==paleta) return
+  const r=paleta.getBoundingClientRect()
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) cerrarBusqueda()
 }
 q.addEventListener('input', sugerir)
 q.addEventListener('keydown', ev => {
@@ -445,12 +555,12 @@ q.addEventListener('keydown', ev => {
     ev.preventDefault()
     ev.stopPropagation()
     cerrarBusqueda()
-  } else if (ev.key === 'Tab') cerrarBusqueda()
+  }
 })
 $('#buscar').addEventListener('submit', ev => {
   ev.preventDefault()
   if (!res.hidden) res.children[activo]?.click()
-  else location.hash = rutaBusqueda(q.value)
+  else if(q.value.trim()) location.hash = rutaBusqueda(q.value)
 })
 res.addEventListener('click', ev => {
   const a = ev.target.closest('a')
@@ -459,10 +569,6 @@ res.addEventListener('click', ev => {
   q.value = ''
   if (location.hash === a.hash) mostrar()
 })
-document.addEventListener('pointerdown', ev => {
-  if (!res.hidden && !res.contains(ev.target) && ev.target !== q) cerrarBusqueda()
-})
-
 function paginaBusqueda() {
   const params = new URLSearchParams(location.hash.split('?')[1])
   const texto = (params.get('q') || '').slice(0,256)
@@ -552,6 +658,11 @@ function mostrar() {
   local?.cancelar()
   cerrarBusqueda()
   const fija = location.hash.match(/^#\/-\/(.+)$/)
+  const ruta=fija?.[1].split('?')[0]
+  for(const a of document.querySelectorAll('#accesos a')){
+    if(a.hash.split('?')[0]==='#/-/'+(ruta==='nota'?'apuntes':ruta)) a.setAttribute('aria-current','page')
+    else a.removeAttribute('aria-current')
+  }
   if (fija) {
     $('#ver-red').href = "#/-/red"
     g?.destruir(); g = null
@@ -610,13 +721,15 @@ sistema.addEventListener('change', () => {
 addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
     e.preventDefault()
-    document.body.classList.add('arbol-abierto')
-    $('#ver-arbol').setAttribute('aria-expanded','true')
-    q.focus()
+    if(!paleta.open){
+      paleta.showModal()
+      animar(paleta,16,.035)
+    }
+    q.focus({preventScroll:true})
     q.select()
   }
   if (e.key === 'Escape') {
-    cerrarBusqueda()
+    if(paleta.open){e.preventDefault();cerrarBusqueda();return}
     if (lateral.contains(document.activeElement) && matchMedia('(max-width:760px)').matches) $('#ver-arbol').focus()
     document.body.classList.remove('arbol-abierto')
     $('#ver-arbol').setAttribute('aria-expanded','false')
@@ -640,8 +753,6 @@ const local = document.body.dataset.local ? documentos({T,N,esc,enlace,actualiza
   }
   const estado = $('#estado-apunte')
   if (estado) estado.textContent = N[actualId()] ? (N[actualId()].estado === 'comprendido' ? ' · ✓ comprendido' : ' · con notas') : ''
-  const cuenta = $('#cuenta-notas')
-  if (cuenta) cuenta.textContent = Object.keys(N).length ? ' · '+Object.keys(N).length+' con tus notas' : ''
 }}) : null
 aplicarTema()
 mostrar()
