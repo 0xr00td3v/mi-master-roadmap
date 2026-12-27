@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "etapas": [
+    {
+      "id": "intelectual",
+      "titulo": "Fundamentos de la realidad y el conocimiento",
+      "esenciales": [
+        "fundamentos-de-la-realidad-fisica",
+        "fundamentos-filosoficos-del-conocimiento",
+        "filosofia-e-historia-de-la-computacion",
+        "logica-demostracion-y-razonamiento-cientifico"
+      ],
+      "ampliaciones": [],
+      "fuentes": [
+        "719",
+        "720",
+        "721",
+        "722",
+        "50"
+      ]
+    },
+    {
+      "id": "matematicas",
+      "titulo": "Matemáticas necesarias",
+      "esenciales": [
+        "aritmetica-algebra-y-funciones",
+        "matematica-discreta-y-algebra-abstracta",
+        "calculo-y-analisis",
+        "algebra-lineal-y-geometria",
+        "probabilidad-estadistica-y-causalidad"
+      ],
+      "ampliaciones": [
+        "analisis-y-estructuras-avanzadas",
+        "optimizacion-y-computacion-cientifica"
+      ],
+      "fuentes": [
+        "229",
+        "222"
+      ]
+    },
+    {
+      "id": "computacionales",
+      "titulo": "Fundamentos computacionales",
+      "esenciales": [
+        "programacion-y-herramientas",
+        "informacion-codificacion-y-compresion",
+        "sistemas-digitales-y-diseno-de-hardware",
+        "c-y-programacion-de-sistemas"
+      ],
+      "ampliaciones": [
+        "fisica-electricidad-y-electronica",
+        "senales-audio-y-comunicaciones"
+      ],
+      "fuentes": [
+        "222",
+        "3"
+      ]
+    },
+    {
+      "id": "nucleo",
+      "titulo": "Núcleo de la computación",
+      "esenciales": [
+        "estructuras-de-datos-y-algoritmos",
+        "teoria-de-la-computacion",
+        "paradigmas-y-semantica-de-lenguajes",
+        "arquitectura-y-microarquitectura"
+      ],
+      "ampliaciones": [
+        "compiladores-interpretes-y-entornos-de-ejecucion",
+        "teoria-de-numeros-y-computacion-simbolica",
+        "lenguajes-de-programacion",
+        "teoria-de-juegos-algoritmica-y-economia-computacional",
+        "vlsi-y-automatizacion-del-diseno-electronico"
+      ],
+      "fuentes": [
+        "222",
+        "3"
+      ]
+    },
+    {
+      "id": "sistemas",
+      "titulo": "Sistemas computacionales",
+      "esenciales": [
+        "sistemas-operativos-y-linux",
+        "redes-e-internet",
+        "bases-de-datos-y-motores-de-almacenamiento",
+        "sistemas-distribuidos",
+        "ingenieria-y-arquitectura-de-software"
+      ],
+      "ampliaciones": [
+        "concurrencia-paralelismo-y-hpc",
+        "rendimiento-y-evaluacion-de-sistemas",
+        "infraestructura-nube-y-fiabilidad",
+        "sistemas-embebidos-tiempo-real-e-iot"
+      ],
+      "fuentes": [
+        "222",
+        "4",
+        "292"
+      ]
+    },
+    {
+      "id": "disciplinas",
+      "titulo": "Disciplinas y campos especializados",
+      "esenciales": [
+        "seguridad-criptografia-aplicada-y-privacidad",
+        "ingenieria-y-ciencia-de-datos",
+        "interaccion-humano-computador-y-visualizacion",
+        "inteligencia-artificial-y-razonamiento",
+        "aprendizaje-automatico",
+        "sociedad-etica-y-economia-de-la-computacion"
+      ],
+      "ampliaciones": [
+        "metodos-formales-y-verificacion",
+        "graficos-simulacion-y-entornos-interactivos",
+        "aprendizaje-profundo-y-modelos-generativos",
+        "lenguaje-busqueda-y-recomendacion",
+        "transformers-y-funcionamiento-interno-de-los-llm",
+        "entrenamiento-adaptacion-y-sistemas-de-ia",
+        "interpretabilidad-alineacion-y-seguridad-de-ia",
+        "vision-por-computador-y-multimodalidad",
+        "aprendizaje-por-refuerzo-y-decisiones",
+        "ciencias-cognitivas-y-neurociencia-computacional",
+        "bioinformatica-y-datos-biologicos",
+        "computacion-e-informacion-cuantica",
+        "tecnologias-de-computacion-emergentes",
+        "sistemas-confiables-y-criticos",
+        "gestion-calidad-y-economia-del-software",
+        "sistemas-y-tecnologias-de-la-informacion",
+        "multimedia-imagen-y-sonido-por-computador",
+        "computacion-evolutiva-y-bioinspirada",
+        "criptografia-teorica",
+        "autenticacion-autorizacion-y-rendicion-de-cuentas",
+        "seguridad-de-redes-y-telecomunicaciones",
+        "seguridad-de-sistemas-operativos-virtualizacion-y-hardware",
+        "seguridad-del-software-web-y-movil-y-ciclo-de-vida-seguro",
+        "malware-comportamientos-adversarios-y-seguridad-ofensiva",
+        "operaciones-de-seguridad-respuesta-a-incidentes-y-forense",
+        "riesgo-gobierno-derecho-privacidad-y-factores-humanos"
+      ],
+      "fuentes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "227",
+        "292",
+        "228",
+        "226"
+      ]
+    },
+    {
+      "id": "integracion",
+      "titulo": "Integración y aplicaciones",
+      "esenciales": [
+        "desarrollo-web-movil-y-de-aplicaciones",
+        "computacion-aplicada-a-las-ciencias-y-la-ingenieria"
+      ],
+      "ampliaciones": [
+        "control-robotica-y-autonomia",
+        "ingenieria-de-sistemas-y-de-proyectos",
+        "computacion-colaborativa-social-y-ubicua",
+        "ciencia-de-redes",
+        "bibliotecas-digitales-y-gestion-documental",
+        "computacion-y-derecho-educacion-y-salud",
+        "personas-organizaciones-y-tecnologias",
+        "informacion-geografica-y-computacion-espacial",
+        "investigacion-de-operaciones-y-planificacion"
+      ],
+      "fuentes": [
+        "223",
+        "4"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "titulo": "Investigación y frontera científica",
+      "esenciales": [
+        "investigacion-y-comunicacion-cientifica"
+      ],
+      "ampliaciones": [],
+      "fuentes": [
+        "127",
+        "669"
+      ]
+    }
+  ]
+}

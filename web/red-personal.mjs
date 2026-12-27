@@ -1,5 +1,6 @@
 import {grafo, controles, colorDe} from './grafo.mjs'
 import {tipos} from './vocabulario.mjs'
+import {crearHistorial,botonesHistorial,controlesHistorial} from './historial-nodos.mjs'
 
 export function pares(filas) {
   const grupos=new Map()
@@ -19,7 +20,7 @@ export function pares(filas) {
 export function redPersonal(pagina, indice, esc, vinculo) {
   const familias=[...new Set(Object.values(tipos).map(t=>t.familia))]
   pagina.innerHTML=`<section class="red">
-    <h1>Red de apuntes</h1><p><a href="#/-/red">Red del temario</a> · <a href="#/-/apuntes">Todos los apuntes</a></p>
+    <div class="red-cabecera"><h1>Red de apuntes</h1>${botonesHistorial}</div><p><a href="#/-/red">Red del temario</a> · <a href="#/-/apuntes">Todos los apuntes</a></p>
     <div class="red-filtros">
     <label>Buscar en notas y contextos <input type="search"></label>
     <label>Perspectiva<select><option value="">Todas</option>${familias.map(f=>`<option>${esc(f)}</option>`).join('')}</select></label>
@@ -36,6 +37,10 @@ export function redPersonal(pagina, indice, esc, vinculo) {
   const buscar=$('[type=search]'), filtro=$('select'), menciones=$('[type=checkbox]')
   let foco=new URLSearchParams(location.hash.split('?')[1]).get('id')
   let dibujo, anterior
+  const historial=crearHistorial()
+  historial.registrar(foco||'')
+  const actualizarHistorial=controlesHistorial(pagina,historial,id=>{foco=id||null;pintar()})
+  function elegir(id){foco=id;historial.registrar(id||'');actualizarHistorial();pintar()}
   function pintar() {
     if (!indice) return
     const notas=new Map(indice.notas.map(n=>[n.id,n]))
@@ -59,7 +64,6 @@ export function redPersonal(pagina, indice, esc, vinculo) {
         'Selecciona un nodo para consultar sus enlaces. Las flechas indican dirección y el trazo discontinuo, una mención.')
     }
     $('.red-info').textContent=`${nodos.length} de ${ids.size} notas visibles · ${filas.length} relaciones`
-    const elegir=id=>{foco=id;pintar()}
     const entrada=id=>`<button class="enfocar" data-id="${id}" title="Seleccionar nodo">◎</button> ${vinculo(notas.get(id))}`
     $('.red-lista').innerHTML=filas.map(e=>`<li>${entrada(e.a)} <em>${esc(tipos[e.r].directa)}</em> ${entrada(e.b)}${e.contexto?' — '+esc(e.contexto):''}</li>`).join('')
     const usados=new Set(filas.flatMap(e=>[e.a,e.b]))
@@ -86,7 +90,7 @@ export function redPersonal(pagina, indice, esc, vinculo) {
     $('.red-diagrama button:last-child').onclick=()=>dibujo.zoom(1/1.3)
   }
   buscar.oninput=filtro.onchange=menciones.onchange=pintar
-  $('.red-filtros button').onclick=()=>{foco=null;pintar()}
+  $('.red-filtros button').onclick=()=>elegir(null)
   pintar()
   return {actualizar(datos){indice=datos;pintar()},destruir(){dibujo?.destruir()}}
 }

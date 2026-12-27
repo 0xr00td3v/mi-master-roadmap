@@ -34,6 +34,18 @@ El HTML público contiene únicamente el catálogo. Los archivos de apuntes ya v
 
 Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las dependencias del paso 1 y ejecuta `npm run laboratorio --prefix web`. Abre **Laboratorio** en el artículo local. Consulta la [guía del laboratorio](docs/investigar.md#laboratorio-local) para conocer los formatos y las copias de seguridad.
 
+## Aprendizaje y seguimiento personal
+
+En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 79 áreas en ocho etapas: 31 esenciales y 48 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
+
+- **Ruta global:** el núcleo básico/intermedio calcula el promedio de los niveles 1 y 2 de las áreas esenciales. Las ampliaciones no condicionan este indicador.
+- **Rutas por campo:** los seis ejes, campos y áreas utilizan los identificadores existentes. Los mapas de React Flow permiten abrir temas, mover nodos, hacer zoom y consultar las fuentes de cada dependencia registrada.
+- **Dominio:** registra No estudiado, Explorado, Comprendido, Aplicado, Consolidado o Dominado (0–100%). Desde Comprendido se exige una referencia o evidencia personal. Un registro explícito prevalece en su tema; no acredita automáticamente sus descendientes. Las ramas promedian subtemas y el hexágono muestra los seis ejes. Crear un apunte no equivale a dominar un tema.
+- **Repaso:** propone una fecha de revisión a 1, 3, 7, 14 o 30 días según el estado; registrar el repaso actualiza el calendario y conserva la actividad reciente.
+- **Privacidad:** el progreso local se guarda en `progreso/aprendizaje.sqlite3` (excluido de Git y de la web pública). Haz una copia de ese archivo con el servidor detenido si quieres conservar el registro al migrar de equipo. Los mapas y rutas funcionan también en la exportación estática, pero para guardar dominio abre el servidor local.
+
+Los apuntes siguen siendo Markdown de Obsidian, visibles antes del itinerario, que queda plegado inicialmente. Atlas no escribe el contenido académico del estudiante.
+
 ## Buscar y explorar
 
 Pulsa **Ctrl + K** o **⌘ + K**. La búsqueda rápida se abre en el centro. Pasa el puntero por un resultado o usa ↑ y ↓ para ver su ficha. Abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra el buscador. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.
@@ -79,6 +91,8 @@ Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/
 - En **Prerrequisitos**, el orden completo incluye el destino y visita cada requisito una sola vez. Activa las sugerencias para incorporar las bases recomendadas y la progresión por niveles. Desde un concepto puedes abrir los cinco niveles de su subtema.
 - **Aplicaciones** recorre usos expresos y temas que requieren el foco. **Entre disciplinas** sigue cruces de área. **Historia y origen** recorre autorías y derivaciones registradas.
 - El área, el nivel y la distancia de uno a cinco saltos filtran las relaciones visibles. Los pasos de estudio se calculan independientemente. El lienzo muestra hasta 100 nodos y la lista ofrece todas las relaciones por tandas de 60. Copia la URL para recuperar la selección.
+
+Las flechas ← y → de cada mapa permiten regresar a los nodos visitados y avanzar de nuevo durante la sesión.
 
 Los requisitos son decisiones curriculares revisables. La cobertura es parcial y la ausencia de una relación puede indicar trabajo pendiente. El CSV de cobertura cuenta requisitos salientes, referencias directas y cruces incidentes por concepto. Las menciones automáticas en PDF quedan fuera.
 

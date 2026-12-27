@@ -32,7 +32,7 @@ def comprobar(raiz, origen):
         assert page.locator('article a').first.inner_text() == 'Otro'
         page.wait_for_function('document.querySelector("article img")?.naturalWidth === 1')
         assert not page.locator("#lateral #q").count()
-        assert page.locator("#accesos a").count()==4
+        assert page.locator("#accesos a").count()==5
         page.keyboard.press("Control+k")
         page.locator("#q").fill("tcp")
         page.locator("#op-1").hover()
@@ -95,8 +95,69 @@ def comprobar(raiz, origen):
         if "--laboratorio" in sys.argv:
             laboratorio(raiz, origen, page)
         navegacion_mapa(page, origen)
+        aprendizaje_ui(page, origen, raiz)
         assert not errores, errores
         browser.close()
+
+
+def aprendizaje_ui(page, origen, raiz):
+    page.goto(origen+"/#/tcp")
+    page.locator("#lector article").wait_for()
+    assert page.locator("#pagina > :nth-child(2)").get_attribute("id")=="lector"
+    assert page.locator(".ruta[aria-label='Ruta del tema']").count()==0
+    page.goto(origen+"/#/objeto-de-estudio")
+    it=page.locator(".tema-itinerario")
+    assert it.count()==1 and it.get_attribute("open") is None
+    it.locator("summary").click()
+    assert it.get_attribute("open") is not None
+    page.goto(origen+"/#/-/aprendizaje")
+    page.locator(".react-flow__node").first.wait_for()
+    assert page.locator(".react-flow__node").count()==8
+    assert page.locator(".react-flow__edge").count()==7
+    box=page.locator(".apr-flujo-cuadrado").bounding_box()
+    assert abs(box["width"]-box["height"])<2
+    page.locator(".react-flow__node").nth(1).click()
+    page.locator(".apr-detalle h2").get_by_text("Matemáticas necesarias").wait_for()
+    page.locator(".apr-historial-nodos [data-historial=atras]").click()
+    page.locator(".apr-detalle h2").filter(has_text="").wait_for()
+    assert "Matemáticas necesarias" not in page.locator(".apr-detalle h2").inner_text()
+    page.locator(".apr-historial-nodos [data-historial=adelante]").click()
+    page.locator(".apr-detalle h2").get_by_text("Matemáticas necesarias").wait_for()
+    page.goto(origen+"/#/-/aprendizaje?vista=mapa&tema=alfabeto-a01")
+    page.locator(".dominio-form").wait_for()
+    page.locator(".dominio-form select[name=estado]").select_option("3")
+    page.locator(".dominio-form input[name=evidencia]").fill("ejercicio de prueba")
+    page.get_by_role("button",name="Guardar dominio").click()
+    page.locator(".apr-metrica .apr-valor").filter(has_text="60%").wait_for()
+    assert (raiz/"progreso/aprendizaje.sqlite3").is_file()
+    page.goto(origen+"/#/-/aprendizaje?vista=progreso")
+    page.locator(".hex-dominio").wait_for()
+    page.locator(".apr-historial").get_by_text("Alfabeto",exact=True).wait_for()
+    assert page.locator(".hex-eje").count()==6
+    page.goto(origen+"/#/-/aprendizaje?vista=repaso")
+    page.locator(".apr-repasos").get_by_text("Alfabeto",exact=True).wait_for()
+    page.goto(origen+"/#/-/aprendizaje?vista=campos")
+    page.locator("#apr-buscar").fill("ciberseguridad")
+    assert page.locator(".apr-campo-fila").first.is_visible()
+    page.goto(origen+"/#/alfabeto-a01")
+    page.locator(".tema-aprendizaje-titulo").get_by_text("Aplicado",exact=False).wait_for()
+    page.goto(origen+"/#/tcp")
+    page.locator("#relaciones [data-historial=atras]").click()
+    page.wait_for_url("**/#/alfabeto-a01")
+    page.locator("#relaciones [data-historial=adelante]").click()
+    page.wait_for_url("**/#/tcp")
+    page.goto(origen+"/#/-/mapa")
+    page.locator(".mapa-ejes [data-eje=atlas-fundamentos]").click()
+    assert page.locator(".mapa-lienzo").get_attribute("data-raiz")=="atlas-fundamentos"
+    page.locator(".mapa-botones [data-historial=atras]").click()
+    assert page.locator(".mapa-lienzo").get_attribute("data-raiz")=="ciencias-de-la-computacion"
+    page.locator(".mapa-botones [data-historial=adelante]").click()
+    assert page.locator(".mapa-lienzo").get_attribute("data-raiz")=="atlas-fundamentos"
+    page.goto(origen+"/#/-/red?vista=local&tema=tcp")
+    page.locator(".red-lista a[href*='tema=']").first.click()
+    page.locator(".red-cabecera [data-historial=atras]").click()
+    page.wait_for_url("**/#/-/red?vista=local&tema=tcp")
+
 
 
 def navegacion_mapa(page, origen):

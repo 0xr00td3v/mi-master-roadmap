@@ -471,7 +471,9 @@ def data():
             title = next((l[2:].strip() for l in text.splitlines() if l.startswith("# ")), f.stem[1:])
             pages[f.stem[1:]] = dict(t=title, html=markdown("\n".join(l for l in text.splitlines()
                                                                          if not l.startswith("# "))))
-    payload = dict(generado=datetime.now().isoformat(timespec="minutes"), raiz=RAIZ["id"], orden=order,
+    from aprendizaje import curriculum
+    rutas = curriculum(TEMARIO.parent / "rutas/global.json", nodes, fuentes())
+    payload = dict(rutas=rutas, generado=datetime.now().isoformat(timespec="minutes"), raiz=RAIZ["id"], orden=order,
                    red=red_semantica(nodes, directas, grupos_titulos),
                    temas=temas, fuentes=fuentes(), paginas=pages, niveles=NIVELES, notas={}, vault=None,
                    anteriores=nodes[RAIZ["id"]].get("anteriores", {}))
@@ -517,7 +519,7 @@ def marcos():
 
 
 def stamp():
-    files = [FUENTES_TEMAS, *(MATRICES/(k.lower()+".md") for k in MARCOS), *(ROOT/"relaciones").glob("*.json"), *TEMARIO.rglob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
+    files = [TEMARIO.parent/"rutas/global.json", WEB/"package-lock.json", FUENTES_TEMAS, *(MATRICES/(k.lower()+".md") for k in MARCOS), *(ROOT/"relaciones").glob("*.json"), *TEMARIO.rglob("*.md"), *WEB.glob("*.mjs"), *WEB.glob("*.css"), WEB/"index.html", WEB/"logo.png", WEB/"favicon.png"]
     return tuple(sorted((str(p), p.stat().st_mtime_ns) for p in files if p.exists()))
 
 
@@ -587,6 +589,8 @@ class PaginaLocal:
             if firma != stamp():
                 raise OSError("Catálogo en actualización")
             nodes, _ = load()
+            from aprendizaje import UNIDADES
+            self.unidades = {k for k, n in nodes.items() if n["k"] in UNIDADES}
             self.nombres = _nombres(nodes)
             self.destinos = {v: k for k, v in self.nombres.items()}
             self.destinos.update({k: k for k in nodes})
@@ -635,6 +639,9 @@ class PaginaLocal:
 
     def consultar(self, ruta, consulta=None):
         self.render()
+        if ruta == "/api/progreso":
+            from aprendizaje import consultar
+            return consultar(ROOT/"progreso/aprendizaje.sqlite3", self.unidades, consulta)
         inv = self.inventario
         inv.actualizar()
         revision = dict(version=inv.version, catalogo=self.catalogo)
@@ -672,7 +679,7 @@ def serve(port, corpus=False):
         def do_POST(self):
             import sqlite3
             lab = self.path == "/api/laboratorio"
-            personal = lab or self.path == "/api/buscar"
+            personal = lab or self.path in ("/api/buscar", "/api/progreso")
             if not personal and (not corpus or self.path != "/corpus"):
                 return self.send_error(404)
             host = self.headers.get("Host")
@@ -684,9 +691,11 @@ def serve(port, corpus=False):
                 return self.send_error(403)
             try:
                 n = int(self.headers.get("Content-Length", 0))
-                if not 0 < n <= (12 * 1024**2 if lab else 2048):
+                if not 0 < n <= (12 * 1024**2 if lab else 4096 if self.path == "/api/progreso" else 2048):
                     return self.send_error(413)
                 consulta = json.loads(self.rfile.read(n))
+                if self.path == "/api/progreso" and not isinstance(consulta, dict):
+                    return self.send_error(400)
                 if personal:
                     with lock:
                         if lab:
@@ -803,6 +812,8 @@ def serve(port, corpus=False):
 def validate():
     nodes, _ = load()
     red_semantica(nodes)
+    from aprendizaje import curriculum
+    curriculum(TEMARIO.parent/"rutas/global.json", nodes, fuentes())
     coincidencias(nodes)
     if len({v["u"] for v in fuentes().values()}) != len(fuentes()):
         raise ValueError("URL repetida en el catálogo")

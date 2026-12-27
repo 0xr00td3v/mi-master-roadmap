@@ -174,6 +174,12 @@ export function documentos({T, N, esc, enlace, actualizar}) {
     if (!panel || !indice) return
     const params = new URLSearchParams(location.hash.split('?')[1])
     const notas = tema ? porTema.get(tema) || [] : indice.notas.filter(x => x.id === params.get('id'))
+    // Los apuntes existentes son protagonistas; la acción de crear queda al final.
+    if (tema && panel.classList.contains('lector-tema')) {
+      const cabecera=panel.parentElement.querySelector('.tema-cabecera')
+      if (notas.length && cabecera.nextElementSibling!==panel) cabecera.after(panel)
+      else if(!notas.length && panel.parentElement.lastElementChild!==panel) panel.parentElement.append(panel)
+    }
     if (!notas.length) {
       if (!tema) {
         document.title = 'Apuntes · Atlas'

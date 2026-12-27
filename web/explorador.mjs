@@ -2,6 +2,7 @@ import { grafo, controles } from './grafo.mjs'
 import { colorRama } from './ramas.mjs'
 import { ejeDe } from './jerarquia.mjs'
 import { indexar, explorar, ordenar } from './red.mjs'
+import { historialDe, botonesHistorial, controlesHistorial } from './historial-nodos.mjs'
 
 let indice
 const modos = {
@@ -51,7 +52,7 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
   const ejemplos = muestras.filter(k => T[k]).map(k =>
     `<a href="${url({ tema:k, vista:global ? 'local' : vista, area:'', nivel:'' })}">${esc(nombre(k))}</a>`)
   pagina.innerHTML = `<section class="red">
-    <h1>Red de conocimiento</h1>
+    <div class="red-cabecera"><h1>Red de conocimiento</h1>${botonesHistorial}</div>
     <nav class="mapa-modos" aria-label="Modo de gráfico">
       <a href="#/-/red?vista=jerarquica${global?'':'&tema='+encodeURIComponent(tema)}">Jerarquía</a>
       <a href="#/-/red?vista=global" aria-current="page">Relaciones libres</a>
@@ -82,6 +83,9 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
     <ol class="red-lista"></ol><button class="red-mas" hidden>Ver más relaciones</button></section>`
 
   const $ = s => pagina.querySelector(s)
+  const historial=historialDe('red')
+  historial.registrar(location.hash)
+  controlesHistorial(pagina,historial,hash=>{location.hash=hash})
   for (const sel of pagina.querySelectorAll('[data-campo]')) {
     sel.onchange = () => { location.hash = url({ [sel.dataset.campo]: sel.value }) }
   }
