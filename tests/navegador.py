@@ -227,7 +227,7 @@ def aprendizaje_ui(page, origen, raiz):
     page.locator(".apr-detalle h2").get_by_text("Átomo",exact=True).wait_for()
     page.goto(origen+"/#/-/aprendizaje?vista=campos")
     page.locator("#apr-buscar").fill("Matemáticas")
-    assert page.locator(".apr-grupo .apr-grupo").get_by_text("Matemáticas",exact=True).count()>0
+    page.locator(".apr-grupo .apr-grupo a[href$='tema=atlas-matematicas']").wait_for()
     page.locator("#apr-buscar").fill("ciberseguridad")
     assert page.locator(".apr-campo-fila").first.is_visible()
     page.goto(origen+"/#/alfabeto-a01")
