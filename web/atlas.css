@@ -85,8 +85,8 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 .marca { font-size: 11px; color: var(--ok); }
 
 /* Página */
-#pagina { padding: 30px 36px 80px; min-width: 0; outline: none; }
-#pagina > * { max-width: 800px; margin-left: auto; margin-right: auto; }
+#pagina { --ancho-articulo: 800px; padding: 30px 36px 80px; min-width: 0; outline: none; }
+#pagina > * { max-width: var(--ancho-articulo); margin-left: auto; margin-right: auto; }
 .ruta { font: 13px var(--mono); color: var(--tenue); word-break: break-all; }
 .ruta a { color: var(--tenue); text-decoration: none; }
 .ruta a:hover { color: var(--enlace-hover); }
@@ -150,11 +150,18 @@ h1 .num { font-size: 22px; vertical-align: middle; }
 .niv.n1 { background: #386d42; } .niv.n2 { background: #35647d; } .niv.n3 { background: #6a6299; }
 .niv.n4 { background: #865326; } .niv.n5 { background: #8f3f45; }
 .ficha { background: var(--suave); border: 1px solid var(--linea); padding: 4px 16px; margin: 14px 0; font-size: 15.5px; }
-#pagina > .tabla, .md .tabla { max-width: none; overflow-x: auto; }
+/* Las tablas comparten los márgenes del artículo. En espacios estrechos,
+   el desplazamiento horizontal queda contenido en la propia tabla. */
+#pagina > .tabla { width: 100%; max-width: min(100%, var(--ancho-articulo)); }
+.tabla { min-width: 0; max-width: 100%; overflow-x: auto; }
+.tabla:focus-visible { outline-offset: -2px; }
 table { border-collapse: collapse; font-size: 14.5px; margin: 8px 0; }
 th, td { border: 1px solid var(--linea); padding: 4px 8px; vertical-align: top; text-align: left; }
-thead th { background: var(--suave); font-weight: normal; white-space: nowrap; }
-table.niveles tbody th { font-weight: normal; white-space: nowrap; }
+thead th { background: var(--suave); font-weight: normal; }
+table.niveles { width: 100%; min-width: 40rem; table-layout: fixed; }
+table.niveles thead th { padding-inline: 6px; }
+table.niveles thead th:first-child { width: 20%; }
+table.niveles :is(th, td) { font-weight: normal; white-space: normal; overflow-wrap: anywhere; }
 .itinerario { padding-left: 0; list-style: none; }
 .itinerario > li { margin: 6px 0; }
 .sub { margin: 10px 0 2px; color: var(--tenue); font-size: 14px; text-transform: uppercase; letter-spacing: .06em; }
@@ -333,6 +340,8 @@ body:has(.taller[open],.recurso-inline.grande) { overflow:hidden }
   .acciones-apunte,.acciones-recurso,#lector a[href^="obsidian:"] { display:none!important }
   #pagina {padding:0}
   #pagina > * {max-width:none}
+  #pagina > .tabla {max-width:100%;overflow:visible}
+  table.niveles {min-width:0}
   .recurso-inline,.nota img,.nota canvas,.nota tr {break-inside:avoid}
   .nota pre {white-space:pre-wrap;overflow-wrap:anywhere}
   .nota .adjunto + table,.nota pre {overflow:visible;max-height:none}

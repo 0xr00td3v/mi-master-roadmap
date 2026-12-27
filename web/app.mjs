@@ -275,10 +275,10 @@ function contenido(k) {
     const filas = t.h.map((s) => {
       const lv = Object.fromEntries(T[s].h.filter((x) => T[x].k === 'nivel').map((x) => [T[x].n, x]))
       const extra = T[s].h.filter((x) => T[x].k !== 'nivel').length
-      return `<tr><th>${enlace(s)}${extra ? ` <span class="cuenta">· ${extra}</span>` : ''}</th>${[1, 2, 3, 4, 5].map((n) => `<td>${lv[n] ? enlace(lv[n], T[lv[n]].t) : ''}</td>`).join('')}</tr>`
+      return `<tr><th scope="row">${enlace(s)}${extra ? ` <span class="cuenta">· ${extra}</span>` : ''}</th>${[1, 2, 3, 4, 5].map((n) => `<td>${lv[n] ? enlace(lv[n], T[lv[n]].t) : ''}</td>`).join('')}</tr>`
     }).join('')
-    return `<h2>Subtemas por nivel</h2>
-      <div class="tabla"><table class="niveles"><thead><tr><th>Subtema</th>${[1, 2, 3, 4, 5].map((n) => `<th><span class="niv n${n}">${n}</span> ${esc(NIV[n])}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table></div>
+    return `<h2 id="subtemas-por-nivel">Subtemas por nivel</h2>
+      <div class="tabla" role="region" aria-labelledby="subtemas-por-nivel" tabindex="0"><table class="niveles"><thead><tr><th scope="col">Subtema</th>${[1, 2, 3, 4, 5].map((n) => `<th scope="col"><span class="niv n${n}">${n}</span> ${esc(NIV[n])}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table></div>
       <p class="leyenda">El número tras un subtema indica cuántos conceptos tiene desglosados.</p>
       <h2>Desglose completo</h2>${toc(k, 3)}`
   }

@@ -96,8 +96,39 @@ def comprobar(raiz, origen):
             laboratorio(raiz, origen, page)
         navegacion_mapa(page, origen)
         aprendizaje_ui(page, origen, raiz)
+        tablas_adaptables(page, origen)
         assert not errores, errores
         browser.close()
+
+
+def tablas_adaptables(page, origen):
+    """La matriz sigue el ancho del artículo, incluso con pantallas estrechas."""
+    page.goto(origen+"/#/fundamentos-de-la-realidad-fisica")
+    tabla=page.locator("#pagina > .tabla")
+    tabla.wait_for()
+    viewport=page.viewport_size
+    try:
+        for ancho,alto in [(1920,1080),(1440,900),(1280,800),(1101,800),(1024,768),(390,844)]:
+            page.set_viewport_size({"width":ancho,"height":alto})
+            dimensiones=tabla.evaluate("""el=>{
+                const caja=el.getBoundingClientRect()
+                const titulo=document.getElementById('subtemas-por-nivel').getBoundingClientRect()
+                return {alineada:Math.abs(caja.left-titulo.left)<1 && Math.abs(caja.width-titulo.width)<1,
+                    documento:document.documentElement.scrollWidth, pantalla:innerWidth,
+                    interior:el.scrollWidth, visible:el.clientWidth,
+                    columnas:el.querySelector('table').rows[0].cells.length,
+                    celdas: Array.from(el.querySelectorAll('th,td')).every(c=>c.scrollWidth<=c.clientWidth+1)}
+            }""")
+            assert dimensiones["alineada"] and dimensiones["documento"]<=dimensiones["pantalla"]+1, dimensiones
+            assert dimensiones["columnas"]==6 and dimensiones["celdas"], dimensiones
+            if ancho==1920:
+                assert dimensiones["visible"]==dimensiones["interior"]==800, dimensiones
+            elif ancho==390:
+                assert dimensiones["interior"]>dimensiones["visible"], dimensiones
+                tabla.evaluate("el=>el.scrollLeft=el.scrollWidth")
+                assert tabla.evaluate("el=>el.scrollLeft")>0
+    finally:
+        page.set_viewport_size(viewport)
 
 
 def aprendizaje_ui(page, origen, raiz):
