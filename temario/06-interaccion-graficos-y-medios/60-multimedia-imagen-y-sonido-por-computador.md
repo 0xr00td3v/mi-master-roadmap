@@ -99,33 +99,6 @@ materiales: 85, 248, 265, 438, 439, 440, 423
     - Deriva de reloj | Clock drift
     - Compensación de deriva | Drift compensation
     - Descarte de trama | Frame dropping
-- Distribución de medios | Streaming media
-  - 1 · Reproducción progresiva | Progressive download {reproduccion-progresiva}
-    - Descarga progresiva | Progressive download
-    - Petición de rango | Range request
-    - Búfer de reproducción | Playback buffer
-    - Tiempo de arranque | Startup delay
-  - 2 · Segmentación de vídeo | Video segmentation {segmentacion-de-video}
-    - Transmisión HTTP en directo | HTTP Live Streaming {hls-a60}
-    - fMP4 | fMP4
-    - CMAF | CMAF
-    - M3U8 | M3U8
-  - 3 · DASH | Dynamic Adaptive Streaming over HTTP {dash}
-    - MPD | MPD
-    - AdaptationSet | AdaptationSet
-    - Representation | Representation
-    - SegmentTemplate | SegmentTemplate
-    - SegmentTimeline | SegmentTimeline
-  - 4 · Adaptación de tasa | Adaptive bitrate streaming {adaptacion-de-tasa}
-    - ABR | ABR
-    - BOLA | BOLA
-    - MPC de vídeo | Model predictive adaptive streaming
-    - Escalera de tasa | Bitrate ladder
-  - 5 · Evaluar interrupciones de reproducción | Rebuffering {evaluar-interrupciones-de-reproduccion}
-    - Rebuffering | Rebuffering
-    - Duración de parada | Stall duration
-    - Frecuencia de cambios | Quality switching frequency
-    - Calidad de experiencia | Quality of experience
 - Síntesis de sonido | Sound synthesis
   - 1 · Osciladores digitales | Digital oscillator {osciladores-digitales}
     - Oscilador sinusoidal | Sine oscillator
@@ -193,3 +166,30 @@ materiales: 85, 248, 265, 438, 439, 440, 423
     - Evaluación por cuadro | Frame-based evaluation
     - Tolerancia de inicio | Onset tolerance
     - Error de octava | Octave error
+- Distribución de medios | Streaming media
+  - 1 · Reproducción progresiva | Progressive download {reproduccion-progresiva}
+    - Descarga progresiva | Progressive download
+    - Petición de rango | Range request
+    - Búfer de reproducción | Playback buffer
+    - Tiempo de arranque | Startup delay
+  - 2 · Segmentación de vídeo | Video segmentation {segmentacion-de-video}
+    - Transmisión HTTP en directo | HTTP Live Streaming {hls-a60}
+    - fMP4 | fMP4
+    - CMAF | CMAF
+    - M3U8 | M3U8
+  - 3 · DASH | Dynamic Adaptive Streaming over HTTP {dash}
+    - MPD | MPD
+    - AdaptationSet | AdaptationSet
+    - Representation | Representation
+    - SegmentTemplate | SegmentTemplate
+    - SegmentTimeline | SegmentTimeline
+  - 4 · Adaptación de tasa | Adaptive bitrate streaming {adaptacion-de-tasa}
+    - ABR | ABR
+    - BOLA | BOLA
+    - MPC de vídeo | Model predictive adaptive streaming
+    - Escalera de tasa | Bitrate ladder
+  - 5 · Evaluar interrupciones de reproducción | Rebuffering {evaluar-interrupciones-de-reproduccion}
+    - Rebuffering | Rebuffering
+    - Duración de parada | Stall duration
+    - Frecuencia de cambios | Quality switching frequency
+    - Calidad de experiencia | Quality of experience

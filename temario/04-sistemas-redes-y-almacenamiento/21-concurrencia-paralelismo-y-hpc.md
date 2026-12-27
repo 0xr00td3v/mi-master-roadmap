@@ -7,6 +7,44 @@ materiales: 90, 109, 110, 94, 314, 407, 408, 417
 ---
 # Concurrencia, paralelismo y HPC | Concurrency, parallelism and high-performance computing
 
+- Modelos | Concurrency models {modelos-concurrencia-paralelismo-y-hpc}
+  - 1 · Tareas independientes | Independent tasks {tareas-independientes}
+    - Fork-join | Fork–join model
+    - Future | Future
+    - Promise | Promise
+    - Pool de hilos | Thread pool
+    - Taxonomía de Flynn | Flynn's taxonomy
+  - 2 · Productor y consumidor | Producer-consumer problem {productor-y-consumidor}
+    - Cola acotada | Bounded queue
+    - SPSC | SPSC
+    - MPSC | MPSC
+    - MPMC | MPMC
+    - Procesos secuenciales comunicantes | Communicating sequential processes
+  - 3 · Actores y canales | Actors and channels {actores-y-canales}
+    - Erlang OTP | Erlang OTP
+    - Akka | Akka
+    - CSP | CSP
+    - Canal sin búfer | Unbuffered channel
+    - Modelo de actores | Actor model
+    - Canales de Go | Go (programming language)
+    - Futuros y promesas | Futures and promises
+  - 4 · Robo de trabajo | Work stealing {robo-de-trabajo}
+    - Chase-Lev | Chase-Lev
+    - Cilk | Cilk
+    - oneTBB | oneTBB
+    - Ley de Gustafson | Gustafson's law
+  - 5 · Medir equilibrio de carga | Load balancing {medir-equilibrio-de-carga}
+    - OpenMP schedule | OpenMP schedule
+      - static | OpenMP static schedule {static-a21}
+      - dynamic | dynamic
+      - guided | guided
+      - runtime | runtime
+      - auto | auto
+    - Granularidad de tarea | Task granularity
+    - Tiempo de inactividad | Idle time {tiempo-de-inactividad-a21}
+    - Grupo de hilos | Thread pool
+    - Modelo BSP | Bulk synchronous parallel
+    - Modelo PRAM | Parallel RAM
 - Concurrencia | Concurrency
   - 1 · Procesos e hilos | Processes and threads {procesos-e-hilos}
     - Hilos POSIX de ejecución | POSIX threads
@@ -115,44 +153,6 @@ materiales: 90, 109, 110, 94, 314, 407, 408, 417
     - Lock-free | Lock-free
     - Obstruction-free | Obstruction-free
     - RCU | Read-copy-update
-- Modelos | Concurrency models {modelos-concurrencia-paralelismo-y-hpc}
-  - 1 · Tareas independientes | Independent tasks {tareas-independientes}
-    - Fork-join | Fork–join model
-    - Future | Future
-    - Promise | Promise
-    - Pool de hilos | Thread pool
-    - Taxonomía de Flynn | Flynn's taxonomy
-  - 2 · Productor y consumidor | Producer-consumer problem {productor-y-consumidor}
-    - Cola acotada | Bounded queue
-    - SPSC | SPSC
-    - MPSC | MPSC
-    - MPMC | MPMC
-    - Procesos secuenciales comunicantes | Communicating sequential processes
-  - 3 · Actores y canales | Actors and channels {actores-y-canales}
-    - Erlang OTP | Erlang OTP
-    - Akka | Akka
-    - CSP | CSP
-    - Canal sin búfer | Unbuffered channel
-    - Modelo de actores | Actor model
-    - Canales de Go | Go (programming language)
-    - Futuros y promesas | Futures and promises
-  - 4 · Robo de trabajo | Work stealing {robo-de-trabajo}
-    - Chase-Lev | Chase-Lev
-    - Cilk | Cilk
-    - oneTBB | oneTBB
-    - Ley de Gustafson | Gustafson's law
-  - 5 · Medir equilibrio de carga | Load balancing {medir-equilibrio-de-carga}
-    - OpenMP schedule | OpenMP schedule
-      - static | OpenMP static schedule {static-a21}
-      - dynamic | dynamic
-      - guided | guided
-      - runtime | runtime
-      - auto | auto
-    - Granularidad de tarea | Task granularity
-    - Tiempo de inactividad | Idle time {tiempo-de-inactividad-a21}
-    - Grupo de hilos | Thread pool
-    - Modelo BSP | Bulk synchronous parallel
-    - Modelo PRAM | Parallel RAM
 - Paralelismo de datos | Data parallelism
   - 1 · Partición | Data partitioning {particion}
     - Distribución por bloques | Block distribution

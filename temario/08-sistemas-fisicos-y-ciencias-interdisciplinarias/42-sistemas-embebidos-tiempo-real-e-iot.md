@@ -144,38 +144,6 @@ materiales: 103, 102, 100, 488, 489, 490, 491
     - Desbordamiento FIFO | FIFO overrun
     - Tasa útil de bus | Effective bus throughput
     - Analizador lógico | Logic analyzer
-- Tiempo real | Real-time computing
-  - 1 · Periodo y plazo | Period and deadline {periodo-y-plazo}
-    - Plazo relativo | Relative deadline
-    - Tarea periódica | Periodic task
-    - Tarea esporádica | Sporadic task
-    - Sistema de tiempo real | Real-time computing
-    - Planificación de tasa monótona | Rate-monotonic scheduling
-    - Primero el plazo más próximo | Earliest deadline first scheduling
-  - 2 · Tareas y colas | Tasks and queues {tareas-y-colas}
-    - FreeRTOS · Task | FreeRTOS · Task
-    - FreeRTOS · Queue | FreeRTOS · Queue
-    - FreeRTOS · EventGroup | FreeRTOS · EventGroup
-    - Tiempo real duro y blando | Hard and soft real-time
-  - 3 · Prioridades e inversión | Priorities and priority inversion {prioridades-e-inversion}
-    - FreeRTOS · Semaphore | FreeRTOS · Semaphore
-    - Herencia de prioridad | Priority inheritance {herencia-de-prioridad-a42}
-    - Techo de prioridad | Priority ceiling {techo-de-prioridad-a42}
-    - Inversión de prioridades | Priority inversion
-    - Prioridad base de una tarea | Task base priority {prioridad-base-de-una-tarea}
-    - Prioridad heredada del propietario | Inherited mutex owner priority {prioridad-heredada-del-propietario}
-  - 4 · EDF y análisis de planificabilidad | Earliest deadline first and schedulability analysis {edf-y-analisis-de-planificabilidad}
-    - RMS | RMS
-    - EDF | EDF
-    - Prueba de utilización | Utilization test
-    - Análisis de tiempo de respuesta | Response time analysis
-    - Latencia de interrupciones | Interrupt latency
-  - 5 · Medir peor tiempo observado | Worst-case execution time {medir-peor-tiempo-observado}
-    - WCET | WCET
-    - Latencia de interrupción | Interrupt latency
-    - Variación de activación | Release jitter
-    - Análisis del tiempo de ejecución en el peor caso | Worst-case execution time
-    - Fluctuación | Jitter
 - Firmware | Firmware {firmware-sistemas-embebidos-tiempo-real-e-iot}
   - 1 · Bucle principal | Superloop {bucle-principal}
     - Superbucle | Superloop
@@ -208,6 +176,38 @@ materiales: 103, 102, 100, 488, 489, 490, 491
     - Reinicio por watchdog | Watchdog reset
     - Recuperación de estado | State restoration
     - Embedded Rust | Embedded Rust
+- Tiempo real | Real-time computing
+  - 1 · Periodo y plazo | Period and deadline {periodo-y-plazo}
+    - Plazo relativo | Relative deadline
+    - Tarea periódica | Periodic task
+    - Tarea esporádica | Sporadic task
+    - Sistema de tiempo real | Real-time computing
+    - Planificación de tasa monótona | Rate-monotonic scheduling
+    - Primero el plazo más próximo | Earliest deadline first scheduling
+  - 2 · Tareas y colas | Tasks and queues {tareas-y-colas}
+    - FreeRTOS · Task | FreeRTOS · Task
+    - FreeRTOS · Queue | FreeRTOS · Queue
+    - FreeRTOS · EventGroup | FreeRTOS · EventGroup
+    - Tiempo real duro y blando | Hard and soft real-time
+  - 3 · Prioridades e inversión | Priorities and priority inversion {prioridades-e-inversion}
+    - FreeRTOS · Semaphore | FreeRTOS · Semaphore
+    - Herencia de prioridad | Priority inheritance {herencia-de-prioridad-a42}
+    - Techo de prioridad | Priority ceiling {techo-de-prioridad-a42}
+    - Inversión de prioridades | Priority inversion
+    - Prioridad base de una tarea | Task base priority {prioridad-base-de-una-tarea}
+    - Prioridad heredada del propietario | Inherited mutex owner priority {prioridad-heredada-del-propietario}
+  - 4 · EDF y análisis de planificabilidad | Earliest deadline first and schedulability analysis {edf-y-analisis-de-planificabilidad}
+    - RMS | RMS
+    - EDF | EDF
+    - Prueba de utilización | Utilization test
+    - Análisis de tiempo de respuesta | Response time analysis
+    - Latencia de interrupciones | Interrupt latency
+  - 5 · Medir peor tiempo observado | Worst-case execution time {medir-peor-tiempo-observado}
+    - WCET | WCET
+    - Latencia de interrupción | Interrupt latency
+    - Variación de activación | Release jitter
+    - Análisis del tiempo de ejecución en el peor caso | Worst-case execution time
+    - Fluctuación | Jitter
 - IoT | Internet of things
   - 1 · Dispositivo y pasarela | Device and gateway {dispositivo-y-pasarela}
     - ESP-IDF · Networking | ESP-IDF · Networking

@@ -41,7 +41,19 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Vector | Vector (mathematics and physics) {vector}
     - Espacio vectorial | Vector space {espacio-vectorial}
     - Subespacio vectorial | Linear subspace {subespacio-vectorial}
-
+- Espacios vectoriales y transformaciones lineales | Vector spaces and linear transformations {espacios-vectoriales-y-transformaciones-lineales-lt06}
+  - 1 · Subespacios y combinaciones | Subspaces and combinations {subespacios-y-combinaciones-lt06}
+    - Criterio de subespacio | Subspace criterion {criterio-de-subespacio-lt06}
+  - 2 · Bases y coordenadas | Bases and coordinates {bases-y-coordenadas-lt06}
+    - Espacio fila | Row space {espacio-fila-lt06}
+  - 3 · Transformaciones e invariantes | Transformations and invariants {transformaciones-e-invariantes-lt06}
+    - Representación matricial de una transformación | Matrix representation of a transformation {representacion-matricial-de-una-transformacion-lt06}
+  - 4 · Formas bilineales y análisis matricial | Bilinear forms and matrix analysis {formas-bilineales-y-analisis-matricial-lt06}
+    - Funcional lineal dual | Dual linear functional {funcional-lineal-dual-lt06}
+    - Forma cuadrática definida positiva | Positive definite quadratic form {forma-cuadratica-definida-positiva-lt06}
+  - 5 · Operadores y descomposiciones | Operators and decompositions {operadores-y-descomposiciones-lt06}
+    - Descomposición polar matricial | Matrix polar decomposition {descomposicion-polar-matricial-lt06}
+    - Descomposición de Schur | Schur decomposition {descomposicion-de-schur-lt06}
 - Matrices | Matrices {matrices}
   - 1 · Filas y columnas | Rows and columns {filas-y-columnas}
     - Matriz fila | Row vector {matriz-fila}
@@ -76,7 +88,6 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Teorema del rango | Rank–nullity theorem {teorema-del-rango}
     - Matriz dispersa | Sparse matrix {matriz-dispersa}
     - Matriz definida positiva | Definite matrix {matriz-definida-positiva}
-
 - Sistemas lineales | Systems of linear equations {sistemas-lineales-algebra-lineal-y-geometria}
   - 1 · Ecuaciones simultáneas | Simultaneous equations {ecuaciones-simultaneas}
     - Matriz aumentada | Augmented matrix {matriz-aumentada}
@@ -103,7 +114,6 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Refinamiento iterativo | Iterative refinement {refinamiento-iterativo}
     - Matriz de Hilbert | Hilbert matrix {matriz-de-hilbert}
     - Crecimiento de pivotes | Pivot growth {crecimiento-de-pivotes}
-
 - Ortogonalidad | Orthogonality {ortogonalidad}
   - 1 · Proyección sobre una recta | Projection onto a line {proyeccion-sobre-una-recta}
     - Proyección escalar | Scalar projection {proyeccion-escalar}
@@ -130,7 +140,6 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Pérdida de ortogonalidad | Loss of orthogonality {perdida-de-ortogonalidad}
     - Matriz ortogonal | Orthogonal matrix {matriz-ortogonal}
     - Seudoinversa | Moore–Penrose inverse {seudoinversa}
-
 - Espectro | Spectral theory {espectro}
   - 1 · Vectores propios | Eigenvectors {vectores-propios}
     - Subespacio propio | Eigenspace {subespacio-propio}
@@ -158,7 +167,6 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Espectro singular | Singular spectrum {espectro-singular}
     - Teoría espectral de grafos | Spectral graph theory {teoria-espectral-de-grafos}
     - Forma canónica de Jordan | Jordan normal form {forma-canonica-de-jordan}
-
 - Tensores | Tensors {tensores}
   - 1 · Ejes y dimensiones | Axes and dimensions {ejes-y-dimensiones}
     - Orden tensorial | Tensor order {orden-tensorial}
@@ -185,18 +193,3 @@ materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 3
     - Orden de contracción | Contraction order {orden-de-contraccion}
     - Tamaño intermedio | Intermediate tensor size {tamano-intermedio}
     - Descomposición tensorial | Tensor decomposition {descomposicion-tensorial}
-
-
-- Espacios vectoriales y transformaciones lineales | Vector spaces and linear transformations {espacios-vectoriales-y-transformaciones-lineales-lt06}
-  - 1 · Subespacios y combinaciones | Subspaces and combinations {subespacios-y-combinaciones-lt06}
-    - Criterio de subespacio | Subspace criterion {criterio-de-subespacio-lt06}
-  - 2 · Bases y coordenadas | Bases and coordinates {bases-y-coordenadas-lt06}
-    - Espacio fila | Row space {espacio-fila-lt06}
-  - 3 · Transformaciones e invariantes | Transformations and invariants {transformaciones-e-invariantes-lt06}
-    - Representación matricial de una transformación | Matrix representation of a transformation {representacion-matricial-de-una-transformacion-lt06}
-  - 4 · Formas bilineales y análisis matricial | Bilinear forms and matrix analysis {formas-bilineales-y-analisis-matricial-lt06}
-    - Funcional lineal dual | Dual linear functional {funcional-lineal-dual-lt06}
-    - Forma cuadrática definida positiva | Positive definite quadratic form {forma-cuadratica-definida-positiva-lt06}
-  - 5 · Operadores y descomposiciones | Operators and decompositions {operadores-y-descomposiciones-lt06}
-    - Descomposición polar matricial | Matrix polar decomposition {descomposicion-polar-matricial-lt06}
-    - Descomposición de Schur | Schur decomposition {descomposicion-de-schur-lt06}

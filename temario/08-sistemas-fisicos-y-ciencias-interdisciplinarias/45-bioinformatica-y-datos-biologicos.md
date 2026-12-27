@@ -49,39 +49,6 @@ materiales: 183, 184, 213, 500, 501, 502, 503
     - Registro obsoleto | Obsolete record
     - Cambio de identificador | Identifier change
     - Discrepancia de anotación | Annotation discrepancy
-- Informática biomédica | Biomedical informatics
-  - 1 · Registro y variable | Record and variable {registro-y-variable}
-    - Registro sintético | Synthetic record
-    - Unidad de observación | Unit of observation
-    - Campo obligatorio | Required field
-    - Valor ausente | Missing value
-    - Historia clínica electrónica | Electronic health record
-  - 2 · Terminologías | Controlled terminologies {terminologias}
-    - SNOMED CT | SNOMED CT
-    - LOINC | LOINC
-    - UCUM | UCUM
-    - UMLS | UMLS
-    - MeSH | MeSH
-    - Informática médica | Health informatics
-  - 3 · Interoperabilidad semántica | Semantic interoperability {interoperabilidad-semantica}
-    - FHIR · Data types | FHIR · Data types
-    - Conjunto de valores | Value set
-    - Sistema de códigos | Code system
-    - Mapa de conceptos | Concept map
-    - HL7 FHIR | Fast Healthcare Interoperability Resources
-  - 4 · Modelos de datos comunes | Common data models {modelos-de-datos-comunes}
-    - OMOP CDM | OMOP CDM
-    - PCORnet CDM | PCORnet CDM
-    - i2b2 | i2b2
-    - openEHR | openEHR
-    - CIE | International Classification of Diseases
-    - OMOP | Observational Medical Outcomes Partnership
-  - 5 · Medir discrepancias de codificación | Coding discrepancies {medir-discrepancias-de-codificacion}
-    - Código inválido | Invalid code
-    - Ambigüedad de mapeo | Mapping ambiguity
-    - Pérdida de granularidad | Granularity loss
-    - Cobertura terminológica | Terminology coverage
-    - DICOM | DICOM
 - Análisis descriptivo | Descriptive analysis
   - 1 · Conteos y proporciones | Counts and proportions {conteos-y-proporciones}
     - Frecuencia absoluta | Absolute frequency
@@ -161,6 +128,39 @@ materiales: 183, 184, 213, 500, 501, 502, 503
     - Profundidad ontológica | Ontology depth
     - Acuerdo de anotación | Annotation agreement
     - Ontología biomédica | Biomedical ontology
+- Informática biomédica | Biomedical informatics
+  - 1 · Registro y variable | Record and variable {registro-y-variable}
+    - Registro sintético | Synthetic record
+    - Unidad de observación | Unit of observation
+    - Campo obligatorio | Required field
+    - Valor ausente | Missing value
+    - Historia clínica electrónica | Electronic health record
+  - 2 · Terminologías | Controlled terminologies {terminologias}
+    - SNOMED CT | SNOMED CT
+    - LOINC | LOINC
+    - UCUM | UCUM
+    - UMLS | UMLS
+    - MeSH | MeSH
+    - Informática médica | Health informatics
+  - 3 · Interoperabilidad semántica | Semantic interoperability {interoperabilidad-semantica}
+    - FHIR · Data types | FHIR · Data types
+    - Conjunto de valores | Value set
+    - Sistema de códigos | Code system
+    - Mapa de conceptos | Concept map
+    - HL7 FHIR | Fast Healthcare Interoperability Resources
+  - 4 · Modelos de datos comunes | Common data models {modelos-de-datos-comunes}
+    - OMOP CDM | OMOP CDM
+    - PCORnet CDM | PCORnet CDM
+    - i2b2 | i2b2
+    - openEHR | openEHR
+    - CIE | International Classification of Diseases
+    - OMOP | Observational Medical Outcomes Partnership
+  - 5 · Medir discrepancias de codificación | Coding discrepancies {medir-discrepancias-de-codificacion}
+    - Código inválido | Invalid code
+    - Ambigüedad de mapeo | Mapping ambiguity
+    - Pérdida de granularidad | Granularity loss
+    - Cobertura terminológica | Terminology coverage
+    - DICOM | DICOM
 - Reproducibilidad | Reproducible research {reproducibilidad-bioinformatica-y-datos-biologicos}
   - 1 · Diccionario de variables | Variable dictionary {diccionario-de-variables}
     - Nombre de variable | Variable name

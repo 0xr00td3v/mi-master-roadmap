@@ -7,6 +7,33 @@ materiales: 224, 252, 268, 471, 472
 ---
 # Computación evolutiva y bioinspirada | Evolutionary and bio-inspired computation
 
+- Computación flexible | Soft computing
+  - 1 · Pertenencia difusa | Fuzzy set {pertenencia-difusa}
+    - Conjunto difuso | Fuzzy set
+    - Corte alfa | Alpha cut
+    - Número difuso | Fuzzy number
+    - Pertenencia triangular | Triangular membership
+  - 2 · Reglas difusas | Fuzzy logic {reglas-difusas}
+    - Variable lingüística | Linguistic variable
+    - Antecedente difuso | Fuzzy antecedent
+    - Consecuente difuso | Fuzzy consequent
+    - Norma triangular | T-norm
+  - 3 · Inferencia de Mamdani | Mamdani fuzzy inference {inferencia-de-mamdani}
+    - Fusificación | Fuzzification
+    - Agregación max-min | Max-min composition
+    - Centroide difuso | Centroid defuzzification
+    - Media de máximos | Mean of maxima
+    - Agregación de consecuentes difusos | Fuzzy consequent aggregation {agregacion-de-consecuentes-difusos}
+  - 4 · Sistemas neurodifusos | Neuro-fuzzy {sistemas-neurodifusos}
+    - Takagi-Sugeno | Takagi-Sugeno
+    - ANFIS | ANFIS
+    - Regla adaptativa | Adaptive rule
+    - Aprendizaje híbrido | Hybrid learning
+  - 5 · Comparar superficies de respuesta | Response surface {comparar-superficies-de-respuesta}
+    - Cobertura de reglas | Rule coverage
+    - Continuidad de salida | Output continuity
+    - Monotonicidad difusa | Fuzzy monotonicity
+    - Error de aproximación | Approximation error
 - Algoritmos genéticos | Genetic algorithm
   - 1 · Población y aptitud | Fitness function {poblacion-y-aptitud}
     - Cromosoma | Chromosome
@@ -153,30 +180,3 @@ materiales: 224, 252, 268, 471, 472
     - Parámetro de orden | Order parameter
     - Emergencia colectiva | Collective emergence
     - Entropía espacial | Spatial entropy
-- Computación flexible | Soft computing
-  - 1 · Pertenencia difusa | Fuzzy set {pertenencia-difusa}
-    - Conjunto difuso | Fuzzy set
-    - Corte alfa | Alpha cut
-    - Número difuso | Fuzzy number
-    - Pertenencia triangular | Triangular membership
-  - 2 · Reglas difusas | Fuzzy logic {reglas-difusas}
-    - Variable lingüística | Linguistic variable
-    - Antecedente difuso | Fuzzy antecedent
-    - Consecuente difuso | Fuzzy consequent
-    - Norma triangular | T-norm
-  - 3 · Inferencia de Mamdani | Mamdani fuzzy inference {inferencia-de-mamdani}
-    - Fusificación | Fuzzification
-    - Agregación max-min | Max-min composition
-    - Centroide difuso | Centroid defuzzification
-    - Media de máximos | Mean of maxima
-    - Agregación de consecuentes difusos | Fuzzy consequent aggregation {agregacion-de-consecuentes-difusos}
-  - 4 · Sistemas neurodifusos | Neuro-fuzzy {sistemas-neurodifusos}
-    - Takagi-Sugeno | Takagi-Sugeno
-    - ANFIS | ANFIS
-    - Regla adaptativa | Adaptive rule
-    - Aprendizaje híbrido | Hybrid learning
-  - 5 · Comparar superficies de respuesta | Response surface {comparar-superficies-de-respuesta}
-    - Cobertura de reglas | Rule coverage
-    - Continuidad de salida | Output continuity
-    - Monotonicidad difusa | Fuzzy monotonicity
-    - Error de aproximación | Approximation error

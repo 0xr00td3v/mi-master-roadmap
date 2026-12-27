@@ -884,3 +884,14 @@
 883. [LibreTexts · Precálculo (OpenStax)](https://espanol.libretexts.org/Bookshelves/Matematicas/Precalculo_y_Trigonometria/Prec%C3%A1lculo_%28OpenStax%29) — libro · Español
 884. [LibreTexts · Precálculo (Tradler y Carley)](https://espanol.libretexts.org/Bookshelves/Matematicas/Precalculo_y_Trigonometria/Prec%C3%A1lculo_%28Tradler_y_Carley%29) — libro · Español
 885. [LibreTexts · Precálculo APEX (Chapman, Herald y Libertini)](https://espanol.libretexts.org/Bookshelves/Matematicas/Precalculo_y_Trigonometria/Prec%C3%A1lculo_APEX_%28Chapman%2C_Herald_y_Libertini%29) — libro · Español
+886. [LibreTexts · Ingeniería](https://espanol.libretexts.org/Bookshelves/Ingenieria) — biblioteca · Español
+887. [ACM · CS2023 Knowledge Areas](https://csed.acm.org/knowledge-areas/) — web · Inglés
+888. [LibreTexts · Electricidad y magnetismo](https://espanol.libretexts.org/Bookshelves/Fisica/Electricidad_y_Magnetismo) — biblioteca · Español
+889. [LibreTexts · Física nuclear y de partículas](https://espanol.libretexts.org/Bookshelves/Fisica/Fisica_Nuclear_y_de_Particulas) — biblioteca · Español
+890. [LibreTexts · Computación y modelado estadístico](https://espanol.libretexts.org/Bookshelves/Estadisticas/Computacion_y_Modelado) — biblioteca · Español
+891. [LibreTexts · Estadísticas introductorias](https://espanol.libretexts.org/Bookshelves/Estadisticas/Estadisticas_Introductorias) — biblioteca · Español
+892. [LibreTexts · Química analítica](https://espanol.libretexts.org/Bookshelves/Quimica/Qu%C3%ADmica_Anal%C3%ADtica) — biblioteca · Español
+893. [LibreTexts · Química inorgánica](https://espanol.libretexts.org/Bookshelves/Quimica/Qu%C3%ADmica_Inorg%C3%A1nica) — biblioteca · Español
+894. [LibreTexts · Bioquímica](https://espanol.libretexts.org/Bookshelves/Biologia/Bioquimica) — biblioteca · Español
+895. [LibreTexts · Ecología](https://espanol.libretexts.org/Bookshelves/Biologia/Ecologia) — biblioteca · Español
+896. [LibreTexts · Genética](https://espanol.libretexts.org/Bookshelves/Biologia/Genetica) — biblioteca · Español

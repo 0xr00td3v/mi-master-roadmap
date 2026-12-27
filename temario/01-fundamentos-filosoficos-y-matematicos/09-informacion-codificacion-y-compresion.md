@@ -81,44 +81,6 @@ materiales: 75, 52, 59
     - Redundancia minimax | Minimax redundancy
     - Complejidad de código universal | Universal coding redundancy
     - Teorema de codificación de fuente | Shannon's source coding theorem
-- Compresión | Data compression
-  - 1 · Longitud de rachas | Run-length encoding {longitud-de-rachas}
-    - RLE | RLE
-    - PackBits | PackBits
-    - PCX | PCX
-    - Codificación de ráfagas en TIFF | TIFF run encoding
-      - CCITT Group 3 | CCITT Group 3
-      - CCITT Group 4 | CCITT Group 4
-      - Modified Huffman coding | Modified Huffman coding
-    - Compresión de datos | Data compression
-    - Compresión sin pérdida | Lossless compression
-  - 2 · LZ y diccionarios | LZ77 and dictionary coders {lz-y-diccionarios}
-    - LZW | LZW
-    - LZSS | LZSS
-    - LZMA | LZMA
-    - LZ4 | LZ4
-    - Brotli | Brotli
-    - Compresión con pérdida | Lossy compression
-    - LZ77 y LZ78 | LZ77 and LZ78
-    - DEFLATE | Deflate
-    - Zstandard | Zstd
-  - 3 · Transformación y cuantización | Transform coding and quantization {transformacion-y-cuantizacion}
-    - MDCT | MDCT
-    - DWT | DWT
-    - Cuantización vectorial | Vector quantization
-    - Transformada de Burrows-Wheeler | Burrows–Wheeler transform
-    - Transformada discreta del coseno | Discrete cosine transform
-    - JPEG | JPEG
-  - 4 · Tasa y distorsión | Rate-distortion theory {tasa-y-distorsion}
-    - Distorsión cuadrática | Squared distortion
-    - Cota inferior de Shannon | Shannon lower bound
-    - Blahut-Arimoto | Blahut-Arimoto
-    - Teoría de tasa-distorsión | Rate–distortion theory
-  - 5 · Medir calidad perceptual | Perceptual quality metrics {medir-calidad-perceptual}
-    - PSNR | PSNR
-    - SSIM | SSIM
-    - VMAF | VMAF
-    - MS-SSIM | MS-SSIM
 - Canales | Channel coding
   - 1 · Ruido y errores | Noise and errors {ruido-y-errores}
     - Canal binario simétrico | Binary symmetric channel
@@ -164,3 +126,41 @@ materiales: 75, 52, 59
     - FER | FER
     - Eb/N0 | Eb/N0
     - Diagrama de ojo | Eye pattern
+- Compresión | Data compression
+  - 1 · Longitud de rachas | Run-length encoding {longitud-de-rachas}
+    - RLE | RLE
+    - PackBits | PackBits
+    - PCX | PCX
+    - Codificación de ráfagas en TIFF | TIFF run encoding
+      - CCITT Group 3 | CCITT Group 3
+      - CCITT Group 4 | CCITT Group 4
+      - Modified Huffman coding | Modified Huffman coding
+    - Compresión de datos | Data compression
+    - Compresión sin pérdida | Lossless compression
+  - 2 · LZ y diccionarios | LZ77 and dictionary coders {lz-y-diccionarios}
+    - LZW | LZW
+    - LZSS | LZSS
+    - LZMA | LZMA
+    - LZ4 | LZ4
+    - Brotli | Brotli
+    - Compresión con pérdida | Lossy compression
+    - LZ77 y LZ78 | LZ77 and LZ78
+    - DEFLATE | Deflate
+    - Zstandard | Zstd
+  - 3 · Transformación y cuantización | Transform coding and quantization {transformacion-y-cuantizacion}
+    - MDCT | MDCT
+    - DWT | DWT
+    - Cuantización vectorial | Vector quantization
+    - Transformada de Burrows-Wheeler | Burrows–Wheeler transform
+    - Transformada discreta del coseno | Discrete cosine transform
+    - JPEG | JPEG
+  - 4 · Tasa y distorsión | Rate-distortion theory {tasa-y-distorsion}
+    - Distorsión cuadrática | Squared distortion
+    - Cota inferior de Shannon | Shannon lower bound
+    - Blahut-Arimoto | Blahut-Arimoto
+    - Teoría de tasa-distorsión | Rate–distortion theory
+  - 5 · Medir calidad perceptual | Perceptual quality metrics {medir-calidad-perceptual}
+    - PSNR | PSNR
+    - SSIM | SSIM
+    - VMAF | VMAF
+    - MS-SSIM | MS-SSIM

@@ -7,20 +7,30 @@
       "esenciales": [
         "fundamentos-de-la-realidad-fisica",
         "fundamentos-filosoficos-del-conocimiento",
-        "filosofia-e-historia-de-la-computacion",
-        "logica-demostracion-y-razonamiento-cientifico"
+        "logica-demostracion-y-razonamiento-cientifico",
+        "filosofia-e-historia-de-la-computacion"
       ],
       "ampliaciones": [
+        "argumentacion-valores-y-filosofia-de-la-naturaleza-a116",
+        "filosofia-de-la-ciencia-las-matematicas-y-la-mente",
+        "metodo-cientifico-medicion-y-modelado",
+        "medicion-experimental-e-incertidumbre-cientifica-a135",
         "mecanica-clasica-y-medios-continuos",
         "termodinamica-y-fisica-estadistica",
         "oscilaciones-ondas-y-optica-fisica",
+        "electromagnetismo-clasico-a106",
         "fisica-cuantica-atomica-y-materia-condensada",
+        "fisica-nuclear-y-de-particulas-a107",
         "gravitacion-relatividad-y-astronomia",
+        "ciencia-fisica-de-materiales-a108",
         "quimica-general-y-fisicoquimica",
+        "quimica-organica-inorganica-y-bioquimica-estructural-a110",
+        "quimica-analitica-e-instrumental-a109",
         "biologia-celular-molecular-y-evolucion",
+        "genetica-desarrollo-y-microbiologia-a111",
+        "ecologia-fisiologia-y-biodiversidad-a112",
         "ciencias-de-la-tierra-y-sistemas-ambientales",
-        "metodo-cientifico-medicion-y-modelado",
-        "filosofia-de-la-ciencia-las-matematicas-y-la-mente"
+        "geologia-hidrologia-y-ciencias-atmosfericas-a113"
       ],
       "fuentes": [
         "719",
@@ -29,7 +39,18 @@
         "722",
         "50",
         "723",
-        "737"
+        "737",
+        "725",
+        "726",
+        "727",
+        "886",
+        "888",
+        "889",
+        "892",
+        "893",
+        "894",
+        "895",
+        "896"
       ]
     },
     {
@@ -60,7 +81,9 @@
         "matematicas-aplicadas-lt103",
         "teoria-de-categorias-y-composicionalidad-lt104",
         "matematicas-de-la-inteligencia-artificial-lt105",
-        "estadistica-descriptiva-y-alfabetizacion-de-datos"
+        "estadistica-descriptiva-y-alfabetizacion-de-datos",
+        "inferencia-estadistica-y-modelos-multivariantes-a114",
+        "diseno-estadistico-muestreo-y-series-temporales-a115"
       ],
       "fuentes": [
         "229",
@@ -79,46 +102,55 @@
         "817",
         "774",
         "811",
-        "849"
+        "849",
+        "724",
+        "890",
+        "891"
       ]
     },
     {
       "id": "computacionales",
       "titulo": "Fundamentos computacionales",
       "esenciales": [
-        "programacion-y-herramientas",
         "informacion-codificacion-y-compresion",
+        "programacion-y-herramientas",
         "sistemas-digitales-y-diseno-de-hardware",
         "c-y-programacion-de-sistemas"
       ],
       "ampliaciones": [
+        "representacion-formal-modelos-de-datos-y-conocimiento-a134",
+        "teoria-de-sistemas-y-modelos-dinamicos",
+        "cibernetica-y-ciencias-de-sistemas-a125",
         "fisica-electricidad-y-electronica",
-        "senales-audio-y-comunicaciones",
-        "teoria-de-sistemas-y-modelos-dinamicos"
+        "senales-audio-y-comunicaciones"
       ],
       "fuentes": [
         "222",
-        "3"
+        "3",
+        "887",
+        "886"
       ]
     },
     {
       "id": "nucleo",
       "titulo": "Núcleo de la computación",
       "esenciales": [
-        "estructuras-de-datos-y-algoritmos",
         "teoria-de-la-computacion",
+        "estructuras-de-datos-y-algoritmos",
         "paradigmas-y-semantica-de-lenguajes",
         "arquitectura-y-microarquitectura"
       ],
       "ampliaciones": [
+        "modelos-de-computo-correccion-y-analisis-algoritmico-a126",
         "compiladores-interpretes-y-entornos-de-ejecucion",
         "lenguajes-de-programacion",
-        "teoria-de-juegos-algoritmica-y-economia-computacional",
-        "vlsi-y-automatizacion-del-diseno-electronico"
+        "vlsi-y-automatizacion-del-diseno-electronico",
+        "teoria-de-juegos-algoritmica-y-economia-computacional"
       ],
       "fuentes": [
         "222",
-        "3"
+        "3",
+        "887"
       ]
     },
     {
@@ -135,12 +167,18 @@
         "concurrencia-paralelismo-y-hpc",
         "rendimiento-y-evaluacion-de-sistemas",
         "infraestructura-nube-y-fiabilidad",
-        "sistemas-embebidos-tiempo-real-e-iot"
+        "sistemas-embebidos-tiempo-real-e-iot",
+        "operacion-de-servicios-y-administracion-de-ti-a118",
+        "interoperabilidad-y-plataformas-computacionales-a120",
+        "diseno-electronico-mixto-y-caracterizacion-de-sistemas-a127",
+        "herramientas-de-construccion-distribucion-y-entornos-a132"
       ],
       "fuentes": [
         "222",
         "4",
-        "292"
+        "292",
+        "886",
+        "887"
       ]
     },
     {
@@ -180,7 +218,14 @@
         "seguridad-del-software-web-y-movil-y-ciclo-de-vida-seguro",
         "malware-comportamientos-adversarios-y-seguridad-ofensiva",
         "operaciones-de-seguridad-respuesta-a-incidentes-y-forense",
-        "riesgo-gobierno-derecho-privacidad-y-factores-humanos"
+        "riesgo-gobierno-derecho-privacidad-y-factores-humanos",
+        "arquitectura-empresarial-e-integracion-organizacional-a117",
+        "calidad-linaje-y-diseno-de-productos-de-datos-a119",
+        "modelos-interfaces-y-decisiones-de-ingenieria-de-sistemas-a124",
+        "evolucion-mantenimiento-y-arqueologia-del-software-a128",
+        "ingenieria-de-privacidad-y-proteccion-de-datos-a129",
+        "evaluacion-datos-y-ciclo-de-vida-de-modelos-de-ia-a130",
+        "ergonomia-cognitiva-y-diseno-inclusivo-a131"
       ],
       "fuentes": [
         "1",
@@ -190,7 +235,9 @@
         "227",
         "292",
         "228",
-        "226"
+        "226",
+        "887",
+        "293"
       ]
     },
     {
@@ -209,11 +256,14 @@
         "computacion-y-derecho-educacion-y-salud",
         "personas-organizaciones-y-tecnologias",
         "informacion-geografica-y-computacion-espacial",
-        "investigacion-de-operaciones-y-planificacion"
+        "investigacion-de-operaciones-y-planificacion",
+        "diseno-e-integracion-de-productos-digitales-a123",
+        "computacion-ambiental-energetica-y-de-recursos-a133"
       ],
       "fuentes": [
         "223",
-        "4"
+        "4",
+        "886"
       ]
     },
     {
@@ -222,10 +272,15 @@
       "esenciales": [
         "investigacion-y-comunicacion-cientifica"
       ],
-      "ampliaciones": [],
+      "ampliaciones": [
+        "reproducibilidad-datos-abiertos-y-software-cientifico-a121",
+        "experimentacion-computacional-y-evaluacion-empirica-a122"
+      ],
       "fuentes": [
         "127",
-        "669"
+        "669",
+        "660",
+        "670"
       ]
     }
   ],
@@ -250,6 +305,135 @@
         "732",
         "733",
         "663"
+      ]
+    },
+    {
+      "id": "conocimiento-a-computacion",
+      "titulo": "Del conocimiento al cómputo",
+      "pasos": [
+        "fundamentos-filosoficos-del-conocimiento",
+        "argumentacion-valores-y-filosofia-de-la-naturaleza-a116",
+        "logica-demostracion-y-razonamiento-cientifico",
+        "informacion-codificacion-y-compresion",
+        "representacion-formal-modelos-de-datos-y-conocimiento-a134",
+        "teoria-de-la-computacion",
+        "estructuras-de-datos-y-algoritmos"
+      ],
+      "fuentes": [
+        "721",
+        "737",
+        "1",
+        "887"
+      ]
+    },
+    {
+      "id": "datos-a-inferencia",
+      "titulo": "De los datos a la inferencia",
+      "pasos": [
+        "estadistica-descriptiva-y-alfabetizacion-de-datos",
+        "probabilidad-estadistica-y-causalidad",
+        "inferencia-estadistica-y-modelos-multivariantes-a114",
+        "diseno-estadistico-muestreo-y-series-temporales-a115",
+        "ingenieria-y-ciencia-de-datos",
+        "calidad-linaje-y-diseno-de-productos-de-datos-a119",
+        "aprendizaje-automatico"
+      ],
+      "fuentes": [
+        "724",
+        "730",
+        "890",
+        "228"
+      ]
+    },
+    {
+      "id": "circuito-a-sistema",
+      "titulo": "Del circuito al sistema integrado",
+      "pasos": [
+        "electromagnetismo-clasico-a106",
+        "fisica-electricidad-y-electronica",
+        "sistemas-digitales-y-diseno-de-hardware",
+        "arquitectura-y-microarquitectura",
+        "vlsi-y-automatizacion-del-diseno-electronico",
+        "diseno-electronico-mixto-y-caracterizacion-de-sistemas-a127",
+        "sistemas-embebidos-tiempo-real-e-iot"
+      ],
+      "fuentes": [
+        "888",
+        "3",
+        "886"
+      ]
+    },
+    {
+      "id": "programa-a-producto",
+      "titulo": "Del programa al producto de software",
+      "pasos": [
+        "programacion-y-herramientas",
+        "estructuras-de-datos-y-algoritmos",
+        "paradigmas-y-semantica-de-lenguajes",
+        "ingenieria-y-arquitectura-de-software",
+        "metodos-formales-y-verificacion",
+        "evolucion-mantenimiento-y-arqueologia-del-software-a128",
+        "gestion-calidad-y-economia-del-software",
+        "desarrollo-web-movil-y-de-aplicaciones",
+        "diseno-e-integracion-de-productos-digitales-a123"
+      ],
+      "fuentes": [
+        "1",
+        "4",
+        "293"
+      ]
+    },
+    {
+      "id": "red-a-servicio",
+      "titulo": "De la red al servicio de TI",
+      "pasos": [
+        "redes-e-internet",
+        "sistemas-operativos-y-linux",
+        "operacion-de-servicios-y-administracion-de-ti-a118",
+        "infraestructura-nube-y-fiabilidad",
+        "interoperabilidad-y-plataformas-computacionales-a120",
+        "seguridad-de-redes-y-telecomunicaciones"
+      ],
+      "fuentes": [
+        "292",
+        "226",
+        "258"
+      ]
+    },
+    {
+      "id": "evidencia-a-investigacion",
+      "titulo": "De la medición a la investigación reproducible",
+      "pasos": [
+        "metodo-cientifico-medicion-y-modelado",
+        "medicion-experimental-e-incertidumbre-cientifica-a135",
+        "diseno-estadistico-muestreo-y-series-temporales-a115",
+        "investigacion-y-comunicacion-cientifica",
+        "experimentacion-computacional-y-evaluacion-empirica-a122",
+        "reproducibilidad-datos-abiertos-y-software-cientifico-a121"
+      ],
+      "fuentes": [
+        "739",
+        "670",
+        "660",
+        "127"
+      ]
+    },
+    {
+      "id": "biologia-a-computacion",
+      "titulo": "De la biología a la computación interdisciplinaria",
+      "pasos": [
+        "biologia-celular-molecular-y-evolucion",
+        "genetica-desarrollo-y-microbiologia-a111",
+        "ecologia-fisiologia-y-biodiversidad-a112",
+        "bioinformatica-y-datos-biologicos",
+        "ciencia-de-redes",
+        "computacion-evolutiva-y-bioinspirada"
+      ],
+      "fuentes": [
+        "726",
+        "735",
+        "896",
+        "895"
       ]
     }
   ]

@@ -4,7 +4,7 @@ El ID identifica una hoja. El título puede tener varios sentidos o corresponder
 
 | Título | Relación y contexto | Área e ID |
 | --- | --- | --- |
-| AAPCS64 | concepto compartido, inglés distinto | 11 · ABI concretas · `aapcs64` · 51 · Comparar convenciones de llamada · `aapcs64-comparar-convenciones-de-llamada` |
+| AAPCS64 | concepto compartido, inglés distinto | 51 · Comparar convenciones de llamada · `aapcs64-comparar-convenciones-de-llamada` · 11 · ABI concretas · `aapcs64` |
 | AArch64 | concepto compartido | 19 · ARM · `aarch64-arm` · 51 · Ensamblador ARM · `aarch64` |
 | AC-3 | concepto compartido, inglés distinto | 33 · Consistencia de arcos · `ac-3` · 77 · Propagación de dominios · `ac-3-a77` |
 | ACK | sentidos distintos, inglés distinto | 42 · Arbitraje y temporización · `ack-a42` · 22 · Banderas TCP · `ack` |
@@ -31,7 +31,7 @@ El ID identifica una hoja. El título puede tener varios sentidos o corresponder
 | Análisis de causa raíz | usos relacionados | 57 · Revisión retrospectiva · `analisis-de-causa-raiz-a57` · 73 · Evaluar lecciones aprendidas · `analisis-de-causa-raiz` |
 | Análisis de sensibilidad | usos relacionados | 30 · Replicar un análisis con otra muestra · `analisis-de-sensibilidad-a30` · 48 · Ablaciones y análisis de sensibilidad · `analisis-de-sensibilidad` |
 | Análisis dimensional | concepto compartido | 02 · Unidades y escalas · `analisis-dimensional-a02` · 16 · Ajustar un modelo a mediciones · `analisis-dimensional` |
-| Aprendizaje por imitación | usos relacionados | 39 · Demostraciones e instrucciones · `aprendizaje-por-imitacion-a39` · 41 · SARSA y Q-learning · `aprendizaje-por-imitacion` |
+| Aprendizaje por imitación | usos relacionados | 41 · SARSA y Q-learning · `aprendizaje-por-imitacion` · 39 · Demostraciones e instrucciones · `aprendizaje-por-imitacion-a39` |
 | Archivo de bloqueo | usos relacionados, inglés distinto | 25 · Dependencias y versiones · `archivo-de-bloqueo` · 48 · Versiones y semillas · `archivo-de-bloqueo-a48` |
 | Argumento complejo | concepto compartido, inglés distinto | 89 · Números complejos y rotación · `argumento-complejo-ref-1` · 49 · Plano complejo · `argumento-complejo` |
 | Arquitectura de von Neumann | concepto compartido | 01 · Programa almacenado y tiempo compartido · `arquitectura-de-von-neumann` · 19 · Von Neumann y Harvard · `arquitectura-de-von-neumann-von-neumann-y-harvard` |

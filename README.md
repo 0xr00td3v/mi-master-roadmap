@@ -2,7 +2,7 @@
 
 La enciclopedia es un índice temático y bibliográfico de **Computación (Computing)**, desde los fundamentos de la realidad física y del conocimiento hasta disciplinas, aplicaciones e investigación. Las siete disciplinas curriculares de CC2020 son pares, no subramas obligatorias de Ciencias de la Computación.
 
-La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 50 grupos, 105 áreas y 568 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 20.380 nodos contando la raíz, con 885 fuentes.
+La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 69 grupos, 135 áreas y 628 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 21.376 nodos contando la raíz, con 896 fuentes.
 
 Matemáticas se organiza en nueve campos y 22 módulos de estudio con el [índice de referencias de LibreTexts](temario/_matematicas-libretexts.md), sin duplicar capítulos de libros.
 
@@ -42,7 +42,7 @@ Los enlaces de Wikipedia abren búsquedas y artículos dentro de la enciclopedia
 
 ## Aprendizaje y seguimiento personal
 
-En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 105 áreas en ocho etapas: 36 esenciales y 69 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Los recorridos temáticos complementan el currículo: De la materia al procesador enlaza materia, átomo, carga, electrónica y arquitectura. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
+En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 135 áreas en ocho etapas: 36 esenciales y 99 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Ocho recorridos temáticos complementan el currículo, desde la materia al procesador, los datos a la inferencia y la medición a la investigación reproducible, entre otros. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
 
 - **Ruta global:** el núcleo básico/intermedio calcula el promedio de los niveles 1 y 2 de las áreas esenciales. Las ampliaciones no condicionan este indicador.
 - **Rutas por campo:** los seis ejes, campos y áreas utilizan los identificadores existentes. Los mapas de React Flow permiten abrir temas, mover nodos, hacer zoom y consultar las fuentes de cada dependencia registrada.
@@ -151,7 +151,7 @@ El comando opcional `python3 atlas.py obsidian` crea un índice compacto en `exp
 | `temario/_clasificacion.md` | Criterios editoriales y límites de cobertura |
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
-| `temario/_fuentes.md` | Las 885 fuentes numeradas del catálogo |
+| `temario/_fuentes.md` | Las 896 fuentes numeradas del catálogo |
 | `notas/` | Documentos Markdown, con cero, una o varias asociaciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |

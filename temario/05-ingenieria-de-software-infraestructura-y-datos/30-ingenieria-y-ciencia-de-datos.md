@@ -42,6 +42,34 @@ materiales: 89, 87, 74, 212, 21, 128, 427, 428, 429
     - Validez de dato | Data validity
     - Actualidad | Timeliness
     - Calidad de datos | Data quality
+- Exploración | Exploratory data analysis
+  - 1 · Descripción de variables | Variable description {descripcion-de-variables}
+    - pandas · Statistics | pandas · Statistics
+    - Variable nominal | Nominal variable
+    - Variable ordinal | Ordinal variable
+    - Análisis exploratorio de datos | Exploratory data analysis
+    - Estadística descriptiva | Descriptive statistics {estadistica-descriptiva-exploracion}
+  - 2 · Cruces y anomalías | Cross-tabulation and anomalies {cruces-y-anomalias}
+    - Tabla de contingencia | Contingency table
+    - Valor atípico | Outlier
+    - Diagrama de caja | Box plot
+    - Correlación espuria | Spurious relationship
+    - Paradoja de Simpson | Simpson's paradox
+  - 3 · Transformaciones | Data transformations {transformaciones}
+    - PySpark · Predicate Functions | PySpark · Predicate Functions
+    - Box-Cox | Box-Cox
+    - Yeo-Johnson | Yeo-Johnson
+    - Normalización robusta | Robust scaling
+  - 4 · Sesgos de selección | Selection bias {sesgos-de-seleccion}
+    - Sesgo de supervivencia | Survivorship bias
+    - Sesgo de no respuesta | Nonresponse bias
+    - Sesgo de cobertura | Coverage bias
+    - Sesgo de selección | Selection bias
+  - 5 · Replicar un análisis con otra muestra | Replication on another sample {replicar-un-analisis-con-otra-muestra}
+    - Análisis de sensibilidad | Sensitivity analysis {analisis-de-sensibilidad-a30}
+    - Submuestra de validación | Validation subsample
+    - Informe reproducible | Reproducible report
+    - Dragado de datos | Data dredging
 - Ingeniería de datos | Data engineering
   - 1 · Extracción y carga | Extraction and loading {extraccion-y-carga}
     - pandas · IO | pandas · IO
@@ -120,64 +148,6 @@ materiales: 89, 87, 74, 212, 21, 128, 427, 428, 429
     - TPC-DS | TPC-DS
     - Consulta fría | Cold query
     - Indicador clave de rendimiento | Performance indicator
-- Flujos | Stream processing
-  - 1 · Evento y marca temporal | Event and timestamp {evento-y-marca-temporal}
-    - Tiempo de evento | Event time
-    - Tiempo de proceso | Processing time {tiempo-de-proceso-a30}
-    - Tiempo de ingesta | Ingestion time
-    - Procesamiento de flujos | Stream processing
-    - Marca de agua de eventos | Watermark (data processing)
-  - 2 · Ventanas | Windowing {ventanas}
-    - PySpark · Window Functions | PySpark · Window Functions
-    - Ventana deslizante | Sliding window {ventana-deslizante-a30}
-    - Ventana de sesión | Session window
-    - Ventana fija | Tumbling window
-    - Arquitectura lambda | Lambda architecture
-  - 3 · Eventos tardíos | Late events {eventos-tardios}
-    - Watermark | Watermark
-    - Retraso permitido | Allowed lateness
-    - Salida lateral | Side output
-    - Apache Kafka | Apache Kafka
-    - Semántica exactamente una vez | Exactly-once semantics
-  - 4 · Estado y puntos de control | State and checkpoints {estado-y-puntos-de-control}
-    - Estado por clave | Keyed state
-    - Instantánea asíncrona | Asynchronous snapshot
-    - Barrera de checkpoint | Checkpoint barrier
-    - Arquitectura kappa | Kappa architecture
-  - 5 · Validar exactitud con desorden temporal | Correctness under out-of-order events {validar-exactitud-con-desorden-temporal}
-    - Apache Flink | Apache Flink
-    - Apache Beam | Apache Beam
-    - Spark Structured Streaming | Spark Structured Streaming
-    - ksqlDB | ksqlDB
-    - Captura de datos de cambios | Change data capture
-- Exploración | Exploratory data analysis
-  - 1 · Descripción de variables | Variable description {descripcion-de-variables}
-    - pandas · Statistics | pandas · Statistics
-    - Variable nominal | Nominal variable
-    - Variable ordinal | Ordinal variable
-    - Análisis exploratorio de datos | Exploratory data analysis
-    - Estadística descriptiva | Descriptive statistics {estadistica-descriptiva-exploracion}
-  - 2 · Cruces y anomalías | Cross-tabulation and anomalies {cruces-y-anomalias}
-    - Tabla de contingencia | Contingency table
-    - Valor atípico | Outlier
-    - Diagrama de caja | Box plot
-    - Correlación espuria | Spurious relationship
-    - Paradoja de Simpson | Simpson's paradox
-  - 3 · Transformaciones | Data transformations {transformaciones}
-    - PySpark · Predicate Functions | PySpark · Predicate Functions
-    - Box-Cox | Box-Cox
-    - Yeo-Johnson | Yeo-Johnson
-    - Normalización robusta | Robust scaling
-  - 4 · Sesgos de selección | Selection bias {sesgos-de-seleccion}
-    - Sesgo de supervivencia | Survivorship bias
-    - Sesgo de no respuesta | Nonresponse bias
-    - Sesgo de cobertura | Coverage bias
-    - Sesgo de selección | Selection bias
-  - 5 · Replicar un análisis con otra muestra | Replication on another sample {replicar-un-analisis-con-otra-muestra}
-    - Análisis de sensibilidad | Sensitivity analysis {analisis-de-sensibilidad-a30}
-    - Submuestra de validación | Validation subsample
-    - Informe reproducible | Reproducible report
-    - Dragado de datos | Data dredging
 - Series temporales | Time series analysis
   - 1 · Tendencia y estacionalidad | Trend and seasonality {tendencia-y-estacionalidad}
     - Descomposición aditiva | Additive decomposition
@@ -213,6 +183,36 @@ materiales: 89, 87, 74, 212, 21, 128, 427, 428, 429
     - sMAPE | sMAPE
     - Validación temporal | Rolling origin evaluation
     - Validación por origen móvil | Time series cross-validation
+- Flujos | Stream processing
+  - 1 · Evento y marca temporal | Event and timestamp {evento-y-marca-temporal}
+    - Tiempo de evento | Event time
+    - Tiempo de proceso | Processing time {tiempo-de-proceso-a30}
+    - Tiempo de ingesta | Ingestion time
+    - Procesamiento de flujos | Stream processing
+    - Marca de agua de eventos | Watermark (data processing)
+  - 2 · Ventanas | Windowing {ventanas}
+    - PySpark · Window Functions | PySpark · Window Functions
+    - Ventana deslizante | Sliding window {ventana-deslizante-a30}
+    - Ventana de sesión | Session window
+    - Ventana fija | Tumbling window
+    - Arquitectura lambda | Lambda architecture
+  - 3 · Eventos tardíos | Late events {eventos-tardios}
+    - Watermark | Watermark
+    - Retraso permitido | Allowed lateness
+    - Salida lateral | Side output
+    - Apache Kafka | Apache Kafka
+    - Semántica exactamente una vez | Exactly-once semantics
+  - 4 · Estado y puntos de control | State and checkpoints {estado-y-puntos-de-control}
+    - Estado por clave | Keyed state
+    - Instantánea asíncrona | Asynchronous snapshot
+    - Barrera de checkpoint | Checkpoint barrier
+    - Arquitectura kappa | Kappa architecture
+  - 5 · Validar exactitud con desorden temporal | Correctness under out-of-order events {validar-exactitud-con-desorden-temporal}
+    - Apache Flink | Apache Flink
+    - Apache Beam | Apache Beam
+    - Spark Structured Streaming | Spark Structured Streaming
+    - ksqlDB | ksqlDB
+    - Captura de datos de cambios | Change data capture
 - Gobierno de datos | Data governance
   - 1 · Diccionario | Data dictionary {diccionario}
     - Entrada de catálogo | Catalog entry

@@ -77,6 +77,38 @@ materiales: 127, 190, 189, 196, 207, 24, 518, 519, 520, 521, 522, 523, 524, 525
     - Sesgo de resultados selectivos | Outcome reporting bias
     - Contrastes de asociación | Association tests
     - Lectura crítica | Critical reading
+- Trabajo teórico | Theoretical work
+  - 1 · Definición y ejemplo | Definition and example {definicion-y-ejemplo}
+    - Objeto matemático | Mathematical object
+    - Condición necesaria | Necessary condition
+    - Condición suficiente | Sufficient condition
+    - Caso límite | Edge case
+    - Cómo resolverlo | How to Solve It
+  - 2 · Conjetura y contraejemplo | Conjecture and counterexample {conjetura-y-contraejemplo}
+    - Ejemplo mínimo | Minimal example
+    - Contraejemplo mínimo | Minimal counterexample {contraejemplo-minimo-a48}
+    - Conjetura reforzada | Strengthened conjecture
+    - Búsqueda exhaustiva finita | Finite exhaustive search
+    - Conjetura | Conjecture
+    - Contraejemplo | Counterexample {contraejemplo-trabajo-teorico}
+  - 3 · Lema y demostración | Lemma and proof {lema-y-demostracion}
+    - Teorema auxiliar | Auxiliary theorem
+    - Corolario | Corollary
+    - Esquema de prueba | Proof sketch
+    - Obligación de prueba | Proof obligation
+    - Demostración matemática | Mathematical proof {demostracion-matematica-trabajo-teorico}
+    - Lema | Lemma (mathematics)
+  - 4 · Generalización y límites | Generalization and limits {generalizacion-y-limites}
+    - Cota ajustada | Tight bound
+    - Relajación de hipótesis | Relaxation of assumptions
+    - Resultado de imposibilidad | Impossibility result
+    - Caso degenerado | Degeneracy (mathematics)
+  - 5 · Explorar una variante justificada | Exploring a justified variant {explorar-una-variante-justificada}
+    - Problema abierto | Open problem
+    - Problema extremal | Extremal problem
+    - Transferencia de cotas | Bound transfer
+    - Certificado verificable | Proof certificate
+    - Erdős y la colaboración | Erdős number
 - Diseño experimental | Experimental design
   - 1 · Variable y métrica | Variable and metric {variable-y-metrica}
     - Unidad experimental | Experimental unit
@@ -143,38 +175,6 @@ materiales: 127, 190, 189, 196, 207, 24, 518, 519, 520, 521, 522, 523, 524, 525
     - Comparación normalizada | Normalized comparison
     - Registro del entorno de ejecución | Runtime environment capture
     - Evaluación de artefactos | Artifact evaluation
-- Trabajo teórico | Theoretical work
-  - 1 · Definición y ejemplo | Definition and example {definicion-y-ejemplo}
-    - Objeto matemático | Mathematical object
-    - Condición necesaria | Necessary condition
-    - Condición suficiente | Sufficient condition
-    - Caso límite | Edge case
-    - Cómo resolverlo | How to Solve It
-  - 2 · Conjetura y contraejemplo | Conjecture and counterexample {conjetura-y-contraejemplo}
-    - Ejemplo mínimo | Minimal example
-    - Contraejemplo mínimo | Minimal counterexample {contraejemplo-minimo-a48}
-    - Conjetura reforzada | Strengthened conjecture
-    - Búsqueda exhaustiva finita | Finite exhaustive search
-    - Conjetura | Conjecture
-    - Contraejemplo | Counterexample {contraejemplo-trabajo-teorico}
-  - 3 · Lema y demostración | Lemma and proof {lema-y-demostracion}
-    - Teorema auxiliar | Auxiliary theorem
-    - Corolario | Corollary
-    - Esquema de prueba | Proof sketch
-    - Obligación de prueba | Proof obligation
-    - Demostración matemática | Mathematical proof {demostracion-matematica-trabajo-teorico}
-    - Lema | Lemma (mathematics)
-  - 4 · Generalización y límites | Generalization and limits {generalizacion-y-limites}
-    - Cota ajustada | Tight bound
-    - Relajación de hipótesis | Relaxation of assumptions
-    - Resultado de imposibilidad | Impossibility result
-    - Caso degenerado | Degeneracy (mathematics)
-  - 5 · Explorar una variante justificada | Exploring a justified variant {explorar-una-variante-justificada}
-    - Problema abierto | Open problem
-    - Problema extremal | Extremal problem
-    - Transferencia de cotas | Bound transfer
-    - Certificado verificable | Proof certificate
-    - Erdős y la colaboración | Erdős number
 - Ciencia abierta | Open science
   - 1 · Cuaderno y referencias | Lab notebook and references {cuaderno-y-referencias}
     - Cuaderno electrónico de laboratorio | Electronic lab notebook

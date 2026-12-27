@@ -1,16 +1,16 @@
 # Auditoría por área
 
-Se examinaron 105 áreas y 568 subtemas. Se validan el orden de los cinco niveles y la ausencia de ciclos entre bases. Hay [490 títulos coincidentes](coincidencias.md) que suman 517 apariciones adicionales.
+Se examinaron 135 áreas y 628 subtemas. Se validan el orden de los cinco niveles y la ausencia de ciclos entre bases. Hay [490 títulos coincidentes](coincidencias.md) que suman 517 apariciones adicionales.
 
 La revisión contextual distingue 295 grupos de concepto compartido, 62 grupos de sentidos distintos, 133 grupos de usos relacionados. Cada ruta conserva su identificador y sus notas independientemente de la clasificación.
 
-Hay referencias seleccionadas en 568 de los 568 encabezados de subtema. Se cuentan únicamente enlaces asignados a ese nivel, sin herencia automática. Un recurso puede cubrir solo una parte de la rama.
+Hay referencias seleccionadas en 628 de los 628 encabezados de subtema. Se cuentan únicamente enlaces asignados a ese nivel, sin herencia automática. Un recurso puede cubrir solo una parte de la rama.
 
 Las 15 [matrices](cobertura.md) se cuentan por destino declarado. Una asignación curricular es una pista de revisión. Algunas son heredadas y no acreditan una equivalencia académica.
 
-Hay 800 temas con referencias seleccionadas y 2225 con coincidencias de texto en 106 PDF (3359 páginas). Al descontar solapamientos quedan 2754 temas distintos. La comparación usa palabras inglesas consecutivas normalizadas. Comprueba el contexto y la edición antes de citar.
+Hay 860 temas con referencias seleccionadas y 2225 con coincidencias de texto en 106 PDF (3359 páginas). Al descontar solapamientos quedan 2814 temas distintos. La comparación usa palabras inglesas consecutivas normalizadas. Comprueba el contexto y la edición antes de citar.
 
-Se encontraron enlaces específicos o menciones en 568 de 568 subtemas. Las fuentes generales de área se excluyen. La última columna indica cuántas entradas de cada matriz remiten al área.
+Se encontraron enlaces específicos o menciones en 628 de 628 subtemas. Las fuentes generales de área se excluyen. La última columna indica cuántas entradas de cada matriz remiten al área.
 
 | Área | Bases transitivas incluidas | Temas con referencia | Temas con menciones | Subtemas con alguna pista | Matrices |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -119,6 +119,36 @@ Se encontraron enlaces específicos o menciones en 568 de 568 subtemas. Las fuen
 | 103 · Matemáticas aplicadas | 3 | 4 | 0 | 4/4 | Sin destino |
 | 104 · Teoría de categorías y composicionalidad | 6 | 1 | 0 | 1/1 | Sin destino |
 | 105 · Matemáticas de la inteligencia artificial | 12 | 1 | 0 | 1/1 | Sin destino |
+| 106 · Electromagnetismo clásico | 8 | 2 | 0 | 2/2 | Sin destino |
+| 107 · Física nuclear y de partículas | 8 | 2 | 0 | 2/2 | Sin destino |
+| 108 · Ciencia física de materiales | 11 | 2 | 0 | 2/2 | Sin destino |
+| 109 · Química analítica e instrumental | 2 | 2 | 0 | 2/2 | Sin destino |
+| 110 · Química orgánica, inorgánica y bioquímica estructural | 2 | 2 | 0 | 2/2 | Sin destino |
+| 111 · Genética, desarrollo y microbiología | 3 | 2 | 0 | 2/2 | Sin destino |
+| 112 · Ecología, fisiología y biodiversidad | 4 | 2 | 0 | 2/2 | Sin destino |
+| 113 · Geología, hidrología y ciencias atmosféricas | 10 | 2 | 0 | 2/2 | Sin destino |
+| 114 · Inferencia estadística y modelos multivariantes | 5 | 2 | 0 | 2/2 | Sin destino |
+| 115 · Diseño estadístico, muestreo y series temporales | 7 | 2 | 0 | 2/2 | Sin destino |
+| 116 · Argumentación, valores y filosofía de la naturaleza | 2 | 2 | 0 | 2/2 | Sin destino |
+| 117 · Arquitectura empresarial e integración organizacional | 12 | 2 | 0 | 2/2 | Sin destino |
+| 118 · Operación de servicios y administración de TI | 12 | 2 | 0 | 2/2 | Sin destino |
+| 119 · Calidad, linaje y diseño de productos de datos | 8 | 2 | 0 | 2/2 | Sin destino |
+| 120 · Interoperabilidad y plataformas computacionales | 7 | 2 | 0 | 2/2 | Sin destino |
+| 121 · Reproducibilidad, datos abiertos y software científico | 5 | 2 | 0 | 2/2 | Sin destino |
+| 122 · Experimentación computacional y evaluación empírica | 13 | 2 | 0 | 2/2 | Sin destino |
+| 123 · Diseño e integración de productos digitales | 5 | 2 | 0 | 2/2 | Sin destino |
+| 124 · Modelos, interfaces y decisiones de ingeniería de sistemas | 12 | 2 | 0 | 2/2 | Sin destino |
+| 125 · Cibernética y ciencias de sistemas | 7 | 2 | 0 | 2/2 | Sin destino |
+| 126 · Modelos de cómputo, corrección y análisis algorítmico | 7 | 2 | 0 | 2/2 | Sin destino |
+| 127 · Diseño electrónico mixto y caracterización de sistemas | 8 | 2 | 0 | 2/2 | Sin destino |
+| 128 · Evolución, mantenimiento y arqueología del software | 10 | 2 | 0 | 2/2 | Sin destino |
+| 129 · Ingeniería de privacidad y protección de datos | 12 | 2 | 0 | 2/2 | Sin destino |
+| 130 · Evaluación, datos y ciclo de vida de modelos de IA | 25 | 2 | 0 | 2/2 | Sin destino |
+| 131 · Ergonomía cognitiva y diseño inclusivo | 8 | 2 | 0 | 2/2 | Sin destino |
+| 132 · Herramientas de construcción, distribución y entornos | 10 | 2 | 0 | 2/2 | Sin destino |
+| 133 · Computación ambiental, energética y de recursos | 24 | 2 | 0 | 2/2 | Sin destino |
+| 134 · Representación formal, modelos de datos y conocimiento | 5 | 2 | 0 | 2/2 | Sin destino |
+| 135 · Medición experimental e incertidumbre científica | 5 | 2 | 0 | 2/2 | Sin destino |
 
 ## Pendientes sin referencia directa ni coincidencia en el subárbol
 

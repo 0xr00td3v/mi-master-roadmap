@@ -33,7 +33,20 @@ materiales: 65, 69, 229, 255, 774, 777, 781, 783, 778
     - Convergencia localmente uniforme | Locally uniform convergence {convergencia-localmente-uniforme}
     - Convergencia absoluta | Absolute convergence {convergencia-absoluta}
     - Convergencia normal | Normal convergence {convergencia-normal}
-
+- Análisis real riguroso | Rigorous real analysis {analisis-real-riguroso-lt49}
+  - 1 · Orden y completitud | Order and completeness {orden-y-completitud-lt49}
+    - Propiedad arquimediana de los reales | Archimedean property of reals {propiedad-arquimediana-de-los-reales-lt49}
+  - 2 · Convergencia y continuidad | Convergence and continuity {convergencia-y-continuidad-lt49}
+    - Criterio secuencial de continuidad | Sequential continuity criterion {criterio-secuencial-de-continuidad-lt49}
+    - Teorema de Heine-Cantor | Heine Cantor theorem {teorema-de-heine-cantor-lt49}
+  - 3 · Diferenciación e integración rigurosas | Rigorous differentiation and integration {diferenciacion-e-integracion-rigurosas-lt49}
+    - Sumas superiores e inferiores de Darboux | Darboux upper and lower sums {sumas-superiores-e-inferiores-de-darboux-lt49}
+    - Teorema del valor medio de Cauchy | Cauchy mean value theorem {teorema-del-valor-medio-de-cauchy-lt49}
+  - 4 · Convergencia de funciones | Convergence of functions {convergencia-de-funciones-lt49}
+    - Convergencia uniforme de derivadas | Uniform convergence of derivatives {convergencia-uniforme-de-derivadas-lt49}
+  - 5 · Espacios métricos y medida | Metric spaces and measure {espacios-metricos-y-medida-lt49}
+    - Completación de un espacio métrico | Metric space completion {completacion-de-un-espacio-metrico-lt49}
+    - Medida exterior de Lebesgue | Lebesgue outer measure {medida-exterior-de-lebesgue-lt49}
 - Teoría de la medida | Measure theory {teoria-de-la-medida}
   - 1 · Longitud de intervalos | Interval length {longitud-de-intervalos}
     - Medida exterior | Outer measure {medida-exterior}
@@ -60,7 +73,6 @@ materiales: 65, 69, 229, 255, 774, 777, 781, 783, 778
     - Convergencia dominada | Dominated convergence theorem {convergencia-dominada}
     - Convergencia monótona | Monotone convergence theorem {convergencia-monotona}
     - Integrabilidad uniforme | Uniform integrability {integrabilidad-uniforme}
-
 - Análisis funcional | Functional analysis {analisis-funcional}
   - 1 · Normas vectoriales | Norm (mathematics) {normas-vectoriales}
     - Seminorma | Seminorm {seminorma}
@@ -87,7 +99,6 @@ materiales: 65, 69, 229, 255, 774, 777, 781, 783, 778
     - Espectro puntual | Point spectrum {espectro-puntual}
     - Espectro continuo | Continuous spectrum {espectro-continuo}
     - Espectro residual | Residual spectrum {espectro-residual}
-
 - Análisis complejo | Complex analysis {analisis-complejo}
   - 1 · Plano complejo | Complex plane {plano-complejo}
     - Módulo complejo | Complex modulus {modulo-complejo}
@@ -116,23 +127,6 @@ materiales: 65, 69, 229, 255, 774, 777, 781, 783, 778
     - Polo múltiple | Higher order pole {polo-multiple}
     - Singularidad esencial | Essential singularity {singularidad-esencial}
     - Teorema de Rouché | Rouché's theorem {teorema-de-rouche}
-
-
-- Análisis real riguroso | Rigorous real analysis {analisis-real-riguroso-lt49}
-  - 1 · Orden y completitud | Order and completeness {orden-y-completitud-lt49}
-    - Propiedad arquimediana de los reales | Archimedean property of reals {propiedad-arquimediana-de-los-reales-lt49}
-  - 2 · Convergencia y continuidad | Convergence and continuity {convergencia-y-continuidad-lt49}
-    - Criterio secuencial de continuidad | Sequential continuity criterion {criterio-secuencial-de-continuidad-lt49}
-    - Teorema de Heine-Cantor | Heine Cantor theorem {teorema-de-heine-cantor-lt49}
-  - 3 · Diferenciación e integración rigurosas | Rigorous differentiation and integration {diferenciacion-e-integracion-rigurosas-lt49}
-    - Sumas superiores e inferiores de Darboux | Darboux upper and lower sums {sumas-superiores-e-inferiores-de-darboux-lt49}
-    - Teorema del valor medio de Cauchy | Cauchy mean value theorem {teorema-del-valor-medio-de-cauchy-lt49}
-  - 4 · Convergencia de funciones | Convergence of functions {convergencia-de-funciones-lt49}
-    - Convergencia uniforme de derivadas | Uniform convergence of derivatives {convergencia-uniforme-de-derivadas-lt49}
-  - 5 · Espacios métricos y medida | Metric spaces and measure {espacios-metricos-y-medida-lt49}
-    - Completación de un espacio métrico | Metric space completion {completacion-de-un-espacio-metrico-lt49}
-    - Medida exterior de Lebesgue | Lebesgue outer measure {medida-exterior-de-lebesgue-lt49}
-
 - Análisis complejo y transformaciones conformes | Complex analysis and conformal maps {analisis-complejo-y-transformaciones-conformes-lt49}
   - 1 · Plano complejo y funciones | Complex plane and functions {plano-complejo-y-funciones-lt49}
     - Argumento principal de un complejo | Principal argument {argumento-principal-de-un-complejo-lt49}

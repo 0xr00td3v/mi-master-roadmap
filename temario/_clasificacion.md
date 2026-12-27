@@ -1,4 +1,4 @@
-# Clasificación y alcance del Atlas
+# Clasificación y alcance de la enciclopedia
 
 El dominio del catálogo es **Computación (Computing)**. Ciencias de la Computación es una de sus disciplinas académicas, no el nombre de todo el catálogo.
 
@@ -47,6 +47,12 @@ La clasificación es editorial: las ciencias naturales y formales interactúan, 
 **Numeración local:** el índice visible enumera las áreas desde 01 dentro de cada campo, en el orden publicado. Los números originales de archivo (incluida la búsqueda `area:NN`), URLs y vínculos con Obsidian se conservan como identificadores históricos. Las cinco etapas de cada subtema siguen organizando exploración progresiva, no niveles acreditados ni respuestas a las preguntas.
 
 El recorrido [De la materia al procesador](#/-/aprendizaje?vista=recorridos&recorrido=materia-procesador) conecta temas de física, electrónica y arquitectura sin copiar entradas ni convertir esa conexión en un requisito obligatorio.
+
+## Ampliación transversal del temario
+
+Las seis ramas se revisaron según la misma pauta que Matemáticas: campo → familia de estudio → área → subtema → cinco niveles → conceptos. Se añadieron 30 áreas (60 subtemas), se revisó el orden de 34 áreas previas y se subdividieron los campos técnicos extensos. Las áreas mantienen una ubicación principal, los identificadores históricos y los enlaces de Obsidian.
+
+[Índice bibliográfico general](#/-/bibliografia-general): correspondencia de nuevas áreas con las fuentes de consulta. No se replican los capítulos de las bibliotecas ni se redactan definiciones, respuestas o contenido de estudio.
 
 ## Cobertura pendiente de revisión
 

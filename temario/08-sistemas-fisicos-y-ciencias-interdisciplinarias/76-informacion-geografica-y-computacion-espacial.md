@@ -119,6 +119,34 @@ materiales: 223, 266, 269, 513, 514
     - Recomprobación de geometría | Geometry recheck
     - Filtrado de candidatos | Candidate pruning
     - Coste de índice espacial | Spatial index cost
+- Teledetección | Remote sensing
+  - 1 · Bandas espectrales | Spectral bands {bandas-espectrales}
+    - Visible | Visible
+    - NIR | NIR
+    - SWIR | SWIR
+    - TIR | TIR
+    - SAR | SAR {sar-a76}
+  - 2 · Resolución terrestre | Ground sample distance {resolucion-terrestre}
+    - GSD | GSD
+    - Resolución espectral | Spectral resolution
+    - Resolución temporal | Temporal resolution
+    - Resolución radiométrica | Radiometric resolution
+  - 3 · Corrección radiométrica | Radiometric calibration {correccion-radiometrica}
+    - Radiancia | Radiance
+    - Reflectancia | Reflectance
+    - Corrección atmosférica | Atmospheric correction
+    - Ortorrectificación | Orthorectification
+  - 4 · Fusión multiespectral | Image fusion {fusion-multiespectral}
+    - Pansharpening | Pansharpening
+    - NDVI | NDVI
+    - NDWI | NDWI
+    - NBR | NBR
+    - EVI | EVI
+  - 5 · Evaluar cambio de cobertura | Land cover change {evaluar-cambio-de-cobertura}
+    - Clasificación de cobertura | Land cover classification
+    - Detección de cambios | Change detection
+    - Matriz de transición espacial | Land transition matrix
+    - Validación de campo | Ground truth validation
 - Análisis territorial | Spatial analysis
   - 1 · Distancia geográfica | Geographical distance {distancia-geografica}
     - PostGIS · Measurement Functions | PostGIS · Measurement Functions
@@ -153,34 +181,6 @@ materiales: 223, 266, 269, 513, 514
     - Efecto frontera | Edge effect
     - Falacia ecológica | Ecological fallacy
     - Validación por bloques espaciales | Spatial block validation
-- Teledetección | Remote sensing
-  - 1 · Bandas espectrales | Spectral bands {bandas-espectrales}
-    - Visible | Visible
-    - NIR | NIR
-    - SWIR | SWIR
-    - TIR | TIR
-    - SAR | SAR {sar-a76}
-  - 2 · Resolución terrestre | Ground sample distance {resolucion-terrestre}
-    - GSD | GSD
-    - Resolución espectral | Spectral resolution
-    - Resolución temporal | Temporal resolution
-    - Resolución radiométrica | Radiometric resolution
-  - 3 · Corrección radiométrica | Radiometric calibration {correccion-radiometrica}
-    - Radiancia | Radiance
-    - Reflectancia | Reflectance
-    - Corrección atmosférica | Atmospheric correction
-    - Ortorrectificación | Orthorectification
-  - 4 · Fusión multiespectral | Image fusion {fusion-multiespectral}
-    - Pansharpening | Pansharpening
-    - NDVI | NDVI
-    - NDWI | NDWI
-    - NBR | NBR
-    - EVI | EVI
-  - 5 · Evaluar cambio de cobertura | Land cover change {evaluar-cambio-de-cobertura}
-    - Clasificación de cobertura | Land cover classification
-    - Detección de cambios | Change detection
-    - Matriz de transición espacial | Land transition matrix
-    - Validación de campo | Ground truth validation
 - Infraestructuras geoespaciales | Spatial data infrastructure
   - 1 · Capa cartográfica | Map layer {capa-cartografica}
     - PostGIS · Geometry Input | PostGIS · Geometry Input

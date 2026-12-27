@@ -6,6 +6,22 @@ prueba: Selecciona un problema de esta rama, documenta las fuentes y verifica el
 ---
 # Modelado matemático, simulación y sistemas complejos | Mathematical modeling simulation and complex systems {modelado-matematico-simulacion-y-sistemas-complejos-lt102}
 
+- Modelado matemático y sistemas complejos | Mathematical modeling and complex systems {modelado-matematico-y-sistemas-complejos-lt102}
+  - 1 · Formulación y escalas | Formulation and scales {formulacion-y-escalas-lt102}
+    - Adimensionalización de ecuaciones | Nondimensionalization {adimensionalizacion-de-ecuaciones-lt102}
+    - Diagrama causal de un modelo | Causal model diagram {diagrama-causal-de-un-modelo-lt102}
+  - 2 · Modelos discretos y continuos | Discrete and continuous models {modelos-discretos-y-continuos-lt102}
+    - Mapa logístico discreto | Discrete logistic map {mapa-logistico-discreto-lt102}
+    - Modelo de crecimiento por ecuación diferencial | Differential growth model {modelo-de-crecimiento-por-ecuacion-diferencial-lt102}
+  - 3 · Dinámica, bifurcaciones y caos | Dynamics bifurcations and chaos {dinamica-bifurcaciones-y-caos-lt102}
+    - Bifurcación de silla-nodo | Saddle node bifurcation {bifurcacion-de-silla-nodo-lt102}
+    - Exponente de Lyapunov | Lyapunov exponent {exponente-de-lyapunov-lt102}
+  - 4 · Redes, autómatas y agentes | Networks automata and agents {redes-automatas-y-agentes-lt102}
+    - Autómata celular de reacción-difusión | Reaction diffusion cellular automaton {automata-celular-de-reaccion-difusion-lt102}
+    - Modelo de agentes heterogéneos | Heterogeneous agent model {modelo-de-agentes-heterogeneos-lt102}
+  - 5 · Verificación y calibración | Verification and calibration {verificacion-y-calibracion-lt102}
+    - Análisis de sensibilidad global de modelos | Global model sensitivity analysis {analisis-de-sensibilidad-global-de-modelos-lt102}
+    - Calibración de parámetros por datos | Data-driven parameter calibration {calibracion-de-parametros-por-datos-lt102}
 - Simulación | Simulation {simulacion}
   - 1 · Modelo y parámetros | Model and parameters {modelo-y-parametros}
     - Condiciones de frontera | Boundary conditions {condiciones-de-frontera}
@@ -33,7 +49,6 @@ prueba: Selecciona un problema de esta rama, documenta las fuentes y verifica el
     - Refinamiento adaptativo | Adaptive mesh refinement {refinamiento-adaptativo}
     - Orden observado | Observed order {orden-observado}
     - Simulación de eventos discretos | Discrete-event simulation {simulacion-de-eventos-discretos}
-
 - Monte Carlo | Monte Carlo methods {monte-carlo}
   - 1 · Números pseudoaleatorios | Pseudorandom number generators {numeros-pseudoaleatorios}
     - Semilla aleatoria | Random seed {semilla-aleatoria}
@@ -61,25 +76,6 @@ prueba: Selecciona un problema de esta rama, documenta las fuentes y verifica el
     - R-hat | R-hat {r-hat}
     - Tamaño efectivo de muestra | Effective sample size {tamano-efectivo-de-muestra}
     - Autocorrelación integrada | Integrated autocorrelation time {autocorrelacion-integrada}
-
-
-- Modelado matemático y sistemas complejos | Mathematical modeling and complex systems {modelado-matematico-y-sistemas-complejos-lt102}
-  - 1 · Formulación y escalas | Formulation and scales {formulacion-y-escalas-lt102}
-    - Adimensionalización de ecuaciones | Nondimensionalization {adimensionalizacion-de-ecuaciones-lt102}
-    - Diagrama causal de un modelo | Causal model diagram {diagrama-causal-de-un-modelo-lt102}
-  - 2 · Modelos discretos y continuos | Discrete and continuous models {modelos-discretos-y-continuos-lt102}
-    - Mapa logístico discreto | Discrete logistic map {mapa-logistico-discreto-lt102}
-    - Modelo de crecimiento por ecuación diferencial | Differential growth model {modelo-de-crecimiento-por-ecuacion-diferencial-lt102}
-  - 3 · Dinámica, bifurcaciones y caos | Dynamics bifurcations and chaos {dinamica-bifurcaciones-y-caos-lt102}
-    - Bifurcación de silla-nodo | Saddle node bifurcation {bifurcacion-de-silla-nodo-lt102}
-    - Exponente de Lyapunov | Lyapunov exponent {exponente-de-lyapunov-lt102}
-  - 4 · Redes, autómatas y agentes | Networks automata and agents {redes-automatas-y-agentes-lt102}
-    - Autómata celular de reacción-difusión | Reaction diffusion cellular automaton {automata-celular-de-reaccion-difusion-lt102}
-    - Modelo de agentes heterogéneos | Heterogeneous agent model {modelo-de-agentes-heterogeneos-lt102}
-  - 5 · Verificación y calibración | Verification and calibration {verificacion-y-calibracion-lt102}
-    - Análisis de sensibilidad global de modelos | Global model sensitivity analysis {analisis-de-sensibilidad-global-de-modelos-lt102}
-    - Calibración de parámetros por datos | Data-driven parameter calibration {calibracion-de-parametros-por-datos-lt102}
-
 - Análisis matemático de redes sociales | Mathematical social network analysis {analisis-matematico-de-redes-sociales-lt102}
   - 1 · Representación relacional | Relational representation {representacion-relacional-lt102}
     - Matriz de adyacencia ponderada | Weighted adjacency matrix {matriz-de-adyacencia-ponderada-lt102}

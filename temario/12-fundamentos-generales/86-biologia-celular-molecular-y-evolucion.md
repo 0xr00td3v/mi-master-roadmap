@@ -38,6 +38,21 @@ base: 85
   - 5 · Interpretar evidencia genética | Interpreting genetic evidence {interpretar-evidencia-genetica-a86}
     - Penetrancia genética | Genetic penetrance {penetrancia-genetica-a86}
     - Asociación genotipo-fenotipo | Genotype-phenotype association {asociacion-genotipo-fenotipo-a86}
+- Fisiología y bases de neurobiología | Physiology and neurobiology foundations {fisiologia-y-bases-de-neurobiologia-a86}
+  - 1 · Homeostasis de organismos | Organism homeostasis {homeostasis-de-organismos-a86}
+    - Medio interno fisiológico | Physiological internal environment {medio-interno-fisiologico-a86}
+    - Regulación osmótica | Osmotic regulation {regulacion-osmotica-a86}
+  - 2 · Comunicación y tejidos excitables | Communication and excitable tissues {comunicacion-y-tejidos-excitables-a86}
+    - Potencial de membrana en reposo | Resting membrane potential {potencial-de-membrana-en-reposo-a86}
+    - Canal iónico dependiente de voltaje | Voltage-gated ion channel {canal-ionico-dependiente-de-voltaje-a86}
+  - 3 · Circuitos nerviosos biológicos | Biological neural circuits {circuitos-nerviosos-biologicos-a86}
+    - Integración postsináptica | Postsynaptic integration {integracion-postsinaptica-a86}
+    - Sumación temporal sináptica | Synaptic temporal summation {sumacion-temporal-sinaptica-a86}
+  - 4 · Plasticidad y regulación neural | Plasticity and neural regulation {plasticidad-y-regulacion-neural-a86}
+    - Neuromodulación | Neuromodulation {neuromodulacion-a86}
+  - 5 · Contrastar modelos fisiológicos | Testing physiological models {contrastar-modelos-fisiologicos-a86}
+    - Registro electrofisiológico | Electrophysiological recording {registro-electrofisiologico-a86}
+    - Respuesta dosis-efecto fisiológica | Physiological dose-response {respuesta-dosis-efecto-fisiologica-a86}
 - Evolución y ecología | Evolution and ecology {evolucion-y-ecologia-a86}
   - 1 · Variación y poblaciones | Variation and populations {variacion-y-poblaciones-a86}
     - Variación heredable | Heritable variation {variacion-heredable-a86}
@@ -54,18 +69,3 @@ base: 85
   - 5 · Contrastar hipótesis evolutivas | Testing evolutionary hypotheses {contrastar-hipotesis-evolutivas-a86}
     - Evidencia de ascendencia común | Evidence of common ancestry {evidencia-de-ascendencia-comun-a86}
     - Reconstrucción filogenética con incertidumbre | Phylogenetic reconstruction uncertainty {reconstruccion-filogenetica-con-incertidumbre-a86}
-- Fisiología y bases de neurobiología | Physiology and neurobiology foundations {fisiologia-y-bases-de-neurobiologia-a86}
-  - 1 · Homeostasis de organismos | Organism homeostasis {homeostasis-de-organismos-a86}
-    - Medio interno fisiológico | Physiological internal environment {medio-interno-fisiologico-a86}
-    - Regulación osmótica | Osmotic regulation {regulacion-osmotica-a86}
-  - 2 · Comunicación y tejidos excitables | Communication and excitable tissues {comunicacion-y-tejidos-excitables-a86}
-    - Potencial de membrana en reposo | Resting membrane potential {potencial-de-membrana-en-reposo-a86}
-    - Canal iónico dependiente de voltaje | Voltage-gated ion channel {canal-ionico-dependiente-de-voltaje-a86}
-  - 3 · Circuitos nerviosos biológicos | Biological neural circuits {circuitos-nerviosos-biologicos-a86}
-    - Integración postsináptica | Postsynaptic integration {integracion-postsinaptica-a86}
-    - Sumación temporal sináptica | Synaptic temporal summation {sumacion-temporal-sinaptica-a86}
-  - 4 · Plasticidad y regulación neural | Plasticity and neural regulation {plasticidad-y-regulacion-neural-a86}
-    - Neuromodulación | Neuromodulation {neuromodulacion-a86}
-  - 5 · Contrastar modelos fisiológicos | Testing physiological models {contrastar-modelos-fisiologicos-a86}
-    - Registro electrofisiológico | Electrophysiological recording {registro-electrofisiologico-a86}
-    - Respuesta dosis-efecto fisiológica | Physiological dose-response {respuesta-dosis-efecto-fisiologica-a86}

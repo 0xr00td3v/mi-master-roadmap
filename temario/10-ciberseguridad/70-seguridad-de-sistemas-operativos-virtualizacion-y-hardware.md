@@ -7,6 +7,32 @@ materiales: 225, 259, 260, 288
 ---
 # Seguridad de sistemas operativos, virtualización y hardware | Operating systems, virtualization and hardware security
 
+- Raíces de confianza | Hardware root of trust
+  - 1 · Identidad del dispositivo | Device identity {identidad-del-dispositivo}
+    - Identificador del hardware | Hardware identifier
+    - Certificado de dispositivo | Device certificate
+    - Identidad de fabricante | Manufacturer identity
+  - 2 · Firmware firmado | Signed firmware {firmware-firmado}
+    - Autenticidad de actualización | Update authenticity
+    - Control de versiones de firmware | Firmware version control
+    - Protección de retroceso | Rollback protection
+  - 3 · Arranque medido | Measured boot {arranque-medido}
+    - TPM | Trusted Platform Module
+    - Registro PCR | Platform configuration register
+    - Bitácora de mediciones | Measurement log
+    - Componentes del TPM | TPM components
+      - Clave de respaldo | Endorsement key
+      - Clave de atestación | Attestation key
+      - Índice de memoria no volátil | Nonvolatile index
+      - Jerarquía de almacenamiento | Storage hierarchy
+  - 4 · Atestación remota | Remote attestation {atestacion-remota}
+    - Verificador de evidencia | Attestation verifier
+    - Valores de referencia | Reference values
+    - Resultado de atestación | Attestation result
+  - 5 · Verificar cadenas de confianza | Chain of trust {verificar-cadenas-de-confianza}
+    - Ancla de confianza | Trust anchor
+    - Medición inicial | Initial measurement
+    - Continuidad de cadena | Chain continuity
 - Seguridad del núcleo | Kernel security
   - 1 · Anillos de protección | Protection ring {anillos-de-proteccion-a70}
     - Modo privilegiado | Privileged mode
@@ -61,32 +87,6 @@ materiales: 225, 259, 260, 288
     - Tamaño de la base confiable | Trusted code size
     - Dependencias privilegiadas | Privileged dependencies
     - Canales compartidos | Shared channels
-- Raíces de confianza | Hardware root of trust
-  - 1 · Identidad del dispositivo | Device identity {identidad-del-dispositivo}
-    - Identificador del hardware | Hardware identifier
-    - Certificado de dispositivo | Device certificate
-    - Identidad de fabricante | Manufacturer identity
-  - 2 · Firmware firmado | Signed firmware {firmware-firmado}
-    - Autenticidad de actualización | Update authenticity
-    - Control de versiones de firmware | Firmware version control
-    - Protección de retroceso | Rollback protection
-  - 3 · Arranque medido | Measured boot {arranque-medido}
-    - TPM | Trusted Platform Module
-    - Registro PCR | Platform configuration register
-    - Bitácora de mediciones | Measurement log
-    - Componentes del TPM | TPM components
-      - Clave de respaldo | Endorsement key
-      - Clave de atestación | Attestation key
-      - Índice de memoria no volátil | Nonvolatile index
-      - Jerarquía de almacenamiento | Storage hierarchy
-  - 4 · Atestación remota | Remote attestation {atestacion-remota}
-    - Verificador de evidencia | Attestation verifier
-    - Valores de referencia | Reference values
-    - Resultado de atestación | Attestation result
-  - 5 · Verificar cadenas de confianza | Chain of trust {verificar-cadenas-de-confianza}
-    - Ancla de confianza | Trust anchor
-    - Medición inicial | Initial measurement
-    - Continuidad de cadena | Chain continuity
 - Seguridad ciberfísica | Cyber-physical security
   - 1 · Límite físico | Physical boundary {limite-fisico}
     - Sensor de planta | Plant sensor
@@ -115,32 +115,6 @@ materiales: 225, 259, 260, 288
     - Modo degradado | Degraded mode
     - Recuperación manual | Manual recovery
     - Tiempo de parada | Shutdown time
-- Métodos formales de seguridad | Formal security methods
-  - 1 · Propiedad de seguridad | Security property {propiedad-de-seguridad}
-    - Confidencialidad formal | Formal confidentiality
-    - Integridad formal | Formal integrity
-    - Política observable | Observable policy
-  - 2 · Flujo de información | Information flow {flujo-de-informacion}
-    - Etiquetado de información | Information labeling
-    - Flujo explícito | Explicit flow
-    - Flujo implícito | Implicit flow
-    - Retículo de seguridad | Security lattice
-      - Clase de seguridad | Security class
-      - Relación de dominancia | Dominance relation
-      - Cota superior mínima | Least upper bound
-      - Cota inferior máxima | Greatest lower bound
-  - 3 · No interferencia | Noninterference {no-interferencia}
-    - Equivalencia de bajo nivel | Low equivalence
-    - No interferencia sensible a terminación | Termination-sensitive noninterference
-    - Hiperpropiedades | Hyperproperties
-  - 4 · Refinamiento de políticas | Policy refinement {refinamiento-de-politicas}
-    - Especificación abstracta | Abstract specification
-    - Relación de simulación | Simulation relation
-    - Preservación de propiedad | Property preservation
-  - 5 · Demostrar aislamiento lógico | Isolation proof {demostrar-aislamiento-logico}
-    - Obligación de aislamiento | Isolation obligation
-    - Estado inicial seguro | Secure initial state
-    - Invariancia inductiva | Inductive invariant
 - Seguridad distribuida | Distributed systems security
   - 1 · Identidad de nodo | Node identity {identidad-de-nodo}
     - Miembro del clúster | Cluster member
@@ -167,3 +141,29 @@ materiales: 225, 259, 260, 288
     - Supuestos de sincronía | Synchrony assumptions
     - Independencia de fallos | Failure independence
     - Límite de tolerancia | Fault tolerance bound
+- Métodos formales de seguridad | Formal security methods
+  - 1 · Propiedad de seguridad | Security property {propiedad-de-seguridad}
+    - Confidencialidad formal | Formal confidentiality
+    - Integridad formal | Formal integrity
+    - Política observable | Observable policy
+  - 2 · Flujo de información | Information flow {flujo-de-informacion}
+    - Etiquetado de información | Information labeling
+    - Flujo explícito | Explicit flow
+    - Flujo implícito | Implicit flow
+    - Retículo de seguridad | Security lattice
+      - Clase de seguridad | Security class
+      - Relación de dominancia | Dominance relation
+      - Cota superior mínima | Least upper bound
+      - Cota inferior máxima | Greatest lower bound
+  - 3 · No interferencia | Noninterference {no-interferencia}
+    - Equivalencia de bajo nivel | Low equivalence
+    - No interferencia sensible a terminación | Termination-sensitive noninterference
+    - Hiperpropiedades | Hyperproperties
+  - 4 · Refinamiento de políticas | Policy refinement {refinamiento-de-politicas}
+    - Especificación abstracta | Abstract specification
+    - Relación de simulación | Simulation relation
+    - Preservación de propiedad | Property preservation
+  - 5 · Demostrar aislamiento lógico | Isolation proof {demostrar-aislamiento-logico}
+    - Obligación de aislamiento | Isolation obligation
+    - Estado inicial seguro | Secure initial state
+    - Invariancia inductiva | Inductive invariant

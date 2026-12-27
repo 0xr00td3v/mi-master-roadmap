@@ -16,7 +16,8 @@ class Aprendizaje(unittest.TestCase):
 
     def test_ruta_completa_sin_duplicaciones(self):
         ids = [k for e in self.rutas["etapas"] for k in e["esenciales"] + e["ampliaciones"]]
-        self.assertEqual(len(ids), 105)
+        self.assertEqual(set(ids), {k for k, n in self.nodos.items() if n["k"] == "area"})
+        self.assertGreaterEqual(len(ids), 135)
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(self.rutas["etapas"]), 8)
         self.assertLess(sum(len(e["esenciales"]) for e in self.rutas["etapas"]), len(ids))

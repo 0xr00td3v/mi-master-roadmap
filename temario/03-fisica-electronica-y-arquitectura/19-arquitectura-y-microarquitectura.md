@@ -40,77 +40,6 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Embench
     - Dhrystone
     - Whetstone
-- CPU | Central processing unit
-  - 1 · Contador y registros | Program counter and registers {contador-y-registros}
-    - PC relativo | PC-relative addressing
-    - SP
-    - Unidad de control | Control unit {unidad-de-control-cpu}
-      - Control cableado | Hardwired control
-      - Microprogramación | Microcode
-      - Contador de programa | Program counter
-    - Registros del procesador | Processor register
-      - Registro de instrucción | Instruction register
-      - Puntero de pila | Stack pointer
-      - Registros de propósito general | General-purpose register
-      - Registro de estado | Status register
-        - Bandera de cero | Zero flag
-        - Bandera de acarreo | Carry flag
-        - Bandera de signo | Sign flag
-        - Bandera de desbordamiento | Overflow flag
-  - 2 · Búsqueda y decodificación | Instruction fetch and decode {busqueda-y-decodificacion}
-    - Cola de instrucciones | Instruction queue
-    - Predecodificación | Predecode
-    - Caché de microoperaciones | Micro-op cache
-    - Ruta de datos | Datapath {ruta-de-datos-cpu}
-      - Banco de registros | Register file
-        - Registro del procesador | Processor register
-          - Biestable | Flip-flop (electronics)
-            - Latch SR | SR latch
-              - Puerta NAND | NAND gate {puerta-nand-latch-sr}
-                - Transistor MOSFET | MOSFET
-      - Unidad aritmético-lógica | Arithmetic logic unit
-        - Sumador | Adder (electronics)
-          - Semisumador | Half adder
-          - Sumador completo | Full adder {sumador-completo-sumador}
-          - Sumador con acarreo en cascada | Ripple-carry adder
-          - Sumador con anticipación de acarreo | Carry-lookahead adder
-        - Desplazador de barril | Barrel shifter
-        - Multiplicador binario | Binary multiplier
-        - Banderas de estado | Status register
-      - Bus | Bus (computing)
-        - Bus de datos | Data bus
-        - Bus de direcciones | Address bus
-        - Bus de control | Control bus
-  - 3 · Ejecución y retiro | Execution and retirement {ejecucion-y-retiro}
-    - Unidad de retiro | Retirement unit
-    - Resultado especulativo | Speculative result
-    - Puerto de ejecución | Execution port
-    - Unidades de ejecución | Execution unit
-      - ALU entera | Arithmetic logic unit
-      - Unidad de coma flotante | Floating-point unit
-      - Unidad de carga y almacenamiento | Load–store unit
-      - Unidad de saltos | Branch unit
-  - 4 · Excepciones precisas | Precise exceptions {excepciones-precisas}
-    - Punto de recuperación | Recovery checkpoint
-    - Reinicio de instrucción | Instruction restart
-    - Orden de confirmación | Commit order
-    - Excepciones e interrupciones en la CPU | Interrupt
-      - Excepción precisa | Interrupt precise exceptions
-      - Vector de excepciones | Interrupt vector table
-      - Registros de causa y dirección de excepción | Exception handling
-  - 5 · Analizar trazas de instrucciones | Instruction trace analysis {analizar-trazas-de-instrucciones}
-    - Pin {pin-a19}
-    - DynamoRIO
-    - gem5
-    - Ciclo de instrucción | Instruction cycle {ciclo-de-instruccion-cpu}
-      - Búsqueda de instrucción | Instruction fetch
-      - Decodificación | Instruction decoding
-      - Ejecución | Execution (computing) {ejecucion-ciclo-de-instruccion}
-      - Escritura de resultados | Write-back
-    - Reloj | Clock signal
-      - Frecuencia de reloj | Clock rate
-      - Retardo de propagación | Propagation delay
-      - Ruta crítica | Critical path (digital electronics)
 - ISA | Instruction set architecture
   - 1 · Operaciones y operandos | Operations and operands {operaciones-y-operandos}
     - Campos de instrucción RISC-V | RISC-V instruction fields
@@ -197,45 +126,77 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - ARM | ARM architecture family
       - AArch64
       - Thumb | ARM architecture family
-- Rendimiento | Computer performance
-  - 1 · Latencia y rendimiento sostenido | Latency and sustained throughput {latencia-y-rendimiento-sostenido}
-    - Tiempo de CPU | CPU time
-    - Tiempo transcurrido | Elapsed time
-    - Instrucciones por segundo | Instructions per second
-    - Ciclos por instrucción | Cycles per instruction
-    - Escalado de Dennard | Dennard scaling
-    - Rendimiento del computador | Computer performance
-      - Ecuación clásica del rendimiento | Iron law of processor performance
-      - Ciclos de reloj | Clock rate
-      - Benchmarks | Benchmark (computing)
-  - 2 · CPI y frecuencia | CPI and clock frequency {cpi-y-frecuencia}
-    - IPC
-    - Ciclos de espera | Stall cycles
-    - Frecuencia efectiva | Effective frequency
-  - 3 · Ley de Amdahl | Amdahl law {ley-de-amdahl}
-    - Fracción serial | Serial fraction
-    - Aceleración máxima | Maximum speedup
-    - Ley de Gustafson | Gustafson's law {ley-de-gustafson-a19}
-    - Ley de Moore | Moore's law
-    - Ley de Amdahl | Amdahl's law
-      - Aceleración | Speedup
-      - Eficiencia paralela | Parallel efficiency
-  - 4 · Contadores y modelo Roofline | Performance counters and roofline model {contadores-y-modelo-roofline}
-    - Eventos PMU | PMU events
-      - cycles
-      - instructions
-      - branches
-      - branch-misses
-      - cache-references
-      - cache-misses
-    - Intensidad aritmética | Arithmetic intensity
-    - Techo de cómputo | Compute ceiling
-    - Modelo roofline | Roofline model
-  - 5 · Validar un cuello de botella | Bottleneck validation {validar-un-cuello-de-botella}
-    - STREAM | STREAM memory benchmark {stream}
-    - LINPACK {linpack-a19}
-    - Top-down Microarchitecture Analysis
-    - Banco de pruebas de rendimiento | Benchmark (computing)
+- CPU | Central processing unit
+  - 1 · Contador y registros | Program counter and registers {contador-y-registros}
+    - PC relativo | PC-relative addressing
+    - SP
+    - Unidad de control | Control unit {unidad-de-control-cpu}
+      - Control cableado | Hardwired control
+      - Microprogramación | Microcode
+      - Contador de programa | Program counter
+    - Registros del procesador | Processor register
+      - Registro de instrucción | Instruction register
+      - Puntero de pila | Stack pointer
+      - Registros de propósito general | General-purpose register
+      - Registro de estado | Status register
+        - Bandera de cero | Zero flag
+        - Bandera de acarreo | Carry flag
+        - Bandera de signo | Sign flag
+        - Bandera de desbordamiento | Overflow flag
+  - 2 · Búsqueda y decodificación | Instruction fetch and decode {busqueda-y-decodificacion}
+    - Cola de instrucciones | Instruction queue
+    - Predecodificación | Predecode
+    - Caché de microoperaciones | Micro-op cache
+    - Ruta de datos | Datapath {ruta-de-datos-cpu}
+      - Banco de registros | Register file
+        - Registro del procesador | Processor register
+          - Biestable | Flip-flop (electronics)
+            - Latch SR | SR latch
+              - Puerta NAND | NAND gate {puerta-nand-latch-sr}
+                - Transistor MOSFET | MOSFET
+      - Unidad aritmético-lógica | Arithmetic logic unit
+        - Sumador | Adder (electronics)
+          - Semisumador | Half adder
+          - Sumador completo | Full adder {sumador-completo-sumador}
+          - Sumador con acarreo en cascada | Ripple-carry adder
+          - Sumador con anticipación de acarreo | Carry-lookahead adder
+        - Desplazador de barril | Barrel shifter
+        - Multiplicador binario | Binary multiplier
+        - Banderas de estado | Status register
+      - Bus | Bus (computing)
+        - Bus de datos | Data bus
+        - Bus de direcciones | Address bus
+        - Bus de control | Control bus
+  - 3 · Ejecución y retiro | Execution and retirement {ejecucion-y-retiro}
+    - Unidad de retiro | Retirement unit
+    - Resultado especulativo | Speculative result
+    - Puerto de ejecución | Execution port
+    - Unidades de ejecución | Execution unit
+      - ALU entera | Arithmetic logic unit
+      - Unidad de coma flotante | Floating-point unit
+      - Unidad de carga y almacenamiento | Load–store unit
+      - Unidad de saltos | Branch unit
+  - 4 · Excepciones precisas | Precise exceptions {excepciones-precisas}
+    - Punto de recuperación | Recovery checkpoint
+    - Reinicio de instrucción | Instruction restart
+    - Orden de confirmación | Commit order
+    - Excepciones e interrupciones en la CPU | Interrupt
+      - Excepción precisa | Interrupt precise exceptions
+      - Vector de excepciones | Interrupt vector table
+      - Registros de causa y dirección de excepción | Exception handling
+  - 5 · Analizar trazas de instrucciones | Instruction trace analysis {analizar-trazas-de-instrucciones}
+    - Pin {pin-a19}
+    - DynamoRIO
+    - gem5
+    - Ciclo de instrucción | Instruction cycle {ciclo-de-instruccion-cpu}
+      - Búsqueda de instrucción | Instruction fetch
+      - Decodificación | Instruction decoding
+      - Ejecución | Execution (computing) {ejecucion-ciclo-de-instruccion}
+      - Escritura de resultados | Write-back
+    - Reloj | Clock signal
+      - Frecuencia de reloj | Clock rate
+      - Retardo de propagación | Propagation delay
+      - Ruta crítica | Critical path (digital electronics)
 - Segmentación | Instruction pipelining
   - 1 · Etapas del cauce | Pipeline stages {etapas-del-cauce}
     - Cauce clásico | Classic RISC pipeline
@@ -494,6 +455,70 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - GFLOPS/W
     - TOPS/W
     - Green500
+- Rendimiento | Computer performance
+  - 1 · Latencia y rendimiento sostenido | Latency and sustained throughput {latencia-y-rendimiento-sostenido}
+    - Tiempo de CPU | CPU time
+    - Tiempo transcurrido | Elapsed time
+    - Instrucciones por segundo | Instructions per second
+    - Ciclos por instrucción | Cycles per instruction
+    - Escalado de Dennard | Dennard scaling
+    - Rendimiento del computador | Computer performance
+      - Ecuación clásica del rendimiento | Iron law of processor performance
+      - Ciclos de reloj | Clock rate
+      - Benchmarks | Benchmark (computing)
+  - 2 · CPI y frecuencia | CPI and clock frequency {cpi-y-frecuencia}
+    - IPC
+    - Ciclos de espera | Stall cycles
+    - Frecuencia efectiva | Effective frequency
+  - 3 · Ley de Amdahl | Amdahl law {ley-de-amdahl}
+    - Fracción serial | Serial fraction
+    - Aceleración máxima | Maximum speedup
+    - Ley de Gustafson | Gustafson's law {ley-de-gustafson-a19}
+    - Ley de Moore | Moore's law
+    - Ley de Amdahl | Amdahl's law
+      - Aceleración | Speedup
+      - Eficiencia paralela | Parallel efficiency
+  - 4 · Contadores y modelo Roofline | Performance counters and roofline model {contadores-y-modelo-roofline}
+    - Eventos PMU | PMU events
+      - cycles
+      - instructions
+      - branches
+      - branch-misses
+      - cache-references
+      - cache-misses
+    - Intensidad aritmética | Arithmetic intensity
+    - Techo de cómputo | Compute ceiling
+    - Modelo roofline | Roofline model
+  - 5 · Validar un cuello de botella | Bottleneck validation {validar-un-cuello-de-botella}
+    - STREAM | STREAM memory benchmark {stream}
+    - LINPACK {linpack-a19}
+    - Top-down Microarchitecture Analysis
+    - Banco de pruebas de rendimiento | Benchmark (computing)
+- Energía | Energy and power {energia-arquitectura-y-microarquitectura}
+  - 1 · Potencia y calor | Power and heat {potencia-y-calor}
+    - TDP
+    - Temperatura de unión | Junction temperature
+    - Resistencia térmica | Thermal resistance
+  - 2 · Consumo dinámico y estático | Dynamic and static power {consumo-dinamico-y-estatico}
+    - Corriente de fuga | Leakage current
+    - Factor de actividad | Activity factor
+    - Potencia de cortocircuito | Short-circuit power
+  - 3 · Escalado de tensión y frecuencia | Dynamic voltage and frequency scaling {escalado-de-tension-y-frecuencia}
+    - DVFS
+    - Clock gating
+    - Power gating
+    - Escalado dinámico de frecuencia | Dynamic frequency scaling
+  - 4 · Límites térmicos | Thermal limits {limites-termicos}
+    - Estado P | P-state
+    - Estado C | C-state
+    - Limitación térmica | Thermal throttling
+    - Disipación térmica | Thermal design power
+  - 5 · Medir energía por tarea | Energy per task {medir-energia-por-tarea}
+    - RAPL
+    - EDP
+    - ED²P
+    - Joules por ciclo | Joules per cycle
+    - Joules por instrucción | Joules per instruction
 - Seguridad del hardware | Hardware security
   - 1 · Modos de privilegio | Privilege levels {modos-de-privilegio}
     - Modos RISC-V | RISC-V modes
@@ -522,28 +547,3 @@ materiales: 45, 93, 94, 110, 308, 399, 400
     - Modelo de confianza | Trust model
     - Spectre | Spectre (security vulnerability)
     - Meltdown | Meltdown (security vulnerability)
-- Energía | Energy and power {energia-arquitectura-y-microarquitectura}
-  - 1 · Potencia y calor | Power and heat {potencia-y-calor}
-    - TDP
-    - Temperatura de unión | Junction temperature
-    - Resistencia térmica | Thermal resistance
-  - 2 · Consumo dinámico y estático | Dynamic and static power {consumo-dinamico-y-estatico}
-    - Corriente de fuga | Leakage current
-    - Factor de actividad | Activity factor
-    - Potencia de cortocircuito | Short-circuit power
-  - 3 · Escalado de tensión y frecuencia | Dynamic voltage and frequency scaling {escalado-de-tension-y-frecuencia}
-    - DVFS
-    - Clock gating
-    - Power gating
-    - Escalado dinámico de frecuencia | Dynamic frequency scaling
-  - 4 · Límites térmicos | Thermal limits {limites-termicos}
-    - Estado P | P-state
-    - Estado C | C-state
-    - Limitación térmica | Thermal throttling
-    - Disipación térmica | Thermal design power
-  - 5 · Medir energía por tarea | Energy per task {medir-energia-por-tarea}
-    - RAPL
-    - EDP
-    - ED²P
-    - Joules por ciclo | Joules per cycle
-    - Joules por instrucción | Joules per instruction
