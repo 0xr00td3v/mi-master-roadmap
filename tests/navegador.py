@@ -122,6 +122,8 @@ def pdf_prueba():
 
 
 def espacios_ui(page, origen, raiz):
+    page.route("https://es.wikipedia.org/wiki/Alfabeto",lambda r:r.fulfill(
+        body='<header>Wikipedia original</header><article><h1>Alfabeto</h1><img alt="Imagen original" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221%22%20height=%221%22/%3E"></article>',content_type="text/html"))
     page.route("https://es.wikipedia.org/w/api.php?**",lambda r:r.fulfill(
         json={"parse":{"title":"Alfabeto","text":'<p>Artículo de prueba <a href="/wiki/Lógica">Lógica</a></p><script>window.inseguro=true</script><img src="https://no-permitido.invalid/a" onerror="window.inseguro=true">'}},
         headers={"Access-Control-Allow-Origin":"*"}))
@@ -133,11 +135,15 @@ def espacios_ui(page, origen, raiz):
         page.get_by_role("button",name="Abrir URL",exact=True).click()
         page.locator(".espacios-dialogo input").fill(url)
         page.locator(".espacios-dialogo button[type=submit]").click()
+    page.locator(".espacios-menu summary").click()
     page.get_by_role("button",name="Nuevo espacio",exact=True).click()
     page.locator(".espacios-dialogo input").fill("Investigación PDF")
     page.locator(".espacios-dialogo button[type=submit]").click()
     page.wait_for_url("**/#/")
     abrir_url("https://es.wikipedia.org/wiki/Alfabeto")
+    page.frame_locator(".visor iframe").get_by_text("Wikipedia original").wait_for()
+    page.frame_locator(".visor iframe").get_by_alt_text("Imagen original").wait_for()
+    page.get_by_role("button",name="Modo lector de Wikipedia").click()
     page.locator(".wiki-articulo").get_by_text("Artículo de prueba",exact=False).wait_for()
     assert not page.locator(".wiki-articulo script, .wiki-articulo img").count()
     assert not page.evaluate("window.inseguro")
@@ -150,25 +156,54 @@ def espacios_ui(page, origen, raiz):
     frame.wait_for()
     assert frame.get_attribute("sandbox")=="allow-scripts allow-forms"
     assert frame.get_attribute("referrerpolicy")=="no-referrer"
-    assert page.locator("#espacios [role=tab]").count()==4
+    assert page.locator("#espacios [role=tab]").count()==3
     page.reload()
     page.locator(".visor iframe").wait_for()
-    assert page.locator("#espacios [role=tab]").count()==4
-    page.locator("#espacios select").select_option("0")
+    assert page.locator("#espacios [role=tab]").count()==3
+    page.locator(".espacios-selector select").select_option("0")
     page.wait_for_url("**/#/objeto-de-estudio")
-    page.locator("#espacios select").select_option("1")
+    page.locator(".espacios-selector select").select_option("1")
     page.locator(".visor iframe").wait_for()
     page.locator("#espacios [role=tab]").get_by_text("Wikipedia",exact=False).click()
     page.locator(".wiki-articulo").wait_for()
     page.locator("#espacios [role=tab]").get_by_text("lectura.pdf",exact=True).click()
     page.locator(".pdf-pagina canvas").wait_for()
     expect(page.get_by_role("spinbutton",name="Página")).to_have_value("2")
+    page.route("https://ejemplo.invalid/sin-cors.pdf",lambda r:r.abort())
+    page.route("**/api/pdf",lambda r:r.fulfill(body=pdf_prueba(),content_type="application/pdf"))
+    abrir_url("https://ejemplo.invalid/sin-cors.pdf")
+    page.locator(".pdf-pagina canvas").wait_for()
+    assert page.evaluate("document.documentElement.scrollHeight <= innerHeight")
+    page.unroute("**/api/pdf")
+    page.unroute("https://ejemplo.invalid/sin-cors.pdf")
+    page.keyboard.press("Alt+w")
+    expect(page.get_by_role("tab",name="sin-cors.pdf")).to_have_count(0)
+    page.goto(origen+"/#/aritmetica")
+    page.locator(".tema-itinerario summary").click()
+    page.locator("#pagina a[data-k='enteros-y-signos']").first.click(modifiers=["Control"])
+    page.wait_for_url("**/#/enteros-y-signos")
+    page.locator("#pagina a[data-k='numeros-enteros']").first.click(modifiers=["Control"])
+    page.wait_for_url("**/#/numeros-enteros")
+    estado=page.evaluate("JSON.parse(localStorage.getItem('atlas.espacios.v1'))")
+    g=estado["grupos"][estado["activo"]]
+    entero=g["pestanas"][g["activo"]]
+    nivel=next(p for p in g["pestanas"] if p["id"]==entero["padre"])
+    assert nivel["hash"]=="#/enteros-y-signos"
+    assert next(p for p in g["pestanas"] if p["id"]==nivel["padre"])["hash"]=="#/aritmetica"
+    page.locator("[data-accion=fijar]").click()
+    page.locator("[data-accion=favorito]").click()
+    page.keyboard.press("Alt+w")
+    assert page.url.endswith("#/numeros-enteros")
+    page.reload()
+    expect(page.locator("[data-accion=fijar]")).to_have_attribute("aria-pressed","true")
+    expect(page.locator("[data-accion=favorito]")).to_have_attribute("aria-pressed","true")
     (raiz/"notas"/"pdf-local.md").write_text("# PDF local\n\n[[recursos/lectura.pdf|PDF local]]\n")
     page.goto(origen+"/#/-/apuntes")
     page.locator(".apunte-fila").get_by_text("PDF local",exact=True).click()
     page.locator("#lector a[data-tipo='application/pdf']").click()
     page.locator(".pdf-pagina canvas").wait_for()
-    assert page.locator(".visor-url").inner_text().startswith("/api/recursos/")
+    assert page.locator(".visor-url").input_value().startswith("/api/recursos/")
+    page.unroute("https://es.wikipedia.org/wiki/Alfabeto")
     page.unroute("https://es.wikipedia.org/w/api.php?**")
     page.unroute("https://ejemplo.invalid/lectura.pdf")
     page.unroute("https://ejemplo.invalid/web")
@@ -246,6 +281,7 @@ def aprendizaje_ui(page, origen, raiz):
     page.goto(origen+"/#/alfabeto-a01")
     page.locator(".tema-aprendizaje-titulo").get_by_text("Aplicado",exact=False).wait_for()
     page.goto(origen+"/#/tcp")
+    page.locator("[data-panel=mapa]").click()
     page.locator("#relaciones [data-historial=atras]").click()
     page.wait_for_url("**/#/alfabeto-a01")
     page.locator("#relaciones [data-historial=adelante]").click()
@@ -276,6 +312,7 @@ def navegacion_mapa(page, origen):
     assert page.get_by_role("heading",name="Áreas compartidas").count()==0
     assert page.locator("main a[data-k='teoria-de-la-computacion']").count()==0
     page.goto(origen+"/#/atlas-realidad")
+    page.locator("[data-panel=mapa]").click()
     assert page.locator("#relaciones .cabecera-mapa-local h4").inner_text()=="Mapa local"
     assert page.locator("#relaciones h4").first.evaluate("el=>getComputedStyle(el).borderBottomWidth")=="0px"
     assert page.locator("#relaciones .destino-mapa").count()==0

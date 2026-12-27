@@ -39,7 +39,7 @@ const cita = f => {
   const doi = f.doi ? ` · <a target="_blank" rel="noreferrer" href="https://doi.org/${esc(f.doi)}">DOI</a>` : ''
   return `<span class="cuenta">· ${esc(campos.join(' · '))}${doi}</span>`
 }
-const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}" target="_blank" rel="noreferrer">${esc(F[n].titulo || F[n].t)}</a> ${cita(F[n])}` : esc(n)
+const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}"${F[n].k==='PDF'?' data-tipo="application/pdf"':''} target="_blank" rel="noreferrer">${esc(F[n].titulo || F[n].t)}</a> ${cita(F[n])}` : esc(n)
 const arbol = $('#arbol'), pagina = $('#pagina'), relaciones = $('#relaciones')
 
 const camino = (k) => {
@@ -246,7 +246,7 @@ function paginasPDF(t) {
   const filas = t.pdf.map(([id, pp]) => {
     const f = F[id]
     const base = esc((f.pdf || f.u).split('#')[0])
-    const links = pp.map(n => `<a href="${base}#page=${n}" target="_blank" rel="noreferrer" aria-label="${esc(f.t)}, página ${n}">${n}</a>`)
+    const links = pp.map(n => `<a href="${base}#page=${n}" data-tipo="application/pdf" target="_blank" rel="noreferrer" aria-label="${esc(f.t)}, página ${n}">${n}</a>`)
     return `<li>${esc(f.t)} · pág. ${links.join(' · ')}</li>`
   })
   return `<details><summary>Coincidencias de texto en PDF (${filas.length})</summary>
@@ -812,7 +812,7 @@ function paginaBusqueda() {
     <ol class="hallazgos" start="${inicio+1}">${hits.slice(inicio,inicio+40).map(({r}) => {
       const pdf = r.pdf?.map(([id,pp]) => {
         const f = F[id], base = (f.pdf || f.u).split('#')[0]
-        return `<li>${esc(f.t)} · pág. ${pp.map(n => `<a href="${esc(base)}#page=${n}" target="_blank" rel="noreferrer">${n}</a>`).join(' · ')}</li>`
+        return `<li>${esc(f.t)} · pág. ${pp.map(n => `<a href="${esc(base)}#page=${n}" data-tipo="application/pdf" target="_blank" rel="noreferrer">${n}</a>`).join(' · ')}</li>`
       }).join('')
       return `<li><a href="${esc(destino(r))}"><span>${tituloResultado(r)}</span><small>${esc(detalle(r))}</small></a>
         ${pdf ? `<details><summary>Coincidencias PDF · ${r.pdf.length}</summary><ul>${pdf}</ul></details>` : ''}</li>`
@@ -1010,7 +1010,18 @@ const local = document.body.dataset.local ? documentos({T:etiquetas,N,esc,enlace
   const estado = $('#estado-apunte')
   if (estado) estado.textContent = N[actualId()] ? (N[actualId()].estado === 'comprendido' ? ' · ✓ comprendido' : ' · con notas') : ''
 }}) : null
-const espacios=montarEspacios($('#espacios'),{navegar:mostrar,titulo:tituloPestana,rutaExterna})
+const panelDerecho=$('#panel-derecho')
+function modoPanel(modo,abrir=false){
+  panelDerecho.dataset.modo=modo
+  for(const b of panelDerecho.querySelectorAll('[data-panel]'))b.setAttribute('aria-pressed',String(b.dataset.panel===modo))
+  if(abrir)document.body.classList.add('panel-derecho-abierto')
+}
+const espacios=montarEspacios($('#espacios'),{navegar:mostrar,titulo:tituloPestana,rutaExterna,gestor:$('#gestor-pestanas'),alPanel:modoPanel})
+panelDerecho.querySelector('.panel-derecho-modos').onclick=e=>{
+  const modo=e.target.closest('[data-panel]')?.dataset.panel
+  if(modo){modoPanel(modo);espacios.panel(modo)}
+}
+$('#cerrar-panel-derecho').onclick=()=>document.body.classList.remove('panel-derecho-abierto')
 // Las páginas externas elegidas por el usuario se abren dentro de Atlas. Los protocolos
 // de aplicaciones (Obsidian, correo) y las descargas conservan su comportamiento.
 function abrirEnEspacio(ev){
@@ -1019,12 +1030,11 @@ function abrirEnEspacio(ev){
   if(!a||a.dataset.fuera!==undefined||a.dataset.wikiFragment!==undefined||a.hasAttribute('download'))return
   const href=a.getAttribute('href'),mod=ev.ctrlKey||ev.metaKey||ev.button===1
   if(href.startsWith('#/')){
-    if(mod){ev.preventDefault();espacios.abrir(href,tituloPestana(href),true);cerrarBusqueda()}
-    return
+    ev.preventDefault();espacios.abrir(href,tituloPestana(href),true,mod);cerrarBusqueda();return
   }
   const pdfLocal=!!local&&/^\/api\/recursos\/[a-f0-9]{64}$/.test(href)&&(a.dataset.tipo==='application/pdf'||a.closest('[data-tipo="application/pdf"]'))
-  const ruta=rutaExterna(href,pdfLocal,a.textContent)
-  if(ruta){ev.preventDefault();espacios.abrir(ruta,tituloPestana(ruta));cerrarBusqueda()}
+  const ruta=rutaExterna(href,pdfLocal,a.textContent,a.dataset.tipo==='application/pdf')
+  if(ruta){ev.preventDefault();espacios.abrir(ruta,tituloPestana(ruta),true,mod);cerrarBusqueda()}
 }
 document.addEventListener('click',abrirEnEspacio,true)
 document.addEventListener('auxclick',abrirEnEspacio,true)

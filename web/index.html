@@ -42,7 +42,11 @@
   <div id="ancho-temario" role="separator" tabindex="0" aria-label="Ancho del temario" aria-controls="lateral" aria-orientation="vertical" title="Arrastra para ajustar · Doble clic para adaptar al contenido"></div>
   </div>
   <div id="centro"><header id="espacios" aria-label="Espacios de investigación"></header><main id="pagina" tabindex="-1"></main></div>
-  <aside id="relaciones" aria-label="Relaciones"></aside>
+  <aside id="panel-derecho" aria-label="Panel de investigación">
+    <nav class="panel-derecho-modos" aria-label="Panel derecho"><button type="button" data-panel="pestanas" aria-pressed="true">Pestañas</button><button type="button" data-panel="mapa" aria-pressed="false">Mapa local</button><button type="button" id="cerrar-panel-derecho" aria-label="Cerrar panel derecho" title="Cerrar panel derecho">×</button></nav>
+    <div id="gestor-pestanas" aria-label="Grupos de pestañas"></div>
+    <div id="relaciones" aria-label="Relaciones"></div>
+  </aside>
 </div>
 <dialog id="paleta" aria-label="Búsqueda rápida">
     <form id="buscar" role="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="text" role="combobox" aria-controls="resultados" aria-autocomplete="list" aria-expanded="false" maxlength="256" placeholder="Buscar temas y fuentes…" aria-label="Buscar temas y fuentes" autocomplete="off"><button type="button" aria-label="Cerrar búsqueda">Esc</button></form>
