@@ -1,7 +1,7 @@
 // Atlas · el contenido personal se escribe en Obsidian.
 import { configurarTemario, abreviar } from './temario.mjs'
 import { documentos } from './documentos.mjs'
-import { iconoRama, colorRama, lupa } from './ramas.mjs'
+import { iconoRama, iconoSubrama, colorRama, lupa } from './ramas.mjs'
 import { grafo } from './grafo.mjs'
 import { explorador } from './explorador.mjs'
 import { crearBusqueda } from './busqueda.mjs'
@@ -55,7 +55,9 @@ function fila(k) {
   const rotulo=breve ? `<a data-k="${k}" href="#/${k}" title="${esc(t.t)}" aria-label="${esc(t.t)}"><span class="breve">${etiqueta(k,breve)}</span><span class="completo">${etiqueta(k)}</span></a>` : enlace(k)
   const hijos = abierto && t.h.length ? `<ul>${t.h.map(fila).join('')}</ul>` : ''
   const clase = [t.d === 1 ? 'rama-raiz' : '', enCamino.has(k) ? 'camino' : ''].filter(Boolean).join(' ')
-  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${t.d===1?iconoRama(k):"▸"}</button>${rotulo}${marca(k)}</div>${hijos}</li>`
+  const control = t.h.length ? `<button data-k="${k}" aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${t.d===1?iconoRama(k):iconoSubrama(t.k)}</button>`
+    : `<span class="hoja">${iconoSubrama(t.k)}</span>`
+  return `<li class="${clase}"><div class="fila">${control}${rotulo}${marca(k)}</div>${hijos}</li>`
 }
 
 /* Pinta el árbol sin mover la barra: solo se reconstruye si hay que abrir ramas nuevas,
@@ -145,7 +147,7 @@ function barraDiscreta(el,contenido=null) {
     const r = zona.getBoundingClientRect()
     const alto = Math.max(32, altura() * clientHeight / scrollHeight)
     const y = (contenido?0:r.top) + (scrollTop / (scrollHeight - clientHeight)) * (altura() - alto)
-    barra.style.cssText = `top:${y}px;left:${r.right - (el===lateral?15:8)}px;height:${alto}px`
+    barra.style.cssText = `top:${y}px;left:${r.right - 8}px;height:${alto}px`
     return true
   }
   const mostrar = () => {
@@ -184,7 +186,6 @@ function barraDiscreta(el,contenido=null) {
   barra.addEventListener('pointerup', soltar)
   barra.addEventListener('pointercancel', soltar)
 }
-barraDiscreta(lateral)
 barraDiscreta(relaciones)
 barraDiscreta(document.scrollingElement,$('#pagina'))
 

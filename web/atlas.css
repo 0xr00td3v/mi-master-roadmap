@@ -47,7 +47,6 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 @media(max-width:760px) {
   #panel-temario { position:static; height:auto; width:100%!important }
   #fijar,#ancho-temario,.breve { display:none }
-  #arbol { scrollbar-color:var(--tenue) transparent }
 }
 
 /* Barra izquierda */
@@ -62,8 +61,6 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 #resultados a { display: block; padding: 4px 8px; text-decoration: none; border-bottom: 1px solid var(--linea); }
 #resultados a small { display: block; color: var(--tenue); font-size: 12px; }
 #resultados a[aria-selected=true], #resultados a:hover { background: var(--suave); }
-#arbol { overflow-x:auto; scrollbar-width:thin; scrollbar-color:transparent transparent }
-#arbol:is(:hover,:focus-within) { scrollbar-color:var(--tenue) transparent }
 .cabecera-arbol h3 { font: 400 20px var(--serif); margin: 0 auto 0 0; color: var(--texto); }
 #arbol ul { list-style: none; margin: 0; padding-left: 14px; }
 #arbol > ul { padding-left:0; width:max-content }
@@ -75,16 +72,12 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 #arbol ul ul > li { position:relative; padding-left:6px; }
 #arbol ul ul > li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1px solid var(--rule); }
 #arbol ul ul > li:last-child::before { bottom: auto; height:15px; }
-#arbol ul ul > li::after { content: ""; position: absolute; left: 0; top:14px; width:12px; border-top: 1px solid var(--rule); }
+#arbol ul ul > li::after { content: ""; position: absolute; left: 0; top:14px; width:10px; border-top: 1px solid var(--rule); }
 #arbol ul ul > li.camino::after { border-top-color: var(--enlace); border-top-width: 2px; top:13px; }
 #arbol li.camino > .fila > a { color: var(--enlace); }
 #arbol .fila { display: flex; gap:4px; align-items:center; height:28px; white-space:nowrap; }
 #arbol button { flex: none; width: 14px; border: 0; background: none; color: var(--tenue); cursor: pointer; padding: 0; font: 12px var(--serif); }
-#arbol button:disabled { visibility: hidden; }
-#arbol button { transition: transform .2s cubic-bezier(.25,.8,.25,1); }
-#arbol button[aria-expanded="true"] { transform: rotate(90deg); }
 #lateral { overflow-anchor: none; }
-@media (prefers-reduced-motion: reduce) { #arbol button { transition: none; } }
 #arbol a { text-decoration: none; color: var(--texto); }
 #arbol a:hover { color: var(--enlace-hover); }
 #arbol a.actual { font-weight: bold; color: var(--texto); }
@@ -176,8 +169,9 @@ table.niveles tbody th { font-weight: normal; white-space: nowrap; }
 .cabecera-arbol .colapsar:hover { color: var(--enlace-hover); text-decoration: underline; }
 
 /* Barra de desplazamiento discreta en las barras laterales */
-#lateral, #relaciones { scrollbar-width: none; }
-#lateral::-webkit-scrollbar, #relaciones::-webkit-scrollbar { display: none; }
+#arbol { overflow-x:auto }
+#arbol, #lateral, #relaciones { scrollbar-width: none; }
+#arbol::-webkit-scrollbar, #lateral::-webkit-scrollbar, #relaciones::-webkit-scrollbar { display: none; }
 .barra-discreta { position: fixed; width: 6px; border-radius: 3px; background: rgba(62, 67, 73, .38);
   opacity: 0; pointer-events: none; transition: opacity .35s ease; z-index: 5; touch-action: none; }
 .barra-discreta.visible { opacity: 1; pointer-events: auto; transition: opacity .12s ease; }
@@ -249,7 +243,11 @@ li > .toc > li > a { font-size: 16px; }
 /* Búsqueda y navegación por teclado */
 #saltar, #estado-busqueda { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 #saltar:focus { width:auto; height:auto; clip-path:none; z-index:20; padding:10px; }
-#arbol .fila button { width:24px; min-height:24px; }
+#arbol .fila :is(button,.hoja) { display:grid; place-items:center; width:24px; min-height:24px; flex:none; border-radius:5px }
+#arbol .hoja { pointer-events:none }
+#arbol .niv { background:var(--enlace); color:var(--fondo) }
+#lateral svg,#arbol .marca { color:var(--enlace) }
+#arbol ul ul .fila svg { width:14px; height:14px; stroke-width:1.9 }
 #arbol .fila > a { font-size:14px; line-height:24px; white-space:nowrap; flex:none }
 #arbol .fila > .marca { flex-shrink:0; }
 #q, :is(#consulta, #consulta-local) input, :is(#consulta, #consulta-local) button { background:var(--fondo); color:var(--texto); border:1px solid var(--tenue); font:inherit; padding:7px; }
@@ -365,7 +363,6 @@ body:has(.taller[open],.recurso-inline.grande) { overflow:hidden }
 .familia [data-rol] a:hover { color:var(--enlace-hover) }
 #arbol .fila a.actual { color:var(--rama-actual); background:color-mix(in srgb,var(--rama-actual) 10%,transparent) }
 
-#arbol ul ul > li:has(> .fila button:disabled)::after { width:30px }
 #arbol ul ul > li.camino::before { border-color:var(--rama-actual) }
 
 .preferencia,.preferencia label,#accesos a { display:flex; align-items:center; gap:9px }
@@ -410,12 +407,13 @@ body:has(#paleta[open]) { overflow:hidden }
 /* Ramas del catálogo */
 #arbol .rama-raiz > .fila { gap:7px }
 #arbol .rama-raiz > .fila button { width:22px; height:22px; display:grid; place-items:center; transform:none; border-radius:5px }
-#arbol .rama-raiz > .fila button:is([aria-expanded=true],:hover) { background:var(--suave); box-shadow:0 0 0 1px var(--linea) }
+#arbol .fila button:is([aria-expanded=true],:hover) { background:var(--suave); box-shadow:0 0 0 1px var(--linea) }
 
-.rama-raiz > .fila svg,.mapa-leyenda svg,#consulta svg,#mapa-buscar svg {
-  display:block; flex:none; width:18px; height:18px; color:var(--dia,var(--tenue)); fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; stroke-linecap:round
+#arbol .fila svg,.mapa-leyenda svg,#consulta svg,#mapa-buscar svg {
+  display:block; flex:none; width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; stroke-linecap:round
 }
-:root:is([data-tema=oled],[data-tema=noche]) :is(.rama-raiz > .fila,.mapa-leyenda) svg {color:var(--noche)}
+.mapa-leyenda svg {color:var(--dia)}
+:root:is([data-tema=oled],[data-tema=noche]) .mapa-leyenda svg {color:var(--noche)}
 
 /* Buscar en el catálogo y en el mapa */
 #pagina :is(#consulta,#mapa-buscar) { display:flex; flex-wrap:nowrap; align-items:center; gap:10px; padding:6px 7px 6px 15px; border:1px solid var(--linea); border-radius:12px; background:var(--fondo); box-shadow:0 3px 15px #00000009 }

@@ -19,3 +19,14 @@ export function iconoRama(id) {
   return `<svg aria-hidden="true" viewBox="0 0 24 24" style="--dia:${rama[0]};--noche:${rama[1]}"><path d="${rama[2]}"/></svg>`
 }
 export const lupa='<svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>'
+
+// Carpeta, libro abierto, capas y ficha del concepto.
+const trazos = {
+  area:'M2 6a2 2 0 0 1 2-2h6l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z',
+  subtema:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+  nivel:'M2 8l10-5 10 5-10 5Z M2 12l10 5 10-5 M2 16l10 5 10-5',
+  concepto:'M5 3h9l5 5v13H5Z M14 3v6h5 M9 13h6 M9 17h4'
+}
+export function iconoSubrama(tipo) {
+  return `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${trazos[tipo] || trazos.concepto}"/></svg>`
+}
