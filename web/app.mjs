@@ -1,3 +1,4 @@
+import { rutaWikipedia, mostrarWikipedia } from './wikipedia.mjs'
 // Atlas · el contenido personal se escribe en Obsidian.
 import { configurarTemario } from './temario.mjs'
 import { documentos } from './documentos.mjs'
@@ -9,8 +10,6 @@ import { mapa } from './mapa.mjs'
 import { proyectar, ejeDe } from './jerarquia.mjs'
 import { aprendizaje, servicioProgreso, controlTema } from './aprendizaje.mjs'
 import { crearHistorial, historialDe, botonesHistorial, controlesHistorial } from './historial-nodos.mjs'
-import { montarEspacios } from './espacios.mjs'
-import { rutaExterna, clasificar, mostrarVisor } from './visor.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
 const progreso=servicioProgreso(!!document.body.dataset.local)
@@ -39,7 +38,7 @@ const cita = f => {
   const doi = f.doi ? ` · <a target="_blank" rel="noreferrer" href="https://doi.org/${esc(f.doi)}">DOI</a>` : ''
   return `<span class="cuenta">· ${esc(campos.join(' · '))}${doi}</span>`
 }
-const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}"${F[n].k==='PDF'?' data-tipo="application/pdf"':''} target="_blank" rel="noreferrer">${esc(F[n].titulo || F[n].t)}</a> ${cita(F[n])}` : esc(n)
+const fuente = (n) => F[n] ? `<a href="${esc(F[n].u)}" target="_blank" rel="noreferrer">${esc(F[n].titulo || F[n].t)}</a> ${cita(F[n])}` : esc(n)
 const arbol = $('#arbol'), pagina = $('#pagina'), relaciones = $('#relaciones')
 
 const camino = (k) => {
@@ -246,7 +245,7 @@ function paginasPDF(t) {
   const filas = t.pdf.map(([id, pp]) => {
     const f = F[id]
     const base = esc((f.pdf || f.u).split('#')[0])
-    const links = pp.map(n => `<a href="${base}#page=${n}" data-tipo="application/pdf" target="_blank" rel="noreferrer" aria-label="${esc(f.t)}, página ${n}">${n}</a>`)
+    const links = pp.map(n => `<a href="${base}#page=${n}" target="_blank" rel="noreferrer" aria-label="${esc(f.t)}, página ${n}">${n}</a>`)
     return `<li>${esc(f.t)} · pág. ${links.join(' · ')}</li>`
   })
   return `<details><summary>Coincidencias de texto en PDF (${filas.length})</summary>
@@ -405,13 +404,6 @@ function paginaMapa(desdeRed=false) {
     })
     const cantidad=Object.keys(proyeccion).length
     lienzo.dataset.raiz=alcance
-    const params=new URLSearchParams(location.hash.split('?')[1])
-    {
-      const actual=resaltado||alcance
-      if(actual===D.raiz)params.delete('tema');else params.set('tema',actual)
-      const nueva=location.hash.split('?')[0]+(params.size?'?'+params:'')
-      if(nueva!==location.hash){history.replaceState(null,'',nueva);espacios.actualizarRuta(nueva)}
-    }
     lienzo.dataset.nodos=String(cantidad)
     $('#mapa-cuenta').textContent=`${cantidad.toLocaleString('es-ES')} nodos visibles`
     const eje=ejeDe(T,D.raiz,alcance)
@@ -542,14 +534,12 @@ function paginaMapa(desdeRed=false) {
   relaciones.innerHTML=''
 }
 function paginaFija(nombre) {
-  if(nombre==='visor'){
-    document.body.classList.remove('modo-mapa')
-    document.body.classList.add('modo-visor')
-    vistaMapa=mostrarVisor(pagina,relaciones,location.hash,n=>espacios.nombre(n),ruta=>{history.replaceState(null,'',ruta);espacios.actualizarRuta(ruta)})
-    return
-  }
   document.body.classList.toggle('modo-mapa', nombre === 'mapa' || nombre === 'red')
   document.body.classList.toggle('modo-apuntes', !!local && nombre==='apuntes')
+  if(nombre==='wikipedia'||nombre==='visor'){
+    vistaMapa=mostrarWikipedia(pagina,relaciones,location.hash)
+    return
+  }
   if (nombre==='aprendizaje'||nombre==='itinerario') {
     document.body.classList.add('modo-aprendizaje')
     relaciones.innerHTML=''
@@ -812,7 +802,7 @@ function paginaBusqueda() {
     <ol class="hallazgos" start="${inicio+1}">${hits.slice(inicio,inicio+40).map(({r}) => {
       const pdf = r.pdf?.map(([id,pp]) => {
         const f = F[id], base = (f.pdf || f.u).split('#')[0]
-        return `<li>${esc(f.t)} · pág. ${pp.map(n => `<a href="${esc(base)}#page=${n}" data-tipo="application/pdf" target="_blank" rel="noreferrer">${n}</a>`).join(' · ')}</li>`
+        return `<li>${esc(f.t)} · pág. ${pp.map(n => `<a href="${esc(base)}#page=${n}" target="_blank" rel="noreferrer">${n}</a>`).join(' · ')}</li>`
       }).join('')
       return `<li><a href="${esc(destino(r))}"><span>${tituloResultado(r)}</span><small>${esc(detalle(r))}</small></a>
         ${pdf ? `<details><summary>Coincidencias PDF · ${r.pdf.length}</summary><ul>${pdf}</ul></details>` : ''}</li>`
@@ -883,23 +873,8 @@ const actualId = () => {
     return Object.hasOwn(T,k) || Object.hasOwn(D.anteriores || {},k) ? k : D.raiz
   } catch { return D.raiz }
 }
-function tituloPestana(hash){
-  if(hash.startsWith('#/-/visor?'))return clasificar(hash)?.titulo||'Enlace'
-  if(hash.startsWith('#/-/')){
-    const [nombre,query]=hash.slice(4).split('?'),q=new URLSearchParams(query)
-    const titulos={buscar:'Búsqueda',mapa:'Mapa jerárquico',red:q.has('personal')?'Red de apuntes':'Red de conocimiento',aprendizaje:'Aprendizaje',itinerario:'Aprendizaje',apuntes:'Apuntes',nota:'Apunte',cobertura:'Cobertura',fuentes:'Fuentes'}
-    const nodo=q.get('tema')
-    return (titulos[nombre]||D.paginas?.[nombre]?.t||nombre)+(nodo&&T[nodo]?' · '+T[nodo].t:'')
-  }
-  try{return etiquetas[decodeURIComponent(hash.slice(2))]?.t||'Computación'}catch{return 'Computación'}
-}
-function mostrar(){
-  const y=espacios.antes()
-  mostrarPagina()
-  espacios.despues(y,tituloPestana(location.hash))
-}
-function mostrarPagina() {
-  document.body.classList.remove('modo-jerarquia','modo-apuntes','modo-aprendizaje','modo-visor')
+function mostrar() {
+  document.body.classList.remove('modo-jerarquia','modo-apuntes','modo-aprendizaje')
   local?.cancelar()
   cerrarBusqueda()
   const fija = location.hash.match(/^#\/-\/(.+)$/)
@@ -951,6 +926,14 @@ function mostrarPagina() {
   document.body.classList.remove('arbol-abierto')
   $('#ver-arbol').setAttribute('aria-expanded','false')
 }
+// Solo los enlaces de Wikipedia se convierten en páginas internas del lector.
+document.addEventListener('click',ev=>{
+  if(ev.defaultPrevented||ev.button!==0||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return
+  const a=ev.target.closest('a[href]')
+  if(!a||a.dataset.fuera!==undefined||a.dataset.wikiFragment!==undefined||a.hasAttribute('download'))return
+  const ruta=rutaWikipedia(a.getAttribute('href'),location.hash||'#/')
+  if(ruta){ev.preventDefault();location.hash=ruta}
+},true)
 addEventListener('hashchange', mostrar)
 $('#ver-arbol').addEventListener('click', () => {
   const v = document.body.classList.toggle('arbol-abierto')
@@ -996,7 +979,7 @@ $('#saltar').onclick = () => {
   $('#ver-arbol').setAttribute('aria-expanded','false')
   pagina.focus()
 }
-const local = document.body.dataset.local ? documentos({T:etiquetas,N,esc,enlace,alAbrirNota:n=>espacios.nombre(n),actualizar(indice) {
+const local = document.body.dataset.local ? documentos({T:etiquetas,N,esc,enlace,actualizar(indice) {
   vistaMapa?.actualizar?.(indice)
   // Actualizar el lector sin desmontar el lienzo ni reconstruir la navegación.
   if (location.hash.startsWith('#/-/cobertura')) local.cobertura(pagina)
@@ -1010,34 +993,6 @@ const local = document.body.dataset.local ? documentos({T:etiquetas,N,esc,enlace
   const estado = $('#estado-apunte')
   if (estado) estado.textContent = N[actualId()] ? (N[actualId()].estado === 'comprendido' ? ' · ✓ comprendido' : ' · con notas') : ''
 }}) : null
-const panelDerecho=$('#panel-derecho')
-function modoPanel(modo,abrir=false){
-  panelDerecho.dataset.modo=modo
-  for(const b of panelDerecho.querySelectorAll('[data-panel]'))b.setAttribute('aria-pressed',String(b.dataset.panel===modo))
-  if(abrir)document.body.classList.add('panel-derecho-abierto')
-}
-const espacios=montarEspacios($('#espacios'),{navegar:mostrar,titulo:tituloPestana,rutaExterna,gestor:$('#gestor-pestanas'),alPanel:modoPanel})
-panelDerecho.querySelector('.panel-derecho-modos').onclick=e=>{
-  const modo=e.target.closest('[data-panel]')?.dataset.panel
-  if(modo){modoPanel(modo);espacios.panel(modo)}
-}
-$('#cerrar-panel-derecho').onclick=()=>document.body.classList.remove('panel-derecho-abierto')
-// Las páginas externas elegidas por el usuario se abren dentro de Atlas. Los protocolos
-// de aplicaciones (Obsidian, correo) y las descargas conservan su comportamiento.
-function abrirEnEspacio(ev){
-  if(ev.defaultPrevented||ev.altKey||ev.shiftKey||!([0,1].includes(ev.button)))return
-  const a=ev.target.closest?.('a[href]')
-  if(!a||a.dataset.fuera!==undefined||a.dataset.wikiFragment!==undefined||a.hasAttribute('download'))return
-  const href=a.getAttribute('href'),mod=ev.ctrlKey||ev.metaKey||ev.button===1
-  if(href.startsWith('#/')){
-    ev.preventDefault();espacios.abrir(href,tituloPestana(href),true,mod);cerrarBusqueda();return
-  }
-  const pdfLocal=!!local&&/^\/api\/recursos\/[a-f0-9]{64}$/.test(href)&&(a.dataset.tipo==='application/pdf'||a.closest('[data-tipo="application/pdf"]'))
-  const ruta=rutaExterna(href,pdfLocal,a.textContent,a.dataset.tipo==='application/pdf')
-  if(ruta){ev.preventDefault();espacios.abrir(ruta,tituloPestana(ruta),true,mod);cerrarBusqueda()}
-}
-document.addEventListener('click',abrirEnEspacio,true)
-document.addEventListener('auxclick',abrirEnEspacio,true)
 aplicarTema()
 mostrar()
 local?.sincronizar()

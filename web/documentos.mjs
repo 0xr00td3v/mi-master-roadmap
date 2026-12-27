@@ -12,7 +12,7 @@ const api = async (ruta, signal) => {
   return respuesta.json()
 }
 
-export function documentos({T, N, esc, enlace, actualizar, alAbrirNota=()=>{}}) {
+export function documentos({T, N, esc, enlace, actualizar}) {
   let indice, peticion, busqueda, ocupado = false
   const porTema = new Map()
   const menu = document.createElement('a')
@@ -218,7 +218,7 @@ export function documentos({T, N, esc, enlace, actualizar, alAbrirNota=()=>{}}) 
       activar(panel,controller.signal)
       laboratorio(panel,n.id,datos.version,sincronizar,controller.signal)
       incluir(panel,[n.id],controller.signal,{restantes:12})
-      if (!tema) {document.title=n.titulo+' · Atlas';alAbrirNota(n.titulo)}
+      if (!tema) document.title = n.titulo + ' · Atlas'
       const seccion = params.get('seccion')
       if (cambio && !seccion) scrollTo(0,y)
       else if (seccion) {

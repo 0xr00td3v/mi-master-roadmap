@@ -482,7 +482,7 @@ def data():
 
 def build(out=None):
     if not shutil.which("node"):
-        raise SystemExit("Instala Node.js 22.13+ para construir la web.")
+        raise SystemExit("Instala Node.js 22+ para construir la web.")
     if not all((WEB/"node_modules"/d/"package.json").exists() for d in json.loads((WEB/"package.json").read_text())["dependencies"]):
         subprocess.run(["npm", "ci", "--ignore-scripts", "--no-fund", "--no-audit"], cwd=WEB, check=True)
     target = out or WEB/"dist"/"index.html"
@@ -583,9 +583,9 @@ class PaginaLocal:
                 pagina = build(out=Path(tmp)/"base.html").read_bytes()
             atributos = b' data-corpus="local"' if self.corpus else b''
             pagina = pagina.replace(b"<body>", b'<body data-local="true"' + atributos + b'>', 1)
-            pagina = pagina.replace(b"frame-src https:", b"frame-src 'self' https:", 1)
-            pagina = pagina.replace(b"connect-src https:", b"connect-src 'self' https:", 1)
+            pagina = pagina.replace(b"base-uri ", b"frame-src 'self'; font-src data:; base-uri ", 1)
             pagina = pagina.replace(b"</style>", estilos_matematicos() + b"</style>", 1)
+            pagina = pagina.replace(b"connect-src https:", b"connect-src 'self' https:", 1)
             pagina = pagina.replace(b"img-src data:", b"img-src data: 'self'", 1)
             if firma != stamp():
                 raise OSError("Catálogo en actualización")
@@ -668,7 +668,6 @@ def serve(port, corpus=False):
         raise SystemExit("Crea primero el índice con herramientas/investigar.py indexar")
     pagina = PaginaLocal(corpus)
     lock = threading.Lock()
-    limite_pdf = threading.BoundedSemaphore(2)
 
     class Handler(BaseHTTPRequestHandler):
         def handle(self):
@@ -681,8 +680,7 @@ def serve(port, corpus=False):
         def do_POST(self):
             import sqlite3
             lab = self.path == "/api/laboratorio"
-            pdf = self.path == "/api/pdf"
-            personal = lab or pdf or self.path in ("/api/buscar", "/api/progreso")
+            personal = lab or self.path in ("/api/buscar", "/api/progreso")
             if not personal and (not corpus or self.path != "/corpus"):
                 return self.send_error(404)
             host = self.headers.get("Host")
@@ -694,30 +692,11 @@ def serve(port, corpus=False):
                 return self.send_error(403)
             try:
                 n = int(self.headers.get("Content-Length", 0))
-                if not 0 < n <= (12 * 1024**2 if lab else 8192 if pdf else 4096 if self.path == "/api/progreso" else 2048):
+                if not 0 < n <= (12 * 1024**2 if lab else 4096 if self.path == "/api/progreso" else 2048):
                     return self.send_error(413)
                 consulta = json.loads(self.rfile.read(n))
                 if self.path == "/api/progreso" and not isinstance(consulta, dict):
                     return self.send_error(400)
-                if pdf:
-                    if not isinstance(consulta, dict) or set(consulta) != {"url"}:
-                        return self.send_error(400)
-                    if not limite_pdf.acquire(blocking=False):
-                        return self.send_error(429)
-                    try:
-                        from pdf_publico import descargar_pdf
-                        body = descargar_pdf(consulta["url"])
-                    except (OSError, ValueError, TypeError, UnicodeError):
-                        return self.send_error(502, "PDF publico no disponible")
-                    finally:
-                        limite_pdf.release()
-                    self.send_response(200)
-                    self.send_header("Content-Type", "application/pdf")
-                    self.send_header("Content-Security-Policy", "default-src 'none'; sandbox")
-                    self.send_header("Content-Length", str(len(body)))
-                    self.end_headers()
-                    self.wfile.write(body)
-                    return
                 if personal:
                     with lock:
                         if lab:

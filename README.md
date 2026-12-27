@@ -25,7 +25,7 @@ Desde **Apuntes** puedes consultar las conexiones entre documentos, revisar la c
 
 ## Escribir y ver los cambios
 
-1. Con Python 3.10+ y Node 22.13+, instala el lector YAML en tu entorno con `python3 -m pip install -r requirements.txt`. Ejecuta `npm ci --prefix web --ignore-scripts` si faltan dependencias web.
+1. Con Python 3.10+ y Node 22+, instala el lector YAML en tu entorno con `python3 -m pip install -r requirements.txt`. Ejecuta `npm ci --prefix web --ignore-scripts` si faltan dependencias web.
 2. Abre esta carpeta como bóveda en Obsidian. Arranca `python3 atlas.py web` y abre el enlace local. **Apuntes** muestra también los documentos sin tema. En un tema puedes abrir la nota vinculada o crearla en Obsidian.
 3. Escribe libremente en `notas/` o sus subcarpetas. Guarda para actualizar la vista local. El nombre del archivo sigue vinculando las notas antiguas en la raíz. La propiedad opcional `tema: [tcp, udp]` asocia un artículo a varias entradas sin duplicarlo.
 4. Para comprobar la asignación de identidad estable ejecuta `python3 atlas.py identificar "carpeta/nota.md"`. Solo escribe si añades `--aplicar`. Revisa antes la [guía de almacenamiento, privacidad y recuperación](docs/documentos.md).
@@ -34,15 +34,9 @@ El HTML público contiene únicamente el catálogo. Los archivos de apuntes ya v
 
 Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las dependencias del paso 1 y ejecuta `npm run laboratorio --prefix web`. Abre **Laboratorio** en el artículo local. Consulta la [guía del laboratorio](docs/investigar.md#laboratorio-local) para conocer los formatos y las copias de seguridad.
 
-## Espacios de investigación
+## Lector de Wikipedia
 
-La barra superior reúne espacios de trabajo y pestañas. El menú del selector permite crear, renombrar y cerrar espacios; el **+** abre una pestaña. Un clic en un tema, apunte o enlace lo abre dentro del espacio; **Ctrl/Cmd + clic** (o clic central) crea una rama de navegación debajo de la pestaña activa. En la derecha, alterna **Pestañas** y **Mapa local**. El árbol permite plegar ramas, añadir carpetas, mover pestañas, fijarlas y recuperar la última cerrada. Una estrella guarda favoritos entre espacios. Las pestañas fijadas se protegen contra cierres accidentales.
-
-Atajos dentro de Atlas: **Alt+W** cierra la pestaña activa (Ctrl+W solo cuando el navegador entrega el evento); **Alt+Shift+T** abre una nueva, **Alt+Shift+R** reabre la última cerrada, **Alt+Shift+P** fija o desfija y **Alt+Shift+D** alterna el favorito. Los espacios y nombres, rutas y posiciones de lectura se guardan localmente, sin duplicar apuntes ni sincronizar sesiones con Git. Las vistas se reconstruyen al cambiar de pestaña; una web externa puede volver a cargarse y su navegación interna no queda bajo el control de Atlas.
-
-- Wikipedia abre por defecto la página original, incluyendo su diseño y recursos si el sitio permite incrustarla. El modo lector, opcional, utiliza la API pública con atribución y enlaces; no pretende reproducir la interfaz de Wikipedia.
-- PDF.js renderiza documentos locales autorizados y PDF remotos (hasta 32 MiB). Si la lectura directa falla por CORS, el servidor local puede solicitar un PDF público HTTPS sin cookies ni credenciales, validando la dirección y cada redirección. No es un proxy web general. Si no es accesible, puedes seleccionar una copia PDF local temporal. Los controles de página y zoom se conservan al volver a la pestaña.
-- Las webs HTTPS se muestran en un marco aislado sin acceso a los apuntes ni capacidad de navegar la ventana principal. Si el sitio impide la incrustación o necesita funciones no permitidas, utiliza el icono de abrir original. Los enlaces de Obsidian, correo y descargas mantienen su comportamiento.
+Los enlaces de Wikipedia abren búsquedas y artículos dentro de Atlas, con el texto, imágenes permitidas de Wikimedia, enlaces y atribución de la fuente. El lector utiliza su API pública; no incrusta sitios completos ni ejecuta scripts de terceros. Puedes regresar al tema desde «Volver a Atlas» o mediante el historial normal del navegador. Los PDF y demás enlaces externos conservan su comportamiento habitual.
 
 ## Aprendizaje y seguimiento personal
 

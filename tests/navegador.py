@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright, expect
+from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 ID = '382ec476-f32b-418b-b5e6-92deef237118'
@@ -97,116 +97,56 @@ def comprobar(raiz, origen):
         navegacion_mapa(page, origen)
         aprendizaje_ui(page, origen, raiz)
         tablas_adaptables(page, origen)
-        espacios_ui(page, origen, raiz)
+        wikipedia_ui(page, origen)
         assert not errores, errores
         browser.close()
 
 
-def pdf_prueba():
-    """Dos páginas PDF sintéticas, sin dependencias ni acceso externo."""
-    streams=[b"BT /F1 20 Tf 40 150 Td (Atlas prueba uno) Tj ET",b"BT /F1 20 Tf 40 150 Td (Atlas prueba dos) Tj ET"]
-    objs=[b"<< /Type /Catalog /Pages 2 0 R >>",
-          b"<< /Type /Pages /Kids [3 0 R 6 0 R] /Count 2 >>",
-          b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 300 200] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>",
-          b"<< /Length "+str(len(streams[0])).encode()+b" >>\nstream\n"+streams[0]+b"\nendstream",
-          b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
-          b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 300 200] /Resources << /Font << /F1 5 0 R >> >> /Contents 7 0 R >>",
-          b"<< /Length "+str(len(streams[1])).encode()+b" >>\nstream\n"+streams[1]+b"\nendstream"]
-    pdf=b"%PDF-1.4\n";offsets=[0]
-    for i,obj in enumerate(objs,1):
-        offsets.append(len(pdf));pdf+=f"{i} 0 obj\n".encode()+obj+b"\nendobj\n"
-    xref=len(pdf)
-    pdf+=f"xref\n0 {len(offsets)}\n0000000000 65535 f \n".encode()
-    pdf+=b"".join(f"{x:010d} 00000 n \n".encode() for x in offsets[1:])
-    return pdf+f"trailer\n<< /Size {len(offsets)} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode()
-
-
-def espacios_ui(page, origen, raiz):
-    page.route("https://es.wikipedia.org/wiki/Alfabeto",lambda r:r.fulfill(
-        body='<header>Wikipedia original</header><article><h1>Alfabeto</h1><img alt="Imagen original" src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%221%22%20height=%221%22/%3E"></article>',content_type="text/html"))
-    page.route("https://es.wikipedia.org/w/api.php?**",lambda r:r.fulfill(
-        json={"parse":{"title":"Alfabeto","text":'<p>Artículo de prueba <a href="/wiki/Lógica">Lógica</a></p><script>window.inseguro=true</script><img src="https://no-permitido.invalid/a" onerror="window.inseguro=true">'}},
-        headers={"Access-Control-Allow-Origin":"*"}))
-    page.route("https://ejemplo.invalid/lectura.pdf",lambda r:r.fulfill(
-        body=pdf_prueba(),content_type="application/pdf",headers={"Access-Control-Allow-Origin":"*"}))
-    page.route("https://ejemplo.invalid/web",lambda r:r.fulfill(body="<h1>Web de prueba</h1>",content_type="text/html"))
-    page.goto(origen+"/#/objeto-de-estudio")
-    def abrir_url(url):
-        page.get_by_role("button",name="Abrir URL",exact=True).click()
-        page.locator(".espacios-dialogo input").fill(url)
-        page.locator(".espacios-dialogo button[type=submit]").click()
-    page.locator(".espacios-menu summary").click()
-    page.get_by_role("button",name="Nuevo espacio",exact=True).click()
-    page.locator(".espacios-dialogo input").fill("Investigación PDF")
-    page.locator(".espacios-dialogo button[type=submit]").click()
-    page.wait_for_url("**/#/")
-    abrir_url("https://es.wikipedia.org/wiki/Alfabeto")
-    page.frame_locator(".visor iframe").get_by_text("Wikipedia original").wait_for()
-    page.frame_locator(".visor iframe").get_by_alt_text("Imagen original").wait_for()
-    page.get_by_role("button",name="Modo lector de Wikipedia").click()
-    page.locator(".wiki-articulo").get_by_text("Artículo de prueba",exact=False).wait_for()
-    assert not page.locator(".wiki-articulo script, .wiki-articulo img").count()
-    assert not page.evaluate("window.inseguro")
-    abrir_url("https://ejemplo.invalid/lectura.pdf")
-    page.locator(".pdf-pagina canvas").wait_for()
-    page.get_by_role("button",name="Página siguiente").click()
-    expect(page.get_by_role("spinbutton",name="Página")).to_have_value("2")
-    abrir_url("https://ejemplo.invalid/web")
-    frame=page.locator(".visor iframe")
-    frame.wait_for()
-    assert frame.get_attribute("sandbox")=="allow-scripts allow-forms"
-    assert frame.get_attribute("referrerpolicy")=="no-referrer"
-    assert page.locator("#espacios [role=tab]").count()==3
-    page.reload()
-    page.locator(".visor iframe").wait_for()
-    assert page.locator("#espacios [role=tab]").count()==3
-    page.locator(".espacios-selector select").select_option("0")
-    page.wait_for_url("**/#/objeto-de-estudio")
-    page.locator(".espacios-selector select").select_option("1")
-    page.locator(".visor iframe").wait_for()
-    page.locator("#espacios [role=tab]").get_by_text("Wikipedia",exact=False).click()
-    page.locator(".wiki-articulo").wait_for()
-    page.locator("#espacios [role=tab]").get_by_text("lectura.pdf",exact=True).click()
-    page.locator(".pdf-pagina canvas").wait_for()
-    expect(page.get_by_role("spinbutton",name="Página")).to_have_value("2")
-    page.route("https://ejemplo.invalid/sin-cors.pdf",lambda r:r.abort())
-    page.route("**/api/pdf",lambda r:r.fulfill(body=pdf_prueba(),content_type="application/pdf"))
-    abrir_url("https://ejemplo.invalid/sin-cors.pdf")
-    page.locator(".pdf-pagina canvas").wait_for()
-    assert page.evaluate("document.documentElement.scrollHeight <= innerHeight")
-    page.unroute("**/api/pdf")
-    page.unroute("https://ejemplo.invalid/sin-cors.pdf")
-    page.keyboard.press("Alt+w")
-    expect(page.get_by_role("tab",name="sin-cors.pdf")).to_have_count(0)
+def wikipedia_ui(page, origen):
+    """Solo Wikipedia se abre internamente, sin espacios ni marcos."""
+    def wikipedia(route):
+        if "action=query" in route.request.url:
+            respuesta = {"query": {"search": [{"title": "Aritmética"}]}}
+        else:
+            titulo = "Entero" if "page=Entero" in route.request.url else "Aritmética"
+            respuesta = {"parse": {"title": titulo, "revid": 123, "text": (
+                '<p>Contenido de prueba <a href="/wiki/Entero">Entero</a> '
+                '<a href="https://example.org/documento.pdf">PDF externo</a></p>'
+                '<img src="https://upload.wikimedia.org/atlas-prueba.png" alt="Figura">'
+                '<script>window.wiki_inseguro=true</script>'
+                '<img src="https://inseguro.invalid/a" onerror="window.wiki_inseguro=true">'
+            )}}
+        route.fulfill(json=respuesta, headers={"Access-Control-Allow-Origin": "*"})
+    page.route("https://es.wikipedia.org/w/api.php?**", wikipedia)
+    page.route("https://upload.wikimedia.org/atlas-prueba.png", lambda r:r.fulfill(
+        body=base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="),content_type="image/png"))
     page.goto(origen+"/#/aritmetica")
-    page.locator(".tema-itinerario summary").click()
-    page.locator("#pagina a[data-k='enteros-y-signos']").first.click(modifiers=["Control"])
-    page.wait_for_url("**/#/enteros-y-signos")
-    page.locator("#pagina a[data-k='numeros-enteros']").first.click(modifiers=["Control"])
-    page.wait_for_url("**/#/numeros-enteros")
-    estado=page.evaluate("JSON.parse(localStorage.getItem('atlas.espacios.v1'))")
-    g=estado["grupos"][estado["activo"]]
-    entero=g["pestanas"][g["activo"]]
-    nivel=next(p for p in g["pestanas"] if p["id"]==entero["padre"])
-    assert nivel["hash"]=="#/enteros-y-signos"
-    assert next(p for p in g["pestanas"] if p["id"]==nivel["padre"])["hash"]=="#/aritmetica"
-    page.locator("[data-accion=fijar]").click()
-    page.locator("[data-accion=favorito]").click()
-    page.keyboard.press("Alt+w")
-    assert page.url.endswith("#/numeros-enteros")
-    page.reload()
-    expect(page.locator("[data-accion=fijar]")).to_have_attribute("aria-pressed","true")
-    expect(page.locator("[data-accion=favorito]")).to_have_attribute("aria-pressed","true")
-    (raiz/"notas"/"pdf-local.md").write_text("# PDF local\n\n[[recursos/lectura.pdf|PDF local]]\n")
-    page.goto(origen+"/#/-/apuntes")
-    page.locator(".apunte-fila").get_by_text("PDF local",exact=True).click()
-    page.locator("#lector a[data-tipo='application/pdf']").click()
-    page.locator(".pdf-pagina canvas").wait_for()
-    assert page.locator(".visor-url").input_value().startswith("/api/recursos/")
-    page.unroute("https://es.wikipedia.org/wiki/Alfabeto")
+    assert page.locator("#espacios,#gestor-pestanas,#panel-derecho").count()==0
+    assert page.locator("#relaciones .cabecera-mapa-local").is_visible()
+    page.locator("#pagina summary").get_by_text("Buscar este tema",exact=True).click()
+    page.locator("#pagina .fuentes").get_by_role("link",name="Wikipedia en español",exact=True).click()
+    page.locator(".wiki-resultados").get_by_role("link",name="Aritmética",exact=True).click()
+    page.locator(".wiki-articulo").get_by_text("Contenido de prueba",exact=False).wait_for()
+    assert page.locator("main iframe").count()==0
+    assert page.locator(".wiki-articulo script").count()==0
+    assert page.locator(".wiki-articulo img").count()==1
+    page.wait_for_function("document.querySelector('.wiki-articulo img')?.naturalWidth === 1")
+    assert not page.evaluate("window.wiki_inseguro")
+    assert page.locator(".wiki-articulo").get_by_role("link",name="PDF externo").get_attribute("target")=="_blank"
+    page.locator(".wiki-articulo").get_by_role("link",name="Entero",exact=True).click()
+    page.get_by_role("heading",name="Entero",exact=True).wait_for()
+    page.go_back()
+    page.get_by_role("heading",name="Aritmética",exact=True).wait_for()
+    page.get_by_role("link",name="Volver a Atlas",exact=False).click()
+    page.wait_for_url("**/#/aritmetica")
+    page.locator("#relaciones .cabecera-mapa-local").wait_for()
+    page.goto(origen+"/#/-/visor?url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FAritm%C3%A9tica")
+    page.locator(".wiki-articulo").wait_for()
+    page.goto(origen+"/#/-/visor?url=https%3A%2F%2Fexample.org")
+    page.get_by_role("heading",name="Enlace no disponible").wait_for()
+    assert page.locator("main iframe").count()==0
     page.unroute("https://es.wikipedia.org/w/api.php?**")
-    page.unroute("https://ejemplo.invalid/lectura.pdf")
-    page.unroute("https://ejemplo.invalid/web")
+    page.unroute("https://upload.wikimedia.org/atlas-prueba.png")
 
 
 def tablas_adaptables(page, origen):
@@ -281,7 +221,6 @@ def aprendizaje_ui(page, origen, raiz):
     page.goto(origen+"/#/alfabeto-a01")
     page.locator(".tema-aprendizaje-titulo").get_by_text("Aplicado",exact=False).wait_for()
     page.goto(origen+"/#/tcp")
-    page.locator("[data-panel=mapa]").click()
     page.locator("#relaciones [data-historial=atras]").click()
     page.wait_for_url("**/#/alfabeto-a01")
     page.locator("#relaciones [data-historial=adelante]").click()
@@ -312,7 +251,6 @@ def navegacion_mapa(page, origen):
     assert page.get_by_role("heading",name="Áreas compartidas").count()==0
     assert page.locator("main a[data-k='teoria-de-la-computacion']").count()==0
     page.goto(origen+"/#/atlas-realidad")
-    page.locator("[data-panel=mapa]").click()
     assert page.locator("#relaciones .cabecera-mapa-local h4").inner_text()=="Mapa local"
     assert page.locator("#relaciones h4").first.evaluate("el=>getComputedStyle(el).borderBottomWidth")=="0px"
     assert page.locator("#relaciones .destino-mapa").count()==0
@@ -512,7 +450,6 @@ def main():
         (root/"notas"/"prueba.md").write_text(
             f"---\natlas_id: {ID}\ntema: [tcp, udp]\n---\n# Uno\n\nprimera línea\n\n"
             "[[otro|Otro]]\n\n![[recursos/figura.png]]\n\n" + "texto\n\n"*80)
-        (root/"recursos"/"lectura.pdf").write_bytes(pdf_prueba())
         (root/"notas"/"otro.md").write_text("# Otro\n\n"+MARCA)
         (root/"recursos"/"figura.png").write_bytes(base64.b64decode(
             "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="))

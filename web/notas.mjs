@@ -21,7 +21,7 @@ md.renderer.rules.link_open = (tokens, i, opciones, env, renderer) => {
   const href = t.attrGet('href')
   if (!externo(href) && !t.meta?.interno) {
     const r = destino(env,href)
-    if (r?.href) { t.attrSet('href',r.href); if(r.tipo)t.attrSet('data-tipo',r.tipo) }
+    if (r?.href) t.attrSet('href',r.href)
     else {
       t.attrs = []
       t.attrSet('title','Destino no disponible o ambiguo')
@@ -52,7 +52,6 @@ md.inline.ruler.before('link', 'enlace_atlas', (estado, silencio) => {
       if (m[1] && r?.href) link.attrSet('data-incluir','nota')
       link.meta = {interno:true, original:m[2]}
       link.attrSet('href',r?.href || '#/'+encodeURIComponent(id))
-      if(r?.tipo)link.attrSet('data-tipo',r.tipo)
       estado.push('text', '', 0).content = m[3] || nombre
       estado.push('link_close', 'a', -1)
     }
