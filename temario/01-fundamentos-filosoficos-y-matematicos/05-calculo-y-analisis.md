@@ -1,180 +1,158 @@
 ---
 area: 05
-base: 02
+base: 94, 95
 prueba: Compara una derivada analítica con diferencias finitas para varios pasos. Explica por qué el error vuelve a crecer.
-materiales: 63, 64, 65, 76
+materiales: 63, 64, 65, 76, 788, 791, 794, 837
 ---
-# Cálculo y análisis | Calculus and analysis
+# Cálculo diferencial e integral | Differential and integral calculus {calculo-y-analisis}
 
-- Límites | Limits
+- Límites | Limits {limites}
   - 1 · Aproximación gráfica | Graphical approximation of limits {aproximacion-grafica}
-    - Aproximación unilateral | One-sided approximation
-    - Punto de acumulación | Limit point
-    - Límite | Limit (mathematics)
-    - Límite de una función | Limit of a function
-    - Límites laterales | One-sided limit
+    - Aproximación unilateral | One-sided approximation {aproximacion-unilateral}
+    - Punto de acumulación | Limit point {punto-de-acumulacion}
+    - Límite | Limit (mathematics) {limite}
+    - Límite de una función | Limit of a function {limite-de-una-funcion}
+    - Límites laterales | One-sided limit {limites-laterales}
   - 2 · Continuidad | Continuity {continuidad}
-    - Discontinuidad evitable | Removable discontinuity
-    - Discontinuidad de salto | Jump discontinuity
-    - Límite de una sucesión | Limit of a sequence
-    - Continuidad uniforme | Uniform continuity
+    - Discontinuidad evitable | Removable discontinuity {discontinuidad-evitable}
+    - Discontinuidad de salto | Jump discontinuity {discontinuidad-de-salto}
+    - Límite de una sucesión | Limit of a sequence {limite-de-una-sucesion}
+    - Continuidad uniforme | Uniform continuity {continuidad-uniforme}
     - Continuidad lateral | One-sided continuity {continuidad-lateral}
     - Extensión continua | Continuous extension {extension-continua}
   - 3 · Definición épsilon-delta | Epsilon-delta definition {definicion-epsilon-delta}
-    - Entorno perforado | Punctured neighborhood
-    - Criterio secuencial | Sequential criterion
-    - Lema del sándwich | Squeeze theorem
-    - Asíntota | Asymptote
+    - Entorno perforado | Punctured neighborhood {entorno-perforado}
+    - Criterio secuencial | Sequential criterion {criterio-secuencial}
+    - Lema del sándwich | Squeeze theorem {lema-del-sandwich}
+    - Asíntota | Asymptote {asintota}
   - 4 · Convergencia uniforme | Uniform convergence {convergencia-uniforme}
-    - Convergencia puntual | Pointwise convergence
-    - Norma supremo | Uniform norm
-    - Criterio M de Weierstrass | Weierstrass M-test
-    - Números reales y completitud | Completeness of the real numbers
+    - Convergencia puntual | Pointwise convergence {convergencia-puntual}
+    - Norma supremo | Uniform norm {norma-supremo}
+    - Criterio M de Weierstrass | Weierstrass M-test {criterio-m-de-weierstrass}
+    - Números reales y completitud | Completeness of the real numbers {numeros-reales-y-completitud}
   - 5 · Justificar intercambio de límites | Interchange of limiting operations {justificar-intercambio-de-limites}
-    - Teorema de Moore-Osgood | Moore–Osgood theorem
-    - Límite iterado | Iterated limit
-    - Límite conjunto | Joint limit
-    - Teorema del valor intermedio | Intermediate value theorem
-    - Supremo e ínfimo | Infimum and supremum
-- Derivación | Differentiation
+    - Teorema de Moore-Osgood | Moore–Osgood theorem {teorema-de-moore-osgood}
+    - Límite iterado | Iterated limit {limite-iterado}
+    - Límite conjunto | Joint limit {limite-conjunto}
+    - Teorema del valor intermedio | Intermediate value theorem {teorema-del-valor-intermedio}
+    - Supremo e ínfimo | Infimum and supremum {supremo-e-infimo}
+
+- Derivación | Differentiation {derivacion}
   - 1 · Pendiente | Slope and tangent line {pendiente}
-    - Recta tangente | Tangent line
-    - Cociente incremental | Difference quotient
-    - Derivada | Derivative
-      - Derivada parcial | Partial derivative
-      - Gradiente | Gradient
+    - Recta tangente | Tangent line {recta-tangente}
+    - Cociente incremental | Difference quotient {cociente-incremental}
+    - Derivada | Derivative {derivada}
+      - Derivada parcial | Partial derivative {derivada-parcial}
+      - Gradiente | Gradient {gradiente}
   - 2 · Reglas y cadena | Differentiation rules and chain rule {reglas-y-cadena}
-    - Derivación logarítmica | Logarithmic differentiation
-    - Regla de la inversa | Inverse function rule
-    - Regla del producto | Product rule
-    - Regla del cociente | Quotient rule
+    - Derivación logarítmica | Logarithmic differentiation {derivacion-logaritmica}
+    - Regla de la inversa | Inverse function rule {regla-de-la-inversa}
+    - Regla del producto | Product rule {regla-del-producto}
+    - Regla del cociente | Quotient rule {regla-del-cociente}
     - Regla de la cadena | Chain rule {regla-de-la-cadena-derivacion}
-    - Regla de L'Hôpital | L'Hôpital's rule
+    - Regla de L'Hôpital | L'Hôpital's rule {regla-de-l-hopital}
   - 3 · Taylor y resto | Taylor series and remainder {taylor-y-resto}
-    - Resto de Lagrange | Lagrange remainder
-    - Resto de Peano | Peano remainder
-    - Serie de Taylor | Taylor series
+    - Resto de Lagrange | Lagrange remainder {resto-de-lagrange}
+    - Resto de Peano | Peano remainder {resto-de-peano}
+    - Serie de Taylor | Taylor series {serie-de-taylor}
   - 4 · Diferenciación implícita | Implicit differentiation {diferenciacion-implicita}
-    - Curva implícita | Implicit curve
-    - Teorema de la función implícita | Implicit function theorem
-    - Derivación paramétrica | Parametric differentiation
-    - Máximos y mínimos | Maxima and minima
-    - Diferencias finitas | Finite difference
+    - Curva implícita | Implicit curve {curva-implicita}
+    - Teorema de la función implícita | Implicit function theorem {teorema-de-la-funcion-implicita}
+    - Derivación paramétrica | Parametric differentiation {derivacion-parametrica}
+    - Máximos y mínimos | Maxima and minima {maximos-y-minimos}
+    - Diferencias finitas | Finite difference {diferencias-finitas}
   - 5 · Acotar error de una aproximación | Approximation error bounds {acotar-error-de-una-aproximacion}
-    - Error de linealización | Linearization error
-    - Cota de derivada segunda | Second derivative bound
-    - Resto integral | Integral remainder
-    - Teorema del valor medio | Mean value theorem
-- Integración | Integration
+    - Error de linealización | Linearization error {error-de-linealizacion}
+    - Cota de derivada segunda | Second derivative bound {cota-de-derivada-segunda}
+    - Resto integral | Integral remainder {resto-integral}
+    - Teorema del valor medio | Mean value theorem {teorema-del-valor-medio}
+
+- Integración | Integration {integracion}
   - 1 · Área y sumas | Area and Riemann sums {area-y-sumas}
-    - Partición de intervalo | Partition of an interval
-    - Suma de Darboux | Darboux sum
-    - Suma de Riemann | Riemann sum
+    - Partición de intervalo | Partition of an interval {particion-de-intervalo}
+    - Suma de Darboux | Darboux sum {suma-de-darboux}
+    - Suma de Riemann | Riemann sum {suma-de-riemann}
   - 2 · Teorema fundamental | Fundamental theorem of calculus {teorema-fundamental}
-    - Primitiva | Antiderivative
-    - Función de acumulación | Accumulation function
-    - Integral indefinida | Antiderivative
+    - Primitiva | Antiderivative {primitiva}
+    - Función de acumulación | Accumulation function {funcion-de-acumulacion}
+    - Integral indefinida | Antiderivative {integral-indefinida}
     - Teorema fundamental del cálculo | Fundamental theorem of calculus {teorema-fundamental-del-calculo-integracion}
   - 3 · Cambios de variable | Change of variables {cambios-de-variable}
-    - Sustitución trigonométrica | Trigonometric substitution
-    - Fracciones parciales | Partial fraction decomposition
-    - Integración por sustitución | Integration by substitution
+    - Sustitución trigonométrica | Trigonometric substitution {sustitucion-trigonometrica}
+    - Fracciones parciales | Partial fraction decomposition {fracciones-parciales}
+    - Integración por sustitución | Integration by substitution {integracion-por-sustitucion}
   - 4 · Integrales múltiples | Multiple integrals {integrales-multiples}
-    - Teorema de Fubini | Fubini's theorem
-    - Integral triple | Triple integral
-    - Integral iterada | Iterated integral
-    - Integral | Integral
-      - Integral múltiple | Multiple integral
-    - Integración por partes | Integration by parts
-    - Integral impropia | Improper integral
-    - Integral de Lebesgue | Lebesgue integration
+    - Teorema de Fubini | Fubini's theorem {teorema-de-fubini}
+    - Integral triple | Triple integral {integral-triple}
+    - Integral iterada | Iterated integral {integral-iterada}
+    - Integral | Integral {integral}
+      - Integral múltiple | Multiple integral {integral-multiple}
+    - Integración por partes | Integration by parts {integracion-por-partes}
+    - Integral impropia | Improper integral {integral-impropia}
+    - Integral de Lebesgue | Lebesgue integration {integral-de-lebesgue}
   - 5 · Comparar métodos de cuadratura | Numerical quadrature methods {comparar-metodos-de-cuadratura}
-    - Regla del trapecio | Trapezoidal rule
-    - Regla de Simpson | Simpson's rule
-    - Cuadratura gaussiana | Gaussian quadrature
-- Varias variables | Multivariable calculus
-  - 1 · Superficies | Surfaces {superficies}
-    - Curva de nivel | Level curve
-    - Gráfica de superficie | Surface plot
-    - Plano tangente | Tangent plane
-    - Cálculo multivariable | Multivariable calculus
-  - 2 · Derivadas parciales | Partial derivatives {derivadas-parciales}
-    - Derivada mixta | Mixed partial derivative
-    - Teorema de Schwarz | Symmetry of second derivatives
-    - Derivada parcial | Partial derivative {derivada-parcial-varias-variables}
-    - Gradiente | Gradient {gradiente-varias-variables}
-    - Derivada direccional | Directional derivative
-    - Integral de línea | Line integral
-  - 3 · Gradientes y jacobianos | Gradients and Jacobians {gradientes-y-jacobianos}
-    - Diferencial total | Total derivative
-    - Jacobiano de composición | Jacobian chain rule
-    - Matriz jacobiana | Jacobian matrix and determinant
-  - 4 · Hessianos y curvatura | Hessians and curvature {hessianos-y-curvatura}
-    - Punto de silla | Saddle point
-    - Criterio de la segunda derivada | Second derivative test
-    - Matriz hessiana | Hessian matrix
-    - Multiplicadores de Lagrange | Lagrange multiplier
-    - Teorema de la divergencia | Divergence theorem
-    - Teorema de Stokes | Stokes' theorem
-  - 5 · Estudiar sensibilidad local | Local sensitivity analysis {estudiar-sensibilidad-local}
-    - Elasticidad local | Local elasticity
-    - Derivada de Fréchet | Fréchet derivative
-    - Derivada de Gâteaux | Gateaux derivative
-- Ecuaciones diferenciales | Differential equations
-  - 1 · Tasa de cambio | Rate of change {tasa-de-cambio}
-    - Campo de pendientes | Slope field
-    - Orden diferencial | Order of a differential equation
-    - Problema de valor inicial | Initial value problem
-  - 2 · Variables separables | Separable equations {variables-separables}
-    - Solución de equilibrio | Equilibrium solution
-    - Factor integrante | Integrating factor
-    - Modelo logístico | Logistic equation
-  - 3 · Sistemas lineales | Linear systems of differential equations {sistemas-lineales}
-    - Matriz fundamental | Fundamental matrix {matriz-fundamental-a05}
-    - Exponencial matricial | Matrix exponential
-    - Ecuación diferencial ordinaria | Ordinary differential equation
-    - Ecuación lineal de primer orden | Linear differential equation
-    - Retrato de fase | Phase portrait
-    - Ecuación diferencial parcial | Partial differential equation
-      - Ecuación del calor | Heat equation
-      - Ecuación de onda | Wave equation
-    - Sistema dinámico | Dynamical system
-  - 4 · Estabilidad y rigidez | Stability and stiffness {estabilidad-y-rigidez}
-    - Estabilidad de Lyapunov | Lyapunov stability {estabilidad-de-lyapunov-a05}
-    - Región de estabilidad | Stability region
-    - Problema rígido | Stiff equation
-    - Ecuación diferencial rígida | Stiff equation
-    - Caos | Chaos theory
-  - 5 · Comparar integradores en una dinámica | Numerical integrators for dynamics {comparar-integradores-en-una-dinamica}
-    - Euler implícito | Backward Euler method
-    - Verlet | Verlet integration
-    - Adams-Bashforth | Adams–Bashforth method
-    - Oscilador armónico | Harmonic oscillator
-- Series | Series
+    - Regla del trapecio | Trapezoidal rule {regla-del-trapecio}
+    - Regla de Simpson | Simpson's rule {regla-de-simpson}
+    - Cuadratura gaussiana | Gaussian quadrature {cuadratura-gaussiana}
+
+- Series | Series {series}
   - 1 · Sumas parciales | Partial sums {sumas-parciales}
-    - Serie telescópica | Telescoping series
-    - Cola de serie | Series tail
-    - Sucesiones | Sequence
+    - Serie telescópica | Telescoping series {serie-telescopica}
+    - Cola de serie | Series tail {cola-de-serie}
+    - Sucesiones | Sequence {sucesiones}
   - 2 · Serie geométrica | Geometric series {serie-geometrica}
-    - Razón común | Common ratio
-    - Suma geométrica finita | Finite geometric sum
-    - Serie de Neumann | Neumann series
+    - Razón común | Common ratio {razon-comun}
+    - Suma geométrica finita | Finite geometric sum {suma-geometrica-finita}
+    - Serie de Neumann | Neumann series {serie-de-neumann}
     - Serie de Taylor | Taylor series {serie-de-taylor-series}
-    - Serie de Fourier | Fourier series
-    - Serie matemática | Series (mathematics)
-    - Serie armónica | Harmonic series (mathematics)
+    - Serie de Fourier | Fourier series {serie-de-fourier}
+    - Serie matemática | Series (mathematics) {serie-matematica}
+    - Serie armónica | Harmonic series (mathematics) {serie-armonica}
   - 3 · Criterios de convergencia | Convergence tests {criterios-de-convergencia}
-    - Criterio de la raíz | Root test
-    - Criterio integral | Integral test
-    - Criterio del cociente | Ratio test
+    - Criterio de la raíz | Root test {criterio-de-la-raiz}
+    - Criterio integral | Integral test {criterio-integral}
+    - Criterio del cociente | Ratio test {criterio-del-cociente}
     - Comparación por paso al límite | Limit comparison test {comparacion-por-paso-al-limite}
     - Cota del resto de una serie alternante | Alternating series remainder bound {cota-del-resto-de-una-serie-alternante}
   - 4 · Series de potencias | Power series {series-de-potencias}
-    - Radio de convergencia | Radius of convergence
-    - Intervalo de convergencia | Interval of convergence
-    - Serie de potencias | Power series
+    - Radio de convergencia | Radius of convergence {radio-de-convergencia}
+    - Intervalo de convergencia | Interval of convergence {intervalo-de-convergencia}
+    - Serie de potencias | Power series {serie-de-potencias}
   - 5 · Medir efecto del truncamiento | Truncation error {medir-efecto-del-truncamiento}
-    - Serie alternante | Alternating series
-    - Cota de Leibniz | Alternating series estimation theorem
-    - Fenómeno de Gibbs | Gibbs phenomenon
-    - Notación asintótica | Asymptotic analysis
+    - Serie alternante | Alternating series {serie-alternante}
+    - Cota de Leibniz | Alternating series estimation theorem {cota-de-leibniz}
+    - Fenómeno de Gibbs | Gibbs phenomenon {fenomeno-de-gibbs}
+    - Notación asintótica | Asymptotic analysis {notacion-asintotica}
+
+
+- Técnicas y aplicaciones de integración | Integration techniques and applications {tecnicas-y-aplicaciones-de-integracion-lt05}
+  - 1 · Primitivas y sumas | Antiderivatives and sums {primitivas-y-sumas-lt05}
+    - Suma de punto medio | Midpoint Riemann sum {suma-de-punto-medio-lt05}
+    - Familia de antiderivadas | Family of antiderivatives {familia-de-antiderivadas-lt05}
+  - 2 · Métodos de integración | Integration methods {metodos-de-integracion-lt05}
+    - Sustitución trigonométrica de una integral | Trigonometric integral substitution {sustitucion-trigonometrica-de-una-integral-lt05}
+    - Descomposición en fracciones simples | Partial fraction decomposition {descomposicion-en-fracciones-simples-lt05}
+  - 3 · Áreas, volúmenes y longitud | Areas volumes and length {areas-volumenes-y-longitud-lt05}
+    - Método de discos y arandelas | Disk and washer method {metodo-de-discos-y-arandelas-lt05}
+    - Método de capas cilíndricas | Cylindrical shell method {metodo-de-capas-cilindricas-lt05}
+  - 4 · Integración impropia y aproximada | Improper and approximate integration {integracion-impropia-y-aproximada-lt05}
+    - Criterio de comparación de integrales impropias | Improper integral comparison test {criterio-de-comparacion-de-integrales-impropias-lt05}
+    - Cuadratura compuesta | Composite quadrature {cuadratura-compuesta-lt05}
+  - 5 · Aplicaciones físicas y económicas | Physical and economic applications {aplicaciones-fisicas-y-economicas-lt05}
+    - Centroide por integración | Integral centroid {centroide-por-integracion-lt05}
+    - Excedente del consumidor como integral | Consumer surplus integral {excedente-del-consumidor-como-integral-lt05}
+
+- Series de funciones y aproximaciones | Function series and approximations {series-de-funciones-y-aproximaciones-lt05}
+  - 1 · Sucesiones y sumas parciales | Sequences and partial sums {sucesiones-y-sumas-parciales-lt05}
+    - Sucesión de sumas parciales | Partial sum sequence {sucesion-de-sumas-parciales-lt05}
+  - 2 · Pruebas de convergencia | Convergence tests {pruebas-de-convergencia-lt05}
+    - Criterio de la integral para series | Integral test for series {criterio-de-la-integral-para-series-lt05}
+  - 3 · Series de potencias y Taylor | Power and Taylor series {series-de-potencias-y-taylor-lt05}
+    - Intervalo de convergencia de una serie de potencias | Power series interval {intervalo-de-convergencia-de-una-serie-de-potencias-lt05}
+    - Resto de Taylor en forma de Lagrange | Lagrange Taylor remainder {resto-de-taylor-en-forma-de-lagrange-lt05}
+  - 4 · Aproximación y errores | Approximation and errors {aproximacion-y-errores-lt05}
+    - Cota del error de una serie alternante | Alternating series error bound {cota-del-error-de-una-serie-alternante-lt05}
+    - Aproximación polinómica local | Local polynomial approximation {aproximacion-polinomica-local-lt05}
+  - 5 · Funciones definidas por series | Series-defined functions {funciones-definidas-por-series-lt05}
+    - Diferenciación de series de potencias | Power series differentiation {diferenciacion-de-series-de-potencias-lt05}
+    - Integración término a término | Termwise integration {integracion-termino-a-termino-lt05}

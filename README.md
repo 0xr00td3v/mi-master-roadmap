@@ -2,7 +2,9 @@
 
 Atlas es un índice temático y bibliográfico de **Computación (Computing)**, desde los fundamentos de la realidad física y del conocimiento hasta disciplinas, aplicaciones e investigación. Las siete disciplinas curriculares de CC2020 son pares, no subramas obligatorias de Ciencias de la Computación.
 
-La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 42 grupos, 92 áreas y 538 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 19.898 nodos contando la raíz, con 741 fuentes.
+La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 50 grupos, 105 áreas y 568 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 20.380 nodos contando la raíz, con 885 fuentes.
+
+Matemáticas se organiza en nueve campos y 22 módulos de estudio con el [índice de referencias de LibreTexts](temario/_matematicas-libretexts.md), sin duplicar capítulos de libros.
 
 El temario y las fuentes orientan el estudio; **solo el estudiante escribe los apuntes**. Consulta los [criterios y alcance](temario/_clasificacion.md). La estructura se define en [relaciones/clasificacion.json](relaciones/clasificacion.json), sin mover los archivos históricos ni recalcular sus identificadores.
 
@@ -40,7 +42,7 @@ Los enlaces de Wikipedia abren búsquedas y artículos dentro de Atlas, con el t
 
 ## Aprendizaje y seguimiento personal
 
-En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 92 áreas en ocho etapas: 31 esenciales y 61 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Los recorridos temáticos complementan el currículo: De la materia al procesador enlaza materia, átomo, carga, electrónica y arquitectura. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
+En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 105 áreas en ocho etapas: 36 esenciales y 69 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Los recorridos temáticos complementan el currículo: De la materia al procesador enlaza materia, átomo, carga, electrónica y arquitectura. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
 
 - **Ruta global:** el núcleo básico/intermedio calcula el promedio de los niveles 1 y 2 de las áreas esenciales. Las ampliaciones no condicionan este indicador.
 - **Rutas por campo:** los seis ejes, campos y áreas utilizan los identificadores existentes. Los mapas de React Flow permiten abrir temas, mover nodos, hacer zoom y consultar las fuentes de cada dependencia registrada.
@@ -102,7 +104,7 @@ Los requisitos son decisiones curriculares revisables. La cobertura es parcial y
 
 ### Edición de relaciones
 
-Cada fila de `relaciones/grafo.json` contiene origen, tipo, destino y número de fuente del catálogo o `null` para una decisión editorial. Usa identificadores estables, dos dígitos para las áreas y `@número` para destinos bibliográficos. Las etiquetas en ambas direcciones están en `semantica.TIPOS`. Para especialización, registra el sentido inverso con `generaliza`.
+Cada fila de `relaciones/grafo.json` contiene origen, tipo, destino y número de fuente del catálogo o `null` para una decisión editorial. Usa identificadores estables, el número histórico para las áreas (dos o más dígitos) y `@número` para destinos bibliográficos. Las etiquetas en ambas direcciones están en `semantica.TIPOS`. Para especialización, registra el sentido inverso con `generaliza`.
 
 Las bases, los niveles consecutivos, los sentidos compartidos o relacionados y las referencias del temario se incorporan al construir. La web añade la jerarquía por separado. Un título homónimo con sentidos distintos no genera un enlace. El validador rechaza ciclos de estudio, duplicados y destinos desconocidos. Las relaciones de aplicación pueden ser recíprocas.
 
@@ -149,7 +151,7 @@ El comando opcional `python3 atlas.py obsidian` crea un índice compacto en `exp
 | `temario/_clasificacion.md` | Criterios editoriales y límites de cobertura |
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
-| `temario/_fuentes.md` | Las 741 fuentes numeradas del catálogo |
+| `temario/_fuentes.md` | Las 885 fuentes numeradas del catálogo |
 | `notas/` | Documentos Markdown, con cero, una o varias asociaciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |

@@ -166,7 +166,7 @@ def cargar_catalogo():
                     meta[k] = [x.strip() for x in v.split(",") if x.strip()] if k in ("base", "materiales") else v
             lines = text.splitlines()
             head = next((l for l in lines if l.startswith("# ")), None)
-            num = meta.get("area") or f.name[:2]
+            num = meta.get("area") or f.name.split("-", 1)[0]
             if not head:
                 errors.append(f"{where}: falta la línea «# Área | Area»")
                 continue
@@ -368,6 +368,7 @@ def markdown(text):
         s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
         s = re.sub(r"\[(.+?)\]\((https?://[^)\s]+)\)",
                    lambda m: f'<a href="{html.escape(m.group(2))}" target="_blank" rel="noopener">{m.group(1)}</a>', s)
+        s = re.sub(r"\[(.+?)\]\((\#/[a-zA-Z0-9/_?=&;%-]+)\)", lambda m: f'<a href="{html.escape(html.unescape(m.group(2)), quote=True)}">{m.group(1)}</a>', s)
         return re.sub(r"\[(.+?)\]\(#[^)]*\)", r"\1", s)
     out, para, rows, items = [], [], [], []
 

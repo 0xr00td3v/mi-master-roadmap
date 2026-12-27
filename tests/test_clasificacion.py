@@ -61,8 +61,17 @@ class Clasificacion(unittest.TestCase):
         self.assertEqual(n["atlas-matematicas"]["padre"], "atlas-ciencias-formales")
         self.assertEqual(n["atlas-realidad"]["padre"], "atlas-ciencias-naturales")
         self.assertEqual(n["probabilidad-estadistica-y-causalidad"]["padre"], "atlas-estadistica")
-        self.assertEqual([n[k]["a"] for k in n["atlas-matematicas"]["hijos"]],
-                         ["02","89","04","06","05","50","49","08"])
+        grupos = n["atlas-matematicas"]["hijos"]
+        self.assertEqual(grupos, ["atlas-mat-elementales","atlas-mat-funciones","atlas-logica",
+            "atlas-mat-discretas","atlas-mat-algebra","atlas-mat-calculo","atlas-mat-analisis",
+            "atlas-mat-computacional","atlas-mat-aplicadas"])
+        self.assertEqual(sum(len(n[g]["hijos"]) for g in grupos), 22)
+        for tema, padre in [("algebra","prealgebra-y-algebra-elemental-lt93"),
+                            ("funciones","funciones-y-precalculo-lt94"),
+                            ("ecuaciones-diferenciales","ecuaciones-diferenciales-y-problemas-de-frontera-lt98")]:
+            self.assertEqual(n[tema]["padre"], padre)
+        self.assertEqual(n["atlas-logica"]["padre"], "atlas-matematicas")
+        self.assertEqual(n["aritmetica-algebra-y-funciones"]["t"], "Aritmética y matemáticas básicas")
         for g in n.values():
             areas = [n[k] for k in g["hijos"] if n[k]["k"] == "area"]
             self.assertEqual([a["orden_area"] for a in areas],

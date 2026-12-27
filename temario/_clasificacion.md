@@ -34,13 +34,15 @@ La Ingeniería de Sistemas (Systems Engineering) tiene una entrada transversal p
 ## Fundamentos ampliados
 
 - Fundamentos filosóficos y epistemológicos: metafísica, conocimiento, filosofía de la ciencia, las matemáticas, la mente e historia de la computación. Fuentes 720–722, 737–738.
-- Ciencias formales: lógica, matemáticas y probabilidad y estadística con índices propios. LibreTexts, OpenStax y textos de matemática discreta, precálculo y estadística (547, 68, 724, 728–730, 741).
+- Ciencias formales: matemáticas (incluida la lógica matemática y demostración) y probabilidad y estadística con índices propios. LibreTexts, OpenStax y textos de matemática discreta, precálculo y estadística (547, 68, 724, 728–730, 741).
 - Ciencias naturales: física (materia, mecánica, termodinámica, ondas, física cuántica y atómica, relatividad, electricidad y electrónica), química, biología y ciencias de la Tierra y del ambiente. Referencias de LibreTexts (723, 725–727), Feynman (719) y OpenStax (731–736).
 - Método científico y medición: investigación, contrastación, unidades e incertidumbre (737, 739).
 - Información y sistemas: representación, información, sistemas dinámicos y retroalimentación (75, 740).
 - Fundamentos de la computación: computabilidad, autómatas y complejidad.
 
 La clasificación es editorial: las ciencias naturales y formales interactúan, y la estadística combina fundamentos formales con investigación empírica. El orden de las áreas dentro de cada campo facilita la exploración, no es una secuencia universal de prerrequisitos. Las nuevas referencias señalan libros, colecciones o índices útiles; no certifican que cada concepto tenga una lectura específica verificada página por página.
+
+**Matemáticas:** los nueve campos y 22 áreas integran el [índice de estanterías y libros de LibreTexts](https://espanol.libretexts.org/Bookshelves/Matematicas). Se cotejan los encabezados académicos, se conservan los IDs al trasladar subtemas y no se reproducen lecciones ni ejercicios.
 
 **Numeración local:** el índice visible enumera las áreas desde 01 dentro de cada campo, en el orden publicado. Los números originales de archivo (incluida la búsqueda `area:NN`), URLs y vínculos con Obsidian se conservan como identificadores históricos. Las cinco etapas de cada subtema siguen organizando exploración progresiva, no niveles acreditados ni respuestas a las preguntas.
 

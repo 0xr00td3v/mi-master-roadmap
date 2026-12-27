@@ -216,9 +216,13 @@ def aprendizaje_ui(page, origen, raiz):
     page.goto(origen+"/#/-/aprendizaje?vista=repaso")
     page.locator(".apr-repasos").get_by_text("Alfabeto",exact=True).wait_for()
     page.goto(origen+"/#/atlas-matematicas")
+    assert page.locator("main .ramas-portada > li").count()==9
+    page.locator("main a[href='#/-/matematicas-libretexts']").click()
+    page.locator("main").get_by_role("heading",name="Matemáticas · Índice bibliográfico de LibreTexts Español").wait_for()
+    assert page.locator("main a[href^='https://espanol.libretexts.org/Bookshelves/Matematicas/']").count()>=144
+    page.goto(origen+"/#/atlas-mat-calculo")
     numeros=page.locator("main .ramas-portada .num").all_inner_texts()
-    assert numeros==[f"{i:02d}" for i in range(1,9)], numeros
-    assert page.locator("main .ramas-portada").get_by_text("Probabilidad, estadística y causalidad").count()==0
+    assert numeros==["01","02","03"], numeros
     page.goto(origen+"/#/-/aprendizaje?vista=recorridos&recorrido=materia-procesador")
     page.locator(".react-flow__node").first.wait_for()
     assert page.locator(".react-flow__node").count()==10

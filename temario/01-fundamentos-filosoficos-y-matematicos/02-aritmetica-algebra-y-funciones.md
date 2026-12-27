@@ -1,414 +1,196 @@
 ---
 area: 02
 prueba: Convierte unidades de memoria y calcula tasas y porcentajes a mano. Verifica el redondeo y el caso de denominador cero.
-materiales: 66, 62, 64, 59, 547
+materiales: 66, 62, 64, 59, 547, 784, 869, 787, 873, 871
 ---
-# Aritmética, álgebra y funciones | Arithmetic, algebra and functions
+# Aritmética y matemáticas básicas | Arithmetic and basic mathematics {aritmetica-algebra-y-funciones}
 
-- Aritmética | Arithmetic
+- Aritmética | Arithmetic {aritmetica}
   - 1 · Enteros y signos | Integers and sign {enteros-y-signos}
-    - Sistema posicional | Positional notation
-      - Base numérica | Radix
-      - Valor de posición | Place value
-      - Cifra significativa | Significant figures
-    - Operaciones con enteros | Integer arithmetic
-      - Adición | Addition
-      - Sustracción | Subtraction
-      - Multiplicación | Multiplication
-      - División | Division (mathematics)
-    - Recta numérica | Number line
-    - Opuesto aditivo | Additive inverse
-    - Valor absoluto | Absolute value
-    - Números naturales | Natural number
-      - Sucesor y conteo | Successor function
-      - Orden de los naturales | Total order
-      - Inducción como propiedad de los naturales | Mathematical induction
-    - Números enteros | Integer
-      - Enteros negativos | Negative number
-      - Reglas de los signos | Sign (mathematics)
-      - Divisibilidad y múltiplos | Divisor
-        - Números primos | Prime number
-        - Máximo común divisor | Greatest common divisor
-        - Mínimo común múltiplo | Least common multiple
-        - División euclídea | Euclidean division
-    - Orden de las operaciones | Order of operations
-      - Paréntesis y jerarquía | Order of operations
-      - Propiedad conmutativa | Commutative property
-      - Propiedad asociativa | Associative property
-      - Propiedad distributiva | Distributive property
+    - Sistema posicional | Positional notation {sistema-posicional}
+      - Base numérica | Radix {base-numerica}
+      - Valor de posición | Place value {valor-de-posicion}
+      - Cifra significativa | Significant figures {cifra-significativa}
+    - Operaciones con enteros | Integer arithmetic {operaciones-con-enteros}
+      - Adición | Addition {adicion}
+      - Sustracción | Subtraction {sustraccion}
+      - Multiplicación | Multiplication {multiplicacion}
+      - División | Division (mathematics) {division}
+    - Recta numérica | Number line {recta-numerica}
+    - Opuesto aditivo | Additive inverse {opuesto-aditivo}
+    - Valor absoluto | Absolute value {valor-absoluto}
+    - Números naturales | Natural number {numeros-naturales}
+      - Sucesor y conteo | Successor function {sucesor-y-conteo}
+      - Orden de los naturales | Total order {orden-de-los-naturales}
+      - Inducción como propiedad de los naturales | Mathematical induction {induccion-como-propiedad-de-los-naturales}
+    - Números enteros | Integer {numeros-enteros}
+      - Enteros negativos | Negative number {enteros-negativos}
+      - Reglas de los signos | Sign (mathematics) {reglas-de-los-signos}
+      - Divisibilidad y múltiplos | Divisor {divisibilidad-y-multiplos}
+        - Números primos | Prime number {numeros-primos}
+        - Máximo común divisor | Greatest common divisor {maximo-comun-divisor}
+        - Mínimo común múltiplo | Least common multiple {minimo-comun-multiplo}
+        - División euclídea | Euclidean division {division-euclidea}
+    - Orden de las operaciones | Order of operations {orden-de-las-operaciones}
+      - Paréntesis y jerarquía | Order of operations {parentesis-y-jerarquia}
+      - Propiedad conmutativa | Commutative property {propiedad-conmutativa}
+      - Propiedad asociativa | Associative property {propiedad-asociativa}
+      - Propiedad distributiva | Distributive property {propiedad-distributiva}
   - 2 · Fracciones y decimales | Fractions and decimals {fracciones-y-decimales}
-    - Equivalencia de fracciones | Equivalent fractions
+    - Equivalencia de fracciones | Equivalent fractions {equivalencia-de-fracciones}
     - Denominador común | Common denominator {denominador-comun-ref-1}
-    - Operaciones con fracciones | Fraction arithmetic
-      - Suma de fracciones | Addition of fractions
-      - Producto de fracciones | Multiplication of fractions
-      - División de fracciones | Division of fractions
-    - Numerador | Numerator
-    - Denominador | Denominator
-    - Decimal periódico | Repeating decimal
-    - Fracción irreducible | Irreducible fraction
-    - Conversión de fracciones | Fraction conversion
-      - Fracción aparente | Apparent fraction
-      - Fracción impropia | Improper fraction
-      - Número mixto | Mixed number
-      - Fracción generatriz | Generating fraction
-    - Números racionales | Rational number
-      - Fracción | Fraction
-      - Simplificación | Irreducible fraction
-      - Suma y resta de fracciones | Fraction
-      - Multiplicación y división de fracciones | Fraction
-      - Fracciones mixtas | Fraction
-    - Números reales | Real number
-      - Números irracionales | Irrational number
-        - Raíz de dos | Square root of 2
-        - Pi
-        - Número e | E (mathematical constant)
-      - Expansión decimal | Decimal representation
-      - Notación científica | Scientific notation
+    - Operaciones con fracciones | Fraction arithmetic {operaciones-con-fracciones}
+      - Suma de fracciones | Addition of fractions {suma-de-fracciones}
+      - Producto de fracciones | Multiplication of fractions {producto-de-fracciones}
+      - División de fracciones | Division of fractions {division-de-fracciones}
+    - Numerador | Numerator {numerador}
+    - Denominador | Denominator {denominador}
+    - Decimal periódico | Repeating decimal {decimal-periodico}
+    - Fracción irreducible | Irreducible fraction {fraccion-irreducible}
+    - Conversión de fracciones | Fraction conversion {conversion-de-fracciones}
+      - Fracción aparente | Apparent fraction {fraccion-aparente}
+      - Fracción impropia | Improper fraction {fraccion-impropia}
+      - Número mixto | Mixed number {numero-mixto}
+      - Fracción generatriz | Generating fraction {fraccion-generatriz}
+    - Números racionales | Rational number {numeros-racionales}
+      - Fracción | Fraction {fraccion}
+      - Simplificación | Irreducible fraction {simplificacion}
+      - Suma y resta de fracciones | Fraction {suma-y-resta-de-fracciones}
+      - Multiplicación y división de fracciones | Fraction {multiplicacion-y-division-de-fracciones}
+      - Fracciones mixtas | Fraction {fracciones-mixtas}
+    - Números reales | Real number {numeros-reales}
+      - Números irracionales | Irrational number {numeros-irracionales}
+        - Raíz de dos | Square root of 2 {raiz-de-dos}
+        - Pi | Pi {pi}
+        - Número e | E (mathematical constant) {numero-e}
+      - Expansión decimal | Decimal representation {expansion-decimal}
+      - Notación científica | Scientific notation {notacion-cientifica}
     - Fracción diádica | Dyadic rational {fraccion-diadica}
     - Periodo de una expansión decimal | Repeating decimal period {periodo-de-una-expansion-decimal}
   - 3 · Razones y porcentajes | Ratios and percentages {razones-y-porcentajes}
-    - Razón unitaria | Unit rate
-    - Regla de tres | Rule of three (mathematics)
-    - Cambio relativo | Relative change
-    - Porcentaje acumulado | Compound percentage
-    - Porcentaje inverso | Reverse percentage
-    - Por mil | Per mille
-    - Proporcionalidad directa | Direct proportion
-      - Constante de proporcionalidad | Proportionality (mathematics)
-      - Escalas en mapas y planos | Scale (map)
-    - Proporcionalidad inversa | Inverse proportion
-    - Punto porcentual | Percentage point
-    - Porcentaje | Percentage
-      - Aumentos y descuentos | Percentage
-      - Cambio porcentual | Relative change
-      - Errores comunes con porcentajes | Percentage point
+    - Razón unitaria | Unit rate {razon-unitaria}
+    - Regla de tres | Rule of three (mathematics) {regla-de-tres}
+    - Cambio relativo | Relative change {cambio-relativo}
+    - Porcentaje acumulado | Compound percentage {porcentaje-acumulado}
+    - Porcentaje inverso | Reverse percentage {porcentaje-inverso}
+    - Por mil | Per mille {por-mil}
+    - Proporcionalidad directa | Direct proportion {proporcionalidad-directa}
+      - Constante de proporcionalidad | Proportionality (mathematics) {constante-de-proporcionalidad}
+      - Escalas en mapas y planos | Scale (map) {escalas-en-mapas-y-planos}
+    - Proporcionalidad inversa | Inverse proportion {proporcionalidad-inversa}
+    - Punto porcentual | Percentage point {punto-porcentual}
+    - Porcentaje | Percentage {porcentaje}
+      - Aumentos y descuentos | Percentage {aumentos-y-descuentos}
+      - Cambio porcentual | Relative change {cambio-porcentual}
+      - Errores comunes con porcentajes | Percentage point {errores-comunes-con-porcentajes}
   - 4 · Cotas de redondeo | Rounding error bounds {cotas-de-redondeo}
     - Redondeo dirigido | Directed rounding {redondeo-dirigido-ref-1}
-      - Hacia cero | Round toward zero
-      - Hacia más infinito | Round toward positive infinity
-      - Hacia menos infinito | Round toward negative infinity
-    - Empate de redondeo | Rounding tie
+      - Hacia cero | Round toward zero {hacia-cero}
+      - Hacia más infinito | Round toward positive infinity {hacia-mas-infinito}
+      - Hacia menos infinito | Round toward negative infinity {hacia-menos-infinito}
+    - Empate de redondeo | Rounding tie {empate-de-redondeo}
     - Redondeo doble | Double rounding {redondeo-doble-ref-1}
-    - Truncamiento decimal | Decimal truncation
-    - Redondeo al par | Round half to even
-    - Unidad de redondeo | Unit roundoff
+    - Truncamiento decimal | Decimal truncation {truncamiento-decimal}
+    - Redondeo al par | Round half to even {redondeo-al-par}
+    - Unidad de redondeo | Unit roundoff {unidad-de-redondeo}
   - 5 · Medir sesgo acumulado al redondear | Accumulated rounding bias {medir-sesgo-acumulado-al-redondear}
-    - Orden de los sumandos | Summation order
-    - Acumulador de precisión extendida | Extended precision accumulator
-    - Error hacia atrás en sumas | Backward error in summation
-    - Cancelación por sustracción | Loss of significance
-    - Varianza del error de redondeo | Rounding error variance
-    - Redondeo estocástico | Stochastic rounding
-    - Suma de Kahan | Kahan summation algorithm
-    - Suma por pares | Pairwise summation
-- Magnitudes | Magnitudes and scales
+    - Orden de los sumandos | Summation order {orden-de-los-sumandos}
+    - Acumulador de precisión extendida | Extended precision accumulator {acumulador-de-precision-extendida}
+    - Error hacia atrás en sumas | Backward error in summation {error-hacia-atras-en-sumas}
+    - Cancelación por sustracción | Loss of significance {cancelacion-por-sustraccion}
+    - Varianza del error de redondeo | Rounding error variance {varianza-del-error-de-redondeo}
+    - Redondeo estocástico | Stochastic rounding {redondeo-estocastico}
+    - Suma de Kahan | Kahan summation algorithm {suma-de-kahan}
+    - Suma por pares | Pairwise summation {suma-por-pares}
+
+- Magnitudes | Magnitudes and scales {magnitudes}
   - 1 · Unidades y escalas | Units and scales {unidades-y-escalas}
-    - Notación de tasas | Rate notation
-      - Bits por segundo | Bit rate
-      - Bytes por segundo | Bytes per second
-      - Operaciones por segundo | Operations per second
-    - Escala decimal | Decimal scale
-      - Decena | Ten
-      - Centena | Hundred
-      - Millar | Thousand
+    - Notación de tasas | Rate notation {notacion-de-tasas}
+      - Bits por segundo | Bit rate {bits-por-segundo}
+      - Bytes por segundo | Bytes per second {bytes-por-segundo}
+      - Operaciones por segundo | Operations per second {operaciones-por-segundo}
+    - Escala decimal | Decimal scale {escala-decimal}
+      - Decena | Ten {decena}
+      - Centena | Hundred {centena}
+      - Millar | Thousand {millar}
     - Sistema Internacional | International System of Units {sistema-internacional-a02}
-    - Prefijos binarios | Binary prefix
+    - Prefijos binarios | Binary prefix {prefijos-binarios}
     - Análisis dimensional | Dimensional analysis {analisis-dimensional-a02}
-    - Notación de magnitudes | Quantity notation
-      - Notación científica | Scientific notation
-      - Notación de ingeniería | Engineering notation
-      - Orden de magnitud | Order of magnitude
-      - Factor de conversión | Conversion factor
+    - Notación de magnitudes | Quantity notation {notacion-de-magnitudes}
+      - Notación científica | Scientific notation {notacion-cientifica-notacion-de-magnitudes}
+      - Notación de ingeniería | Engineering notation {notacion-de-ingenieria}
+      - Orden de magnitud | Order of magnitude {orden-de-magnitud}
+      - Factor de conversión | Conversion factor {factor-de-conversion}
   - 2 · Potencias y raíces | Powers and roots {potencias-y-raices}
-    - Potencia de exponente cero | Zero exponent
-    - Reglas de exponentes | Exponent laws
-      - Potencia de potencia | Power of a power
-    - Radicando | Radicand
-    - Raíz principal | Principal root
-    - Racionalización | Rationalisation (mathematics)
-    - Exponente negativo | Negative exponent
-    - Raíz enésima | Nth root
-    - Exponente racional | Rational exponent
-    - Potenciación | Exponentiation
-      - Base y exponente | Exponentiation
-      - Producto de potencias | Exponentiation
-      - Potencia de una potencia | Exponentiation
-      - Cociente de potencias | Exponentiation
-    - Raíz cuadrada | Square root
-      - Raíz cúbica | Cube root
-      - Raíces como exponentes fraccionarios | Nth root
+    - Potencia de exponente cero | Zero exponent {potencia-de-exponente-cero}
+    - Reglas de exponentes | Exponent laws {reglas-de-exponentes}
+      - Potencia de potencia | Power of a power {potencia-de-potencia}
+    - Radicando | Radicand {radicando}
+    - Raíz principal | Principal root {raiz-principal}
+    - Racionalización | Rationalisation (mathematics) {racionalizacion}
+    - Exponente negativo | Negative exponent {exponente-negativo}
+    - Raíz enésima | Nth root {raiz-enesima}
+    - Exponente racional | Rational exponent {exponente-racional}
+    - Potenciación | Exponentiation {potenciacion}
+      - Base y exponente | Exponentiation {base-y-exponente}
+      - Producto de potencias | Exponentiation {producto-de-potencias}
+      - Potencia de una potencia | Exponentiation {potencia-de-una-potencia}
+      - Cociente de potencias | Exponentiation {cociente-de-potencias}
+    - Raíz cuadrada | Square root {raiz-cuadrada}
+      - Raíz cúbica | Cube root {raiz-cubica}
+      - Raíces como exponentes fraccionarios | Nth root {raices-como-exponentes-fraccionarios}
   - 3 · Logaritmos y cambios de base | Logarithms and change of base {logaritmos-y-cambios-de-base}
-    - Base logarítmica | Logarithm base
-    - Logaritmo de un producto | Product rule for logarithms
-    - Logaritmo de un cociente | Quotient rule for logarithms
-    - Logaritmo de una potencia | Power rule for logarithms
-    - Fórmula de cambio de base | Change of base formula
-    - Antilogaritmo | Antilogarithm
-    - Logaritmo natural | Natural logarithm
-    - Logaritmo binario | Binary logarithm
-    - Logaritmo decimal | Common logarithm
-    - Logaritmo | Logarithm
-      - Logaritmo como inverso de la potencia | Logarithm
-      - Propiedades de los logaritmos | List of logarithmic identities
-      - Logaritmo en base dos en computación | Binary logarithm
-      - Escalas logarítmicas | Logarithmic scale
-        - Decibelio | Decibel
-        - Escala de Richter | Richter magnitude scale
+    - Base logarítmica | Logarithm base {base-logaritmica}
+    - Logaritmo de un producto | Product rule for logarithms {logaritmo-de-un-producto}
+    - Logaritmo de un cociente | Quotient rule for logarithms {logaritmo-de-un-cociente}
+    - Logaritmo de una potencia | Power rule for logarithms {logaritmo-de-una-potencia}
+    - Fórmula de cambio de base | Change of base formula {formula-de-cambio-de-base}
+    - Antilogaritmo | Antilogarithm {antilogaritmo}
+    - Logaritmo natural | Natural logarithm {logaritmo-natural}
+    - Logaritmo binario | Binary logarithm {logaritmo-binario}
+    - Logaritmo decimal | Common logarithm {logaritmo-decimal}
+    - Logaritmo | Logarithm {logaritmo}
+      - Logaritmo como inverso de la potencia | Logarithm {logaritmo-como-inverso-de-la-potencia}
+      - Propiedades de los logaritmos | List of logarithmic identities {propiedades-de-los-logaritmos}
+      - Logaritmo en base dos en computación | Binary logarithm {logaritmo-en-base-dos-en-computacion}
+      - Escalas logarítmicas | Logarithmic scale {escalas-logaritmicas}
+        - Decibelio | Decibel {decibelio}
+        - Escala de Richter | Richter magnitude scale {escala-de-richter}
   - 4 · Crecimiento exponencial | Exponential growth {crecimiento-exponencial}
-    - Factor de crecimiento | Growth factor
-    - Decrecimiento exponencial | Exponential decay
-    - Tasa de crecimiento continuo | Continuous growth rate
-    - Capitalización continua | Continuous compounding
-    - Gráfico semilogarítmico | Semi-log plot
-    - Tiempo de duplicación | Doubling time
-    - Vida media | Half-life
-    - Interés compuesto | Compound interest
+    - Factor de crecimiento | Growth factor {factor-de-crecimiento}
+    - Decrecimiento exponencial | Exponential decay {decrecimiento-exponencial}
+    - Tasa de crecimiento continuo | Continuous growth rate {tasa-de-crecimiento-continuo}
+    - Capitalización continua | Continuous compounding {capitalizacion-continua}
+    - Gráfico semilogarítmico | Semi-log plot {grafico-semilogaritmico}
+    - Tiempo de duplicación | Doubling time {tiempo-de-duplicacion}
+    - Vida media | Half-life {vida-media}
+    - Interés compuesto | Compound interest {interes-compuesto}
   - 5 · Ajustar y contrastar leyes de escala | Scaling laws {ajustar-y-contrastar-leyes-de-escala}
-    - Ley de escala potencial | Power law scaling
-    - Invariancia de escala | Scale invariance
-    - Exponente local | Local scaling exponent
-    - Ajuste en escala logarítmica | Logarithmic regression
-    - Residuos multiplicativos | Multiplicative residuals
-    - Sesgo de retransformación | Retransformation bias
-    - Cambio de régimen | Regime change
-    - Gráfica log-log | Log–log plot
+    - Ley de escala potencial | Power law scaling {ley-de-escala-potencial}
+    - Invariancia de escala | Scale invariance {invariancia-de-escala}
+    - Exponente local | Local scaling exponent {exponente-local}
+    - Ajuste en escala logarítmica | Logarithmic regression {ajuste-en-escala-logaritmica}
+    - Residuos multiplicativos | Multiplicative residuals {residuos-multiplicativos}
+    - Sesgo de retransformación | Retransformation bias {sesgo-de-retransformacion}
+    - Cambio de régimen | Regime change {cambio-de-regimen}
+    - Gráfica log-log | Log–log plot {grafica-log-log}
     - Elasticidad de una función | Elasticity of a function {elasticidad-a02}
-    - Exponente de escala | Scaling exponent
-- Álgebra | Elementary algebra
-  - 1 · Variables y expresiones | Variables and expressions {variables-y-expresiones}
-    - Término algebraico | Algebraic term
-      - Coeficiente numérico | Numerical coefficient
-      - Parte literal | Literal part
-      - Términos semejantes | Like terms
-    - Paréntesis de agrupación | Grouping symbols
-    - Propiedad distributiva | Distributive property
-    - Reducción de términos | Collecting like terms
-    - Variable independiente | Independent variable
-    - Constante | Constant
-    - Coeficiente | Coefficient
-    - Expresión algebraica | Algebraic expression
-      - Evaluación de expresiones | Evaluation
-      - Productos notables | Binomial theorem
-  - 2 · Ecuaciones lineales | Linear equations {ecuaciones-lineales}
-    - Ecuación compatible | Consistent equation
-    - Ecuación incompatible | Inconsistent equation
-    - Identidad algebraica | Algebraic identity
-    - Transformación equivalente | Equivalent equation
-    - Métodos de resolución de sistemas | Linear system methods
-      - Sustitución algebraica | Substitution method
-      - Eliminación por suma | Elimination by addition
-      - Intersección gráfica | Graphical solution
-    - Pendiente de recta | Slope
-    - Ordenada al origen | Y-intercept
-    - Despeje | Solving for a variable
-    - Ecuación | Equation
-      - Ecuación lineal | Linear equation
-        - Propiedades de la igualdad | Equality (mathematics)
-        - Solución de una ecuación | Equation solving
-      - Ecuación cuadrática | Quadratic equation
-        - Factorización | Factorization
-        - Completar el cuadrado | Completing the square
-        - Fórmula general | Quadratic formula
-    - Sistema de ecuaciones | System of equations
-      - Sustitución | System of linear equations
-      - Igualación | System of linear equations
-      - Reducción | Gaussian elimination
-      - Interpretación gráfica | System of linear equations
-  - 3 · Polinomios y factorización | Polynomials and factorization {polinomios-y-factorizacion}
-    - Grado de un polinomio | Degree of a polynomial
-    - Coeficiente principal | Leading coefficient
-    - Factor común | Common factor
-    - Trinomio cuadrado perfecto | Perfect square trinomial
-    - Discriminante cuadrático | Quadratic discriminant
-    - Fórmula cuadrática | Quadratic formula
-    - Raíz polinómica | Root of a polynomial
-    - División sintética | Synthetic division
-    - Diferencia de cuadrados | Difference of two squares
-    - Identidades polinómicas | Polynomial identities
-      - Cuadrado de un binomio | Square of a binomial
-      - Suma de cubos | Sum of cubes
-      - Diferencia de cubos | Difference of cubes
-      - Teorema del resto | Polynomial remainder theorem
-    - Polinomio | Polynomial
-      - Suma y producto de polinomios | Polynomial arithmetic
-      - División de polinomios | Polynomial long division
-      - Regla de Ruffini | Ruffini's rule
-      - Teorema fundamental del álgebra | Fundamental theorem of algebra
-  - 4 · Desigualdades y valores absolutos | Inequalities and absolute value {desigualdades-y-valores-absolutos}
-    - Intervalo cerrado | Closed interval
-    - Semirrecta | Ray (geometry)
-    - Desigualdad estricta | Strict inequality
-    - Inversión del signo de desigualdad | Order reversal
-    - Tabla de signos | Sign chart
-    - Desigualdad compuesta | Compound inequality
-    - Desigualdad triangular | Triangle inequality
-    - Intervalo abierto | Open interval
-    - Desigualdad AM-GM | AM–GM inequality
-    - Inecuación | Inequality (mathematics)
-  - 5 · Comparar cotas algebraicas y numéricas | Algebraic and numerical bounds {comparar-cotas-algebraicas-y-numericas}
-    - Acotación superior | Upper bound
-    - Acotación inferior | Lower bound
-    - Encierro de raíces | Root enclosure
-    - Evaluación de extremos | Endpoint evaluation
-    - Cota de Fujiwara | Fujiwara bound
-    - Propagación de intervalos | Interval propagation
-    - Cota de Cauchy | Cauchy root bound
-    - Aritmética de cotas | Interval extension
-    - Residuo algebraico | Algebraic residual
-- Funciones | Functions
-  - 1 · Dominio y rango | Domain and range {dominio-y-rango}
-    - Argumento de función | Function argument
-    - Valor de función | Function value
-    - Preimagen de un conjunto | Preimage
-    - Gráfica cartesiana | Graph of a function
-    - Prueba de la recta vertical | Vertical line test
-    - Dominio de definición | Domain of a function
-    - Codominio | Codomain
-    - Imagen de una función | Image of a function
-    - Función | Function (mathematics)
-      - Variable independiente y dependiente | Dependent and independent variables
-      - Notación f(x) | Function (mathematics)
-      - Tabla de valores | Function (mathematics)
-      - Función como regla de entrada y salida | Function (mathematics)
-  - 2 · Gráficas y composición | Function graphs and composition {graficas-y-composicion}
-    - Intersecciones con los ejes | Axis intercepts
-    - Crecimiento monótono | Monotonically increasing function
-    - Decrecimiento monótono | Monotonically decreasing function
-    - Periodicidad funcional | Periodic function
-    - Escala horizontal | Horizontal scaling
-    - Composición de funciones | Function composition {composicion-de-funciones-a02}
-    - Traslación de gráfica | Graph translation
-    - Paridad funcional | Even and odd functions
-    - Transformaciones gráficas | Graph transformations
-      - Reflexión axial | Reflection
-      - Dilatación vertical | Vertical stretch
-      - Compresión horizontal | Horizontal compression
-    - Familias de funciones | List of types of functions
-      - Función lineal | Linear function
-      - Función cuadrática | Quadratic function
-      - Función polinómica | Polynomial function
-      - Función racional | Rational function
-      - Función exponencial | Exponential function
-      - Función logarítmica | Logarithm
-      - Funciones trigonométricas | Trigonometric functions
-    - Transformaciones de gráficas | Graph of a function
-      - Desplazamientos | Translation (geometry)
-      - Reflexiones | Reflection (mathematics)
-      - Estiramientos | Scaling (geometry)
-  - 3 · Inversa y funciones por tramos | Inverse and piecewise functions {inversa-y-funciones-por-tramos}
-    - Función definida por partes | Piecewise function
-    - Función piso | Floor function
-    - Función techo | Ceiling function
-    - Parte fraccionaria | Fractional part
-    - Restricción de dominio | Domain restriction
-    - Prueba de la recta horizontal | Horizontal line test
-    - Función escalonada | Step function
-    - Función inversa | Inverse function {funcion-inversa-a02}
-    - Función signo | Sign function
-    - Función | Function (mathematics)
-      - Dominio y codominio | Domain of a function
-      - Función inyectiva | Injective function
-      - Función sobreyectiva | Surjective function
-      - Función biyectiva | Bijection
-  - 4 · Sucesiones y sumatorias | Sequences and summations {sucesiones-y-sumatorias}
-    - Índice de sumación | Summation index
-    - Límite inferior de suma | Lower summation bound
-    - Límite superior de suma | Upper summation bound
-    - Suma vacía | Empty sum
-    - Reindexación de sumas | Reindexing a sum
-    - Suma geométrica finita | Finite geometric series {suma-geometrica-finita-ref-1}
-    - Progresión aritmética | Arithmetic progression
-    - Progresión geométrica | Geometric progression
-    - Suma telescópica | Telescoping series
-    - Sucesión | Sequence
-      - Término general | Sequence
-      - Sucesiones recursivas | Recurrence relation
-      - Notación sigma | Summation
-      - Sucesión de Fibonacci | Fibonacci sequence
-  - 5 · Estimar una tasa de crecimiento | Growth rate estimation {estimar-una-tasa-de-crecimiento}
-    - Cociente incremental | Difference quotient {cociente-incremental-ref-1}
-    - Grado de crecimiento polinómico | Polynomial growth rate
-    - Tasa de variación relativa | Relative rate of change
-    - Comparación por cociente de funciones | Ratio comparison
-    - Extrapolación lineal | Linear extrapolation
-    - Extrapolación exponencial | Exponential extrapolation
-    - Tasa media de cambio | Average rate of change
-    - Cociente de términos | Successive ratio
-    - Equivalencia asintótica | Asymptotic equivalence
-- Geometría | Geometry
-  - 1 · Puntos y distancias | Points and distances {puntos-y-distancias}
-    - Ejes cartesianos | Cartesian axes
-      - Abscisa | Abscissa
-      - Ordenada | Ordinate
-      - Origen de coordenadas | Origin (mathematics)
-    - Vector desplazamiento | Displacement vector
-    - Distancia de punto a recta | Distance from a point to a line
-    - Distancia entre puntos | Distance formula
-    - Distancia euclídea | Euclidean distance {distancia-euclidea-a02}
-    - Punto medio | Midpoint
-    - Teorema de Pitágoras | Pythagorean theorem
-    - Plano cartesiano | Cartesian coordinate system
-      - Cuadrantes | Quadrant (plane geometry)
-      - Pendiente de una recta | Slope
-      - Ecuación de la recta | Linear equation
-    - Figuras planas | Shape
-      - Triángulos | Triangle
-      - Círculo y circunferencia | Circle
-      - Perímetro y área | Area
-  - 2 · Ángulos y trigonometría | Angles and trigonometry {angulos-y-trigonometria}
-    - Circunferencia unitaria | Unit circle
-    - Conversión entre grados y radianes | Degree–radian conversion
-    - Razones recíprocas | Reciprocal trigonometric functions
-      - Secante | Secant
-      - Cosecante | Cosecant
-      - Cotangente | Cotangent
-    - Radián | Radian
-    - Seno | Sine
-    - Coseno | Cosine
-    - Tangente | Tangent
-    - Identidades trigonométricas | Trigonometric identities
-      - Identidad pitagórica | Pythagorean trigonometric identity
-      - Ángulo doble | Double-angle formula
-      - Ángulo mitad | Half-angle formula
-      - Suma de ángulos | Angle addition formula
-    - Trigonometría | Trigonometry
-      - Razones en el triángulo rectángulo | Trigonometric functions
-      - Ley de senos | Law of sines
-      - Ley de cosenos | Law of cosines
-  - 3 · Coordenadas polares | Polar coordinates {coordenadas-polares}
-    - Polo de coordenadas | Polar origin
-    - Eje polar | Polar axis
-    - Conversión a cartesianas | Polar to Cartesian conversion
-    - Radio negativo | Negative radius
-    - Equivalencia angular | Angular equivalence
-    - Curvas polares | Polar curves
-      - Cardioide | Cardioid
-      - Espiral de Arquímedes | Archimedean spiral
-    - Radio polar | Polar radius
-    - Ángulo polar | Polar angle
-    - Función atan2 | Atan2
-    - Radio polar negativo | Negative polar radius {radio-polar-negativo}
-    - Equivalencia de ángulos coterminales | Coterminal angle equivalence {equivalencia-de-angulos-coterminales}
-  - 4 · Números complejos y rotación | Complex numbers and rotation {numeros-complejos-y-rotacion}
-    - Unidad imaginaria | Imaginary unit
-    - Parte real | Real part
-    - Parte imaginaria | Imaginary part
-    - Módulo complejo | Complex modulus {modulo-complejo-ref-1}
-    - Argumento complejo | Argument (complex analysis) {argumento-complejo-ref-1}
-    - Forma polar compleja | Polar form of a complex number
-    - Raíces de la unidad | Root of unity
-    - Conjugado complejo | Complex conjugate
-    - Fórmula de Euler compleja | Euler's formula
-    - Teorema de De Moivre | De Moivre's formula
-    - Números complejos | Complex number
-  - 5 · Cuantificar error de transformaciones | Error of geometric transformations {cuantificar-error-de-transformaciones}
-    - Error de ida y vuelta | Round-trip error
-    - Ambigüedad de cuadrante | Quadrant ambiguity
-    - Discontinuidad de fase | Phase discontinuity
-    - Desenvoltura de fase | Phase unwrapping
-    - Deriva de escala | Scale drift
-    - Error de ortogonalidad | Orthogonality error
-    - Error angular | Angular error
-    - Deriva de orientación | Orientation drift
-    - Distorsión métrica | Metric distortion
+    - Exponente de escala | Scaling exponent {exponente-de-escala}
+
+
+- Sentido numérico y cálculo elemental | Number sense and elementary arithmetic {sentido-numerico-y-calculo-elemental-lt02}
+  - 1 · Conteo y representación | Counting and representation {conteo-y-representacion-lt02}
+    - Conteo por agrupaciones | Counting by grouping {conteo-por-agrupaciones-lt02}
+    - Composición de números en base diez | Base-ten composition {composicion-de-numeros-en-base-diez-lt02}
+  - 2 · Operaciones y estimación | Operations and estimation {operaciones-y-estimacion-lt02}
+    - Estrategia de compensación aritmética | Arithmetic compensation {estrategia-de-compensacion-aritmetica-lt02}
+    - Cálculo mental por descomposición | Mental arithmetic by decomposition {calculo-mental-por-descomposicion-lt02}
+  - 3 · Razones y proporcionalidad | Ratios and proportionality {razones-y-proporcionalidad-lt02}
+    - Tasa por unidad | Unit rate {tasa-por-unidad-lt02}
+    - Tabla de proporcionalidad | Proportionality table {tabla-de-proporcionalidad-lt02}
+  - 4 · Medición y aplicaciones | Measurement and applications {medicion-y-aplicaciones-lt02}
+    - Conversión de unidades compuestas | Compound unit conversion {conversion-de-unidades-compuestas-lt02}
+    - Estimación de órdenes de magnitud | Order of magnitude estimation {estimacion-de-ordenes-de-magnitud-lt02}
+  - 5 · Verificación aritmética | Arithmetic verification {verificacion-aritmetica-lt02}
+    - Comprobación por operación inversa | Inverse operation check {comprobacion-por-operacion-inversa-lt02}
+    - Análisis de errores de cálculo mental | Mental calculation error analysis {analisis-de-errores-de-calculo-mental-lt02}

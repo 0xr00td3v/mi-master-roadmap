@@ -78,7 +78,7 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - Precedencia y asociatividad | Order of operations
       - Operadores a nivel de bits | Bitwise operations in C
         - Máscaras de bits | Mask (computing)
-        - Desplazamientos | Bit shift
+        - Desplazamientos | Bit shift {desplazamientos-operadores-a-nivel-de-bits}
       - Operador sizeof | Sizeof
       - Operador coma | Comma operator
       - Operador condicional | Ternary conditional operator
@@ -93,7 +93,7 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - inttypes.h | inttypes.h
     - Especificador de precisión de printf | Printf precision specifier {especificador-de-precision-de-printf}
   - 2 · Funciones y alcance | Functions and scope {funciones-y-alcance}
-    - Funciones | Function (computer programming)
+    - Funciones | Function (computer programming) {funciones-funciones-y-alcance}
       - Declaración y definición | Declaration (computer programming)
       - Prototipo de función | Function prototype
       - Paso por valor | Evaluation strategy

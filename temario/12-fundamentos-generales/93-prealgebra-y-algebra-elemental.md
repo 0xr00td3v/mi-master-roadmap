@@ -1,0 +1,107 @@
+---
+area: 93
+base: 02
+materiales: 869, 742, 873, 746, 753
+prueba: Selecciona un problema de esta rama, documenta las fuentes y verifica el procedimiento de forma independiente.
+---
+# Preálgebra y álgebra elemental | Prealgebra and elementary algebra {prealgebra-y-algebra-elemental-lt93}
+
+- Álgebra | Elementary algebra {algebra}
+  - 1 · Variables y expresiones | Variables and expressions {variables-y-expresiones}
+    - Término algebraico | Algebraic term {termino-algebraico}
+      - Coeficiente numérico | Numerical coefficient {coeficiente-numerico}
+      - Parte literal | Literal part {parte-literal}
+      - Términos semejantes | Like terms {terminos-semejantes}
+    - Paréntesis de agrupación | Grouping symbols {parentesis-de-agrupacion}
+    - Propiedad distributiva | Distributive property {propiedad-distributiva-variables-y-expresiones}
+    - Reducción de términos | Collecting like terms {reduccion-de-terminos}
+    - Variable independiente | Independent variable {variable-independiente}
+    - Constante | Constant {constante}
+    - Coeficiente | Coefficient {coeficiente}
+    - Expresión algebraica | Algebraic expression {expresion-algebraica}
+      - Evaluación de expresiones | Evaluation {evaluacion-de-expresiones}
+      - Productos notables | Binomial theorem {productos-notables}
+  - 2 · Ecuaciones lineales | Linear equations {ecuaciones-lineales}
+    - Ecuación compatible | Consistent equation {ecuacion-compatible}
+    - Ecuación incompatible | Inconsistent equation {ecuacion-incompatible}
+    - Identidad algebraica | Algebraic identity {identidad-algebraica}
+    - Transformación equivalente | Equivalent equation {transformacion-equivalente}
+    - Métodos de resolución de sistemas | Linear system methods {metodos-de-resolucion-de-sistemas}
+      - Sustitución algebraica | Substitution method {sustitucion-algebraica}
+      - Eliminación por suma | Elimination by addition {eliminacion-por-suma}
+      - Intersección gráfica | Graphical solution {interseccion-grafica}
+    - Pendiente de recta | Slope {pendiente-de-recta}
+    - Ordenada al origen | Y-intercept {ordenada-al-origen}
+    - Despeje | Solving for a variable {despeje}
+    - Ecuación | Equation {ecuacion}
+      - Ecuación lineal | Linear equation {ecuacion-lineal}
+        - Propiedades de la igualdad | Equality (mathematics) {propiedades-de-la-igualdad}
+        - Solución de una ecuación | Equation solving {solucion-de-una-ecuacion}
+      - Ecuación cuadrática | Quadratic equation {ecuacion-cuadratica}
+        - Factorización | Factorization {factorizacion}
+        - Completar el cuadrado | Completing the square {completar-el-cuadrado}
+        - Fórmula general | Quadratic formula {formula-general}
+    - Sistema de ecuaciones | System of equations {sistema-de-ecuaciones}
+      - Sustitución | System of linear equations {sustitucion}
+      - Igualación | System of linear equations {igualacion}
+      - Reducción | Gaussian elimination {reduccion}
+      - Interpretación gráfica | System of linear equations {interpretacion-grafica}
+  - 3 · Polinomios y factorización | Polynomials and factorization {polinomios-y-factorizacion}
+    - Grado de un polinomio | Degree of a polynomial {grado-de-un-polinomio}
+    - Coeficiente principal | Leading coefficient {coeficiente-principal}
+    - Factor común | Common factor {factor-comun}
+    - Trinomio cuadrado perfecto | Perfect square trinomial {trinomio-cuadrado-perfecto}
+    - Discriminante cuadrático | Quadratic discriminant {discriminante-cuadratico}
+    - Fórmula cuadrática | Quadratic formula {formula-cuadratica}
+    - Raíz polinómica | Root of a polynomial {raiz-polinomica}
+    - División sintética | Synthetic division {division-sintetica}
+    - Diferencia de cuadrados | Difference of two squares {diferencia-de-cuadrados}
+    - Identidades polinómicas | Polynomial identities {identidades-polinomicas}
+      - Cuadrado de un binomio | Square of a binomial {cuadrado-de-un-binomio}
+      - Suma de cubos | Sum of cubes {suma-de-cubos}
+      - Diferencia de cubos | Difference of cubes {diferencia-de-cubos}
+      - Teorema del resto | Polynomial remainder theorem {teorema-del-resto}
+    - Polinomio | Polynomial {polinomio}
+      - Suma y producto de polinomios | Polynomial arithmetic {suma-y-producto-de-polinomios}
+      - División de polinomios | Polynomial long division {division-de-polinomios}
+      - Regla de Ruffini | Ruffini's rule {regla-de-ruffini}
+      - Teorema fundamental del álgebra | Fundamental theorem of algebra {teorema-fundamental-del-algebra}
+  - 4 · Desigualdades y valores absolutos | Inequalities and absolute value {desigualdades-y-valores-absolutos}
+    - Intervalo cerrado | Closed interval {intervalo-cerrado}
+    - Semirrecta | Ray (geometry) {semirrecta}
+    - Desigualdad estricta | Strict inequality {desigualdad-estricta}
+    - Inversión del signo de desigualdad | Order reversal {inversion-del-signo-de-desigualdad}
+    - Tabla de signos | Sign chart {tabla-de-signos}
+    - Desigualdad compuesta | Compound inequality {desigualdad-compuesta}
+    - Desigualdad triangular | Triangle inequality {desigualdad-triangular}
+    - Intervalo abierto | Open interval {intervalo-abierto}
+    - Desigualdad AM-GM | AM–GM inequality {desigualdad-am-gm}
+    - Inecuación | Inequality (mathematics) {inecuacion}
+  - 5 · Comparar cotas algebraicas y numéricas | Algebraic and numerical bounds {comparar-cotas-algebraicas-y-numericas}
+    - Acotación superior | Upper bound {acotacion-superior}
+    - Acotación inferior | Lower bound {acotacion-inferior}
+    - Encierro de raíces | Root enclosure {encierro-de-raices}
+    - Evaluación de extremos | Endpoint evaluation {evaluacion-de-extremos}
+    - Cota de Fujiwara | Fujiwara bound {cota-de-fujiwara}
+    - Propagación de intervalos | Interval propagation {propagacion-de-intervalos}
+    - Cota de Cauchy | Cauchy root bound {cota-de-cauchy}
+    - Aritmética de cotas | Interval extension {aritmetica-de-cotas}
+    - Residuo algebraico | Algebraic residual {residuo-algebraico}
+
+
+- Expresiones, ecuaciones e inecuaciones | Expressions equations and inequalities {expresiones-ecuaciones-e-inecuaciones-lt93}
+  - 1 · Lenguaje algebraico | Algebraic language {lenguaje-algebraico-lt93}
+    - Término semejante | Like term {termino-semejante-lt93}
+    - Sustitución de una expresión algebraica | Algebraic substitution {sustitucion-de-una-expresion-algebraica-lt93}
+  - 2 · Ecuaciones y sistemas elementales | Elementary equations and systems {ecuaciones-y-sistemas-elementales-lt93}
+    - Ecuación literal | Literal equation {ecuacion-literal-lt93}
+    - Despeje de fórmulas | Rearranging formulas {despeje-de-formulas-lt93}
+  - 3 · Polinomios, fracciones algebraicas y radicales | Polynomials rational expressions and radicals {polinomios-fracciones-algebraicas-y-radicales-lt93}
+    - Restricción del dominio de una expresión racional | Rational expression domain restriction {restriccion-del-dominio-de-una-expresion-racional-lt93}
+    - Racionalización de denominadores | Denominator rationalization {racionalizacion-de-denominadores-lt93}
+  - 4 · Ecuaciones no lineales e inecuaciones | Nonlinear equations and inequalities {ecuaciones-no-lineales-e-inecuaciones-lt93}
+    - Ecuación bicuadrada | Biquadratic equation {ecuacion-bicuadrada-lt93}
+    - Sistema de inecuaciones no lineales | Nonlinear inequalities system {sistema-de-inecuaciones-no-lineales-lt93}
+  - 5 · Validación algebraica | Algebraic validation {validacion-algebraica-lt93}
+    - Solución extraña de una ecuación radical | Extraneous radical equation solution {solucion-extrana-de-una-ecuacion-radical-lt93}
+    - Equivalencia de transformaciones algebraicas | Equivalence of algebraic transformations {equivalencia-de-transformaciones-algebraicas-lt93}

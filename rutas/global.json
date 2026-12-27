@@ -37,15 +37,29 @@
       "titulo": "Matemáticas necesarias",
       "esenciales": [
         "aritmetica-algebra-y-funciones",
+        "prealgebra-y-algebra-elemental-lt93",
+        "funciones-y-precalculo-lt94",
+        "geometria-trigonometria-y-precalculo",
+        "trigonometria-lt95",
         "matematica-discreta-y-algebra-abstracta",
-        "calculo-y-analisis",
         "algebra-lineal-y-geometria",
+        "calculo-y-analisis",
+        "calculo-multivariable-y-vectorial-lt97",
         "probabilidad-estadistica-y-causalidad"
       ],
       "ampliaciones": [
+        "teoria-de-numeros-y-computacion-simbolica",
+        "algebra-abstracta-y-geometrica-lt96",
+        "ecuaciones-diferenciales-y-problemas-de-frontera-lt98",
         "analisis-y-estructuras-avanzadas",
+        "topologia-y-geometria-avanzada-lt100",
+        "algebra-computacional-y-calculo-simbolico-lt99",
+        "metodos-numericos-y-computacion-cientifica-lt101",
         "optimizacion-y-computacion-cientifica",
-        "geometria-trigonometria-y-precalculo",
+        "modelado-matematico-simulacion-y-sistemas-complejos-lt102",
+        "matematicas-aplicadas-lt103",
+        "teoria-de-categorias-y-composicionalidad-lt104",
+        "matematicas-de-la-inteligencia-artificial-lt105",
         "estadistica-descriptiva-y-alfabetizacion-de-datos"
       ],
       "fuentes": [
@@ -53,7 +67,19 @@
         "222",
         "547",
         "729",
-        "730"
+        "730",
+        "784",
+        "869",
+        "742",
+        "876",
+        "829",
+        "797",
+        "765",
+        "788",
+        "817",
+        "774",
+        "811",
+        "849"
       ]
     },
     {
@@ -86,7 +112,6 @@
       ],
       "ampliaciones": [
         "compiladores-interpretes-y-entornos-de-ejecucion",
-        "teoria-de-numeros-y-computacion-simbolica",
         "lenguajes-de-programacion",
         "teoria-de-juegos-algoritmica-y-economia-computacional",
         "vlsi-y-automatizacion-del-diseno-electronico"

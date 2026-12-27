@@ -86,7 +86,7 @@ def informes():
                f"Hay {len(directas)} temas con referencias seleccionadas y {len(menciones)} con coincidencias de texto en {len(docs)} PDF ({sum(d[0] for d in docs.values())} páginas). Al descontar solapamientos quedan {len(set(directas)|set(menciones))} temas distintos. La comparación usa palabras inglesas consecutivas normalizadas. Comprueba el contexto y la edición antes de citar.", "",
                f"Se encontraron enlaces específicos o menciones en {len(cubiertos)} de {len(subtemas)} subtemas. Las fuentes generales de área se excluyen. La última columna indica cuántas entradas de cada matriz remiten al área.", "",
                "| Área | Bases transitivas incluidas | Temas con referencia | Temas con menciones | Subtemas con alguna pista | Matrices |", "| --- | ---: | ---: | ---: | ---: | --- |"]
-    for a,v in sorted(areas.items()):
+    for a,v in sorted(areas.items(), key=lambda par: int(par[0])):
         ids = set(por_area[a])
         mx = " · ".join(f"[{m}](matrices/{m}.md) {num}" for m,num in sorted(matrices[a].items()))
         informe.append(f'| {a} · {v["t"]} | {len(previas[a])} | {len(ids & directas.keys())} | {len(ids & menciones.keys())} | {len(ids & cubiertos)}/{len(ids & subtemas)} | {mx or "Sin destino"} |')

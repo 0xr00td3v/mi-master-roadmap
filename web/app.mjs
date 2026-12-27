@@ -270,7 +270,7 @@ function fuentesDelTema(t) {
 function contenido(k) {
   const t = T[k]
   if (t.k === 'grupo') {
-    return t.h.length ? '<h2>Temario</h2>'+listaRamas(t.h)+(k==='atlas-fundamentos' ? '<h2>Recorrido temático</h2><p><a href="#/-/aprendizaje?vista=recorridos&recorrido=materia-procesador">De la materia al procesador</a></p>' : '') : ''
+    return t.h.length ? '<h2>Temario</h2>'+listaRamas(t.h)+(k==='atlas-matematicas' ? '<h2>Bibliografía</h2><p><a href="#/-/matematicas-libretexts">Índice de libros y estanterías de LibreTexts</a></p>' : '')+(k==='atlas-fundamentos' ? '<h2>Recorrido temático</h2><p><a href="#/-/aprendizaje?vista=recorridos&recorrido=materia-procesador">De la materia al procesador</a></p>' : '') : ''
   }
   if (t.k === 'area') {
     const filas = t.h.map((s) => {

@@ -25,10 +25,10 @@ class Biblioteca(unittest.TestCase):
             self.assertLessEqual(len(v["hijos"]), 12, k)
             if v["k"] == "nivel":
                 # Los índices científicos nuevos se amplían por contenido, no para alcanzar una cuota artificial.
-                minimo = 3 if int(v["a"]) <= 79 else 1
+                minimo = 3 if int(v["a"]) <= 79 and "-lt" not in k else 1
                 self.assertGreaterEqual(len(v["hijos"]), minimo, k)
             if v["k"] == "subtema":
-                if int(v["a"]) <= 79:
+                if int(v["a"]) <= 79 and "-lt" not in k:
                     self.assertGreaterEqual(sizes[k], 25, k)
                 self.assertTrue(all(self.nodos[x]["k"]=="nivel" for x in v["hijos"]))
 

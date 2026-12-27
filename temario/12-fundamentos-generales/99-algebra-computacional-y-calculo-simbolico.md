@@ -1,0 +1,144 @@
+---
+area: 99
+base: 96, 50
+materiales: 755, 797, 811, 763, 805, 812
+prueba: Selecciona un problema de esta rama, documenta las fuentes y verifica el procedimiento de forma independiente.
+---
+# Álgebra computacional y cálculo simbólico | Computational algebra and symbolic computation {algebra-computacional-y-calculo-simbolico-lt99}
+
+- Polinomios multivariantes | Multivariate polynomial {polinomios-multivariantes}
+  - 1 · Monomios | Monomial {monomios}
+    - Multiíndice | Multi-index {multiindice}
+    - Grado total | Total degree {grado-total}
+    - Multigrado | Multidegree {multigrado}
+    - Coeficiente líder | Leading coefficient {coeficiente-lider}
+  - 2 · Orden de términos | Monomial order {orden-de-terminos}
+    - Orden lexicográfico | Lexicographic order {orden-lexicografico}
+    - Grlex | Grlex {grlex}
+    - Grevlex | Grevlex {grevlex}
+    - Monomio líder | Leading monomial {monomio-lider}
+  - 3 · Ideales polinómicos | Polynomial ideal {ideales-polinomicos}
+    - Ideal principal | Principal ideal {ideal-principal}
+    - Ideal monomial | Monomial ideal {ideal-monomial}
+    - Ideal radical | Radical ideal {ideal-radical}
+    - Ideal de eliminación | Elimination ideal {ideal-de-eliminacion}
+  - 4 · Bases de Gröbner | Gröbner basis {bases-de-grobner}
+    - S-polinomio | S-polynomial {s-polinomio}
+    - Criterio de Buchberger | Buchberger criterion {criterio-de-buchberger}
+    - Base reducida | Reduced Gröbner basis {base-reducida}
+    - Base universal | Universal Gröbner basis {base-universal}
+  - 5 · Comparar formas normales polinómicas | Polynomial normal forms {comparar-formas-normales-polinomicas}
+    - División multivariante | Multivariate polynomial division {division-multivariante}
+    - Resto reducido | Reduced remainder {resto-reducido}
+    - Forma normal de Gröbner | Gröbner normal form {forma-normal-de-grobner}
+    - Polinomios estándar | Standard monomials {polinomios-estandar}
+
+- Cálculo simbólico | Symbolic computation {calculo-simbolico}
+  - 1 · Expresiones simbólicas | Symbolic expression {expresiones-simbolicas}
+    - Árbol simbólico | Symbolic expression tree {arbol-simbolico}
+    - Variable simbólica | Symbolic variable {variable-simbolica}
+    - Constante simbólica | Symbolic constant {constante-simbolica}
+    - Operador formal | Formal operator {operador-formal}
+  - 2 · Sustitución | Substitution (logic) {sustitucion-calculo-simbolico}
+    - Sustitución simultánea | Simultaneous substitution {sustitucion-simultanea}
+    - Sustitución secuencial | Sequential substitution {sustitucion-secuencial}
+    - Patrón simbólico | Symbolic pattern {patron-simbolico}
+    - Renombrado alfa | Alpha conversion {renombrado-alfa}
+  - 3 · Derivación simbólica | Symbolic differentiation {derivacion-simbolica}
+    - Derivada formal | Formal derivative {derivada-formal}
+    - Diferencial simbólico | Symbolic differential {diferencial-simbolico}
+    - Regla de Leibniz generalizada | General Leibniz rule {regla-de-leibniz-generalizada}
+    - Derivada no evaluada | Unevaluated derivative {derivada-no-evaluada}
+  - 4 · Integración simbólica | Symbolic integration {integracion-simbolica}
+    - Algoritmo de Risch | Risch algorithm {algoritmo-de-risch}
+    - Reducción de Hermite | Hermite reduction {reduccion-de-hermite}
+    - Integración racional | Rational function integration {integracion-racional}
+    - Integración heurística | Heuristic integration {integracion-heuristica}
+  - 5 · Validar antiderivadas | Antiderivative verification {validar-antiderivadas}
+    - Constante de integración | Constant of integration {constante-de-integracion}
+    - Corte de rama | Branch cut {corte-de-rama}
+    - Identidad funcional | Functional identity {identidad-funcional}
+    - Supuestos de dominio | Domain assumptions {supuestos-de-dominio}
+
+- Álgebra computacional | Computational algebra {algebra-computacional}
+  - 1 · Coeficientes exactos | Exact coefficients {coeficientes-exactos}
+    - Coeficiente entero | Integer coefficient {coeficiente-entero}
+    - Coeficiente racional | Rational coefficient {coeficiente-racional}
+    - Número algebraico | Algebraic number {numero-algebraico}
+    - Número trascendente | Transcendental number {numero-trascendente}
+  - 2 · Anillos de polinomios | Polynomial ring {anillos-de-polinomios}
+    - Contenido polinómico | Polynomial content {contenido-polinomico}
+    - Parte primitiva | Primitive part {parte-primitiva}
+    - Polinomio mónico | Monic polynomial {polinomio-monico}
+    - Polinomio de Laurent | Laurent polynomial {polinomio-de-laurent}
+  - 3 · Series formales | Formal power series {series-formales}
+    - Serie formal de potencias | Formal power series {serie-formal-de-potencias}
+    - Serie de Puiseux | Puiseux series {serie-de-puiseux}
+    - Composición formal | Formal composition {composicion-formal}
+    - Reversión de series | Series reversion {reversion-de-series}
+    - Truncamiento de una serie formal | Formal series truncation {truncamiento-de-una-serie-formal}
+    - Composición de series formales | Formal power series composition {composicion-de-series-formales}
+  - 4 · Álgebras de operadores | Operator algebra {algebras-de-operadores}
+    - Álgebra de Weyl | Weyl algebra {algebra-de-weyl}
+    - Operador de desplazamiento | Shift operator {operador-de-desplazamiento}
+    - Operador diferencial | Differential operator {operador-diferencial}
+    - Álgebra de Ore | Ore algebra {algebra-de-ore}
+  - 5 · Medir crecimiento de expresiones | Expression swell {medir-crecimiento-de-expresiones}
+    - Expansión simbólica | Symbolic expansion {expansion-simbolica}
+    - Forma factorizada | Factored form {forma-factorizada}
+    - Subexpresión común | Common subexpression {subexpresion-comun}
+    - Hinchamiento de expresiones | Expression swell {hinchamiento-de-expresiones}
+
+- Aritmética multiprecisión | Arbitrary-precision arithmetic {aritmetica-multiprecision}
+  - 1 · Enteros largos | Arbitrary-precision integer {enteros-largos}
+    - Palabra multiprecisión | Limb {palabra-multiprecision}
+    - Signo y magnitud | Signed magnitude {signo-y-magnitud-a50}
+    - Propagación de acarreo | Carry propagation {propagacion-de-acarreo}
+    - GMP | GMP {gmp}
+  - 2 · Racionales exactos | Rational number {racionales-exactos}
+    - Forma irreducible | Lowest terms {forma-irreducible}
+    - Denominador común | Common denominator {denominador-comun}
+    - Cociente exacto | Exact quotient {cociente-exacto}
+    - mpq_t | mpq_t {mpq-t}
+  - 3 · Redondeo dirigido | Directed rounding {redondeo-dirigido}
+    - Redondeo hacia cero | Round toward zero {redondeo-hacia-cero}
+    - Redondeo hacia arriba | Round upward {redondeo-hacia-arriba}
+    - Redondeo hacia abajo | Round downward {redondeo-hacia-abajo}
+    - MPFR | MPFR {mpfr}
+  - 4 · Aritmética de intervalos | Interval arithmetic {aritmetica-de-intervalos}
+    - Extremo izquierdo | Left endpoint {extremo-izquierdo}
+    - Extremo derecho | Right endpoint {extremo-derecho}
+    - Envolvente intervalar | Interval hull {envolvente-intervalar}
+    - MPFI | MPFI {mpfi}
+  - 5 · Certificar cotas numéricas | Validated numerics {certificar-cotas-numericas}
+    - Aritmética de bolas | Ball arithmetic {aritmetica-de-bolas}
+    - Arb | Arb {arb}
+    - Redondeo exterior | Outward rounding {redondeo-exterior}
+    - Problema de dependencia | Dependency problem {problema-de-dependencia}
+
+- Software matemático | Mathematical software {software-matematico}
+  - 1 · Cuadernos interactivos | Notebook interface {cuadernos-interactivos}
+    - JupyterLab | JupyterLab {jupyterlab}
+    - Maxima | Maxima {maxima}
+    - Mathematica | Mathematica {mathematica}
+    - Maple | Maple {maple}
+  - 2 · SymPy | SymPy {sympy}
+    - Symbol | Symbol {symbol}
+    - sympify | sympify {sympify}
+    - lambdify | lambdify {lambdify}
+    - srepr | srepr {srepr}
+  - 3 · SageMath | SageMath {sagemath}
+    - Sage IntegerRing | Sage IntegerRing {sage-integerring}
+    - Sage PolynomialRing | Sage PolynomialRing {sage-polynomialring}
+    - Sage Parent | Sage Parent {sage-parent}
+    - Sage Category | Sage Category {sage-category}
+  - 4 · Sistemas de álgebra computacional | Computer algebra system {sistemas-de-algebra-computacional}
+    - GAP | GAP {gap}
+    - Singular | Singular {singular}
+    - Macaulay2 | Macaulay2 {macaulay2}
+    - GiNaC | GiNaC {ginac}
+  - 5 · Comparar simplificadores | Expression simplification {comparar-simplificadores}
+    - cancel | cancel {cancel}
+    - together | together {together}
+    - trigsimp | trigsimp {trigsimp}
+    - powsimp | powsimp {powsimp}

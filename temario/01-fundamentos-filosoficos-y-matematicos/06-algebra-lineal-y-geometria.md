@@ -1,182 +1,202 @@
 ---
 area: 06
-base: 02
+base: 93
 prueba: Reconstruye una imagen en escala de grises con tres rangos de SVD. Compara memoria y error.
-materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 363, 364, 367, 368
+materiales: 70, 72, 69, 339, 349, 350, 351, 352, 353, 354, 355, 356, 359, 360, 363, 364, 367, 368, 765, 766, 771, 772, 769
 ---
-# Álgebra lineal y geometría | Linear algebra and geometry
+# Álgebra lineal y matricial | Linear and matrix algebra {algebra-lineal-y-geometria}
 
-- Vectores | Vectors
+- Vectores | Vectors {vectores}
   - 1 · Coordenadas y normas | Coordinates and norms {coordenadas-y-normas}
-    - Norma uno | Manhattan norm
-    - Norma dos | Euclidean norm
-    - Norma infinito | Maximum norm
-    - Combinación lineal | Linear combination
-    - Norma | Norm (mathematics)
-    - Norma vectorial | Norm (mathematics)
+    - Norma uno | Manhattan norm {norma-uno}
+    - Norma dos | Euclidean norm {norma-dos}
+    - Norma infinito | Maximum norm {norma-infinito}
+    - Combinación lineal | Linear combination {combinacion-lineal}
+    - Norma | Norm (mathematics) {norma}
+    - Norma vectorial | Norm (mathematics) {norma-vectorial}
   - 2 · Producto interno | Inner product {producto-interno}
-    - Desigualdad de Cauchy-Schwarz | Cauchy–Schwarz inequality
-    - Ángulo entre vectores | Vector angle
-    - Producto escalar | Dot product
-    - Producto vectorial | Cross product
-    - Espacio con producto interno | Inner product space
+    - Desigualdad de Cauchy-Schwarz | Cauchy–Schwarz inequality {desigualdad-de-cauchy-schwarz}
+    - Ángulo entre vectores | Vector angle {angulo-entre-vectores}
+    - Producto escalar | Dot product {producto-escalar}
+    - Producto vectorial | Cross product {producto-vectorial}
+    - Espacio con producto interno | Inner product space {espacio-con-producto-interno}
   - 3 · Bases e independencia | Basis and linear independence {bases-e-independencia}
-    - Envolvente lineal | Linear span
-    - Base canónica | Standard basis
-    - Independencia lineal | Linear independence
-    - Base | Basis (linear algebra)
+    - Envolvente lineal | Linear span {envolvente-lineal}
+    - Base canónica | Standard basis {base-canonica}
+    - Independencia lineal | Linear independence {independencia-lineal}
+    - Base | Basis (linear algebra) {base}
     - Lema de intercambio de Steinitz | Steinitz exchange lemma {lema-de-intercambio-de-steinitz}
     - Extensión de un conjunto linealmente independiente | Basis extension theorem {extension-de-un-conjunto-linealmente-independiente}
   - 4 · Espacios duales | Dual spaces {espacios-duales}
-    - Funcional lineal | Linear form
-    - Base dual | Dual basis
-    - Bidual | Double dual
-    - Distancia euclídea | Euclidean distance
-    - Dimensión | Dimension (vector space)
-    - Espacio dual | Dual space
+    - Funcional lineal | Linear form {funcional-lineal}
+    - Base dual | Dual basis {base-dual}
+    - Bidual | Double dual {bidual}
+    - Distancia euclídea | Euclidean distance {distancia-euclidea}
+    - Dimensión | Dimension (vector space) {dimension}
+    - Espacio dual | Dual space {espacio-dual}
   - 5 · Comparar geometrías de representación | Geometry of representations {comparar-geometrias-de-representacion}
-    - Similitud coseno | Cosine similarity
-    - Distancia de Mahalanobis | Mahalanobis distance
-    - Distancia de Minkowski | Minkowski distance
-    - Vector | Vector (mathematics and physics)
-    - Espacio vectorial | Vector space
-    - Subespacio vectorial | Linear subspace
-- Matrices | Matrices
+    - Similitud coseno | Cosine similarity {similitud-coseno}
+    - Distancia de Mahalanobis | Mahalanobis distance {distancia-de-mahalanobis}
+    - Distancia de Minkowski | Minkowski distance {distancia-de-minkowski}
+    - Vector | Vector (mathematics and physics) {vector}
+    - Espacio vectorial | Vector space {espacio-vectorial}
+    - Subespacio vectorial | Linear subspace {subespacio-vectorial}
+
+- Matrices | Matrices {matrices}
   - 1 · Filas y columnas | Rows and columns {filas-y-columnas}
-    - Matriz fila | Row vector
-    - Matriz columna | Column vector
-    - Diagonal principal | Main diagonal
-    - Matriz | Matrix (mathematics)
-    - Multiplicación de matrices | Matrix multiplication
-    - Traza | Trace (linear algebra)
+    - Matriz fila | Row vector {matriz-fila}
+    - Matriz columna | Column vector {matriz-columna}
+    - Diagonal principal | Main diagonal {diagonal-principal}
+    - Matriz | Matrix (mathematics) {matriz}
+    - Multiplicación de matrices | Matrix multiplication {multiplicacion-de-matrices}
+    - Traza | Trace (linear algebra) {traza}
   - 2 · Producto y transpuesta | Matrix product and transpose {producto-y-transpuesta}
-    - Producto de Hadamard | Hadamard product
-    - Transpuesta conjugada | Conjugate transpose
-    - Determinante | Determinant
-    - Matriz inversa | Invertible matrix
-    - Matriz transpuesta | Transpose
+    - Producto de Hadamard | Hadamard product {producto-de-hadamard}
+    - Transpuesta conjugada | Conjugate transpose {transpuesta-conjugada}
+    - Determinante | Determinant {determinante}
+    - Matriz inversa | Invertible matrix {matriz-inversa}
+    - Matriz transpuesta | Transpose {matriz-transpuesta}
   - 3 · Rango y núcleo | Rank and kernel {rango-y-nucleo}
-    - Nulidad | Nullity
-    - Espacio columna | Column space
-    - Teorema rango-nulidad | Rank–nullity theorem
-    - Matriz identidad | Identity matrix
-    - Rango de una matriz | Rank (linear algebra)
-    - Núcleo | Kernel (linear algebra)
+    - Nulidad | Nullity {nulidad}
+    - Espacio columna | Column space {espacio-columna}
+    - Teorema rango-nulidad | Rank–nullity theorem {teorema-rango-nulidad}
+    - Matriz identidad | Identity matrix {matriz-identidad}
+    - Rango de una matriz | Rank (linear algebra) {rango-de-una-matriz}
+    - Núcleo | Kernel (linear algebra) {nucleo}
   - 4 · Cambios de base | Change of basis {cambios-de-base}
-    - Matriz de paso | Change-of-basis matrix
-    - Semejanza de matrices | Matrix similarity
-    - Equivalencia de matrices | Matrix equivalence
-    - Transformación lineal | Linear map
-    - Matriz de cambio de base | Change of basis
+    - Matriz de paso | Change-of-basis matrix {matriz-de-paso}
+    - Semejanza de matrices | Matrix similarity {semejanza-de-matrices}
+    - Equivalencia de matrices | Matrix equivalence {equivalencia-de-matrices}
+    - Transformación lineal | Linear map {transformacion-lineal}
+    - Matriz de cambio de base | Change of basis {matriz-de-cambio-de-base}
   - 5 · Analizar estructuras de bajo rango | Low-rank structure {analizar-estructuras-de-bajo-rango}
-    - Rango numérico | Numerical rank
-    - Norma nuclear | Nuclear norm
-    - Factorización de rango | Rank factorization
-    - Teorema del rango | Rank–nullity theorem
-    - Matriz dispersa | Sparse matrix
-    - Matriz definida positiva | Definite matrix
+    - Rango numérico | Numerical rank {rango-numerico}
+    - Norma nuclear | Nuclear norm {norma-nuclear}
+    - Factorización de rango | Rank factorization {factorizacion-de-rango}
+    - Teorema del rango | Rank–nullity theorem {teorema-del-rango}
+    - Matriz dispersa | Sparse matrix {matriz-dispersa}
+    - Matriz definida positiva | Definite matrix {matriz-definida-positiva}
+
 - Sistemas lineales | Systems of linear equations {sistemas-lineales-algebra-lineal-y-geometria}
   - 1 · Ecuaciones simultáneas | Simultaneous equations {ecuaciones-simultaneas}
-    - Matriz aumentada | Augmented matrix
-    - Sistema compatible | Consistent system
-    - Sistema sobredeterminado | Overdetermined system
-    - Sistema subdeterminado | Underdetermined system
-    - Sistema de ecuaciones lineales | System of linear equations
+    - Matriz aumentada | Augmented matrix {matriz-aumentada}
+    - Sistema compatible | Consistent system {sistema-compatible}
+    - Sistema sobredeterminado | Overdetermined system {sistema-sobredeterminado}
+    - Sistema subdeterminado | Underdetermined system {sistema-subdeterminado}
+    - Sistema de ecuaciones lineales | System of linear equations {sistema-de-ecuaciones-lineales}
   - 2 · Eliminación de Gauss | Gaussian elimination {eliminacion-de-gauss}
-    - Operación elemental de fila | Elementary row operation
-    - Retrosustitución | Back substitution
-    - Eliminación gaussiana | Gaussian elimination
+    - Operación elemental de fila | Elementary row operation {operacion-elemental-de-fila}
+    - Retrosustitución | Back substitution {retrosustitucion}
+    - Eliminación gaussiana | Gaussian elimination {eliminacion-gaussiana}
   - 3 · LU y pivoteo | LU decomposition and pivoting {lu-y-pivoteo}
-    - Pivoteo parcial | Partial pivoting
-    - Pivoteo completo | Complete pivoting
-    - Forma escalonada | Row echelon form
-    - Descomposición LU | LU decomposition
-    - Descomposición de Cholesky | Cholesky decomposition
+    - Pivoteo parcial | Partial pivoting {pivoteo-parcial}
+    - Pivoteo completo | Complete pivoting {pivoteo-completo}
+    - Forma escalonada | Row echelon form {forma-escalonada}
+    - Descomposición LU | LU decomposition {descomposicion-lu}
+    - Descomposición de Cholesky | Cholesky decomposition {descomposicion-de-cholesky}
   - 4 · Condicionamiento | Condition number {condicionamiento}
-    - Número de condición | Condition number
-    - Error hacia adelante | Forward error
-    - Matriz mal condicionada | Ill-conditioned matrix
-    - Regla de Cramer | Cramer's rule
+    - Número de condición | Condition number {numero-de-condicion}
+    - Error hacia adelante | Forward error {error-hacia-adelante}
+    - Matriz mal condicionada | Ill-conditioned matrix {matriz-mal-condicionada}
+    - Regla de Cramer | Cramer's rule {regla-de-cramer}
   - 5 · Medir sensibilidad a perturbaciones | Perturbation sensitivity {medir-sensibilidad-a-perturbaciones}
-    - Refinamiento iterativo | Iterative refinement
-    - Matriz de Hilbert | Hilbert matrix
-    - Crecimiento de pivotes | Pivot growth
-- Ortogonalidad | Orthogonality
+    - Refinamiento iterativo | Iterative refinement {refinamiento-iterativo}
+    - Matriz de Hilbert | Hilbert matrix {matriz-de-hilbert}
+    - Crecimiento de pivotes | Pivot growth {crecimiento-de-pivotes}
+
+- Ortogonalidad | Orthogonality {ortogonalidad}
   - 1 · Proyección sobre una recta | Projection onto a line {proyeccion-sobre-una-recta}
-    - Proyección escalar | Scalar projection
-    - Componente ortogonal | Orthogonal component
-    - Distancia a un subespacio | Distance to a subspace
-    - Base ortonormal | Orthonormal basis
-    - Proyección ortogonal | Projection (linear algebra)
+    - Proyección escalar | Scalar projection {proyeccion-escalar}
+    - Componente ortogonal | Orthogonal component {componente-ortogonal}
+    - Distancia a un subespacio | Distance to a subspace {distancia-a-un-subespacio}
+    - Base ortonormal | Orthonormal basis {base-ortonormal}
+    - Proyección ortogonal | Projection (linear algebra) {proyeccion-ortogonal}
   - 2 · Gram-Schmidt | Gram-Schmidt process {gram-schmidt}
-    - Gram-Schmidt modificado | Modified Gram–Schmidt
-    - Reortogonalización | Reorthogonalization
-    - Proceso de Gram-Schmidt | Gram–Schmidt process
+    - Gram-Schmidt modificado | Modified Gram–Schmidt {gram-schmidt-modificado}
+    - Reortogonalización | Reorthogonalization {reortogonalizacion}
+    - Proceso de Gram-Schmidt | Gram–Schmidt process {proceso-de-gram-schmidt}
   - 3 · Mínimos cuadrados y QR | Least squares and QR decomposition {minimos-cuadrados-y-qr}
-    - Ecuaciones normales | Normal equations
-    - QR reducida | Thin QR
-    - Descomposición QR | QR decomposition
-    - Mínimos cuadrados | Least squares
+    - Ecuaciones normales | Normal equations {ecuaciones-normales}
+    - QR reducida | Thin QR {qr-reducida}
+    - Descomposición QR | QR decomposition {descomposicion-qr}
+    - Mínimos cuadrados | Least squares {minimos-cuadrados}
   - 4 · Proyectores y regularización | Projection matrices and regularization {proyectores-y-regularizacion}
     - Idempotencia | Idempotence {idempotencia-a06}
-    - Proyector oblicuo | Oblique projection
-    - Regularización de Tíjonov | Tikhonov regularization
+    - Proyector oblicuo | Oblique projection {proyector-oblicuo}
+    - Regularización de Tíjonov | Tikhonov regularization {regularizacion-de-tijonov}
   - 5 · Contrastar estabilidad de factorizaciones | Stability of matrix factorizations {contrastar-estabilidad-de-factorizaciones}
-    - Reflexión de Householder | Householder transformation
-    - Rotación de Givens | Givens rotation
-    - Pérdida de ortogonalidad | Loss of orthogonality
-    - Matriz ortogonal | Orthogonal matrix
-    - Seudoinversa | Moore–Penrose inverse
-- Espectro | Spectral theory
+    - Reflexión de Householder | Householder transformation {reflexion-de-householder}
+    - Rotación de Givens | Givens rotation {rotacion-de-givens}
+    - Pérdida de ortogonalidad | Loss of orthogonality {perdida-de-ortogonalidad}
+    - Matriz ortogonal | Orthogonal matrix {matriz-ortogonal}
+    - Seudoinversa | Moore–Penrose inverse {seudoinversa}
+
+- Espectro | Spectral theory {espectro}
   - 1 · Vectores propios | Eigenvectors {vectores-propios}
-    - Subespacio propio | Eigenspace
-    - Multiplicidad geométrica | Geometric multiplicity
-    - Valores y vectores propios | Eigenvalues and eigenvectors
-    - Valor propio | Eigenvalues and eigenvectors
+    - Subespacio propio | Eigenspace {subespacio-propio}
+    - Multiplicidad geométrica | Geometric multiplicity {multiplicidad-geometrica}
+    - Valores y vectores propios | Eigenvalues and eigenvectors {valores-y-vectores-propios}
+    - Valor propio | Eigenvalues and eigenvectors {valor-propio}
   - 2 · Diagonalización | Diagonalization {diagonalizacion}
-    - Forma de Jordan | Jordan normal form
-    - Multiplicidad algebraica | Algebraic multiplicity
-    - Polinomio característico | Characteristic polynomial
+    - Forma de Jordan | Jordan normal form {forma-de-jordan}
+    - Multiplicidad algebraica | Algebraic multiplicity {multiplicidad-algebraica}
+    - Polinomio característico | Characteristic polynomial {polinomio-caracteristico}
   - 3 · Matrices simétricas | Symmetric matrices {matrices-simetricas}
-    - Teorema espectral | Spectral theorem
-    - Cociente de Rayleigh | Rayleigh quotient
-    - Matriz diagonalizable | Diagonalizable matrix
+    - Teorema espectral | Spectral theorem {teorema-espectral}
+    - Cociente de Rayleigh | Rayleigh quotient {cociente-de-rayleigh}
+    - Matriz diagonalizable | Diagonalizable matrix {matriz-diagonalizable}
     - Descomposición espectral ortogonal | Orthogonal spectral decomposition {descomposicion-espectral-ortogonal}
   - 4 · SVD y aproximación de rango bajo | Singular value decomposition and low-rank approximation {svd-y-aproximacion-de-rango-bajo}
-    - SVD truncada | Truncated SVD
-    - Teorema de Eckart-Young | Eckart–Young–Mirsky theorem
-    - Descomposición en valores singulares | Singular value decomposition
-    - Aproximación de rango bajo | Low-rank approximation
-    - Método de la potencia | Power iteration
+    - SVD truncada | Truncated SVD {svd-truncada}
+    - Teorema de Eckart-Young | Eckart–Young–Mirsky theorem {teorema-de-eckart-young}
+    - Descomposición en valores singulares | Singular value decomposition {descomposicion-en-valores-singulares}
+    - Aproximación de rango bajo | Low-rank approximation {aproximacion-de-rango-bajo}
+    - Método de la potencia | Power iteration {metodo-de-la-potencia}
   - 5 · Comparar espectros de datos | Spectra of data matrices {comparar-espectros-de-datos}
-    - Brecha espectral | Spectral gap
-    - Ley de Marchenko-Pastur | Marchenko–Pastur distribution
-    - Espectro singular | Singular spectrum
-    - Teoría espectral de grafos | Spectral graph theory
-    - Forma canónica de Jordan | Jordan normal form
-- Tensores | Tensors
+    - Brecha espectral | Spectral gap {brecha-espectral}
+    - Ley de Marchenko-Pastur | Marchenko–Pastur distribution {ley-de-marchenko-pastur}
+    - Espectro singular | Singular spectrum {espectro-singular}
+    - Teoría espectral de grafos | Spectral graph theory {teoria-espectral-de-grafos}
+    - Forma canónica de Jordan | Jordan normal form {forma-canonica-de-jordan}
+
+- Tensores | Tensors {tensores}
   - 1 · Ejes y dimensiones | Axes and dimensions {ejes-y-dimensiones}
-    - Orden tensorial | Tensor order
-    - Forma de un arreglo | Array shape
-    - Dimensión de lote | Batch dimension
-    - NumPy | NumPy
+    - Orden tensorial | Tensor order {orden-tensorial}
+    - Forma de un arreglo | Array shape {forma-de-un-arreglo}
+    - Dimensión de lote | Batch dimension {dimension-de-lote}
+    - NumPy | NumPy {numpy}
   - 2 · Indexación y difusión | Indexing and broadcasting {indexacion-y-difusion}
-    - Rebanado | Array slicing
-    - Indexación avanzada | Advanced indexing
-    - Difusión de arreglos | Array programming
+    - Rebanado | Array slicing {rebanado}
+    - Indexación avanzada | Advanced indexing {indexacion-avanzada}
+    - Difusión de arreglos | Array programming {difusion-de-arreglos}
   - 3 · Contracciones | Tensor contraction {contracciones}
-    - Índice libre | Free index
-    - Índice mudo | Dummy index
-    - Contracción matricial | Matrix contraction
-    - Tensor | Tensor
+    - Índice libre | Free index {indice-libre}
+    - Índice mudo | Dummy index {indice-mudo}
+    - Contracción matricial | Matrix contraction {contraccion-matricial}
+    - Tensor | Tensor {tensor}
   - 4 · Producto de Kronecker | Kronecker product {producto-de-kronecker}
-    - Suma de Kronecker | Kronecker sum
-    - Producto de Khatri-Rao | Khatri–Rao product
-    - Operador de vectorización | Vectorization
-    - Notación de Einstein | Einstein notation
-    - Producto exterior | Outer product
+    - Suma de Kronecker | Kronecker sum {suma-de-kronecker}
+    - Producto de Khatri-Rao | Khatri–Rao product {producto-de-khatri-rao}
+    - Operador de vectorización | Vectorization {operador-de-vectorizacion}
+    - Notación de Einstein | Einstein notation {notacion-de-einstein}
+    - Producto exterior | Outer product {producto-exterior}
   - 5 · Reducir coste de una contracción | Cost of tensor contraction {reducir-coste-de-una-contraccion}
-    - einsum | einsum
-    - Orden de contracción | Contraction order
-    - Tamaño intermedio | Intermediate tensor size
-    - Descomposición tensorial | Tensor decomposition
+    - einsum | einsum {einsum}
+    - Orden de contracción | Contraction order {orden-de-contraccion}
+    - Tamaño intermedio | Intermediate tensor size {tamano-intermedio}
+    - Descomposición tensorial | Tensor decomposition {descomposicion-tensorial}
+
+
+- Espacios vectoriales y transformaciones lineales | Vector spaces and linear transformations {espacios-vectoriales-y-transformaciones-lineales-lt06}
+  - 1 · Subespacios y combinaciones | Subspaces and combinations {subespacios-y-combinaciones-lt06}
+    - Criterio de subespacio | Subspace criterion {criterio-de-subespacio-lt06}
+  - 2 · Bases y coordenadas | Bases and coordinates {bases-y-coordenadas-lt06}
+    - Espacio fila | Row space {espacio-fila-lt06}
+  - 3 · Transformaciones e invariantes | Transformations and invariants {transformaciones-e-invariantes-lt06}
+    - Representación matricial de una transformación | Matrix representation of a transformation {representacion-matricial-de-una-transformacion-lt06}
+  - 4 · Formas bilineales y análisis matricial | Bilinear forms and matrix analysis {formas-bilineales-y-analisis-matricial-lt06}
+    - Funcional lineal dual | Dual linear functional {funcional-lineal-dual-lt06}
+    - Forma cuadrática definida positiva | Positive definite quadratic form {forma-cuadratica-definida-positiva-lt06}
+  - 5 · Operadores y descomposiciones | Operators and decompositions {operadores-y-descomposiciones-lt06}
+    - Descomposición polar matricial | Matrix polar decomposition {descomposicion-polar-matricial-lt06}
+    - Descomposición de Schur | Schur decomposition {descomposicion-de-schur-lt06}

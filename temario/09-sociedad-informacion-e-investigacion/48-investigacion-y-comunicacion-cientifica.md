@@ -84,7 +84,7 @@ materiales: 127, 190, 189, 196, 207, 24, 518, 519, 520, 521, 522, 523, 524, 525
     - Variable de control | Control variable
     - Definición operacional | Operational definition
     - Método experimental en computación | Experiment
-    - Variable independiente y dependiente | Dependent and independent variables
+    - Variable independiente y dependiente | Dependent and independent variables {variable-independiente-y-dependiente-variable-y-metrica}
   - 2 · Controles y repetición | Controls and repetition {controles-y-repeticion}
     - Diseño por bloques | Randomized block design
     - Diseño cruzado | Crossover study

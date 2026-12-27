@@ -83,7 +83,7 @@ materiales: 150, 151, 152, 153, 436, 437, 423, 442
     - Reortonormalización | Reorthonormalization
     - Estructura de aceleración | Bounding volume hierarchy
 - Rasterización | Rasterization
-  - 1 · Triángulos | Triangles {triangulos}
+  - 1 · Triángulos | Triangles {triangulos-rasterizacion}
     - Coordenadas baricéntricas | Barycentric coordinates
     - Descarte de caras | Back-face culling
     - Regla superior izquierda | Top-left rule

@@ -61,24 +61,6 @@
           "cruces": [],
           "grupos": [
             {
-              "id": "atlas-logica",
-              "t": "Lógica formal y demostración",
-              "en": "Formal logic and proof",
-              "fuentes": [
-                "53",
-                "78",
-                "79",
-                "68"
-              ],
-              "areas": [
-                "03"
-              ],
-              "cruces": [
-                "26"
-              ],
-              "grupos": []
-            },
-            {
               "id": "atlas-matematicas",
               "t": "Matemáticas",
               "en": "Mathematics",
@@ -92,22 +74,199 @@
                 "229",
                 "547",
                 "728",
-                "729"
+                "729",
+                "784",
+                "869",
+                "742",
+                "876",
+                "829",
+                "842",
+                "797",
+                "765",
+                "755",
+                "788",
+                "817",
+                "774",
+                "811",
+                "849",
+                "835"
               ],
-              "areas": [
-                "02",
-                "89",
-                "04",
-                "06",
-                "05",
-                "50",
-                "49",
-                "08"
-              ],
+              "areas": [],
               "cruces": [
                 "77"
               ],
-              "grupos": []
+              "grupos": [
+                {
+                  "id": "atlas-mat-elementales",
+                  "t": "Matemáticas básicas y preálgebra",
+                  "en": "Basic mathematics and prealgebra",
+                  "fuentes": [
+                    "784",
+                    "869",
+                    "742"
+                  ],
+                  "areas": [
+                    "02",
+                    "93"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-mat-funciones",
+                  "t": "Funciones, geometría y trigonometría",
+                  "en": "Functions geometry and trigonometry",
+                  "fuentes": [
+                    "742",
+                    "876",
+                    "829"
+                  ],
+                  "areas": [
+                    "94",
+                    "89",
+                    "95"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-logica",
+                  "t": "Lógica formal y demostración",
+                  "en": "Formal logic and proof",
+                  "fuentes": [
+                    "53",
+                    "78",
+                    "79",
+                    "68",
+                    "842",
+                    "843",
+                    "845",
+                    "844",
+                    "847"
+                  ],
+                  "areas": [
+                    "03"
+                  ],
+                  "cruces": [
+                    "26"
+                  ],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-mat-discretas",
+                  "t": "Matemática discreta y teoría de números",
+                  "en": "Discrete mathematics and number theory",
+                  "fuentes": [
+                    "797",
+                    "842"
+                  ],
+                  "areas": [
+                    "04",
+                    "50"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-mat-algebra",
+                  "t": "Álgebra lineal, abstracta y geométrica",
+                  "en": "Linear abstract and geometric algebra",
+                  "fuentes": [
+                    "765",
+                    "755"
+                  ],
+                  "areas": [
+                    "06",
+                    "96"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-mat-calculo",
+                  "t": "Cálculo y ecuaciones diferenciales",
+                  "en": "Calculus and differential equations",
+                  "fuentes": [
+                    "788",
+                    "791",
+                    "794",
+                    "837",
+                    "795",
+                    "796",
+                    "840",
+                    "828",
+                    "817"
+                  ],
+                  "areas": [
+                    "05",
+                    "97",
+                    "98"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-mat-analisis",
+                  "t": "Análisis, topología y geometría avanzada",
+                  "en": "Analysis topology and advanced geometry",
+                  "fuentes": [
+                    "774",
+                    "829",
+                    "755"
+                  ],
+                  "areas": [
+                    "49",
+                    "100"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-mat-computacional",
+                  "t": "Matemática computacional y optimización",
+                  "en": "Computational mathematics and optimization",
+                  "fuentes": [
+                    "755",
+                    "797",
+                    "811",
+                    "817",
+                    "765",
+                    "849",
+                    "835",
+                    "793"
+                  ],
+                  "areas": [
+                    "99",
+                    "101",
+                    "08",
+                    "102"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                },
+                {
+                  "id": "atlas-mat-aplicadas",
+                  "t": "Matemáticas aplicadas y composicionales",
+                  "en": "Applied and compositional mathematics",
+                  "fuentes": [
+                    "849",
+                    "790",
+                    "793",
+                    "755",
+                    "797",
+                    "835",
+                    "765",
+                    "837"
+                  ],
+                  "areas": [
+                    "103",
+                    "104",
+                    "105"
+                  ],
+                  "cruces": [],
+                  "grupos": []
+                }
+              ]
             },
             {
               "id": "atlas-estadistica",

@@ -1,168 +1,148 @@
 ---
 area: 49
-base: 05, 06, 07
-nota: Empieza por Cálculo y análisis, Álgebra lineal y geometría, Probabilidad, estadística y causalidad.
+base: 05, 06, 97
 prueba: Compara convergencia puntual y uniforme de una sucesión e identifica el supuesto que permite integrar su límite.
-materiales: 65, 69, 229, 255
+materiales: 65, 69, 229, 255, 774, 777, 781, 783, 778
 ---
-# Análisis y estructuras avanzadas | Advanced analysis and structures
+# Análisis real, complejo y funcional | Real complex and functional analysis {analisis-y-estructuras-avanzadas}
 
-- Análisis real | Real analysis
+- Análisis real | Real analysis {analisis-real}
   - 1 · Supremo | Supremum {supremo}
-    - Cota superior | Upper bound
-    - Cota inferior | Lower bound
-    - Ínfimo | Infimum
-    - Máximo de conjunto | Maximum
+    - Cota superior | Upper bound {cota-superior}
+    - Cota inferior | Lower bound {cota-inferior}
+    - Ínfimo | Infimum {infimo}
+    - Máximo de conjunto | Maximum {maximo-de-conjunto}
     - Caracterización del supremo por aproximación | Supremum approximation property {caracterizacion-del-supremo-por-aproximacion}
   - 2 · Completitud | Completeness {completitud}
-    - Sucesión de Cauchy | Cauchy sequence
-    - Cortadura de Dedekind | Dedekind cut
-    - Intervalos encajados | Nested intervals
-    - Axioma del supremo | Least upper bound property
+    - Sucesión de Cauchy | Cauchy sequence {sucesion-de-cauchy}
+    - Cortadura de Dedekind | Dedekind cut {cortadura-de-dedekind}
+    - Intervalos encajados | Nested intervals {intervalos-encajados}
+    - Axioma del supremo | Least upper bound property {axioma-del-supremo}
   - 3 · Compacidad | Compactness {compacidad}
-    - Recubrimiento abierto | Open cover
-    - Subrecubrimiento finito | Finite subcover
-    - Heine-Borel | Heine-Borel
-    - Bolzano-Weierstrass | Bolzano-Weierstrass
+    - Recubrimiento abierto | Open cover {recubrimiento-abierto}
+    - Subrecubrimiento finito | Finite subcover {subrecubrimiento-finito}
+    - Heine-Borel | Heine-Borel {heine-borel}
+    - Bolzano-Weierstrass | Bolzano-Weierstrass {bolzano-weierstrass}
   - 4 · Equicontinuidad | Equicontinuity {equicontinuidad}
-    - Familia uniformemente acotada | Uniformly bounded family
-    - Módulo de continuidad | Modulus of continuity
-    - Arzelà-Ascoli | Arzelà-Ascoli
-    - Teorema de Dini | Dini's theorem
+    - Familia uniformemente acotada | Uniformly bounded family {familia-uniformemente-acotada}
+    - Módulo de continuidad | Modulus of continuity {modulo-de-continuidad}
+    - Arzelà-Ascoli | Arzelà-Ascoli {arzela-ascoli}
+    - Teorema de Dini | Dini's theorem {teorema-de-dini}
   - 5 · Comparar modos de convergencia | Modes of convergence {comparar-modos-de-convergencia}
-    - Convergencia casi uniforme | Almost uniform convergence
-    - Convergencia localmente uniforme | Locally uniform convergence
-    - Convergencia absoluta | Absolute convergence
-    - Convergencia normal | Normal convergence
-- Teoría de la medida | Measure theory
+    - Convergencia casi uniforme | Almost uniform convergence {convergencia-casi-uniforme}
+    - Convergencia localmente uniforme | Locally uniform convergence {convergencia-localmente-uniforme}
+    - Convergencia absoluta | Absolute convergence {convergencia-absoluta}
+    - Convergencia normal | Normal convergence {convergencia-normal}
+
+- Teoría de la medida | Measure theory {teoria-de-la-medida}
   - 1 · Longitud de intervalos | Interval length {longitud-de-intervalos}
-    - Medida exterior | Outer measure
-    - Medida de Jordan | Jordan measure
-    - Aditividad finita | Finite additivity
-    - Medida nula | Null set
+    - Medida exterior | Outer measure {medida-exterior}
+    - Medida de Jordan | Jordan measure {medida-de-jordan}
+    - Aditividad finita | Finite additivity {aditividad-finita}
+    - Medida nula | Null set {medida-nula}
   - 2 · Sigma-álgebra | Sigma-algebra {sigma-algebra}
-    - Conjunto boreliano | Borel set
-    - Espacio medible | Measurable space
-    - Función medible | Measurable function
-    - Medida completa | Complete measure
+    - Conjunto boreliano | Borel set {conjunto-boreliano}
+    - Espacio medible | Measurable space {espacio-medible}
+    - Función medible | Measurable function {funcion-medible}
+    - Medida completa | Complete measure {medida-completa}
   - 3 · Integral de Lebesgue | Lebesgue integration {integral-de-lebesgue-a49}
-    - Función simple | Simple function
-    - Parte positiva | Positive part
-    - Integrabilidad absoluta | Absolute integrability
-    - Casi en todas partes | Almost everywhere
+    - Función simple | Simple function {funcion-simple}
+    - Parte positiva | Positive part {parte-positiva}
+    - Integrabilidad absoluta | Absolute integrability {integrabilidad-absoluta}
+    - Casi en todas partes | Almost everywhere {casi-en-todas-partes}
   - 4 · Medidas producto | Product measure {medidas-producto}
-    - Rectángulo medible | Measurable rectangle
-    - Teorema de Tonelli | Tonelli's theorem
-    - Sigma-finitud | Sigma-finite measure
-    - Sección de conjunto | Set section
+    - Rectángulo medible | Measurable rectangle {rectangulo-medible}
+    - Teorema de Tonelli | Tonelli's theorem {teorema-de-tonelli}
+    - Sigma-finitud | Sigma-finite measure {sigma-finitud}
+    - Sección de conjunto | Set section {seccion-de-conjunto}
   - 5 · Estudiar intercambio de límites | Interchange of limits {estudiar-intercambio-de-limites}
-    - Lema de Fatou | Fatou's lemma
-    - Convergencia dominada | Dominated convergence theorem
-    - Convergencia monótona | Monotone convergence theorem
-    - Integrabilidad uniforme | Uniform integrability
-- Topología | Topology
-  - 1 · Conjuntos abiertos | Open set {conjuntos-abiertos}
-    - Espacio topológico | Topological space
-    - Cerrado | Closed set
-    - Interior topológico | Interior
-    - Clausura topológica | Closure
-  - 2 · Bases topológicas | Basis (topology) {bases-topologicas}
-    - Subbase | Subbase
-    - Base local | Local base
-    - Primer axioma de numerabilidad | First-countable space
-    - Segundo axioma de numerabilidad | Second-countable space
-  - 3 · Conexidad | Connected space {conexidad}
-    - Componente conexa | Connected component
-    - Conexidad por caminos | Path connectedness
-    - Conexidad local | Local connectedness
-    - Espacio totalmente disconexo | Totally disconnected space
-  - 4 · Topología cociente | Quotient topology {topologia-cociente}
-    - Mapa cociente | Quotient map
-    - Identificación topológica | Identification space
-    - Toro | Torus
-    - Banda de Möbius | Möbius strip
-  - 5 · Clasificar espacios por invariantes | Topological invariants {clasificar-espacios-por-invariantes}
-    - Homeomorfismo | Homeomorphism
-    - Grupo fundamental | Fundamental group
-    - Característica de Euler | Euler characteristic
-    - Número de Betti | Betti number
-- Análisis funcional | Functional analysis
+    - Lema de Fatou | Fatou's lemma {lema-de-fatou}
+    - Convergencia dominada | Dominated convergence theorem {convergencia-dominada}
+    - Convergencia monótona | Monotone convergence theorem {convergencia-monotona}
+    - Integrabilidad uniforme | Uniform integrability {integrabilidad-uniforme}
+
+- Análisis funcional | Functional analysis {analisis-funcional}
   - 1 · Normas vectoriales | Norm (mathematics) {normas-vectoriales}
-    - Seminorma | Seminorm
-    - Espacio normado | Normed vector space
-    - Normas equivalentes | Equivalent norms
-    - Norma de operador | Operator norm
+    - Seminorma | Seminorm {seminorma}
+    - Espacio normado | Normed vector space {espacio-normado}
+    - Normas equivalentes | Equivalent norms {normas-equivalentes}
+    - Norma de operador | Operator norm {norma-de-operador}
   - 2 · Espacios de Banach | Banach space {espacios-de-banach}
-    - Espacio Lp | Lp space
-    - Espacio de sucesiones | Sequence space
-    - Hahn-Banach | Hahn-Banach
-    - Teorema de la aplicación abierta | Open mapping theorem
+    - Espacio Lp | Lp space {espacio-lp}
+    - Espacio de sucesiones | Sequence space {espacio-de-sucesiones}
+    - Hahn-Banach | Hahn-Banach {hahn-banach}
+    - Teorema de la aplicación abierta | Open mapping theorem {teorema-de-la-aplicacion-abierta}
   - 3 · Espacios de Hilbert | Hilbert space {espacios-de-hilbert}
-    - Base hilbertiana | Hilbert basis
-    - Identidad de Parseval | Parseval's identity
-    - Desigualdad de Bessel | Bessel's inequality
-    - Representación de Riesz | Riesz representation theorem
+    - Base hilbertiana | Hilbert basis {base-hilbertiana}
+    - Identidad de Parseval | Parseval's identity {identidad-de-parseval}
+    - Desigualdad de Bessel | Bessel's inequality {desigualdad-de-bessel}
+    - Representación de Riesz | Riesz representation theorem {representacion-de-riesz}
   - 4 · Operadores compactos | Compact operator {operadores-compactos}
-    - Operador de rango finito | Finite-rank operator
-    - Operador integral | Integral operator
-    - Operador autoadjunto | Self-adjoint operator
-    - Alternativa de Fredholm | Fredholm alternative
+    - Operador de rango finito | Finite-rank operator {operador-de-rango-finito}
+    - Operador integral | Integral operator {operador-integral}
+    - Operador autoadjunto | Self-adjoint operator {operador-autoadjunto}
+    - Alternativa de Fredholm | Fredholm alternative {alternativa-de-fredholm}
   - 5 · Comparar espectros de operadores | Operator spectra {comparar-espectros-de-operadores}
-    - Resolvente | Resolvent
-    - Espectro puntual | Point spectrum
-    - Espectro continuo | Continuous spectrum
-    - Espectro residual | Residual spectrum
-- Geometría diferencial | Differential geometry
-  - 1 · Curvas parametrizadas | Parametric curve {curvas-parametrizadas}
-    - Longitud de arco | Arc length
-    - Curvatura | Curvature
-    - Torsión de curva | Torsion of a curve
-    - Marco de Frenet | Frenet–Serret formulas
-  - 2 · Variedades diferenciables | Differentiable manifold {variedades-diferenciables}
-    - Carta local | Coordinate chart
-    - Atlas diferenciable | Atlas
-    - Aplicación de transición | Transition map
-    - Subvariedad | Submanifold
-  - 3 · Espacios tangentes | Tangent space {espacios-tangentes}
-    - Vector tangente | Tangent vector
-    - Fibrado tangente | Tangent bundle
-    - Espacio cotangente | Cotangent space
-    - Campo vectorial | Vector field
-  - 4 · Geodésicas | Geodesic {geodesicas}
-    - Métrica riemanniana | Riemannian metric
-    - Conexión afín | Affine connection
-    - Símbolos de Christoffel | Christoffel symbols
-    - Transporte paralelo | Parallel transport
-  - 5 · Evaluar discretizaciones de curvatura | Discrete curvature {evaluar-discretizaciones-de-curvatura}
-    - Defecto angular | Angular defect
-    - Curvatura gaussiana | Gaussian curvature
-    - Curvatura media | Mean curvature
-    - Gauss-Bonnet | Gauss-Bonnet
-- Análisis complejo | Complex analysis
+    - Resolvente | Resolvent {resolvente}
+    - Espectro puntual | Point spectrum {espectro-puntual}
+    - Espectro continuo | Continuous spectrum {espectro-continuo}
+    - Espectro residual | Residual spectrum {espectro-residual}
+
+- Análisis complejo | Complex analysis {analisis-complejo}
   - 1 · Plano complejo | Complex plane {plano-complejo}
-    - Módulo complejo | Complex modulus
-    - Argumento complejo | Argument
-    - Disco abierto | Open disk
-    - Esfera de Riemann | Riemann sphere
+    - Módulo complejo | Complex modulus {modulo-complejo}
+    - Argumento complejo | Argument {argumento-complejo}
+    - Disco abierto | Open disk {disco-abierto}
+    - Esfera de Riemann | Riemann sphere {esfera-de-riemann}
   - 2 · Funciones holomorfas | Holomorphic function {funciones-holomorfas}
-    - Ecuaciones de Cauchy-Riemann | Cauchy–Riemann equations
-    - Función entera | Entire function
-    - Función armónica | Harmonic function
-    - Aplicación conforme | Conformal map
+    - Ecuaciones de Cauchy-Riemann | Cauchy–Riemann equations {ecuaciones-de-cauchy-riemann}
+    - Función entera | Entire function {funcion-entera}
+    - Función armónica | Harmonic function {funcion-armonica}
+    - Aplicación conforme | Conformal map {aplicacion-conforme}
   - 3 · Integral de contorno | Contour integration {integral-de-contorno}
-    - Índice de curva | Winding number
-    - Teorema integral de Cauchy | Cauchy's integral theorem
-    - Fórmula integral de Cauchy | Cauchy's integral formula
-    - Lema de Jordan | Jordan's lemma
+    - Índice de curva | Winding number {indice-de-curva}
+    - Teorema integral de Cauchy | Cauchy's integral theorem {teorema-integral-de-cauchy}
+    - Fórmula integral de Cauchy | Cauchy's integral formula {formula-integral-de-cauchy}
+    - Lema de Jordan | Jordan's lemma {lema-de-jordan}
     - Parametrización de un contorno | Contour parametrization {parametrizacion-de-un-contorno}
     - Inversión de orientación del contorno | Contour orientation reversal {inversion-de-orientacion-del-contorno}
   - 4 · Residuos complejos | Residue theorem {residuos-complejos}
-    - Serie de Laurent | Laurent series
-    - Parte principal | Principal part
-    - Polo simple | Simple pole
-    - Principio del argumento | Argument principle
+    - Serie de Laurent | Laurent series {serie-de-laurent}
+    - Parte principal | Principal part {parte-principal}
+    - Polo simple | Simple pole {polo-simple}
+    - Principio del argumento | Argument principle {principio-del-argumento}
   - 5 · Localizar singularidades | Isolated singularity {localizar-singularidades}
-    - Singularidad removible | Removable singularity
-    - Polo múltiple | Higher order pole
-    - Singularidad esencial | Essential singularity
-    - Teorema de Rouché | Rouché's theorem
+    - Singularidad removible | Removable singularity {singularidad-removible}
+    - Polo múltiple | Higher order pole {polo-multiple}
+    - Singularidad esencial | Essential singularity {singularidad-esencial}
+    - Teorema de Rouché | Rouché's theorem {teorema-de-rouche}
+
+
+- Análisis real riguroso | Rigorous real analysis {analisis-real-riguroso-lt49}
+  - 1 · Orden y completitud | Order and completeness {orden-y-completitud-lt49}
+    - Propiedad arquimediana de los reales | Archimedean property of reals {propiedad-arquimediana-de-los-reales-lt49}
+  - 2 · Convergencia y continuidad | Convergence and continuity {convergencia-y-continuidad-lt49}
+    - Criterio secuencial de continuidad | Sequential continuity criterion {criterio-secuencial-de-continuidad-lt49}
+    - Teorema de Heine-Cantor | Heine Cantor theorem {teorema-de-heine-cantor-lt49}
+  - 3 · Diferenciación e integración rigurosas | Rigorous differentiation and integration {diferenciacion-e-integracion-rigurosas-lt49}
+    - Sumas superiores e inferiores de Darboux | Darboux upper and lower sums {sumas-superiores-e-inferiores-de-darboux-lt49}
+    - Teorema del valor medio de Cauchy | Cauchy mean value theorem {teorema-del-valor-medio-de-cauchy-lt49}
+  - 4 · Convergencia de funciones | Convergence of functions {convergencia-de-funciones-lt49}
+    - Convergencia uniforme de derivadas | Uniform convergence of derivatives {convergencia-uniforme-de-derivadas-lt49}
+  - 5 · Espacios métricos y medida | Metric spaces and measure {espacios-metricos-y-medida-lt49}
+    - Completación de un espacio métrico | Metric space completion {completacion-de-un-espacio-metrico-lt49}
+    - Medida exterior de Lebesgue | Lebesgue outer measure {medida-exterior-de-lebesgue-lt49}
+
+- Análisis complejo y transformaciones conformes | Complex analysis and conformal maps {analisis-complejo-y-transformaciones-conformes-lt49}
+  - 1 · Plano complejo y funciones | Complex plane and functions {plano-complejo-y-funciones-lt49}
+    - Argumento principal de un complejo | Principal argument {argumento-principal-de-un-complejo-lt49}
+    - Rama del logaritmo complejo | Complex logarithm branch {rama-del-logaritmo-complejo-lt49}
+  - 2 · Analiticidad y funciones armónicas | Analyticity and harmonic functions {analiticidad-y-funciones-armonicas-lt49}
+    - Conjugada armónica | Harmonic conjugate {conjugada-armonica-lt49}
+  - 3 · Integración compleja | Complex integration {integracion-compleja-lt49}
+    - Índice de una curva cerrada | Winding number {indice-de-una-curva-cerrada-lt49}
+  - 4 · Singularidades y residuos | Singularities and residues {singularidades-y-residuos-lt49}
+    - Singularidad esencial aislada | Isolated essential singularity {singularidad-esencial-aislada-lt49}
+  - 5 · Mapas conformes y continuación | Conformal maps and continuation {mapas-conformes-y-continuacion-lt49}
+    - Transformación de Möbius | Mobius transformation {transformacion-de-mobius-lt49}
+    - Continuación analítica | Analytic continuation {continuacion-analitica-lt49}

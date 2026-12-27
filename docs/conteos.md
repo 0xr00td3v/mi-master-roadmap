@@ -4,27 +4,27 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 
 | Métrica | Cantidad |
 | --- | ---: |
-| Temas sin la raíz | 19.897 |
-| Nodos con la raíz | 19.898 |
-| Grupos | 42 |
-| Áreas | 92 |
-| Subtemas | 538 |
-| Entradas de nivel | 2.690 |
-| Conceptos | 16.535 |
+| Temas sin la raíz | 20.379 |
+| Nodos con la raíz | 20.380 |
+| Grupos | 50 |
+| Áreas | 105 |
+| Subtemas | 568 |
+| Entradas de nivel | 2.840 |
+| Conceptos | 16.816 |
 | Profundidad máxima | 12 |
-| Entradas de nivel con menos de tres hijos | 203 |
+| Entradas de nivel con menos de tres hijos | 353 |
 | Nodos con más de 12 hijos | 0 |
-| Subtemas bajo 25 nodos | 41 |
+| Subtemas bajo 25 nodos | 71 |
 | Subtemas con al menos 60 nodos | 47 |
-| Áreas fuera de 150–600 nodos | 17 |
+| Áreas fuera de 150–600 nodos | 34 |
 | Apariciones adicionales del mismo título de concepto | 517 |
-| Fuentes del catálogo | 741 |
-| Temas con lectura específica editorial | 770 |
-| Relaciones de prerrequisito explícitas | 193 |
+| Fuentes del catálogo | 885 |
+| Temas con lectura específica editorial | 800 |
+| Relaciones de prerrequisito explícitas | 222 |
 
 | Área | Rama | Nodos | Con lectura directa |
 | --- | --- | ---: | ---: |
-| Grupo | **Fundamentos** | 3501 | 155 |
+| Grupo | **Fundamentos** | 3983 | 185 |
 | Grupo | **Fundamentos filosóficos y epistemológicos** | 288 | 12 |
 | 79 | **Fundamentos filosóficos del conocimiento** | 79 | 3 |
 | 79 | Metafísica y ontología | 26 | 1 |
@@ -39,7 +39,29 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 01 | Historia | 49 | 1 |
 | 01 | Conocimiento | 33 | 1 |
 | 01 | Información y significado | 36 | 2 |
-| Grupo | **Ciencias formales** | 1956 | 84 |
+| Grupo | **Ciencias formales** | 2438 | 114 |
+| Grupo | **Matemáticas** | 2182 | 101 |
+| Grupo | **Matemáticas básicas y preálgebra** | 286 | 6 |
+| 02 | **Aritmética y matemáticas básicas** | 187 | 4 |
+| 02 | Aritmética | 97 | 2 |
+| 02 | Magnitudes | 73 | 1 |
+| 02 | Sentido numérico y cálculo elemental | 16 | 1 |
+| 93 | **Preálgebra y álgebra elemental** | 98 | 2 |
+| 93 | Álgebra | 81 | 1 |
+| 93 | Expresiones, ecuaciones e inecuaciones | 16 | 1 |
+| Grupo | **Funciones, geometría y trigonometría** | 268 | 10 |
+| 94 | **Funciones y precálculo** | 112 | 3 |
+| 94 | Funciones | 80 | 1 |
+| 94 | Modelos algebraicos previos al cálculo | 16 | 1 |
+| 94 | Familias de funciones y gráficas | 15 | 1 |
+| 89 | **Geometría elemental y analítica** | 123 | 5 |
+| 89 | Geometría | 76 | 2 |
+| 89 | Geometría euclidiana y espacial | 16 | 1 |
+| 89 | Geometría sintética y construcciones | 15 | 1 |
+| 89 | Geometría analítica y cónicas | 15 | 1 |
+| 95 | **Trigonometría** | 32 | 2 |
+| 95 | Trigonometría y funciones periódicas | 16 | 1 |
+| 95 | Trigonometría del triángulo y del círculo | 15 | 1 |
 | Grupo | **Lógica formal y demostración** | 155 | 7 |
 | 03 | **Lógica, demostración y razonamiento científico** | 154 | 7 |
 | 03 | Lógica proposicional | 32 | 2 |
@@ -47,61 +69,90 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 03 | Demostración | 32 | 1 |
 | 03 | Lógica para computación | 33 | 2 |
 | 03 | Razonamiento científico | 28 | 1 |
-| Grupo | **Matemáticas** | 1545 | 64 |
-| 02 | **Aritmética, álgebra y funciones** | 408 | 7 |
-| 02 | Aritmética | 97 | 2 |
-| 02 | Magnitudes | 73 | 1 |
-| 02 | Álgebra | 81 | 1 |
-| 02 | Funciones | 80 | 1 |
-| 02 | Geometría | 76 | 2 |
-| 89 | **Geometría, trigonometría y precálculo** | 49 | 3 |
-| 89 | Geometría euclidiana y espacial | 16 | 1 |
-| 89 | Trigonometría y funciones periódicas | 16 | 1 |
-| 89 | Modelos algebraicos previos al cálculo | 16 | 1 |
-| 04 | **Matemática discreta y álgebra abstracta** | 222 | 9 |
+| Grupo | **Matemática discreta y teoría de números** | 268 | 13 |
+| 04 | **Matemática discreta y combinatoria** | 222 | 10 |
 | 04 | Conjuntos | 36 | 2 |
 | 04 | Aplicaciones | 27 | 1 |
 | 04 | Combinatoria | 30 | 1 |
 | 04 | Recurrencias | 25 | 1 |
 | 04 | Grafos | 40 | 2 |
 | 04 | Aritmética discreta | 31 | 1 |
-| 04 | Álgebra abstracta | 32 | 1 |
-| 06 | **Álgebra lineal y geometría** | 175 | 10 |
+| 04 | Combinatoria enumerativa y diseños | 16 | 1 |
+| 04 | Grafos, redes y algoritmos combinatorios | 16 | 1 |
+| 50 | **Teoría de números** | 45 | 3 |
+| 50 | Teoría de números | 28 | 2 |
+| 50 | Aritmética modular y teoría diofántica | 16 | 1 |
+| Grupo | **Álgebra lineal, abstracta y geométrica** | 270 | 15 |
+| 06 | **Álgebra lineal y matricial** | 188 | 11 |
 | 06 | Vectores | 35 | 2 |
 | 06 | Matrices | 34 | 1 |
 | 06 | Sistemas lineales | 26 | 1 |
 | 06 | Ortogonalidad | 26 | 2 |
 | 06 | Espectro | 27 | 3 |
 | 06 | Tensores | 26 | 1 |
-| 05 | **Cálculo y análisis** | 173 | 8 |
+| 06 | Espacios vectoriales y transformaciones lineales | 13 | 1 |
+| 96 | **Álgebra abstracta y geométrica** | 81 | 4 |
+| 96 | Álgebra abstracta | 32 | 1 |
+| 96 | Teoría de grupos | 16 | 1 |
+| 96 | Anillos, cuerpos y extensiones | 16 | 1 |
+| 96 | Álgebra geométrica y nudos | 16 | 1 |
+| Grupo | **Cálculo y ecuaciones diferenciales** | 253 | 13 |
+| 05 | **Cálculo diferencial e integral** | 145 | 8 |
 | 05 | Límites | 30 | 2 |
 | 05 | Derivación | 29 | 1 |
 | 05 | Integración | 27 | 1 |
-| 05 | Varias variables | 28 | 1 |
-| 05 | Ecuaciones diferenciales | 30 | 1 |
 | 05 | Series | 28 | 2 |
-| 50 | **Teoría de números y computación simbólica** | 161 | 8 |
-| 50 | Teoría de números | 28 | 2 |
-| 50 | Polinomios multivariantes | 26 | 1 |
-| 50 | Cálculo simbólico | 26 | 1 |
-| 50 | Álgebra computacional | 28 | 2 |
-| 50 | Aritmética multiprecisión | 26 | 1 |
-| 50 | Software matemático | 26 | 1 |
-| 49 | **Análisis y estructuras avanzadas** | 160 | 8 |
+| 05 | Técnicas y aplicaciones de integración | 16 | 1 |
+| 05 | Series de funciones y aproximaciones | 14 | 1 |
+| 97 | **Cálculo multivariable y vectorial** | 45 | 2 |
+| 97 | Varias variables | 28 | 1 |
+| 97 | Cálculo vectorial y campos | 16 | 1 |
+| 98 | **Ecuaciones diferenciales y problemas de frontera** | 62 | 3 |
+| 98 | Ecuaciones diferenciales | 30 | 1 |
+| 98 | Ecuaciones diferenciales ordinarias | 15 | 1 |
+| 98 | Ecuaciones diferenciales parciales | 16 | 1 |
+| Grupo | **Análisis, topología y geometría avanzada** | 203 | 11 |
+| 49 | **Análisis real, complejo y funcional** | 135 | 8 |
 | 49 | Análisis real | 27 | 2 |
 | 49 | Teoría de la medida | 26 | 1 |
-| 49 | Topología | 26 | 1 |
 | 49 | Análisis funcional | 26 | 1 |
-| 49 | Geometría diferencial | 26 | 1 |
 | 49 | Análisis complejo | 28 | 2 |
-| 08 | **Optimización y computación científica** | 196 | 11 |
+| 49 | Análisis real riguroso | 14 | 1 |
+| 49 | Análisis complejo y transformaciones conformes | 13 | 1 |
+| 100 | **Topología y geometría avanzada** | 67 | 3 |
+| 100 | Topología | 26 | 1 |
+| 100 | Geometría diferencial | 26 | 1 |
+| 100 | Geometrías avanzadas y superficies | 14 | 1 |
+| Grupo | **Matemática computacional y optimización** | 378 | 20 |
+| 99 | **Álgebra computacional y cálculo simbólico** | 133 | 6 |
+| 99 | Polinomios multivariantes | 26 | 1 |
+| 99 | Cálculo simbólico | 26 | 1 |
+| 99 | Álgebra computacional | 28 | 2 |
+| 99 | Aritmética multiprecisión | 26 | 1 |
+| 99 | Software matemático | 26 | 1 |
+| 101 | **Métodos numéricos y computación científica** | 68 | 3 |
+| 101 | Métodos numéricos | 27 | 1 |
+| 101 | Álgebra numérica | 26 | 1 |
+| 101 | Métodos numéricos de ecuaciones y aproximación | 14 | 1 |
+| 08 | **Optimización matemática** | 89 | 6 |
 | 08 | Optimización continua | 36 | 4 |
 | 08 | Optimización discreta | 26 | 1 |
-| 08 | Métodos numéricos | 27 | 1 |
-| 08 | Álgebra numérica | 26 | 1 |
-| 08 | Simulación | 27 | 1 |
-| 08 | Monte Carlo | 27 | 2 |
 | 08 | Optimización experimental | 26 | 1 |
+| 102 | **Modelado matemático, simulación y sistemas complejos** | 87 | 5 |
+| 102 | Simulación | 27 | 1 |
+| 102 | Monte Carlo | 27 | 2 |
+| 102 | Modelado matemático y sistemas complejos | 16 | 1 |
+| 102 | Análisis matemático de redes sociales | 16 | 1 |
+| Grupo | **Matemáticas aplicadas y composicionales** | 100 | 6 |
+| 103 | **Matemáticas aplicadas** | 65 | 4 |
+| 103 | Matemáticas financieras y empresariales | 16 | 1 |
+| 103 | Decisiones colectivas y teoría de juegos | 16 | 1 |
+| 103 | Biología matemática y recursos naturales | 16 | 1 |
+| 103 | Razonamiento cuantitativo y matemáticas técnicas | 16 | 1 |
+| 104 | **Teoría de categorías y composicionalidad** | 17 | 1 |
+| 104 | Categorías, estructuras y composicionalidad | 16 | 1 |
+| 105 | **Matemáticas de la inteligencia artificial** | 17 | 1 |
+| 105 | Matemáticas del aprendizaje automático | 16 | 1 |
 | Grupo | **Probabilidad y estadística** | 255 | 13 |
 | 90 | **Estadística descriptiva y alfabetización de datos** | 43 | 3 |
 | 90 | Datos, variables y organización | 13 | 1 |

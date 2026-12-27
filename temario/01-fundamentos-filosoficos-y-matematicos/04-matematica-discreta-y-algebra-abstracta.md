@@ -2,228 +2,236 @@
 area: 04
 base: 02, 03
 prueba: Cuenta caminos en una cuadrícula por enumeración y por recurrencia. Prueba cuándo dan el mismo resultado.
-materiales: 67, 68, 57, 201
+materiales: 67, 68, 57, 201, 797, 842, 804, 800, 798, 802
 ---
-# Matemática discreta y álgebra abstracta | Discrete mathematics and abstract algebra
+# Matemática discreta y combinatoria | Discrete mathematics and combinatorics {matematica-discreta-y-algebra-abstracta}
 
-- Conjuntos | Sets
+- Conjuntos | Sets {conjuntos}
   - 1 · Pertenencia y subconjuntos | Membership and subsets {pertenencia-y-subconjuntos}
-    - Conjunto vacío | Empty set
-    - Subconjunto propio | Proper subset
-    - Teoría de conjuntos | Set theory
-      - Conjunto | Set (mathematics)
-      - Operaciones con conjuntos | Set operations
-      - Conjunto potencia | Power set
-      - Producto cartesiano | Cartesian product
-      - Cardinalidad | Cardinality
-      - Conjunto numerable | Countable set
-      - Argumento de la diagonal de Cantor | Cantor's diagonal argument
+    - Conjunto vacío | Empty set {conjunto-vacio}
+    - Subconjunto propio | Proper subset {subconjunto-propio}
+    - Teoría de conjuntos | Set theory {teoria-de-conjuntos}
+      - Conjunto | Set (mathematics) {conjunto}
+      - Operaciones con conjuntos | Set operations {operaciones-con-conjuntos}
+      - Conjunto potencia | Power set {conjunto-potencia}
+      - Producto cartesiano | Cartesian product {producto-cartesiano}
+      - Cardinalidad | Cardinality {cardinalidad}
+      - Conjunto numerable | Countable set {conjunto-numerable}
+      - Argumento de la diagonal de Cantor | Cantor's diagonal argument {argumento-de-la-diagonal-de-cantor}
   - 2 · Unión y producto cartesiano | Union and Cartesian product {union-y-producto-cartesiano}
-    - Intersección | Intersection
-    - Diferencia simétrica | Symmetric difference
-    - Par ordenado | Ordered pair
-    - Diagrama de Venn | Venn diagram
+    - Intersección | Intersection {interseccion}
+    - Diferencia simétrica | Symmetric difference {diferencia-simetrica}
+    - Par ordenado | Ordered pair {par-ordenado}
+    - Diagrama de Venn | Venn diagram {diagrama-de-venn}
   - 3 · Relaciones de equivalencia | Equivalence relations {relaciones-de-equivalencia}
-    - Reflexividad | Reflexive relation
-    - Simetría | Symmetric relation
-    - Transitividad | Transitive relation
-    - Clase de equivalencia | Equivalence class
-    - Clausura transitiva | Transitive closure
-    - Paradoja de Russell | Russell's paradox
+    - Reflexividad | Reflexive relation {reflexividad}
+    - Simetría | Symmetric relation {simetria}
+    - Transitividad | Transitive relation {transitividad}
+    - Clase de equivalencia | Equivalence class {clase-de-equivalencia}
+    - Clausura transitiva | Transitive closure {clausura-transitiva}
+    - Paradoja de Russell | Russell's paradox {paradoja-de-russell}
     - Representante de una clase de equivalencia | Equivalence class representative {representante-de-una-clase-de-equivalencia}
     - Proyección al conjunto cociente | Quotient map of sets {proyeccion-al-conjunto-cociente}
   - 4 · Órdenes parciales y retículos | Partial orders and lattices {ordenes-parciales-y-reticulos}
-    - Diagrama de Hasse | Hasse diagram
-    - Cadena de orden | Chain
-    - Anticadena | Antichain
+    - Diagrama de Hasse | Hasse diagram {diagrama-de-hasse}
+    - Cadena de orden | Chain {cadena-de-orden}
+    - Anticadena | Antichain {anticadena}
   - 5 · Modelar dependencias con órdenes | Dependency modeling with partial orders {modelar-dependencias-con-ordenes}
-    - Extensión lineal | Linear extension
-    - Teorema de Dilworth | Dilworth's theorem
-    - Lema de Zorn | Zorn's lemma
-    - Relación de orden | Order theory
-    - Axiomas de Zermelo-Fraenkel | Zermelo–Fraenkel set theory
-- Aplicaciones | Functions between sets
+    - Extensión lineal | Linear extension {extension-lineal}
+    - Teorema de Dilworth | Dilworth's theorem {teorema-de-dilworth}
+    - Lema de Zorn | Zorn's lemma {lema-de-zorn}
+    - Relación de orden | Order theory {relacion-de-orden}
+    - Axiomas de Zermelo-Fraenkel | Zermelo–Fraenkel set theory {axiomas-de-zermelo-fraenkel}
+
+- Aplicaciones | Functions between sets {aplicaciones}
   - 1 · Inyección y sobreyección | Injective and surjective functions {inyeccion-y-sobreyeccion}
-    - Preimagen | Inverse image
-    - Fibra | Fiber
+    - Preimagen | Inverse image {preimagen}
+    - Fibra | Fiber {fibra}
     - Función inyectiva | Injective function {funcion-inyectiva-aplicaciones}
     - Función sobreyectiva | Surjective function {funcion-sobreyectiva-aplicaciones}
   - 2 · Biyectividad | Bijection {biyectividad}
-    - Inversa bilateral | Two-sided inverse
-    - Permutación de un conjunto | Permutation
-    - Relaciones | Binary relation
-      - Relación de equivalencia | Equivalence relation
+    - Inversa bilateral | Two-sided inverse {inversa-bilateral}
+    - Permutación de un conjunto | Permutation {permutacion-de-un-conjunto}
+    - Relaciones | Binary relation {relaciones}
+      - Relación de equivalencia | Equivalence relation {relacion-de-equivalencia}
       - Relación de orden | Partially ordered set {relacion-de-orden-relaciones}
       - Clausura transitiva | Transitive closure {clausura-transitiva-relaciones}
-    - Biyección | Bijection
+    - Biyección | Bijection {biyeccion}
   - 3 · Principio del palomar | Pigeonhole principle {principio-del-palomar}
-    - Principio del cajón generalizado | Generalized pigeonhole principle
-    - Lema de colisión | Collision lemma
-    - Conteo por fibras | Counting by fibers
+    - Principio del cajón generalizado | Generalized pigeonhole principle {principio-del-cajon-generalizado}
+    - Lema de colisión | Collision lemma {lema-de-colision}
+    - Conteo por fibras | Counting by fibers {conteo-por-fibras}
   - 4 · Cardinalidad y diagonalización | Cardinality and diagonal argument {cardinalidad-y-diagonalizacion}
-    - Alef cero | Aleph-null
-    - Continuo | Cardinality of the continuum
+    - Alef cero | Aleph-null {alef-cero}
+    - Continuo | Cardinality of the continuum {continuo}
     - Conjunto numerable | Countable set {conjunto-numerable-aplicaciones}
-    - Argumento diagonal de Cantor | Cantor's diagonal argument
+    - Argumento diagonal de Cantor | Cantor's diagonal argument {argumento-diagonal-de-cantor}
   - 5 · Comparar tamaños de lenguajes | Cardinality of formal languages {comparar-tamanos-de-lenguajes}
-    - Teorema de Cantor | Cantor's theorem
-    - Teorema de Cantor-Bernstein | Schröder–Bernstein theorem
-    - Hipótesis del continuo | Continuum hypothesis
-- Combinatoria | Combinatorics
+    - Teorema de Cantor | Cantor's theorem {teorema-de-cantor}
+    - Teorema de Cantor-Bernstein | Schröder–Bernstein theorem {teorema-de-cantor-bernstein}
+    - Hipótesis del continuo | Continuum hypothesis {hipotesis-del-continuo}
+
+- Combinatoria | Combinatorics {combinatoria}
   - 1 · Suma y producto | Rule of sum and rule of product {suma-y-producto}
-    - Regla de la suma | Rule of sum
+    - Regla de la suma | Rule of sum {regla-de-la-suma}
     - Regla del cociente | Division rule {regla-del-cociente-a04}
-    - Principio de multiplicación | Rule of product
-    - Coeficiente binomial | Binomial coefficient
+    - Principio de multiplicación | Rule of product {principio-de-multiplicacion}
+    - Coeficiente binomial | Binomial coefficient {coeficiente-binomial}
   - 2 · Permutaciones y combinaciones | Permutations and combinations {permutaciones-y-combinaciones}
-    - Multiconjunto | Multiset
-    - Factorial | Factorial
-    - Permutaciones | Permutation
-    - Combinaciones | Combination
-    - Relaciones de recurrencia | Recurrence relation
+    - Multiconjunto | Multiset {multiconjunto}
+    - Factorial | Factorial {factorial}
+    - Permutaciones | Permutation {permutaciones}
+    - Combinaciones | Combination {combinaciones}
+    - Relaciones de recurrencia | Recurrence relation {relaciones-de-recurrencia}
   - 3 · Inclusión y exclusión | Inclusion-exclusion principle {inclusion-y-exclusion}
-    - Desarreglos | Derangement
-    - Criba combinatoria | Sieve method
-    - Complemento de sucesos | Complementary event
-    - Principio de inclusión-exclusión | Inclusion–exclusion principle
+    - Desarreglos | Derangement {desarreglos}
+    - Criba combinatoria | Sieve method {criba-combinatoria}
+    - Complemento de sucesos | Complementary event {complemento-de-sucesos}
+    - Principio de inclusión-exclusión | Inclusion–exclusion principle {principio-de-inclusion-exclusion}
   - 4 · Funciones generadoras | Generating functions {funciones-generadoras}
-    - Generatriz exponencial | Exponential generating function
-    - Producto de Cauchy | Cauchy product
+    - Generatriz exponencial | Exponential generating function {generatriz-exponencial}
+    - Producto de Cauchy | Cauchy product {producto-de-cauchy}
     - Principio del palomar | Pigeonhole principle {principio-del-palomar-combinatoria}
-    - Triángulo de Pascal | Pascal's triangle
-    - Función generadora | Generating function
+    - Triángulo de Pascal | Pascal's triangle {triangulo-de-pascal}
+    - Función generadora | Generating function {funcion-generadora}
   - 5 · Derivar una identidad de conteo | Combinatorial identities {derivar-una-identidad-de-conteo}
-    - Identidad de Vandermonde | Vandermonde's identity
-    - Identidad de Pascal | Pascal's rule
-    - Doble conteo | Double counting
-    - Números de Catalan | Catalan number
-    - Números de Stirling | Stirling number
-    - Teoría de Ramsey | Ramsey theory
-- Recurrencias | Recurrence relations
+    - Identidad de Vandermonde | Vandermonde's identity {identidad-de-vandermonde}
+    - Identidad de Pascal | Pascal's rule {identidad-de-pascal}
+    - Doble conteo | Double counting {doble-conteo}
+    - Números de Catalan | Catalan number {numeros-de-catalan}
+    - Números de Stirling | Stirling number {numeros-de-stirling}
+    - Teoría de Ramsey | Ramsey theory {teoria-de-ramsey}
+
+- Recurrencias | Recurrence relations {recurrencias}
   - 1 · Patrones recursivos | Recursive patterns {patrones-recursivos}
-    - Condición inicial | Initial condition
-    - Dependencia recursiva | Recursive dependence
-    - Relación de recurrencia | Recurrence relation
+    - Condición inicial | Initial condition {condicion-inicial}
+    - Dependencia recursiva | Recursive dependence {dependencia-recursiva}
+    - Relación de recurrencia | Recurrence relation {relacion-de-recurrencia}
   - 2 · Expansión y sustitución | Expansion and substitution method {expansion-y-sustitucion}
-    - Árbol de recursión | Recursion tree
-    - Desenrollado de recurrencias | Recurrence expansion
-    - Conjetura inductiva | Inductive guess
+    - Árbol de recursión | Recursion tree {arbol-de-recursion}
+    - Desenrollado de recurrencias | Recurrence expansion {desenrollado-de-recurrencias}
+    - Conjetura inductiva | Inductive guess {conjetura-inductiva}
   - 3 · Ecuaciones características | Characteristic equation {ecuaciones-caracteristicas}
-    - Raíz simple | Simple root
-    - Raíz múltiple | Multiple root
-    - Solución particular | Particular solution
-    - Polinomio característico de recurrencia | Characteristic polynomial of a recurrence
-    - Sucesión de Fibonacci | Fibonacci sequence
+    - Raíz simple | Simple root {raiz-simple}
+    - Raíz múltiple | Multiple root {raiz-multiple}
+    - Solución particular | Particular solution {solucion-particular}
+    - Polinomio característico de recurrencia | Characteristic polynomial of a recurrence {polinomio-caracteristico-de-recurrencia}
+    - Sucesión de Fibonacci | Fibonacci sequence {sucesion-de-fibonacci-ecuaciones-caracteristicas}
   - 4 · Recurrencias de división | Divide-and-conquer recurrences {recurrencias-de-division}
     - Teorema maestro | Master theorem {teorema-maestro-a04}
-    - Teorema de Akra-Bazzi | Akra–Bazzi method
-    - Recurrencia de mergesort | Merge sort recurrence
-    - Torres de Hanói | Tower of Hanoi
-    - Recurrencia lineal | Linear recurrence with constant coefficients
+    - Teorema de Akra-Bazzi | Akra–Bazzi method {teorema-de-akra-bazzi}
+    - Recurrencia de mergesort | Merge sort recurrence {recurrencia-de-mergesort}
+    - Torres de Hanói | Tower of Hanoi {torres-de-hanoi}
+    - Recurrencia lineal | Linear recurrence with constant coefficients {recurrencia-lineal}
   - 5 · Validar una cota ajustada | Tight asymptotic bounds {validar-una-cota-ajustada}
-    - Cota superior asintótica | Asymptotic upper bound
-    - Cota inferior asintótica | Asymptotic lower bound
-    - Orden ajustado | Tight bound
-- Grafos | Graph theory
+    - Cota superior asintótica | Asymptotic upper bound {cota-superior-asintotica}
+    - Cota inferior asintótica | Asymptotic lower bound {cota-inferior-asintotica}
+    - Orden ajustado | Tight bound {orden-ajustado}
+
+- Grafos | Graph theory {grafos}
   - 1 · Vértices y aristas | Vertices and edges {vertices-y-aristas}
     - Grado de un vértice | Degree (graph theory) {ref-04-6673-0}
     - Vértice aislado | Isolated vertex {ref-04-6673-1}
-    - Lazo | Loop
-    - Arista múltiple | Multiple edge
+    - Lazo | Loop {lazo}
+    - Arista múltiple | Multiple edge {arista-multiple}
   - 2 · Caminos y ciclos | Paths and cycles {caminos-y-ciclos}
-    - Camino simple | Simple path
+    - Camino simple | Simple path {camino-simple}
     - Ciclo hamiltoniano | Hamiltonian cycle {ciclo-hamiltoniano-a04}
-    - Circuito euleriano | Eulerian path
+    - Circuito euleriano | Eulerian path {circuito-euleriano}
   - 3 · Árboles y conectividad | Trees and connectivity {arboles-y-conectividad}
-    - Puente de grafo | Bridge
-    - Vértice de corte | Cut vertex
-    - Bloque biconexo | Biconnected component
-    - Grado de un vértice | Degree (graph theory)
+    - Puente de grafo | Bridge {puente-de-grafo}
+    - Vértice de corte | Cut vertex {vertice-de-corte}
+    - Bloque biconexo | Biconnected component {bloque-biconexo}
+    - Grado de un vértice | Degree (graph theory) {grado-de-un-vertice}
     - Árbol | Tree (graph theory) {arbol-grafos}
     - Bosque generador de un grafo | Spanning forest {bosque-generador-de-un-grafo}
     - Camino único entre vértices de un árbol | Unique tree path {camino-unico-entre-vertices-de-un-arbol}
   - 4 · Planaridad y coloración | Planarity and graph coloring {planaridad-y-coloracion}
-    - Teorema de Kuratowski | Kuratowski's theorem
-    - Número cromático | Chromatic number
-    - Grafo plano | Planar graph
-    - Teorema de los cuatro colores | Four color theorem
-    - Fórmula de Euler | Euler characteristic
+    - Teorema de Kuratowski | Kuratowski's theorem {teorema-de-kuratowski}
+    - Número cromático | Chromatic number {numero-cromatico}
+    - Grafo plano | Planar graph {grafo-plano}
+    - Teorema de los cuatro colores | Four color theorem {teorema-de-los-cuatro-colores}
+    - Fórmula de Euler | Euler characteristic {formula-de-euler}
   - 5 · Comparar familias de grafos | Graph families {comparar-familias-de-grafos}
-    - Grafo de Petersen | Petersen graph
-    - Grafo de Cayley | Cayley graph
-    - Grafo de intervalo | Interval graph
-    - Teoría de grafos | Graph theory
-      - Grafo | Graph (discrete mathematics)
-      - Grafo dirigido | Directed graph
-      - Camino | Path (graph theory)
-      - Ciclo | Cycle (graph theory)
-      - Grafo bipartito | Bipartite graph
-      - Grafo planar | Planar graph
-      - Coloración de grafos | Graph coloring
-      - Camino euleriano | Eulerian path
-      - Camino hamiltoniano | Hamiltonian path
-      - Emparejamiento | Matching (graph theory)
-    - Isomorfismo de grafos | Graph isomorphism
-- Aritmética discreta | Discrete arithmetic
+    - Grafo de Petersen | Petersen graph {grafo-de-petersen}
+    - Grafo de Cayley | Cayley graph {grafo-de-cayley}
+    - Grafo de intervalo | Interval graph {grafo-de-intervalo}
+    - Teoría de grafos | Graph theory {teoria-de-grafos}
+      - Grafo | Graph (discrete mathematics) {grafo}
+      - Grafo dirigido | Directed graph {grafo-dirigido}
+      - Camino | Path (graph theory) {camino}
+      - Ciclo | Cycle (graph theory) {ciclo}
+      - Grafo bipartito | Bipartite graph {grafo-bipartito}
+      - Grafo planar | Planar graph {grafo-planar}
+      - Coloración de grafos | Graph coloring {coloracion-de-grafos}
+      - Camino euleriano | Eulerian path {camino-euleriano}
+      - Camino hamiltoniano | Hamiltonian path {camino-hamiltoniano}
+      - Emparejamiento | Matching (graph theory) {emparejamiento}
+    - Isomorfismo de grafos | Graph isomorphism {isomorfismo-de-grafos}
+
+- Aritmética discreta | Discrete arithmetic {aritmetica-discreta}
   - 1 · Divisibilidad | Divisibility {divisibilidad}
-    - Múltiplo | Multiple
-    - Divisor propio | Proper divisor
-    - Números primos | Prime number
-    - Máximo común divisor | Greatest common divisor
+    - Múltiplo | Multiple {multiplo}
+    - Divisor propio | Proper divisor {divisor-propio}
+    - Números primos | Prime number {numeros-primos-divisibilidad}
+    - Máximo común divisor | Greatest common divisor {maximo-comun-divisor-divisibilidad}
     - Pequeño teorema de Fermat | Fermat's little theorem {pequeno-teorema-de-fermat-aritmetica-discreta}
   - 2 · Cociente y resto | Quotient and remainder {cociente-y-resto}
-    - División euclídea | Euclidean division
-    - Cociente entero | Integer quotient
-    - Resto no negativo | Nonnegative remainder
+    - División euclídea | Euclidean division {division-euclidea-cociente-y-resto}
+    - Cociente entero | Integer quotient {cociente-entero}
+    - Resto no negativo | Nonnegative remainder {resto-no-negativo}
   - 3 · Congruencias | Congruences {congruencias}
-    - Clase de residuos | Residue class
-    - Sistema completo de residuos | Complete residue system
-    - Aritmética modular | Modular arithmetic
-    - Teoría de números | Number theory
-      - Algoritmo de Euclides | Euclidean algorithm
-      - Teorema chino del resto | Chinese remainder theorem
-      - Función phi de Euler | Euler's totient function
-    - Algoritmo de Euclides extendido | Extended Euclidean algorithm
+    - Clase de residuos | Residue class {clase-de-residuos}
+    - Sistema completo de residuos | Complete residue system {sistema-completo-de-residuos}
+    - Aritmética modular | Modular arithmetic {aritmetica-modular}
+    - Teoría de números | Number theory {teoria-de-numeros}
+      - Algoritmo de Euclides | Euclidean algorithm {algoritmo-de-euclides}
+      - Teorema chino del resto | Chinese remainder theorem {teorema-chino-del-resto}
+      - Función phi de Euler | Euler's totient function {funcion-phi-de-euler}
+    - Algoritmo de Euclides extendido | Extended Euclidean algorithm {algoritmo-de-euclides-extendido}
   - 4 · Periodicidad modular | Modular periodicity {periodicidad-modular}
-    - Período eventual | Eventual period
-    - Preperíodo | Preperiod
-    - Sucesión periódica | Periodic sequence
-    - Función φ de Euler | Euler's totient function
-    - Inverso modular | Modular multiplicative inverse
+    - Período eventual | Eventual period {periodo-eventual}
+    - Preperíodo | Preperiod {preperiodo}
+    - Sucesión periódica | Periodic sequence {sucesion-periodica}
+    - Función φ de Euler | Euler's totient function {funcion-de-euler}
+    - Inverso modular | Modular multiplicative inverse {inverso-modular}
   - 5 · Analizar ciclos de un contador | Counter cycles and modular arithmetic {analizar-ciclos-de-un-contador}
-    - Contador de módulo N | Modulo-N counter
-    - Desbordamiento circular | Wraparound
-    - Estado recurrente | Recurrent state
-    - Teorema fundamental de la aritmética | Fundamental theorem of arithmetic
-- Álgebra abstracta | Abstract algebra
-  - 1 · Operaciones y cierre | Binary operations and closure {operaciones-y-cierre}
-    - Asociatividad | Associative property {asociatividad-a04}
-    - Elemento neutro | Identity element
-    - Clausura algebraica de una operación | Closure under an operation
-    - Cuerpo finito | Finite field
-  - 2 · Monoides y grupos | Monoids and groups {monoides-y-grupos}
-    - Semigrupo | Semigroup
-    - Monoide libre | Free monoid
-    - Grupo | Group (mathematics)
-    - Grupo cíclico | Cyclic group
-    - Grupo de permutaciones | Permutation group
-    - Grupo abeliano | Abelian group
-  - 3 · Anillos y cuerpos | Rings and fields {anillos-y-cuerpos}
-    - Ideal bilateral | Two-sided ideal
-    - Dominio íntegro | Integral domain
-    - Anillo | Ring (mathematics)
-    - Cuerpo | Field (mathematics)
-    - Retículo | Lattice (order)
-    - Cuerpo de Galois | Finite field
-  - 4 · Homomorfismos y acciones | Homomorphisms and group actions {homomorfismos-y-acciones}
-    - Núcleo de homomorfismo | Kernel of a homomorphism
-    - Órbita | Orbit
-    - Estabilizador | Stabilizer
-    - Teorema de Lagrange | Lagrange's theorem (group theory)
-    - Teoría de categorías | Category theory
-  - 5 · Identificar simetrías de un problema | Symmetry in problem solving {identificar-simetrias-de-un-problema}
-    - Grupo diédrico | Dihedral group
-    - Lema de Burnside | Burnside's lemma
-    - Teorema de Pólya | Pólya enumeration theorem
-    - Anillo de polinomios | Polynomial ring
-    - Álgebra de Boole como estructura | Boolean algebra (structure)
+    - Contador de módulo N | Modulo-N counter {contador-de-modulo-n}
+    - Desbordamiento circular | Wraparound {desbordamiento-circular}
+    - Estado recurrente | Recurrent state {estado-recurrente}
+    - Teorema fundamental de la aritmética | Fundamental theorem of arithmetic {teorema-fundamental-de-la-aritmetica}
+
+
+- Combinatoria enumerativa y diseños | Enumerative combinatorics and designs {combinatoria-enumerativa-y-disenos-lt04}
+  - 1 · Métodos de conteo | Counting methods {metodos-de-conteo-lt04}
+    - Regla de la suma en conteo | Sum rule of counting {regla-de-la-suma-en-conteo-lt04}
+    - Regla del producto en conteo | Product rule of counting {regla-del-producto-en-conteo-lt04}
+  - 2 · Distribuciones y particiones | Distributions and partitions {distribuciones-y-particiones-lt04}
+    - Estrellas y barras | Stars and bars {estrellas-y-barras-lt04}
+    - Partición de un entero | Integer partition {particion-de-un-entero-lt04}
+  - 3 · Funciones generadoras | Generating functions {funciones-generadoras-lt04}
+    - Función generadora exponencial | Exponential generating function {funcion-generadora-exponencial-lt04}
+    - Coeficientes multinomiales | Multinomial coefficients {coeficientes-multinomiales-lt04}
+  - 4 · Conteo con simetrías | Counting with symmetries {conteo-con-simetrias-lt04}
+    - Índice de ciclos | Cycle index {indice-de-ciclos-lt04}
+    - Lema de Burnside para enumeración | Burnside counting lemma {lema-de-burnside-para-enumeracion-lt04}
+  - 5 · Diseños combinatorios | Combinatorial designs {disenos-combinatorios-lt04}
+    - Diseño de bloques incompletos balanceados | Balanced incomplete block design {diseno-de-bloques-incompletos-balanceados-lt04}
+    - Cuadrado latino ortogonal | Orthogonal Latin square {cuadrado-latino-ortogonal-lt04}
+
+- Grafos, redes y algoritmos combinatorios | Graphs networks and combinatorial algorithms {grafos-redes-y-algoritmos-combinatorios-lt04}
+  - 1 · Estructura y caminos | Structure and paths {estructura-y-caminos-lt04}
+    - Sucesión gráfica de grados | Graphical degree sequence {sucesion-grafica-de-grados-lt04}
+    - Corte de aristas | Edge cut {corte-de-aristas-lt04}
+  - 2 · Árboles y coloración | Trees and coloring {arboles-y-coloracion-lt04}
+    - Código de Prüfer | Prüfer code {codigo-de-prufer-lt04}
+    - Polinomio cromático | Chromatic polynomial {polinomio-cromatico-lt04}
+  - 3 · Emparejamientos y conectividad | Matchings and connectivity {emparejamientos-y-conectividad-lt04}
+    - Teorema de Hall | Hall marriage theorem {teorema-de-hall-lt04}
+    - Conectividad por vértices | Vertex connectivity {conectividad-por-vertices-lt04}
+  - 4 · Flujos y optimización en grafos | Flows and graph optimization {flujos-y-optimizacion-en-grafos-lt04}
+    - Red residual de un flujo | Residual flow network {red-residual-de-un-flujo-lt04}
+    - Teorema de flujo máximo y corte mínimo | Max-flow min-cut theorem {teorema-de-flujo-maximo-y-corte-minimo-lt04}
+  - 5 · Combinatoria probabilística | Probabilistic combinatorics {combinatoria-probabilistica-lt04}
+    - Método probabilístico de Erdős | Erdős probabilistic method {metodo-probabilistico-de-erdos-lt04}
+    - Modelo de grafos aleatorios G(n,p) | G(n,p) random graph model {modelo-de-grafos-aleatorios-g-n-p-lt04}
