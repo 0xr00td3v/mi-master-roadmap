@@ -1,0 +1,71 @@
+---
+area: 86
+prueba: Analiza un sistema biológico y distingue sus componentes, mecanismos y evidencia experimental.
+materiales: 726, 735
+base: 85
+---
+# Biología celular, molecular y evolución | Cellular molecular biology and evolution {biologia-celular-molecular-y-evolucion}
+
+- La célula y la organización de la vida | The cell and organization of life {la-celula-y-la-organizacion-de-la-vida-a86}
+  - 1 · Organización celular | Cell organization {organizacion-celular-a86}
+    - Teoría celular | Cell theory {teoria-celular-a86}
+    - Membrana plasmática | Plasma membrane {membrana-plasmatica-a86}
+  - 2 · Compartimentos y transporte | Compartments and transport {compartimentos-y-transporte-a86}
+    - Orgánulo celular | Cell organelle {organulo-celular-a86}
+    - Transporte activo de membrana | Active membrane transport {transporte-activo-de-membrana-a86}
+  - 3 · Metabolismo y energía biológica | Metabolism and biological energy {metabolismo-y-energia-biologica-a86}
+    - Adenosín trifosfato | Adenosine triphosphate {adenosin-trifosfato-a86}
+    - Cadena respiratoria | Respiratory chain {cadena-respiratoria-a86}
+  - 4 · Regulación y señalización | Regulation and signaling {regulacion-y-senalizacion-a86}
+    - Transducción de señales celulares | Cell signal transduction {transduccion-de-senales-celulares-a86}
+    - Regulación alostérica | Allosteric regulation {regulacion-alosterica-a86}
+  - 5 · Contrastar mecanismos celulares | Testing cellular mechanisms {contrastar-mecanismos-celulares-a86}
+    - Ensayo de viabilidad celular | Cell viability assay {ensayo-de-viabilidad-celular-a86}
+    - Medición de actividad enzimática | Enzyme activity measurement {medicion-de-actividad-enzimatica-a86}
+- Genética y biología molecular | Genetics and molecular biology {genetica-y-biologia-molecular-a86}
+  - 1 · Material hereditario | Hereditary material {material-hereditario-a86}
+    - Doble hélice de ADN | DNA double helix {doble-helice-de-adn-a86}
+    - Nucleótido | Nucleotide {nucleotido-a86}
+  - 2 · Expresión y herencia | Expression and inheritance {expresion-y-herencia-a86}
+    - Transcripción de ARN | RNA transcription {transcripcion-de-arn-a86}
+    - Segregación mendeliana | Mendelian segregation {segregacion-mendeliana-a86}
+  - 3 · Regulación de genes | Gene regulation {regulacion-de-genes-a86}
+    - Operón | Operon {operon-a86}
+    - Empalme alternativo | Alternative splicing {empalme-alternativo-a86}
+  - 4 · Genomas y variación | Genomes and variation {genomas-y-variacion-a86}
+    - Variación del número de copias | Copy number variation {variacion-del-numero-de-copias-a86}
+    - Epigenética | Epigenetics {epigenetica-a86}
+  - 5 · Interpretar evidencia genética | Interpreting genetic evidence {interpretar-evidencia-genetica-a86}
+    - Penetrancia genética | Genetic penetrance {penetrancia-genetica-a86}
+    - Asociación genotipo-fenotipo | Genotype-phenotype association {asociacion-genotipo-fenotipo-a86}
+- Evolución y ecología | Evolution and ecology {evolucion-y-ecologia-a86}
+  - 1 · Variación y poblaciones | Variation and populations {variacion-y-poblaciones-a86}
+    - Variación heredable | Heritable variation {variacion-heredable-a86}
+    - Población biológica | Biological population {poblacion-biologica-a86}
+  - 2 · Mecanismos evolutivos | Evolutionary mechanisms {mecanismos-evolutivos-a86}
+    - Selección natural | Natural selection {seleccion-natural-a86}
+    - Deriva genética | Genetic drift {deriva-genetica-a86}
+  - 3 · Especiación y diversidad | Speciation and diversity {especiacion-y-diversidad-a86}
+    - Aislamiento reproductivo | Reproductive isolation {aislamiento-reproductivo-a86}
+    - Filogenia | Phylogeny {filogenia-a86}
+  - 4 · Interacciones ecológicas | Ecological interactions {interacciones-ecologicas-a86}
+    - Red trófica | Food web {red-trofica-a86}
+    - Dinámica de metapoblaciones | Metapopulation dynamics {dinamica-de-metapoblaciones-a86}
+  - 5 · Contrastar hipótesis evolutivas | Testing evolutionary hypotheses {contrastar-hipotesis-evolutivas-a86}
+    - Evidencia de ascendencia común | Evidence of common ancestry {evidencia-de-ascendencia-comun-a86}
+    - Reconstrucción filogenética con incertidumbre | Phylogenetic reconstruction uncertainty {reconstruccion-filogenetica-con-incertidumbre-a86}
+- Fisiología y bases de neurobiología | Physiology and neurobiology foundations {fisiologia-y-bases-de-neurobiologia-a86}
+  - 1 · Homeostasis de organismos | Organism homeostasis {homeostasis-de-organismos-a86}
+    - Medio interno fisiológico | Physiological internal environment {medio-interno-fisiologico-a86}
+    - Regulación osmótica | Osmotic regulation {regulacion-osmotica-a86}
+  - 2 · Comunicación y tejidos excitables | Communication and excitable tissues {comunicacion-y-tejidos-excitables-a86}
+    - Potencial de membrana en reposo | Resting membrane potential {potencial-de-membrana-en-reposo-a86}
+    - Canal iónico dependiente de voltaje | Voltage-gated ion channel {canal-ionico-dependiente-de-voltaje-a86}
+  - 3 · Circuitos nerviosos biológicos | Biological neural circuits {circuitos-nerviosos-biologicos-a86}
+    - Integración postsináptica | Postsynaptic integration {integracion-postsinaptica-a86}
+    - Sumación temporal sináptica | Synaptic temporal summation {sumacion-temporal-sinaptica-a86}
+  - 4 · Plasticidad y regulación neural | Plasticity and neural regulation {plasticidad-y-regulacion-neural-a86}
+    - Neuromodulación | Neuromodulation {neuromodulacion-a86}
+  - 5 · Contrastar modelos fisiológicos | Testing physiological models {contrastar-modelos-fisiologicos-a86}
+    - Registro electrofisiológico | Electrophysiological recording {registro-electrofisiologico-a86}
+    - Respuesta dosis-efecto fisiológica | Physiological dose-response {respuesta-dosis-efecto-fisiologica-a86}

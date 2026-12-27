@@ -742,3 +742,6 @@ body.modo-aprendizaje #pagina { padding:24px 30px 60px; }
 .wiki-articulo table { max-width:100%; }
 .wiki-articulo figure { margin-inline:0; }
 .wiki-resultados { line-height:2; }
+
+/* Las rutas por campo conservan la misma jerarquía que el temario. */
+.apr-grupo .apr-grupo { margin-left:12px; padding-left:12px; border-left:1px solid var(--linea); }

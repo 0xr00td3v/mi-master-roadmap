@@ -32,7 +32,7 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
     tema, vista, area, nivel, eje, saltos: profundidad, sugeridas: Number(sugeridas), ...cambios
   }).toString()
   const centrar = k => url({ tema: k, vista: 'local', area: '', nivel: '', eje:'', saltos: 1 })
-  const nombre = k => T[k].k === 'area' ? T[k].a + ' · ' + T[k].t : T[k].t
+  const nombre = k => T[k].k === 'area' ? (T[k].orden_area || T[k].a) + ' · ' + T[k].t : T[k].t
   const foco = k => `<a href="${centrar(k)}" title="Centrar en ${esc(k)}">${esc(nombre(k))}</a>`
   const fuente = id => `<a href="${esc(F[id].u)}" target="_blank" rel="noreferrer">${esc(F[id].t)}</a>`
   const control = (id, label, opciones, valor) => `<label>${label}
@@ -125,11 +125,11 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
   if (!ids.size) return null
   $('.red-diagrama').hidden = false
   const nodos = [...ids].map(id => ({
-    id, label: global ? T[id].a : nombre(id), r: !global && id === tema ? 9 : 5,
+    id, label: global ? T[id].t : nombre(id), r: !global && id === tema ? 9 : 5,
     color: color(id)
   }))
   const dibujo = grafo($('canvas'), { nodos, enlaces, centro: !global && ids.has(tema) ? tema : null,
-    etiquetas: global || ids.size <= 12 ? 'todas' : 'auto', alAbrir: id => { location.hash = centrar(id) } })
+    etiquetas: ids.size <= 12 ? 'todas' : 'auto', alAbrir: id => { location.hash = centrar(id) } })
   $('.red-diagrama button').onclick = () => dibujo.zoom(1.4)
   $('.red-diagrama button:last-child').onclick = () => dibujo.zoom(1/1.4)
   $('.fisica').hidden = false

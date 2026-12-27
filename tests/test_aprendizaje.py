@@ -16,12 +16,26 @@ class Aprendizaje(unittest.TestCase):
 
     def test_ruta_completa_sin_duplicaciones(self):
         ids = [k for e in self.rutas["etapas"] for k in e["esenciales"] + e["ampliaciones"]]
-        self.assertEqual(len(ids), 79)
+        self.assertEqual(len(ids), 92)
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(self.rutas["etapas"]), 8)
-        self.assertLess(sum(len(e["esenciales"]) for e in self.rutas["etapas"]), 79)
+        self.assertLess(sum(len(e["esenciales"]) for e in self.rutas["etapas"]), len(ids))
         config = copy.deepcopy(self.rutas)
         config["etapas"][1]["esenciales"].append(ids[0])
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d)/"global.json"
+            f.write_text(json.dumps(config))
+            with self.assertRaises(ValueError):
+                aprendizaje.curriculum(f, self.nodos, self.fuentes)
+
+    def test_recorrido_tematica(self):
+        r = self.rutas["recorridos"][0]
+        self.assertEqual(r["pasos"][0], "materia-constitucion-a78")
+        self.assertEqual(r["pasos"][-1], "cpu")
+        self.assertIn("atomo-a83", r["pasos"])
+        self.assertIn("electron-a16", r["pasos"])
+        config = copy.deepcopy(self.rutas)
+        config["recorridos"][0]["pasos"].append("inexistente")
         with tempfile.TemporaryDirectory() as d:
             f = Path(d)/"global.json"
             f.write_text(json.dumps(config))

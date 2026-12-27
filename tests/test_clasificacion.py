@@ -56,11 +56,23 @@ class Clasificacion(unittest.TestCase):
         self.assertIn(areas["59"],self.nodos["atlas-it"]["cruces"])
         self.assertIn(areas["13"],self.nodos["atlas-cs"]["cruces"])
 
+    def test_fundamentos_y_orden_local(self):
+        n = self.nodos
+        self.assertEqual(n["atlas-matematicas"]["padre"], "atlas-ciencias-formales")
+        self.assertEqual(n["atlas-realidad"]["padre"], "atlas-ciencias-naturales")
+        self.assertEqual(n["probabilidad-estadistica-y-causalidad"]["padre"], "atlas-estadistica")
+        self.assertEqual([n[k]["a"] for k in n["atlas-matematicas"]["hijos"]],
+                         ["02","89","04","06","05","50","49","08"])
+        for g in n.values():
+            areas = [n[k] for k in g["hijos"] if n[k]["k"] == "area"]
+            self.assertEqual([a["orden_area"] for a in areas],
+                             [f"{i:02d}" for i in range(1, len(areas)+1)])
+
     def test_clasificacion_invalida(self):
         for cambio in ("area_repetida","area_faltante","fuente_falsa","id_repetido","cruce_inexistente"):
             with self.subTest(cambio=cambio):
                 config = copy.deepcopy(self.config)
-                base = config["grupos"][0]["grupos"][0]
+                base = next(x for g in config["grupos"][0]["grupos"] for x in g["grupos"] if x["id"] == "atlas-realidad")
                 if cambio == "area_repetida": base["areas"].append("01")
                 if cambio == "area_faltante": base["areas"].remove("78")
                 if cambio == "fuente_falsa": base["fuentes"].append("999999")

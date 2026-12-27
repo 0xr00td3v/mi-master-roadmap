@@ -25,7 +25,7 @@ const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
 const NIV = D.niveles || {}
 const etiqueta = (k, texto=etiquetas[k].t) => {
   const t = etiquetas[k]
-  if (t.k === 'area') return `<span class="num">${t.a}</span> ${esc(texto)}`
+  if (t.k === 'area') return `<span class="num">${t.orden_area || t.a}</span> ${esc(texto)}`
   if (t.k === 'nivel') return `<span class="niv n${t.n}" title="${esc(NIV[t.n])}">${t.n}</span> ${esc(texto)}`
   return esc(texto)
 }
@@ -224,7 +224,7 @@ function tema(k) {
     ${t.lecturas ? '<ul class="materiales">'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
     ${fuentesDelTema(t)}${paginasPDF(t)}`
   pagina.innerHTML = `
-    <header class="tema-cabecera"><h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
+    <header class="tema-cabecera"><h1>${t.k === 'area' ? `<span class="num">${t.orden_area || t.a}</span> ` : ''}${esc(t.t)}</h1>
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${local ? '<span class="estado" id="estado-apunte">' : ''}${N[k] ? ` · ${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}` : ''}${local ? '</span>' : ''}</p></header>
     ${local ? '<section id="lector" class="lector-tema"></section>' : ''}
     <section id="tema-aprendizaje" class="tema-aprendizaje"></section>
@@ -270,7 +270,7 @@ function fuentesDelTema(t) {
 function contenido(k) {
   const t = T[k]
   if (t.k === 'grupo') {
-    return t.h.length ? '<h2>Temario</h2>'+listaRamas(t.h) : ''
+    return t.h.length ? '<h2>Temario</h2>'+listaRamas(t.h)+(k==='atlas-fundamentos' ? '<h2>Recorrido temático</h2><p><a href="#/-/aprendizaje?vista=recorridos&recorrido=materia-procesador">De la materia al procesador</a></p>' : '') : ''
   }
   if (t.k === 'area') {
     const filas = t.h.map((s) => {
@@ -601,7 +601,7 @@ function relacionesDe(k) {
   const roles=[...new Set([...ids].map(rol))]
   const nodos = [...ids].map((x) => ({
     id: x,
-    label: T[x].k === 'area' ? `${T[x].a} · ${T[x].t}` : T[x].k === 'nivel' ? `${T[x].n} · ${T[x].t}` : T[x].t,
+    label: T[x].k === 'area' ? `${T[x].orden_area || T[x].a} · ${T[x].t}` : T[x].k === 'nivel' ? `${T[x].n} · ${T[x].t}` : T[x].t,
     r: x === k ? 8 : x === t.p ? 6 : 3 + Math.min(5, Math.sqrt(T[x].h.length) * 1.5),
     color: color(x),
     marca: N[x] ? estilos.getPropertyValue('--ok').trim() : null,

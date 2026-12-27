@@ -10,13 +10,26 @@
         "filosofia-e-historia-de-la-computacion",
         "logica-demostracion-y-razonamiento-cientifico"
       ],
-      "ampliaciones": [],
+      "ampliaciones": [
+        "mecanica-clasica-y-medios-continuos",
+        "termodinamica-y-fisica-estadistica",
+        "oscilaciones-ondas-y-optica-fisica",
+        "fisica-cuantica-atomica-y-materia-condensada",
+        "gravitacion-relatividad-y-astronomia",
+        "quimica-general-y-fisicoquimica",
+        "biologia-celular-molecular-y-evolucion",
+        "ciencias-de-la-tierra-y-sistemas-ambientales",
+        "metodo-cientifico-medicion-y-modelado",
+        "filosofia-de-la-ciencia-las-matematicas-y-la-mente"
+      ],
       "fuentes": [
         "719",
         "720",
         "721",
         "722",
-        "50"
+        "50",
+        "723",
+        "737"
       ]
     },
     {
@@ -31,11 +44,16 @@
       ],
       "ampliaciones": [
         "analisis-y-estructuras-avanzadas",
-        "optimizacion-y-computacion-cientifica"
+        "optimizacion-y-computacion-cientifica",
+        "geometria-trigonometria-y-precalculo",
+        "estadistica-descriptiva-y-alfabetizacion-de-datos"
       ],
       "fuentes": [
         "229",
-        "222"
+        "222",
+        "547",
+        "729",
+        "730"
       ]
     },
     {
@@ -49,7 +67,8 @@
       ],
       "ampliaciones": [
         "fisica-electricidad-y-electronica",
-        "senales-audio-y-comunicaciones"
+        "senales-audio-y-comunicaciones",
+        "teoria-de-sistemas-y-modelos-dinamicos"
       ],
       "fuentes": [
         "222",
@@ -182,6 +201,30 @@
       "fuentes": [
         "127",
         "669"
+      ]
+    }
+  ],
+  "recorridos": [
+    {
+      "id": "materia-procesador",
+      "titulo": "De la materia al procesador",
+      "pasos": [
+        "materia-constitucion-a78",
+        "atomo-a83",
+        "electron-a16",
+        "electricidad",
+        "semiconductores",
+        "bjt-y-mosfet",
+        "puertas",
+        "sistemas-digitales-y-diseno-de-hardware",
+        "arquitectura-y-microarquitectura",
+        "cpu"
+      ],
+      "fuentes": [
+        "719",
+        "732",
+        "733",
+        "663"
       ]
     }
   ]

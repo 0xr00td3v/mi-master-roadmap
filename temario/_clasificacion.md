@@ -4,7 +4,7 @@ El dominio del catálogo es **Computación (Computing)**. Ciencias de la Computa
 
 ## Seis ejes de navegación
 
-- Fundamentos: realidad física, filosofía, lógica, matemáticas, información y computabilidad. La selección es una ruta de entrada, no una jerarquía universal de las ciencias ni una cadena obligatoria de prerrequisitos.
+- Fundamentos: filosofía, ciencias formales, ciencias naturales, método científico, información, sistemas y fundamentos de la computación. La selección es una ruta de entrada, no una jerarquía universal de las ciencias ni una cadena obligatoria de prerrequisitos.
 - Disciplinas: CS, CE, SE, IS, IT, DS y CSEC, de acuerdo con la familia curricular CC2020.
 - Campos transversales: áreas que atraviesan disciplinas, como IA, interacción humano-computador, sistemas, ética y computación interdisciplinaria.
 - Aplicaciones: contextos y problemas de uso.
@@ -33,11 +33,18 @@ La Ingeniería de Sistemas (Systems Engineering) tiene una entrada transversal p
 
 ## Fundamentos ampliados
 
-- Realidad física: Feynman, Leighton y Sands, Vol. I, capítulos 1, 2, 4, 5 y 15; filosofía de la computación física (fuentes 719, 86 y 50).
-- Filosofía: Stanford Encyclopedia of Philosophy, entradas Metaphysics, Epistemology y Truth (fuentes 720–722).
-- Lógica, matemáticas, información y computabilidad: referencias numeradas de cada rama y materiales de cada área.
+- Fundamentos filosóficos y epistemológicos: metafísica, conocimiento, filosofía de la ciencia, las matemáticas, la mente e historia de la computación. Fuentes 720–722, 737–738.
+- Ciencias formales: lógica, matemáticas y probabilidad y estadística con índices propios. LibreTexts, OpenStax y textos de matemática discreta, precálculo y estadística (547, 68, 724, 728–730, 741).
+- Ciencias naturales: física (materia, mecánica, termodinámica, ondas, física cuántica y atómica, relatividad, electricidad y electrónica), química, biología y ciencias de la Tierra y del ambiente. Referencias de LibreTexts (723, 725–727), Feynman (719) y OpenStax (731–736).
+- Método científico y medición: investigación, contrastación, unidades e incertidumbre (737, 739).
+- Información y sistemas: representación, información, sistemas dinámicos y retroalimentación (75, 740).
+- Fundamentos de la computación: computabilidad, autómatas y complejidad.
 
-Las áreas 78 y 79 son índices iniciales de estos fundamentos. Las cinco etapas organizan exploración progresiva, no niveles acreditados ni respuestas a las preguntas.
+La clasificación es editorial: las ciencias naturales y formales interactúan, y la estadística combina fundamentos formales con investigación empírica. El orden de las áreas dentro de cada campo facilita la exploración, no es una secuencia universal de prerrequisitos. Las nuevas referencias señalan libros, colecciones o índices útiles; no certifican que cada concepto tenga una lectura específica verificada página por página.
+
+**Numeración local:** el índice visible enumera las áreas desde 01 dentro de cada campo, en el orden publicado. Los números originales de archivo (incluida la búsqueda `area:NN`), URLs y vínculos con Obsidian se conservan como identificadores históricos. Las cinco etapas de cada subtema siguen organizando exploración progresiva, no niveles acreditados ni respuestas a las preguntas.
+
+El recorrido [De la materia al procesador](#/-/aprendizaje?vista=recorridos&recorrido=materia-procesador) conecta temas de física, electrónica y arquitectura sin copiar entradas ni convertir esa conexión en un requisito obligatorio.
 
 ## Cobertura pendiente de revisión
 

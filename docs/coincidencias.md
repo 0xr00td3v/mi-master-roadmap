@@ -30,7 +30,7 @@ El ID identifica una hoja. El título puede tener varios sentidos o corresponder
 | Análisis de alias | concepto compartido | 15 · Vectorización y aliasing · `analisis-de-alias-a15` · 26 · Dominios abstractos · `analisis-de-alias` |
 | Análisis de causa raíz | usos relacionados | 57 · Revisión retrospectiva · `analisis-de-causa-raiz-a57` · 73 · Evaluar lecciones aprendidas · `analisis-de-causa-raiz` |
 | Análisis de sensibilidad | usos relacionados | 30 · Replicar un análisis con otra muestra · `analisis-de-sensibilidad-a30` · 48 · Ablaciones y análisis de sensibilidad · `analisis-de-sensibilidad` |
-| Análisis dimensional | concepto compartido | 16 · Ajustar un modelo a mediciones · `analisis-dimensional` · 02 · Unidades y escalas · `analisis-dimensional-a02` |
+| Análisis dimensional | concepto compartido | 02 · Unidades y escalas · `analisis-dimensional-a02` · 16 · Ajustar un modelo a mediciones · `analisis-dimensional` |
 | Aprendizaje por imitación | usos relacionados | 39 · Demostraciones e instrucciones · `aprendizaje-por-imitacion-a39` · 41 · SARSA y Q-learning · `aprendizaje-por-imitacion` |
 | Archivo de bloqueo | usos relacionados, inglés distinto | 25 · Dependencias y versiones · `archivo-de-bloqueo` · 48 · Versiones y semillas · `archivo-de-bloqueo-a48` |
 | Argumento complejo | concepto compartido, inglés distinto | 02 · Números complejos y rotación · `argumento-complejo-ref-1` · 49 · Plano complejo · `argumento-complejo` |

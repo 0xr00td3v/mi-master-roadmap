@@ -233,7 +233,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir,
       const t = T[k], [sx, sy] = pantalla(pos.get(k))
       const grande = k===foco || k===encima ? 16 : t.d <= 1 ? (ancho<550?12:15) : t.d === 2 ? 13 : 12
       ctx.font = `${t.d <= 2 ? 'bold ' : ''}${grande}px Georgia, serif`
-      const texto = t.k === 'area' ? `${t.a} · ${t.t}` : t.k === 'nivel' ? `${t.n} · ${t.t}` : t.t
+      const texto = t.k === 'area' ? `${t.orden_area || t.a} · ${t.t}` : t.k === 'nivel' ? `${t.n} · ${t.t}` : t.t
       const w = Math.min(ancho - 12,ctx.measureText(texto).width + 6), h = grande + 4
       const derecha = Math.cos(pos.get(k).a) >= 0 || t.d === 0
       const centrado=t.d===0 || (compacto && t.d===1)

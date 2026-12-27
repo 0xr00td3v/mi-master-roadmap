@@ -21,28 +21,9 @@
       "cruces": [],
       "grupos": [
         {
-          "id": "atlas-realidad",
-          "t": "Realidad física y leyes naturales",
-          "en": "Physical reality and natural laws",
-          "fuentes": [
-            "50",
-            "86",
-            "618",
-            "719"
-          ],
-          "areas": [
-            "78",
-            "16"
-          ],
-          "cruces": [
-            "46"
-          ],
-          "grupos": []
-        },
-        {
           "id": "atlas-filosofia",
-          "t": "Filosofía, conocimiento e historia",
-          "en": "Philosophy, knowledge and history",
+          "t": "Fundamentos filosóficos y epistemológicos",
+          "en": "Philosophical and epistemological foundations",
           "fuentes": [
             "49",
             "50",
@@ -50,10 +31,13 @@
             "61",
             "720",
             "721",
-            "722"
+            "722",
+            "737",
+            "738"
           ],
           "areas": [
             "79",
+            "92",
             "01"
           ],
           "cruces": [
@@ -63,71 +47,238 @@
           "grupos": []
         },
         {
-          "id": "atlas-logica",
-          "t": "Lógica formal y demostración",
-          "en": "Formal logic and proof",
+          "id": "atlas-ciencias-formales",
+          "t": "Ciencias formales",
+          "en": "Formal sciences",
           "fuentes": [
-            "53",
-            "78",
-            "79",
-            "68"
-          ],
-          "areas": [
-            "03"
-          ],
-          "cruces": [
-            "26"
-          ],
-          "grupos": []
-        },
-        {
-          "id": "atlas-matematicas",
-          "t": "Matemáticas",
-          "en": "Mathematics",
-          "fuentes": [
-            "56",
-            "57",
-            "67",
             "68",
-            "69",
-            "73",
-            "229"
+            "547",
+            "724",
+            "729",
+            "730"
+          ],
+          "areas": [],
+          "cruces": [],
+          "grupos": [
+            {
+              "id": "atlas-logica",
+              "t": "Lógica formal y demostración",
+              "en": "Formal logic and proof",
+              "fuentes": [
+                "53",
+                "78",
+                "79",
+                "68"
+              ],
+              "areas": [
+                "03"
+              ],
+              "cruces": [
+                "26"
+              ],
+              "grupos": []
+            },
+            {
+              "id": "atlas-matematicas",
+              "t": "Matemáticas",
+              "en": "Mathematics",
+              "fuentes": [
+                "56",
+                "57",
+                "67",
+                "68",
+                "69",
+                "73",
+                "229",
+                "547",
+                "728",
+                "729"
+              ],
+              "areas": [
+                "02",
+                "89",
+                "04",
+                "06",
+                "05",
+                "50",
+                "49",
+                "08"
+              ],
+              "cruces": [
+                "77"
+              ],
+              "grupos": []
+            },
+            {
+              "id": "atlas-estadistica",
+              "t": "Probabilidad y estadística",
+              "en": "Probability and statistics",
+              "fuentes": [
+                "724",
+                "730",
+                "741"
+              ],
+              "areas": [
+                "90",
+                "07"
+              ],
+              "cruces": [
+                "34"
+              ],
+              "grupos": []
+            }
+          ]
+        },
+        {
+          "id": "atlas-ciencias-naturales",
+          "t": "Ciencias naturales",
+          "en": "Natural sciences",
+          "fuentes": [
+            "723",
+            "725",
+            "726",
+            "727"
+          ],
+          "areas": [],
+          "cruces": [],
+          "grupos": [
+            {
+              "id": "atlas-realidad",
+              "t": "Física",
+              "en": "Physics",
+              "fuentes": [
+                "50",
+                "86",
+                "618",
+                "719",
+                "723",
+                "731",
+                "732",
+                "733",
+                "736"
+              ],
+              "areas": [
+                "78",
+                "80",
+                "81",
+                "82",
+                "83",
+                "84",
+                "16"
+              ],
+              "cruces": [
+                "46"
+              ],
+              "grupos": []
+            },
+            {
+              "id": "atlas-quimica",
+              "t": "Química",
+              "en": "Chemistry",
+              "fuentes": [
+                "725",
+                "734"
+              ],
+              "areas": [
+                "85"
+              ],
+              "cruces": [],
+              "grupos": []
+            },
+            {
+              "id": "atlas-biologia",
+              "t": "Biología",
+              "en": "Biology",
+              "fuentes": [
+                "726",
+                "735"
+              ],
+              "areas": [
+                "86"
+              ],
+              "cruces": [],
+              "grupos": []
+            },
+            {
+              "id": "atlas-tierra",
+              "t": "Ciencias de la Tierra y del ambiente",
+              "en": "Earth and environmental sciences",
+              "fuentes": [
+                "727"
+              ],
+              "areas": [
+                "87"
+              ],
+              "cruces": [],
+              "grupos": []
+            }
+          ]
+        },
+        {
+          "id": "atlas-pensamiento-cientifico",
+          "t": "Método científico y medición",
+          "en": "Scientific method and measurement",
+          "fuentes": [
+            "737",
+            "739",
+            "669",
+            "670"
           ],
           "areas": [
-            "02",
-            "04",
-            "05",
-            "06",
-            "07",
-            "49",
-            "50",
-            "08"
+            "88"
           ],
-          "cruces": [
-            "77"
-          ],
+          "cruces": [],
           "grupos": []
         },
         {
-          "id": "atlas-informacion",
-          "t": "Información y representación",
-          "en": "Information and representation",
+          "id": "atlas-informacion-sistemas",
+          "t": "Información y sistemas",
+          "en": "Information and systems",
           "fuentes": [
             "52",
-            "75"
+            "75",
+            "740"
           ],
-          "areas": [
-            "09"
-          ],
-          "cruces": [
-            "17"
-          ],
-          "grupos": []
+          "areas": [],
+          "cruces": [],
+          "grupos": [
+            {
+              "id": "atlas-informacion",
+              "t": "Información y representación",
+              "en": "Information and representation",
+              "fuentes": [
+                "52",
+                "75"
+              ],
+              "areas": [
+                "09"
+              ],
+              "cruces": [
+                "17"
+              ],
+              "grupos": []
+            },
+            {
+              "id": "atlas-sistemas-fundamentales",
+              "t": "Teoría de sistemas",
+              "en": "Systems theory",
+              "fuentes": [
+                "740",
+                "50",
+                "666"
+              ],
+              "areas": [
+                "91"
+              ],
+              "cruces": [],
+              "grupos": []
+            }
+          ]
         },
         {
           "id": "atlas-computacion-formal",
-          "t": "Computabilidad y complejidad",
-          "en": "Computability and complexity",
+          "t": "Fundamentos de la computación",
+          "en": "Foundations of computing",
           "fuentes": [
             "51",
             "80",

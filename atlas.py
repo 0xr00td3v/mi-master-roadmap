@@ -263,8 +263,9 @@ def clasificar(nodes, config, fuentes_catalogo):
         nodes[padre]["hijos"].append(k)
         for hijo in g["grupos"]:
             agregar(hijo, k)
-        for num in propias:
+        for posicion, num in enumerate(propias, 1):
             a = areas[num]
+            nodes[a]["orden_area"] = f"{posicion:02d}"
             nodes[k]["hijos"].append(a)
             nodes[a]["padre"] = k
         for num in cruces:
@@ -448,7 +449,7 @@ def data():
         t = dict(t=n["t"], en=n["en"], p=n["padre"], h=n["hijos"], d=n["prof"], k=n["k"], a=n["a"])
         if "n" in n:
             t["n"] = n["n"]
-        for campo in ("fuentes_clasificacion", "cruces", "clasificaciones_relacionadas"):
+        for campo in ("orden_area", "fuentes_clasificacion", "cruces", "clasificaciones_relacionadas"):
             if campo in n:
                 t[campo] = n[campo]
         if "meta" in n:

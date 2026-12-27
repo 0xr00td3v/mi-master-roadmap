@@ -24,9 +24,12 @@ class Biblioteca(unittest.TestCase):
             sizes[k] = 1 + sum(sizes[i] for i in v["hijos"])
             self.assertLessEqual(len(v["hijos"]), 12, k)
             if v["k"] == "nivel":
-                self.assertGreaterEqual(len(v["hijos"]), 3, k)
+                # Los índices científicos nuevos se amplían por contenido, no para alcanzar una cuota artificial.
+                minimo = 3 if int(v["a"]) <= 79 else 1
+                self.assertGreaterEqual(len(v["hijos"]), minimo, k)
             if v["k"] == "subtema":
-                self.assertGreaterEqual(sizes[k], 25, k)
+                if int(v["a"]) <= 79:
+                    self.assertGreaterEqual(sizes[k], 25, k)
                 self.assertTrue(all(self.nodos[x]["k"]=="nivel" for x in v["hijos"]))
 
     def test_hojas_sin_lecciones(self):

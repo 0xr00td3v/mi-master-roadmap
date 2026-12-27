@@ -720,3 +720,22 @@
 720. [Stanford Encyclopedia of Philosophy · Metaphysics](https://plato.stanford.edu/entries/metaphysics/) — web · Inglés
 721. [Stanford Encyclopedia of Philosophy · Epistemology](https://plato.stanford.edu/entries/epistemology/) — web · Inglés
 722. [Stanford Encyclopedia of Philosophy · Truth](https://plato.stanford.edu/entries/truth/) — web · Inglés
+723. [LibreTexts · Física](https://espanol.libretexts.org/Bookshelves/Fisica) — biblioteca · Español
+724. [LibreTexts · Estadísticas](https://espanol.libretexts.org/Bookshelves/Estadisticas) — biblioteca · Español
+725. [LibreTexts · Química](https://espanol.libretexts.org/Bookshelves/Quimica) — biblioteca · Español
+726. [LibreTexts · Biología](https://espanol.libretexts.org/Bookshelves/Biologia) — biblioteca · Español
+727. [LibreTexts · Geociencias](https://espanol.libretexts.org/Bookshelves/Geociencias) — biblioteca · Español
+728. [OpenStax · Prealgebra 2e](https://openstax.org/books/prealgebra-2e/pages/1-introduction) — libro · Inglés
+729. [OpenStax · Precalculus 2e, alcance y secuencia](https://openstax.org/books/precalculus-2e/pages/preface) — libro · Inglés
+730. [OpenStax · Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — libro · Inglés
+731. [OpenStax · Física universitaria volumen 1](https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/prefacio) — libro · Español
+732. [OpenStax · Física universitaria volumen 2](https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/prefacio) — libro · Español
+733. [OpenStax · Física universitaria volumen 3](https://openstax.org/books/f%C3%ADsica-universitaria-volumen-3/pages/prefacio) — libro · Español
+734. [OpenStax en LibreTexts · Química general](https://espanol.libretexts.org/Bookshelves/Quimica/Qu%C3%ADmica_General/Qu%C3%ADmica_1e_%28OpenStax%29) — libro · Español
+735. [OpenStax · Biology 2e](https://openstax.org/books/biology-2e/pages/preface) — libro · Inglés
+736. [OpenStax · Astronomy 2e](https://openstax.org/books/astronomy-2e/pages/preface) — libro · Inglés
+737. [Stanford Encyclopedia of Philosophy · Scientific Method](https://plato.stanford.edu/entries/scientific-method/) — web · Inglés
+738. [Stanford Encyclopedia of Philosophy · Philosophy of Mathematics](https://plato.stanford.edu/entries/philosophy-mathematics/) — web · Inglés
+739. [BIPM · SI Brochure, Sistema Internacional de Unidades](https://www.bipm.org/en/publications/si-brochure) — web · Multilingüe
+740. [MIT OCW · Introduction to System Dynamics](https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/) — curso · Inglés
+741. [Statistics LibreTexts · Introductory Statistics 2e, Descriptive Statistics](https://stats.libretexts.org/Bookshelves/Introductory_Statistics/Introductory_Statistics_2e_%28OpenStax%29/02%3A_Descriptive_Statistics) — libro · Inglés

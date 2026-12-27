@@ -215,7 +215,19 @@ def aprendizaje_ui(page, origen, raiz):
     assert page.locator(".hex-eje").count()==6
     page.goto(origen+"/#/-/aprendizaje?vista=repaso")
     page.locator(".apr-repasos").get_by_text("Alfabeto",exact=True).wait_for()
+    page.goto(origen+"/#/atlas-matematicas")
+    numeros=page.locator("main .ramas-portada .num").all_inner_texts()
+    assert numeros==[f"{i:02d}" for i in range(1,9)], numeros
+    assert page.locator("main .ramas-portada").get_by_text("Probabilidad, estadística y causalidad").count()==0
+    page.goto(origen+"/#/-/aprendizaje?vista=recorridos&recorrido=materia-procesador")
+    page.locator(".react-flow__node").first.wait_for()
+    assert page.locator(".react-flow__node").count()==10
+    assert page.locator(".react-flow__edge").count()==9
+    page.locator(".react-flow__node").nth(1).click()
+    page.locator(".apr-detalle h2").get_by_text("Átomo",exact=True).wait_for()
     page.goto(origen+"/#/-/aprendizaje?vista=campos")
+    page.locator("#apr-buscar").fill("Matemáticas")
+    assert page.locator(".apr-grupo .apr-grupo").get_by_text("Matemáticas",exact=True).count()>0
     page.locator("#apr-buscar").fill("ciberseguridad")
     assert page.locator(".apr-campo-fila").first.is_visible()
     page.goto(origen+"/#/alfabeto-a01")

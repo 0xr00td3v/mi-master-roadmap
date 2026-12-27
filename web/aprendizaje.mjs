@@ -101,7 +101,7 @@ function hexagono(host,m,local,esc){
 }
 export function aprendizaje(pagina,D,servicio,esc){
   const q=new URLSearchParams(location.hash.split('?')[1]),T=D.temas
-  const vistas={global:'Ruta global',campos:'Rutas por campo',mapa:'Mapa de aprendizaje',progreso:'Progreso',repaso:'Repaso'}
+  const vistas={global:'Ruta global',campos:'Rutas por campo',recorridos:'Recorridos temáticos',mapa:'Mapa de aprendizaje',progreso:'Progreso',repaso:'Repaso'}
   const vista=Object.hasOwn(vistas,q.get('vista')||'')?q.get('vista'):'global'
   const seleccionado=q.get('tema'),etapa=D.rutas.etapas.find(e=>e.id===q.get('etapa'))
   const k=seleccionado!==null&&Object.hasOwn(T,seleccionado)?seleccionado:null
@@ -156,7 +156,7 @@ export function aprendizaje(pagina,D,servicio,esc){
     }else({ids,arcos,externos}=m.mapaCampo(k,sugeridas))
     const posiciones=disponer(ids,arcos)
     const nodes=ids.map(id=>{const t=T[id],ex=externos.includes(id),core=etapa?.esenciales.includes(id),v=tiene()?(core?m.nucleo([id]):m.dominio(id)):null
-      return {id,position:posiciones.get(id),data:{titulo:t.t,tipo:ex?'Base externa':t.k==='area'?'Área '+t.a:t.k==='nivel'?'Nivel '+t.n:t.k==='subtema'?'Subtema':'Concepto',valor:v,
+      return {id,position:posiciones.get(id),data:{titulo:t.t,tipo:ex?'Base externa':t.k==='area'?'Área '+(t.orden_area||t.a):t.k==='nivel'?'Nivel '+t.n:t.k==='subtema'?'Subtema':'Concepto',valor:v,
         estado:esUnidad(t)?(servicio.actual().dominio[id]?ESTADOS[servicio.actual().dominio[id].estado]:v>0?'Avance derivado':'Sin evaluación'):core?'Núcleo 1–2':'Avance',color:colorNodo(v,ex)}}})
     return {nodes,edges:arcos,externos}
   }
@@ -195,15 +195,50 @@ export function aprendizaje(pagina,D,servicio,esc){
     panel.innerHTML='<div class="apr-encabezado"><div><h2>Rutas por campo</h2><p class="apr-aviso">Campos y áreas del catálogo; no se duplican los temas.</p></div></div><div class="apr-campo-filtros"><label>Buscar campo o área <input id="apr-buscar" type="search" placeholder="Matemáticas, redes, IA…"></label><label>Categoría <select id="apr-eje">'+opt('','Todas','',esc)+ejes.map(e=>opt(e,T[e].t,'',esc)).join('')+'</select></label></div><div class="apr-campos"></div>'
     const lista=panel.querySelector('.apr-campos'),busca=panel.querySelector('#apr-buscar'),elegir=panel.querySelector('#apr-eje')
     const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-    const row=(id)=>'<a class="apr-campo-fila" href="'+ruta('mapa',{tema:id})+'"><span>'+esc(T[id].t)+'<small>'+fmt(m.areas(id).length)+' área'+(m.areas(id).length===1?'':'s')+'</small></span><strong>'+muestra(m.dominio(id))+'</strong>'+barra(tiene()?m.dominio(id):null)+'</a>'
+    const row=(id)=>'<a class="apr-campo-fila" href="'+ruta('mapa',{tema:id})+'"><span>'+esc((T[id].k==='area'?(T[id].orden_area||T[id].a)+' · ':'')+T[id].t)+'<small>'+fmt(m.areas(id).length)+' área'+(m.areas(id).length===1?'':'s')+'</small></span><strong>'+muestra(m.dominio(id))+'</strong>'+barra(tiene()?m.dominio(id):null)+'</a>'
     const filtrar=()=>{
       const s=norm(busca.value.trim()),match=id=>norm(T[id].t+' '+T[id].en).includes(s)
       lista.innerHTML=ejes.filter(e=>!elegir.value||elegir.value===e).map(e=>{
-        const grupos=T[e].h.map(g=>{const aa=m.areas(g).filter(a=>!s||match(a)||match(g)||match(e));return aa.length||!s||match(g)?'<details class="apr-grupo" '+(s?'open':'')+'><summary>'+esc(T[g].t)+' <span>'+muestra(m.dominio(g))+'</span></summary>'+row(g)+aa.map(row).join('')+'</details>':''}).join('')
+        const rama=(id,heredado=false)=>{
+          const coincide=heredado||!s||match(id)
+          if(T[id].k==='area')return coincide?row(id):''
+          const hijos=T[id].h.map(h=>rama(h,coincide)).join('')
+          if(!coincide&&!hijos)return ''
+          return '<details class="apr-grupo" '+(s?'open':'')+'><summary>'+esc(T[id].t)+' <span>'+muestra(m.dominio(id))+'</span></summary>'+row(id)+hijos+'</details>'
+        }
+        const grupos=T[e].h.map(g=>rama(g,match(e))).join('')
         return grupos?'<section><h3><i style="--eje:'+colorRama(e,true)+'"></i><a href="'+ruta('mapa',{tema:e})+'">'+esc(T[e].t)+'</a></h3>'+grupos+'</section>':''
       }).join('')||'<p>Sin coincidencias.</p>'
     }
     busca.oninput=elegir.onchange=filtrar;filtrar()
+  }
+  function recorridos(preseleccion){
+    const rutas=D.rutas.recorridos||[],r=rutas.find(x=>x.id===q.get('recorrido'))||rutas[0]
+    if(!r){panel.innerHTML='<p>No hay recorridos temáticos.</p>';return}
+    const nodes=r.pasos.map((id,i)=>{
+      const v=tiene()?m.dominio(id):null
+      return {id,position:{x:(i%4===0||i%4===3)?0:278,y:Math.floor(i/2)*142},data:{titulo:T[id].t,tipo:'Paso '+String(i+1).padStart(2,'0'),valor:v,color:colorNodo(v)}}
+    })
+    const modelo={nodes,edges:r.pasos.slice(1).map((id,i)=>({source:r.pasos[i],target:id,tipo:'recorrido'}))}
+    panel.innerHTML='<div class="apr-encabezado"><div><h2>'+esc(r.titulo)+'</h2><p class="apr-aviso">Recorrido editorial entre campos; no establece requisitos obligatorios.</p></div></div>'+
+      (rutas.length>1?'<nav class="apr-links">'+rutas.map(x=>'<a href="'+ruta('recorridos',{recorrido:x.id})+'">'+esc(x.titulo)+'</a>').join('')+'</nav>':'')+
+      '<div class="apr-historial-nodos">'+botonesHistorial+'</div><div class="apr-mapa-layout"><div><div class="apr-flujo-cuadrado" aria-label="Mapa del recorrido temático"></div></div><aside class="apr-detalle" aria-label="Detalles del paso"></aside></div>'+
+      '<h3>Secuencia del recorrido</h3><ol>'+r.pasos.map(id=>'<li><a href="'+temaUrl(id)+'">'+esc(T[id].t)+'</a> <small>'+muestra(m.dominio(id))+'</small></li>').join('')+'</ol><h3>Fuentes del recorrido</h3><ul>'+enlacesFuentes(r.fuentes,D,esc)+'</ul>'
+    const detalle=panel.querySelector('.apr-detalle'),host=panel.querySelector('.apr-flujo-cuadrado')
+    const actualizar=controlesHistorial(panel,historial,valor=>{
+      const [hash,id]=JSON.parse(valor)
+      if(hash===location.hash)elegir(id,false);else location.hash=hash
+    })
+    const elegir=(id,registrar=true)=>{
+      if(!r.pasos.includes(id))return
+      idSeleccionado=id
+      if(registrar)historial.registrar(JSON.stringify([location.hash,id]))
+      actualizar();flujo?.seleccionar(id);fichaTema(id,detalle)
+    }
+    const previo=JSON.parse(historial.actual()||'null')
+    const ini=preseleccion||(previo?.[0]===location.hash?previo[1]:null)
+    elegir(r.pasos.includes(ini)?ini:r.pasos[0])
+    flujo=montarFlujo(host,modelo,elegir,idSeleccionado)
   }
   function progreso(){
     const registros=Object.values(servicio.actual().dominio),activos=registros.filter(r=>r.estado>0),consolidados=activos.filter(r=>r.estado>=4).length
@@ -224,6 +259,7 @@ export function aprendizaje(pagina,D,servicio,esc){
     if(muerto||!panel.isConnected)return
     flujo?.destruir();flujo=null
     if(vista==='campos')campos()
+    else if(vista==='recorridos')recorridos(pre)
     else if(vista==='progreso')progreso()
     else if(vista==='repaso')repaso()
     else mapa(vista==='global',pre)

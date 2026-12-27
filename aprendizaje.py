@@ -30,6 +30,20 @@ def curriculum(path, nodos, fuentes):
             raise ValueError(f"Fuentes inválidas de etapa: {e['id']}")
     if vistos != areas:
         raise ValueError("Áreas sin ubicación en la ruta global")
+    recorridos = config.get("recorridos", [])
+    if not isinstance(recorridos, list):
+        raise ValueError("Recorridos temáticos inválidos")
+    ids = set()
+    for r in recorridos:
+        if (not isinstance(r.get("id"), str) or not r["id"] or r["id"] in ids
+                or not isinstance(r.get("titulo"), str) or not r["titulo"]
+                or not isinstance(r.get("pasos"), list) or len(r["pasos"]) < 2
+                or len(set(r["pasos"])) != len(r["pasos"])
+                or any(p not in nodos or nodos[p]["k"] in {"raiz", "grupo"} for p in r["pasos"])
+                or not r.get("fuentes") or len(set(r["fuentes"])) != len(r["fuentes"])
+                or any(f not in fuentes for f in r["fuentes"])):
+            raise ValueError("Recorrido temático inválido")
+        ids.add(r["id"])
     return config
 
 

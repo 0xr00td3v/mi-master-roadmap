@@ -2,7 +2,7 @@
 
 Atlas es un índice temático y bibliográfico de **Computación (Computing)**, desde los fundamentos de la realidad física y del conocimiento hasta disciplinas, aplicaciones e investigación. Las siete disciplinas curriculares de CC2020 son pares, no subramas obligatorias de Ciencias de la Computación.
 
-La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 33 grupos, 79 áreas y 497 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 19.234 nodos contando la raíz, con 722 fuentes.
+La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 42 grupos, 92 áreas y 538 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 19.898 nodos contando la raíz, con 741 fuentes.
 
 El temario y las fuentes orientan el estudio; **solo el estudiante escribe los apuntes**. Consulta los [criterios y alcance](temario/_clasificacion.md). La estructura se define en [relaciones/clasificacion.json](relaciones/clasificacion.json), sin mover los archivos históricos ni recalcular sus identificadores.
 
@@ -40,7 +40,7 @@ Los enlaces de Wikipedia abren búsquedas y artículos dentro de Atlas, con el t
 
 ## Aprendizaje y seguimiento personal
 
-En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 79 áreas en ocho etapas: 31 esenciales y 48 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
+En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 92 áreas en ocho etapas: 31 esenciales y 61 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Los recorridos temáticos complementan el currículo: De la materia al procesador enlaza materia, átomo, carga, electrónica y arquitectura. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
 
 - **Ruta global:** el núcleo básico/intermedio calcula el promedio de los niveles 1 y 2 de las áreas esenciales. Las ampliaciones no condicionan este indicador.
 - **Rutas por campo:** los seis ejes, campos y áreas utilizan los identificadores existentes. Los mapas de React Flow permiten abrir temas, mover nodos, hacer zoom y consultar las fuentes de cada dependencia registrada.
@@ -149,12 +149,12 @@ El comando opcional `python3 atlas.py obsidian` crea un índice compacto en `exp
 | `temario/_clasificacion.md` | Criterios editoriales y límites de cobertura |
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
-| `temario/_fuentes.md` | Las 722 fuentes numeradas del catálogo |
+| `temario/_fuentes.md` | Las 741 fuentes numeradas del catálogo |
 | `notas/` | Documentos Markdown, con cero, una o varias asociaciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |
 
-Los directorios de temario conservan su orden de lectura histórico para estabilizar identificadores. Agrega áreas nuevas con un número nuevo y una única ubicación principal en la clasificación. No es necesario mover las hojas para cambiar la navegación. Un área se escribe así (dos espacios por nivel, el nombre en inglés tras `|`):
+Los directorios de temario conservan su orden de lectura histórico para estabilizar identificadores. Agrega áreas nuevas con un número nuevo y una única ubicación principal en la clasificación. No es necesario mover las hojas para cambiar la navegación. La numeración visible es local a cada campo; los números históricos de los archivos y los IDs siguen siendo estables. Un área se escribe así (dos espacios por nivel, el nombre en inglés tras `|`):
 
 ```markdown
 ---

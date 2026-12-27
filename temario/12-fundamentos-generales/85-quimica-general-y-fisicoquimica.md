@@ -1,0 +1,71 @@
+---
+area: 85
+prueba: Selecciona una reacción o material y contrasta su descripción molecular, energética y observable mediante fuentes.
+materiales: 725, 734
+base: 78
+---
+# Química general y fisicoquímica | General chemistry and physical chemistry {quimica-general-y-fisicoquimica}
+
+- Elementos y estructura química | Elements and chemical structure {elementos-y-estructura-quimica-a85}
+  - 1 · Elementos, átomos e iones | Elements atoms and ions {elementos-atomos-e-iones-a85}
+    - Número atómico | Atomic number {numero-atomico-a85}
+    - Isótopo | Isotope {isotopo-a85}
+  - 2 · Configuración y periodicidad | Configuration and periodicity {configuracion-y-periodicidad-a85}
+    - Configuración electrónica de valencia | Valence electron configuration {configuracion-electronica-de-valencia-a85}
+    - Electronegatividad | Electronegativity {electronegatividad-a85}
+  - 3 · Enlaces y geometría molecular | Bonding and molecular geometry {enlaces-y-geometria-molecular-a85}
+    - Modelo de repulsión de pares electrónicos | VSEPR model {modelo-de-repulsion-de-pares-electronicos-a85}
+  - 4 · Estructura de materiales químicos | Structure of chemical materials {estructura-de-materiales-quimicos-a85}
+    - Enlace metálico | Metallic bond {enlace-metalico-a85}
+    - Red de coordinación química | Chemical coordination network {red-de-coordinacion-quimica-a85}
+  - 5 · Contrastar modelos de enlace | Testing bonding models {contrastar-modelos-de-enlace-a85}
+    - Longitud de enlace experimental | Experimental bond length {longitud-de-enlace-experimental-a85}
+    - Energía de disociación de enlace | Bond dissociation energy {energia-de-disociacion-de-enlace-a85}
+- Reacciones, equilibrio y cinética | Reactions equilibrium and kinetics {reacciones-equilibrio-y-cinetica-a85}
+  - 1 · Composición y cantidad de sustancia | Composition and amount of substance {composicion-y-cantidad-de-sustancia-a85}
+    - Mol químico | Chemical mole {mol-quimico-a85}
+    - Masa molar | Molar mass {masa-molar-a85}
+  - 2 · Estequiometría y disoluciones | Stoichiometry and solutions {estequiometria-y-disoluciones-a85}
+    - Reactivo limitante | Limiting reagent {reactivo-limitante-a85}
+    - Concentración molar | Molar concentration {concentracion-molar-a85}
+  - 3 · Equilibrio químico y ácido-base | Chemical and acid-base equilibrium {equilibrio-quimico-y-acido-base-a85}
+    - Constante de equilibrio químico | Chemical equilibrium constant {constante-de-equilibrio-quimico-a85}
+    - Producto de solubilidad | Solubility product {producto-de-solubilidad-a85}
+  - 4 · Velocidad y mecanismos | Reaction rate and mechanisms {velocidad-y-mecanismos-a85}
+    - Ecuación de Arrhenius | Arrhenius equation {ecuacion-de-arrhenius-a85}
+    - Estado de transición químico | Chemical transition state {estado-de-transicion-quimico-a85}
+  - 5 · Comparar evidencias cinéticas | Comparing kinetic evidence {comparar-evidencias-cineticas-a85}
+    - Orden experimental de reacción | Experimental reaction order {orden-experimental-de-reaccion-a85}
+    - Ajuste cinético de mecanismos | Reaction mechanism kinetic fitting {ajuste-cinetico-de-mecanismos-a85}
+- Química orgánica y biomolecular | Organic and biomolecular chemistry {quimica-organica-y-biomolecular-a85}
+  - 1 · Carbono y familias de compuestos | Carbon and compound families {carbono-y-familias-de-compuestos-a85}
+    - Grupo funcional orgánico | Organic functional group {grupo-funcional-organico-a85}
+    - Hidrocarburo | Hydrocarbon {hidrocarburo-a85}
+  - 2 · Geometría y estereoquímica | Geometry and stereochemistry {geometria-y-estereoquimica-a85}
+    - Isomería constitucional | Constitutional isomerism {isomeria-constitucional-a85}
+    - Centro estereogénico | Stereogenic center {centro-estereogenico-a85}
+  - 3 · Transformaciones orgánicas | Organic transformations {transformaciones-organicas-a85}
+    - Sustitución nucleófila | Nucleophilic substitution {sustitucion-nucleofila-a85}
+    - Reacción de adición | Addition reaction {reaccion-de-adicion-a85}
+  - 4 · Macromoléculas y biomateriales | Macromolecules and biomaterials {macromoleculas-y-biomateriales-a85}
+    - Polimerización por etapas | Step-growth polymerization {polimerizacion-por-etapas-a85}
+    - Interacción proteína-ligando | Protein-ligand interaction {interaccion-proteina-ligando-a85}
+  - 5 · Contrastar propiedades moleculares | Testing molecular properties {contrastar-propiedades-moleculares-a85}
+    - Relación estructura-propiedad molecular | Molecular structure-property relationship {relacion-estructura-propiedad-molecular-a85}
+    - Espectroscopia infrarroja molecular | Molecular infrared spectroscopy {espectroscopia-infrarroja-molecular-a85}
+- Electroquímica y química de materiales | Electrochemistry and materials chemistry {electroquimica-y-quimica-de-materiales-a85}
+  - 1 · Transferencia de carga en reacciones | Charge transfer in reactions {transferencia-de-carga-en-reacciones-a85}
+    - Número de oxidación | Oxidation number {numero-de-oxidacion-a85}
+    - Semirreacción redox | Redox half-reaction {semirreaccion-redox-a85}
+  - 2 · Celdas electroquímicas | Electrochemical cells {celdas-electroquimicas-a85}
+    - Potencial estándar de electrodo | Standard electrode potential {potencial-estandar-de-electrodo-a85}
+    - Celda galvánica | Galvanic cell {celda-galvanica-a85}
+  - 3 · Energía y potencial químico | Energy and chemical potential {energia-y-potencial-quimico-a85}
+    - Ecuación de Nernst | Nernst equation {ecuacion-de-nernst-a85}
+    - Sobrepotencial de electrodo | Electrode overpotential {sobrepotencial-de-electrodo-a85}
+  - 4 · Superficies y materiales funcionales | Surfaces and functional materials {superficies-y-materiales-funcionales-a85}
+    - Corrosión electroquímica | Electrochemical corrosion {corrosion-electroquimica-a85}
+    - Pasivación superficial | Surface passivation {pasivacion-superficial-a85}
+  - 5 · Comparar mecanismos de degradación | Comparing degradation mechanisms {comparar-mecanismos-de-degradacion-a85}
+    - Ciclado electroquímico | Electrochemical cycling {ciclado-electroquimico-a85}
+    - Balance de carga electroquímico | Electrochemical charge balance {balance-de-carga-electroquimico-a85}

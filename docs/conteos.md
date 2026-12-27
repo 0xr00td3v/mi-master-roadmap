@@ -4,50 +4,42 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 
 | Métrica | Cantidad |
 | --- | ---: |
-| Temas sin la raíz | 19.233 |
-| Nodos con la raíz | 19.234 |
-| Grupos | 33 |
-| Áreas | 79 |
-| Subtemas | 497 |
-| Entradas de nivel | 2.485 |
-| Conceptos | 16.139 |
+| Temas sin la raíz | 19.897 |
+| Nodos con la raíz | 19.898 |
+| Grupos | 42 |
+| Áreas | 92 |
+| Subtemas | 538 |
+| Entradas de nivel | 2.690 |
+| Conceptos | 16.535 |
 | Profundidad máxima | 12 |
-| Entradas de nivel con menos de tres hijos | 0 |
+| Entradas de nivel con menos de tres hijos | 203 |
 | Nodos con más de 12 hijos | 0 |
-| Subtemas bajo 25 nodos | 0 |
+| Subtemas bajo 25 nodos | 41 |
 | Subtemas con al menos 60 nodos | 47 |
-| Áreas fuera de 150–600 nodos | 4 |
+| Áreas fuera de 150–600 nodos | 17 |
 | Apariciones adicionales del mismo título de concepto | 517 |
-| Fuentes del catálogo | 722 |
-| Temas con lectura específica editorial | 729 |
-| Relaciones de prerrequisito explícitas | 168 |
+| Fuentes del catálogo | 741 |
+| Temas con lectura específica editorial | 770 |
+| Relaciones de prerrequisito explícitas | 193 |
 
 | Área | Rama | Nodos | Con lectura directa |
 | --- | --- | ---: | ---: |
-| Grupo | **Fundamentos** | 2837 | 114 |
-| Grupo | **Realidad física y leyes naturales** | 368 | 12 |
-| 78 | **Fundamentos de la realidad física** | 79 | 3 |
-| 78 | Materia y constitución física | 26 | 1 |
-| 78 | Espacio, tiempo y medición | 26 | 1 |
-| 78 | Leyes físicas, energía y sistemas | 26 | 1 |
-| 16 | **Física, electricidad y electrónica** | 288 | 9 |
-| 16 | Mecánica y unidades | 54 | 2 |
-| 16 | Electricidad | 37 | 1 |
-| 16 | Electromagnetismo | 36 | 1 |
-| 16 | Física moderna | 26 | 1 |
-| 16 | Semiconductores | 57 | 1 |
-| 16 | Electrónica analógica | 37 | 1 |
-| 16 | Instrumentación | 40 | 2 |
-| Grupo | **Filosofía, conocimiento e historia** | 238 | 9 |
+| Grupo | **Fundamentos** | 3501 | 155 |
+| Grupo | **Fundamentos filosóficos y epistemológicos** | 288 | 12 |
 | 79 | **Fundamentos filosóficos del conocimiento** | 79 | 3 |
 | 79 | Metafísica y ontología | 26 | 1 |
 | 79 | Epistemología y justificación | 26 | 1 |
 | 79 | Verdad, lenguaje y representación | 26 | 1 |
+| 92 | **Filosofía de la ciencia, las matemáticas y la mente** | 50 | 3 |
+| 92 | Conocimiento científico y explicación | 16 | 1 |
+| 92 | Naturaleza del conocimiento matemático | 17 | 1 |
+| 92 | Mente, representación e inteligencia | 16 | 1 |
 | 01 | **Filosofía e historia de la computación** | 158 | 6 |
 | 01 | Objeto de estudio | 39 | 2 |
 | 01 | Historia | 49 | 1 |
 | 01 | Conocimiento | 33 | 1 |
 | 01 | Información y significado | 36 | 2 |
+| Grupo | **Ciencias formales** | 1956 | 84 |
 | Grupo | **Lógica formal y demostración** | 155 | 7 |
 | 03 | **Lógica, demostración y razonamiento científico** | 154 | 7 |
 | 03 | Lógica proposicional | 32 | 2 |
@@ -55,13 +47,17 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 03 | Demostración | 32 | 1 |
 | 03 | Lógica para computación | 33 | 2 |
 | 03 | Razonamiento científico | 28 | 1 |
-| Grupo | **Matemáticas** | 1707 | 71 |
+| Grupo | **Matemáticas** | 1545 | 64 |
 | 02 | **Aritmética, álgebra y funciones** | 408 | 7 |
 | 02 | Aritmética | 97 | 2 |
 | 02 | Magnitudes | 73 | 1 |
 | 02 | Álgebra | 81 | 1 |
 | 02 | Funciones | 80 | 1 |
 | 02 | Geometría | 76 | 2 |
+| 89 | **Geometría, trigonometría y precálculo** | 49 | 3 |
+| 89 | Geometría euclidiana y espacial | 16 | 1 |
+| 89 | Trigonometría y funciones periódicas | 16 | 1 |
+| 89 | Modelos algebraicos previos al cálculo | 16 | 1 |
 | 04 | **Matemática discreta y álgebra abstracta** | 222 | 9 |
 | 04 | Conjuntos | 36 | 2 |
 | 04 | Aplicaciones | 27 | 1 |
@@ -70,13 +66,6 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 04 | Grafos | 40 | 2 |
 | 04 | Aritmética discreta | 31 | 1 |
 | 04 | Álgebra abstracta | 32 | 1 |
-| 05 | **Cálculo y análisis** | 173 | 8 |
-| 05 | Límites | 30 | 2 |
-| 05 | Derivación | 29 | 1 |
-| 05 | Integración | 27 | 1 |
-| 05 | Varias variables | 28 | 1 |
-| 05 | Ecuaciones diferenciales | 30 | 1 |
-| 05 | Series | 28 | 2 |
 | 06 | **Álgebra lineal y geometría** | 175 | 10 |
 | 06 | Vectores | 35 | 2 |
 | 06 | Matrices | 34 | 1 |
@@ -84,21 +73,13 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 06 | Ortogonalidad | 26 | 2 |
 | 06 | Espectro | 27 | 3 |
 | 06 | Tensores | 26 | 1 |
-| 07 | **Probabilidad, estadística y causalidad** | 211 | 10 |
-| 07 | Probabilidad | 28 | 3 |
-| 07 | Variables aleatorias | 40 | 1 |
-| 07 | Muestreo | 25 | 1 |
-| 07 | Inferencia | 33 | 1 |
-| 07 | Modelos | 26 | 1 |
-| 07 | Procesos estocásticos | 26 | 1 |
-| 07 | Causalidad | 32 | 2 |
-| 49 | **Análisis y estructuras avanzadas** | 160 | 8 |
-| 49 | Análisis real | 27 | 2 |
-| 49 | Teoría de la medida | 26 | 1 |
-| 49 | Topología | 26 | 1 |
-| 49 | Análisis funcional | 26 | 1 |
-| 49 | Geometría diferencial | 26 | 1 |
-| 49 | Análisis complejo | 28 | 2 |
+| 05 | **Cálculo y análisis** | 173 | 8 |
+| 05 | Límites | 30 | 2 |
+| 05 | Derivación | 29 | 1 |
+| 05 | Integración | 27 | 1 |
+| 05 | Varias variables | 28 | 1 |
+| 05 | Ecuaciones diferenciales | 30 | 1 |
+| 05 | Series | 28 | 2 |
 | 50 | **Teoría de números y computación simbólica** | 161 | 8 |
 | 50 | Teoría de números | 28 | 2 |
 | 50 | Polinomios multivariantes | 26 | 1 |
@@ -106,6 +87,13 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 50 | Álgebra computacional | 28 | 2 |
 | 50 | Aritmética multiprecisión | 26 | 1 |
 | 50 | Software matemático | 26 | 1 |
+| 49 | **Análisis y estructuras avanzadas** | 160 | 8 |
+| 49 | Análisis real | 27 | 2 |
+| 49 | Teoría de la medida | 26 | 1 |
+| 49 | Topología | 26 | 1 |
+| 49 | Análisis funcional | 26 | 1 |
+| 49 | Geometría diferencial | 26 | 1 |
+| 49 | Análisis complejo | 28 | 2 |
 | 08 | **Optimización y computación científica** | 196 | 11 |
 | 08 | Optimización continua | 36 | 4 |
 | 08 | Optimización discreta | 26 | 1 |
@@ -114,13 +102,88 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 08 | Simulación | 27 | 1 |
 | 08 | Monte Carlo | 27 | 2 |
 | 08 | Optimización experimental | 26 | 1 |
+| Grupo | **Probabilidad y estadística** | 255 | 13 |
+| 90 | **Estadística descriptiva y alfabetización de datos** | 43 | 3 |
+| 90 | Datos, variables y organización | 13 | 1 |
+| 90 | Resúmenes numéricos y gráficos | 14 | 1 |
+| 90 | Variabilidad, muestreo y comunicación | 15 | 1 |
+| 07 | **Probabilidad, estadística y causalidad** | 211 | 10 |
+| 07 | Probabilidad | 28 | 3 |
+| 07 | Variables aleatorias | 40 | 1 |
+| 07 | Muestreo | 25 | 1 |
+| 07 | Inferencia | 33 | 1 |
+| 07 | Modelos | 26 | 1 |
+| 07 | Procesos estocásticos | 26 | 1 |
+| 07 | Causalidad | 32 | 2 |
+| Grupo | **Ciencias naturales** | 789 | 38 |
+| Grupo | **Física** | 609 | 27 |
+| 78 | **Fundamentos de la realidad física** | 79 | 3 |
+| 78 | Materia y constitución física | 26 | 1 |
+| 78 | Espacio, tiempo y medición | 26 | 1 |
+| 78 | Leyes físicas, energía y sistemas | 26 | 1 |
+| 80 | **Mecánica clásica y medios continuos** | 46 | 3 |
+| 80 | Movimiento y cinemática física | 16 | 1 |
+| 80 | Conservación y dinámica de cuerpos | 14 | 1 |
+| 80 | Elasticidad y fluidos | 15 | 1 |
+| 81 | **Termodinámica y física estadística** | 49 | 3 |
+| 81 | Temperatura y calor | 16 | 1 |
+| 81 | Leyes y procesos termodinámicos | 16 | 1 |
+| 81 | Descripción estadística de la materia | 16 | 1 |
+| 82 | **Oscilaciones, ondas y óptica física** | 49 | 3 |
+| 82 | Oscilaciones y ondas mecánicas | 16 | 1 |
+| 82 | Acústica y propagación en medios | 16 | 1 |
+| 82 | Óptica geométrica y ondulatoria | 16 | 1 |
+| 83 | **Física cuántica, atómica y materia condensada** | 48 | 3 |
+| 83 | Constitución atómica y partículas | 16 | 1 |
+| 83 | Mecánica cuántica de sistemas físicos | 15 | 1 |
+| 83 | Estructura de sólidos y transporte electrónico | 16 | 1 |
+| 84 | **Gravitación, relatividad y astronomía** | 49 | 3 |
+| 84 | Gravedad y sistemas orbitales | 16 | 1 |
+| 84 | Espaciotiempo relativista | 16 | 1 |
+| 84 | Universo y observación astronómica | 16 | 1 |
+| 16 | **Física, electricidad y electrónica** | 288 | 9 |
+| 16 | Mecánica y unidades | 54 | 2 |
+| 16 | Electricidad | 37 | 1 |
+| 16 | Electromagnetismo | 36 | 1 |
+| 16 | Física moderna | 26 | 1 |
+| 16 | Semiconductores | 57 | 1 |
+| 16 | Electrónica analógica | 37 | 1 |
+| 16 | Instrumentación | 40 | 2 |
+| Grupo | **Química** | 65 | 4 |
+| 85 | **Química general y fisicoquímica** | 64 | 4 |
+| 85 | Elementos y estructura química | 15 | 1 |
+| 85 | Reacciones, equilibrio y cinética | 16 | 1 |
+| 85 | Química orgánica y biomolecular | 16 | 1 |
+| 85 | Electroquímica y química de materiales | 16 | 1 |
+| Grupo | **Biología** | 65 | 4 |
+| 86 | **Biología celular, molecular y evolución** | 64 | 4 |
+| 86 | La célula y la organización de la vida | 16 | 1 |
+| 86 | Genética y biología molecular | 16 | 1 |
+| 86 | Evolución y ecología | 16 | 1 |
+| 86 | Fisiología y bases de neurobiología | 15 | 1 |
+| Grupo | **Ciencias de la Tierra y del ambiente** | 49 | 3 |
+| 87 | **Ciencias de la Tierra y sistemas ambientales** | 48 | 3 |
+| 87 | Geología y materiales terrestres | 16 | 1 |
+| 87 | Atmósfera, océanos y clima | 15 | 1 |
+| 87 | Ciclos biogeoquímicos y ambiente | 16 | 1 |
+| Grupo | **Método científico y medición** | 48 | 3 |
+| 88 | **Método científico, medición y modelado** | 47 | 3 |
+| 88 | Observación, modelos y contrastación | 16 | 1 |
+| 88 | Magnitudes y metrología científica | 15 | 1 |
+| 88 | Validez y calidad de evidencia | 15 | 1 |
+| Grupo | **Información y sistemas** | 211 | 9 |
 | Grupo | **Información y representación** | 160 | 6 |
 | 09 | **Información, codificación y compresión** | 159 | 6 |
 | 09 | Información | 37 | 2 |
 | 09 | Codificación de fuente | 38 | 1 |
 | 09 | Compresión | 38 | 1 |
 | 09 | Canales | 45 | 2 |
-| Grupo | **Computabilidad y complejidad** | 208 | 9 |
+| Grupo | **Teoría de sistemas** | 50 | 3 |
+| 91 | **Teoría de sistemas y modelos dinámicos** | 49 | 3 |
+| 91 | Componentes, fronteras y estados | 16 | 1 |
+| 91 | Flujos, realimentación y estabilidad | 16 | 1 |
+| 91 | Interacciones y emergencia | 16 | 1 |
+| Grupo | **Fundamentos de la computación** | 208 | 9 |
 | 13 | **Teoría de la computación** | 207 | 9 |
 | 13 | Lenguajes formales | 31 | 2 |
 | 13 | Autómatas | 32 | 1 |
