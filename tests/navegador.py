@@ -72,6 +72,10 @@ def comprobar(raiz, origen):
         page.goto(origen+'/#/-/apuntes')
         page.locator('#filtrar-notas').wait_for()
         assert page.locator('main li').count() == 1
+        assert page.locator('.apunte-fila small').inner_text() == 'carpeta/renombrada.md'
+        assert page.locator('.apuntes-estado').inner_text() == '1 apunte'
+        page.locator('#filtrar-notas').fill('sin-coincidencia-7482')
+        assert page.locator('.apuntes-estado').inner_text() == 'Sin coincidencias.'
         page.locator('#texto-notas').check()
         page.locator('#filtrar-notas').fill("segunda línea")
         page.locator('main li a').wait_for()
@@ -98,15 +102,41 @@ def comprobar(raiz, origen):
 def navegacion_mapa(page, origen):
     page.goto(origen+"/#/")
     assert page.locator("h1").inner_text()=="Computación"
+    assert page.locator(".lema-inicio").inner_text().startswith("La inteligencia artificial avanza y seguirá avanzando.")
+    assert page.locator(".lema-inicio").inner_text().endswith("Porque la máquina cambia, pero la duda permanece.")
     assert page.locator(".seccion-inicio").count()==6
     assert page.locator(".seccion-inicio").nth(1).locator("li").count()==7
     page.locator(".seccion-inicio a[data-k='atlas-cs']").click()
-    page.locator("main").get_by_role("heading",name="Áreas compartidas").wait_for()
-    assert page.locator("main a[data-k='teoria-de-la-computacion']").count()==1
+    page.locator("main").get_by_role("heading",name="Temario",exact=True).wait_for()
+    assert page.get_by_role("heading",name="Áreas compartidas").count()==0
+    assert page.locator("main a[data-k='teoria-de-la-computacion']").count()==0
+    page.goto(origen+"/#/atlas-realidad")
+    assert page.locator("#relaciones .cabecera-mapa-local h4").inner_text()=="Mapa local"
+    assert page.locator("#relaciones h4").first.evaluate("el=>getComputedStyle(el).borderBottomWidth")=="0px"
+    assert page.locator("#relaciones .destino-mapa").count()==0
+    assert page.locator("#relaciones").get_by_text("Explorar relaciones",exact=True).count()==0
+    assert page.locator("#relaciones").get_by_text("Arrastra para mover",exact=False).count()==0
+    page.get_by_role("button",name="Encuadrar mapa local").click()
+    page.goto(origen+"/#/teoria-de-la-computacion")
+    assert page.locator("main").get_by_text("Base recomendada",exact=True).count()==0
+    assert page.get_by_role("heading",name="También forma parte de").count()==0
+    page.locator("#lector").get_by_text("Crear mi nota en Obsidian").wait_for()
+    assert page.locator("#pagina > :last-child").get_attribute("id")=="lector"
     page.goto(origen+"/#/fundamentos-filosoficos-y-matematicos")
     assert page.locator("main .en").inner_text()=="Índice anterior"
     page.goto(origen+"/#/-/mapa")
     page.locator("#mapa-buscar").wait_for()
+    # El lienzo llena el espacio restante incluso si los controles cambian de fila.
+    viewport=page.viewport_size
+    for ancho,alto in [(1280,800),(1024,640),(390,844),(844,390)]:
+        page.set_viewport_size({"width":ancho,"height":alto})
+        page.wait_for_function("""() => {
+            const r=document.querySelector('.mapa-lienzo').getBoundingClientRect()
+            return document.documentElement.scrollHeight <= innerHeight &&
+                r.bottom <= innerHeight && r.height > 100 &&
+                innerHeight-r.bottom <= 16
+        }""")
+    page.set_viewport_size(viewport)
     assert page.locator(".rama-raiz > .fila svg").count()==6
     panel=page.locator("#panel-temario")
     page.mouse.move(800,200)

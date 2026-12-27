@@ -43,7 +43,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir,
   /* ---- vista ---- */
   let ancho = 0, alto = 0, dpr = 1
   const vista = { k: 1, x: 0, y: 0 }
-  let encima = null, resaltados = new Set(), foco = null, pendiente = false
+  let encima = null, resaltados = new Set(), foco = null, pendiente = false, encuadreInicial = true
   const color = k => colorNodo?.(k) || (grupoDe.get(k) < 0 ? tinta : colorDe(grupoDe.get(k)))
   const ajustar = () => {
     vista.k = Math.min(ancho, alto) / (2 * radio)
@@ -65,7 +65,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir,
     ancho = r.clientWidth; alto = r.clientHeight; dpr = Math.min(2,devicePixelRatio || 1)
     canvas.width = ancho * dpr; canvas.height = alto * dpr
     canvas.style.width = ancho + 'px'; canvas.style.height = alto + 'px'
-    if (primera) ajustar()
+    if (primera || encuadreInicial) ajustar()
     pintar()
   }
   function pintar() {
@@ -299,6 +299,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir,
     avanzar(inicio)
   }
   function viajar(x,y,k){
+    encuadreInicial=false
     detener()
     const [ox,oy]=mundo(ancho/2,alto/2)
     const origen=vista.k
@@ -313,6 +314,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir,
     })
   }
   const zoom=(factor,sx=ancho/2,sy=alto/2)=>{
+    encuadreInicial=false
     const fin=Math.min(40,Math.max(.018,(destinoZoom??vista.k)*factor))
     detener()
     destinoZoom=fin
@@ -349,6 +351,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir,
       const dx=ev.clientX-a.x,dy=ev.clientY-a.y
       if(!a.movido && Math.hypot(dx,dy)<4) return
       a.movido=true
+      encuadreInicial=false
       const dt=Math.max(4,ev.timeStamp-a.tiempo)
       const mezcla=1-Math.exp(-dt/35)
       a.vx+=((ev.clientX-a.px)/dt-a.vx)*mezcla
@@ -405,6 +408,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir,
       foco=null
       resaltados.clear()
       viajar(0,0,Math.min(ancho,alto)/(2*radio))
+      encuadreInicial=true
     },
     centrar(k){
       const p=pos.get(k)

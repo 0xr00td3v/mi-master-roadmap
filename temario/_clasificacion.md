@@ -11,7 +11,7 @@ El dominio del catálogo es **Computación (Computing)**. Ciencias de la Computa
 - Tecnologías y plataformas: lenguajes, sistemas, redes, infraestructura y tecnologías emergentes.
 - Investigación: prácticas de búsqueda, contraste, comunicación y reproducibilidad.
 
-Una **ubicación principal** por área permite navegar y contar sin duplicar conceptos. Las **áreas compartidas** son enlaces a ese mismo contenido desde otros ejes o disciplinas. No representan prerrequisitos ni equivalencias. Las bases recomendadas y relaciones de estudio siguen registradas por separado.
+Una **ubicación principal** por área permite navegar y contar sin duplicar conceptos. Las conexiones con otras disciplinas se consultan en la red de conocimiento, sin repetir un área en los índices de navegación. No representan prerrequisitos ni equivalencias. Las bases recomendadas y relaciones de estudio siguen registradas por separado.
 
 ## Marcos de referencia
 

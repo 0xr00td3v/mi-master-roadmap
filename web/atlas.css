@@ -356,8 +356,7 @@ body:has(.taller[open],.recurso-inline.grande) { overflow:hidden }
 #relaciones [data-rol=hijo] { --rama:var(--rama-hijo) }
 .clave-mapa { display:grid; grid-template-columns:1fr 1fr; gap:4px; font-size:13px; margin:.7em 0 }
 .clave-mapa span::before { content:""; display:inline-block; width:8px; height:8px; margin-right:6px; border-radius:50%; background:var(--rama) }
-.destino-mapa { border-left:3px solid var(--rama); padding:5px 8px; background:var(--suave); overflow-wrap:anywhere }
-.destino-mapa strong,.familia [data-rol] a { color:var(--rama) }
+.familia [data-rol] a { color:var(--rama) }
 .familia [aria-current] { background:color-mix(in srgb,var(--rama) 9%,transparent) }
 .familia [data-rol]::after { border-color:var(--rama) }
 .familia [data-rol] a:hover { color:var(--enlace-hover) }
@@ -529,4 +528,79 @@ body:has(#paleta[open]) { overflow:hidden }
   .mapa-comandos {gap:8px}
   .mapa-ejes {gap:4px}
   .mapa-ejes button {padding:3px 6px}
+}
+
+/* Portada, mapa local y biblioteca privada. */
+.lema-inicio { margin:18px 0 22px; padding:3px 0 3px 18px; border-left:2px solid var(--enlace); font-size:clamp(16px,1.15vw,18px); line-height:1.65; color:var(--texto); }
+#relaciones .cabecera-mapa-local { display:flex; justify-content:space-between; align-items:center; margin:0 0 9px; gap:8px; }
+#relaciones .cabecera-mapa-local h4 { margin:0; border-bottom:0; }
+.encuadrar-local { display:grid; place-items:center; flex:none; width:28px; height:28px; padding:4px; background:transparent; color:var(--tenue); border:1px solid transparent; border-radius:4px; cursor:pointer; }
+.encuadrar-local:is(:hover,:focus-visible) { color:var(--enlace); border-color:var(--linea); background:var(--suave); }
+.encuadrar-local svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+#relaciones .lienzo { height:clamp(260px,33vh,320px); border-radius:5px; touch-action:none; }
+.clave-mapa { grid-template-columns:repeat(2,minmax(0,1fr)); font-size:12px; margin:10px 0 16px; }
+
+#pagina > .apuntes { max-width:900px; }
+.apuntes-cabecera .en { margin:5px 0 13px; }
+.apuntes-cabecera .accesos-inicio { margin:12px 0 22px; }
+.apuntes-filtros { display:flex; flex-wrap:wrap; align-items:flex-end; gap:14px 20px; padding:15px; background:var(--suave); border:1px solid var(--linea); border-radius:5px; }
+.apuntes-busqueda { flex:1 1 260px; min-width:0; display:grid; gap:6px; }
+.apuntes-busqueda label, .apuntes-contenido { font-size:14px; color:var(--texto); }
+#filtrar-notas { width:100%; min-width:0; padding:9px 11px; font:inherit; border:1px solid var(--linea); border-radius:4px; color:var(--texto); background:var(--fondo); }
+.apuntes-contenido { display:flex; align-items:center; gap:8px; min-height:41px; cursor:pointer; }
+.apuntes-contenido input { accent-color:var(--enlace); width:16px; height:16px; margin:0; }
+.apuntes-estado { margin:22px 0 8px; color:var(--tenue); font-size:14px; }
+.apuntes-lista { list-style:none; padding:0; margin:0; border-top:1px solid var(--linea); }
+.apuntes-lista li { border-bottom:1px solid var(--linea); }
+.apunte-fila { display:flex; align-items:center; gap:13px; padding:14px 10px; text-decoration:none; border-radius:4px; }
+.apunte-fila:is(:hover,:focus-visible) { background:var(--suave); }
+.apunte-fila svg { flex:none; width:24px; height:24px; fill:none; stroke:var(--enlace); stroke-width:1.35; stroke-linecap:round; stroke-linejoin:round; }
+.apunte-fila > span { min-width:0; display:grid; gap:3px; }
+.apunte-fila strong { font-size:18px; font-weight:400; overflow-wrap:anywhere; }
+.apunte-fila small { font:12px/1.5 var(--mono); color:var(--tenue); overflow-wrap:anywhere; }
+#pagina:has(> .ruta) > #lector, #pagina:has(> .toc) > #lector { margin-top:30px; }
+
+/* El índice de apuntes no necesita una columna vacía ni un enlace a sí mismo. */
+body.modo-apuntes .documento { grid-template-columns:var(--ancho-temario,280px) minmax(0,1fr); }
+body.modo-apuntes #relaciones { display:none; }
+
+/* El mapa jerárquico es un espacio de trabajo de alto completo. Sus barras
+   tienen altura natural y el lienzo recibe todo el espacio restante. */
+body.modo-jerarquia { height:100dvh; overflow:hidden; }
+body.modo-jerarquia .documento { height:100%; min-height:0; overflow:hidden; }
+body.modo-jerarquia #pagina { display:flex; flex-direction:column; gap:8px; min-height:0; height:100%; overflow:hidden; container-type:inline-size; padding:12px 16px 12px; }
+body.modo-jerarquia #pagina > * { min-width:0; max-width:none; width:100%; margin:0; }
+body.modo-jerarquia #pagina > :not(.mapa-lienzo) { flex:0 0 auto; }
+body.modo-jerarquia .mapa-lienzo { flex:1 1 0; height:auto; min-height:0; }
+body.modo-jerarquia .mapa-lienzo canvas { position:absolute; inset:0; }
+body.modo-jerarquia .mapa-barra { grid-template-columns:minmax(0,1fr) minmax(180px,1.25fr) auto; gap:9px; }
+body.modo-jerarquia .mapa-comandos { gap:6px 15px; }
+body.modo-jerarquia .mapa-ejes { gap:5px; }
+body.modo-jerarquia .mapa-ejes button { flex:1 1 auto; justify-content:center; min-width:0; text-align:center; white-space:normal; }
+body.modo-jerarquia .mapa-ruta { row-gap:2px; max-height:4.5em; overflow:auto; scrollbar-width:none; }
+body.modo-jerarquia #mapa-buscar { grid-column:auto; grid-row:auto; min-width:0; }
+body.modo-jerarquia #mapa-buscar input { min-width:0; }
+body.modo-jerarquia .mapa-leyenda { right:0; }
+@container (max-width:760px) {
+  body.modo-jerarquia .mapa-barra { grid-template-columns:minmax(0,1fr) auto; }
+  body.modo-jerarquia #mapa-buscar { grid-column:1/-1; grid-row:2; }
+  body.modo-jerarquia .mapa-titulo strong { font-size:18px; }
+  body.modo-jerarquia .mapa-botones { gap:3px; }
+  body.modo-jerarquia .mapa-botones button { min-width:28px; padding:0 6px; }
+  body.modo-jerarquia .mapa-ejes button { flex:1 1 140px; }
+  body.modo-jerarquia .mapa-modos a { padding:5px 8px; }
+}
+@media (max-width:760px) {
+  body.modo-jerarquia { display:flex; flex-direction:column; }
+  body.modo-jerarquia #ver-arbol { flex:none; align-self:flex-start; margin:6px 10px; }
+  body.modo-jerarquia .documento { flex:1 1 0; display:flex; flex-direction:column; position:relative; }
+  body.modo-jerarquia #pagina { flex:1 1 0; height:auto; padding:7px 10px 10px; gap:6px; }
+  body.modo-jerarquia #panel-temario { display:none; }
+  body.modo-jerarquia.arbol-abierto #panel-temario { display:block; position:absolute; inset:0; height:100%; z-index:12; }
+  body.modo-jerarquia.arbol-abierto #lateral { height:100%; overflow:auto; }
+}
+@media (max-height:490px) {
+  body.modo-jerarquia .mapa-ejes { display:none; } /* Las mismas ramas siguen en la leyenda. */
+  body.modo-jerarquia #pagina { gap:4px; padding-block:6px; }
+  body.modo-jerarquia .mapa-ruta { max-height:2.8em; }
 }

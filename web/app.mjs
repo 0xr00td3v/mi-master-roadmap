@@ -219,14 +219,14 @@ function tema(k) {
     <nav class="ruta" aria-label="Ruta del tema">${camino(k).slice(0,-1).map(x=>enlace(x)).join(' / ')}</nav>
     <h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${local ? '<span class="estado" id="estado-apunte">' : ''}${N[k] ? ` · ${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}` : ''}${local ? '</span>' : ''}</p>
-    ${local ? '<section id="lector"></section>' : '<p><span class="vacio">Abre la biblioteca con <code>python3 atlas.py web</code> para consultar tus apuntes personales en Obsidian.</span></p>'}
     ${contenido(k)}
     ${t.fuentes_clasificacion?.length ? '<h2>Fuentes de clasificación y estudio</h2><ul class="materiales">'+t.fuentes_clasificacion.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
     ${t.lecturas ? '<p class="sub">Referencias del tema</p><ul>'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
     ${fuentesDelTema(t)}${paginasPDF(t)}
     ${materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul>` : ''}
     ${t.k !== 'grupo' ? `<p class="sub">Buscar este tema</p>
-    <ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}`
+    <ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}
+    ${local ? '<section id="lector"></section>' : '<p><span class="vacio">Abre la biblioteca con <code>python3 atlas.py web</code> para consultar tus apuntes personales en Obsidian.</span></p>'}`
   relacionesDe(k)
   local?.ver($('#lector'), k, plantilla)
 }
@@ -262,22 +262,15 @@ function fuentesDelTema(t) {
 function contenido(k) {
   const t = T[k]
   if (t.k === 'grupo') {
-    const propios = t.h || [], cruces = t.cruces || []
-    return `${propios.length ? '<h2>Temario</h2>'+listaRamas(propios) : ''}
-      ${cruces.length ? '<h2>Áreas compartidas</h2><p class="leyenda">Enlaces a su ubicación principal; no duplican el contenido.</p>'+listaRamas(cruces) : ''}`
+    return t.h.length ? '<h2>Temario</h2>'+listaRamas(t.h) : ''
   }
   if (t.k === 'area') {
-    const m = t.m || {}
     const filas = t.h.map((s) => {
       const lv = Object.fromEntries(T[s].h.filter((x) => T[x].k === 'nivel').map((x) => [T[x].n, x]))
       const extra = T[s].h.filter((x) => T[x].k !== 'nivel').length
       return `<tr><th>${enlace(s)}${extra ? ` <span class="cuenta">· ${extra}</span>` : ''}</th>${[1, 2, 3, 4, 5].map((n) => `<td>${lv[n] ? enlace(lv[n], T[lv[n]].t) : ''}</td>`).join('')}</tr>`
     }).join('')
-    return `<div class="ficha">
-      <p><strong>Base recomendada</strong> · ${m.base?.length ? m.base.map((b) => enlace(AREA[b])).join(' · ') : 'Entrada libre'}${m.nota ? `<br>${esc(m.nota)}` : ''}</p>
-</div>
-      ${t.clasificaciones_relacionadas?.length ? '<h2>También forma parte de</h2><ul class="toc">'+t.clasificaciones_relacionadas.map(x=>'<li>'+enlace(x)+'</li>').join('')+'</ul>' : ''}
-      <h2>Subtemas por nivel</h2>
+    return `<h2>Subtemas por nivel</h2>
       <div class="tabla"><table class="niveles"><thead><tr><th>Subtema</th>${[1, 2, 3, 4, 5].map((n) => `<th><span class="niv n${n}">${n}</span> ${esc(NIV[n])}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table></div>
       <p class="leyenda">El número tras un subtema indica cuántos conceptos tiene desglosados.</p>
       <h2>Desglose completo</h2>${toc(k, 3)}`
@@ -298,7 +291,7 @@ function portada() {
     <header class="inicio-atlas"><h1>Computación</h1>
       <p class="en">Computing · Atlas del conocimiento computacional</p>
       <p class="datos-atlas">${Object.keys(AREA).length} áreas · ${Object.values(T).filter(t=>t.k==='subtema').length} subtemas · ${Object.keys(F).length} fuentes</p>
-      <p class="leyenda">Índice temático y bibliográfico. Los apuntes y el conocimiento adquirido los construyes tú.</p>
+      <blockquote class="lema-inicio">La inteligencia artificial avanza y seguirá avanzando. Podrá calcular más rápido, recordar más y responder antes que nosotros. Pero fue la inteligencia humana la que se preguntó si una máquina podía pensar, y después se atrevió a construirla. Lo nuestro no es tener todas las respuestas, sino dudar de ellas, darles sentido y decidir para qué sirven. Esta enciclopedia no nace para competir con las máquinas, sino para que no dejemos de pensar mientras ellas avanzan. Porque la máquina cambia, pero la duda permanece.</blockquote>
       <nav class="accesos-inicio" aria-label="Explorar Atlas"><a href="#/-/buscar">Buscar temas</a><a href="#/-/mapa">Mapa completo</a><a href="#/-/itinerario">Rutas de estudio</a><a href="#/-/fuentes">Bibliografía</a></nav>
     </header>
     <div class="catalogo-inicio">${grupos.map(g=>`<section class="seccion-inicio">
@@ -313,14 +306,15 @@ function vistaAnterior(k) {
   const anterior = D.anteriores[k]
   pagina.innerHTML = `<h1>${esc(anterior.t)}</h1><p class="en">Índice anterior</p>
     <p>Estas áreas siguen disponibles, ahora en su ubicación dentro de <a href="#/">Computación</a>.</p>
-    ${local ? '<section id="lector"></section>' : ''}
-    <ul class="toc">${anterior.h.map(a=>`<li>${enlace(a)} <small class="cuenta">· ${enlace(T[a].p)}</small></li>`).join('')}</ul>`
+    <ul class="toc">${anterior.h.map(a=>`<li>${enlace(a)} <small class="cuenta">· ${enlace(T[a].p)}</small></li>`).join('')}</ul>
+    ${local ? '<section id="lector"></section>' : ''}`
   relacionesDe(D.raiz)
   local?.ver($('#lector'), k, plantilla)
 }
 
 let vistaMapa = null
 function paginaMapa(desdeRed=false) {
+  document.body.classList.add('modo-jerarquia')
   const grupos=T[D.raiz].h
   const oscuro=['noche','oled'].includes(document.documentElement.dataset.tema)
   const colorDe=i=>colorRama(grupos[i],oscuro)
@@ -526,8 +520,9 @@ function paginaMapa(desdeRed=false) {
 }
 function paginaFija(nombre) {
   document.body.classList.toggle('modo-mapa', nombre === 'mapa' || nombre === 'red')
+  document.body.classList.toggle('modo-apuntes', !!local && nombre==='apuntes')
   if (local && ['apuntes','nota','cobertura'].includes(nombre)) {
-    relaciones.innerHTML = '<a href="#/-/apuntes">Todos los apuntes</a>'
+    relaciones.innerHTML = nombre==='apuntes' ? '' : '<a href="#/-/apuntes">Todos los apuntes</a>'
     if (nombre === 'cobertura') local.cobertura(pagina)
     else if (nombre === 'apuntes') local.lista(pagina)
     else {
@@ -587,28 +582,19 @@ function relacionesDe(k) {
     grande: x === t.p,
   }))
   const enlaces = [...ids].filter((x) => T[x].p && ids.has(T[x].p)).map((x) => ({ source: T[x].p, target: x, tipo: 'rel' }))
-  relaciones.innerHTML = `<a href="#/-/red?tema=${k}">Explorar relaciones</a><h4>Mapa local</h4><canvas class="lienzo" aria-label="Mapa de ${esc(t.t)}"></canvas>
+  relaciones.innerHTML = `<div class="cabecera-mapa-local"><h4>Mapa local</h4><button type="button" class="encuadrar-local" aria-label="Encuadrar mapa local" title="Encuadrar mapa local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button></div>
+    <canvas class="lienzo" aria-label="Mapa de ${esc(t.t)}"></canvas>
     <div class="clave-mapa">${roles.map(r=>`<span data-rol="${r}">${nombres[r]}</span>`).join('')}</div>
-    <div class="destino-mapa" aria-live="polite"></div>
-    <p class="leyenda">Arrastra para mover, usa la rueda para acercar y pulsa un nodo para abrirlo.</p>
     ${t.p ? `<h4>En el temario</h4><div class="familia"><div data-rol="padre">${enlace(t.p)}</div>
       <ul>${T[t.p].h.map(x=>`<li data-rol="${rol(x)}"${x===k?' aria-current="page"':''}>${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}
     ${t.h.length ? `<h4>${t.k === "raiz" ? "Secciones" : t.k === "grupo" ? "Temario" : "Subtemas"}</h4><div class="familia"><ul>${t.h.map(x=>`<li data-rol="hijo">${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}`
-  if (t.cruces?.length) relaciones.insertAdjacentHTML('beforeend', '<h4>Áreas compartidas</h4><ul>'+t.cruces.map(x=>'<li>'+enlace(x)+'</li>').join('')+'</ul>')
-  const destino=relaciones.querySelector('.destino-mapa')
-  const indicar=(x)=>{
-    x ??= k
-    destino.dataset.rol=rol(x)
-    destino.innerHTML=`<strong>${nombres[rol(x)]}</strong> · ${esc(T[x].t)}`
-  }
-  indicar()
-  g = grafo(relaciones.querySelector('canvas'), { nodos, enlaces, centro: k, local:true, alPasar:indicar, alAbrir: (x) => (location.hash = '#/' + x) })
-  g.encuadrar()
+  g = grafo(relaciones.querySelector('canvas'), { nodos, enlaces, centro: k, local:true, alAbrir: (x) => (location.hash = '#/' + x) })
+  relaciones.querySelector('.encuadrar-local').onclick=()=>g.encuadrar()
   for (const a of relaciones.querySelectorAll('.familia a')) {
     const x=decodeURIComponent(a.hash.slice(2))
     a.title=nombres[rol(x)]+' · '+T[x].t
-    a.onmouseenter=a.onfocus=()=>{g.resaltar(x);indicar(x)}
-    a.onmouseleave=a.onblur=()=>{g.resaltar(null);indicar()}
+    a.onmouseenter=a.onfocus=()=>g.resaltar(x)
+    a.onmouseleave=a.onblur=()=>g.resaltar(null)
   }
 }
 
@@ -859,6 +845,7 @@ const actualId = () => {
   } catch { return D.raiz }
 }
 function mostrar() {
+  document.body.classList.remove('modo-jerarquia','modo-apuntes')
   local?.cancelar()
   cerrarBusqueda()
   const fija = location.hash.match(/^#\/-\/(.+)$/)
