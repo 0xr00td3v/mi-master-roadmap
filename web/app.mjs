@@ -281,7 +281,7 @@ function contenido(k) {
     return `<h2 id="subtemas-por-nivel">Subtemas por nivel</h2>
       <div class="tabla" role="region" aria-labelledby="subtemas-por-nivel" tabindex="0"><table class="niveles"><thead><tr><th scope="col">Subtema</th>${[1, 2, 3, 4, 5].map((n) => `<th scope="col"><span class="niv n${n}">${n}</span> ${esc(NIV[n])}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table></div>
       <p class="leyenda">El número tras un subtema indica cuántos conceptos tiene desglosados.</p>
-      <h2>Desglose completo</h2>${toc(k, 3)}`
+      <details class="tema-seccion tema-desglose"><summary>Desglose completo</summary>${toc(k, 3)}</details>`
   }
   if (t.k === 'subtema') {
     const niveles = t.h.filter((x) => T[x].k === 'nivel'), resto = t.h.filter((x) => T[x].k !== 'nivel')

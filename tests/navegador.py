@@ -154,6 +154,14 @@ def tablas_adaptables(page, origen):
     page.goto(origen+"/#/fundamentos-de-la-realidad-fisica")
     tabla=page.locator("#pagina > .tabla")
     tabla.wait_for()
+    desglose=page.locator(".tema-desglose")
+    assert desglose.count()==1 and desglose.get_attribute("open") is None
+    assert not desglose.locator(".toc").first.is_visible()
+    desglose.locator("summary").click()
+    assert desglose.get_attribute("open") is not None
+    assert desglose.locator(".toc").first.is_visible()
+    desglose.locator("summary").click()
+    assert desglose.get_attribute("open") is None
     viewport=page.viewport_size
     try:
         for ancho,alto in [(1920,1080),(1440,900),(1280,800),(1101,800),(1024,768),(390,844)]:
