@@ -21,10 +21,10 @@ a:hover { color: var(--enlace-hover); text-decoration-color: currentColor; }
 :focus-visible { outline: 2px solid var(--enlace); outline-offset: 2px; }
 code, pre { font-family: var(--mono); font-size: .88em; }
 
-.documento { display: grid; grid-template-columns: 420px minmax(0, 1fr) 280px; }
+.documento { display: grid; grid-template-columns: 280px minmax(0, 1fr) 280px; }
 
 /* Barra izquierda */
-#lateral { padding: 26px 18px 40px 22px; font-size: 15px; position: sticky; top: 0; height: 100vh; overflow: auto; }
+#lateral { padding: 26px 18px 40px 18px; font-size: 15px; position: sticky; top: 0; height: 100vh; min-width: 0; overflow-y: auto; overflow-x: hidden; }
 .logo { display: block; text-align: center; text-decoration: none; color: var(--texto); }
 .logo img { display: block; margin: 0 auto 8px; width: 104px; height: auto; }
 .logo .nombre { display: block; font: 400 24px/1.15 var(--serif); letter-spacing: .3px; }
@@ -42,8 +42,8 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 #arbol li { margin: 0; padding: 1px 0; }
 
 /* Líneas de árbol, como `tree`: una vertical por nivel y un conector por tema */
-#arbol ul ul { padding-left: 0; margin-left: 6px; }
-#arbol ul ul > li { position: relative; padding-left: 13px; }
+#arbol ul ul { padding-left: 0; margin-left: 3px; }
+#arbol ul ul > li { position: relative; padding-left: 9px; }
 #arbol ul ul > li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1px solid var(--rule); }
 #arbol ul ul > li:last-child::before { bottom: auto; height: 0.85em; }
 #arbol ul ul > li::after { content: ""; position: absolute; left: 0; top: 0.85em; width: 10px; border-top: 1px solid var(--rule); }
@@ -108,7 +108,7 @@ h3 { font: 400 20px var(--serif); margin: 20px 0 6px; }
 #ver-arbol { display: none; }
 
 @media (max-width: 1100px) {
-  .documento { grid-template-columns: 360px minmax(0, 1fr); }
+  .documento { grid-template-columns: 280px minmax(0, 1fr); }
   #relaciones { grid-column: 2; position: static; height: auto; padding: 0 36px 30px; }
 }
 @media (max-width: 760px) {
@@ -156,11 +156,11 @@ table.niveles tbody th { font-weight: normal; white-space: nowrap; }
 @media (max-width: 760px) { .barra-discreta { display: none; } }
 
 /* Mapa completo */
-body.modo-mapa .documento { grid-template-columns: 420px minmax(0, 1fr); max-width: none; }
+body.modo-mapa .documento { grid-template-columns: 280px minmax(0, 1fr); max-width: none; }
 body.modo-mapa #relaciones, body.modo-mapa .pie { display: none; }
 body.modo-mapa #pagina { padding: 14px 18px 10px; }
 body.modo-mapa #pagina > * { max-width: none; }
-@media (max-width: 1100px) { body.modo-mapa .documento { grid-template-columns: 360px minmax(0, 1fr); } }
+@media (max-width: 1100px) { body.modo-mapa .documento { grid-template-columns: 280px minmax(0, 1fr); } }
 @media (max-width: 760px) { body.modo-mapa .documento { grid-template-columns: 1fr; } }
 
 /* Paneles pegados a los bordes de la ventana */
@@ -221,7 +221,7 @@ li > .toc > li > a { font-size: 16px; }
 #saltar, #estado-busqueda { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 #saltar:focus { width:auto; height:auto; clip-path:none; z-index:20; padding:10px; }
 #arbol .fila button { width:24px; min-height:24px; }
-#arbol .fila > a { flex: 1 1 auto; min-height:24px; min-width:0; font-size:14px; line-height:1.45; white-space:normal; overflow-wrap:break-word; word-break:normal; }
+#arbol .fila > a { flex: 1 1 0; min-height:24px; min-width:0; font-size:14px; line-height:1.45; white-space:normal; overflow-wrap:anywhere; word-break:normal; overflow:visible; text-overflow:clip; }
 #arbol .fila > .marca { flex-shrink:0; }
 #q, :is(#consulta, #consulta-local) input, :is(#consulta, #consulta-local) button { background:var(--fondo); color:var(--texto); border:1px solid var(--tenue); font:inherit; padding:7px; }
 #q::placeholder { color:var(--tenue); opacity:1; }
@@ -335,8 +335,8 @@ body:has(.taller[open],.recurso-inline.grande) { overflow:hidden }
 .familia [data-rol]::after { border-color:var(--rama) }
 .familia [data-rol] a:hover { color:var(--enlace-hover) }
 #arbol .fila a.actual { color:var(--rama-actual); background:color-mix(in srgb,var(--rama-actual) 10%,transparent) }
-#arbol ul ul > li::after { width:15px }
-#arbol ul ul > li:has(> .fila button:disabled)::after { width:26px }
+#arbol ul ul > li::after { width:11px }
+#arbol ul ul > li:has(> .fila button:disabled)::after { width:22px }
 #arbol ul ul > li.camino::before { border-color:var(--rama-actual) }
 
 .preferencia,.preferencia label,#accesos a { display:flex; align-items:center; gap:9px }
@@ -382,7 +382,7 @@ body:has(#paleta[open]) { overflow:hidden }
 #arbol .rama-raiz > .fila { align-items:flex-start; gap:7px; padding:3px 0 }
 #arbol .rama-raiz > .fila button { width:22px; height:22px; display:grid; place-items:center; transform:none; border-radius:5px }
 #arbol .rama-raiz > .fila button:is([aria-expanded=true],:hover) { background:var(--suave); box-shadow:0 0 0 1px var(--linea) }
-#arbol .rama-raiz > ul {margin-left:10px}
+#arbol .rama-raiz > ul {margin-left:6px}
 .rama-raiz > .fila svg,.mapa-leyenda svg,#consulta svg,#mapa-buscar svg {
   display:block; flex:none; width:18px; height:18px; color:var(--dia,var(--tenue)); fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; stroke-linecap:round
 }
