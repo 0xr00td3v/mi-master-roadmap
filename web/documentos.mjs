@@ -182,7 +182,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
     }
     if (!notas.length) {
       if (!tema) {
-        document.title = 'Apuntes · Atlas'
+        document.title = 'Apuntes · Enciclopedia del conocimiento computacional'
         panel.textContent = 'Apunte no disponible. Revisa el índice de apuntes.'
         return
       }
@@ -218,7 +218,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
       activar(panel,controller.signal)
       laboratorio(panel,n.id,datos.version,sincronizar,controller.signal)
       incluir(panel,[n.id],controller.signal,{restantes:12})
-      if (!tema) document.title = n.titulo + ' · Atlas'
+      if (!tema) document.title = n.titulo + ' · Enciclopedia del conocimiento computacional'
       const seccion = params.get('seccion')
       if (cambio && !seccion) scrollTo(0,y)
       else if (seccion) {

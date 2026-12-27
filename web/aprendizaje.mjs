@@ -33,7 +33,7 @@ function referencias(k,D){
 }
 function formulario(host,k,D,servicio,esc,alGuardar=()=>{}){
   const registro=servicio.actual().dominio[k],t=D.temas[k]
-  if(!servicio.local){host.innerHTML='<p class="apr-aviso">Abre Atlas con <code>python3 atlas.py web</code> para registrar tu dominio.</p>';return}
+  if(!servicio.local){host.innerHTML='<p class="apr-aviso">Abre la enciclopedia con <code>python3 atlas.py web</code> para registrar tu dominio.</p>';return}
   if(!esUnidad(t)){host.innerHTML='<p class="apr-aviso">El avance de esta rama se calcula con sus subtemas.</p>';return}
   host.innerHTML='<form class="dominio-form"><label>¿Hasta dónde has estudiado?<select name="estado">'+ESTADOS.map((n,i)=>opt(i,n,registro?.estado??0,esc)).join('')+'</select></label>'+
     '<details class="dominio-evidencia"><summary>Evidencia <span></span></summary><div class="dominio-evidencia-campos">'+
@@ -76,7 +76,7 @@ export function controlTema(host,k,D,servicio,esc){
   const pintar=()=>{
     if(!host.isConnected)return
     host.innerHTML='<h3>Mi aprendizaje</h3>'+
-      (servicio.local?'<div class="tema-aprendizaje-titulo"><span></span><strong class="tema-aprendizaje-valor"></strong></div><div class="tema-avance"></div>':'<p class="apr-aviso">Progreso disponible en Atlas local.</p>')+
+      (servicio.local?'<div class="tema-aprendizaje-titulo"><span></span><strong class="tema-aprendizaje-valor"></strong></div><div class="tema-avance"></div>':'<p class="apr-aviso">Progreso disponible en la versión local.</p>')+
       '<a class="tema-ruta" href="'+destino+'">Ver ruta de aprendizaje <span aria-hidden="true">→</span></a>'+
       (servicio.local&&unidad?'<details class="tema-dom"><summary>Actualizar dominio</summary><div class="tema-dom-form"></div></details><span class="tema-guardado" role="status"></span>':'')
     if(servicio.local)actualizar()

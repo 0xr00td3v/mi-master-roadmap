@@ -303,16 +303,16 @@ function portada() {
   const raiz = T[D.raiz], grupos = raiz.h
   pagina.innerHTML = `
     <header class="inicio-atlas"><h1>Computación</h1>
-      <p class="en">Computing · Atlas del conocimiento computacional</p>
+      <p class="en">Computing</p>
       <p class="datos-atlas">${Object.keys(AREA).length} áreas · ${Object.values(T).filter(t=>t.k==='subtema').length} subtemas · ${Object.keys(F).length} fuentes</p>
       <blockquote class="lema-inicio">La inteligencia artificial avanza y seguirá avanzando. Podrá calcular más rápido, recordar más y responder antes que nosotros. Pero fue la inteligencia humana la que se preguntó si una máquina podía pensar, y después se atrevió a construirla. Lo nuestro no es tener todas las respuestas, sino dudar de ellas, darles sentido y decidir para qué sirven. Esta enciclopedia no nace para competir con las máquinas, sino para que no dejemos de pensar mientras ellas avanzan. Porque la máquina cambia, pero la duda permanece.</blockquote>
-      <nav class="accesos-inicio" aria-label="Explorar Atlas"><a href="#/-/buscar">Buscar temas</a><a href="#/-/mapa">Mapa completo</a><a href="#/-/aprendizaje">Aprendizaje</a><a href="#/-/fuentes">Bibliografía</a></nav>
+      <nav class="accesos-inicio" aria-label="Explorar la enciclopedia"><a href="#/-/buscar">Buscar temas</a><a href="#/-/mapa">Mapa completo</a><a href="#/-/aprendizaje">Aprendizaje</a><a href="#/-/fuentes">Bibliografía</a></nav>
     </header>
     <div class="catalogo-inicio">${grupos.map(g=>`<section class="seccion-inicio">
       <h2>${iconoRama(g)}${enlace(g)}</h2>
       ${listaRamas(T[g].h)}
     </section>`).join('')}</div>
-    <p class="criterio-inicio">Clasificación de Atlas basada en ${raiz.fuentes_clasificacion.map(fuente).join(' · ')}. La navegación no es un orden obligatorio de aprendizaje. <a href="#/-/clasificacion">Criterios y alcance del temario</a>.</p>`
+    <p class="criterio-inicio">Clasificación de la enciclopedia basada en ${raiz.fuentes_clasificacion.map(fuente).join(' · ')}. La navegación no es un orden obligatorio de aprendizaje. <a href="#/-/clasificacion">Criterios y alcance del temario</a>.</p>`
   relacionesDe(D.raiz)
 }
 
@@ -899,7 +899,7 @@ function mostrar() {
     document.body.classList.remove('arbol-abierto')
     $('#ver-arbol').setAttribute('aria-expanded','false')
     pagina.focus({ preventScroll: true })
-    document.title = 'Atlas · Enciclopedia del conocimiento computacional'
+    document.title = 'Enciclopedia del conocimiento computacional'
     pintarArbol(D.raiz)
     window.scrollTo(0, 0)
     const ref = new URLSearchParams(location.hash.split('?')[1]).get('ref')
@@ -917,7 +917,7 @@ function mostrar() {
   if (Object.hasOwn(D.anteriores || {}, k)) {
     vistaAnterior(k)
     $('#ver-red').href = '#/-/red'
-    document.title = D.anteriores[k].t + ' · Atlas'
+    document.title = D.anteriores[k].t + ' · Enciclopedia del conocimiento computacional'
     pintarArbol(D.raiz)
     window.scrollTo(0, 0)
     pagina.focus({preventScroll:true})
@@ -927,7 +927,7 @@ function mostrar() {
   }
   $('#ver-red').href = k === D.raiz ? "#/-/red" : "#/-/red?tema=" + k
   k === D.raiz ? portada() : tema(k)
-  document.title = k === D.raiz ? 'Atlas · Enciclopedia del conocimiento computacional' : T[k].t + ' · Atlas'
+  document.title = k === D.raiz ? 'Enciclopedia del conocimiento computacional' : T[k].t + ' · Enciclopedia del conocimiento computacional'
   pintarArbol(k)
   window.scrollTo(0, 0)
   pagina.focus({ preventScroll: true })

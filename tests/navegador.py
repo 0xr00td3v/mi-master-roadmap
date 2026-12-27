@@ -26,6 +26,8 @@ def comprobar(raiz, origen):
         page.on('pageerror', lambda exc: errores.append(str(exc)))
         page.on('request', lambda r: solicitudes.append(r.url))
         respuesta = page.goto(origen + '/#/tcp')
+        assert page.locator(".logo .nombre").inner_text()=="Enciclopedia del conocimiento computacional"
+        assert page.title()=="TCP · Enciclopedia del conocimiento computacional"
         assert MARCA not in respuesta.text() and str(raiz) not in respuesta.text()
         page.locator('.nota').get_by_text("primera línea").wait_for()
         assert [u for u in solicitudes if '/api/notas/' in u] == [origen+'/api/notas/'+ID]
@@ -137,7 +139,7 @@ def wikipedia_ui(page, origen):
     page.get_by_role("heading",name="Entero",exact=True).wait_for()
     page.go_back()
     page.get_by_role("heading",name="Aritmética",exact=True).wait_for()
-    page.get_by_role("link",name="Volver a Atlas",exact=False).click()
+    page.get_by_role("link",name="Volver a la enciclopedia",exact=False).click()
     page.wait_for_url("**/#/aritmetica")
     page.locator("#relaciones .cabecera-mapa-local").wait_for()
     page.goto(origen+"/#/-/visor?url=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FAritm%C3%A9tica")

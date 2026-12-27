@@ -32,7 +32,7 @@ export function rutaWikipedia(url,desde='#/'){
 }
 function decodeSafe(s){try{return decodeURIComponent(s)}catch{return s}}
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
-function original(url,text='Abrir original fuera de Atlas'){
+function original(url,text='Abrir original'){
   const a=el('a',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.dataset.fuera='1';return a
 }
 async function descargar(url,limite,signal){
@@ -105,12 +105,12 @@ export function mostrarWikipedia(pagina,relaciones,hash){
   const control=new AbortController(),datos=leerRutaWikipedia(hash)
   pagina.replaceChildren();relaciones.replaceChildren()
   const shell=el('section',undefined,'lector-wikipedia')
-  const nav=el('nav',undefined,'wiki-navegacion'),volver=el('a','← Volver a Atlas')
+  const nav=el('nav',undefined,'wiki-navegacion'),volver=el('a','← Volver a la enciclopedia')
   volver.href=datos?.desde||'#/';nav.append(volver);shell.append(nav);pagina.append(shell)
   if(!datos){shell.append(el('h1','Enlace no disponible'));return {destruir:()=>control.abort()}}
   nav.append(original(datos.url,'Abrir original ↗'))
   const host=el('div',undefined,'visor-wiki');shell.append(host)
   relaciones.append(el('h4','Fuente'),el('p',datos.host,'visor-dominio'))
-  wikipedia(datos,host,control.signal,nombre=>{document.title=nombre+' · Atlas'})
+  wikipedia(datos,host,control.signal,nombre=>{document.title=nombre+' · Enciclopedia del conocimiento computacional'})
   return {destruir:()=>control.abort()}
 }

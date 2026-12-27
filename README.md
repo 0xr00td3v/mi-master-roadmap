@@ -1,6 +1,6 @@
-# Atlas · Enciclopedia del conocimiento computacional
+# Enciclopedia del conocimiento computacional
 
-Atlas es un índice temático y bibliográfico de **Computación (Computing)**, desde los fundamentos de la realidad física y del conocimiento hasta disciplinas, aplicaciones e investigación. Las siete disciplinas curriculares de CC2020 son pares, no subramas obligatorias de Ciencias de la Computación.
+La enciclopedia es un índice temático y bibliográfico de **Computación (Computing)**, desde los fundamentos de la realidad física y del conocimiento hasta disciplinas, aplicaciones e investigación. Las siete disciplinas curriculares de CC2020 son pares, no subramas obligatorias de Ciencias de la Computación.
 
 La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 50 grupos, 105 áreas y 568 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 20.380 nodos contando la raíz, con 885 fuentes.
 
@@ -38,7 +38,7 @@ Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las d
 
 ## Lector de Wikipedia
 
-Los enlaces de Wikipedia abren búsquedas y artículos dentro de Atlas, con el texto, imágenes permitidas de Wikimedia, enlaces y atribución de la fuente. El lector utiliza su API pública; no incrusta sitios completos ni ejecuta scripts de terceros. Puedes regresar al tema desde «Volver a Atlas» o mediante el historial normal del navegador. Los PDF y demás enlaces externos conservan su comportamiento habitual.
+Los enlaces de Wikipedia abren búsquedas y artículos dentro de la enciclopedia, con el texto, imágenes permitidas de Wikimedia, enlaces y atribución de la fuente. El lector utiliza su API pública; no incrusta sitios completos ni ejecuta scripts de terceros. Puedes regresar al tema desde «Volver a la enciclopedia» o mediante el historial normal del navegador. Los PDF y demás enlaces externos conservan su comportamiento habitual.
 
 ## Aprendizaje y seguimiento personal
 
@@ -50,7 +50,7 @@ En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el m
 - **Repaso:** propone una fecha de revisión a 1, 3, 7, 14 o 30 días según el estado; registrar el repaso actualiza el calendario y conserva la actividad reciente.
 - **Privacidad:** el progreso local se guarda en `progreso/aprendizaje.sqlite3` (excluido de Git y de la web pública). Haz una copia de ese archivo con el servidor detenido si quieres conservar el registro al migrar de equipo. Los mapas y rutas funcionan también en la exportación estática, pero para guardar dominio abre el servidor local.
 
-Los apuntes siguen siendo Markdown de Obsidian, visibles antes del itinerario, que queda plegado inicialmente. Atlas no escribe el contenido académico del estudiante.
+Los apuntes siguen siendo Markdown de Obsidian, visibles antes del itinerario, que queda plegado inicialmente. La enciclopedia no escribe el contenido académico del estudiante.
 
 ## Buscar y explorar
 
