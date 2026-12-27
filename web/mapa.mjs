@@ -1,51 +1,23 @@
-// Mapa completo del temario: todos los temas en un árbol radial sobre canvas.
+// Mapa jerárquico de una proyección del temario, sobre un lienzo radial.
 // Zoom con la rueda o los botones, arrastrar para desplazar, pasar el ratón para ver la ruta
 // y clic para abrir un tema. La disposición se calcula una vez y no se mueve.
+
+import { disponerJerarquia } from './jerarquia.mjs'
 
 const NODO = { raiz: 9, grupo: 6.5, area: 4.6, subtema: 3.2, nivel: 2.4, concepto: 1.7 }
 // Zoom mínimo a partir del cual se escribe la etiqueta de cada tipo de tema
 const ETIQUETA = { raiz: 0, grupo: 0, area: 0.42, subtema: 1.1, nivel: 2.2, concepto: 3.6 }
-const PASO = 150
-// Radio por profundidad: crece más deprisa hacia fuera, donde hay muchos más temas
-const radioDe = (d) => PASO * d ** 1.55
-
-export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar }) {
+export function mapa(canvas, { T, raiz, notas = {}, colorDe, colorNodo, alAbrir, alPasar }) {
   const ctx = canvas.getContext('2d')
   const css = getComputedStyle(document.documentElement)
   const tinta = css.getPropertyValue('--fg').trim() || '#3e4349'
   const fondo = css.getPropertyValue('--fondo').trim()
 
-  /* ---- disposición radial: cada rama recibe un ángulo proporcional a sus hojas ---- */
-  const hojas = new Map()
-  const contar = (k) => {
-    const h = T[k].h
-    const n = h.length ? h.reduce((s, c) => s + contar(c), 0) : 1
-    hojas.set(k, n)
-    return n
-  }
-  contar(raiz)
-  const pos = new Map(), grupoDe = new Map(), orden = []
-  const colocar = (k, a0, a1, g) => {
-    const t = T[k], a = (a0 + a1) / 2
-    // las hojas de listas largas se escalonan en tres anillos para no amontonarse
-    const hermanos = t.p ? T[t.p].h : []
-    const escalon = !t.h.length && hermanos.length > 5 ? (hermanos.indexOf(k) % 3) * 0.28 * PASO * Math.sqrt(t.d) : 0
-    const r = radioDe(t.d) + escalon
-    pos.set(k, { x: Math.cos(a) * r, y: Math.sin(a) * r, a })
-    grupoDe.set(k, g)
-    orden.push(k)
-    let ini = a0
-    const total = hojas.get(k)
-    for (const c of t.h) {
-      const fin = ini + (a1 - a0) * hojas.get(c) / total
-      colocar(c, ini, fin, t.d === 0 ? T[raiz].h.indexOf(c) : g)
-      ini = fin
-    }
-  }
-  colocar(raiz, -Math.PI / 2, Math.PI * 1.5, -1)
-  // encuadre inicial: el radio que contiene al 97 % de los temas
-  const radios = [...pos.values()].map((p) => Math.hypot(p.x, p.y)).sort((a, b) => a - b)
-  const radio = radios[Math.floor(radios.length * 0.97)] + 40
+  const {posiciones:pos, grupos:grupoDe, orden} = disponerJerarquia(T, raiz)
+  const compacto = orden.length <= 260
+  const radios = [...pos.values()].map(p=>Math.hypot(p.x,p.y)).sort((a,b)=>a-b)
+  // La vista inicial incluye todos los nodos proyectados, incluso el más lejano.
+  const radio = Math.max(170, radios.at(-1) + (compacto ? 110 : 60))
 
   /* ---- rejilla espacial para encontrar el tema bajo el puntero ---- */
   const CELDA = 24, rejilla = new Map()
@@ -72,7 +44,7 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
   let ancho = 0, alto = 0, dpr = 1
   const vista = { k: 1, x: 0, y: 0 }
   let encima = null, resaltados = new Set(), foco = null, pendiente = false
-  const color = (k) => (grupoDe.get(k) < 0 ? tinta : colorDe(grupoDe.get(k)))
+  const color = k => colorNodo?.(k) || (grupoDe.get(k) < 0 ? tinta : colorDe(grupoDe.get(k)))
   const ajustar = () => {
     vista.k = Math.min(ancho, alto) / (2 * radio)
     vista.x = ancho / 2
@@ -103,31 +75,33 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
 
   // Una miniatura reutilizable evita rasterizar miles de ramas en cada fotograma.
   const panoramica=document.createElement('canvas')
-  panoramica.width=panoramica.height=2304
+  panoramica.width=panoramica.height=compacto?1:2304
   const extension=radios.at(-1)+40
   const escalaBase=panoramica.width/(extension*2)
   const base=panoramica.getContext('2d')
-  base.translate(panoramica.width/2,panoramica.height/2)
-  base.scale(escalaBase,escalaBase)
-  for(const externas of [false,true]){
-    base.beginPath()
-    for(const k of orden){
-      const t=T[k]
-      if(!t.p || (t.d>4)!==externas) continue
-      const a=pos.get(t.p), b=pos.get(k)
-      base.moveTo(a.x,a.y)
-      base.lineTo(b.x,b.y)
+  if(!compacto){
+    base.translate(panoramica.width/2,panoramica.height/2)
+    base.scale(escalaBase,escalaBase)
+    for(const externas of [false,true]){
+      base.beginPath()
+      for(const k of orden){
+        const t=T[k]
+        if(!t.p || (t.d>4)!==externas) continue
+        const a=pos.get(t.p), b=pos.get(k)
+        base.moveTo(a.x,a.y)
+        base.lineTo(b.x,b.y)
+      }
+      base.strokeStyle=externas?'rgba(119,132,149,.065)':'rgba(119,132,149,.22)'
+      base.lineWidth=.8/escalaBase
+      base.stroke()
     }
-    base.strokeStyle=externas?'rgba(119,132,149,.065)':'rgba(119,132,149,.22)'
-    base.lineWidth=.8/escalaBase
-    base.stroke()
-  }
-  for(const k of orden){
-    const p=pos.get(k)
-    base.fillStyle=color(k)
-    base.beginPath()
-    base.arc(p.x,p.y,NODO[T[k].k]*.72/escalaBase,0,2*Math.PI)
-    base.fill()
+    for(const k of orden){
+      const p=pos.get(k)
+      base.fillStyle=color(k)
+      base.beginPath()
+      base.arc(p.x,p.y,NODO[T[k].k]*.72/escalaBase,0,2*Math.PI)
+      base.fill()
+    }
   }
   const principales=orden.filter(k=>T[k].d<=2)
 
@@ -141,13 +115,29 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
     const destacado = new Set(encima ? caminoDe(encima) : [])
     if (foco) for (const x of caminoDe(foco)) destacado.add(x)
 
-    const general=vista.k<.46
+    const general=!compacto && vista.k<.46
     const hayBusqueda=resaltados.size>0
     const visibles=general ? new Set([...principales,...destacado,...resaltados,...Object.keys(notas).filter(k=>pos.has(k))]) : orden
     if(general){
       const r=extension*vista.k
       ctx.globalAlpha=hayBusqueda ? .22 : 1
       ctx.drawImage(panoramica,vista.x-r,vista.y-r,2*r,2*r)
+      ctx.globalAlpha=1
+    }else if(compacto){
+      // La pertenencia se lee por el color de su categoría, no por una fuerza física.
+      for(const k of orden){
+        const t=T[k]
+        if(!t.p) continue
+        const a=pos.get(k), b=pos.get(t.p)
+        if(!dentro(a) && !dentro(b)) continue
+        ctx.strokeStyle=color(k)
+        ctx.globalAlpha=t.d===1?.75:.42
+        ctx.lineWidth=t.d===1?1.7:1.05
+        ctx.beginPath()
+        ctx.moveTo(b.x*vista.k+vista.x,b.y*vista.k+vista.y)
+        ctx.lineTo(a.x*vista.k+vista.x,a.y*vista.k+vista.y)
+        ctx.stroke()
+      }
       ctx.globalAlpha=1
     }else{
       ctx.lineWidth=.65
@@ -221,12 +211,17 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
 
     // etiquetas: por importancia y sin solaparse
     const ocupado = []
+    // En los primeros niveles las etiquetas tampoco deben ocultar otros nodos.
+    if (compacto) for (const k of visibles) {
+      const [x,y] = pantalla(pos.get(k)), r = NODO[T[k].k] * escala + 1
+      ocupado.push([x-r,y-r,2*r,2*r])
+    }
     const libre = (x, y, w, h) => !ocupado.some((o) => x < o[0] + o[2] && x + w > o[0] && y < o[1] + o[3] && y + h > o[1])
     const candidatos = []
     for (const k of visibles) {
       const t = T[k]
       if ((movimiento || arrastre) && t.d>2 && !destacado.has(k)) continue
-      if (vista.k < ETIQUETA[t.k] && !destacado.has(k) && !resaltados.has(k)) continue
+      if (!compacto && vista.k < ETIQUETA[t.k] && !destacado.has(k) && !resaltados.has(k)) continue
       const p = pos.get(k)
       if (!dentro(p)) continue
       candidatos.push(k)
@@ -236,22 +231,47 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
     for (const k of candidatos) {
       if (escritas > 900) break
       const t = T[k], [sx, sy] = pantalla(pos.get(k))
-      const grande = k===foco || k===encima ? 16 : t.d <= 1 ? 15 : t.d === 2 ? 13 : 12
+      const grande = k===foco || k===encima ? 16 : t.d <= 1 ? (ancho<550?12:15) : t.d === 2 ? 13 : 12
       ctx.font = `${t.d <= 2 ? 'bold ' : ''}${grande}px Georgia, serif`
       const texto = t.k === 'area' ? `${t.a} · ${t.t}` : t.k === 'nivel' ? `${t.n} · ${t.t}` : t.t
-      const w = ctx.measureText(texto).width + 6, h = grande + 4
+      const w = Math.min(ancho - 12,ctx.measureText(texto).width + 6), h = grande + 4
       const derecha = Math.cos(pos.get(k).a) >= 0 || t.d === 0
-      const prioridad=k===foco || k===encima
-      const lx=Math.max(6,Math.min(ancho-w-6,derecha?sx+10:sx-10-w)), ly=sy-h/2
-      if ((!prioridad && (sy<h/2 || sy>alto-h/2)) || !libre(lx,ly,w,h)) continue
+      const centrado=t.d===0 || (compacto && t.d===1)
+      const nodoR=NODO[t.k]*escala+4
+      const lado=derecha?sx+nodoR:sx-nodoR-w
+      const arriba=sy-nodoR-h, abajo=sy+nodoR
+      const centro=sx-w/2
+      const radialArriba=Math.sin(pos.get(k).a)<0
+      const vertical=compacto && Math.abs(Math.sin(pos.get(k).a))>.85
+      const lugares=centrado ? [[centro,arriba],[centro,abajo],[lado,sy-h/2]]
+        : vertical ? [[centro,radialArriba?arriba:abajo],[lado,sy-h/2],[centro,radialArriba?abajo:arriba]]
+        : [[lado,sy-h/2],[centro,arriba],[centro,abajo]]
+      if(compacto) lugares.push([lado,arriba],[lado,abajo],[derecha?sx-nodoR-w:sx+nodoR,sy-h/2],[centro,arriba-h],[centro,abajo+h])
+      let elegido=null
+      for(const [x,y] of lugares){
+        const lx=Math.max(6,Math.min(ancho-w-6,x))
+        if(y>=2 && y+h<=alto-2 && libre(lx,y,w,h)){elegido=[lx,y];break}
+      }
+      if(!elegido) continue
+      const [lx,ly]=elegido, textoY=ly+h/2
       ocupado.push([lx,ly,w,h])
+      if (compacto && Math.abs(textoY-sy)>h+nodoR) {
+        ctx.strokeStyle=color(k)
+        ctx.globalAlpha=.55
+        ctx.lineWidth=1
+        ctx.beginPath()
+        ctx.moveTo(sx,sy+(textoY>sy?nodoR:-nodoR))
+        ctx.lineTo(Math.max(lx+4,Math.min(lx+w-4,sx)),textoY>sy?ly:ly+h)
+        ctx.stroke()
+        ctx.globalAlpha=1
+      }
       ctx.lineJoin='round'
       ctx.lineWidth=4
       ctx.strokeStyle=fondo
       ctx.fillStyle=destacado.has(k)||t.d<=1?color(k):tinta
       ctx.textBaseline='middle'
-      ctx.strokeText(texto,lx+3,sy+.5,ancho-18)
-      ctx.fillText(texto,lx+3,sy+.5,ancho-18)
+      ctx.strokeText(texto,lx+3,textoY+.5,w-6)
+      ctx.fillText(texto,lx+3,textoY+.5,w-6)
       escritas++
     }
   }
@@ -392,7 +412,8 @@ export function mapa(canvas, { T, raiz, notas = {}, colorDe, alAbrir, alPasar })
       foco=k
       viajar(p.x,p.y,[.55,.85,1.2,1.9,3,5][Math.min(5,T[k].d)])
     },
-    resaltar(ids){ detener();foco=null;resaltados=new Set(ids);pintar() },
+    seleccionar(k){ detener();foco=pos.has(k)?k:null;resaltados.clear();pintar() },
+    resaltar(ids){ detener();foco=null;resaltados=new Set(ids.filter(k=>pos.has(k)));pintar() },
     destruir(){ detener();cancelAnimationFrame(pendiente);observador.disconnect() }
   }
 }

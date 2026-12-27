@@ -500,3 +500,33 @@ body:has(#paleta[open]) { overflow:hidden }
 #arbol .fila > .marca { margin-top: 4px; }
 .logo .nombre { font-size: 22px; }
 .logo .logo-sub { font-size: 13px; line-height: 1.3; }
+
+/* Una vista jerárquica legible y un modo relacional con la misma identidad cromática. */
+.mapa-comandos { display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; margin-bottom:10px; font-size:14px; }
+.mapa-modos { display:flex; gap:3px; flex-wrap:wrap; align-items:center; }
+.mapa-modos a { padding:6px 12px; border:1px solid var(--linea); border-radius:5px; text-decoration:none; }
+.mapa-modos a[aria-current=page] { color:var(--texto); background:var(--suave); border-color:var(--enlace); font-weight:600; }
+.mapa-comandos label { display:flex; gap:7px; align-items:center; }
+.mapa-comandos select { max-width:100%; font:inherit; padding:5px 8px; }
+#mapa-cuenta { color:var(--tenue); }
+.mapa-ejes, .red-leyenda { display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; padding:0; margin:0 0 10px; list-style:none; font-size:13px; }
+.mapa-ejes button { display:flex; align-items:center; gap:6px; min-height:31px; background:transparent; color:var(--texto); border:1px solid var(--linea); border-radius:5px; padding:4px 8px; cursor:pointer; font:inherit; }
+.mapa-ejes button[aria-pressed=true],.mapa-ejes button:hover { border-color:var(--tono); background:var(--suave); }
+.mapa-ejes span,.red-leyenda span { display:inline-block; flex:none; width:9px; height:9px; border-radius:50%; background:var(--tono); margin-right:3px; }
+.mapa-ruta { display:flex; flex-wrap:wrap; gap:4px; align-items:center; margin-bottom:9px; color:var(--tenue); font-size:13px; }
+.mapa-ruta button { border:0; background:none; font:inherit; color:var(--enlace); cursor:pointer; text-decoration:underline; padding:3px 2px; }
+.mapa-ruta button[aria-current] { color:var(--texto); text-decoration:none; font-weight:bold; }
+.mapa-lienzo { height:calc(100dvh - 188px); min-height:320px; }
+.red-leyenda li { display:flex; align-items:center; gap:3px; }
+.mapa-destino { max-width:min(580px,90%); }
+@media(max-width:1000px) {
+  .mapa-barra { grid-template-columns:1fr auto; }
+  #mapa-buscar {grid-column:1/-1;grid-row:2}
+  .mapa-lienzo {height:calc(100dvh - 260px)}
+}
+@media(max-width:760px) {
+  .mapa-lienzo {height:calc(100dvh - 340px); min-height:420px}
+  .mapa-comandos {gap:8px}
+  .mapa-ejes {gap:4px}
+  .mapa-ejes button {padding:3px 6px}
+}

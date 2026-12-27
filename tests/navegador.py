@@ -134,8 +134,27 @@ def navegacion_mapa(page, origen):
     campo.press("ArrowUp")
     campo.press("Enter")
     assert page.locator(".mapa-destino").get_attribute("href")=="#/tcp"
-    page.get_by_role("button",name="Ver todo").click()
+    page.get_by_role("button",name="Vista general").click()
     assert not campo.input_value()
+    assert page.locator(".mapa-ejes button").count()==6
+    assert page.locator(".mapa-lienzo").get_attribute("data-raiz")=="ciencias-de-la-computacion"
+    page.locator("#mapa-profundidad").select_option("1")
+    assert page.locator(".mapa-lienzo").get_attribute("data-nodos")=="7"
+    page.locator(".mapa-ejes button[data-eje='atlas-disciplinas']").click()
+    assert page.locator(".mapa-lienzo").get_attribute("data-raiz")=="atlas-disciplinas"
+    assert page.locator(".mapa-lienzo").get_attribute("data-nodos")=="8"
+    page.locator(".mapa-ruta button[data-ruta='ciencias-de-la-computacion']").click()
+    assert page.locator(".mapa-lienzo").get_attribute("data-nodos")=="7"
+    page.locator(".mapa-modos").get_by_text("Relaciones libres").click()
+    page.locator(".red-leyenda").wait_for()
+    assert page.locator(".red-leyenda li").count()==6
+    page.locator("select[data-campo='eje']").select_option("atlas-fundamentos")
+    assert page.locator("select[data-campo='eje']").input_value()=="atlas-fundamentos"
+    page.locator(".mapa-modos").get_by_text("Jerarquía").click()
+    page.locator(".mapa-lienzo").wait_for()
+    page.goto(origen+"/#/-/red")
+    page.locator(".mapa-lienzo").wait_for()
+    assert page.locator(".mapa-ejes button").count()==6
     page.goto(origen+"/#/-/buscar")
     page.locator(".filtros-catalogo").get_by_text("fuente:98",exact=True).click()
     page.get_by_text("1 resultado",exact=True).wait_for()

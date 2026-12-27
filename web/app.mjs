@@ -6,6 +6,7 @@ import { grafo } from './grafo.mjs'
 import { explorador } from './explorador.mjs'
 import { crearBusqueda } from './busqueda.mjs'
 import { mapa } from './mapa.mjs'
+import { proyectar, ejeDe } from './jerarquia.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
 const T = D.temas
@@ -319,12 +320,17 @@ function vistaAnterior(k) {
 }
 
 let vistaMapa = null
-function paginaMapa() {
+function paginaMapa(desdeRed=false) {
   const grupos=T[D.raiz].h
   const oscuro=['noche','oled'].includes(document.documentElement.dataset.tema)
   const colorDe=i=>colorRama(grupos[i],oscuro)
+  const colorNodo=k=>{const eje=ejeDe(T,D.raiz,k);return eje?colorRama(eje,oscuro):null}
+  const q=new URLSearchParams(location.hash.split('?')[1])
+  let alcance=q.has('tema') && Object.hasOwn(T,q.get('tema')) ? q.get('tema') : D.raiz
+  let profundidad=2, editor=null, seleccion=null
+  const enlaceRelaciones= '#/-/red?vista=global'
   pagina.innerHTML = `<div class="mapa-barra">
-    <div class="mapa-titulo"><strong>Mapa completo</strong><small>${(Object.keys(T).length-1).toLocaleString('es-ES')} temas</small></div>
+    <div class="mapa-titulo"><strong>Mapa jerárquico</strong><small>${(Object.keys(T).length-1).toLocaleString('es-ES')} temas en el catálogo</small></div>
     <form id="mapa-buscar" role="search">
       ${lupa}<input type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="destinos" maxlength="128" placeholder="Buscar en el mapa…" aria-label="Buscar en el mapa" autocomplete="off">
       <button aria-label="Centrar resultado">↵</button>
@@ -336,37 +342,98 @@ function paginaMapa() {
         <div class="mapa-leyenda" id="ramas-mapa" hidden>${grupos.map(g=>`<button data-rama="${g}">${iconoRama(g)}${esc(T[g].t)}</button>`).join('')}</div>
       </div>
       <button data-z="0.625" aria-label="Alejar">−</button><button data-z="1.6" aria-label="Acercar">+</button>
-      <button data-z="0">Ver todo</button>
+      <button data-z="0">Vista general</button>
     </div>
   </div>
-  <div class="mapa-lienzo"><canvas aria-label="Mapa de todos los temas"></canvas><div class="mapa-ficha" hidden></div>
+  <div class="mapa-comandos">
+    <nav class="mapa-modos" aria-label="Modo de gráfico">
+      <a aria-current="page" href="${desdeRed?'#/-/red?vista=jerarquica':'#/-/mapa'}">Jerarquía</a>
+      <a href="${enlaceRelaciones}">Relaciones libres</a>
+      ${local?'<a href="#/-/red?personal=1">Red de apuntes</a>':''}
+    </nav>
+    <label>Profundidad <select id="mapa-profundidad" aria-label="Profundidad del mapa">
+      <option value="1">1 nivel</option><option value="2" selected>2 niveles</option><option value="3">3 niveles</option><option value="4">4 niveles</option><option value="total">Todos los niveles</option>
+    </select></label>
+    <span id="mapa-cuenta" aria-live="polite"></span>
+  </div>
+  <nav class="mapa-ejes" aria-label="Categorías de Computación">${grupos.map(g=>`<button type="button" data-eje="${g}" style="--tono:${colorNodo(g)}"><span aria-hidden="true"></span>${esc(T[g].t)}</button>`).join('')}</nav>
+  <nav class="mapa-ruta" aria-label="Ruta del mapa"></nav>
+  <div class="mapa-lienzo"><canvas aria-label="Mapa jerárquico del temario"></canvas><div class="mapa-ficha" hidden></div>
   <a class="mapa-destino" hidden></a></div>`
-  const ficha=$('.mapa-ficha'), enlace=$('.mapa-destino')
+  const ficha=$('.mapa-ficha'), destino=$('.mapa-destino'), lienzo=$('.mapa-lienzo')
   const form=$('#mapa-buscar'), campo=form.querySelector('input'), lista=$('#destinos')
   const ayuda=$('.ayuda-mapa'), leyenda=$('#ramas-mapa'), info=ayuda.querySelector('button')
+  const selector=$('#mapa-profundidad'), ruta=$('.mapa-ruta')
   let espera, cierre, opciones=[], seleccionado=0
   const eventos=new AbortController()
   vistaMapa?.destruir()
-  const editor=mapa(pagina.querySelector('canvas'),{
-    T,raiz:D.raiz,notas:N,colorDe,
-    alAbrir:k=>location.hash='#/'+k,
-    alPasar:(k,x,y)=>{
-      if(!k){ficha.hidden=true;return}
-      if(ficha.dataset.id!==k){
-        ficha.dataset.id=k
-        ficha.innerHTML=`<strong>${etiqueta(k)}</strong><br><small>${esc(camino(k).slice(1,-1).map(x=>T[x].t).join(' › '))}</small>`
+  function mostrarMapa(k=alcance, resaltado=null){
+    alcance=k
+    seleccion=resaltado
+    editor?.destruir()
+    ficha.hidden=true
+    const proyeccion=proyectar(T,alcance,profundidad)
+    const canvas=document.createElement('canvas')
+    canvas.setAttribute('aria-label','Mapa jerárquico de '+T[alcance].t)
+    lienzo.querySelector('canvas').replaceWith(canvas)
+    editor=mapa(canvas,{
+      T:proyeccion,raiz:alcance,notas:N,colorDe,colorNodo,
+      alAbrir:id=>{
+        if(T[id].h.length && id!==alcance) ir(id)
+        else location.hash='#/'+id
+      },
+      alPasar:(id,x,y)=>{
+        if(!id){ficha.hidden=true;return}
+        if(ficha.dataset.id!==id){
+          ficha.dataset.id=id
+          ficha.innerHTML=`<strong>${etiqueta(id)}</strong><br><small>${esc(camino(id).slice(1,-1).map(v=>T[v].t).join(' › '))}</small>`
+        }
+        ficha.hidden=false
+        ficha.style.left=Math.max(6,Math.min(x+14,ficha.parentElement.clientWidth-ficha.offsetWidth-6))+'px'
+        ficha.style.top=Math.max(6,Math.min(y+14,ficha.parentElement.clientHeight-ficha.offsetHeight-6))+'px'
       }
-      ficha.hidden=false
-      ficha.style.left=Math.max(6,Math.min(x+14,ficha.parentElement.clientWidth-ficha.offsetWidth-6))+'px'
-      ficha.style.top=Math.max(6,Math.min(y+14,ficha.parentElement.clientHeight-ficha.offsetHeight-6))+'px'
+    })
+    const cantidad=Object.keys(proyeccion).length
+    lienzo.dataset.raiz=alcance
+    lienzo.dataset.nodos=String(cantidad)
+    $('#mapa-cuenta').textContent=`${cantidad.toLocaleString('es-ES')} nodos visibles`
+    const eje=ejeDe(T,D.raiz,alcance)
+    for(const b of $('.mapa-ejes').querySelectorAll('button')) b.setAttribute('aria-pressed',String(b.dataset.eje===eje))
+    ruta.innerHTML=camino(alcance).map((id,i)=>`${i?' <span aria-hidden="true">›</span> ':''}<button type="button" data-ruta="${id}"${id===alcance?' aria-current="location"':''}>${esc(T[id].t)}</button>`).join('')
+    const objetivo=resaltado || (alcance===D.raiz?null:alcance)
+    destino.hidden=!objetivo
+    if(objetivo){
+      destino.href='#/'+objetivo
+      destino.textContent='Abrir · '+T[objetivo].t+' ↗'
+      if(objetivo!==alcance) editor.seleccionar(objetivo)
     }
-  })
+  }
   vistaMapa={destruir(){
     eventos.abort()
     clearTimeout(espera)
     clearTimeout(cierre)
-    editor.destruir()
+    editor?.destruir()
   }}
+  selector.onchange=()=>{
+    profundidad=selector.value==='total'?Infinity:Number(selector.value)
+    mostrarMapa(alcance,seleccion)
+  }
+  $('.mapa-ejes').onclick=e=>{
+    const id=e.target.closest('button')?.dataset.eje
+    if(id) ir(id)
+  }
+  ruta.onclick=e=>{
+    const id=e.target.closest('button')?.dataset.ruta
+    if(id && id!==alcance){
+      campo.value='';opciones=[];mostrarMapa(id)
+    }
+  }
+  // Un enlace desde el modo relacional puede empezar directamente en un tema.
+  if(alcance!==D.raiz && !T[alcance].h.length){
+    const objetivo=alcance
+    alcance=T[objetivo].p || D.raiz
+    mostrarMapa(alcance,objetivo)
+  } else mostrarMapa()
   function leyendaVisible(ver) {
     clearTimeout(cierre)
     leyenda.hidden=!ver
@@ -393,18 +460,17 @@ function paginaMapa() {
     if(!conservar) campo.value=T[k].t
     opciones=[k]
     seleccionado=0
-    editor.resaltar([k])
-    editor.centrar(k)
-    enlace.hidden=false
-    enlace.href='#/'+k
-    enlace.textContent=T[k].t+' ↗'
-    animar(enlace,10)
+    // La búsqueda atraviesa el catálogo completo, incluso si el tema está oculto.
+    // Un tema con hijos se convierte en el centro de su rama; una hoja conserva su contexto.
+    const nuevo=T[k].h.length || k===D.raiz ? k : T[k].p
+    mostrarMapa(nuevo,k)
+    if(!destino.hidden) animar(destino,10)
   }
   $('.mapa-botones').onclick=e=>{
     const z=e.target.closest('[data-z]')?.dataset.z
     if(z===undefined) return
     if(+z) editor.zoom(+z)
-    else {campo.value='';opciones=[];enlace.hidden=true;editor.ajustar()}
+    else {campo.value='';opciones=[];profundidad=2;selector.value='2';mostrarMapa(D.raiz)}
   }
   function seleccionar(i){
     seleccionado=(i+opciones.length)%opciones.length
@@ -418,9 +484,9 @@ function paginaMapa() {
     leyendaVisible(false)
     const q=norm(campo.value.trim())
     opciones=[]
-    enlace.hidden=true
+    destino.hidden=true
     cerrarLista()
-    if(!q) return editor.ajustar()
+    if(!q) return mostrarMapa(alcance)
     const hits=indice.filter(([,txt])=>txt.includes(q)).map(([k])=>k)
     const peso=k=>{const t=norm(T[k].t); return (t===q?0:t.startsWith(q)?1:2)*100+T[k].d}
     const pesos=new Map(hits.map(k=>[k,peso(k)]))
@@ -475,6 +541,8 @@ function paginaFija(nombre) {
     return
   }
   if (nombre === 'red') {
+    const q = new URLSearchParams(location.hash.split('?')[1])
+    if(q.get('vista')==='jerarquica' || (!q.has('tema') && !q.has('vista'))) return paginaMapa(true)
     vistaMapa = explorador(pagina, D, AREA, esc, norm, enlace)
     return
   }
