@@ -25,7 +25,7 @@ Desde **Apuntes** puedes consultar las conexiones entre documentos, revisar la c
 
 ## Escribir y ver los cambios
 
-1. Con Python 3.10+ y Node 22+, instala el lector YAML en tu entorno con `python3 -m pip install -r requirements.txt`. Ejecuta `npm ci --prefix web --ignore-scripts` si faltan dependencias web.
+1. Con Python 3.10+ y Node 22.13+, instala el lector YAML en tu entorno con `python3 -m pip install -r requirements.txt`. Ejecuta `npm ci --prefix web --ignore-scripts` si faltan dependencias web.
 2. Abre esta carpeta como bóveda en Obsidian. Arranca `python3 atlas.py web` y abre el enlace local. **Apuntes** muestra también los documentos sin tema. En un tema puedes abrir la nota vinculada o crearla en Obsidian.
 3. Escribe libremente en `notas/` o sus subcarpetas. Guarda para actualizar la vista local. El nombre del archivo sigue vinculando las notas antiguas en la raíz. La propiedad opcional `tema: [tcp, udp]` asocia un artículo a varias entradas sin duplicarlo.
 4. Para comprobar la asignación de identidad estable ejecuta `python3 atlas.py identificar "carpeta/nota.md"`. Solo escribe si añades `--aplicar`. Revisa antes la [guía de almacenamiento, privacidad y recuperación](docs/documentos.md).
@@ -33,6 +33,14 @@ Desde **Apuntes** puedes consultar las conexiones entre documentos, revisar la c
 El HTML público contiene únicamente el catálogo. Los archivos de apuntes ya versionados siguen visibles para quienes tienen acceso al repositorio. No publiques la bóveda completa.
 
 Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las dependencias del paso 1 y ejecuta `npm run laboratorio --prefix web`. Abre **Laboratorio** en el artículo local. Consulta la [guía del laboratorio](docs/investigar.md#laboratorio-local) para conocer los formatos y las copias de seguridad.
+
+## Espacios de investigación
+
+La barra superior del panel central reúne espacios de trabajo y pestañas. Crea espacios con **+** junto al selector; el otro **+** abre una pestaña de Atlas. Ctrl/Cmd + clic (o clic central) abre un tema, apunte o ruta en otra pestaña. Los enlaces HTTP/HTTPS se abren en una pestaña interna, y **Enlace** permite introducir una dirección. El navegador guarda nombres, rutas y posiciones de lectura localmente; no duplica los apuntes ni sincroniza sesiones con Git. Las vistas se reconstruyen al cambiar de pestaña; una web externa puede volver a cargarse.
+
+- Wikipedia utiliza su API pública sin autenticación, en un lector con atribución y enlaces a las fuentes. Se muestran artículos y búsquedas, sin ejecutar HTML ni scripts de terceros.
+- PDF.js renderiza documentos locales autorizados y PDF remotos accesibles mediante CORS (hasta 32 MiB), con controles de páginas y zoom que se conservan al volver a la pestaña. Si la fuente remota no permite la lectura, puedes seleccionar una copia PDF local; esa copia temporal no se almacena.
+- Las webs HTTPS se incrustan en un marco aislado sin acceso a los apuntes ni capacidad de navegar la ventana principal. Si una web bloquea el marco o requiere funciones no permitidas, utiliza **Abrir original**. No se instala ningún proxy para saltar restricciones. Los enlaces de Obsidian, correo y descargas mantienen su comportamiento.
 
 ## Aprendizaje y seguimiento personal
 

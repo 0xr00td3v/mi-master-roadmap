@@ -482,7 +482,7 @@ def data():
 
 def build(out=None):
     if not shutil.which("node"):
-        raise SystemExit("Instala Node.js 22+ para construir la web.")
+        raise SystemExit("Instala Node.js 22.13+ para construir la web.")
     if not all((WEB/"node_modules"/d/"package.json").exists() for d in json.loads((WEB/"package.json").read_text())["dependencies"]):
         subprocess.run(["npm", "ci", "--ignore-scripts", "--no-fund", "--no-audit"], cwd=WEB, check=True)
     target = out or WEB/"dist"/"index.html"
@@ -583,7 +583,8 @@ class PaginaLocal:
                 pagina = build(out=Path(tmp)/"base.html").read_bytes()
             atributos = b' data-corpus="local"' if self.corpus else b''
             pagina = pagina.replace(b"<body>", b'<body data-local="true"' + atributos + b'>', 1)
-            pagina = pagina.replace(b"base-uri ", b"frame-src 'self'; connect-src 'self'; font-src data:; base-uri ", 1)
+            pagina = pagina.replace(b"frame-src https:", b"frame-src 'self' https:", 1)
+            pagina = pagina.replace(b"connect-src https:", b"connect-src 'self' https:", 1)
             pagina = pagina.replace(b"</style>", estilos_matematicos() + b"</style>", 1)
             pagina = pagina.replace(b"img-src data:", b"img-src data: 'self'", 1)
             if firma != stamp():

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; script-src-attr 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; script-src-attr 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob: https://upload.wikimedia.org; frame-src https:; connect-src https:; worker-src blob:; font-src data: blob:; base-uri 'none'; form-action 'none'">
 <link rel="icon" type="image/png" sizes="64x64" href="/*FAVICON*/">
 <title>Atlas · Enciclopedia del conocimiento computacional</title>
 <style>/*ESTILOS*/</style>
@@ -41,7 +41,7 @@
   </nav>
   <div id="ancho-temario" role="separator" tabindex="0" aria-label="Ancho del temario" aria-controls="lateral" aria-orientation="vertical" title="Arrastra para ajustar · Doble clic para adaptar al contenido"></div>
   </div>
-  <main id="pagina" tabindex="-1"></main>
+  <div id="centro"><header id="espacios" aria-label="Espacios de investigación"></header><main id="pagina" tabindex="-1"></main></div>
   <aside id="relaciones" aria-label="Relaciones"></aside>
 </div>
 <dialog id="paleta" aria-label="Búsqueda rápida">

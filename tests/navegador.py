@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 ID = '382ec476-f32b-418b-b5e6-92deef237118'
@@ -97,8 +97,81 @@ def comprobar(raiz, origen):
         navegacion_mapa(page, origen)
         aprendizaje_ui(page, origen, raiz)
         tablas_adaptables(page, origen)
+        espacios_ui(page, origen, raiz)
         assert not errores, errores
         browser.close()
+
+
+def pdf_prueba():
+    """Dos páginas PDF sintéticas, sin dependencias ni acceso externo."""
+    streams=[b"BT /F1 20 Tf 40 150 Td (Atlas prueba uno) Tj ET",b"BT /F1 20 Tf 40 150 Td (Atlas prueba dos) Tj ET"]
+    objs=[b"<< /Type /Catalog /Pages 2 0 R >>",
+          b"<< /Type /Pages /Kids [3 0 R 6 0 R] /Count 2 >>",
+          b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 300 200] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>",
+          b"<< /Length "+str(len(streams[0])).encode()+b" >>\nstream\n"+streams[0]+b"\nendstream",
+          b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+          b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 300 200] /Resources << /Font << /F1 5 0 R >> >> /Contents 7 0 R >>",
+          b"<< /Length "+str(len(streams[1])).encode()+b" >>\nstream\n"+streams[1]+b"\nendstream"]
+    pdf=b"%PDF-1.4\n";offsets=[0]
+    for i,obj in enumerate(objs,1):
+        offsets.append(len(pdf));pdf+=f"{i} 0 obj\n".encode()+obj+b"\nendobj\n"
+    xref=len(pdf)
+    pdf+=f"xref\n0 {len(offsets)}\n0000000000 65535 f \n".encode()
+    pdf+=b"".join(f"{x:010d} 00000 n \n".encode() for x in offsets[1:])
+    return pdf+f"trailer\n<< /Size {len(offsets)} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode()
+
+
+def espacios_ui(page, origen, raiz):
+    page.route("https://es.wikipedia.org/w/api.php?**",lambda r:r.fulfill(
+        json={"parse":{"title":"Alfabeto","text":'<p>Artículo de prueba <a href="/wiki/Lógica">Lógica</a></p><script>window.inseguro=true</script><img src="https://no-permitido.invalid/a" onerror="window.inseguro=true">'}},
+        headers={"Access-Control-Allow-Origin":"*"}))
+    page.route("https://ejemplo.invalid/lectura.pdf",lambda r:r.fulfill(
+        body=pdf_prueba(),content_type="application/pdf",headers={"Access-Control-Allow-Origin":"*"}))
+    page.route("https://ejemplo.invalid/web",lambda r:r.fulfill(body="<h1>Web de prueba</h1>",content_type="text/html"))
+    page.goto(origen+"/#/objeto-de-estudio")
+    def abrir_url(url):
+        page.get_by_role("button",name="Abrir URL",exact=True).click()
+        page.locator(".espacios-dialogo input").fill(url)
+        page.locator(".espacios-dialogo button[type=submit]").click()
+    page.get_by_role("button",name="Nuevo espacio",exact=True).click()
+    page.locator(".espacios-dialogo input").fill("Investigación PDF")
+    page.locator(".espacios-dialogo button[type=submit]").click()
+    page.wait_for_url("**/#/")
+    abrir_url("https://es.wikipedia.org/wiki/Alfabeto")
+    page.locator(".wiki-articulo").get_by_text("Artículo de prueba",exact=False).wait_for()
+    assert not page.locator(".wiki-articulo script, .wiki-articulo img").count()
+    assert not page.evaluate("window.inseguro")
+    abrir_url("https://ejemplo.invalid/lectura.pdf")
+    page.locator(".pdf-pagina canvas").wait_for()
+    page.get_by_role("button",name="Página siguiente").click()
+    expect(page.get_by_role("spinbutton",name="Página")).to_have_value("2")
+    abrir_url("https://ejemplo.invalid/web")
+    frame=page.locator(".visor iframe")
+    frame.wait_for()
+    assert frame.get_attribute("sandbox")=="allow-scripts allow-forms"
+    assert frame.get_attribute("referrerpolicy")=="no-referrer"
+    assert page.locator("#espacios [role=tab]").count()==4
+    page.reload()
+    page.locator(".visor iframe").wait_for()
+    assert page.locator("#espacios [role=tab]").count()==4
+    page.locator("#espacios select").select_option("0")
+    page.wait_for_url("**/#/objeto-de-estudio")
+    page.locator("#espacios select").select_option("1")
+    page.locator(".visor iframe").wait_for()
+    page.locator("#espacios [role=tab]").get_by_text("Wikipedia",exact=False).click()
+    page.locator(".wiki-articulo").wait_for()
+    page.locator("#espacios [role=tab]").get_by_text("lectura.pdf",exact=True).click()
+    page.locator(".pdf-pagina canvas").wait_for()
+    expect(page.get_by_role("spinbutton",name="Página")).to_have_value("2")
+    (raiz/"notas"/"pdf-local.md").write_text("# PDF local\n\n[[recursos/lectura.pdf|PDF local]]\n")
+    page.goto(origen+"/#/-/apuntes")
+    page.locator(".apunte-fila").get_by_text("PDF local",exact=True).click()
+    page.locator("#lector a[data-tipo='application/pdf']").click()
+    page.locator(".pdf-pagina canvas").wait_for()
+    assert page.locator(".visor-url").inner_text().startswith("/api/recursos/")
+    page.unroute("https://es.wikipedia.org/w/api.php?**")
+    page.unroute("https://ejemplo.invalid/lectura.pdf")
+    page.unroute("https://ejemplo.invalid/web")
 
 
 def tablas_adaptables(page, origen):
@@ -402,6 +475,7 @@ def main():
         (root/"notas"/"prueba.md").write_text(
             f"---\natlas_id: {ID}\ntema: [tcp, udp]\n---\n# Uno\n\nprimera línea\n\n"
             "[[otro|Otro]]\n\n![[recursos/figura.png]]\n\n" + "texto\n\n"*80)
+        (root/"recursos"/"lectura.pdf").write_bytes(pdf_prueba())
         (root/"notas"/"otro.md").write_text("# Otro\n\n"+MARCA)
         (root/"recursos"/"figura.png").write_bytes(base64.b64decode(
             "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="))

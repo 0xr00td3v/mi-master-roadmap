@@ -36,9 +36,9 @@ code, pre { font-family: var(--mono); font-size: .88em; }
   #panel-temario:not(.ajustando) { transition:width .26s cubic-bezier(.2,.85,.3,1.08),box-shadow .18s }
 }
 @media screen and (min-width:761px) and (any-hover:hover) {
-  #panel-temario.ampliado:hover:has(#fijar[aria-pressed="false"]) ~ :is(#pagina,#relaciones) { opacity:.76 }
+  #panel-temario.ampliado:hover:has(#fijar[aria-pressed="false"]) ~ :is(#centro,#relaciones) { opacity:.76 }
   @media (prefers-reduced-motion:no-preference) {
-    .documento > :is(#pagina,#relaciones) { transition:opacity .18s ease }
+    .documento > :is(#centro,#relaciones) { transition:opacity .18s ease }
   }
 }
 @media(min-width:761px) {
@@ -729,3 +729,61 @@ body.modo-aprendizaje #pagina { padding:24px 30px 60px; }
 .red-cabecera { display:flex; justify-content:space-between; align-items:center; gap:12px; }
 .apr-historial-nodos { margin:0 0 8px; }
 .aprendizaje .historial-nodos button { padding:0 7px; font-size:17px; }
+
+/* Espacios de investigación: una barra persistente sobre el panel central. */
+#centro { min-width:0; min-height:0; position:relative; }
+#espacios { position:sticky; top:0; z-index:3; min-width:0; background:var(--fondo); border-bottom:1px solid var(--linea); font-size:13px; }
+.espacios-barra,.espacios-pestanas { display:flex; align-items:center; min-width:0; gap:5px; padding:5px 10px; }
+.espacios-barra { border-bottom:1px solid var(--linea); }
+.espacios-selector { display:flex; align-items:center; gap:6px; min-width:0; flex:0 1 auto; color:var(--tenue); }
+.espacios-selector select { max-width:min(210px,35vw); min-width:70px; font:inherit; color:var(--texto); background:var(--suave); border:1px solid var(--linea); border-radius:4px; padding:4px; }
+#espacios button,.visor button { color:var(--texto); background:var(--suave); border:1px solid var(--linea); border-radius:4px; padding:4px 8px; cursor:pointer; font:inherit; white-space:nowrap; }
+#espacios button:disabled,.visor button:disabled { opacity:.4; cursor:default; }
+#espacios button:hover:not(:disabled),.visor button:hover:not(:disabled) { color:var(--enlace); border-color:var(--enlace); }
+.espacios-derecha { display:flex; margin-left:auto; }
+.espacios-lista { display:flex; align-items:center; min-width:0; flex:1 1 auto; gap:4px; overflow-x:auto; scrollbar-width:thin; padding:1px 0; }
+.espacio-pestana { display:flex; align-items:center; flex:0 0 auto; max-width:260px; min-width:0; border:1px solid var(--linea); border-radius:5px; background:var(--suave); }
+.espacio-pestana.activa { border-color:var(--enlace); background:var(--fondo); box-shadow:inset 0 -2px var(--enlace); }
+#espacios .espacio-pestana button { border:0; background:transparent; padding:5px 8px; }
+#espacios .espacio-pestana [role=tab] { min-width:0; overflow:hidden; text-overflow:ellipsis; }
+#espacios .espacio-pestana.activa [role=tab] { color:var(--enlace); }
+#espacios .espacio-pestana [data-cerrar] { color:var(--tenue); padding-inline:6px; flex:none; }
+.espacios-dialogo { width:min(93vw,440px); padding:20px; background:var(--fondo); color:var(--texto); border:1px solid var(--linea); border-radius:8px; }
+.espacios-dialogo::backdrop { background:#0008; }
+.espacios-dialogo h2 { margin:0 0 16px; }
+.espacios-dialogo label { display:grid; gap:6px; }
+.espacios-dialogo input { width:100%; padding:9px; color:var(--texto); background:var(--suave); border:1px solid var(--linea); font:inherit; }
+.espacios-dialogo form>div { display:flex; gap:8px; justify-content:flex-end; }
+.espacios-dialogo [role=status] { color:var(--tenue); }
+body.modo-jerarquia #centro { display:flex; flex-direction:column; height:100%; min-height:0; }
+body.modo-jerarquia #espacios { flex:none; position:relative; }
+body.modo-jerarquia #pagina { height:auto; flex:1 1 0; min-height:0; }
+body.modo-visor #pagina { padding:12px 16px 20px; }
+#pagina > .visor { max-width:none; }
+.visor { display:grid; gap:10px; min-width:0; }
+.visor-barra { display:flex; gap:8px 12px; align-items:center; flex-wrap:wrap; padding:9px; border:1px solid var(--linea); border-radius:5px; font-size:13px; }
+.visor-url { flex:1 1 160px; min-width:0; overflow-wrap:anywhere; color:var(--tenue); }
+.visor-barra a { white-space:nowrap; }
+.visor-contenido { min-width:0; }
+.visor-contenido iframe { width:100%; height:max(360px,calc(100dvh - 190px)); border:1px solid var(--linea); background:white; display:block; }
+.visor-estado,.visor-credito,.visor-dominio { color:var(--tenue); font-size:14px; overflow-wrap:anywhere; }
+.visor-wiki { width:100%; max-width:800px; margin-inline:auto; }
+.wiki-articulo { line-height:1.65; }
+.wiki-articulo img { max-width:100%; height:auto; }
+.wiki-articulo pre { overflow:auto; white-space:pre-wrap; }
+.wiki-articulo .tabla { width:100%; }
+.wiki-articulo table { max-width:100%; }
+.wiki-articulo figure { margin-inline:0; }
+.wiki-resultados { line-height:2; }
+.pdf-controles { display:flex; align-items:center; justify-content:center; gap:9px; flex-wrap:wrap; padding:8px; background:var(--suave); border:1px solid var(--linea); }
+.pdf-controles[hidden],.pdf-pagina[hidden] { display:none; }
+.pdf-controles input { width:65px; color:var(--texto); background:var(--fondo); border:1px solid var(--linea); padding:4px; font:inherit; }
+.pdf-pagina { overflow:auto; max-height:calc(100dvh - 230px); min-height:180px; padding:10px; border:1px solid var(--linea); background:var(--suave); }
+.pdf-pagina canvas { display:block; margin:auto; background:#fff; }
+.pdf-archivo { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:10px 0; color:var(--tenue); font-size:13px; }
+.pdf-archivo input { max-width:100%; }
+@media(max-width:760px){ .espacios-barra,.espacios-pestanas { padding:4px 6px; } .espacios-selector>span,.espacios-derecha span { display:none; } .espacio-pestana { max-width:185px; } body.modo-jerarquia #centro { flex:1 1 0;height:auto; } }
+@media(max-height:500px) and (min-width:761px){ #espacios { display:flex; } .espacios-barra { border:0;flex:0 0 auto; } .espacios-pestanas { flex:1 1 auto; } .espacios-selector>span,.espacios-derecha span { display:none; } }
+@media print { #espacios,.visor-barra,.pdf-controles,.pdf-archivo { display:none!important; } }
+/* Los encabezados enlazados no quedan escondidos detrás de las pestañas. */
+#pagina :is(h1,h2,h3,h4,h5,h6,[id^="wiki-"]) { scroll-margin-top:90px; }
