@@ -4,6 +4,7 @@ import {colorRama} from './ramas.mjs'
 import {historialDe,botonesHistorial,controlesHistorial} from './historial-nodos.mjs'
 
 const fmt=n=>n.toLocaleString('es-ES')
+const leyendaMapa='<div class="apr-leyenda"><span><i class="req"></i> Requisito</span><span><i class="base"></i> Base recomendada</span><span><i class="rec"></i> Continuidad</span></div>'
 const ruta=(vista='global',otros={})=>'#/-/aprendizaje?'+new URLSearchParams({vista,...otros})
 const temaUrl=k=>'#/'+encodeURIComponent(k)
 const fecha=s=>new Date(s).toLocaleString('es-ES',{dateStyle:'medium',timeStyle:'short'})
@@ -122,11 +123,12 @@ export function aprendizaje(pagina,D,servicio,esc){
   const vista=Object.hasOwn(vistas,q.get('vista')||'')?q.get('vista'):'global'
   const seleccionado=q.get('tema'),etapa=D.rutas.etapas.find(e=>e.id===q.get('etapa'))
   const k=seleccionado!==null&&Object.hasOwn(T,seleccionado)?seleccionado:null
-  const sugeridas=q.get('bases')!=='0',ampliaciones=q.get('ampliaciones')==='1'
+  const sugeridas=q.get('bases')!=='0',ampliaciones=q.get('ampliaciones')==='1',dependencias=q.get('diagrama')==='dependencias'
   const historial=historialDe('aprendizaje')
   let flujo,muerto=false,idSeleccionado=null,error=''
   pagina.innerHTML='<section class="aprendizaje"><header class="apr-cabecera"><h1>Aprendizaje</h1><nav aria-label="Aprendizaje" class="apr-tabs">'+Object.entries(vistas).map(([id,t])=>'<a '+(id===vista?'aria-current="page" ':'')+'href="'+ruta(id,id==='mapa'&&k?{tema:k}: {})+'">'+t+'</a>').join('')+'</nav></header><div id="apr-contenido"></div><p id="apr-error" role="status"></p></section>'
   const panel=pagina.querySelector('#apr-contenido'),estado=pagina.querySelector('#apr-error')
+  panel.classList.toggle('apr-vista-mapa',['global','mapa','recorridos'].includes(vista))
   const tiene=()=>servicio.local&&!error
   const muestra=v=>tiene()?pct(v):'—'
   let m=crearModelo(D,servicio.actual().dominio)
@@ -147,20 +149,49 @@ export function aprendizaje(pagina,D,servicio,esc){
       (sug.length?'<details><summary>Bases recomendadas y continuidad · '+sug.length+'</summary><ul>'+lista(sug)+'</ul></details>':'')+
       (directas?'<details><summary>Origen de las dependencias</summary><ul>'+directas+'</ul></details>':'')+
       (fuentes?'<details><summary>Fuentes y materiales</summary><ul>'+fuentes+'</ul></details>':'')
+    host.scrollTop=0
     const form=host.querySelector('.apr-form-host')
     if(form)formulario(form,id,D,servicio,esc,()=>{recalcular();pintar(id)})
   }
   function fichaEtapa(e,host){
-    const lista=(ids)=>ids.map(a=>'<li><a href="'+ruta('mapa',{tema:a})+'">'+esc(T[a].t)+'</a> <small>'+muestra(m.dominio(a))+'</small></li>').join('')
-    host.innerHTML='<h2>'+esc(e.titulo)+'</h2><div class="apr-metrica">'+tarjetaEstado(tiene()?m.nucleo(e.esenciales):null,'Núcleo · niveles 1 y 2')+'</div><a class="boton" href="'+ruta('mapa',{etapa:e.id})+'">Abrir mapa de esta etapa</a>'+
-      '<h3>Áreas esenciales</h3><ul>'+lista(e.esenciales)+'</ul>'+
-      (e.ampliaciones.length?'<details><summary>Ampliaciones · '+e.ampliaciones.length+'</summary><ul>'+lista(e.ampliaciones)+'</ul></details>':'')+
-      '<details><summary>Fuentes de la etapa</summary><ul>'+enlacesFuentes(e.fuentes,D,esc)+'</ul></details>'
+    const lista=ids=>'<ul class="apr-area-lista">'+ids.map(a=>'<li><a href="'+ruta('mapa',{tema:a})+'">'+esc(T[a].t)+'</a><small>'+muestra(m.dominio(a))+'</small></li>').join('')+'</ul>'
+    const fuentes=enlacesFuentes(e.fuentes,D,esc)
+    host.innerHTML='<h2>'+esc(e.titulo)+'</h2><div class="apr-metrica">'+tarjetaEstado(tiene()?m.nucleo(e.esenciales):null,'Núcleo · niveles 1 y 2')+'</div><a class="boton apr-abrir-etapa" href="'+ruta('mapa',{etapa:e.id})+'">Abrir mapa de esta etapa →</a>'+
+      '<details open class="apr-etapa-seccion"><summary>Áreas esenciales <small>'+e.esenciales.length+'</small></summary>'+lista(e.esenciales)+'</details>'+
+      (e.ampliaciones.length?'<details class="apr-etapa-seccion"><summary>Ampliaciones <small>'+e.ampliaciones.length+'</small></summary>'+lista(e.ampliaciones)+'</details>':'')+
+      (fuentes?'<details class="apr-etapa-seccion"><summary>Fuentes de la etapa</summary><ul>'+fuentes+'</ul></details>':'')
+    host.scrollTop=0
+  }
+  function marcoMapa(etiqueta,detalle,leyenda=''){
+    return '<div class="apr-mapa-barra"><div class="apr-historial-nodos">'+botonesHistorial+'</div>'+leyenda+
+      '<div class="apr-vista-selector" aria-label="Vista del mapa"><button type="button" data-panel="mapa" aria-pressed="true">Mapa</button><button type="button" data-panel="detalle" aria-pressed="false">Detalles</button></div></div>'+
+      '<div class="apr-mapa-layout"><div class="apr-lienzo"><div class="apr-flujo-cuadrado" aria-label="'+etiqueta+'"></div></div><aside class="apr-detalle" aria-label="'+detalle+'" tabindex="0"></aside></div>'
+  }
+  function activarSelector(inicialDetalle=true){
+    const layout=panel.querySelector('.apr-mapa-layout')
+    const botones=panel.querySelectorAll('[data-panel]')
+    const activar=detalle=>{
+      layout.classList.toggle('apr-mostrar-detalle',detalle)
+      for(const b of botones)b.setAttribute('aria-pressed',String(detalle===(b.dataset.panel==='detalle')))
+    }
+    for(const b of botones)b.onclick=()=>activar(b.dataset.panel==='detalle')
+    activar(inicialDetalle&&panel.clientWidth>660)
+    return ()=>activar(true)
   }
   function mapaGlobal(){
-    const nodes=m.etapas.map((e,i)=>{const v=tiene()?m.nucleo(e.esenciales):null;return {id:e.id,position:{x:(i%4===0||i%4===3)?0:278,y:Math.floor(i/2)*142},
-        data:{titulo:e.titulo,tipo:'Etapa '+String(i).padStart(2,'0'),estado:fmt(e.esenciales.length)+' áreas esenciales',valor:v,color:colorNodo(v)}}})
-    return {nodes,edges:m.etapas.slice(1).map((e,i)=>({source:m.etapas[i].id,target:e.id,tipo:'recorrido'}))}
+    const separacion=215,raiz='ruta-global-raiz'
+    const etapas=m.etapas.map((e,i)=>{const v=tiene()?m.nucleo(e.esenciales):null;return {id:e.id,position:{x:i*separacion,y:115},draggable:false,
+        data:{titulo:e.titulo,tipo:'Etapa '+String(i+1).padStart(2,'0'),items:e.esenciales.map(id=>({id,titulo:T[id].t})),valor:v,color:colorNodo(v),jerarquia:true}}})
+    const nodes=[{id:raiz,position:{x:(etapas.length-1)*separacion/2,y:0},draggable:false,selectable:false,data:{titulo:'Computación',raiz:true,jerarquia:true,color:colorNodo(null)}},...etapas]
+    return {nodes,edges:etapas.map(e=>({source:raiz,target:e.id,tipo:'jerarquia'})),jerarquia:true}
+  }
+  function mapaJerarquico(){
+    const raiz=k||'ruta-etapa-raiz',ids=etapa?[...etapa.esenciales,...(ampliaciones?etapa.ampliaciones:[])]:T[k].h
+    const rama=(id,i)=>({id,position:{x:i*215,y:115},draggable:false,data:{titulo:T[id].t,
+      tipo:T[id].k==='area'?'Área '+(T[id].orden_area||T[id].a):'',jerarquia:true,items:T[id].h.map(h=>({id:h,titulo:T[h].t}))}})
+    const root={id:raiz,position:{x:Math.max(0,ids.length-1)*215/2,y:0},draggable:false,selectable:!!k,
+      data:{titulo:k?T[k].t:etapa.titulo,raiz:!k,cabecera:true,jerarquia:true}}
+    return {nodes:[root,...ids.map(rama)],edges:ids.map(id=>({source:raiz,target:id,tipo:'jerarquia'})),jerarquia:true}
   }
   function mapaEspecifico(){
     if(!k&&!etapa)return mapaGlobal()
@@ -178,12 +209,14 @@ export function aprendizaje(pagina,D,servicio,esc){
     return {nodes,edges:arcos,externos}
   }
   function mapa(esGlobal,preseleccion){
-    const global=esGlobal||(!k&&!etapa),modelo=global?mapaGlobal():mapaEspecifico()
+    const global=esGlobal||(!k&&!etapa),modelo=global?mapaGlobal():dependencias?mapaEspecifico():mapaJerarquico()
     const titulo=global?'Ruta global sistemática':etapa?etapa.titulo:T[k].t
-    panel.innerHTML='<div class="apr-encabezado"><div><h2>'+esc(titulo)+'</h2><p class="apr-aviso">'+(global?'Ocho etapas · núcleo de niveles 1 y 2 · las ampliaciones son optativas.':'Las flechas distinguen requisitos registrados, recomendaciones y recorrido editorial.')+'</p>'+(global?'<a href="#/-/guia-itinerario">Guía de estudio</a>':'')+'</div>'+
+    panel.innerHTML='<div class="apr-encabezado"><div><h2>'+esc(titulo)+'</h2><p class="apr-aviso">'+(global?'8 etapas · niveles 1 y 2 · ampliaciones optativas':dependencias?'Requisitos, bases recomendadas y continuidad':'Jerarquía del temario · selecciona una rama para ver sus detalles')+'</p>'+(global?'<a href="#/-/guia-itinerario">Guía de estudio</a>':'')+'</div>'+
       (global?'<div class="apr-global-valor">'+tarjetaEstado(tiene()?m.avanceGlobal:null,'Núcleo global')+'</div>':'<a href="'+ruta('campos')+'">Cambiar campo</a>')+'</div>'+
-      (!global?'<div class="apr-opciones"><label><input type="checkbox" id="apr-bases" '+(sugeridas?'checked':'')+'> Bases recomendadas</label>'+(etapa?.ampliaciones.length?'<label><input id="apr-ampliaciones" type="checkbox" '+(ampliaciones?'checked':'')+'> Incluir ampliaciones</label>':'')+'</div>':'')+
-      '<div class="apr-historial-nodos">'+botonesHistorial+'</div><div class="apr-mapa-layout"><div><div class="apr-flujo-cuadrado" aria-label="Mapa de ruta con React Flow"></div><div class="apr-leyenda"><span><i class="req"></i> Requisito</span><span><i class="base"></i> Base recomendada</span><span><i class="rec"></i> Continuidad / recorrido</span></div></div><aside class="apr-detalle" aria-label="Detalles de la ruta"></aside></div>'
+      (!global?'<div class="apr-opciones"><label>Diagrama <select id="apr-diagrama">'+opt('jerarquia','Jerarquía',dependencias?'dependencias':'jerarquia',esc)+opt('dependencias','Dependencias',dependencias?'dependencias':'jerarquia',esc)+'</select></label>'+
+        (dependencias?'<label><input type="checkbox" id="apr-bases" '+(sugeridas?'checked':'')+'> Bases recomendadas</label>':'')+(etapa?.ampliaciones.length?'<label><input id="apr-ampliaciones" type="checkbox" '+(ampliaciones?'checked':'')+'> Incluir ampliaciones</label>':'')+'</div>':'')+
+      marcoMapa('Mapa de ruta con React Flow','Detalles de la ruta',modelo.jerarquia?'<div class="apr-leyenda"><span><i class="jer"></i> '+(global?'Etapas y áreas esenciales':'Jerarquía temática')+'</span></div>':leyendaMapa)
+    const abrirDetalle=activarSelector(!global)
     const detalle=panel.querySelector('.apr-detalle'),host=panel.querySelector('.apr-flujo-cuadrado')
     if(!modelo.nodes.length){host.innerHTML='<p class="apr-aviso">Esta rama aún no contiene áreas principales. El temario conserva su ubicación.</p>';return}
     const actualizarHistorial=controlesHistorial(panel,historial,valor=>{
@@ -192,7 +225,7 @@ export function aprendizaje(pagina,D,servicio,esc){
       else location.hash=hash
     })
     const elegir=(id,registrar=true)=>{
-      if(!modelo.nodes.some(n=>n.id===id))return
+      if(!modelo.nodes.some(n=>n.id===id&&!n.data.raiz))return
       idSeleccionado=id
       if(registrar)historial.registrar(JSON.stringify([location.hash,id]))
       actualizarHistorial()
@@ -202,30 +235,42 @@ export function aprendizaje(pagina,D,servicio,esc){
     }
     const previo=JSON.parse(historial.actual()||'null')
     const inicial=preseleccion||(previo?.[0]===location.hash?previo[1]:null)
-    elegir(modelo.nodes.some(n=>n.id===inicial)?inicial:global?m.etapas[0].id:k&&modelo.nodes.some(n=>n.id===k)?k:modelo.nodes[0].id)
-    flujo=montarFlujo(host,modelo,elegir,idSeleccionado)
-    const cambiar=()=>location.hash=ruta('mapa',{...(k?{tema:k}:{etapa:etapa.id}),bases:panel.querySelector('#apr-bases').checked?'1':'0',ampliaciones:panel.querySelector('#apr-ampliaciones')?.checked?'1':'0'})
-    if(!global){panel.querySelector('#apr-bases').onchange=cambiar;const a=panel.querySelector('#apr-ampliaciones');if(a)a.onchange=cambiar}
+    elegir(modelo.nodes.some(n=>n.id===inicial&&!n.data.raiz)?inicial:global?m.etapas[0].id:k&&modelo.nodes.some(n=>n.id===k)?k:modelo.nodes.find(n=>!n.data.raiz).id)
+    flujo=montarFlujo(host,modelo,id=>{if(modelo.nodes.some(n=>n.id===id&&!n.data.raiz)){elegir(id);abrirDetalle()}},idSeleccionado)
+    const cambiar=()=>location.hash=ruta('mapa',{...(k?{tema:k}:{etapa:etapa.id}),diagrama:panel.querySelector('#apr-diagrama').value,bases:(panel.querySelector('#apr-bases')?.checked??sugeridas)?'1':'0',ampliaciones:panel.querySelector('#apr-ampliaciones')?.checked?'1':'0'})
+    if(!global)for(const control of panel.querySelectorAll('#apr-diagrama,#apr-bases,#apr-ampliaciones'))control.onchange=cambiar
   }
   function campos(){
     const ejes=T[D.raiz].h
-    panel.innerHTML='<div class="apr-encabezado"><div><h2>Rutas por campo</h2><p class="apr-aviso">Campos y áreas del catálogo; no se duplican los temas.</p></div></div><div class="apr-campo-filtros"><label>Buscar campo o área <input id="apr-buscar" type="search" placeholder="Matemáticas, redes, IA…"></label><label>Categoría <select id="apr-eje">'+opt('','Todas','',esc)+ejes.map(e=>opt(e,T[e].t,'',esc)).join('')+'</select></label></div><div class="apr-campos"></div>'
+    panel.innerHTML='<div class="apr-encabezado"><div><h2>Rutas por campo</h2></div></div><div class="apr-campo-filtros"><label>Buscar campo o área <input id="apr-buscar" type="search" placeholder="Matemáticas, redes, IA…"></label><label>Categoría <select id="apr-eje">'+opt('','Todas','',esc)+ejes.map(e=>opt(e,T[e].t,'',esc)).join('')+'</select></label></div><div class="apr-campos" aria-live="polite"></div>'
     const lista=panel.querySelector('.apr-campos'),busca=panel.querySelector('#apr-buscar'),elegir=panel.querySelector('#apr-eje')
     const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
-    const row=(id)=>'<a class="apr-campo-fila" href="'+ruta('mapa',{tema:id})+'"><span>'+esc((T[id].k==='area'?(T[id].orden_area||T[id].a)+' · ':'')+T[id].t)+'<small>'+fmt(m.areas(id).length)+' área'+(m.areas(id).length===1?'':'s')+'</small></span><strong>'+muestra(m.dominio(id))+'</strong>'+barra(tiene()?m.dominio(id):null)+'</a>'
+    const rutaCampo=id=>ruta('mapa',{tema:id})
+    const cantidad=id=>fmt(m.areas(id).length)+' área'+(m.areas(id).length===1?'':'s')
+    const fila=id=>'<a class="apr-campo-fila" href="'+rutaCampo(id)+'"><span>'+esc((T[id].orden_area||T[id].a)+' · '+T[id].t)+'</span><strong>'+muestra(m.dominio(id))+'</strong>'+barra(tiene()?m.dominio(id):null)+'</a>'
     const filtrar=()=>{
-      const s=norm(busca.value.trim()),match=id=>norm(T[id].t+' '+T[id].en).includes(s)
-      lista.innerHTML=ejes.filter(e=>!elegir.value||elegir.value===e).map(e=>{
-        const rama=(id,heredado=false)=>{
-          const coincide=heredado||!s||match(id)
-          if(T[id].k==='area')return coincide?row(id):''
-          const hijos=T[id].h.map(h=>rama(h,coincide)).join('')
-          if(!coincide&&!hijos)return ''
-          return '<details class="apr-grupo" '+(s?'open':'')+'><summary>'+esc(T[id].t)+' <span>'+muestra(m.dominio(id))+'</span></summary>'+row(id)+hijos+'</details>'
-        }
-        const grupos=T[e].h.map(g=>rama(g,match(e))).join('')
-        return grupos?'<section><h3><i style="--eje:'+colorRama(e,true)+'"></i><a href="'+ruta('mapa',{tema:e})+'">'+esc(T[e].t)+'</a></h3>'+grupos+'</section>':''
-      }).join('')||'<p>Sin coincidencias.</p>'
+      const s=norm(busca.value.trim()),seleccion=elegir.value,match=id=>norm(T[id].t+' '+T[id].en).includes(s)
+      if(!s&&!seleccion){
+        lista.classList.add('apr-campos-inicio')
+        lista.innerHTML=ejes.map(e=>'<button type="button" class="apr-categoria" data-categoria="'+esc(e)+'"><span class="apr-categoria-titulo"><i style="--eje:'+colorRama(e,true)+'"></i>'+esc(T[e].t)+'</span><span class="apr-categoria-meta"><small>'+cantidad(e)+'</small><strong>'+muestra(m.dominio(e))+'</strong></span>'+barra(tiene()?m.dominio(e):null)+'<span class="apr-categoria-grupos">'+T[e].h.map(g=>'<span>'+esc(T[g].t)+'</span>').join('')+'</span><span class="apr-categoria-accion">Explorar campo →</span></button>').join('')
+        for(const b of lista.querySelectorAll('[data-categoria]'))b.onclick=()=>{elegir.value=b.dataset.categoria;filtrar()}
+        return
+      }
+      lista.classList.remove('apr-campos-inicio')
+      const rama=(id,heredado=false)=>{
+        const coincide=heredado||!s||match(id)
+        if(T[id].k==='area')return coincide?fila(id):''
+        const hijos=T[id].h.map(h=>rama(h,coincide)).join('')
+        if(!coincide&&!hijos)return ''
+        return '<details class="apr-grupo" '+(s?'open':'')+'><summary><span class="apr-grupo-nombre">'+esc(T[id].t)+'</span><span class="apr-grupo-valor">'+muestra(m.dominio(id))+'</span><a class="apr-grupo-ruta" href="'+rutaCampo(id)+'" aria-label="Ruta de '+esc(T[id].t)+'">Ruta →</a></summary><div class="apr-grupo-hijos">'+hijos+'</div></details>'
+      }
+      const grupos=ejes.filter(e=>!seleccion||seleccion===e).map(e=>{
+        const hijos=T[e].h.map(g=>rama(g,match(e))).join('')
+        return hijos?'<section class="apr-campo-categoria"><header><h3><i style="--eje:'+colorRama(e,true)+'"></i>'+esc(T[e].t)+'</h3><a href="'+rutaCampo(e)+'">Mapa del campo →</a></header>'+hijos+'</section>':''
+      }).join('')
+      lista.innerHTML=(seleccion?'<button type="button" class="apr-campos-volver">← Todas las categorías</button>':'')+(grupos||'<p>Sin coincidencias.</p>')
+      const volver=lista.querySelector('.apr-campos-volver')
+      if(volver)volver.onclick=()=>{elegir.value='';busca.value='';filtrar()}
     }
     busca.oninput=elegir.onchange=filtrar;filtrar()
   }
@@ -239,8 +284,8 @@ export function aprendizaje(pagina,D,servicio,esc){
     const modelo={nodes,edges:r.pasos.slice(1).map((id,i)=>({source:r.pasos[i],target:id,tipo:'recorrido'}))}
     panel.innerHTML='<div class="apr-encabezado"><div><h2>'+esc(r.titulo)+'</h2><p class="apr-aviso">Recorrido editorial entre campos; no establece requisitos obligatorios.</p></div></div>'+
       (rutas.length>1?'<nav class="apr-links">'+rutas.map(x=>'<a href="'+ruta('recorridos',{recorrido:x.id})+'">'+esc(x.titulo)+'</a>').join('')+'</nav>':'')+
-      '<div class="apr-historial-nodos">'+botonesHistorial+'</div><div class="apr-mapa-layout"><div><div class="apr-flujo-cuadrado" aria-label="Mapa del recorrido temático"></div></div><aside class="apr-detalle" aria-label="Detalles del paso"></aside></div>'+
-      '<h3>Secuencia del recorrido</h3><ol>'+r.pasos.map(id=>'<li><a href="'+temaUrl(id)+'">'+esc(T[id].t)+'</a> <small>'+muestra(m.dominio(id))+'</small></li>').join('')+'</ol><h3>Fuentes del recorrido</h3><ul>'+enlacesFuentes(r.fuentes,D,esc)+'</ul>'
+      marcoMapa('Mapa del recorrido temático','Detalles del paso')
+    const abrirDetalle=activarSelector()
     const detalle=panel.querySelector('.apr-detalle'),host=panel.querySelector('.apr-flujo-cuadrado')
     const actualizar=controlesHistorial(panel,historial,valor=>{
       const [hash,id]=JSON.parse(valor)
@@ -251,11 +296,13 @@ export function aprendizaje(pagina,D,servicio,esc){
       idSeleccionado=id
       if(registrar)historial.registrar(JSON.stringify([location.hash,id]))
       actualizar();flujo?.seleccionar(id);fichaTema(id,detalle)
+      detalle.insertAdjacentHTML('beforeend','<details><summary>Secuencia del recorrido</summary><ol>'+r.pasos.map(p=>'<li><a href="'+temaUrl(p)+'">'+esc(T[p].t)+'</a> <small>'+muestra(m.dominio(p))+'</small></li>').join('')+'</ol></details><details><summary>Fuentes del recorrido</summary><ul>'+enlacesFuentes(r.fuentes,D,esc)+'</ul></details>')
+      detalle.scrollTop=0
     }
     const previo=JSON.parse(historial.actual()||'null')
     const ini=preseleccion||(previo?.[0]===location.hash?previo[1]:null)
     elegir(r.pasos.includes(ini)?ini:r.pasos[0])
-    flujo=montarFlujo(host,modelo,elegir,idSeleccionado)
+    flujo=montarFlujo(host,modelo,id=>{elegir(id);abrirDetalle()},idSeleccionado)
   }
   function progreso(){
     const registros=Object.values(servicio.actual().dominio),activos=registros.filter(r=>r.estado>0),consolidados=activos.filter(r=>r.estado>=4).length

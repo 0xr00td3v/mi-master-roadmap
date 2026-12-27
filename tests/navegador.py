@@ -218,17 +218,38 @@ def aprendizaje_ui(page, origen, raiz):
     assert contenido.get_attribute("open") is None and not enlace.is_visible()
     page.goto(origen+"/#/-/aprendizaje")
     page.locator(".react-flow__node").first.wait_for()
-    assert page.locator(".react-flow__node").count()==8
-    assert page.locator(".react-flow__edge").count()==7
-    box=page.locator(".apr-flujo-cuadrado").bounding_box()
-    assert abs(box["width"]-box["height"])<2
-    page.locator(".react-flow__node").nth(1).click()
+    assert page.locator(".react-flow__node").count()==9
+    assert page.locator(".react-flow__edge").count()==8
+    assert page.locator(".ruta-raiz").inner_text()=="Computación"
+    assert page.locator(".ruta-rama-lista").count()==8
+    assert page.locator(".ruta-rama-lista li").count()>20
+    viewport=page.viewport_size
+    for ancho,alto in [(1440,900),(1024,700),(390,844),(844,390)]:
+        page.set_viewport_size({"width":ancho,"height":alto})
+        page.locator('[data-panel=mapa]').click()
+        page.wait_for_function("""() => {
+            const r=document.querySelector('.apr-flujo-cuadrado').getBoundingClientRect()
+            return document.documentElement.scrollHeight <= innerHeight+1 &&
+                r.bottom <= innerHeight+1 && r.height > 100 && innerHeight-r.bottom <= 20
+        }""")
+    page.set_viewport_size(viewport)
+    page.locator('[data-panel=detalle]').click()
+    page.locator(".ruta-rama-titulo").filter(has_text="Matemáticas necesarias").click()
     page.locator(".apr-detalle h2").get_by_text("Matemáticas necesarias").wait_for()
     page.locator(".apr-historial-nodos [data-historial=atras]").click()
     page.locator(".apr-detalle h2").filter(has_text="").wait_for()
     assert "Matemáticas necesarias" not in page.locator(".apr-detalle h2").inner_text()
     page.locator(".apr-historial-nodos [data-historial=adelante]").click()
     page.locator(".apr-detalle h2").get_by_text("Matemáticas necesarias").wait_for()
+    page.goto(origen+"/#/-/aprendizaje?vista=mapa&tema=atlas-matematicas")
+    page.locator(".ruta-raiz").wait_for()
+    assert page.locator(".ruta-raiz").inner_text()=="Matemáticas"
+    assert page.locator(".ruta-rama-lista a").count()>0
+    page.locator("#apr-diagrama").select_option("dependencias")
+    page.locator(".ruta-nodo").first.wait_for()
+    assert page.locator("#apr-bases").is_visible()
+    page.locator("#apr-diagrama").select_option("jerarquia")
+    page.locator(".ruta-raiz").wait_for()
     page.goto(origen+"/#/-/aprendizaje?vista=mapa&tema=alfabeto-a01")
     page.locator(".dominio-form").wait_for()
     page.locator(".dominio-form select[name=estado]").select_option("3")
@@ -257,6 +278,13 @@ def aprendizaje_ui(page, origen, raiz):
     page.locator(".react-flow__node").nth(1).click()
     page.locator(".apr-detalle h2").get_by_text("Átomo",exact=True).wait_for()
     page.goto(origen+"/#/-/aprendizaje?vista=campos")
+    page.locator(".apr-categoria").first.wait_for()
+    assert page.locator(".apr-categoria").count()==6
+    page.locator(".apr-categoria").filter(has_text="Fundamentos").click()
+    assert page.locator("#apr-eje").input_value()=="atlas-fundamentos"
+    assert page.locator(".apr-grupo").first.is_visible()
+    page.locator(".apr-campos-volver").click()
+    assert page.locator(".apr-categoria").count()==6
     page.locator("#apr-buscar").fill("Matemáticas")
     page.locator(".apr-grupo .apr-grupo a[href$='tema=atlas-matematicas']").wait_for()
     page.locator("#apr-buscar").fill("ciberseguridad")
