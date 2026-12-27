@@ -35,6 +35,12 @@ code, pre { font-family: var(--mono); font-size: .88em; }
 @media (prefers-reduced-motion:no-preference) {
   #panel-temario:not(.ajustando) { transition:width .26s cubic-bezier(.2,.85,.3,1.08),box-shadow .18s }
 }
+@media screen and (min-width:761px) and (any-hover:hover) {
+  #panel-temario.ampliado:hover:has(#fijar[aria-pressed="false"]) ~ :is(#pagina,#relaciones) { opacity:.76 }
+  @media (prefers-reduced-motion:no-preference) {
+    .documento > :is(#pagina,#relaciones) { transition:opacity .18s ease }
+  }
+}
 @media(min-width:761px) {
   #panel-temario:not(.ampliado) .completo,.ampliado .breve { display:none }
 }
