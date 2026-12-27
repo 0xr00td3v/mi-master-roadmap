@@ -1,6 +1,13 @@
-# Biblioteca de investigación de Ciencias de la Computación
+# Enciclopedia del conocimiento computacional
 
-Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 19.054 nodos contando la raíz, con 718 fuentes. El árbol sirve de índice.
+La enciclopedia es un índice temático y bibliográfico de **Computación (Computing)**, desde los fundamentos de la realidad física y del conocimiento hasta disciplinas, aplicaciones e investigación. Las siete disciplinas curriculares de CC2020 son pares, no subramas obligatorias de Ciencias de la Computación.
+
+La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 69 grupos, 135 áreas y 628 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 21.376 nodos contando la raíz, con 896 fuentes.
+
+Matemáticas se organiza en nueve campos y 22 módulos de estudio con el [índice de referencias de LibreTexts](temario/_matematicas-libretexts.md), sin duplicar capítulos de libros.
+
+El temario y las fuentes orientan el estudio; **solo el estudiante escribe los apuntes**. Consulta los [criterios y alcance](temario/_clasificacion.md). La estructura se define en [relaciones/clasificacion.json](relaciones/clasificacion.json), sin mover los archivos históricos ni recalcular sus identificadores.
+
 
 ## Investigar en Obsidian
 
@@ -29,10 +36,26 @@ El HTML público contiene únicamente el catálogo. Los archivos de apuntes ya v
 
 Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las dependencias del paso 1 y ejecuta `npm run laboratorio --prefix web`. Abre **Laboratorio** en el artículo local. Consulta la [guía del laboratorio](docs/investigar.md#laboratorio-local) para conocer los formatos y las copias de seguridad.
 
+## Lector de Wikipedia
+
+Los enlaces de Wikipedia abren búsquedas y artículos dentro de la enciclopedia, con el texto, imágenes permitidas de Wikimedia, enlaces y atribución de la fuente. El lector utiliza su API pública; no incrusta sitios completos ni ejecuta scripts de terceros. Puedes regresar al tema desde «Volver a la enciclopedia» o mediante el historial normal del navegador. Los PDF y demás enlaces externos conservan su comportamiento habitual.
+
+## Aprendizaje y seguimiento personal
+
+En **Aprendizaje** están la ruta global sistemática, las rutas por campo, el mapa interactivo, el progreso y el repaso. La [configuración curricular](rutas/global.json) distribuye las 135 áreas en ocho etapas: 36 esenciales y 99 ampliaciones. Es una propuesta editorial revisable, no un programa acreditado. Ocho recorridos temáticos complementan el currículo, desde la materia al procesador, los datos a la inferencia y la medición a la investigación reproducible, entre otros. Las fuentes provienen del catálogo; los requisitos se distinguen de las recomendaciones y del orden sugerido. La cobertura de dependencias sigue siendo parcial.
+
+- **Ruta global:** el núcleo básico/intermedio calcula el promedio de los niveles 1 y 2 de las áreas esenciales. Las ampliaciones no condicionan este indicador.
+- **Rutas por campo:** los seis ejes, campos y áreas utilizan los identificadores existentes. Los mapas de React Flow permiten abrir temas, mover nodos, hacer zoom y consultar las fuentes de cada dependencia registrada.
+- **Dominio:** registra No estudiado, Explorado, Comprendido, Aplicado, Consolidado o Dominado (0–100%). Desde Comprendido se exige una referencia o evidencia personal. Un registro explícito prevalece en su tema; no acredita automáticamente sus descendientes. Las ramas promedian subtemas y el hexágono muestra los seis ejes. Crear un apunte no equivale a dominar un tema.
+- **Repaso:** propone una fecha de revisión a 1, 3, 7, 14 o 30 días según el estado; registrar el repaso actualiza el calendario y conserva la actividad reciente.
+- **Privacidad:** el progreso local se guarda en `progreso/aprendizaje.sqlite3` (excluido de Git y de la web pública). Haz una copia de ese archivo con el servidor detenido si quieres conservar el registro al migrar de equipo. Los mapas y rutas funcionan también en la exportación estática, pero para guardar dominio abre el servidor local.
+
+Los apuntes siguen siendo Markdown de Obsidian, visibles antes del itinerario, que queda plegado inicialmente. La enciclopedia no escribe el contenido académico del estudiante.
+
 ## Buscar y explorar
 
 Pulsa **Ctrl + K** o **⌘ + K**. La búsqueda rápida se abre en el centro. Pasa el puntero por un resultado o usa ↑ y ↓ para ver su ficha. Abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra el buscador. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.
-En escritorio, pasa el puntero por el temario para ver los títulos completos. Usa la chincheta para fijar el panel. Arrastra su borde derecho o enfócalo y usa ← y →. El doble clic o Intro recupera el ajuste automático. El navegador recuerda el ancho y la fijación.
+En escritorio, los títulos completos se ajustan en varias líneas sin abreviaturas. El temario tiene por defecto el mismo ancho que el panel derecho. Usa la chincheta para fijar una columna más ancha; arrastra su borde derecho o enfócalo y usa ← y →. El doble clic o Intro restablece el ancho. El navegador recuerda el ajuste.
 
 
 | Consulta | Resultado |
@@ -68,18 +91,20 @@ Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/
 
 ## Red de conocimiento
 
-En el lateral, **Red de conocimiento** abre el entorno del tema actual. Desde la portada muestra las conexiones entre las 77 áreas. En **Mapa completo**, los iconos y colores corresponden a las once ramas del árbol. Pasa el puntero por **!** o tócalo para desplegar la leyenda. Selecciona una rama para centrarla. Busca un tema en el campo central y elige una coincidencia con las flechas e Intro. El enlace inferior abre el tema. **Ver todo** recupera el encuadre inicial. El mapa respeta la preferencia de movimiento reducido del sistema. Los apuntes se escriben en Obsidian.
+**Mapa completo** y **Red de conocimiento** ofrecen una vista jerárquica del catálogo desde Computación: seis ejes en sectores iguales, sus ramas en orden canónico y colores consistentes. Selecciona una categoría o un nodo con descendientes para explorar su interior; usa la ruta de navegación para volver a un nivel superior y el selector de profundidad para elegir cuántos niveles mostrar. **Vista general** restablece el mapa. Busca cualquier tema en el campo central y elige una coincidencia con las flechas e Intro; el enlace inferior abre el tema. **Relaciones libres** muestra las conexiones transversales entre áreas, con filtros por categoría; desde un tema se puede abrir también su red local. El mapa respeta la preferencia de movimiento reducido del sistema. Los apuntes se escriben en Obsidian.
 
 - Busca por título, traducción inglesa o identificador. Al pulsar un nodo se abre su entorno local. **Abrir en el temario** vuelve a la hoja.
 - En **Prerrequisitos**, el orden completo incluye el destino y visita cada requisito una sola vez. Activa las sugerencias para incorporar las bases recomendadas y la progresión por niveles. Desde un concepto puedes abrir los cinco niveles de su subtema.
 - **Aplicaciones** recorre usos expresos y temas que requieren el foco. **Entre disciplinas** sigue cruces de área. **Historia y origen** recorre autorías y derivaciones registradas.
 - El área, el nivel y la distancia de uno a cinco saltos filtran las relaciones visibles. Los pasos de estudio se calculan independientemente. El lienzo muestra hasta 100 nodos y la lista ofrece todas las relaciones por tandas de 60. Copia la URL para recuperar la selección.
 
+Las flechas ← y → de cada mapa permiten regresar a los nodos visitados y avanzar de nuevo durante la sesión.
+
 Los requisitos son decisiones curriculares revisables. La cobertura es parcial y la ausencia de una relación puede indicar trabajo pendiente. El CSV de cobertura cuenta requisitos salientes, referencias directas y cruces incidentes por concepto. Las menciones automáticas en PDF quedan fuera.
 
 ### Edición de relaciones
 
-Cada fila de `relaciones/grafo.json` contiene origen, tipo, destino y número de fuente del catálogo o `null` para una decisión editorial. Usa identificadores estables, dos dígitos para las áreas y `@número` para destinos bibliográficos. Las etiquetas en ambas direcciones están en `semantica.TIPOS`. Para especialización, registra el sentido inverso con `generaliza`.
+Cada fila de `relaciones/grafo.json` contiene origen, tipo, destino y número de fuente del catálogo o `null` para una decisión editorial. Usa identificadores estables, el número histórico para las áreas (dos o más dígitos) y `@número` para destinos bibliográficos. Las etiquetas en ambas direcciones están en `semantica.TIPOS`. Para especialización, registra el sentido inverso con `generaliza`.
 
 Las bases, los niveles consecutivos, los sentidos compartidos o relacionados y las referencias del temario se incorporan al construir. La web añade la jerarquía por separado. Un título homónimo con sentidos distintos no genera un enlace. El validador rechaza ciclos de estudio, duplicados y destinos desconocidos. Las relaciones de aplicación pueden ser recíprocas.
 
@@ -122,14 +147,16 @@ El comando opcional `python3 atlas.py obsidian` crea un índice compacto en `exp
 
 | Ruta | Qué contiene |
 |---|---|
+| `relaciones/clasificacion.json` | Jerarquía de navegación, fuentes de clasificación, áreas principales y cruces |
+| `temario/_clasificacion.md` | Criterios editoriales y límites de cobertura |
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
-| `temario/_fuentes.md` | Las 718 fuentes numeradas del catálogo |
+| `temario/_fuentes.md` | Las 896 fuentes numeradas del catálogo |
 | `notas/` | Documentos Markdown, con cero, una o varias asociaciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |
 
-Un área se escribe así (dos espacios por nivel, el nombre en inglés tras `|`):
+Los directorios de temario conservan su orden de lectura histórico para estabilizar identificadores. Agrega áreas nuevas con un número nuevo y una única ubicación principal en la clasificación. No es necesario mover las hojas para cambiar la navegación. La numeración visible es local a cada campo; los números históricos de los archivos y los IDs siguen siendo estables. Un área se escribe así (dos espacios por nivel, el nombre en inglés tras `|`):
 
 ```markdown
 ---

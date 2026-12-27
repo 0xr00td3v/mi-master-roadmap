@@ -101,6 +101,35 @@ materiales: 127, 128, 249, 250, 502, 523, 524, 525, 526, 527, 528, 529, 530
     - Deriva del contenido | Content drift
     - Memento Framework | Memento Framework
     - Archivo de referencias | Web citation archiving
+- Procesamiento documental | Document analysis
+  - 1 · Páginas y bloques | Page layout {paginas-y-bloques}
+    - Página física | Physical page
+    - Área de texto | Text region
+    - Línea base tipográfica | Baseline (typography)
+    - Orden de lectura | Reading order
+  - 2 · OCR | Optical character recognition {ocr}
+    - Corrección de inclinación | Deskewing
+    - Binarización adaptativa | Adaptive binarization
+    - Segmentación de caracteres | Character segmentation
+    - Tesseract OCR | Tesseract OCR
+  - 3 · Análisis de maquetación | Document layout analysis {analisis-de-maquetacion}
+    - Análisis de columnas | Column detection
+    - Detección de cabeceras | Header detection
+    - Detección de pies | Footer detection
+    - Representación de maquetación | Layout representation
+      - ALTO XML | ALTO XML
+      - PAGE XML | PAGE XML
+      - hOCR | hOCR
+  - 4 · Extracción de tablas | Table extraction {extraccion-de-tablas}
+    - Localización de tablas | Table detection
+    - Reconocimiento de estructura tabular | Table structure recognition
+    - Celdas combinadas | Spanning cells
+    - Asociación de encabezados | Header association
+  - 5 · Evaluar tasa de error de caracteres | Character error rate {evaluar-tasa-de-error-de-caracteres}
+    - Verdad de referencia OCR | OCR ground truth
+    - Tasa de error por palabra | Word error rate
+    - Alineación de transcripciones | Transcription alignment
+    - Errores de sustitución | Substitution errors
 - Preservación digital | Digital preservation
   - 1 · Objeto digital | Digital object {objeto-digital}
     - Unidad intelectual | Intellectual entity
@@ -132,35 +161,6 @@ materiales: 127, 128, 249, 250, 502, 523, 524, 525, 526, 527, 528, 529, 530
     - Auditoría de repositorios | Trustworthy digital repository
     - ISO 16363 | ISO 16363
     - Prueba de restauración | Restoration test
-- Procesamiento documental | Document analysis
-  - 1 · Páginas y bloques | Page layout {paginas-y-bloques}
-    - Página física | Physical page
-    - Área de texto | Text region
-    - Línea base tipográfica | Baseline (typography)
-    - Orden de lectura | Reading order
-  - 2 · OCR | Optical character recognition {ocr}
-    - Corrección de inclinación | Deskewing
-    - Binarización adaptativa | Adaptive binarization
-    - Segmentación de caracteres | Character segmentation
-    - Tesseract OCR | Tesseract OCR
-  - 3 · Análisis de maquetación | Document layout analysis {analisis-de-maquetacion}
-    - Análisis de columnas | Column detection
-    - Detección de cabeceras | Header detection
-    - Detección de pies | Footer detection
-    - Representación de maquetación | Layout representation
-      - ALTO XML | ALTO XML
-      - PAGE XML | PAGE XML
-      - hOCR | hOCR
-  - 4 · Extracción de tablas | Table extraction {extraccion-de-tablas}
-    - Localización de tablas | Table detection
-    - Reconocimiento de estructura tabular | Table structure recognition
-    - Celdas combinadas | Spanning cells
-    - Asociación de encabezados | Header association
-  - 5 · Evaluar tasa de error de caracteres | Character error rate {evaluar-tasa-de-error-de-caracteres}
-    - Verdad de referencia OCR | OCR ground truth
-    - Tasa de error por palabra | Word error rate
-    - Alineación de transcripciones | Transcription alignment
-    - Errores de sustitución | Substitution errors
 - Humanidades digitales | Digital humanities
   - 1 · Corpus documental | Text corpus {corpus-documental}
     - Corpus paralelo | Parallel text

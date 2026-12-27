@@ -88,6 +88,59 @@ materiales: 156, 221, 218, 220, 219, 449, 458, 459, 460, 481, 484, 486, 487
     - Exponente de parámetros | Parameter exponent
     - Pérdida irreducible | Irreducible loss
     - Intervalo de predicción | Prediction interval
+- Adaptación | Model adaptation
+  - 1 · Ejemplos de tarea | Task examples {ejemplos-de-tarea}
+    - Par instrucción-respuesta | Instruction–response pair
+    - Conversación multivuelta | Multi-turn dialogue
+    - Formato de mensajes | Message format
+    - Aprendizaje en contexto | In-context learning
+      - Pocos ejemplos | Few-shot learning
+      - Cadena de pensamiento | Chain-of-thought prompting
+    - Ingeniería de prompts | Prompt engineering
+  - 2 · Ajuste supervisado | Supervised fine-tuning {ajuste-supervisado}
+    - Pérdida solo en respuesta | Completion-only loss
+    - Pérdida solo en asistente | Assistant-only loss
+    - Mezcla de instrucciones | Instruction mixture
+    - SFTConfig | SFTConfig
+    - Ajuste fino | Fine-tuning (deep learning)
+    - Ajuste por instrucciones | Instruction tuning
+    - Ajuste fino eficiente en parámetros | Parameter-efficient fine-tuning
+      - LoRA | Low-rank adaptation
+        - Rango de la actualización de pesos | Weight update rank {rango-de-la-actualizacion-de-pesos}
+        - Escala del adaptador LoRA | LoRA scaling factor {escala-del-adaptador-lora}
+        - Fusión de pesos del adaptador | Adapter weight merging {fusion-de-pesos-del-adaptador}
+      - QLoRA | QLoRA
+      - Prefix tuning | Prefix tuning
+      - Adaptadores | Adapter modules
+    - Destilación del conocimiento | Knowledge distillation
+  - 3 · Adaptadores y LoRA | Adapters and LoRA {adaptadores-y-lora}
+    - Matrices de bajo rango | Low-rank factors
+      - Factor A | LoRA A
+      - Factor B | LoRA B
+      - Rango de adaptación | Adapter rank
+      - Factor alfa LoRA | LoRA scaling
+    - Prompt tuning | Prompt tuning
+    - IA3 | IA3
+    - DoRA | DoRA
+    - AdaLoRA | AdaLoRA
+    - LoraConfig | LoraConfig
+  - 4 · Cuantización y QLoRA | Quantization and QLoRA {cuantizacion-y-qlora}
+    - NF4 | NF4
+    - Cuantización doble | Double quantization
+    - Optimizador paginado | Paged optimizer
+    - Cuantización por bloque | Blockwise quantization
+    - Fusión de modelos | Model merging
+    - Cuantización | Quantization (machine learning) {cuantizacion-adaptacion}
+      - Cuantización posentrenamiento | Post-training quantization
+      - GPTQ | GPTQ
+      - AWQ | Activation-aware weight quantization
+      - Entrenamiento consciente de la cuantización | Quantization-aware training
+  - 5 · Comparar olvido y coste | Catastrophic forgetting versus cost {comparar-olvido-y-coste}
+    - Olvido catastrófico | Catastrophic interference
+    - Transferencia hacia atrás | Backward transfer
+    - Porcentaje entrenable | Trainable parameter ratio
+    - Memoria de adaptación | Adapter memory
+    - Poda | Pruning (artificial neural network)
 - Paralelismo de modelos | Model parallelism
   - 1 · Presupuesto de memoria | Memory budget {presupuesto-de-memoria}
     - Memoria de pesos | Parameter memory
@@ -169,59 +222,6 @@ materiales: 156, 221, 218, 220, 219, 449, 458, 459, 460, 481, 484, 486, 487
     - Utilización de FLOP del modelo | Model FLOPs utilization
     - Compilación de grafos | Graph compilation
       - XLA | XLA (compiler)
-- Adaptación | Model adaptation
-  - 1 · Ejemplos de tarea | Task examples {ejemplos-de-tarea}
-    - Par instrucción-respuesta | Instruction–response pair
-    - Conversación multivuelta | Multi-turn dialogue
-    - Formato de mensajes | Message format
-    - Aprendizaje en contexto | In-context learning
-      - Pocos ejemplos | Few-shot learning
-      - Cadena de pensamiento | Chain-of-thought prompting
-    - Ingeniería de prompts | Prompt engineering
-  - 2 · Ajuste supervisado | Supervised fine-tuning {ajuste-supervisado}
-    - Pérdida solo en respuesta | Completion-only loss
-    - Pérdida solo en asistente | Assistant-only loss
-    - Mezcla de instrucciones | Instruction mixture
-    - SFTConfig | SFTConfig
-    - Ajuste fino | Fine-tuning (deep learning)
-    - Ajuste por instrucciones | Instruction tuning
-    - Ajuste fino eficiente en parámetros | Parameter-efficient fine-tuning
-      - LoRA | Low-rank adaptation
-        - Rango de la actualización de pesos | Weight update rank {rango-de-la-actualizacion-de-pesos}
-        - Escala del adaptador LoRA | LoRA scaling factor {escala-del-adaptador-lora}
-        - Fusión de pesos del adaptador | Adapter weight merging {fusion-de-pesos-del-adaptador}
-      - QLoRA | QLoRA
-      - Prefix tuning | Prefix tuning
-      - Adaptadores | Adapter modules
-    - Destilación del conocimiento | Knowledge distillation
-  - 3 · Adaptadores y LoRA | Adapters and LoRA {adaptadores-y-lora}
-    - Matrices de bajo rango | Low-rank factors
-      - Factor A | LoRA A
-      - Factor B | LoRA B
-      - Rango de adaptación | Adapter rank
-      - Factor alfa LoRA | LoRA scaling
-    - Prompt tuning | Prompt tuning
-    - IA3 | IA3
-    - DoRA | DoRA
-    - AdaLoRA | AdaLoRA
-    - LoraConfig | LoraConfig
-  - 4 · Cuantización y QLoRA | Quantization and QLoRA {cuantizacion-y-qlora}
-    - NF4 | NF4
-    - Cuantización doble | Double quantization
-    - Optimizador paginado | Paged optimizer
-    - Cuantización por bloque | Blockwise quantization
-    - Fusión de modelos | Model merging
-    - Cuantización | Quantization (machine learning) {cuantizacion-adaptacion}
-      - Cuantización posentrenamiento | Post-training quantization
-      - GPTQ | GPTQ
-      - AWQ | Activation-aware weight quantization
-      - Entrenamiento consciente de la cuantización | Quantization-aware training
-  - 5 · Comparar olvido y coste | Catastrophic forgetting versus cost {comparar-olvido-y-coste}
-    - Olvido catastrófico | Catastrophic interference
-    - Transferencia hacia atrás | Backward transfer
-    - Porcentaje entrenable | Trainable parameter ratio
-    - Memoria de adaptación | Adapter memory
-    - Poda | Pruning (artificial neural network)
 - Servicio | Model serving
   - 1 · Petición de generación | Generation request {peticion-de-generacion}
     - Identificador de solicitud | Request ID

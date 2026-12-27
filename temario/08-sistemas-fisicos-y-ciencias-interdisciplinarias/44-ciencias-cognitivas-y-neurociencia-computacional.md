@@ -6,48 +6,6 @@ materiales: 54, 180, 181, 495, 496, 497, 498, 499
 ---
 # Ciencias cognitivas y neurociencia computacional | Cognitive science and computational neuroscience
 
-- Cognición | Cognition
-  - 1 · Percepción y acción | Perception and action {percepcion-y-accion}
-    - Percepción activa | Active perception
-    - Integración multisensorial | Multisensory integration
-    - Bucle percepción-acción | Perception–action loop
-    - Psicofísica | Psychophysics
-    - Ciencia cognitiva | Cognitive science
-    - Niveles de análisis de Marr | David Marr (neuroscientist)
-    - Percepción | Perception
-  - 2 · Atención y memoria | Attention and memory {atencion-y-memoria}
-    - Atención selectiva | Selective attention
-    - Atención dividida | Divided attention
-    - Memoria episódica | Episodic memory
-    - Memoria semántica | Semantic memory
-    - Atención | Attention {atencion-cognicion}
-    - Memoria de trabajo | Working memory
-    - Memoria a largo plazo | Long-term memory
-    - Carga cognitiva | Cognitive load {carga-cognitiva-cognicion}
-    - Cognición corporizada | Embodied cognition
-    - Atención endógena | Endogenous attention {atencion-endogena}
-    - Atención exógena | Exogenous attention {atencion-exogena}
-  - 3 · Modelos simbólicos y conexionistas | Symbolic and connectionist models {modelos-simbolicos-y-conexionistas}
-    - ACT-R | ACT-R {act-r-a44}
-    - Soar | Soar {soar-a44}
-    - Procesamiento distribuido paralelo | Parallel distributed processing
-    - Arquitectura cognitiva | Cognitive architecture
-    - Teoría computacional de la mente | Computational theory of mind
-    - Conexionismo | Connectionism
-  - 4 · Inferencia predictiva | Predictive processing {inferencia-predictiva}
-    - Codificación predictiva | Predictive coding
-    - Error de predicción | Prediction error
-    - Inferencia activa | Active inference
-    - Precisión de predicción | Predictive precision
-    - Procesamiento predictivo | Predictive coding
-    - Sesgo cognitivo | Cognitive bias {sesgo-cognitivo-cognicion}
-  - 5 · Contrastar explicaciones de una tarea | Competing explanations of a task {contrastar-explicaciones-de-una-tarea}
-    - Paradigma Stroop | Stroop effect
-    - Tarea n-back | N-back
-    - Tarea de Posner | Posner cueing task
-    - MNE · Statistics | MNE · Statistics
-    - Principio de energía libre | Free energy principle
-    - Heurísticas y sesgos | Heuristics in judgment and decision-making
 - Neurona | Neuron models
   - 1 · Potencial de membrana | Membrane potential {potencial-de-membrana}
     - Potencial de reposo | Resting potential
@@ -153,6 +111,48 @@ materiales: 54, 180, 181, 495, 496, 497, 498, 499
     - Equilibrio excitación-inhibición | Excitation–inhibition balance
     - Aprendizaje local | Local learning
     - Aprendizaje por refuerzo y dopamina | Reward prediction error
+- Cognición | Cognition
+  - 1 · Percepción y acción | Perception and action {percepcion-y-accion}
+    - Percepción activa | Active perception
+    - Integración multisensorial | Multisensory integration
+    - Bucle percepción-acción | Perception–action loop
+    - Psicofísica | Psychophysics
+    - Ciencia cognitiva | Cognitive science
+    - Niveles de análisis de Marr | David Marr (neuroscientist)
+    - Percepción | Perception
+  - 2 · Atención y memoria | Attention and memory {atencion-y-memoria}
+    - Atención selectiva | Selective attention
+    - Atención dividida | Divided attention
+    - Memoria episódica | Episodic memory
+    - Memoria semántica | Semantic memory
+    - Atención | Attention {atencion-cognicion}
+    - Memoria de trabajo | Working memory
+    - Memoria a largo plazo | Long-term memory
+    - Carga cognitiva | Cognitive load {carga-cognitiva-cognicion}
+    - Cognición corporizada | Embodied cognition
+    - Atención endógena | Endogenous attention {atencion-endogena}
+    - Atención exógena | Exogenous attention {atencion-exogena}
+  - 3 · Modelos simbólicos y conexionistas | Symbolic and connectionist models {modelos-simbolicos-y-conexionistas}
+    - ACT-R | ACT-R {act-r-a44}
+    - Soar | Soar {soar-a44}
+    - Procesamiento distribuido paralelo | Parallel distributed processing
+    - Arquitectura cognitiva | Cognitive architecture
+    - Teoría computacional de la mente | Computational theory of mind
+    - Conexionismo | Connectionism
+  - 4 · Inferencia predictiva | Predictive processing {inferencia-predictiva}
+    - Codificación predictiva | Predictive coding
+    - Error de predicción | Prediction error
+    - Inferencia activa | Active inference
+    - Precisión de predicción | Predictive precision
+    - Procesamiento predictivo | Predictive coding
+    - Sesgo cognitivo | Cognitive bias {sesgo-cognitivo-cognicion}
+  - 5 · Contrastar explicaciones de una tarea | Competing explanations of a task {contrastar-explicaciones-de-una-tarea}
+    - Paradigma Stroop | Stroop effect
+    - Tarea n-back | N-back
+    - Tarea de Posner | Posner cueing task
+    - MNE · Statistics | MNE · Statistics
+    - Principio de energía libre | Free energy principle
+    - Heurísticas y sesgos | Heuristics in judgment and decision-making
 - Modelado cognitivo | Cognitive modeling
   - 1 · Tiempo de reacción | Reaction time {tiempo-de-reaccion}
     - Latencia de decisión | Decision latency

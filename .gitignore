@@ -16,3 +16,6 @@ explorar/
 
 /web/.motores/
 /web/.lab/
+
+# El registro de aprendizaje es privado, independiente de los apuntes.
+/progreso/

@@ -59,7 +59,7 @@ materiales: 92, 45, 100, 3, 398, 556
         - Precisión doble | Double-precision floating-point format
         - Media precisión | Half-precision floating-point format
         - bfloat16 | Bfloat16 floating-point format
-      - ULP | Unit in the last place
+      - ULP | Unit in the last place {ulp-coma-flotante}
     - Aritmética de punto fijo | Fixed-point arithmetic
   - 4 · Redondeo, subnormales y NaN | Rounding, subnormal numbers and NaN {redondeo-subnormales-y-nan}
     - NaN silencioso | Quiet NaN

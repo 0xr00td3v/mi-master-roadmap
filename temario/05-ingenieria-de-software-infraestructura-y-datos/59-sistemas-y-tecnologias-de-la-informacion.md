@@ -7,6 +7,122 @@ materiales: 2, 227, 228, 431, 432, 433, 434
 ---
 # Sistemas y tecnologías de la información | Information systems and technology
 
+- Procesos de negocio | Business process management {procesos-de-negocio-a59}
+  - 1 · Actividad y evento | Business activity {actividad-y-evento}
+    - Actividad manual | Manual task
+    - Actividad automática | Automated task
+    - Evento inicial | Start event
+    - Evento final | End event
+  - 2 · BPMN | Business Process Model and Notation {bpmn-a59}
+    - Compuertas BPMN | BPMN gateways
+      - Exclusiva | Exclusive gateway
+      - Inclusiva | Inclusive gateway
+      - Paralela | Parallel gateway
+      - Basada en eventos | Event-based gateway
+    - Carril | Swimlane
+    - Flujo de secuencia | Sequence flow
+    - Flujo de mensaje | Message flow
+  - 3 · Flujos de trabajo | Workflow {flujos-de-trabajo}
+    - Instancia de proceso | Process instance
+    - Escalamiento | Escalation
+    - Compensación | Compensation
+    - Temporizador | Timer event
+    - Compuerta exclusiva de BPMN | BPMN exclusive gateway {compuerta-exclusiva-de-bpmn}
+    - Compuerta paralela de BPMN | BPMN parallel gateway {compuerta-paralela-de-bpmn}
+  - 4 · Minería de procesos | Process mining {mineria-de-procesos}
+    - Registro de eventos | Event log {registro-de-eventos-a59}
+    - Algoritmo alfa | Alpha algorithm
+    - Heuristics Miner | Heuristics Miner
+    - Inductive Miner | Inductive Miner
+  - 5 · Comprobar conformidad de procesos | Conformance checking {comprobar-conformidad-de-procesos}
+    - Reproducción de tokens | Token replay
+    - Alineamiento de trazas | Trace alignment
+    - Aptitud de reproducción | Replay fitness
+    - Precisión de modelo | Model precision
+- Sistemas empresariales | Enterprise systems
+  - 1 · Datos maestros | Master data {datos-maestros}
+    - Maestro de clientes | Customer master
+    - Maestro de proveedores | Supplier master
+    - Maestro de artículos | Item master
+    - Registro dorado | Golden record
+  - 2 · CRM | Customer relationship management {crm}
+    - Contacto | Contact
+    - Oportunidad | Opportunity
+    - Embudo comercial | Sales funnel
+    - Caso de atención | Support case
+  - 3 · ERP | Enterprise resource planning {erp}
+    - Módulos ERP | ERP modules
+      - Compras | Purchasing
+      - Inventario | Inventory {inventario-a59}
+      - Contabilidad | Accounting
+      - Producción | Production
+      - Ventas | Sales
+      - Recursos humanos | Human resources
+    - MRP | MRP
+    - MRP II | MRP II
+    - Lista de materiales | Bill of materials
+  - 4 · Integración empresarial | Enterprise application integration {integracion-empresarial}
+    - EDI | EDI
+    - EDIFACT | EDIFACT
+    - ANSI X12 | ANSI X12
+    - iPaaS | iPaaS
+  - 5 · Medir consistencia entre módulos | Cross-system consistency {medir-consistencia-entre-modulos}
+    - Conciliación intermodular | Intermodule reconciliation
+    - Duplicación de maestro | Duplicate master record
+    - Desfase de inventario | Inventory discrepancy
+    - Integridad de saldo | Balance integrity
+- Comercio electrónico | E-commerce
+  - 1 · Catálogo de productos | Product catalog {catalogo-de-productos}
+    - Schema.org · Product | Schema.org · Product
+    - SKU | SKU
+    - Variante de producto | Product variant
+    - Categoría de producto | Product category
+  - 2 · Carrito de compra | Shopping cart software {carrito-de-compra}
+    - Schema.org · Offer | Schema.org · Offer
+    - Línea de carrito | Cart line
+    - Cupón de compra | Coupon
+    - Reserva de stock | Stock reservation
+  - 3 · Ciclo de pedido | Order management {ciclo-de-pedido}
+    - Schema.org · Order | Schema.org · Order
+    - Estado de pedido | Order status
+    - Envío parcial | Partial shipment
+    - Devolución | Product return
+  - 4 · Conciliación de pagos | Payment reconciliation {conciliacion-de-pagos}
+    - Schema.org · Invoice | Schema.org · Invoice
+    - Autorización de pago | Payment authorization
+    - Captura de pago | Payment capture
+    - Reembolso | Refund
+  - 5 · Comparar abandono por etapa | Funnel analysis {comparar-abandono-por-etapa}
+    - Tasa de conversión | Conversion rate
+    - Abandono de carrito | Cart abandonment
+    - Abandono de pago | Checkout abandonment
+    - Valor medio de pedido | Average order value
+- Gestión del conocimiento | Knowledge management
+  - 1 · Conocimiento tácito | Tacit knowledge {conocimiento-tacito}
+    - Saber procedimental | Procedural knowledge
+    - Conocimiento explícito | Explicit knowledge
+    - Comunidad de práctica | Community of practice
+    - Tutoría | Mentoring
+  - 2 · Memoria organizacional | Organizational memory {memoria-organizacional}
+    - Memoria de decisiones | Decision memory
+    - Directorio de expertos | Expert directory
+    - Mapa de conocimiento | Knowledge map
+    - Modelo SECI | SECI model
+  - 3 · Repositorios corporativos | Enterprise content management {repositorios-corporativos}
+    - Wiki corporativa | Enterprise wiki
+    - Base de conocimiento | Knowledge base
+    - Gestor documental | Document management system
+    - Portal interno | Intranet portal
+  - 4 · Transformación digital | Digital transformation {transformacion-digital}
+    - Digitalización documental | Digitization
+    - Rediseño de procesos | Process redesign
+    - Gestión del cambio | Change management
+    - Capacidad digital | Digital capability
+  - 5 · Evaluar adopción tecnológica | Technology acceptance model {evaluar-adopcion-tecnologica}
+    - TAM | TAM
+    - UTAUT | UTAUT
+    - Difusión de innovaciones | Diffusion of innovations
+    - Curva de adopción | Adoption curve
 - Servicios de TI | IT service management
   - 1 · Catálogo de servicios | Service catalog {catalogo-de-servicios}
     - Servicio de negocio | Business service
@@ -66,119 +182,3 @@ materiales: 2, 227, 228, 431, 432, 433, 434
     - Nivel de capacidad | Capability level
     - Indicador de gobierno | Governance indicator
     - Brecha de capacidad | Capability gap
-- Sistemas empresariales | Enterprise systems
-  - 1 · Datos maestros | Master data {datos-maestros}
-    - Maestro de clientes | Customer master
-    - Maestro de proveedores | Supplier master
-    - Maestro de artículos | Item master
-    - Registro dorado | Golden record
-  - 2 · CRM | Customer relationship management {crm}
-    - Contacto | Contact
-    - Oportunidad | Opportunity
-    - Embudo comercial | Sales funnel
-    - Caso de atención | Support case
-  - 3 · ERP | Enterprise resource planning {erp}
-    - Módulos ERP | ERP modules
-      - Compras | Purchasing
-      - Inventario | Inventory {inventario-a59}
-      - Contabilidad | Accounting
-      - Producción | Production
-      - Ventas | Sales
-      - Recursos humanos | Human resources
-    - MRP | MRP
-    - MRP II | MRP II
-    - Lista de materiales | Bill of materials
-  - 4 · Integración empresarial | Enterprise application integration {integracion-empresarial}
-    - EDI | EDI
-    - EDIFACT | EDIFACT
-    - ANSI X12 | ANSI X12
-    - iPaaS | iPaaS
-  - 5 · Medir consistencia entre módulos | Cross-system consistency {medir-consistencia-entre-modulos}
-    - Conciliación intermodular | Intermodule reconciliation
-    - Duplicación de maestro | Duplicate master record
-    - Desfase de inventario | Inventory discrepancy
-    - Integridad de saldo | Balance integrity
-- Procesos de negocio | Business process management {procesos-de-negocio-a59}
-  - 1 · Actividad y evento | Business activity {actividad-y-evento}
-    - Actividad manual | Manual task
-    - Actividad automática | Automated task
-    - Evento inicial | Start event
-    - Evento final | End event
-  - 2 · BPMN | Business Process Model and Notation {bpmn-a59}
-    - Compuertas BPMN | BPMN gateways
-      - Exclusiva | Exclusive gateway
-      - Inclusiva | Inclusive gateway
-      - Paralela | Parallel gateway
-      - Basada en eventos | Event-based gateway
-    - Carril | Swimlane
-    - Flujo de secuencia | Sequence flow
-    - Flujo de mensaje | Message flow
-  - 3 · Flujos de trabajo | Workflow {flujos-de-trabajo}
-    - Instancia de proceso | Process instance
-    - Escalamiento | Escalation
-    - Compensación | Compensation
-    - Temporizador | Timer event
-    - Compuerta exclusiva de BPMN | BPMN exclusive gateway {compuerta-exclusiva-de-bpmn}
-    - Compuerta paralela de BPMN | BPMN parallel gateway {compuerta-paralela-de-bpmn}
-  - 4 · Minería de procesos | Process mining {mineria-de-procesos}
-    - Registro de eventos | Event log {registro-de-eventos-a59}
-    - Algoritmo alfa | Alpha algorithm
-    - Heuristics Miner | Heuristics Miner
-    - Inductive Miner | Inductive Miner
-  - 5 · Comprobar conformidad de procesos | Conformance checking {comprobar-conformidad-de-procesos}
-    - Reproducción de tokens | Token replay
-    - Alineamiento de trazas | Trace alignment
-    - Aptitud de reproducción | Replay fitness
-    - Precisión de modelo | Model precision
-- Comercio electrónico | E-commerce
-  - 1 · Catálogo de productos | Product catalog {catalogo-de-productos}
-    - Schema.org · Product | Schema.org · Product
-    - SKU | SKU
-    - Variante de producto | Product variant
-    - Categoría de producto | Product category
-  - 2 · Carrito de compra | Shopping cart software {carrito-de-compra}
-    - Schema.org · Offer | Schema.org · Offer
-    - Línea de carrito | Cart line
-    - Cupón de compra | Coupon
-    - Reserva de stock | Stock reservation
-  - 3 · Ciclo de pedido | Order management {ciclo-de-pedido}
-    - Schema.org · Order | Schema.org · Order
-    - Estado de pedido | Order status
-    - Envío parcial | Partial shipment
-    - Devolución | Product return
-  - 4 · Conciliación de pagos | Payment reconciliation {conciliacion-de-pagos}
-    - Schema.org · Invoice | Schema.org · Invoice
-    - Autorización de pago | Payment authorization
-    - Captura de pago | Payment capture
-    - Reembolso | Refund
-  - 5 · Comparar abandono por etapa | Funnel analysis {comparar-abandono-por-etapa}
-    - Tasa de conversión | Conversion rate
-    - Abandono de carrito | Cart abandonment
-    - Abandono de pago | Checkout abandonment
-    - Valor medio de pedido | Average order value
-- Gestión del conocimiento | Knowledge management
-  - 1 · Conocimiento tácito | Tacit knowledge {conocimiento-tacito}
-    - Saber procedimental | Procedural knowledge
-    - Conocimiento explícito | Explicit knowledge
-    - Comunidad de práctica | Community of practice
-    - Tutoría | Mentoring
-  - 2 · Memoria organizacional | Organizational memory {memoria-organizacional}
-    - Memoria de decisiones | Decision memory
-    - Directorio de expertos | Expert directory
-    - Mapa de conocimiento | Knowledge map
-    - Modelo SECI | SECI model
-  - 3 · Repositorios corporativos | Enterprise content management {repositorios-corporativos}
-    - Wiki corporativa | Enterprise wiki
-    - Base de conocimiento | Knowledge base
-    - Gestor documental | Document management system
-    - Portal interno | Intranet portal
-  - 4 · Transformación digital | Digital transformation {transformacion-digital}
-    - Digitalización documental | Digitization
-    - Rediseño de procesos | Process redesign
-    - Gestión del cambio | Change management
-    - Capacidad digital | Digital capability
-  - 5 · Evaluar adopción tecnológica | Technology acceptance model {evaluar-adopcion-tecnologica}
-    - TAM | TAM
-    - UTAUT | UTAUT
-    - Difusión de innovaciones | Diffusion of innovations
-    - Curva de adopción | Adoption curve

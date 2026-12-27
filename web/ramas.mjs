@@ -12,6 +12,33 @@ const ramas = {
   'ciberseguridad':['#b12065','#fa80bc','M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6'],
   'tecnologia-y-personas':['#486274','#aac4da','M13 7a4 4 0 1 0-8 0 4 4 0 1 0 8 0M2 21v-2a7 6 0 0 1 14 0v2M17 4q6 3 0 7m1 3q4 1 4 7']
 }
+// Seis ejes de navegación; las subramas heredan su identidad por afinidad.
+Object.assign(ramas, {
+  'atlas-fundamentos':ramas['fundamentos-filosoficos-y-matematicos'],
+  'atlas-disciplinas':ramas['sistemas-redes-y-almacenamiento'],
+  'atlas-transversales':ramas['inteligencia-artificial-y-aprendizaje'],
+  'atlas-aplicaciones':ramas['interaccion-graficos-y-medios'],
+  'atlas-tecnologias':ramas['fisica-electronica-y-arquitectura'],
+  'atlas-investigacion':ramas['sociedad-informacion-e-investigacion'],
+  'atlas-cs':ramas['programacion-algoritmos-y-teoria'],
+  'atlas-ce':ramas['fisica-electronica-y-arquitectura'],
+  'atlas-se':ramas['ingenieria-de-software-infraestructura-y-datos'],
+  'atlas-is':ramas['sistemas-redes-y-almacenamiento'],
+  'atlas-it':ramas['interaccion-graficos-y-medios'],
+  'atlas-ds':ramas['fundamentos-filosoficos-y-matematicos'],
+  'atlas-csec':ramas['ciberseguridad'],
+  'atlas-ia':ramas['inteligencia-artificial-y-aprendizaje'],
+  'atlas-realidad':ramas['sistemas-fisicos-y-ciencias-interdisciplinarias'],
+  'atlas-filosofia':ramas['sociedad-informacion-e-investigacion'],
+  'atlas-logica':ramas['fundamentos-filosoficos-y-matematicos'],
+  'atlas-matematicas':ramas['fundamentos-filosoficos-y-matematicos'],
+  'atlas-informacion':ramas['ingenieria-de-software-infraestructura-y-datos'],
+  'atlas-computacion-formal':ramas['programacion-algoritmos-y-teoria'],
+  'atlas-ingenieria-sistemas':ramas['sistemas-redes-y-almacenamiento'],
+  'atlas-interaccion':ramas['interaccion-graficos-y-medios'],
+  'atlas-interdisciplinaria':ramas['sistemas-fisicos-y-ciencias-interdisciplinarias'],
+  'atlas-sociedad':ramas['tecnologia-y-personas']
+})
 export const colorRama=(id,oscuro)=>ramas[id]?.[oscuro?1:0]||'#738699'
 export function iconoRama(id) {
   const rama=ramas[id]

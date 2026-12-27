@@ -129,32 +129,6 @@ materiales: 222, 229, 253, 416, 421
     - Gatling | Gatling
     - JMeter | JMeter
     - Vegeta | Vegeta
-- Capacidad | Capacity planning
-  - 1 · Carga ofrecida | Offered load {carga-ofrecida}
-    - Solicitudes por segundo | Requests per second
-    - Clientes concurrentes | Concurrent users
-    - Perfil de llegada | Arrival profile
-    - Mezcla de operaciones | Operation mix
-  - 2 · Saturación | Saturation {saturacion}
-    - Punto de rodilla | Knee point
-    - Cola creciente | Queue buildup
-    - Límite de caudal | Throughput bound
-    - Contención de recurso | Resource contention
-  - 3 · Demanda máxima | Peak demand {demanda-maxima}
-    - Demanda pico | Peak demand
-    - Factor de pico | Peak factor
-    - Envolvente de tráfico | Traffic envelope
-    - Demanda estacional | Seasonal demand
-  - 4 · Elasticidad de recursos | Resource elasticity {elasticidad-de-recursos}
-    - Escalado horizontal | Horizontal scaling
-    - Escalado vertical | Vertical scaling
-    - Retardo de aprovisionamiento | Provisioning delay
-    - Histéresis de escalado | Scaling hysteresis
-  - 5 · Estimar margen de capacidad | Capacity headroom {estimar-margen-de-capacidad}
-    - Reserva operativa | Capacity reserve
-    - Carga sostenible | Sustainable load
-    - Capacidad N+1 | N+1 capacity
-    - Margen ante ráfagas | Burst headroom
 - Diagnóstico del rendimiento | Performance analysis
   - 1 · Contadores de recursos | Resource counters {contadores-de-recursos}
     - Método USE | USE method
@@ -189,3 +163,29 @@ materiales: 222, 229, 253, 416, 421
     - Saturación de disco | Disk saturation
     - Contención de bloqueo | Lock contention
     - Espera de red | Network wait
+- Capacidad | Capacity planning
+  - 1 · Carga ofrecida | Offered load {carga-ofrecida}
+    - Solicitudes por segundo | Requests per second
+    - Clientes concurrentes | Concurrent users
+    - Perfil de llegada | Arrival profile
+    - Mezcla de operaciones | Operation mix
+  - 2 · Saturación | Saturation {saturacion}
+    - Punto de rodilla | Knee point
+    - Cola creciente | Queue buildup
+    - Límite de caudal | Throughput bound
+    - Contención de recurso | Resource contention
+  - 3 · Demanda máxima | Peak demand {demanda-maxima}
+    - Demanda pico | Peak demand
+    - Factor de pico | Peak factor
+    - Envolvente de tráfico | Traffic envelope
+    - Demanda estacional | Seasonal demand
+  - 4 · Elasticidad de recursos | Resource elasticity {elasticidad-de-recursos}
+    - Escalado horizontal | Horizontal scaling
+    - Escalado vertical | Vertical scaling
+    - Retardo de aprovisionamiento | Provisioning delay
+    - Histéresis de escalado | Scaling hysteresis
+  - 5 · Estimar margen de capacidad | Capacity headroom {estimar-margen-de-capacidad}
+    - Reserva operativa | Capacity reserve
+    - Carga sostenible | Sustainable load
+    - Capacidad N+1 | N+1 capacity
+    - Margen ante ráfagas | Burst headroom

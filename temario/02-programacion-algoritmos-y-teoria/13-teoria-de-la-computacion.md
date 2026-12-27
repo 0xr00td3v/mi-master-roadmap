@@ -98,7 +98,7 @@ materiales: 80, 51, 68, 197
     - Reducción muchos a uno | Many-one reduction
     - Reducción de Turing | Turing reduction
     - Propiedad extensional | Extensional property
-    - Reducción | Reduction (complexity)
+    - Reducción | Reduction (complexity) {reduccion-reducciones-y-teorema-de-rice}
     - Teorema de Rice | Rice's theorem
     - Décimo problema de Hilbert | Hilbert's tenth problem
   - 5 · Clasificar problemas de programas | Classifying problems about programs {clasificar-problemas-de-programas}

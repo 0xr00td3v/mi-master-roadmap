@@ -3,202 +3,97 @@ area: 08
 base: 05, 06, 07
 nota: Si vas a implementar los métodos, cursa también 10.
 prueba: Ajusta una recta por mínimos cuadrados y descenso de gradiente. Compara error, iteraciones y tiempo con distintas escalas.
-materiales: 71, 72, 76, 171, 83, 341, 342, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387
+materiales: 71, 72, 76, 171, 83, 341, 342, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 849, 835, 811, 861, 855, 812
 ---
-# Optimización y computación científica | Optimization and scientific computing
+# Optimización matemática | Mathematical optimization {optimizacion-y-computacion-cientifica}
 
-- Optimización continua | Continuous optimization
+- Optimización continua | Continuous optimization {optimizacion-continua}
   - 1 · Objetivo y restricciones | Objective function and constraints {objetivo-y-restricciones}
-    - Región factible | Feasible region
-    - Óptimo local | Local optimum
-    - Optimización | Mathematical optimization
+    - Región factible | Feasible region {region-factible}
+    - Óptimo local | Local optimum {optimo-local}
+    - Optimización | Mathematical optimization {optimizacion}
       - Multiplicadores de Lagrange | Lagrange multiplier {multiplicadores-de-lagrange-optimizacion}
-      - Optimización convexa | Convex optimization
-      - Descenso del gradiente | Gradient descent
-    - Programación lineal | Linear programming
+      - Optimización convexa | Convex optimization {optimizacion-convexa}
+      - Descenso del gradiente | Gradient descent {descenso-del-gradiente}
+    - Programación lineal | Linear programming {programacion-lineal}
   - 2 · Descenso de gradiente | Gradient descent {descenso-de-gradiente}
-    - Paso fijo | Fixed step size
-    - Regla de Armijo | Armijo rule
-    - Condiciones de Wolfe | Wolfe conditions
-    - Optimización matemática | Mathematical optimization
-    - Método de punto interior | Interior-point method
+    - Paso fijo | Fixed step size {paso-fijo}
+    - Regla de Armijo | Armijo rule {regla-de-armijo}
+    - Condiciones de Wolfe | Wolfe conditions {condiciones-de-wolfe}
+    - Optimización matemática | Mathematical optimization {optimizacion-matematica}
+    - Método de punto interior | Interior-point method {metodo-de-punto-interior}
   - 3 · Convexidad y suavidad | Convexity and smoothness {convexidad-y-suavidad}
-    - Convexidad fuerte | Strong convexity
-    - Gradiente Lipschitz | Lipschitz gradient
-    - Conjunto convexo | Convex set
-    - Función convexa | Convex function
-    - Método de Newton en optimización | Newton's method in optimization
-    - Métodos cuasi-Newton | Quasi-Newton method
-      - BFGS | Broyden–Fletcher–Goldfarb–Shanno algorithm
+    - Convexidad fuerte | Strong convexity {convexidad-fuerte}
+    - Gradiente Lipschitz | Lipschitz gradient {gradiente-lipschitz}
+    - Conjunto convexo | Convex set {conjunto-convexo}
+    - Función convexa | Convex function {funcion-convexa}
+    - Método de Newton en optimización | Newton's method in optimization {metodo-de-newton-en-optimizacion}
+    - Métodos cuasi-Newton | Quasi-Newton method {metodos-cuasi-newton}
+      - BFGS | Broyden–Fletcher–Goldfarb–Shanno algorithm {bfgs}
     - Desigualdad de primer orden de convexidad | First-order convexity condition {desigualdad-de-primer-orden-de-convexidad}
     - Criterio hessiano de convexidad | Second-order convexity condition {criterio-hessiano-de-convexidad}
   - 4 · Dualidad y condiciones KKT | Duality and KKT conditions {dualidad-y-condiciones-kkt}
-    - Dualidad débil | Weak duality
-    - Condición de Slater | Slater's condition
-    - Holgura complementaria | Complementary slackness
-    - Condiciones de Karush-Kuhn-Tucker | Karush–Kuhn–Tucker conditions
-    - Dualidad lagrangiana | Duality (optimization)
+    - Dualidad débil | Weak duality {dualidad-debil}
+    - Condición de Slater | Slater's condition {condicion-de-slater}
+    - Holgura complementaria | Complementary slackness {holgura-complementaria}
+    - Condiciones de Karush-Kuhn-Tucker | Karush–Kuhn–Tucker conditions {condiciones-de-karush-kuhn-tucker}
+    - Dualidad lagrangiana | Duality (optimization) {dualidad-lagrangiana}
   - 5 · Contrastar tasas de convergencia | Rates of convergence {contrastar-tasas-de-convergencia}
-    - Descenso acelerado de Nesterov | Nesterov acceleration
-    - Método de subgradientes | Subgradient method
-    - Tasa sublineal | Sublinear convergence
-    - Búsqueda lineal | Line search
-- Optimización discreta | Discrete optimization
+    - Descenso acelerado de Nesterov | Nesterov acceleration {descenso-acelerado-de-nesterov}
+    - Método de subgradientes | Subgradient method {metodo-de-subgradientes}
+    - Tasa sublineal | Sublinear convergence {tasa-sublineal}
+    - Búsqueda lineal | Line search {busqueda-lineal}
+
+- Optimización discreta | Discrete optimization {optimizacion-discreta}
   - 1 · Variables binarias | Binary variables {variables-binarias}
-    - Restricción indicadora | Indicator constraint
-    - Variable de decisión | Decision variable
-    - Modelo mochila | Knapsack problem
+    - Restricción indicadora | Indicator constraint {restriccion-indicadora}
+    - Variable de decisión | Decision variable {variable-de-decision}
+    - Modelo mochila | Knapsack problem {modelo-mochila}
   - 2 · Programación lineal | Linear programming {programacion-lineal-optimizacion-discreta}
-    - Forma estándar | Standard form
-    - Variable de holgura | Slack variable
-    - Optimización combinatoria | Combinatorial optimization
-    - Algoritmo símplex | Simplex algorithm
-    - Programación lineal entera | Integer programming
+    - Forma estándar | Standard form {forma-estandar}
+    - Variable de holgura | Slack variable {variable-de-holgura}
+    - Optimización combinatoria | Combinatorial optimization {optimizacion-combinatoria}
+    - Algoritmo símplex | Simplex algorithm {algoritmo-simplex}
+    - Programación lineal entera | Integer programming {programacion-lineal-entera}
   - 3 · Programación entera | Integer programming {programacion-entera}
-    - Ramificación por coste | Cost branching
-    - Formulación mixta | Mixed-integer programming
-    - Problema de asignación | Assignment problem
+    - Ramificación por coste | Cost branching {ramificacion-por-coste}
+    - Formulación mixta | Mixed-integer programming {formulacion-mixta}
+    - Problema de asignación | Assignment problem {problema-de-asignacion}
   - 4 · Relajaciones y cortes | Relaxations and cutting planes {relajaciones-y-cortes}
-    - Corte de Gomory | Gomory cut
-    - Relajación lagrangiana | Lagrangian relaxation
-    - Branch and cut | Branch and cut
-    - Ramificación y acotación | Branch and bound
-    - Planos de corte | Cutting-plane method
+    - Corte de Gomory | Gomory cut {corte-de-gomory}
+    - Relajación lagrangiana | Lagrangian relaxation {relajacion-lagrangiana}
+    - Branch and cut | Branch and cut {branch-and-cut}
+    - Ramificación y acotación | Branch and bound {ramificacion-y-acotacion}
+    - Planos de corte | Cutting-plane method {planos-de-corte}
   - 5 · Medir brechas de integralidad | Integrality gap {medir-brechas-de-integralidad}
-    - Brecha absoluta | Absolute gap
-    - Brecha relativa | Relative gap
-    - Redondeo aleatorio | Randomized rounding
-    - Metaheurística | Metaheuristic
-- Métodos numéricos | Numerical methods
-  - 1 · Error absoluto y relativo | Absolute and relative error {error-absoluto-y-relativo}
-    - Error absoluto | Absolute error
-    - Error relativo | Relative error
-    - Análisis numérico | Numerical analysis
-  - 2 · Bisección y Newton | Bisection and Newton method {biseccion-y-newton}
-    - Método de la secante | Secant method
-    - Regula falsi | Regula falsi
-    - Método de Newton | Newton's method
-    - Método de bisección | Bisection method
-  - 3 · Interpolación y splines | Interpolation and splines {interpolacion-y-splines}
-    - Interpolación de Lagrange | Lagrange polynomial
-    - Spline cúbico | Cubic spline
-    - Integración numérica | Numerical integration
-    - Aritmética de coma flotante | Floating-point arithmetic
-    - Interpolación polinómica | Polynomial interpolation
-    - Spline | Spline (mathematics)
-  - 4 · Estabilidad hacia atrás | Backward stability {estabilidad-hacia-atras}
-    - Análisis hacia atrás | Backward error analysis
-    - Error de representación | Representation error
-    - Cancelación catastrófica | Catastrophic cancellation
-    - Estabilidad numérica | Numerical stability
-    - Fenómeno de Runge | Runge's phenomenon
-  - 5 · Diseñar un ensayo de precisión | Numerical accuracy testing {disenar-un-ensayo-de-precision}
-    - ULP | ULP
-    - Épsilon de máquina | Machine epsilon
-    - Referencia multiprecisión | Multiprecision reference
-- Álgebra numérica | Numerical linear algebra
-  - 1 · Matrices dispersas | Sparse matrices {matrices-dispersas}
-    - Formato CSR | Compressed sparse row
-    - Formato CSC | Compressed sparse column
-    - Formato COO | Coordinate list
-    - Álgebra lineal numérica | Numerical linear algebra
-  - 2 · Jacobi y Gauss-Seidel | Jacobi and Gauss-Seidel methods {jacobi-y-gauss-seidel}
-    - Relajación sucesiva | Successive over-relaxation
-    - Radio espectral | Spectral radius
-    - Método de Jacobi | Jacobi method
-    - Método de Gauss-Seidel | Gauss–Seidel method
-  - 3 · Gradiente conjugado | Conjugate gradient method {gradiente-conjugado}
-    - Subespacio de Krylov | Krylov subspace
-    - Direcciones conjugadas | Conjugate directions
-    - Método del gradiente conjugado | Conjugate gradient method
-  - 4 · Precondicionamiento | Preconditioning {precondicionamiento}
-    - ILU | ILU
-    - Cholesky incompleta | Incomplete Cholesky factorization
-    - AMG | AMG
-    - Precondicionador | Preconditioner
-  - 5 · Comparar escalabilidad de solvers | Scalability of linear solvers {comparar-escalabilidad-de-solvers}
-    - GMRES | Generalized minimal residual method
-    - BiCGSTAB | BiCGSTAB
-    - PETSc | PETSc
-    - Algoritmo QR | QR algorithm
-    - Método de Lanczos | Lanczos algorithm
-- Simulación | Simulation
-  - 1 · Modelo y parámetros | Model and parameters {modelo-y-parametros}
-    - Condiciones de frontera | Boundary conditions
-    - Parámetro libre | Free parameter
-    - Simulación por computadora | Computer simulation
-    - Simulación basada en agentes | Agent-based model
-  - 2 · Integración de Euler | Euler method {integracion-de-euler}
-    - Euler explícito | Forward Euler
-    - Error local de truncamiento | Local truncation error
-    - Método de Euler | Euler method
-    - Integrador simpléctico | Symplectic integrator
-  - 3 · Runge-Kutta | Runge-Kutta methods {runge-kutta}
-    - RK4 | RK4
-    - Dormand-Prince | Dormand-Prince
-    - Runge-Kutta-Fehlberg | Runge-Kutta-Fehlberg
-    - Métodos de Runge-Kutta | Runge–Kutta methods
-  - 4 · Diferencias y elementos finitos | Finite difference and finite element methods {diferencias-y-elementos-finitos}
-    - Condición CFL | Courant–Friedrichs–Lewy condition
-    - Método de Galerkin | Galerkin method
-    - Método de diferencias finitas | Finite difference method
-    - Método de elementos finitos | Finite element method
-    - Método de volúmenes finitos | Finite volume method
-  - 5 · Validar convergencia de malla | Mesh convergence study {validar-convergencia-de-malla}
-    - Extrapolación de Richardson | Richardson extrapolation
-    - Refinamiento adaptativo | Adaptive mesh refinement
-    - Orden observado | Observed order
-    - Simulación de eventos discretos | Discrete-event simulation
-- Monte Carlo | Monte Carlo methods
-  - 1 · Números pseudoaleatorios | Pseudorandom number generators {numeros-pseudoaleatorios}
-    - Semilla aleatoria | Random seed
-    - PCG | PCG {pcg-a08}
-    - Mersenne Twister | Mersenne Twister {mersenne-twister-a08}
-    - Generador de números pseudoaleatorios | Pseudorandom number generator
-  - 2 · Integración por muestreo | Monte Carlo integration {integracion-por-muestreo}
-    - Muestreo uniforme | Uniform sampling
-    - Transformada inversa | Inverse transform sampling
-    - Método de Montecarlo | Monte Carlo method
-  - 3 · Reducción de varianza | Variance reduction {reduccion-de-varianza}
-    - Variables antitéticas | Antithetic variates
-    - Variables de control | Control variates
-    - Muestreo por importancia | Importance sampling
-    - Muestreo por rechazo | Rejection sampling
-    - Secuencias de baja discrepancia | Low-discrepancy sequence
-    - Par de muestras antitéticas | Antithetic sample pair {par-de-muestras-antiteticas}
-    - Coeficiente óptimo de una variable de control | Optimal control variate coefficient {coeficiente-optimo-de-una-variable-de-control}
-  - 4 · Muestreo por cadenas de Markov | Markov chain Monte Carlo {muestreo-por-cadenas-de-markov}
-    - Metropolis-Hastings | Metropolis-Hastings
-    - Muestreo de Gibbs | Gibbs sampling {muestreo-de-gibbs-a08}
-    - Monte Carlo hamiltoniano | Hamiltonian Monte Carlo
-    - Algoritmo de Metropolis-Hastings | Metropolis–Hastings algorithm
-  - 5 · Comparar diagnósticos de convergencia | MCMC convergence diagnostics {comparar-diagnosticos-de-convergencia}
-    - R-hat | R-hat
-    - Tamaño efectivo de muestra | Effective sample size
-    - Autocorrelación integrada | Integrated autocorrelation time
-- Optimización experimental | Experimental optimization
+    - Brecha absoluta | Absolute gap {brecha-absoluta}
+    - Brecha relativa | Relative gap {brecha-relativa}
+    - Redondeo aleatorio | Randomized rounding {redondeo-aleatorio}
+    - Metaheurística | Metaheuristic {metaheuristica}
+
+- Optimización experimental | Experimental optimization {optimizacion-experimental}
   - 1 · Búsqueda en rejilla | Grid search {busqueda-en-rejilla}
-    - Diseño factorial | Factorial experiment
-    - Rejilla logarítmica | Logarithmic grid
-    - Diseño de experimentos | Design of experiments
+    - Diseño factorial | Factorial experiment {diseno-factorial}
+    - Rejilla logarítmica | Logarithmic grid {rejilla-logaritmica}
+    - Diseño de experimentos | Design of experiments {diseno-de-experimentos}
   - 2 · Búsqueda aleatoria | Random search {busqueda-aleatoria}
-    - Muestreo de Sobol | Sobol sequence
-    - Serie de Halton | Halton sequence
-    - Búsqueda de presupuesto fijo | Fixed-budget search
-    - Hipercubo latino | Latin hypercube sampling
+    - Muestreo de Sobol | Sobol sequence {muestreo-de-sobol}
+    - Serie de Halton | Halton sequence {serie-de-halton}
+    - Búsqueda de presupuesto fijo | Fixed-budget search {busqueda-de-presupuesto-fijo}
+    - Hipercubo latino | Latin hypercube sampling {hipercubo-latino}
   - 3 · Modelos sustitutos | Surrogate models {modelos-sustitutos}
-    - Kriging | Kriging
-    - Bosque sustituto | Random forest surrogate
-    - TPE | TPE
-    - Proceso gaussiano como sustituto | Surrogate model
+    - Kriging | Kriging {kriging}
+    - Bosque sustituto | Random forest surrogate {bosque-sustituto}
+    - TPE | TPE {tpe}
+    - Proceso gaussiano como sustituto | Surrogate model {proceso-gaussiano-como-sustituto}
   - 4 · Optimización bayesiana | Bayesian optimization {optimizacion-bayesiana}
-    - Mejora esperada | Expected improvement
-    - Probabilidad de mejora | Probability of improvement
-    - GP-UCB | GP-UCB
-    - Optimización de hiperparámetros | Hyperparameter optimization
-    - Función de adquisición | Bayesian optimization
-    - Optimización caja negra | Derivative-free optimization
+    - Mejora esperada | Expected improvement {mejora-esperada}
+    - Probabilidad de mejora | Probability of improvement {probabilidad-de-mejora}
+    - GP-UCB | GP-UCB {gp-ucb}
+    - Optimización de hiperparámetros | Hyperparameter optimization {optimizacion-de-hiperparametros}
+    - Función de adquisición | Bayesian optimization {funcion-de-adquisicion}
+    - Optimización caja negra | Derivative-free optimization {optimizacion-caja-negra}
   - 5 · Evaluar coste de exploración | Exploration cost {evaluar-coste-de-exploracion}
-    - Arrepentimiento simple | Simple regret
-    - Arrepentimiento acumulado | Cumulative regret
-    - Hyperband | Hyperband
+    - Arrepentimiento simple | Simple regret {arrepentimiento-simple}
+    - Arrepentimiento acumulado | Cumulative regret {arrepentimiento-acumulado}
+    - Hyperband | Hyperband {hyperband}

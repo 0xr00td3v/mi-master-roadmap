@@ -1,9 +1,12 @@
-import { grafo, colorDe, controles } from './grafo.mjs'
+import { grafo, controles } from './grafo.mjs'
+import { colorRama } from './ramas.mjs'
+import { ejeDe } from './jerarquia.mjs'
 import { indexar, explorar, ordenar } from './red.mjs'
+import { historialDe, botonesHistorial, controlesHistorial } from './historial-nodos.mjs'
 
 let indice
 const modos = {
-  global: 'Todas las áreas', local: 'Entorno local', bases: 'Prerrequisitos',
+  global: 'Relaciones entre áreas', local: 'Entorno local', bases: 'Prerrequisitos',
   usos: 'Aplicaciones', cruces: 'Entre disciplinas', historia: 'Historia y origen'
 }
 
@@ -11,7 +14,7 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
   const { temas: T, fuentes: F, red } = D
   indice ??= indexar(T, red.aristas)
   const q = new URLSearchParams(location.hash.split('?')[1])
-  const valido = (obj, campo) => Object.hasOwn(obj, q.get(campo)) ? q.get(campo) : ''
+  const valido = (obj, campo) => q.has(campo) && Object.hasOwn(obj, q.get(campo)) ? q.get(campo) : ''
   const vista = valido(modos, 'vista') || (q.has('tema') ? 'local' : 'global')
   const global = vista === 'global'
   const tema = valido(T, 'tema') || (vista === 'historia' ? 'alan-turing' : 'autoatencion')
@@ -19,17 +22,22 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
   const profundidad = [1,2,3,4,5].find(i => i === Number(q.get('saltos'))) || 1
   const sugeridas = q.get('sugeridas') === '1'
   const estado = { tema, vista, area, nivel, profundidad, sugeridas }
-  const filas = explorar(indice, estado)
+  const ejes=T[D.raiz].h
+  const eje=global && ejes.includes(q.get('eje')) ? q.get('eje') : ''
+  const categoria=k=>ejeDe(T,D.raiz,k)
+  const oscuro=['noche','oled'].includes(document.documentElement.dataset.tema)
+  const color=k=>colorRama(categoria(k),oscuro)
+  const filas = explorar(indice, estado).filter(e=>!eje || categoria(e.a)===eje || categoria(e.b)===eje)
   const url = cambios => '#/-/red?' + new URLSearchParams({
-    tema, vista, area, nivel, saltos: profundidad, sugeridas: Number(sugeridas), ...cambios
+    tema, vista, area, nivel, eje, saltos: profundidad, sugeridas: Number(sugeridas), ...cambios
   }).toString()
-  const centrar = k => url({ tema: k, vista: 'local', area: '', nivel: '', saltos: 1 })
-  const nombre = k => T[k].k === 'area' ? T[k].a + ' · ' + T[k].t : T[k].t
+  const centrar = k => url({ tema: k, vista: 'local', area: '', nivel: '', eje:'', saltos: 1 })
+  const nombre = k => T[k].k === 'area' ? (T[k].orden_area || T[k].a) + ' · ' + T[k].t : T[k].t
   const foco = k => `<a href="${centrar(k)}" title="Centrar en ${esc(k)}">${esc(nombre(k))}</a>`
   const fuente = id => `<a href="${esc(F[id].u)}" target="_blank" rel="noreferrer">${esc(F[id].t)}</a>`
   const control = (id, label, opciones, valor) => `<label>${label}
     <select data-campo="${id}">${opciones.map(([v, t]) => `<option value="${v}" ${v === valor ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`
-  const todos = Object.entries(AREA).sort().map(([id, k]) => [id, nombre(k)])
+  const todos = D.orden.filter(k=>T[k].k==='area').map(k=>[T[k].a,nombre(k)])
   const ruta = ordenar(indice, tema, sugeridas)
   const estricta = new Set(ordenar(indice, tema, false))
   const pasos = ruta.map(k => `<li>${foco(k)} ${estricta.has(k) ? '' : '<small>opcional</small>'}</li>`)
@@ -44,31 +52,40 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
   const ejemplos = muestras.filter(k => T[k]).map(k =>
     `<a href="${url({ tema:k, vista:global ? 'local' : vista, area:'', nivel:'' })}">${esc(nombre(k))}</a>`)
   pagina.innerHTML = `<section class="red">
-    <h1>Red de conocimiento</h1>
+    <div class="red-cabecera"><h1>Red de conocimiento</h1>${botonesHistorial}</div>
+    <nav class="mapa-modos" aria-label="Modo de gráfico">
+      <a href="#/-/red?vista=jerarquica${global?'':'&tema='+encodeURIComponent(tema)}">Jerarquía</a>
+      <a href="#/-/red?vista=global" aria-current="page">Relaciones libres</a>
+    </nav>
     ${document.body.dataset.local ? '<p><a href="#/-/red?personal=1">Explorar la red de apuntes</a></p>' : ''}
     <form class="red-busca"><input type="search" aria-label="Centrar en un tema" placeholder="Buscar por tema, nombre en inglés o identificador…" autocomplete="off">
     <div aria-live="polite"></div></form>
     <div class="red-filtros">
     ${control('vista','Vista',Object.entries(modos),vista)}
     ${control('area','Área',[['','Todas'], ...todos],area)}
+    ${global ? control('eje','Categoría',[['','Todas'], ...ejes.map(k=>[k,T[k].t])],eje) : ''}
     ${global ? '' : control('nivel','Nivel',[['','Todos'], ...Object.entries(D.niveles)],nivel)
       + control('saltos','Saltos',[1,2,3,4,5].map(x => [x,x]),profundidad)}
     ${['bases','usos'].includes(vista) ? `<label><input type="checkbox" ${sugeridas ? 'checked' : ''}> Incluir sugerencias</label>` : ''}
     </div>
     <p class="red-pistas">Explorar · ${ejemplos.join(' · ')}</p>
-    ${global ? '<h2>Aplicaciones y bases entre áreas</h2>' : `<h2>${esc(nombre(tema))}</h2>
+     ${global ? '<h2>Relaciones entre áreas</h2><p class="red-info">La posición responde a las conexiones; el color indica la categoría principal de cada área.</p>' : `<h2>${esc(nombre(tema))}</h2>
     <p>${enlace(tema,'Abrir en el temario')} · ${[...new Set(contexto)].map(foco).join(' · ')} · <a href="${url({vista:'bases',area:'',nivel:''})}">Ver requisitos</a>
     ${progresion ? ` · <a href="${progresion}">Del nivel básico a investigación · ${esc(nombre(bloque))}</a>` : ''}</p>`}
     ${vista === 'bases' ? `<h3>Orden de estudio completo</h3>
     ${ruta.length > 1 ? `<ol class="red-pasos">${pasos.join('')}</ol><small>Incluye el destino. Los filtros del mapa no recortan este orden.</small>` :
       '<p>Sin requisitos registrados para este tema. Puedes consultar su área o su nivel.</p>'}` : ''}
-    <h3>${filas.length} relaciones ${area || (!global && nivel) ? `· <a href="${url({area:'',nivel:''})}">Quitar filtros</a>` : ''}</h3>
+    <h3>${filas.length} relaciones ${area || eje || (!global && nivel) ? `· <a href="${url({area:'',nivel:'',eje:''})}">Quitar filtros</a>` : ''}</h3>
+    <ul class="red-leyenda" aria-label="Colores de categorías">${ejes.map(k=>`<li style="--tono:${colorRama(k,oscuro)}"><span aria-hidden="true"></span>${esc(T[k].t)}</li>`).join('')}</ul>
     <div class="red-diagrama" hidden><canvas aria-label="Red interactiva. Todas las relaciones figuran en la lista siguiente."></canvas>
       <div><button aria-label="Acercar">+</button><button aria-label="Alejar">−</button></div></div>
     <details class="fisica" hidden></details><p class="red-info"></p>
     <ol class="red-lista"></ol><button class="red-mas" hidden>Ver más relaciones</button></section>`
 
   const $ = s => pagina.querySelector(s)
+  const historial=historialDe('red')
+  historial.registrar(location.hash)
+  controlesHistorial(pagina,historial,hash=>{location.hash=hash})
   for (const sel of pagina.querySelectorAll('[data-campo]')) {
     sel.onchange = () => { location.hash = url({ [sel.dataset.campo]: sel.value }) }
   }
@@ -108,11 +125,11 @@ export function explorador(pagina, D, AREA, esc, norm, enlace) {
   if (!ids.size) return null
   $('.red-diagrama').hidden = false
   const nodos = [...ids].map(id => ({
-    id, label: global ? T[id].a : nombre(id), r: !global && id === tema ? 9 : 5,
-    color: colorDe(Number(T[id].a || 0))
+    id, label: global ? T[id].t : nombre(id), r: !global && id === tema ? 9 : 5,
+    color: color(id)
   }))
   const dibujo = grafo($('canvas'), { nodos, enlaces, centro: !global && ids.has(tema) ? tema : null,
-    etiquetas: global || ids.size <= 12 ? 'todas' : 'auto', alAbrir: id => { location.hash = centrar(id) } })
+    etiquetas: ids.size <= 12 ? 'todas' : 'auto', alAbrir: id => { location.hash = centrar(id) } })
   $('.red-diagrama button').onclick = () => dibujo.zoom(1.4)
   $('.red-diagrama button:last-child').onclick = () => dibujo.zoom(1/1.4)
   $('.fisica').hidden = false

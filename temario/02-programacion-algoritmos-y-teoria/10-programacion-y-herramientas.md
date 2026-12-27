@@ -20,7 +20,7 @@ materiales: 43, 44, 121, 123, 122, 296, 297, 298, 299, 300, 303, 389, 391, 392
       - Operadores aritméticos | Arithmetic operator
       - Operadores de comparación | Relational operator
       - Operadores lógicos | Logical connective
-      - Evaluación de expresiones | Evaluation strategy
+      - Evaluación de expresiones | Evaluation strategy {evaluacion-de-expresiones-expresion}
       - Efectos secundarios | Side effect (computer science)
   - 2 · Condiciones y bucles | Conditionals and loops {condiciones-y-bucles}
     - Cortocircuito lógico | Short-circuit evaluation

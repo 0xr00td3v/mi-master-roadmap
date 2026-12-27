@@ -78,7 +78,7 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - Precedencia y asociatividad | Order of operations
       - Operadores a nivel de bits | Bitwise operations in C
         - Máscaras de bits | Mask (computing)
-        - Desplazamientos | Bit shift
+        - Desplazamientos | Bit shift {desplazamientos-operadores-a-nivel-de-bits}
       - Operador sizeof | Sizeof
       - Operador coma | Comma operator
       - Operador condicional | Ternary conditional operator
@@ -93,7 +93,7 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - inttypes.h | inttypes.h
     - Especificador de precisión de printf | Printf precision specifier {especificador-de-precision-de-printf}
   - 2 · Funciones y alcance | Functions and scope {funciones-y-alcance}
-    - Funciones | Function (computer programming)
+    - Funciones | Function (computer programming) {funciones-funciones-y-alcance}
       - Declaración y definición | Declaration (computer programming)
       - Prototipo de función | Function prototype
       - Paso por valor | Evaluation strategy
@@ -227,6 +227,90 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
     - Compatibilidad binaria | Binary compatibility
       - Versionado de símbolos | Symbol versioning
       - Interfaz de función foránea | Foreign function interface
+- Texto y números | Text and numbers in C
+  - 1 · Caracteres y terminador | Characters and null terminator {caracteres-y-terminador}
+    - Cadenas en C | C string handling
+      - Cadena terminada en nulo | Null-terminated string
+      - Carácter NUL | Null character
+      - Literal de cadena frente a arreglo | String literal
+    - Funciones de string.h | C string handling
+      - Longitud: strlen | Strlen
+      - Comparación: strcmp y strncmp | Strcmp
+      - Búsqueda: strchr, strrchr y strstr | Strstr
+      - Segmentos: strspn y strcspn | Strspn
+      - Copia: strcpy, strncpy y strlcpy | Strcpy
+      - Concatenación: strcat | Strcat
+      - Partición: strtok | Strtok
+    - Clasificación de caracteres | Ctype.h
+      - isalpha, isdigit e isspace | Ctype.h
+      - toupper y tolower | Ctype.h
+    - Codificación de caracteres | Character encoding
+      - ASCII | ASCII
+      - Unicode | Unicode
+      - UTF-8 | UTF-8
+      - Caracteres anchos | Wide character
+  - 2 · Lectura acotada de líneas | Bounded line reading {lectura-acotada-de-lineas}
+    - Entrada orientada a líneas | Line-oriented input
+      - fgets | C file input/output
+      - getline y getdelim | Getline (POSIX)
+      - Por qué no gets | Gets
+    - Búferes de entrada | Data buffer
+      - Tamaño del búfer | Buffer size
+      - Truncado de líneas largas | Line truncation
+      - Desbordamiento de búfer | Buffer overflow
+    - Estado del flujo | Stream state
+      - feof | End-of-file
+      - ferror y clearerr | C file input/output
+    - Fin de línea | Newline
+      - LF y CRLF | Newline
+  - 3 · Conversión numérica, rangos y errores | Numeric conversion, ranges and errors {conversion-numerica-rangos-y-errores}
+    - Conversión de texto a número | String-to-number conversion
+      - Familia strtol | Strtol
+        - strtol y strtoul | Strtol
+        - strtoll y strtoull | Strtol
+        - strtoimax | Inttypes.h
+      - Familia strtod | Strtod
+      - Por qué no atoi | Atoi
+      - Puntero de fin y entrada sobrante | Strtol end pointer
+    - Errores numéricos | Errno.h
+      - errno | Errno.h
+      - ERANGE | Errno.h
+      - EINVAL | Errno.h
+    - Límites | Limits.h
+      - INT_MIN e INT_MAX | Limits.h
+      - LONG_MAX y UINT_MAX | Limits.h
+      - SIZE_MAX | Stdint.h
+    - Conversión de número a texto | Number-to-string conversion
+      - snprintf | Printf
+      - Redondeo al imprimir | Rounding
+  - 4 · Aritmética con desbordamiento controlado | Overflow-checked arithmetic {aritmetica-con-desbordamiento-controlado}
+    - Desbordamiento de entero | Integer overflow
+      - Desbordamiento con signo | Signed integer overflow
+      - Aritmética modular sin signo | Modular arithmetic
+      - Mezcla de signo y sin signo | Signedness
+    - Comprobaciones | Overflow checking
+      - Comprobación previa | Precondition check
+      - stdckdint.h (C23) | C23 (C standard revision)
+      - __builtin_add_overflow | GCC built-in functions
+    - Aritmética de coma flotante en C | Floating-point arithmetic
+      - Errores de redondeo | Round-off error
+      - NaN e infinito | NaN
+      - fenv.h | Fenv.h
+  - 5 · Probar analizadores con datos generados | Fuzzing parsers with generated data {probar-analizadores-con-datos-generados}
+    - Fuzzing | Fuzzing
+      - libFuzzer | LibFuzzer
+      - AFL++ | American fuzzy lop (software)
+      - Fuzzing guiado por cobertura | Coverage-guided fuzzing
+      - Corpus semilla | Fuzzing corpus
+    - Pruebas basadas en propiedades | Property testing
+      - Pruebas de ida y vuelta | Round-trip testing
+      - Oráculo diferencial | Differential testing
+    - Casos límite de entrada | Edge case
+      - Línea vacía | Empty string
+      - Fin de archivo prematuro | End-of-file
+      - Signos y espacios aislados | Input validation
+      - Números en el límite del rango | Boundary-value analysis
+    - Locale y formato numérico | Locale (computer software)
 - Memoria | Memory in C
   - 1 · Dirección y objeto | Address and object {direccion-y-objeto}
     - Modelo de memoria de C | C memory model
@@ -313,90 +397,6 @@ materiales: 142, 93, 96, 97, 98, 95, 309, 310, 388, 390, 392, 393, 555
       - perf | Perf (Linux)
       - Cachegrind | Cachegrind
       - Microbenchmarks | Microbenchmark
-- Texto y números | Text and numbers in C
-  - 1 · Caracteres y terminador | Characters and null terminator {caracteres-y-terminador}
-    - Cadenas en C | C string handling
-      - Cadena terminada en nulo | Null-terminated string
-      - Carácter NUL | Null character
-      - Literal de cadena frente a arreglo | String literal
-    - Funciones de string.h | C string handling
-      - Longitud: strlen | Strlen
-      - Comparación: strcmp y strncmp | Strcmp
-      - Búsqueda: strchr, strrchr y strstr | Strstr
-      - Segmentos: strspn y strcspn | Strspn
-      - Copia: strcpy, strncpy y strlcpy | Strcpy
-      - Concatenación: strcat | Strcat
-      - Partición: strtok | Strtok
-    - Clasificación de caracteres | Ctype.h
-      - isalpha, isdigit e isspace | Ctype.h
-      - toupper y tolower | Ctype.h
-    - Codificación de caracteres | Character encoding
-      - ASCII | ASCII
-      - Unicode | Unicode
-      - UTF-8 | UTF-8
-      - Caracteres anchos | Wide character
-  - 2 · Lectura acotada de líneas | Bounded line reading {lectura-acotada-de-lineas}
-    - Entrada orientada a líneas | Line-oriented input
-      - fgets | C file input/output
-      - getline y getdelim | Getline (POSIX)
-      - Por qué no gets | Gets
-    - Búferes de entrada | Data buffer
-      - Tamaño del búfer | Buffer size
-      - Truncado de líneas largas | Line truncation
-      - Desbordamiento de búfer | Buffer overflow
-    - Estado del flujo | Stream state
-      - feof | End-of-file
-      - ferror y clearerr | C file input/output
-    - Fin de línea | Newline
-      - LF y CRLF | Newline
-  - 3 · Conversión numérica, rangos y errores | Numeric conversion, ranges and errors {conversion-numerica-rangos-y-errores}
-    - Conversión de texto a número | String-to-number conversion
-      - Familia strtol | Strtol
-        - strtol y strtoul | Strtol
-        - strtoll y strtoull | Strtol
-        - strtoimax | Inttypes.h
-      - Familia strtod | Strtod
-      - Por qué no atoi | Atoi
-      - Puntero de fin y entrada sobrante | Strtol end pointer
-    - Errores numéricos | Errno.h
-      - errno | Errno.h
-      - ERANGE | Errno.h
-      - EINVAL | Errno.h
-    - Límites | Limits.h
-      - INT_MIN e INT_MAX | Limits.h
-      - LONG_MAX y UINT_MAX | Limits.h
-      - SIZE_MAX | Stdint.h
-    - Conversión de número a texto | Number-to-string conversion
-      - snprintf | Printf
-      - Redondeo al imprimir | Rounding
-  - 4 · Aritmética con desbordamiento controlado | Overflow-checked arithmetic {aritmetica-con-desbordamiento-controlado}
-    - Desbordamiento de entero | Integer overflow
-      - Desbordamiento con signo | Signed integer overflow
-      - Aritmética modular sin signo | Modular arithmetic
-      - Mezcla de signo y sin signo | Signedness
-    - Comprobaciones | Overflow checking
-      - Comprobación previa | Precondition check
-      - stdckdint.h (C23) | C23 (C standard revision)
-      - __builtin_add_overflow | GCC built-in functions
-    - Aritmética de coma flotante en C | Floating-point arithmetic
-      - Errores de redondeo | Round-off error
-      - NaN e infinito | NaN
-      - fenv.h | Fenv.h
-  - 5 · Probar analizadores con datos generados | Fuzzing parsers with generated data {probar-analizadores-con-datos-generados}
-    - Fuzzing | Fuzzing
-      - libFuzzer | LibFuzzer
-      - AFL++ | American fuzzy lop (software)
-      - Fuzzing guiado por cobertura | Coverage-guided fuzzing
-      - Corpus semilla | Fuzzing corpus
-    - Pruebas basadas en propiedades | Property testing
-      - Pruebas de ida y vuelta | Round-trip testing
-      - Oráculo diferencial | Differential testing
-    - Casos límite de entrada | Edge case
-      - Línea vacía | Empty string
-      - Fin de archivo prematuro | End-of-file
-      - Signos y espacios aislados | Input validation
-      - Números en el límite del rango | Boundary-value analysis
-    - Locale y formato numérico | Locale (computer software)
 - Memoria dinámica | Dynamic memory
   - 1 · Pila y almacenamiento dinámico | Stack and heap {pila-y-almacenamiento-dinamico}
     - Pila de llamadas | Call stack

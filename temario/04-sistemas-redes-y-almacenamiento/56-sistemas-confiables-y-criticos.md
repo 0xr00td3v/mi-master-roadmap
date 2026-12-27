@@ -87,6 +87,38 @@ materiales: 3, 238, 263, 284, 420
     - Operación a prueba de fallos | Fail-safe operation
     - Operación tras fallo | Fail-operational behavior
     - Modo de emergencia | Emergency mode
+- Análisis de peligros | Hazard analysis
+  - 1 · Severidad | Severity {severidad}
+    - Gravedad de daño | Harm severity
+    - Exposición | Exposure
+    - Controlabilidad | Controllability {controlabilidad-a56}
+    - Probabilidad de ocurrencia | Occurrence probability
+  - 2 · FMEA | Failure mode and effects analysis {fmea}
+    - Modo de fallo | Failure mode
+    - Efecto local | Local effect
+    - Efecto final | End effect
+    - FMECA | FMECA
+    - Número de prioridad de riesgo | Risk priority number
+  - 3 · Árbol de fallos | Fault tree analysis {arbol-de-fallos}
+    - Evento superior | Top event
+    - Evento básico | Basic event
+    - Compuerta de fallo | Fault tree gate
+      - Compuerta conjuntiva de fallo | Fault tree AND gate {and-a56}
+      - Compuerta disyuntiva de fallo | Fault tree OR gate {or-a56}
+      - PAND | PAND
+    - Causa mínima | Minimal cause
+    - Conjunto mínimo de corte de fallos | Minimal fault cut set {conjunto-minimo-de-corte-de-fallos}
+    - Suceso superior de un árbol de fallos | Fault tree top event {suceso-superior-de-un-arbol-de-fallos}
+  - 4 · Análisis STPA | Systems theoretic process analysis {analisis-stpa}
+    - Restricción de seguridad | Safety constraint
+    - Acción de control insegura | Unsafe control action
+    - Estructura de control | Control structure
+    - Escenario de pérdida | Loss scenario {escenario-de-perdida-a56}
+  - 5 · Validar escenarios de peligro | Hazard scenario validation {validar-escenarios-de-peligro}
+    - Registro de peligros | Hazard log
+    - Barrera preventiva | Preventive barrier
+    - Barrera mitigadora | Mitigation barrier
+    - Análisis bow-tie | Bow-tie analysis
 - Seguridad funcional | Functional safety
   - 1 · Peligro y daño | Hazard {peligro-y-dano}
     - Fuente de peligro | Hazard source
@@ -122,38 +154,6 @@ materiales: 3, 238, 263, 284, 420
     - Integridad aleatoria | Random hardware integrity
     - Cobertura diagnóstica | Diagnostic coverage
     - Fracción de fallos seguros | Safe failure fraction
-- Análisis de peligros | Hazard analysis
-  - 1 · Severidad | Severity {severidad}
-    - Gravedad de daño | Harm severity
-    - Exposición | Exposure
-    - Controlabilidad | Controllability {controlabilidad-a56}
-    - Probabilidad de ocurrencia | Occurrence probability
-  - 2 · FMEA | Failure mode and effects analysis {fmea}
-    - Modo de fallo | Failure mode
-    - Efecto local | Local effect
-    - Efecto final | End effect
-    - FMECA | FMECA
-    - Número de prioridad de riesgo | Risk priority number
-  - 3 · Árbol de fallos | Fault tree analysis {arbol-de-fallos}
-    - Evento superior | Top event
-    - Evento básico | Basic event
-    - Compuerta de fallo | Fault tree gate
-      - Compuerta conjuntiva de fallo | Fault tree AND gate {and-a56}
-      - Compuerta disyuntiva de fallo | Fault tree OR gate {or-a56}
-      - PAND | PAND
-    - Causa mínima | Minimal cause
-    - Conjunto mínimo de corte de fallos | Minimal fault cut set {conjunto-minimo-de-corte-de-fallos}
-    - Suceso superior de un árbol de fallos | Fault tree top event {suceso-superior-de-un-arbol-de-fallos}
-  - 4 · Análisis STPA | Systems theoretic process analysis {analisis-stpa}
-    - Restricción de seguridad | Safety constraint
-    - Acción de control insegura | Unsafe control action
-    - Estructura de control | Control structure
-    - Escenario de pérdida | Loss scenario {escenario-de-perdida-a56}
-  - 5 · Validar escenarios de peligro | Hazard scenario validation {validar-escenarios-de-peligro}
-    - Registro de peligros | Hazard log
-    - Barrera preventiva | Preventive barrier
-    - Barrera mitigadora | Mitigation barrier
-    - Análisis bow-tie | Bow-tie analysis
 - Certificación | Certification
   - 1 · Requisitos de garantía | Assurance requirements {requisitos-de-garantia}
     - Objetivo de garantía | Assurance objective

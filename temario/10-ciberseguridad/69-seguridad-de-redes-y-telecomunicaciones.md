@@ -35,6 +35,34 @@ materiales: 225, 226, 259, 289
     - Matriz de flujos | Flow matrix
     - Conectividad permitida | Permitted connectivity
     - Excepciones de red | Network exceptions
+- Protección de la capa física | Physical layer security
+  - 1 · Señal útil | Desired signal {senal-util}
+    - Señal portadora | Carrier signal
+    - Piso de ruido | Noise floor
+    - Relación señal a ruido | Signal-to-noise ratio
+  - 2 · Interferencia electromagnética | Electromagnetic interference {interferencia-electromagnetica-a69}
+    - Acoplamiento electromagnético | Electromagnetic coupling
+    - Apantallamiento | Electromagnetic shielding
+    - Compatibilidad electromagnética | Electromagnetic compatibility
+  - 3 · Disponibilidad del enlace | Link availability {disponibilidad-del-enlace}
+    - Margen de enlace | Link margin
+    - Desvanecimiento | Fading
+    - Interrupción de enlace | Link outage
+    - Presupuesto de enlace | Link budget
+      - Potencia transmitida | Transmit power
+      - Ganancia de antena | Antenna gain
+      - Pérdidas de trayecto | Path loss
+      - Sensibilidad de receptor | Receiver sensitivity
+    - Margen de desvanecimiento del enlace | Link fade margin {margen-de-desvanecimiento-del-enlace}
+    - Disponibilidad por ventana temporal | Link availability interval {disponibilidad-por-ventana-temporal}
+  - 4 · Diversidad de canal | Channel diversity {diversidad-de-canal}
+    - Diversidad espacial | Space diversity
+    - Diversidad temporal | Time diversity
+    - Diversidad de frecuencia | Frequency diversity
+  - 5 · Estimar resiliencia de enlace | Link resilience {estimar-resiliencia-de-enlace}
+    - Probabilidad de interrupción | Outage probability
+    - Tiempo de restablecimiento | Restoration time
+    - Redundancia de enlace | Link redundancy
 - Seguridad de protocolos | Protocol security
   - 1 · Canal protegido | Secure channel {canal-protegido}
     - Canal confidencial | Confidential channel
@@ -139,31 +167,3 @@ materiales: 225, 226, 259, 289
     - Operador visitado | Visited network
     - Acuerdo de itinerancia | Roaming agreement
     - Continuidad de servicio | Service continuity
-- Protección de la capa física | Physical layer security
-  - 1 · Señal útil | Desired signal {senal-util}
-    - Señal portadora | Carrier signal
-    - Piso de ruido | Noise floor
-    - Relación señal a ruido | Signal-to-noise ratio
-  - 2 · Interferencia electromagnética | Electromagnetic interference {interferencia-electromagnetica-a69}
-    - Acoplamiento electromagnético | Electromagnetic coupling
-    - Apantallamiento | Electromagnetic shielding
-    - Compatibilidad electromagnética | Electromagnetic compatibility
-  - 3 · Disponibilidad del enlace | Link availability {disponibilidad-del-enlace}
-    - Margen de enlace | Link margin
-    - Desvanecimiento | Fading
-    - Interrupción de enlace | Link outage
-    - Presupuesto de enlace | Link budget
-      - Potencia transmitida | Transmit power
-      - Ganancia de antena | Antenna gain
-      - Pérdidas de trayecto | Path loss
-      - Sensibilidad de receptor | Receiver sensitivity
-    - Margen de desvanecimiento del enlace | Link fade margin {margen-de-desvanecimiento-del-enlace}
-    - Disponibilidad por ventana temporal | Link availability interval {disponibilidad-por-ventana-temporal}
-  - 4 · Diversidad de canal | Channel diversity {diversidad-de-canal}
-    - Diversidad espacial | Space diversity
-    - Diversidad temporal | Time diversity
-    - Diversidad de frecuencia | Frequency diversity
-  - 5 · Estimar resiliencia de enlace | Link resilience {estimar-resiliencia-de-enlace}
-    - Probabilidad de interrupción | Outage probability
-    - Tiempo de restablecimiento | Restoration time
-    - Redundancia de enlace | Link redundancy

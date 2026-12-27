@@ -267,6 +267,50 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
     - Contribución al logit | Logit contribution
     - Norma residual | Residual norm
     - Recuento de parámetros | Parameter count of transformers
+- Salida | Output layer
+  - 1 · Logits | Logits {logits}
+    - Proyección al vocabulario | Vocabulary projection
+    - Vector de puntuaciones | Score vector
+    - Sesgo de salida | Output bias
+    - Transformers · outputs | Transformers · outputs
+      - GenerateDecoderOnlyOutput | GenerateDecoderOnlyOutput
+      - GenerateEncoderDecoderOutput | GenerateEncoderDecoderOutput
+      - GenerateBeamDecoderOnlyOutput | GenerateBeamDecoderOnlyOutput
+      - GenerateBeamEncoderDecoderOutput | GenerateBeamEncoderDecoderOutput
+    - Capa de desembedding | Unembedding matrix
+    - Logit | Logit
+  - 2 · Distribución de probabilidad | Probability distribution {distribucion-de-probabilidad}
+    - Normalización logarítmica | Log normalization
+    - LogSumExp | LogSumExp
+    - Logprobabilidad | Log probability
+    - Masa acumulada | Cumulative mass
+  - 3 · Entropía cruzada y perplejidad | Cross-entropy and perplexity {entropia-cruzada-y-perplejidad}
+    - Pérdida por token | Per-token loss
+    - Verosimilitud negativa | Negative log likelihood
+    - Perplejidad por ventana | Sliding-window perplexity
+    - Entropía cruzada | Cross-entropy {entropia-cruzada-salida}
+    - Perplejidad | Perplexity
+    - Bits por byte | Bits per byte
+  - 4 · Temperatura, top-k y top-p | Temperature, top-k and top-p sampling {temperatura-top-k-y-top-p}
+    - Muestreo voraz | Greedy decoding
+    - Búsqueda en haz | Beam search {busqueda-en-haz-a37}
+    - Muestreo típico | Typical sampling
+    - Min-p | Min-p {min-p-a37}
+    - Estrategias de decodificación | Decoding methods
+      - Decodificación voraz | Greedy decoding
+      - Muestreo con temperatura | Temperature sampling
+      - Muestreo top-k | Top-k sampling
+      - Muestreo de núcleo | Top-p sampling
+      - Penalización por repetición | Repetition penalty
+    - Generación restringida | Constrained decoding
+  - 5 · Medir calibración y diversidad | Calibration and diversity {medir-calibracion-y-diversidad}
+    - Diversidad léxica | Lexical diversity
+    - Distinct-n | Distinct-n
+    - Self-BLEU | Self-BLEU
+    - Error esperado de calibración | Expected calibration error {ece-a37}
+    - Brier score | Brier score
+    - Calibración del modelo | Model calibration
+    - Lente de logits | Logit lens
 - Variantes | Transformer variants
   - 1 · Codificador y decodificador | Encoder and decoder {codificador-y-decodificador}
     - Atención bidireccional | Bidirectional attention
@@ -321,50 +365,6 @@ materiales: 156, 215, 166, 161, 160, 453, 454, 455, 456, 457, 473, 474, 478, 479
     - Memoria de estado fijo | Fixed-size state
     - Coste por posición | Cost per position
     - Complejidad de prellenado | Prefill complexity
-- Salida | Output layer
-  - 1 · Logits | Logits {logits}
-    - Proyección al vocabulario | Vocabulary projection
-    - Vector de puntuaciones | Score vector
-    - Sesgo de salida | Output bias
-    - Transformers · outputs | Transformers · outputs
-      - GenerateDecoderOnlyOutput | GenerateDecoderOnlyOutput
-      - GenerateEncoderDecoderOutput | GenerateEncoderDecoderOutput
-      - GenerateBeamDecoderOnlyOutput | GenerateBeamDecoderOnlyOutput
-      - GenerateBeamEncoderDecoderOutput | GenerateBeamEncoderDecoderOutput
-    - Capa de desembedding | Unembedding matrix
-    - Logit | Logit
-  - 2 · Distribución de probabilidad | Probability distribution {distribucion-de-probabilidad}
-    - Normalización logarítmica | Log normalization
-    - LogSumExp | LogSumExp
-    - Logprobabilidad | Log probability
-    - Masa acumulada | Cumulative mass
-  - 3 · Entropía cruzada y perplejidad | Cross-entropy and perplexity {entropia-cruzada-y-perplejidad}
-    - Pérdida por token | Per-token loss
-    - Verosimilitud negativa | Negative log likelihood
-    - Perplejidad por ventana | Sliding-window perplexity
-    - Entropía cruzada | Cross-entropy {entropia-cruzada-salida}
-    - Perplejidad | Perplexity
-    - Bits por byte | Bits per byte
-  - 4 · Temperatura, top-k y top-p | Temperature, top-k and top-p sampling {temperatura-top-k-y-top-p}
-    - Muestreo voraz | Greedy decoding
-    - Búsqueda en haz | Beam search {busqueda-en-haz-a37}
-    - Muestreo típico | Typical sampling
-    - Min-p | Min-p {min-p-a37}
-    - Estrategias de decodificación | Decoding methods
-      - Decodificación voraz | Greedy decoding
-      - Muestreo con temperatura | Temperature sampling
-      - Muestreo top-k | Top-k sampling
-      - Muestreo de núcleo | Top-p sampling
-      - Penalización por repetición | Repetition penalty
-    - Generación restringida | Constrained decoding
-  - 5 · Medir calibración y diversidad | Calibration and diversity {medir-calibracion-y-diversidad}
-    - Diversidad léxica | Lexical diversity
-    - Distinct-n | Distinct-n
-    - Self-BLEU | Self-BLEU
-    - Error esperado de calibración | Expected calibration error {ece-a37}
-    - Brier score | Brier score
-    - Calibración del modelo | Model calibration
-    - Lente de logits | Logit lens
 - Inferencia | LLM inference {inferencia-transformers-y-funcionamiento-interno-de-los-llm}
   - 1 · Autoregresión | Autoregressive generation {autoregresion}
     - Bucle de generación | Generation loop

@@ -7,37 +7,6 @@ materiales: 3, 239, 260, 401
 ---
 # VLSI y automatización del diseño electrónico | Very-large-scale integration and electronic design automation
 
-- Fabricación de chips | Semiconductor device fabrication
-  - 1 · Obleas de silicio | Wafer (electronics) {obleas-de-silicio}
-    - Lingote monocristalino | Single-crystal ingot
-    - Orientación cristalina | Crystal orientation
-    - Planitud | Flatness
-    - Oblea SOI | SOI wafer
-  - 2 · Fotolitografía | Photolithography {fotolitografia-a53}
-    - Máscara litográfica | Photomask
-    - Fotorresina | Photoresist
-    - DUV | DUV
-    - EUV | EUV
-    - Alineación entre capas litográficas | Lithographic overlay {alineacion-entre-capas-litograficas}
-    - Resina fotosensible positiva | Positive photoresist {resina-fotosensible-positiva}
-    - Resina fotosensible negativa | Negative photoresist {resina-fotosensible-negativa}
-  - 3 · Deposición y grabado | Deposition and etching {deposicion-y-grabado}
-    - CVD | CVD
-    - PVD | PVD
-    - ALD | ALD
-    - RIE | RIE
-    - Planarización químico-mecánica | Chemical-mechanical polishing {cmp-a53}
-  - 4 · Biblioteca de celdas | Standard cell {biblioteca-de-celdas}
-    - Celda estándar | Standard cell
-    - SKY130 | SKY130
-    - GPDK | GPDK
-    - Liberty | Liberty
-    - LEF | LEF
-  - 5 · Modelar rendimiento de fabricación | Fabrication yield {modelar-rendimiento-de-fabricacion}
-    - Densidad de defectos | Defect density {densidad-de-defectos-a53}
-    - Modelo de Murphy | Murphy yield model
-    - Modelo de Poisson | Poisson yield model
-    - Binning | Binning
 - Síntesis lógica | Logic synthesis {sintesis-logica-a53}
   - 1 · Descripción RTL | Register-transfer level {descripcion-rtl}
     - Bloque combinacional | Combinational block
@@ -121,32 +90,37 @@ materiales: 3, 239, 260, 401
     - TNS | TNS
     - Holgura de establecimiento | Setup slack
     - Holgura de retención | Hold slack
-- Prueba de circuitos | Design for testing
-  - 1 · Cobertura de fallos | Fault coverage {cobertura-de-fallos}
-    - Fallo fijo | Stuck-at fault
-    - Fallo de transición | Transition fault
-    - Fallo de puente | Bridging fault
-    - Fallo de camino | Path delay fault
-  - 2 · Cadenas de exploración | Scan chain {cadenas-de-exploracion}
-    - Celda de barrido | Scan cell
-    - Entrada de barrido | Scan-in
-    - Salida de barrido | Scan-out
-    - Boundary scan | Boundary scan
-  - 3 · Generación automática de patrones | Automatic test pattern generation {generacion-automatica-de-patrones}
-    - ATPG | ATPG
-    - PODEM | PODEM
-    - FAN | FAN
-    - Algoritmo D | D-algorithm
-  - 4 · Autoprueba integrada | Built-in self-test {autoprueba-integrada}
-    - LBIST | LBIST
-    - MBIST | MBIST
-    - MISR | MISR
-    - March C- | March C-
-  - 5 · Comparar cobertura estructural | Structural test coverage {comparar-cobertura-estructural}
-    - Cobertura de transición | Transition coverage
-    - Cobertura de ramas | Branch coverage
-    - Cobertura de conmutación | Toggle coverage
-    - Cobertura de celdas | Cell-aware coverage
+- Fabricación de chips | Semiconductor device fabrication
+  - 1 · Obleas de silicio | Wafer (electronics) {obleas-de-silicio}
+    - Lingote monocristalino | Single-crystal ingot
+    - Orientación cristalina | Crystal orientation
+    - Planitud | Flatness
+    - Oblea SOI | SOI wafer
+  - 2 · Fotolitografía | Photolithography {fotolitografia-a53}
+    - Máscara litográfica | Photomask
+    - Fotorresina | Photoresist
+    - DUV | DUV
+    - EUV | EUV
+    - Alineación entre capas litográficas | Lithographic overlay {alineacion-entre-capas-litograficas}
+    - Resina fotosensible positiva | Positive photoresist {resina-fotosensible-positiva}
+    - Resina fotosensible negativa | Negative photoresist {resina-fotosensible-negativa}
+  - 3 · Deposición y grabado | Deposition and etching {deposicion-y-grabado}
+    - CVD | CVD
+    - PVD | PVD
+    - ALD | ALD
+    - RIE | RIE
+    - Planarización químico-mecánica | Chemical-mechanical polishing {cmp-a53}
+  - 4 · Biblioteca de celdas | Standard cell {biblioteca-de-celdas}
+    - Celda estándar | Standard cell
+    - SKY130 | SKY130
+    - GPDK | GPDK
+    - Liberty | Liberty
+    - LEF | LEF
+  - 5 · Modelar rendimiento de fabricación | Fabrication yield {modelar-rendimiento-de-fabricacion}
+    - Densidad de defectos | Defect density {densidad-de-defectos-a53}
+    - Modelo de Murphy | Murphy yield model
+    - Modelo de Poisson | Poisson yield model
+    - Binning | Binning
 - Placas y encapsulado | Electronic packaging
   - 1 · Pistas y vías | PCB traces and vias {pistas-y-vias}
     - Vía pasante | Through via
@@ -175,6 +149,32 @@ materiales: 3, 239, 260, 401
     - SPICE | SPICE {spice-a53}
     - TDR | TDR
     - Diafonía | Crosstalk
+- Prueba de circuitos | Design for testing
+  - 1 · Cobertura de fallos | Fault coverage {cobertura-de-fallos}
+    - Fallo fijo | Stuck-at fault
+    - Fallo de transición | Transition fault
+    - Fallo de puente | Bridging fault
+    - Fallo de camino | Path delay fault
+  - 2 · Cadenas de exploración | Scan chain {cadenas-de-exploracion}
+    - Celda de barrido | Scan cell
+    - Entrada de barrido | Scan-in
+    - Salida de barrido | Scan-out
+    - Boundary scan | Boundary scan
+  - 3 · Generación automática de patrones | Automatic test pattern generation {generacion-automatica-de-patrones}
+    - ATPG | ATPG
+    - PODEM | PODEM
+    - FAN | FAN
+    - Algoritmo D | D-algorithm
+  - 4 · Autoprueba integrada | Built-in self-test {autoprueba-integrada}
+    - LBIST | LBIST
+    - MBIST | MBIST
+    - MISR | MISR
+    - March C- | March C-
+  - 5 · Comparar cobertura estructural | Structural test coverage {comparar-cobertura-estructural}
+    - Cobertura de transición | Transition coverage
+    - Cobertura de ramas | Branch coverage
+    - Cobertura de conmutación | Toggle coverage
+    - Cobertura de celdas | Cell-aware coverage
 - Potencia y fiabilidad de circuitos | Integrated circuit reliability
   - 1 · Red de alimentación | Power grid {red-de-alimentacion}
     - Malla de potencia | Power grid

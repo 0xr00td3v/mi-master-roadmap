@@ -144,6 +144,35 @@ materiales: 149, 147, 148, 120, 270, 435, 442, 552
     - Diseño participativo | Participatory design {diseno-participativo-a31}
     - Accesibilidad web | Web accessibility
     - Tecnología de asistencia | Assistive technology
+- Usabilidad | Usability {usabilidad-interaccion-humano-computador-y-visualizacion}
+  - 1 · Recorrido de tareas | Cognitive walkthrough {recorrido-de-tareas}
+    - Recorrido cognitivo | Cognitive walkthrough
+    - Evaluación heurística | Heuristic evaluation
+    - Severidad de problema | Problem severity
+    - Pensar en voz alta | Think aloud protocol
+  - 2 · Prueba moderada | Moderated usability testing {prueba-moderada}
+    - Pensamiento en voz alta | Think aloud protocol
+    - Moderación remota | Remote moderation
+    - Registro de incidentes críticos | Critical incident technique
+    - Prueba de usabilidad | Usability testing
+    - Escala de usabilidad del sistema | System usability scale
+  - 3 · Métricas y cuestionarios | Usability metrics and questionnaires {metricas-y-cuestionarios}
+    - SUS | SUS
+    - UMUX-Lite | UMUX-Lite
+    - NASA-TLX | NASA-TLX
+    - UEQ | UEQ
+    - SEQ | SEQ
+  - 4 · Experimentos controlados | Controlled experiments {experimentos-controlados}
+    - Diseño entre sujetos | Between-subjects design
+    - Diseño intrasujeto | Within-subject design
+    - Contrabalanceo | Counterbalancing
+    - Cuadrado latino | Latin square
+    - Pruebas A/B | A/B testing
+    - Seguimiento ocular | Eye tracking
+  - 5 · Contrastar aprendizaje y retención | Learnability and retention {contrastar-aprendizaje-y-retencion}
+    - Curva de aprendizaje | Learning curve
+    - Prueba diferida | Delayed test
+    - Transferencia de habilidad | Skill transfer
 - Visualización | Data visualization
   - 1 · Marcas y escalas | Marks and scales {marcas-y-escalas}
     - Marca puntual | Point mark
@@ -175,32 +204,3 @@ materiales: 149, 147, 148, 120, 270, 435, 442, 552
     - Percepción de área | Area perception
     - Barras de error | Error bar
     - Vega-Lite | Vega (visualization)
-- Usabilidad | Usability {usabilidad-interaccion-humano-computador-y-visualizacion}
-  - 1 · Recorrido de tareas | Cognitive walkthrough {recorrido-de-tareas}
-    - Recorrido cognitivo | Cognitive walkthrough
-    - Evaluación heurística | Heuristic evaluation
-    - Severidad de problema | Problem severity
-    - Pensar en voz alta | Think aloud protocol
-  - 2 · Prueba moderada | Moderated usability testing {prueba-moderada}
-    - Pensamiento en voz alta | Think aloud protocol
-    - Moderación remota | Remote moderation
-    - Registro de incidentes críticos | Critical incident technique
-    - Prueba de usabilidad | Usability testing
-    - Escala de usabilidad del sistema | System usability scale
-  - 3 · Métricas y cuestionarios | Usability metrics and questionnaires {metricas-y-cuestionarios}
-    - SUS | SUS
-    - UMUX-Lite | UMUX-Lite
-    - NASA-TLX | NASA-TLX
-    - UEQ | UEQ
-    - SEQ | SEQ
-  - 4 · Experimentos controlados | Controlled experiments {experimentos-controlados}
-    - Diseño entre sujetos | Between-subjects design
-    - Diseño intrasujeto | Within-subject design
-    - Contrabalanceo | Counterbalancing
-    - Cuadrado latino | Latin square
-    - Pruebas A/B | A/B testing
-    - Seguimiento ocular | Eye tracking
-  - 5 · Contrastar aprendizaje y retención | Learnability and retention {contrastar-aprendizaje-y-retencion}
-    - Curva de aprendizaje | Learning curve
-    - Prueba diferida | Delayed test
-    - Transferencia de habilidad | Skill transfer

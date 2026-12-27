@@ -42,6 +42,47 @@ materiales: 174, 166, 167, 216, 217, 176, 175, 169, 461, 462, 463, 464, 473, 474
     - Correlación de rankings | Rank correlation
     - Varianza de atribución | Attribution variance
     - Grad-CAM | Grad-CAM
+- Representaciones internas | Internal representations
+  - 1 · Neurona y característica | Neuron and feature {neurona-y-caracteristica}
+    - Monosemanticidad | Monosemanticity
+    - Polisemia neuronal | Neuron polysemanticity
+    - Neurona simulada | Toy neuron
+    - Activación máxima | Maximum activation
+    - Atribución de circuitos | Attribution graph
+  - 2 · Direcciones del espacio residual | Directions in the residual stream {direcciones-del-espacio-residual}
+    - Vector de concepto | Concept vector
+    - Producto con desembedding | Unembedding projection
+    - Ortogonalidad de características | Feature orthogonality
+    - Interferencia de características | Feature interference
+    - Hipótesis de representación lineal | Linear representation hypothesis
+  - 3 · Autoencoders dispersos | Sparse autoencoders {autoencoders-dispersos}
+    - Codificador disperso | Sparse encoder
+    - Diccionario sobrecompleto | Overcomplete dictionary
+    - Penalización de activación | Activation penalty
+    - Variantes SAE | SAE architectures
+      - TopK SAE | TopK SAE
+      - JumpReLU SAE | JumpReLU SAE
+      - Gated SAE | Gated SAE
+      - BatchTopK SAE | BatchTopK SAE
+    - Codificación dispersa | Sparse coding
+    - Autoencoder disperso | Sparse autoencoder
+    - Transcodificador | Transcoder (interpretability)
+  - 4 · Diccionarios y representaciones distribuidas | Dictionary learning and distributed representations {diccionarios-y-representaciones-distribuidas}
+    - Aprendizaje de bases | Basis learning
+    - Coactivación | Coactivation
+    - Característica muerta | Dead feature
+    - División de características | Feature splitting
+    - Crosscoder | Crosscoder
+    - Aprendizaje de diccionario | Dictionary learning
+    - Característica monosemántica | Monosemanticity
+    - Análisis de similitud de representaciones | Representational similarity analysis
+  - 5 · Medir cobertura y errores de reconstrucción | Reconstruction coverage and error {medir-cobertura-y-errores-de-reconstruccion}
+    - Varianza explicada | Explained variance
+    - Error de reconstrucción relativo | Relative reconstruction error
+    - Frecuencia de activación | Activation frequency
+    - Densidad L0 | L0 density
+    - Recuperación de pérdida | Loss recovered
+    - Geometría de las representaciones | Representational geometry
 - Mecanismos internos | Mechanistic interpretability
   - 1 · Activaciones por capa | Activations per layer {activaciones-por-capa}
     - Activación previa a MLP | Pre-MLP activation
@@ -86,47 +127,6 @@ materiales: 174, 166, 167, 216, 217, 176, 175, 169, 461, 462, 463, 464, 473, 474
     - Recuperación de diferencia de logits | Logit difference recovery
     - Control nulo | Null control
     - Mediación causal | Causal mediation analysis
-- Representaciones internas | Internal representations
-  - 1 · Neurona y característica | Neuron and feature {neurona-y-caracteristica}
-    - Monosemanticidad | Monosemanticity
-    - Polisemia neuronal | Neuron polysemanticity
-    - Neurona simulada | Toy neuron
-    - Activación máxima | Maximum activation
-    - Atribución de circuitos | Attribution graph
-  - 2 · Direcciones del espacio residual | Directions in the residual stream {direcciones-del-espacio-residual}
-    - Vector de concepto | Concept vector
-    - Producto con desembedding | Unembedding projection
-    - Ortogonalidad de características | Feature orthogonality
-    - Interferencia de características | Feature interference
-    - Hipótesis de representación lineal | Linear representation hypothesis
-  - 3 · Autoencoders dispersos | Sparse autoencoders {autoencoders-dispersos}
-    - Codificador disperso | Sparse encoder
-    - Diccionario sobrecompleto | Overcomplete dictionary
-    - Penalización de activación | Activation penalty
-    - Variantes SAE | SAE architectures
-      - TopK SAE | TopK SAE
-      - JumpReLU SAE | JumpReLU SAE
-      - Gated SAE | Gated SAE
-      - BatchTopK SAE | BatchTopK SAE
-    - Codificación dispersa | Sparse coding
-    - Autoencoder disperso | Sparse autoencoder
-    - Transcodificador | Transcoder (interpretability)
-  - 4 · Diccionarios y representaciones distribuidas | Dictionary learning and distributed representations {diccionarios-y-representaciones-distribuidas}
-    - Aprendizaje de bases | Basis learning
-    - Coactivación | Coactivation
-    - Característica muerta | Dead feature
-    - División de características | Feature splitting
-    - Crosscoder | Crosscoder
-    - Aprendizaje de diccionario | Dictionary learning
-    - Característica monosemántica | Monosemanticity
-    - Análisis de similitud de representaciones | Representational similarity analysis
-  - 5 · Medir cobertura y errores de reconstrucción | Reconstruction coverage and error {medir-cobertura-y-errores-de-reconstruccion}
-    - Varianza explicada | Explained variance
-    - Error de reconstrucción relativo | Relative reconstruction error
-    - Frecuencia de activación | Activation frequency
-    - Densidad L0 | L0 density
-    - Recuperación de pérdida | Loss recovered
-    - Geometría de las representaciones | Representational geometry
 - Alineación | AI alignment
   - 1 · Preferencias humanas | Human preferences {preferencias-humanas}
     - Preferencia pareada | Pairwise preference

@@ -7,6 +7,37 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
 ---
 # Lenguajes de programación | Programming languages
 
+- Genealogía e historia de los lenguajes | History of programming languages
+  - 1 · Generaciones de lenguajes | Programming language generations {generaciones-de-lenguajes}
+    - Autocode | Autocode
+    - FLOW-MATIC | FLOW-MATIC
+    - COBOL | COBOL
+    - APL | APL
+    - BASIC | BASIC
+  - 2 · Familia ALGOL | ALGOL family {familia-algol}
+    - ALGOL 58 | ALGOL 58
+    - ALGOL 60 | ALGOL 60
+    - ALGOL 68 | ALGOL 68
+    - Pascal | Pascal
+    - Simula 67 | Simula 67
+  - 3 · Influencia de Smalltalk | Smalltalk influence {influencia-de-smalltalk}
+    - Smalltalk-72 | Smalltalk-72
+    - Smalltalk-80 | Smalltalk-80
+    - Self | Self
+    - Objective-C | Objective-C
+    - Squeak | Squeak
+  - 4 · Evolución de estándares | Language standardization {evolucion-de-estandares}
+    - WG14 | WG14
+    - WG21 | WG21
+    - TC39 | TC39
+    - Java Community Process | Java Community Process
+    - Propuestas de mejora de Python | Python Enhancement Proposal {pep-a51}
+  - 5 · Rastrear préstamos entre lenguajes | Language feature genealogy {rastrear-prestamos-entre-lenguajes}
+    - BCPL → B → C | BCPL → B → C
+    - ML → Caml → OCaml | ML → Caml → OCaml
+    - Simula → C++ | Simula → C++
+    - Erlang → Elixir | Erlang → Elixir
+    - Scheme → Racket | Scheme → Racket
 - Ensamblador | Assembly language {ensamblador-a51}
   - 1 · Mnemónicos | Instruction mnemonics {mnemonicos}
     - Opcode | Opcode
@@ -575,34 +606,3 @@ materiales: 237, 240, 241, 242, 243, 244, 257, 272, 278, 279, 302, 306, 315, 316
     - Pandoc | Pandoc
     - AsciiDoc | AsciiDoc
     - reStructuredText | reStructuredText
-- Genealogía e historia de los lenguajes | History of programming languages
-  - 1 · Generaciones de lenguajes | Programming language generations {generaciones-de-lenguajes}
-    - Autocode | Autocode
-    - FLOW-MATIC | FLOW-MATIC
-    - COBOL | COBOL
-    - APL | APL
-    - BASIC | BASIC
-  - 2 · Familia ALGOL | ALGOL family {familia-algol}
-    - ALGOL 58 | ALGOL 58
-    - ALGOL 60 | ALGOL 60
-    - ALGOL 68 | ALGOL 68
-    - Pascal | Pascal
-    - Simula 67 | Simula 67
-  - 3 · Influencia de Smalltalk | Smalltalk influence {influencia-de-smalltalk}
-    - Smalltalk-72 | Smalltalk-72
-    - Smalltalk-80 | Smalltalk-80
-    - Self | Self
-    - Objective-C | Objective-C
-    - Squeak | Squeak
-  - 4 · Evolución de estándares | Language standardization {evolucion-de-estandares}
-    - WG14 | WG14
-    - WG21 | WG21
-    - TC39 | TC39
-    - Java Community Process | Java Community Process
-    - Propuestas de mejora de Python | Python Enhancement Proposal {pep-a51}
-  - 5 · Rastrear préstamos entre lenguajes | Language feature genealogy {rastrear-prestamos-entre-lenguajes}
-    - BCPL → B → C | BCPL → B → C
-    - ML → Caml → OCaml | ML → Caml → OCaml
-    - Simula → C++ | Simula → C++
-    - Erlang → Elixir | Erlang → Elixir
-    - Scheme → Racket | Scheme → Racket

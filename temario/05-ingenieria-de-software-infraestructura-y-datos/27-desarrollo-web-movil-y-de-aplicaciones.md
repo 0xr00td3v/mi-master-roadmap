@@ -120,6 +120,40 @@ materiales: 120, 119, 48, 147, 422, 423
     - Streaming SSR | Streaming SSR
     - Renderizado del lado del servidor | Server-side rendering
     - Generación de sitios estáticos | Static site generator
+- API | Web API design
+  - 1 · Recursos y JSON | Resources and JSON {recursos-y-json}
+    - URI de recurso | Resource URI
+    - Representación JSON | JSON representation
+    - Content-Type | Content-Type
+    - API web | Web API
+    - JSON | JSON
+    - JSON Web Token | JSON Web Token
+  - 2 · Errores y paginación | Errors and pagination {errores-y-paginacion}
+    - RFC 9457 | RFC 9457
+    - Paginación por cursor | Cursor pagination
+    - Paginación por desplazamiento | Offset pagination
+  - 3 · Versionado e idempotencia | Versioning and idempotency {versionado-e-idempotencia}
+    - Versión por ruta | Path versioning
+    - Versión por cabecera | Header versioning
+    - Idempotency-Key | Idempotency-Key
+    - REST | REST
+    - gRPC | gRPC
+    - Versionado de API | API versioning
+    - OAuth | OAuth
+  - 4 · Evolución de esquemas | Schema evolution {evolucion-de-esquemas}
+    - OpenAPI | OpenAPI Specification
+    - AsyncAPI | AsyncAPI
+    - JSON Schema | JSON Schema
+    - Protobuf field numbers | Protobuf field numbers
+    - GraphQL | GraphQL
+    - Idempotencia | Idempotence
+  - 5 · Comprobar compatibilidad entre clientes | Client compatibility {comprobar-compatibilidad-entre-clientes}
+    - Contrato del consumidor | Consumer-driven contract
+    - Prueba de compatibilidad | Compatibility test
+    - Compatibilidad ascendente | Forward compatibility
+    - Protocol Buffers | Protocol Buffers
+    - Webhook | Webhook
+    - WebSocket | WebSocket
 - Backend | Backend development
   - 1 · Petición y respuesta | Request and response {peticion-y-respuesta}
     - Cuerpo de solicitud | Request body
@@ -156,40 +190,6 @@ materiales: 120, 119, 48, 147, 422, 423
     - FastAPI | FastAPI
     - Go en servidores | Go (programming language)
     - Límite de tasa | Rate limiting
-- API | Web API design
-  - 1 · Recursos y JSON | Resources and JSON {recursos-y-json}
-    - URI de recurso | Resource URI
-    - Representación JSON | JSON representation
-    - Content-Type | Content-Type
-    - API web | Web API
-    - JSON | JSON
-    - JSON Web Token | JSON Web Token
-  - 2 · Errores y paginación | Errors and pagination {errores-y-paginacion}
-    - RFC 9457 | RFC 9457
-    - Paginación por cursor | Cursor pagination
-    - Paginación por desplazamiento | Offset pagination
-  - 3 · Versionado e idempotencia | Versioning and idempotency {versionado-e-idempotencia}
-    - Versión por ruta | Path versioning
-    - Versión por cabecera | Header versioning
-    - Idempotency-Key | Idempotency-Key
-    - REST | REST
-    - gRPC | gRPC
-    - Versionado de API | API versioning
-    - OAuth | OAuth
-  - 4 · Evolución de esquemas | Schema evolution {evolucion-de-esquemas}
-    - OpenAPI | OpenAPI Specification
-    - AsyncAPI | AsyncAPI
-    - JSON Schema | JSON Schema
-    - Protobuf field numbers | Protobuf field numbers
-    - GraphQL | GraphQL
-    - Idempotencia | Idempotence
-  - 5 · Comprobar compatibilidad entre clientes | Client compatibility {comprobar-compatibilidad-entre-clientes}
-    - Contrato del consumidor | Consumer-driven contract
-    - Prueba de compatibilidad | Compatibility test
-    - Compatibilidad ascendente | Forward compatibility
-    - Protocol Buffers | Protocol Buffers
-    - Webhook | Webhook
-    - WebSocket | WebSocket
 - Móvil | Mobile development
   - 1 · Pantallas y navegación | Screens and navigation {pantallas-y-navegacion}
     - Pila de navegación | Navigation stack

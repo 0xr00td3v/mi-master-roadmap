@@ -117,6 +117,32 @@ materiales: 157, 74, 76, 174, 445, 446, 325, 326, 327, 328, 329, 330, 331, 332, 
       - Agrupamiento jerárquico | Hierarchical clustering
       - DBSCAN | DBSCAN
     - Reglas de asociación | Association rule learning
+- Representación | Feature representation {representacion-aprendizaje-automatico}
+  - 1 · Variables categóricas | Categorical variables {variables-categoricas}
+    - Codificación indicadora | One-hot encoding
+    - Codificación ordinal | Ordinal encoding
+    - Codificación por objetivo | Target encoding
+  - 2 · Escalado e imputación | Scaling and imputation {escalado-e-imputacion}
+    - Ajuste del escalador solo con entrenamiento | Training-only scaler fitting {ref-34-8899-0}
+    - Valores atípicos y escalado robusto | Robust scaling with outliers {ref-34-8899-1}
+    - Imputación múltiple | Multiple imputation
+    - Codificación one-hot | One-hot
+    - Imputación de datos | Imputation (statistics)
+  - 3 · Selección de características | Feature selection {seleccion-de-caracteristicas}
+    - Selección por filtro | Filter method
+    - Eliminación recursiva | Recursive feature elimination
+    - Ingeniería de características | Feature engineering
+    - Normalización de características | Feature scaling
+  - 4 · Aprendizaje de métricas | Metric learning {aprendizaje-de-metricas}
+    - NCA | NCA
+    - LMNN | LMNN
+    - ITML | ITML
+    - Maldición de la dimensionalidad | Curse of dimensionality
+  - 5 · Medir estabilidad ante cambio de dominio | Robustness to domain shift {medir-estabilidad-ante-cambio-de-dominio}
+    - Cambio de covariables | Covariate shift
+    - Cambio de etiquetas | Label shift
+    - Cambio de concepto | Concept drift
+    - Cambio de dominio | Domain adaptation
 - Evaluación | Model evaluation
   - 1 · Aciertos y errores | Correct and incorrect predictions {aciertos-y-errores}
     - Matriz de confusión | Confusion matrix
@@ -155,32 +181,6 @@ materiales: 157, 74, 76, 174, 445, 446, 325, 326, 327, 328, 329, 330, 331, 332, 
     - Desbalance de clases | Imbalanced data
     - Error cuadrático medio | Mean squared error
     - Puntuación de Brier | Brier score
-- Representación | Feature representation {representacion-aprendizaje-automatico}
-  - 1 · Variables categóricas | Categorical variables {variables-categoricas}
-    - Codificación indicadora | One-hot encoding
-    - Codificación ordinal | Ordinal encoding
-    - Codificación por objetivo | Target encoding
-  - 2 · Escalado e imputación | Scaling and imputation {escalado-e-imputacion}
-    - Ajuste del escalador solo con entrenamiento | Training-only scaler fitting {ref-34-8899-0}
-    - Valores atípicos y escalado robusto | Robust scaling with outliers {ref-34-8899-1}
-    - Imputación múltiple | Multiple imputation
-    - Codificación one-hot | One-hot
-    - Imputación de datos | Imputation (statistics)
-  - 3 · Selección de características | Feature selection {seleccion-de-caracteristicas}
-    - Selección por filtro | Filter method
-    - Eliminación recursiva | Recursive feature elimination
-    - Ingeniería de características | Feature engineering
-    - Normalización de características | Feature scaling
-  - 4 · Aprendizaje de métricas | Metric learning {aprendizaje-de-metricas}
-    - NCA | NCA
-    - LMNN | LMNN
-    - ITML | ITML
-    - Maldición de la dimensionalidad | Curse of dimensionality
-  - 5 · Medir estabilidad ante cambio de dominio | Robustness to domain shift {medir-estabilidad-ante-cambio-de-dominio}
-    - Cambio de covariables | Covariate shift
-    - Cambio de etiquetas | Label shift
-    - Cambio de concepto | Concept drift
-    - Cambio de dominio | Domain adaptation
 - Teoría del aprendizaje | Statistical learning theory
   - 1 · Pérdida y riesgo | Loss and risk {perdida-y-riesgo}
     - Riesgo poblacional | Population risk

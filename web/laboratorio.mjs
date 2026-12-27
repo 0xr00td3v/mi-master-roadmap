@@ -64,7 +64,7 @@ const herramientas=[
   ['datos','Gráfica de datos','Plotly'],['tres','Superficie 3D','Three.js'],
   ['mermaid','Diagrama','Mermaid'],['circuito','Circuito','CircuitJS'],
   ['simbolo','Cálculo simbólico','SymPy'],['python','Código Python','Pyodide'],
-  ['modelo','Modelo lineal','Atlas']
+  ['modelo','Modelo lineal','Enciclopedia']
 ]
 
 function controles(nota,abrir,signal) {
@@ -168,7 +168,7 @@ export function laboratorio(panel,id,version,sincronizar,signal) {
   async function abrir(seleccion,orden=0) {
     const disponible=await fetch('/lab/index.html',{method:'HEAD'}).catch(()=>null)
     if(!disponible?.ok) {
-      const mensaje='Prepara el laboratorio con npm run laboratorio --prefix web y reinicia Atlas'
+      const mensaje='Prepara el laboratorio con npm run laboratorio --prefix web y reinicia la enciclopedia'
       if(aviso) aviso.textContent=mensaje
       else alert(mensaje)
       return

@@ -68,26 +68,38 @@ export function documentos({T, N, esc, enlace, actualizar}) {
     const valor = filtro?.value || ''
     const activo = document.activeElement === filtro
     const texto = pagina.querySelector('#texto-notas')?.checked
-    pagina.innerHTML = '<h1>Apuntes</h1><p class="en">Documentos locales de Obsidian · <a href="#/-/red?personal=1">Red de apuntes</a> · <a href="#/-/cobertura">Cobertura académica</a></p>'
+    pagina.innerHTML = `<section class="apuntes">
+      <header class="apuntes-cabecera"><h1>Apuntes</h1><p class="en">Documentos locales de Obsidian</p>
+        <nav aria-label="Explorar apuntes" class="accesos-inicio"><a href="#/-/red?personal=1">Red de apuntes</a><a href="#/-/cobertura">Cobertura académica</a></nav>
+      </header>
+      ${!indice ? '<p role="status">Cargando apuntes…</p>' : `
+        ${indice.errores.map(e => '<p role="alert">'+esc(e)+'</p>').join('')}
+        <div class="apuntes-filtros">
+          <div class="apuntes-busqueda"><label for="filtrar-notas">Filtrar por título, alias o ruta</label>
+            <input id="filtrar-notas" type="search" placeholder="Buscar apuntes…" autocomplete="off" maxlength="256"></div>
+          <label class="apuntes-contenido"><input type="checkbox" id="texto-notas"> Incluir contenido</label>
+        </div>
+        <p class="apuntes-estado" role="status"></p><ul class="apuntes-lista" aria-label="Apuntes disponibles"></ul>
+      `}
+    </section>`
     if (!indice) return
-    pagina.innerHTML += indice.errores.map(e => '<p role="alert">'+esc(e)+'</p>').join('') +
-      '<label>Filtrar por título, alias o ruta <input id="filtrar-notas" type="search" autocomplete="off" maxlength="256"></label> <label><input type="checkbox" id="texto-notas"> Incluir contenido</label><p role="status"></p><ul></ul>'
-    const input = pagina.querySelector('input')
+    const input = pagina.querySelector('#filtrar-notas')
     input.value = valor
     const incluir = pagina.querySelector('#texto-notas')
     incluir.checked = !!texto
     const estado = pagina.querySelector('[role="status"]')
     const lista = pagina.querySelector('ul')
     const pintar = filas => {
-      lista.innerHTML = filas.map(n =>
-        `<li>${vinculo(n)} <small>${esc(n.ruta)}</small></li>`).join('')
+      lista.innerHTML = filas.map((n,i) =>
+        `<li><a class="apunte-fila" href="${url(n.id)}" aria-labelledby="apunte-titulo-${i}" aria-describedby="apunte-ruta-${i}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg><span><strong id="apunte-titulo-${i}">${esc(n.titulo)}</strong><small id="apunte-ruta-${i}">${esc(n.ruta)}</small></span></a></li>`).join('')
+      estado.textContent = filas.length === 0 ? (indice.notas.length ? 'Sin coincidencias.' : 'Aún no hay apuntes.') :
+        `${filas.length.toLocaleString('es-ES')} ${filas.length===1?'apunte':'apuntes'}${filas.length!==indice.notas.length?' de '+indice.notas.length.toLocaleString('es-ES'):''}`
     }
     input.oninput = incluir.onchange = () => {
       busqueda?.abort()
       const q = input.value.trim().toLocaleLowerCase()
       const coincide = n => [n.titulo,n.ruta,...n.aliases].some(x=>x.toLocaleLowerCase().includes(q))
       pintar(indice.notas.filter(coincide))
-      estado.textContent = ''
       if (!incluir.checked || q.length < 2) return
       const controller = busqueda = new AbortController()
       const signal = controller.signal
@@ -162,9 +174,15 @@ export function documentos({T, N, esc, enlace, actualizar}) {
     if (!panel || !indice) return
     const params = new URLSearchParams(location.hash.split('?')[1])
     const notas = tema ? porTema.get(tema) || [] : indice.notas.filter(x => x.id === params.get('id'))
+    // Los apuntes existentes son protagonistas; la acción de crear queda al final.
+    if (tema && panel.classList.contains('lector-tema')) {
+      const cabecera=panel.parentElement.querySelector('.tema-cabecera')
+      if (notas.length && cabecera.nextElementSibling!==panel) cabecera.after(panel)
+      else if(!notas.length && panel.parentElement.lastElementChild!==panel) panel.parentElement.append(panel)
+    }
     if (!notas.length) {
       if (!tema) {
-        document.title = 'Apuntes · Atlas'
+        document.title = 'Apuntes · Enciclopedia del conocimiento computacional'
         panel.textContent = 'Apunte no disponible. Revisa el índice de apuntes.'
         return
       }
@@ -200,7 +218,7 @@ export function documentos({T, N, esc, enlace, actualizar}) {
       activar(panel,controller.signal)
       laboratorio(panel,n.id,datos.version,sincronizar,controller.signal)
       incluir(panel,[n.id],controller.signal,{restantes:12})
-      if (!tema) document.title = n.titulo + ' · Atlas'
+      if (!tema) document.title = n.titulo + ' · Enciclopedia del conocimiento computacional'
       const seccion = params.get('seccion')
       if (cambio && !seccion) scrollTo(0,y)
       else if (seccion) {

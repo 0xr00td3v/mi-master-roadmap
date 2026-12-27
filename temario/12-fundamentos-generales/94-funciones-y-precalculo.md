@@ -1,0 +1,122 @@
+---
+area: 94
+base: 93
+materiales: 742, 876, 753, 883, 879
+prueba: Selecciona un problema de esta rama, documenta las fuentes y verifica el procedimiento de forma independiente.
+---
+# Funciones y precálculo | Functions and precalculus {funciones-y-precalculo-lt94}
+
+- Funciones | Functions {funciones}
+  - 1 · Dominio y rango | Domain and range {dominio-y-rango}
+    - Argumento de función | Function argument {argumento-de-funcion}
+    - Valor de función | Function value {valor-de-funcion}
+    - Preimagen de un conjunto | Preimage {preimagen-de-un-conjunto}
+    - Gráfica cartesiana | Graph of a function {grafica-cartesiana}
+    - Prueba de la recta vertical | Vertical line test {prueba-de-la-recta-vertical}
+    - Dominio de definición | Domain of a function {dominio-de-definicion}
+    - Codominio | Codomain {codominio}
+    - Imagen de una función | Image of a function {imagen-de-una-funcion}
+    - Función | Function (mathematics) {funcion}
+      - Variable independiente y dependiente | Dependent and independent variables {variable-independiente-y-dependiente}
+      - Notación f(x) | Function (mathematics) {notacion-f-x}
+      - Tabla de valores | Function (mathematics) {tabla-de-valores}
+      - Función como regla de entrada y salida | Function (mathematics) {funcion-como-regla-de-entrada-y-salida}
+  - 2 · Gráficas y composición | Function graphs and composition {graficas-y-composicion}
+    - Intersecciones con los ejes | Axis intercepts {intersecciones-con-los-ejes}
+    - Crecimiento monótono | Monotonically increasing function {crecimiento-monotono}
+    - Decrecimiento monótono | Monotonically decreasing function {decrecimiento-monotono}
+    - Periodicidad funcional | Periodic function {periodicidad-funcional}
+    - Escala horizontal | Horizontal scaling {escala-horizontal}
+    - Composición de funciones | Function composition {composicion-de-funciones-a02}
+    - Traslación de gráfica | Graph translation {traslacion-de-grafica}
+    - Paridad funcional | Even and odd functions {paridad-funcional}
+    - Transformaciones gráficas | Graph transformations {transformaciones-graficas}
+      - Reflexión axial | Reflection {reflexion-axial}
+      - Dilatación vertical | Vertical stretch {dilatacion-vertical}
+      - Compresión horizontal | Horizontal compression {compresion-horizontal}
+    - Familias de funciones | List of types of functions {familias-de-funciones}
+      - Función lineal | Linear function {funcion-lineal}
+      - Función cuadrática | Quadratic function {funcion-cuadratica}
+      - Función polinómica | Polynomial function {funcion-polinomica}
+      - Función racional | Rational function {funcion-racional}
+      - Función exponencial | Exponential function {funcion-exponencial}
+      - Función logarítmica | Logarithm {funcion-logaritmica}
+      - Funciones trigonométricas | Trigonometric functions {funciones-trigonometricas}
+    - Transformaciones de gráficas | Graph of a function {transformaciones-de-graficas}
+      - Desplazamientos | Translation (geometry) {desplazamientos}
+      - Reflexiones | Reflection (mathematics) {reflexiones}
+      - Estiramientos | Scaling (geometry) {estiramientos}
+  - 3 · Inversa y funciones por tramos | Inverse and piecewise functions {inversa-y-funciones-por-tramos}
+    - Función definida por partes | Piecewise function {funcion-definida-por-partes}
+    - Función piso | Floor function {funcion-piso}
+    - Función techo | Ceiling function {funcion-techo}
+    - Parte fraccionaria | Fractional part {parte-fraccionaria}
+    - Restricción de dominio | Domain restriction {restriccion-de-dominio}
+    - Prueba de la recta horizontal | Horizontal line test {prueba-de-la-recta-horizontal}
+    - Función escalonada | Step function {funcion-escalonada}
+    - Función inversa | Inverse function {funcion-inversa-a02}
+    - Función signo | Sign function {funcion-signo}
+    - Función | Function (mathematics) {funcion-inversa-y-funciones-por-tramos}
+      - Dominio y codominio | Domain of a function {dominio-y-codominio}
+      - Función inyectiva | Injective function {funcion-inyectiva}
+      - Función sobreyectiva | Surjective function {funcion-sobreyectiva}
+      - Función biyectiva | Bijection {funcion-biyectiva}
+  - 4 · Sucesiones y sumatorias | Sequences and summations {sucesiones-y-sumatorias}
+    - Índice de sumación | Summation index {indice-de-sumacion}
+    - Límite inferior de suma | Lower summation bound {limite-inferior-de-suma}
+    - Límite superior de suma | Upper summation bound {limite-superior-de-suma}
+    - Suma vacía | Empty sum {suma-vacia}
+    - Reindexación de sumas | Reindexing a sum {reindexacion-de-sumas}
+    - Suma geométrica finita | Finite geometric series {suma-geometrica-finita-ref-1}
+    - Progresión aritmética | Arithmetic progression {progresion-aritmetica}
+    - Progresión geométrica | Geometric progression {progresion-geometrica}
+    - Suma telescópica | Telescoping series {suma-telescopica}
+    - Sucesión | Sequence {sucesion}
+      - Término general | Sequence {termino-general}
+      - Sucesiones recursivas | Recurrence relation {sucesiones-recursivas}
+      - Notación sigma | Summation {notacion-sigma}
+      - Sucesión de Fibonacci | Fibonacci sequence {sucesion-de-fibonacci}
+  - 5 · Estimar una tasa de crecimiento | Growth rate estimation {estimar-una-tasa-de-crecimiento}
+    - Cociente incremental | Difference quotient {cociente-incremental-ref-1}
+    - Grado de crecimiento polinómico | Polynomial growth rate {grado-de-crecimiento-polinomico}
+    - Tasa de variación relativa | Relative rate of change {tasa-de-variacion-relativa}
+    - Comparación por cociente de funciones | Ratio comparison {comparacion-por-cociente-de-funciones}
+    - Extrapolación lineal | Linear extrapolation {extrapolacion-lineal}
+    - Extrapolación exponencial | Exponential extrapolation {extrapolacion-exponencial}
+    - Tasa media de cambio | Average rate of change {tasa-media-de-cambio}
+    - Cociente de términos | Successive ratio {cociente-de-terminos}
+    - Equivalencia asintótica | Asymptotic equivalence {equivalencia-asintotica}
+
+- Modelos algebraicos previos al cálculo | Algebraic models before calculus {modelos-algebraicos-previos-al-calculo-a89}
+  - 1 · Interpretación de gráficos y escalas | Graph and scale interpretation {interpretacion-de-graficos-y-escalas-a89}
+    - Intersección con un eje | Axis intercept {interseccion-con-un-eje-a89}
+    - Escala logarítmica de un gráfico | Logarithmic graph scale {escala-logaritmica-de-un-grafico-a89}
+  - 2 · Funciones polinómicas y racionales | Polynomial and rational functions {funciones-polinomicas-y-racionales-a89}
+    - Multiplicidad de una raíz polinómica | Polynomial root multiplicity {multiplicidad-de-una-raiz-polinomica-a89}
+    - Asíntota oblicua | Oblique asymptote {asintota-oblicua-a89}
+  - 3 · Ecuaciones exponenciales y logarítmicas | Exponential and logarithmic equations {ecuaciones-exponenciales-y-logaritmicas-a89}
+    - Ecuación exponencial con base variable | Variable-base exponential equation {ecuacion-exponencial-con-base-variable-a89}
+    - Sistema de escalas logarítmicas | Logarithmic scale system {sistema-de-escalas-logaritmicas-a89}
+  - 4 · Parametrización y coordenadas | Parameterization and coordinates {parametrizacion-y-coordenadas-a89}
+    - Curva paramétrica plana | Plane parametric curve {curva-parametrica-plana-a89}
+    - Representación polar de una curva | Polar curve representation {representacion-polar-de-una-curva-a89}
+  - 5 · Comparar representaciones de una función | Comparing function representations {comparar-representaciones-de-una-funcion-a89}
+    - Error de lectura gráfica | Graph reading error {error-de-lectura-grafica-a89}
+    - Equivalencia algebraica de parametrizaciones | Algebraic equivalence of parametrizations {equivalencia-algebraica-de-parametrizaciones-a89}
+
+
+- Familias de funciones y gráficas | Function families and graphs {familias-de-funciones-y-graficas-lt94}
+  - 1 · Lectura y construcción de gráficas | Reading and constructing graphs {lectura-y-construccion-de-graficas-lt94}
+    - Tabla de valores de una función | Function value table {tabla-de-valores-de-una-funcion-lt94}
+  - 2 · Funciones polinómicas y racionales | Polynomial and rational functions {funciones-polinomicas-y-racionales-lt94}
+    - Multiplicidad gráfica de un cero | Graphical root multiplicity {multiplicidad-grafica-de-un-cero-lt94}
+    - Comportamiento en los extremos | End behavior {comportamiento-en-los-extremos-lt94}
+  - 3 · Funciones exponenciales y logarítmicas | Exponential and logarithmic functions {funciones-exponenciales-y-logaritmicas-lt94}
+    - Cambio de base logarítmica | Logarithmic change of base {cambio-de-base-logaritmica-lt94}
+    - Modelo de vida media | Half-life model {modelo-de-vida-media-lt94}
+  - 4 · Composición, inversas y modelos paramétricos | Composition inverses and parametric models {composicion-inversas-y-modelos-parametricos-lt94}
+    - Restricción para invertir una función | Restriction for function inversion {restriccion-para-invertir-una-funcion-lt94}
+    - Modelo por tramos continuo | Continuous piecewise model {modelo-por-tramos-continuo-lt94}
+  - 5 · Comparación de modelos funcionales | Comparing functional models {comparacion-de-modelos-funcionales-lt94}
+    - Sensibilidad de una curva a sus parámetros | Curve parameter sensitivity {sensibilidad-de-una-curva-a-sus-parametros-lt94}
+    - Contraste entre crecimiento potencial y exponencial | Power versus exponential growth {contraste-entre-crecimiento-potencial-y-exponencial-lt94}

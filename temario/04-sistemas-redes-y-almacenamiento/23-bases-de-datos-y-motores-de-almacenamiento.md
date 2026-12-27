@@ -150,46 +150,6 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Disparador | Database trigger
     - PostgreSQL | PostgreSQL
     - SQLite | SQLite
-- Almacenamiento | Database storage
-  - 1 · Archivo y registro | File and record {archivo-y-registro}
-    - Archivo montículo | Heap file
-    - Registro de longitud fija | Fixed-length record
-    - Registro variable | Variable-length record
-    - Índice | Database index
-    - Registro de escritura anticipada | Write-ahead logging
-    - Motor de almacenamiento | Database engine
-  - 2 · Páginas y ranuras | Pages and slotted pages {paginas-y-ranuras}
-    - Cabecera de página | Page header
-    - Directorio de ranuras | Slot directory
-    - Mapa de espacio libre | Free space map
-    - TOAST | TOAST
-    - Almacenamiento por páginas | Page (computer memory)
-    - Página de datos | Page (computer memory)
-    - Índice hash | Hash table
-  - 3 · Árboles B+ y LSM | B+ trees and LSM trees {arboles-b-y-lsm}
-    - Memtable | Memtable
-    - SSTable | SSTable
-    - Fence pointer | Fence pointer
-    - Separador interno | Separator key
-    - Árbol B | B-tree {arbol-b-almacenamiento}
-    - Árbol LSM | Log-structured merge-tree
-    - RocksDB | RocksDB
-  - 4 · Compactación y gestor de búferes | Compaction and buffer manager {compactacion-y-gestor-de-buferes}
-    - Políticas de compactación | Compaction strategies
-      - Leveled | Leveled
-      - Size-tiered | Size-tiered
-      - Universal compaction | Universal compaction
-      - FIFO compaction | FIFO compaction
-    - Pin de página | Page pin
-    - LRU-K | LRU-K
-    - ARC | ARC
-    - Gestor de búfer | Database buffer
-    - Almacenamiento por columnas | Column-oriented DBMS
-    - Índice de mapa de bits | Bitmap index
-  - 5 · Medir amplificación de escritura | Write amplification {medir-amplificacion-de-escritura}
-    - Amplificación de lectura | Read amplification
-    - Amplificación de espacio | Space amplification
-    - RocksDB statistics | RocksDB statistics
 - Consultas | Query processing {consultas-bases-de-datos-y-motores-de-almacenamiento}
   - 1 · Análisis y plan | Parsing and query plan {analisis-y-plan}
     - Árbol de consulta | Query tree
@@ -238,6 +198,46 @@ materiales: 46, 135, 134, 114, 115, 409, 410, 415
     - Estadísticas extendidas | Extended statistics
     - Q-error | Q-error
     - Estimación de cardinalidad | Cardinality estimation
+- Almacenamiento | Database storage
+  - 1 · Archivo y registro | File and record {archivo-y-registro}
+    - Archivo montículo | Heap file
+    - Registro de longitud fija | Fixed-length record
+    - Registro variable | Variable-length record
+    - Índice | Database index
+    - Registro de escritura anticipada | Write-ahead logging
+    - Motor de almacenamiento | Database engine
+  - 2 · Páginas y ranuras | Pages and slotted pages {paginas-y-ranuras}
+    - Cabecera de página | Page header
+    - Directorio de ranuras | Slot directory
+    - Mapa de espacio libre | Free space map
+    - TOAST | TOAST
+    - Almacenamiento por páginas | Page (computer memory)
+    - Página de datos | Page (computer memory)
+    - Índice hash | Hash table
+  - 3 · Árboles B+ y LSM | B+ trees and LSM trees {arboles-b-y-lsm}
+    - Memtable | Memtable
+    - SSTable | SSTable
+    - Fence pointer | Fence pointer
+    - Separador interno | Separator key
+    - Árbol B | B-tree {arbol-b-almacenamiento}
+    - Árbol LSM | Log-structured merge-tree
+    - RocksDB | RocksDB
+  - 4 · Compactación y gestor de búferes | Compaction and buffer manager {compactacion-y-gestor-de-buferes}
+    - Políticas de compactación | Compaction strategies
+      - Leveled | Leveled
+      - Size-tiered | Size-tiered
+      - Universal compaction | Universal compaction
+      - FIFO compaction | FIFO compaction
+    - Pin de página | Page pin
+    - LRU-K | LRU-K
+    - ARC | ARC
+    - Gestor de búfer | Database buffer
+    - Almacenamiento por columnas | Column-oriented DBMS
+    - Índice de mapa de bits | Bitmap index
+  - 5 · Medir amplificación de escritura | Write amplification {medir-amplificacion-de-escritura}
+    - Amplificación de lectura | Read amplification
+    - Amplificación de espacio | Space amplification
+    - RocksDB statistics | RocksDB statistics
 - Transacciones | Database transactions
   - 1 · Atomicidad y durabilidad | Atomicity and durability {atomicidad-y-durabilidad}
     - Ciclo transaccional | Transaction commands

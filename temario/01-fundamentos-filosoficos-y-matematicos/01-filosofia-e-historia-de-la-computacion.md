@@ -44,55 +44,6 @@ materiales: 49, 50, 52, 61, 55
     - Trivialización de Putnam | Putnam triviality argument
     - Condicional contrafáctico | Counterfactual conditional
     - Hipótesis de Church-Turing física | Church–Turing–Deutsch principle
-- Historia | History of computing
-  - 1 · Ábaco y cálculo manual | Abacus and manual calculation {abaco-y-calculo-manual}
-    - Huesos de Napier | Napier's bones
-    - Regla de cálculo | Slide rule
-    - Pascalina | Pascal's calculator
-    - Historia de la computación | History of computing hardware
-    - Ábaco | Abacus
-  - 2 · Tarjetas y máquinas programables | Punched cards and programmable machines {tarjetas-y-maquinas-programables}
-    - Telar de Jacquard | Jacquard loom
-    - Tabuladora de Hollerith | Tabulating machine
-    - Máquina diferencial | Difference engine
-    - Telar de Bouchon | Basile Bouchon
-    - Motor de Scheutz | Scheutzian calculation engine
-    - Máquina analítica | Analytical Engine
-    - Ada Lovelace | Ada Lovelace
-    - Charles Babbage | Charles Babbage
-    - Tarjeta perforada | Punched card
-  - 3 · Programa almacenado y tiempo compartido | Stored program and time-sharing {programa-almacenado-y-tiempo-compartido}
-    - EDSAC | EDSAC
-    - Manchester Baby | Manchester Baby
-    - Alan Turing | Alan Turing
-    - ENIAC | ENIAC
-    - Arquitectura de von Neumann | Von Neumann architecture
-    - Grace Hopper | Grace Hopper
-    - Transistor | Transistor
-    - Circuito integrado | Integrated circuit
-    - Tiempo compartido | Time-sharing
-  - 4 · Internet, software libre y nube | Internet, free software and cloud computing {internet-software-libre-y-nube}
-    - CTSS | CTSS
-    - Multics | Multics
-    - Unix | Unix
-    - ARPANET | ARPANET
-    - Computadora personal | Personal computer
-    - Movimiento del software libre | Free software movement
-    - Proyecto GNU | GNU Project
-    - Linux | Linux
-    - World Wide Web | World Wide Web
-  - 5 · Contrastar dos historias con fuentes primarias | Primary sources in history of computing {contrastar-dos-historias-con-fuentes-primarias}
-    - Archivo oral | Oral history
-    - Prioridad científica | Priority dispute
-    - Crítica de fuentes | Source criticism
-    - Documentos fundacionales | Foundational documents
-      - Notes on the Analytical Engine | Notes on the Analytical Engine
-      - On Computable Numbers | On Computable Numbers
-      - First Draft of a Report on the EDVAC | First Draft of a Report on the EDVAC
-      - As We May Think | As We May Think
-      - A Mathematical Theory of Communication | A Mathematical Theory of Communication
-    - Historia de la inteligencia artificial | History of artificial intelligence
-    - Premio Turing | Turing Award
 - Conocimiento | Philosophy of science and knowledge
   - 1 · Observación e inferencia | Observation and inference {observacion-e-inferencia}
     - Dato empírico | Empirical evidence
@@ -162,3 +113,52 @@ materiales: 49, 50, 52, 61, 55
     - Habitación china | Chinese room
     - Prueba de Turing | Turing test
     - Intencionalidad | Intentionality
+- Historia | History of computing
+  - 1 · Ábaco y cálculo manual | Abacus and manual calculation {abaco-y-calculo-manual}
+    - Huesos de Napier | Napier's bones
+    - Regla de cálculo | Slide rule
+    - Pascalina | Pascal's calculator
+    - Historia de la computación | History of computing hardware
+    - Ábaco | Abacus
+  - 2 · Tarjetas y máquinas programables | Punched cards and programmable machines {tarjetas-y-maquinas-programables}
+    - Telar de Jacquard | Jacquard loom
+    - Tabuladora de Hollerith | Tabulating machine
+    - Máquina diferencial | Difference engine
+    - Telar de Bouchon | Basile Bouchon
+    - Motor de Scheutz | Scheutzian calculation engine
+    - Máquina analítica | Analytical Engine
+    - Ada Lovelace | Ada Lovelace
+    - Charles Babbage | Charles Babbage
+    - Tarjeta perforada | Punched card
+  - 3 · Programa almacenado y tiempo compartido | Stored program and time-sharing {programa-almacenado-y-tiempo-compartido}
+    - EDSAC | EDSAC
+    - Manchester Baby | Manchester Baby
+    - Alan Turing | Alan Turing
+    - ENIAC | ENIAC
+    - Arquitectura de von Neumann | Von Neumann architecture
+    - Grace Hopper | Grace Hopper
+    - Transistor | Transistor
+    - Circuito integrado | Integrated circuit
+    - Tiempo compartido | Time-sharing
+  - 4 · Internet, software libre y nube | Internet, free software and cloud computing {internet-software-libre-y-nube}
+    - CTSS | CTSS
+    - Multics | Multics
+    - Unix | Unix
+    - ARPANET | ARPANET
+    - Computadora personal | Personal computer
+    - Movimiento del software libre | Free software movement
+    - Proyecto GNU | GNU Project
+    - Linux | Linux
+    - World Wide Web | World Wide Web
+  - 5 · Contrastar dos historias con fuentes primarias | Primary sources in history of computing {contrastar-dos-historias-con-fuentes-primarias}
+    - Archivo oral | Oral history
+    - Prioridad científica | Priority dispute
+    - Crítica de fuentes | Source criticism
+    - Documentos fundacionales | Foundational documents
+      - Notes on the Analytical Engine | Notes on the Analytical Engine
+      - On Computable Numbers | On Computable Numbers
+      - First Draft of a Report on the EDVAC | First Draft of a Report on the EDVAC
+      - As We May Think | As We May Think
+      - A Mathematical Theory of Communication | A Mathematical Theory of Communication
+    - Historia de la inteligencia artificial | History of artificial intelligence
+    - Premio Turing | Turing Award

@@ -1,7 +1,7 @@
 ---
 area: 03
 prueba: Formaliza tres afirmaciones sobre un bucle, demuestra una por inducción y refuta otra con el menor contraejemplo posible.
-materiales: 78, 79, 53, 68
+materiales: 78, 79, 53, 68, 842, 843, 845, 844, 847
 ---
 # Lógica, demostración y razonamiento científico | Logic, proof and scientific reasoning
 

@@ -1,0 +1,134 @@
+---
+area: 89
+prueba: Modela geométricamente un fenómeno y comprueba las relaciones trigonométricas o funcionales resultantes.
+materiales: 547, 623, 729, 829, 876, 832, 830, 833
+base: 02
+---
+# Geometría elemental y analítica | Elementary and analytic geometry {geometria-trigonometria-y-precalculo}
+
+- Geometría | Geometry {geometria}
+  - 1 · Puntos y distancias | Points and distances {puntos-y-distancias}
+    - Ejes cartesianos | Cartesian axes {ejes-cartesianos}
+      - Abscisa | Abscissa {abscisa}
+      - Ordenada | Ordinate {ordenada}
+      - Origen de coordenadas | Origin (mathematics) {origen-de-coordenadas}
+    - Vector desplazamiento | Displacement vector {vector-desplazamiento}
+    - Distancia de punto a recta | Distance from a point to a line {distancia-de-punto-a-recta}
+    - Distancia entre puntos | Distance formula {distancia-entre-puntos}
+    - Distancia euclídea | Euclidean distance {distancia-euclidea-a02}
+    - Punto medio | Midpoint {punto-medio}
+    - Teorema de Pitágoras | Pythagorean theorem {teorema-de-pitagoras}
+    - Plano cartesiano | Cartesian coordinate system {plano-cartesiano}
+      - Cuadrantes | Quadrant (plane geometry) {cuadrantes}
+      - Pendiente de una recta | Slope {pendiente-de-una-recta}
+      - Ecuación de la recta | Linear equation {ecuacion-de-la-recta}
+    - Figuras planas | Shape {figuras-planas}
+      - Triángulos | Triangle {triangulos}
+      - Círculo y circunferencia | Circle {circulo-y-circunferencia}
+      - Perímetro y área | Area {perimetro-y-area}
+  - 2 · Ángulos y trigonometría | Angles and trigonometry {angulos-y-trigonometria}
+    - Circunferencia unitaria | Unit circle {circunferencia-unitaria}
+    - Conversión entre grados y radianes | Degree–radian conversion {conversion-entre-grados-y-radianes}
+    - Razones recíprocas | Reciprocal trigonometric functions {razones-reciprocas}
+      - Secante | Secant {secante}
+      - Cosecante | Cosecant {cosecante}
+      - Cotangente | Cotangent {cotangente}
+    - Radián | Radian {radian}
+    - Seno | Sine {seno}
+    - Coseno | Cosine {coseno}
+    - Tangente | Tangent {tangente}
+    - Identidades trigonométricas | Trigonometric identities {identidades-trigonometricas}
+      - Identidad pitagórica | Pythagorean trigonometric identity {identidad-pitagorica}
+      - Ángulo doble | Double-angle formula {angulo-doble}
+      - Ángulo mitad | Half-angle formula {angulo-mitad}
+      - Suma de ángulos | Angle addition formula {suma-de-angulos}
+    - Trigonometría | Trigonometry {trigonometria}
+      - Razones en el triángulo rectángulo | Trigonometric functions {razones-en-el-triangulo-rectangulo}
+      - Ley de senos | Law of sines {ley-de-senos}
+      - Ley de cosenos | Law of cosines {ley-de-cosenos}
+  - 3 · Coordenadas polares | Polar coordinates {coordenadas-polares}
+    - Polo de coordenadas | Polar origin {polo-de-coordenadas}
+    - Eje polar | Polar axis {eje-polar}
+    - Conversión a cartesianas | Polar to Cartesian conversion {conversion-a-cartesianas}
+    - Radio negativo | Negative radius {radio-negativo}
+    - Equivalencia angular | Angular equivalence {equivalencia-angular}
+    - Curvas polares | Polar curves {curvas-polares}
+      - Cardioide | Cardioid {cardioide}
+      - Espiral de Arquímedes | Archimedean spiral {espiral-de-arquimedes}
+    - Radio polar | Polar radius {radio-polar}
+    - Ángulo polar | Polar angle {angulo-polar}
+    - Función atan2 | Atan2 {funcion-atan2}
+    - Radio polar negativo | Negative polar radius {radio-polar-negativo}
+    - Equivalencia de ángulos coterminales | Coterminal angle equivalence {equivalencia-de-angulos-coterminales}
+  - 4 · Números complejos y rotación | Complex numbers and rotation {numeros-complejos-y-rotacion}
+    - Unidad imaginaria | Imaginary unit {unidad-imaginaria}
+    - Parte real | Real part {parte-real}
+    - Parte imaginaria | Imaginary part {parte-imaginaria}
+    - Módulo complejo | Complex modulus {modulo-complejo-ref-1}
+    - Argumento complejo | Argument (complex analysis) {argumento-complejo-ref-1}
+    - Forma polar compleja | Polar form of a complex number {forma-polar-compleja}
+    - Raíces de la unidad | Root of unity {raices-de-la-unidad}
+    - Conjugado complejo | Complex conjugate {conjugado-complejo}
+    - Fórmula de Euler compleja | Euler's formula {formula-de-euler-compleja}
+    - Teorema de De Moivre | De Moivre's formula {teorema-de-de-moivre}
+    - Números complejos | Complex number {numeros-complejos}
+  - 5 · Cuantificar error de transformaciones | Error of geometric transformations {cuantificar-error-de-transformaciones}
+    - Error de ida y vuelta | Round-trip error {error-de-ida-y-vuelta}
+    - Ambigüedad de cuadrante | Quadrant ambiguity {ambiguedad-de-cuadrante}
+    - Discontinuidad de fase | Phase discontinuity {discontinuidad-de-fase}
+    - Desenvoltura de fase | Phase unwrapping {desenvoltura-de-fase}
+    - Deriva de escala | Scale drift {deriva-de-escala}
+    - Error de ortogonalidad | Orthogonality error {error-de-ortogonalidad}
+    - Error angular | Angular error {error-angular}
+    - Deriva de orientación | Orientation drift {deriva-de-orientacion}
+    - Distorsión métrica | Metric distortion {distorsion-metrica}
+
+- Geometría euclidiana y espacial | Euclidean and spatial geometry {geometria-euclidiana-y-espacial-a89}
+  - 1 · Figuras planas y medición geométrica | Plane figures and geometric measurement {figuras-planas-y-medicion-geometrica-a89}
+    - Perímetro de un polígono | Polygon perimeter {perimetro-de-un-poligono-a89}
+    - Área de un triángulo | Triangle area {area-de-un-triangulo-a89}
+  - 2 · Congruencia y semejanza | Congruence and similarity {congruencia-y-semejanza-a89}
+    - Criterios de congruencia de triángulos | Triangle congruence criteria {criterios-de-congruencia-de-triangulos-a89}
+    - Teorema de Tales geométrico | Thales intercept theorem {teorema-de-tales-geometrico-a89}
+  - 3 · Construcciones y cuerpos espaciales | Constructions and solids {construcciones-y-cuerpos-espaciales-a89}
+    - Sección plana de un sólido | Plane section of a solid {seccion-plana-de-un-solido-a89}
+    - Volumen de un prisma | Prism volume {volumen-de-un-prisma-a89}
+  - 4 · Geometría de lugares geométricos | Geometry of loci {geometria-de-lugares-geometricos-a89}
+    - Cónicas como lugares geométricos | Conics as loci {conicas-como-lugares-geometricos-a89}
+    - Excentricidad de una cónica | Conic eccentricity {excentricidad-de-una-conica-a89}
+  - 5 · Verificar propiedades geométricas | Testing geometric properties {verificar-propiedades-geometricas-a89}
+    - Construcción con regla y compás | Straightedge and compass construction {construccion-con-regla-y-compas-a89}
+    - Demostración de invariancia geométrica | Geometric invariance proof {demostracion-de-invariancia-geometrica-a89}
+
+
+- Geometría sintética y construcciones | Synthetic geometry and constructions {geometria-sintetica-y-construcciones-lt89}
+  - 1 · Figuras y relaciones geométricas | Figures and geometric relations {figuras-y-relaciones-geometricas-lt89}
+    - Ángulos correspondientes | Corresponding angles {angulos-correspondientes-lt89}
+    - Bisectriz de un segmento | Perpendicular bisector {bisectriz-de-un-segmento-lt89}
+  - 2 · Congruencia y semejanza | Congruence and similarity {congruencia-y-semejanza-lt89}
+    - Criterio lado-ángulo-lado | Side-angle-side criterion {criterio-lado-angulo-lado-lt89}
+    - Criterio ángulo-ángulo | Angle-angle similarity {criterio-angulo-angulo-lt89}
+  - 3 · Construcciones y lugares geométricos | Constructions and loci {construcciones-y-lugares-geometricos-lt89}
+    - Circuncentro de un triángulo | Triangle circumcenter {circuncentro-de-un-triangulo-lt89}
+  - 4 · Geometría axiomática y transformaciones | Axiomatic geometry and transformations {geometria-axiomatica-y-transformaciones-lt89}
+    - Geometría neutra | Neutral geometry {geometria-neutra-lt89}
+    - Composición de isometrías planas | Composition of plane isometries {composicion-de-isometrias-planas-lt89}
+  - 5 · Geometrías no euclidianas | Non-Euclidean geometries {geometrias-no-euclidianas-lt89}
+    - Modelo del disco de Poincaré | Poincare disk model {modelo-del-disco-de-poincare-lt89}
+    - Consistencia relativa de postulados geométricos | Relative consistency of geometric axioms {consistencia-relativa-de-postulados-geometricos-lt89}
+
+- Geometría analítica y cónicas | Analytic geometry and conic sections {geometria-analitica-y-conicas-lt89}
+  - 1 · Rectas y coordenadas | Lines and coordinates {rectas-y-coordenadas-lt89}
+    - Forma punto-pendiente | Point slope form {forma-punto-pendiente-lt89}
+    - Intersección con los ejes | Axis intercepts {interseccion-con-los-ejes-lt89}
+  - 2 · Cónicas en coordenadas cartesianas | Cartesian conic sections {conicas-en-coordenadas-cartesianas-lt89}
+    - Directriz de una parábola | Parabola directrix {directriz-de-una-parabola-lt89}
+  - 3 · Curvas paramétricas y polares | Parametric and polar curves {curvas-parametricas-y-polares-lt89}
+    - Rosa polar | Polar rose {rosa-polar-lt89}
+    - Cicloide parametrizada | Parametric cycloid {cicloide-parametrizada-lt89}
+  - 4 · Transformación de cónicas | Transformation of conics {transformacion-de-conicas-lt89}
+    - Rotación de ejes de una cónica | Rotation of conic axes {rotacion-de-ejes-de-una-conica-lt89}
+    - Clasificación de formas cuadráticas planas | Classification of plane quadratic forms {clasificacion-de-formas-cuadraticas-planas-lt89}
+  - 5 · Curvas y construcciones computacionales | Computational curves and constructions {curvas-y-construcciones-computacionales-lt89}
+    - Reconstrucción de una cónica por cinco puntos | Conic reconstruction from five points {reconstruccion-de-una-conica-por-cinco-puntos-lt89}
+    - Perturbación de coordenadas geométricas | Geometric coordinate perturbation {perturbacion-de-coordenadas-geometricas-lt89}

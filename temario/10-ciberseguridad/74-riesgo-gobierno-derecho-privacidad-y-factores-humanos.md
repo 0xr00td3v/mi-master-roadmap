@@ -61,58 +61,6 @@ materiales: 144, 225, 226, 288
     - Diseño de control | Control design
     - Eficacia operativa | Operating effectiveness
     - Indicador de riesgo | Key risk indicator
-- Derecho digital | Digital law
-  - 1 · Jurisdicción | Jurisdiction {jurisdiccion}
-    - Ámbito territorial | Territorial scope
-    - Ámbito material | Material scope
-    - Conflicto de leyes | Conflict of laws
-  - 2 · Responsabilidad digital | Digital liability {responsabilidad-digital}
-    - Deber de diligencia | Duty of care
-    - Responsabilidad contractual | Contractual liability
-    - Responsabilidad institucional | Institutional accountability
-  - 3 · Obligaciones de notificación | Notification duties {obligaciones-de-notificacion}
-    - Autoridad competente | Competent authority
-    - Comunicación al interesado | Data subject notification
-    - Registro de notificaciones | Notification register
-    - Contenido de notificación | Notification content
-      - Categorías de afectados | Affected categories
-      - Medidas adoptadas | Measures taken
-      - Consecuencias previstas | Expected consequences
-      - Punto de contacto | Contact point
-  - 4 · Transferencias internacionales | Cross-border data flows {transferencias-internacionales}
-    - Jurisdicción de origen | Origin jurisdiction
-    - Jurisdicción de destino | Destination jurisdiction
-    - Garantías contractuales | Contractual safeguards
-  - 5 · Contrastar marcos normativos | Comparative regulation {contrastar-marcos-normativos}
-    - Criterio de aplicación | Applicability criterion
-    - Equivalencia de controles | Control equivalence
-    - Fuentes normativas primarias | Primary legal sources
-- Privacidad y derechos en línea | Privacy and online rights
-  - 1 · Autodeterminación informativa | Informational self-determination {autodeterminacion-informativa}
-    - Derecho de acceso | Right of access
-    - Derecho de rectificación | Right to rectification
-    - Derecho de supresión | Right to erasure
-  - 2 · Consentimiento informado | Informed consent {consentimiento-informado}
-    - Información previa | Prior notice
-    - Finalidad específica | Purpose limitation
-    - Retirada del consentimiento | Withdrawal of consent
-  - 3 · Privacidad desde el diseño | Privacy by design {privacidad-desde-el-diseno-a74}
-    - Privacidad predeterminada | Privacy by default
-    - Separación de finalidades | Purpose separation
-    - Limitación de recogida | Collection limitation
-    - Ciclo de datos personales | Personal data life cycle
-      - Recogida de datos | Data collection
-      - Uso autorizado | Authorized use
-      - Comunicación a terceros | Third-party disclosure
-      - Supresión de datos | Data erasure
-  - 4 · Evaluación de impacto de privacidad | Privacy impact assessment {evaluacion-de-impacto-de-privacidad}
-    - Mapa de tratamientos | Processing inventory
-    - Impacto en derechos | Impact on rights
-    - Mitigación de privacidad | Privacy mitigation
-  - 5 · Medir comprensión del consentimiento | Consent comprehension {medir-comprension-del-consentimiento}
-    - Legibilidad del aviso | Notice readability
-    - Recuerdo de finalidad | Purpose recall
-    - Sesgo de elección | Choice bias
 - Factores humanos en seguridad | Human factors in security
   - 1 · Error humano | Human error {error-humano}
     - Desliz operativo | Slip
@@ -167,3 +115,55 @@ materiales: 144, 225, 226, 288
     - Retención diferida | Delayed retention
     - Transferencia al puesto | Workplace transfer
     - Frecuencia de refuerzo | Reinforcement frequency
+- Derecho digital | Digital law
+  - 1 · Jurisdicción | Jurisdiction {jurisdiccion}
+    - Ámbito territorial | Territorial scope
+    - Ámbito material | Material scope
+    - Conflicto de leyes | Conflict of laws
+  - 2 · Responsabilidad digital | Digital liability {responsabilidad-digital}
+    - Deber de diligencia | Duty of care
+    - Responsabilidad contractual | Contractual liability
+    - Responsabilidad institucional | Institutional accountability
+  - 3 · Obligaciones de notificación | Notification duties {obligaciones-de-notificacion}
+    - Autoridad competente | Competent authority
+    - Comunicación al interesado | Data subject notification
+    - Registro de notificaciones | Notification register
+    - Contenido de notificación | Notification content
+      - Categorías de afectados | Affected categories
+      - Medidas adoptadas | Measures taken
+      - Consecuencias previstas | Expected consequences
+      - Punto de contacto | Contact point
+  - 4 · Transferencias internacionales | Cross-border data flows {transferencias-internacionales}
+    - Jurisdicción de origen | Origin jurisdiction
+    - Jurisdicción de destino | Destination jurisdiction
+    - Garantías contractuales | Contractual safeguards
+  - 5 · Contrastar marcos normativos | Comparative regulation {contrastar-marcos-normativos}
+    - Criterio de aplicación | Applicability criterion
+    - Equivalencia de controles | Control equivalence
+    - Fuentes normativas primarias | Primary legal sources
+- Privacidad y derechos en línea | Privacy and online rights
+  - 1 · Autodeterminación informativa | Informational self-determination {autodeterminacion-informativa}
+    - Derecho de acceso | Right of access
+    - Derecho de rectificación | Right to rectification
+    - Derecho de supresión | Right to erasure
+  - 2 · Consentimiento informado | Informed consent {consentimiento-informado}
+    - Información previa | Prior notice
+    - Finalidad específica | Purpose limitation
+    - Retirada del consentimiento | Withdrawal of consent
+  - 3 · Privacidad desde el diseño | Privacy by design {privacidad-desde-el-diseno-a74}
+    - Privacidad predeterminada | Privacy by default
+    - Separación de finalidades | Purpose separation
+    - Limitación de recogida | Collection limitation
+    - Ciclo de datos personales | Personal data life cycle
+      - Recogida de datos | Data collection
+      - Uso autorizado | Authorized use
+      - Comunicación a terceros | Third-party disclosure
+      - Supresión de datos | Data erasure
+  - 4 · Evaluación de impacto de privacidad | Privacy impact assessment {evaluacion-de-impacto-de-privacidad}
+    - Mapa de tratamientos | Processing inventory
+    - Impacto en derechos | Impact on rights
+    - Mitigación de privacidad | Privacy mitigation
+  - 5 · Medir comprensión del consentimiento | Consent comprehension {medir-comprension-del-consentimiento}
+    - Legibilidad del aviso | Notice readability
+    - Recuerdo de finalidad | Purpose recall
+    - Sesgo de elección | Choice bias

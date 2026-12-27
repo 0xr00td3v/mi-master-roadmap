@@ -1,0 +1,85 @@
+---
+area: 79
+prueba: Elige una afirmación sobre un sistema computacional y examina por separado su alcance ontológico, sus condiciones de verdad y la justificación que tienes para aceptarla. Contrasta fuentes.
+materiales: 720, 721, 722, 49, 52
+---
+# Fundamentos filosóficos del conocimiento | Philosophical foundations of knowledge
+
+- Metafísica y ontología | Metaphysics and ontology {metafisica-ontologia-a79}
+  - 1 · Preguntas sobre la existencia | Questions about existence {existencia-a79}
+    - Categorías del ser | Categories of being
+    - Compromiso ontológico | Ontological commitment
+    - Cuantificación existencial en ontología | Existential quantification in ontology
+    - Ontología de objetos abstractos | Ontology of abstract objects
+  - 2 · Entidades y propiedades | Entities and properties {entidades-propiedades-a79}
+    - Universales y particulares | Universals and particulars
+    - Sustancia y accidentes | Substance and accidents
+    - Instanciación de propiedades | Instantiation of properties
+    - Propiedades intrínsecas y extrínsecas | Intrinsic and extrinsic properties
+  - 3 · Identidad y persistencia | Identity and persistence {identidad-persistencia-a79}
+    - Identidad a través del tiempo | Identity over time
+    - Constitución material | Material constitution
+    - Persistencia tridimensional | Three-dimensional persistence
+    - Persistencia tetradimensional | Four-dimensional persistence
+  - 4 · Posibilidad y necesidad | Possibility and necessity {posibilidad-necesidad-a79}
+    - Necesidad metafísica | Metaphysical necessity
+    - Modalidad de re | De re modality
+    - Posibilidad metafísica | Metaphysical possibility
+    - Modalidad de dicto | De dicto modality
+  - 5 · Contrastar posiciones ontológicas | Comparing ontological positions {contrastar-ontologia-a79}
+    - Realismo sobre universales | Realism about universals
+    - Nominalismo sobre universales | Nominalism about universals
+    - Realismo sobre objetos abstractos | Realism about abstract objects
+    - Teoría de tropos | Trope theory
+- Epistemología y justificación | Epistemology and justification {epistemologia-justificacion-a79}
+  - 1 · Formas de conocer | Forms of knowing {formas-conocer-a79}
+    - Conocimiento proposicional | Propositional knowledge
+    - Conocimiento práctico | Practical knowledge
+    - Conocimiento por familiaridad | Knowledge by acquaintance
+    - Conocimiento de hechos | Knowledge of facts
+  - 2 · Creencias y razones | Beliefs and reasons {creencias-razones-a79}
+    - Justificación epistémica | Epistemic justification
+    - Evidencia a favor de una creencia | Evidence for a belief
+    - Justificación proposicional | Propositional justification
+    - Justificación doxástica | Doxastic justification
+  - 3 · Fuentes de conocimiento | Sources of knowledge {fuentes-conocimiento-a79}
+    - Testimonio como fuente de conocimiento | Testimony as a source of knowledge
+    - Introspección como fuente de conocimiento | Introspection as a source of knowledge
+    - Percepción como fuente de conocimiento | Perception as a source of knowledge
+    - Memoria como fuente de conocimiento | Memory as a source of knowledge
+  - 4 · Estructuras de justificación | Structures of justification {estructuras-justificacion-a79}
+    - Fundacionalismo epistemológico | Epistemological foundationalism
+    - Coherentismo epistemológico | Epistemological coherentism
+    - Regreso de la justificación | Regress of justification
+    - Creencias básicas justificadas | Justified basic beliefs
+  - 5 · Problemas de la teoría del conocimiento | Problems of the theory of knowledge {problemas-conocimiento-a79}
+    - Problema de Gettier | Gettier problem
+    - Escepticismo del mundo externo | External world skepticism
+    - Suerte epistémica | Epistemic luck
+    - Condición de seguridad epistémica | Epistemic safety condition
+- Verdad, lenguaje y representación | Truth, language and representation {verdad-representacion-a79}
+  - 1 · Afirmaciones y condiciones de verdad | Assertions and truth conditions {afirmaciones-verdad-a79}
+    - Portadores de verdad | Truth-bearers
+    - Condición de verdad de un enunciado | Truth condition of a sentence
+    - Verdad de una proposición | Truth of a proposition
+    - Hechos y portadores de verdad | Facts and truth-bearers
+  - 2 · Teorías de la verdad | Theories of truth {teorias-verdad-a79}
+    - Teoría correspondentista de la verdad | Correspondence theory of truth
+    - Teoría coherentista de la verdad | Coherence theory of truth
+    - Correspondencia con hechos | Correspondence with facts
+    - Coherencia de un sistema de creencias | Coherence of a belief system
+  - 3 · Verdad y semántica formal | Truth and formal semantics {verdad-semantica-a79}
+    - Convención T de Tarski | Tarski's Convention T
+    - Definición recursiva de la verdad | Recursive definition of truth
+    - Satisfacción de fórmulas en una estructura | Satisfaction of formulas in a structure
+    - Interpretación semántica de un lenguaje formal | Semantic interpretation of a formal language
+  - 4 · Alternativas y alcance | Alternatives and scope {alternativas-verdad-a79}
+    - Teorías pragmatistas de la verdad | Pragmatist theories of truth
+    - Deflacionismo acerca de la verdad | Deflationism about truth
+    - Teoría minimalista de la verdad | Minimalist theory of truth
+    - Pluralismo acerca de la verdad | Truth pluralism
+  - 5 · Examinar los límites de una teoría de la verdad | Examining the limits of a theory of truth {limites-verdad-a79}
+    - Paradoja del mentiroso semántica | Semantic liar paradox
+    - Distinción entre lenguaje objeto y metalenguaje | Object language and metalanguage distinction
+    - Jerarquía tarskiana de lenguajes | Tarskian hierarchy of languages
+    - Predicado de verdad semánticamente cerrado | Semantically closed truth predicate

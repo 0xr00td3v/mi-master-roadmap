@@ -4,6 +4,7 @@
   "type": "module",
   "dependencies": {
     "@excalidraw/excalidraw": "0.18.1",
+    "@xyflow/react": "13.1.0",
     "d3-force": "3.0.1",
     "esbuild": "0.28.2",
     "highlight.js": "11.13.0",
