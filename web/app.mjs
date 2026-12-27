@@ -278,9 +278,9 @@ function contenido(k) {
       const extra = T[s].h.filter((x) => T[x].k !== 'nivel').length
       return `<tr><th scope="row">${enlace(s)}${extra ? ` <span class="cuenta">· ${extra}</span>` : ''}</th>${[1, 2, 3, 4, 5].map((n) => `<td>${lv[n] ? enlace(lv[n], T[lv[n]].t) : ''}</td>`).join('')}</tr>`
     }).join('')
-    return `<h2 id="subtemas-por-nivel">Subtemas por nivel</h2>
+    return `<details class="tema-seccion tema-tabla"><summary id="subtemas-por-nivel">Subtemas por nivel</summary>
       <div class="tabla" role="region" aria-labelledby="subtemas-por-nivel" tabindex="0"><table class="niveles"><thead><tr><th scope="col">Subtema</th>${[1, 2, 3, 4, 5].map((n) => `<th scope="col"><span class="niv n${n}">${n}</span> ${esc(NIV[n])}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table></div>
-      <p class="leyenda">El número tras un subtema indica cuántos conceptos tiene desglosados.</p>
+      <p class="leyenda">El número tras un subtema indica cuántos conceptos tiene desglosados.</p></details>
       <details class="tema-seccion tema-desglose"><summary>Desglose completo</summary>${toc(k, 3)}</details>`
   }
   if (t.k === 'subtema') {
@@ -288,7 +288,7 @@ function contenido(k) {
     return `<details class="tema-seccion tema-itinerario"><summary>Itinerario</summary><ol class="itinerario">${niveles.map((x) => `<li>${enlace(x)}${marca(x)}${T[x].h.length ? ` <span class="cuenta">· ${total(x)}</span>` : ''}${toc(x, 1)}</li>`).join('')}</ol>
       ${resto.length ? `<h3>Desglose de conceptos</h3>${toc(k, 3, resto)}` : ''}</details>`
   }
-  return t.h.length ? `<h2>Contenido</h2>${toc(k)}` : ''
+  return t.h.length ? `<details class="tema-seccion tema-contenido"><summary>Contenido</summary>${toc(k)}</details>` : ''
 }
 
 const listaRamas = ids => `<ul class="ramas-portada">${ids.map(k=>`<li>${enlace(k)}${T[k].k === 'area' ? ` <span class="cuenta">· ${total(k)} temas</span>` : ''}<small class="en">${esc(T[k].en)}</small></li>`).join('')}</ul>`

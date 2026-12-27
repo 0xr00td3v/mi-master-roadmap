@@ -340,7 +340,7 @@ body:has(.taller[open],.recurso-inline.grande) { overflow:hidden }
   .acciones-apunte,.acciones-recurso,#lector a[href^="obsidian:"] { display:none!important }
   #pagina {padding:0}
   #pagina > * {max-width:none}
-  #pagina > .tabla {max-width:100%;overflow:visible}
+  #pagina > .tabla, #pagina .tema-tabla > .tabla {max-width:100%;overflow:visible}
   table.niveles {min-width:0}
   .recurso-inline,.nota img,.nota canvas,.nota tr {break-inside:avoid}
   .nota pre {white-space:pre-wrap;overflow-wrap:anywhere}

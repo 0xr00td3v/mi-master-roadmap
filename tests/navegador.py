@@ -152,8 +152,13 @@ def wikipedia_ui(page, origen):
 def tablas_adaptables(page, origen):
     """La matriz sigue el ancho del artículo, incluso con pantallas estrechas."""
     page.goto(origen+"/#/fundamentos-de-la-realidad-fisica")
-    tabla=page.locator("#pagina > .tabla")
+    seccion=page.locator(".tema-tabla")
+    seccion.locator("summary").wait_for()
+    tabla=seccion.locator(".tabla")
+    assert seccion.get_attribute("open") is None and not tabla.is_visible()
+    seccion.locator("summary").click()
     tabla.wait_for()
+    assert seccion.get_attribute("open") is not None
     desglose=page.locator(".tema-desglose")
     assert desglose.count()==1 and desglose.get_attribute("open") is None
     assert not desglose.locator(".toc").first.is_visible()
@@ -178,13 +183,16 @@ def tablas_adaptables(page, origen):
             assert dimensiones["alineada"] and dimensiones["documento"]<=dimensiones["pantalla"]+1, dimensiones
             assert dimensiones["columnas"]==6 and dimensiones["celdas"], dimensiones
             if ancho==1920:
-                assert dimensiones["visible"]==dimensiones["interior"]==800, dimensiones
+                assert dimensiones["visible"]==dimensiones["interior"], dimensiones
+                assert abs(seccion.bounding_box()["width"]-800)<1, dimensiones
             elif ancho==390:
                 assert dimensiones["interior"]>dimensiones["visible"], dimensiones
                 tabla.evaluate("el=>el.scrollLeft=el.scrollWidth")
                 assert tabla.evaluate("el=>el.scrollLeft")>0
     finally:
         page.set_viewport_size(viewport)
+    seccion.locator("summary").click()
+    assert seccion.get_attribute("open") is None and not tabla.is_visible()
 
 
 def aprendizaje_ui(page, origen, raiz):
@@ -197,6 +205,15 @@ def aprendizaje_ui(page, origen, raiz):
     assert it.count()==1 and it.get_attribute("open") is None
     it.locator("summary").click()
     assert it.get_attribute("open") is not None
+    page.goto(origen+"/#/enteros-y-signos")
+    contenido=page.locator(".tema-contenido")
+    assert contenido.count()==1 and contenido.get_attribute("open") is None
+    enlace=contenido.locator("a[data-k='sistema-posicional']")
+    assert enlace.count()==1 and not enlace.is_visible()
+    contenido.locator("summary").click()
+    assert contenido.get_attribute("open") is not None and enlace.is_visible()
+    contenido.locator("summary").click()
+    assert contenido.get_attribute("open") is None and not enlace.is_visible()
     page.goto(origen+"/#/-/aprendizaje")
     page.locator(".react-flow__node").first.wait_for()
     assert page.locator(".react-flow__node").count()==8
