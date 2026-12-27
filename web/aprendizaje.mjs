@@ -35,14 +35,22 @@ function formulario(host,k,D,servicio,esc,alGuardar=()=>{}){
   const registro=servicio.actual().dominio[k],t=D.temas[k]
   if(!servicio.local){host.innerHTML='<p class="apr-aviso">Abre Atlas con <code>python3 atlas.py web</code> para registrar tu dominio.</p>';return}
   if(!esUnidad(t)){host.innerHTML='<p class="apr-aviso">El avance de esta rama se calcula con sus subtemas.</p>';return}
-  host.innerHTML='<form class="dominio-form"><label>Estado de dominio<select name="estado">'+ESTADOS.map((n,i)=>opt(i,n,registro?.estado??0,esc)).join('')+'</select></label>'+
-    '<label>Tipo de evidencia<select name="tipo">'+Object.entries(EVIDENCIAS).map(([v,t])=>opt(v,t,registro?.tipo||'autoevaluacion',esc)).join('')+'</select></label>'+
-    '<label class="evidencia-dom">Referencia o evidencia <input name="evidencia" maxlength="320" placeholder="ID del apunte, ejercicio o demostración…" value="'+esc(registro?.evidencia||'')+'"></label>'+
-    '<div class="acciones-dom"><button type="submit">Guardar dominio</button><span role="status">'+(registro?.fecha?'Registrado '+esc(fecha(registro.fecha)):'')+'</span></div></form>'+
-    '<p class="apr-aviso">Desde Comprendido, registra una evidencia. Es una autoevaluación, no una certificación.</p>'
+  host.innerHTML='<form class="dominio-form"><label>¿Hasta dónde has estudiado?<select name="estado">'+ESTADOS.map((n,i)=>opt(i,n,registro?.estado??0,esc)).join('')+'</select></label>'+
+    '<details class="dominio-evidencia"><summary>Evidencia <span></span></summary><div class="dominio-evidencia-campos">'+
+    '<label>Tipo<select name="tipo">'+Object.entries(EVIDENCIAS).map(([v,t])=>opt(v,t,registro?.tipo||'autoevaluacion',esc)).join('')+'</select></label>'+
+    '<label>Referencia o evidencia <input name="evidencia" maxlength="320" placeholder="Ej. apunte o ejercicio" value="'+esc(registro?.evidencia||'')+'"></label></div></details>'+
+    '<div class="acciones-dom"><button type="submit">Guardar dominio</button><span role="status">'+(registro?.fecha?'Registrado '+esc(fecha(registro.fecha)):'')+'</span></div></form>'
   const form=host.querySelector('form'),status=form.querySelector('[role=status]'),submit=form.querySelector('button')
-  form.elements.estado.onchange=()=>{form.elements.evidencia.required=Number(form.elements.estado.value)>=2}
-  form.elements.estado.onchange()
+  const detalle=form.querySelector('.dominio-evidencia'),campo=form.elements.evidencia
+  const actualizarEvidencia=()=>{
+    const obligatoria=Number(form.elements.estado.value)>=2
+    campo.required=obligatoria
+    detalle.querySelector('summary span').textContent=obligatoria?'(obligatoria)':'(opcional)'
+    if(obligatoria||campo.value.trim())detalle.open=true
+  }
+  form.elements.estado.onchange=actualizarEvidencia
+  campo.addEventListener('invalid',()=>{detalle.open=true})
+  actualizarEvidencia()
   form.onsubmit=async ev=>{
     ev.preventDefault()
     const estado=Number(form.elements.estado.value),tipo=form.elements.tipo.value,evidencia=form.elements.evidencia.value.trim()
@@ -58,23 +66,32 @@ function formulario(host,k,D,servicio,esc,alGuardar=()=>{}){
 }
 export function controlTema(host,k,D,servicio,esc){
   if(!host)return
-  const t=D.temas[k]
-  const destino=ruta('mapa',{tema:k})
+  const t=D.temas[k], unidad=esUnidad(t), destino=ruta('mapa',{tema:k})
+  const actualizar=()=>{
+    const registros=servicio.actual().dominio,r=registros[k],v=crearModelo(D,registros).dominio(k)
+    host.querySelector('.tema-aprendizaje-titulo span').textContent=unidad?(r?ESTADOS[r.estado]:v>0?'Avance derivado':'Sin evaluar'):'Avance de la rama'
+    host.querySelector('.tema-aprendizaje-valor').textContent=pct(v)
+    host.querySelector('.tema-avance').innerHTML=barra(v)
+  }
   const pintar=()=>{
     if(!host.isConnected)return
-    const m=crearModelo(D,servicio.actual().dominio),v=m.dominio(k),r=servicio.actual().dominio[k]
-    host.innerHTML='<div class="tema-aprendizaje-titulo"><a href="'+destino+'">Ruta de aprendizaje</a>'+
-      (servicio.local?'<span>'+esc(esUnidad(t)?(r?ESTADOS[r.estado]:v>0?'Avance derivado':'Sin evaluación'):'Avance de la rama')+' · '+pct(v)+'</span>':'')+'</div>'+
-      (servicio.local&&esUnidad(t)?'<details><summary>Registrar dominio</summary><div class="tema-dom-form"></div></details>':'')
+    host.innerHTML='<h3>Mi aprendizaje</h3>'+
+      (servicio.local?'<div class="tema-aprendizaje-titulo"><span></span><strong class="tema-aprendizaje-valor"></strong></div><div class="tema-avance"></div>':'<p class="apr-aviso">Progreso disponible en Atlas local.</p>')+
+      '<a class="tema-ruta" href="'+destino+'">Ver ruta de aprendizaje <span aria-hidden="true">→</span></a>'+
+      (servicio.local&&unidad?'<details class="tema-dom"><summary>Actualizar dominio</summary><div class="tema-dom-form"></div></details><span class="tema-guardado" role="status"></span>':'')
+    if(servicio.local)actualizar()
     const f=host.querySelector('.tema-dom-form')
     if(f)formulario(f,k,D,servicio,esc,()=>{
-      const nuevo=servicio.actual().dominio[k]
-      host.querySelector('.tema-aprendizaje-titulo span').textContent=ESTADOS[nuevo.estado]+' · '+pct(nuevo.estado*20)
+      actualizar()
+      const detalle=host.querySelector('.tema-dom')
+      detalle.open=false
+      detalle.querySelector('summary').focus({preventScroll:true})
+      host.querySelector('.tema-guardado').textContent='Dominio guardado.'
     })
   }
   if(servicio.local){
-    host.innerHTML='<div class="tema-aprendizaje-titulo"><a href="'+destino+'">Ruta de aprendizaje</a><span>Cargando dominio…</span></div>'
-    servicio.leer().then(pintar).catch(e=>{if(host.isConnected)host.querySelector('span').textContent=e.message})
+    host.innerHTML='<h3>Mi aprendizaje</h3><p class="apr-aviso" role="status">Cargando progreso…</p><a class="tema-ruta" href="'+destino+'">Ver ruta de aprendizaje</a>'
+    servicio.leer().then(pintar).catch(e=>{if(host.isConnected)host.querySelector('[role=status]').textContent=e.message})
   }else pintar()
 }
 

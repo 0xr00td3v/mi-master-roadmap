@@ -123,8 +123,8 @@ def wikipedia_ui(page, origen):
     page.goto(origen+"/#/aritmetica")
     assert page.locator("#espacios,#gestor-pestanas,#panel-derecho").count()==0
     assert page.locator("#relaciones .cabecera-mapa-local").is_visible()
-    page.locator("#pagina summary").get_by_text("Buscar este tema",exact=True).click()
-    page.locator("#pagina .fuentes").get_by_role("link",name="Wikipedia en español",exact=True).click()
+    page.locator("#relaciones summary").get_by_text("Buscar este tema",exact=True).click()
+    page.locator("#relaciones .fuentes").get_by_role("link",name="Wikipedia en español",exact=True).click()
     page.locator(".wiki-resultados").get_by_role("link",name="Aritmética",exact=True).click()
     page.locator(".wiki-articulo").get_by_text("Contenido de prueba",exact=False).wait_for()
     assert page.locator("main iframe").count()==0
@@ -259,6 +259,58 @@ def aprendizaje_ui(page, origen, raiz):
     page.locator(".apr-grupo .apr-grupo a[href$='tema=atlas-matematicas']").wait_for()
     page.locator("#apr-buscar").fill("ciberseguridad")
     assert page.locator(".apr-campo-fila").first.is_visible()
+    page.goto(origen+"/#/alfabeto-a01")
+    page.locator(".tema-aprendizaje-titulo").get_by_text("Aplicado",exact=False).wait_for()
+    # Registro compacto y recursos reales de Base numérica en la columna derecha.
+    page.goto(origen+"/#/base-numerica")
+    page.select_option("#tema", "oled")
+    panel=page.locator("#relaciones")
+    tarjeta=panel.locator("#tema-aprendizaje")
+    tarjeta.get_by_text("Sin evaluar",exact=True).wait_for()
+    assert tarjeta.locator(".tema-aprendizaje-valor").inner_text()=="0%"
+    assert page.locator("main #tema-aprendizaje,main .materiales,main .fuentes").count()==0
+    assert tarjeta.locator(".tema-dom").get_attribute("open") is None
+    materiales=panel.locator(".contexto-seccion").filter(has=page.get_by_text("Materiales del área",exact=True))
+    buscadores=panel.locator(".contexto-seccion").filter(has=page.get_by_text("Buscar este tema",exact=True))
+    for seccion,cantidad,clase in [(materiales,10,"materiales"),(buscadores,8,"fuentes")]:
+        assert seccion.get_attribute("open") is None
+        seccion.locator("summary").click()
+        enlaces=seccion.locator("."+clase+" li > a:first-child")
+        assert enlaces.count()==cantidad
+        assert all(t.strip() for t in enlaces.all_inner_texts())
+        assert all(enlaces.nth(i).get_attribute("href").startswith("https://") for i in range(cantidad))
+        assert enlaces.last.is_visible()
+        seccion.locator("summary").click()
+    tarjeta.locator(".tema-dom > summary").click()
+    form=tarjeta.locator(".dominio-form")
+    assert form.locator(".dominio-evidencia").get_attribute("open") is None
+    form.locator("select[name=estado]").select_option("1")
+    form.get_by_role("button",name="Guardar dominio").click()
+    tarjeta.locator(".tema-aprendizaje-titulo").get_by_text("Explorado",exact=True).wait_for()
+    assert tarjeta.locator(".tema-aprendizaje-valor").inner_text()=="20%"
+    assert tarjeta.locator(".tema-dom").get_attribute("open") is None
+    tarjeta.locator(".tema-dom > summary").click()
+    form.locator("select[name=estado]").select_option("2")
+    evidencia=form.locator("input[name=evidencia]")
+    assert evidencia.is_visible() and evidencia.get_attribute("required") is not None
+    form.get_by_role("button",name="Guardar dominio").click()
+    assert tarjeta.locator(".tema-aprendizaje-valor").inner_text()=="20%"
+    form.locator("select[name=tipo]").select_option("ejercicio")
+    evidencia.fill("Conversión de bases")
+    form.get_by_role("button",name="Guardar dominio").click()
+    tarjeta.locator(".tema-aprendizaje-titulo").get_by_text("Comprendido",exact=True).wait_for()
+    assert tarjeta.locator(".tema-aprendizaje-valor").inner_text()=="40%"
+    page.reload()
+    tarjeta.locator(".tema-aprendizaje-titulo").get_by_text("Comprendido",exact=True).wait_for()
+    tarjeta.locator(".tema-dom > summary").click()
+    assert evidencia.input_value()=="Conversión de bases"
+    assert form.locator("select[name=tipo]").input_value()=="ejercicio"
+    assert page.locator("html").get_attribute("data-tema")=="oled"
+    viewport=page.viewport_size
+    for ancho,alto in [(1440,900),(1024,700),(390,844)]:
+        page.set_viewport_size({"width":ancho,"height":alto})
+        assert panel.evaluate("el=>el.scrollWidth<=el.clientWidth+1")
+    page.set_viewport_size(viewport)
     page.goto(origen+"/#/alfabeto-a01")
     page.locator(".tema-aprendizaje-titulo").get_by_text("Aplicado",exact=False).wait_for()
     page.goto(origen+"/#/tcp")

@@ -202,7 +202,7 @@ const toc = (k, nivel = 2, hijos = T[k].h) =>
     : ''
 const busca = (base, q) => base + encodeURIComponent(q)
 function fuentes(t) {
-  const es = t.t, en = t.en
+  const es = t.t, en = t.en?.trim() || es
   return [
     ['Wikipedia en español', busca('https://es.wikipedia.org/wiki/Special:Search?go=Go&search=', es)],
     ['Wikipedia en inglés', busca('https://en.wikipedia.org/wiki/Special:Search?go=Go&search=', en)],
@@ -215,39 +215,45 @@ function fuentes(t) {
   ]
 }
 const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${etiquetas[k].t}\n\n`
+// Las referencias y los buscadores pertenecen al contexto del tema, no al apunte.
+const referenciasValidas = ids => [...new Set((ids || []).map(String))].filter(id => F[id]?.u && (F[id].titulo || F[id].t)?.trim())
+const listaFuentes = ids => ids.length ? '<ul class="materiales">'+ids.map(id=>'<li>'+fuente(id)+'</li>').join('')+'</ul>' : ''
+const seccionLateral = (titulo, cuerpo, cantidad='', abierta=false) =>
+  cuerpo ? `<details class="contexto-seccion"${abierta?' open':''}><summary><span>${esc(titulo)}</span>${cantidad!==''?`<small>${cantidad}</small>`:''}</summary><div class="contexto-cuerpo">${cuerpo}</div></details>` : ''
+function recursosTema(k) {
+  const t = T[k], ak = areaDe(k)
+  const referencias = referenciasValidas([...(t.fuentes_clasificacion || []), ...(t.lecturas || [])])
+  const materiales = referenciasValidas(ak ? T[ak].m?.materiales : [])
+  const refs = listaFuentes(referencias)+fuentesDelTema(t)+paginasPDF(t)
+  const buscas = fuentes(t)
+  return seccionLateral('Referencias del tema', refs.trim())+
+    seccionLateral('Materiales del área', listaFuentes(materiales), materiales.length)+
+    (t.k !== 'grupo' ? seccionLateral('Buscar este tema',
+      `<ul class="fuentes">${buscas.map(([n,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${esc(n)}</a></li>`).join('')}</ul>`, buscas.length) : '')
+}
 function tema(k) {
   const t = T[k]
-  const ak = areaDe(k)
-  const materiales = ak ? T[ak].m?.materiales || [] : []
-  const refs = `
-    ${t.fuentes_clasificacion?.length ? '<h3>Fuentes de clasificación y estudio</h3><ul class="materiales">'+t.fuentes_clasificacion.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
-    ${t.lecturas ? '<ul class="materiales">'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
-    ${fuentesDelTema(t)}${paginasPDF(t)}`
   pagina.innerHTML = `
     <header class="tema-cabecera"><h1>${t.k === 'area' ? `<span class="num">${t.orden_area || t.a}</span> ` : ''}${esc(t.t)}</h1>
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${local ? '<span class="estado" id="estado-apunte">' : ''}${N[k] ? ` · ${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}` : ''}${local ? '</span>' : ''}</p></header>
     ${local ? '<section id="lector" class="lector-tema"></section>' : ''}
-    <section id="tema-aprendizaje" class="tema-aprendizaje"></section>
     ${contenido(k)}
-    ${refs.trim() ? '<details class="tema-seccion"><summary>Referencias del tema</summary>'+refs+'</details>' : ''}
-    ${materiales.length ? `<details class="tema-seccion"><summary>Materiales del área</summary><ul class="materiales">${materiales.map(n=>'<li>'+fuente(n)+'</li>').join('')}</ul></details>` : ''}
-    ${t.k !== 'grupo' ? `<details class="tema-seccion"><summary>Buscar este tema</summary>
-    <ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul></details>` : ''}
     ${!local ? '<p><span class="vacio">Abre la biblioteca con <code>python3 atlas.py web</code> para consultar tus apuntes personales en Obsidian.</span></p>' : ''}`
+  relacionesDe(k, true)
   controlTema($('#tema-aprendizaje'),k,D,progreso,esc)
-  relacionesDe(k)
   local?.ver($('#lector'), k, plantilla)
 }
 
 // Fuentes resueltas para este tema: artículos exactos de Wikipedia, Wikidata y artículos científicos
 function paginasPDF(t) {
   if (!t.pdf) return ''
-  const filas = t.pdf.map(([id, pp]) => {
+  const filas = t.pdf.filter(([id, pp]) => F[id]?.u && pp.length).map(([id, pp]) => {
     const f = F[id]
     const base = esc((f.pdf || f.u).split('#')[0])
     const links = pp.map(n => `<a href="${base}#page=${n}" target="_blank" rel="noreferrer" aria-label="${esc(f.t)}, página ${n}">${n}</a>`)
     return `<li>${esc(f.t)} · pág. ${links.join(' · ')}</li>`
   })
+  if (!filas.length) return ''
   return `<details><summary>Coincidencias de texto en PDF (${filas.length})</summary>
     <p class="sub">Busca «${esc(t.en)}» en la página indicada. Verifica el contexto antes de citar.</p>
     <ul>${filas.join('')}</ul></details>`
@@ -261,7 +267,7 @@ function fuentesDelTema(t) {
   if (f.w?.es) items.push(wiki('es', 'Wikipedia en español'))
   if (f.w?.en) items.push(wiki('en', 'Wikipedia en inglés'))
   if (f.q) items.push(`<a href="https://www.wikidata.org/wiki/${esc(f.q)}" target="_blank" rel="noreferrer">Wikidata ${esc(f.q)}</a>`)
-  const papers = (f.p || []).map(([titulo, anio, url, rev]) =>
+  const papers = (f.p || []).filter(([titulo,,url])=>titulo?.trim() && url).map(([titulo, anio, url, rev]) =>
     `<li><a href="${esc(url)}" target="_blank" rel="noreferrer">${esc(titulo)}</a> <span class="cuenta">${anio ? `· ${anio}` : ''}${rev ? ' · revisión' : ''}</span></li>`)
   return `${items.length ? `<p class="sub">Artículos de este tema</p><ul class="materiales">${items.map((x) => `<li>${x}</li>`).join('')}</ul>` : ''}
     ${papers.length ? `<p class="sub">Lecturas científicas</p><ul class="materiales">${papers.join('')}</ul>` : ''}`
@@ -586,7 +592,7 @@ for (const [k, t] of Object.entries(T)) {
 
 /* ---------- Barra derecha: grafo local y vecinos ---------- */
 let g = null
-function relacionesDe(k) {
+function relacionesDe(k, contexto=false) {
   g?.destruir()
   const t = T[k]
   const ids = new Set([k, ...t.h])
@@ -608,12 +614,14 @@ function relacionesDe(k) {
     grande: x === t.p,
   }))
   const enlaces = [...ids].filter((x) => T[x].p && ids.has(T[x].p)).map((x) => ({ source: T[x].p, target: x, tipo: 'rel' }))
-  relaciones.innerHTML = `<div class="cabecera-mapa-local"><h4>Mapa local</h4><div class="acciones-mapa-local">${botonesHistorial}<button type="button" class="encuadrar-local" aria-label="Encuadrar mapa local" title="Encuadrar mapa local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button></div></div>
+  relaciones.innerHTML = `${contexto?'<section id="tema-aprendizaje" class="tema-aprendizaje" aria-label="Aprendizaje del tema"></section>':''}<div class="cabecera-mapa-local"><h4>Mapa local</h4><div class="acciones-mapa-local">${botonesHistorial}<button type="button" class="encuadrar-local" aria-label="Encuadrar mapa local" title="Encuadrar mapa local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button></div></div>
     <canvas class="lienzo" aria-label="Mapa de ${esc(t.t)}"></canvas>
     <div class="clave-mapa">${roles.map(r=>`<span data-rol="${r}">${nombres[r]}</span>`).join('')}</div>
-    ${t.p ? `<h4>En el temario</h4><div class="familia"><div data-rol="padre">${enlace(t.p)}</div>
-      <ul>${T[t.p].h.map(x=>`<li data-rol="${rol(x)}"${x===k?' aria-current="page"':''}>${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}
-    ${t.h.length ? `<h4>${t.k === "raiz" ? "Secciones" : t.k === "grupo" ? "Temario" : "Subtemas"}</h4><div class="familia"><ul>${t.h.map(x=>`<li data-rol="hijo">${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}`
+    ${contexto ? recursosTema(k) : ''}
+    ${t.p ? seccionLateral('En el temario', `<div class="familia"><div data-rol="padre">${enlace(t.p)}</div>
+      <ul>${T[t.p].h.map(x=>`<li data-rol="${rol(x)}"${x===k?' aria-current="page"':''}>${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>`, '', true) : ''}
+    ${t.h.length ? seccionLateral(t.k === "raiz" ? "Secciones" : t.k === "grupo" ? "Temario" : "Subtemas", `<div class="familia"><ul>${t.h.map(x=>`<li data-rol="hijo">${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>`, t.h.length, !contexto) : ''}`
+  relaciones.scrollTop=0
   const historial=historialDe('local')
   historial.registrar(k)
   controlesHistorial(relaciones,historial,id=>{location.hash='#/'+id})
