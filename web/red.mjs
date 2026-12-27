@@ -12,6 +12,7 @@ export function indexar(T, aristas) {
   for (const fila of aristas) conectar(...fila)
   for (const [k, t] of Object.entries(T)) {
     if (t.p) conectar(k, 'pertenece', t.p, 'árbol')
+    for (const grupo of t.clasificaciones_relacionadas || []) conectar(k,'pertenece',grupo,'clasificación compartida')
     let x = k
     while (x && !T[x].n) x = T[x].p
     if (x) niveles.set(k, String(T[x].n))
@@ -47,7 +48,7 @@ export function explorar({ T, vecinos, niveles }, { tema, vista, profundidad, ar
     if (vista === 'bases') return !e.inversa && base(e, sugeridas)
     if (vista === 'usos') return e.r === 'aplica' ? !e.inversa : e.inversa && base(e, sugeridas)
     if (vista === 'historia') return historia.has(e.r)
-    if (vista === 'cruces') return T[e.b]?.a && T[e.a]?.a && T[e.b].a !== T[e.a].a
+    if (vista === 'cruces') return e.origen === 'clasificación compartida' || (T[e.b]?.a && T[e.a]?.a && T[e.b].a !== T[e.a].a)
     return true
   }
   const cola = global ? Object.keys(T).filter(k => T[k].k === 'area') : [tema]

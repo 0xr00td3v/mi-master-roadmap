@@ -96,16 +96,26 @@ def comprobar(raiz, origen):
 
 
 def navegacion_mapa(page, origen):
+    page.goto(origen+"/#/")
+    assert page.locator("h1").inner_text()=="Computación"
+    assert page.locator(".seccion-inicio").count()==6
+    assert page.locator(".seccion-inicio").nth(1).locator("li").count()==7
+    page.locator(".seccion-inicio a[data-k='atlas-cs']").click()
+    page.locator("main").get_by_role("heading",name="Áreas compartidas").wait_for()
+    assert page.locator("main a[data-k='teoria-de-la-computacion']").count()==1
+    page.goto(origen+"/#/fundamentos-filosoficos-y-matematicos")
+    assert page.locator("main .en").inner_text()=="Índice anterior"
     page.goto(origen+"/#/-/mapa")
     page.locator("#mapa-buscar").wait_for()
-    assert page.locator(".rama-raiz > .fila svg").count()==11
+    assert page.locator(".rama-raiz > .fila svg").count()==6
     panel=page.locator("#panel-temario")
     page.mouse.move(800,200)
     assert panel.bounding_box()["width"]==280
     x=page.locator("#pagina").bounding_box()["x"]
     page.locator("#arbol a").first.hover()
-    assert panel.bounding_box()["width"]>280
+    assert panel.bounding_box()["width"]==280
     assert page.locator("#pagina").bounding_box()["x"]==x
+    assert page.locator("#arbol").evaluate("el=>el.scrollWidth <= el.clientWidth")
     page.locator("#fijar").click()
     page.mouse.move(800,200)
     assert panel.bounding_box()["width"]>280
@@ -115,7 +125,7 @@ def navegacion_mapa(page, origen):
     assert not page.locator("#ramas-mapa").is_visible()
     ayuda.hover()
     page.locator("#ramas-mapa").wait_for()
-    assert page.locator("#ramas-mapa button").count()==11
+    assert page.locator("#ramas-mapa button").count()==6
     campo=page.get_by_role("combobox",name="Buscar en el mapa")
     campo.fill("tcp")
     assert not page.locator("#ramas-mapa").is_visible()
@@ -193,7 +203,7 @@ def laboratorio(raiz, origen, page):
     page.get_by_role("link",name="Experimento temporal",exact=True).click()
     page.on("dialog", lambda d: d.accept())
     page.get_by_text("Laboratorio", exact=True).first.click()
-    assert page.locator(".insertar button").count()==11
+    assert page.locator(".insertar button").count()==6
     assert not page.locator(".taller").count()
     page.keyboard.press("Escape")
     assert not page.locator(".insertar").is_visible()

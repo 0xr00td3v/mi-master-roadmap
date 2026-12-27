@@ -470,3 +470,33 @@ body:has(#paleta[open]) { overflow:hidden }
   .mapa-botones button {padding:0 6px;min-width:30px}
   .mapa-leyenda {right:-115px}
 }
+
+/* Computación: índice de seis ejes, no una lista plana de todos los temas. */
+.inicio-atlas h1 { font-size: clamp(32px, 4vw, 44px); }
+.inicio-atlas .en { margin: 4px 0 18px; }
+.datos-atlas { color: var(--tenue); font-size: 15px; margin: 12px 0; }
+.accesos-inicio { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0 12px; }
+#pagina > :is(.inicio-atlas,.catalogo-inicio,.criterio-inicio) { max-width: 1120px; }
+.catalogo-inicio { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,280px),1fr)); gap: 26px 30px; margin-top: 28px; }
+.seccion-inicio { min-width: 0; }
+.seccion-inicio h2 { display: flex; align-items: center; gap: 9px; margin: 0 0 14px; font-size: 24px; line-height: 1.25; padding-bottom: 8px; }
+.seccion-inicio h2 svg { flex: none; width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.7; color: var(--enlace); }
+.catalogo-inicio .ramas-portada { columns: 1; margin: 0; }
+.ramas-portada li { margin-bottom: 12px; overflow-wrap: anywhere; }
+.ramas-portada .en { display: block; margin: 2px 0 0; font-size: 13px; }
+.criterio-inicio { margin-top: 32px; color: var(--tenue); font-size: 14px; border-top: 1px solid var(--linea); padding-top: 16px; }
+/* Mismo ancho que el panel derecho de partida, texto íntegro y sin saltos de layout al hover. */
+#panel-temario { transition: none; }
+#arbol { overflow-x: hidden; }
+#arbol > ul { width: 100%; }
+#arbol ul ul { margin-left: 7px; }
+#arbol ul ul > li { padding-left: 4px; }
+#arbol .fila { height: auto; min-height: 28px; align-items: flex-start; white-space: normal; padding: 2px 0; }
+#arbol .fila > a { flex: 1 1 0; min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; line-height: 1.5; padding: 2px 0; }
+#arbol .fila :is(button,.hoja) { width: 19px; min-height: 24px; }
+#arbol .rama-raiz > .fila { gap: 6px; margin-top: 5px; }
+#arbol .rama-raiz > .fila a { font-size: 15px; font-weight: 600; }
+#arbol .rama-raiz > .fila button { width: 22px; }
+#arbol .fila > .marca { margin-top: 4px; }
+.logo .nombre { font-size: 22px; }
+.logo .logo-sub { font-size: 13px; line-height: 1.3; }

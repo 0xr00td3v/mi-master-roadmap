@@ -27,6 +27,16 @@ def seleccion(atlas, tema=None):
         for i in n.get("meta", {}).get("materiales", []):
             fuentes.add(i)
             aristas.append((k, "material", "@"+i, "área"))
+    for k in orden:
+        if k not in ids:
+            continue
+        n = nodes[k]
+        for i in n.get("fuentes_clasificacion", []):
+            fuentes.add(i)
+            aristas.append((k, "material", "@"+i, "clasificación"))
+        for grupo in n.get("clasificaciones_relacionadas", []):
+            if grupo in ids:
+                aristas.append((k, "pertenece", grupo, "clasificación compartida"))
     for a, r, b, origen in red["aristas"]:
         if a not in ids or not (b in ids or b.startswith("@")):
             continue

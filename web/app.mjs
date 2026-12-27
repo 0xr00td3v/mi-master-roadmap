@@ -1,5 +1,5 @@
 // Atlas · el contenido personal se escribe en Obsidian.
-import { configurarTemario, abreviar } from './temario.mjs'
+import { configurarTemario } from './temario.mjs'
 import { documentos } from './documentos.mjs'
 import { iconoRama, iconoSubrama, colorRama, lupa } from './ramas.mjs'
 import { grafo } from './grafo.mjs'
@@ -9,6 +9,8 @@ import { mapa } from './mapa.mjs'
 
 const D = JSON.parse(document.getElementById('datos').textContent)
 const T = D.temas
+const anteriores = D.anteriores || {}
+const etiquetas = {...T,...anteriores}
 const N = Object.assign(Object.create(null), D.notas)
 const anio = document.getElementById('anio')
 if (anio) anio.textContent = new Date().getFullYear()
@@ -16,8 +18,8 @@ const $ = (s) => document.querySelector(s)
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
 const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 const NIV = D.niveles || {}
-const etiqueta = (k, texto=T[k].t) => {
-  const t = T[k]
+const etiqueta = (k, texto=etiquetas[k].t) => {
+  const t = etiquetas[k]
   if (t.k === 'area') return `<span class="num">${t.a}</span> ${esc(texto)}`
   if (t.k === 'nivel') return `<span class="niv n${t.n}" title="${esc(NIV[t.n])}">${t.n}</span> ${esc(texto)}`
   return esc(texto)
@@ -43,7 +45,7 @@ const total = (k) => T[k].h.reduce((n, h) => n + 1 + total(h), 0)
 const marca = (k) => (N[k] ? (N[k].estado === 'comprendido' ? ' <span class="marca" title="Comprendido">✓</span>' : ' <span class="marca" title="Con notas">•</span>') : '')
 
 /* ---------- Árbol lateral ---------- */
-const abiertos = new Set()
+const abiertos = new Set(['atlas-fundamentos','atlas-disciplinas'].filter(k => T[k]))
 let enCamino = new Set()
 const lateral = $('#lateral')
 const suave = !matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -51,11 +53,10 @@ const lineaDe = (k) => arbol.querySelector(`a[data-k="${CSS.escape(k)}"]`)?.clos
 function fila(k) {
   const t = T[k]
   const abierto = abiertos.has(k)
-  const breve=abreviar(k,t)
-  const rotulo=breve ? `<a data-k="${k}" href="#/${k}" title="${esc(t.t)}" aria-label="${esc(t.t)}"><span class="breve">${etiqueta(k,breve)}</span><span class="completo">${etiqueta(k)}</span></a>` : enlace(k)
+  const rotulo = enlace(k)
   const hijos = abierto && t.h.length ? `<ul>${t.h.map(fila).join('')}</ul>` : ''
   const clase = [t.d === 1 ? 'rama-raiz' : '', enCamino.has(k) ? 'camino' : ''].filter(Boolean).join(' ')
-  const control = t.h.length ? `<button data-k="${k}" aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${t.d===1?iconoRama(k):iconoSubrama(t.k)}</button>`
+  const control = t.h.length ? `<button data-k="${k}" aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${t.k==='grupo'?iconoRama(k):iconoSubrama(t.k)}</button>`
     : `<span class="hoja">${iconoSubrama(t.k)}</span>`
   return `<li class="${clase}"><div class="fila">${control}${rotulo}${marca(k)}</div>${hijos}</li>`
 }
@@ -208,21 +209,23 @@ function fuentes(t) {
     ['YouTube · conferencias', busca('https://www.youtube.com/results?search_query=', en + ' lecture')],
   ]
 }
-const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${T[k].t}\n\n`
+const plantilla = (k) => `---\ntema: ${k}\nestado: investigando\n---\n# ${etiquetas[k].t}\n\n`
 function tema(k) {
   const t = T[k]
   const ak = areaDe(k)
   const materiales = ak ? T[ak].m?.materiales || [] : []
   pagina.innerHTML = `
+    <nav class="ruta" aria-label="Ruta del tema">${camino(k).slice(0,-1).map(x=>enlace(x)).join(' / ')}</nav>
     <h1>${t.k === 'area' ? `<span class="num">${t.a}</span> ` : ''}${esc(t.t)}</h1>
     <p class="en">${t.k === 'nivel' ? `<span class="niv n${t.n}">${t.n}</span> Nivel ${esc(NIV[t.n])} de «${esc(T[t.p].t)}» · ` : ''}${esc(t.en)}${local ? '<span class="estado" id="estado-apunte">' : ''}${N[k] ? ` · ${N[k].estado === 'comprendido' ? '✓ comprendido' : '• con notas'}` : ''}${local ? '</span>' : ''}</p>
     ${local ? '<section id="lector"></section>' : '<p><span class="vacio">Abre la biblioteca con <code>python3 atlas.py web</code> para consultar tus apuntes personales en Obsidian.</span></p>'}
     ${contenido(k)}
+    ${t.fuentes_clasificacion?.length ? '<h2>Fuentes de clasificación y estudio</h2><ul class="materiales">'+t.fuentes_clasificacion.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
     ${t.lecturas ? '<p class="sub">Referencias del tema</p><ul>'+t.lecturas.map(i=>'<li>'+fuente(i)+'</li>').join('')+'</ul>' : ''}
     ${fuentesDelTema(t)}${paginasPDF(t)}
     ${materiales.length ? `<p class="sub">Materiales del área</p><ul class="materiales">${materiales.map((n) => `<li>${fuente(n)}</li>`).join('')}</ul>` : ''}
-    <p class="sub">Buscar este tema</p>
-    <ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>`
+    ${t.k !== 'grupo' ? `<p class="sub">Buscar este tema</p>
+    <ul class="fuentes">${fuentes(t).map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noreferrer">${n}</a></li>`).join('')}</ul>` : ''}`
   relacionesDe(k)
   local?.ver($('#lector'), k, plantilla)
 }
@@ -257,6 +260,11 @@ function fuentesDelTema(t) {
 
 function contenido(k) {
   const t = T[k]
+  if (t.k === 'grupo') {
+    const propios = t.h || [], cruces = t.cruces || []
+    return `${propios.length ? '<h2>Temario</h2>'+listaRamas(propios) : ''}
+      ${cruces.length ? '<h2>Áreas compartidas</h2><p class="leyenda">Enlaces a su ubicación principal; no duplican el contenido.</p>'+listaRamas(cruces) : ''}`
+  }
   if (t.k === 'area') {
     const m = t.m || {}
     const filas = t.h.map((s) => {
@@ -267,6 +275,7 @@ function contenido(k) {
     return `<div class="ficha">
       <p><strong>Base recomendada</strong> · ${m.base?.length ? m.base.map((b) => enlace(AREA[b])).join(' · ') : 'Entrada libre'}${m.nota ? `<br>${esc(m.nota)}` : ''}</p>
 </div>
+      ${t.clasificaciones_relacionadas?.length ? '<h2>También forma parte de</h2><ul class="toc">'+t.clasificaciones_relacionadas.map(x=>'<li>'+enlace(x)+'</li>').join('')+'</ul>' : ''}
       <h2>Subtemas por nivel</h2>
       <div class="tabla"><table class="niveles"><thead><tr><th>Subtema</th>${[1, 2, 3, 4, 5].map((n) => `<th><span class="niv n${n}">${n}</span> ${esc(NIV[n])}</th>`).join('')}</tr></thead><tbody>${filas}</tbody></table></div>
       <p class="leyenda">El número tras un subtema indica cuántos conceptos tiene desglosados.</p>
@@ -280,14 +289,33 @@ function contenido(k) {
   return t.h.length ? `<h2>Contenido</h2>${toc(k)}` : ''
 }
 
+const listaRamas = ids => `<ul class="ramas-portada">${ids.map(k=>`<li>${enlace(k)}${T[k].k === 'area' ? ` <span class="cuenta">· ${total(k)} temas</span>` : ''}<small class="en">${esc(T[k].en)}</small></li>`).join('')}</ul>`
+
 function portada() {
-  const grupos = T[D.raiz].h
+  const raiz = T[D.raiz], grupos = raiz.h
   pagina.innerHTML = `
-    <h1>Ciencias de la computación</h1>
-    ${grupos.map((g) => `<h2>${esc(T[g].t)} <span class="cuenta">· ${total(g)} temas</span></h2>
-      <ul class="ramas-portada">${T[g].h.map((a) => `<li>${enlace(a)} <span class="cuenta">· ${total(a)}</span><br><small class="en">${esc(T[a].en)}</small></li>`).join('')}</ul>`).join('')}
-    <p><a href="#/-/mapa">Mapa completo de los temas</a> · <a href="#/-/itinerario">Itinerario, proyectos y rutas</a> · <a href="#/-/fuentes">Las ${Object.keys(F).length} fuentes</a></p>`
+    <header class="inicio-atlas"><h1>Computación</h1>
+      <p class="en">Computing · Atlas del conocimiento computacional</p>
+      <p class="datos-atlas">${Object.keys(AREA).length} áreas · ${Object.values(T).filter(t=>t.k==='subtema').length} subtemas · ${Object.keys(F).length} fuentes</p>
+      <p class="leyenda">Índice temático y bibliográfico. Los apuntes y el conocimiento adquirido los construyes tú.</p>
+      <nav class="accesos-inicio" aria-label="Explorar Atlas"><a href="#/-/buscar">Buscar temas</a><a href="#/-/mapa">Mapa completo</a><a href="#/-/itinerario">Rutas de estudio</a><a href="#/-/fuentes">Bibliografía</a></nav>
+    </header>
+    <div class="catalogo-inicio">${grupos.map(g=>`<section class="seccion-inicio">
+      <h2>${iconoRama(g)}${enlace(g)}</h2>
+      ${listaRamas(T[g].h)}
+    </section>`).join('')}</div>
+    <p class="criterio-inicio">Clasificación de Atlas basada en ${raiz.fuentes_clasificacion.map(fuente).join(' · ')}. La navegación no es un orden obligatorio de aprendizaje. <a href="#/-/clasificacion">Criterios y alcance del temario</a>.</p>`
   relacionesDe(D.raiz)
+}
+
+function vistaAnterior(k) {
+  const anterior = D.anteriores[k]
+  pagina.innerHTML = `<h1>${esc(anterior.t)}</h1><p class="en">Índice anterior</p>
+    <p>Estas áreas siguen disponibles, ahora en su ubicación dentro de <a href="#/">Computación</a>.</p>
+    ${local ? '<section id="lector"></section>' : ''}
+    <ul class="toc">${anterior.h.map(a=>`<li>${enlace(a)} <small class="cuenta">· ${enlace(T[a].p)}</small></li>`).join('')}</ul>`
+  relacionesDe(D.raiz)
+  local?.ver($('#lector'), k, plantilla)
 }
 
 let vistaMapa = null
@@ -497,7 +525,8 @@ function relacionesDe(k) {
     <p class="leyenda">Arrastra para mover, usa la rueda para acercar y pulsa un nodo para abrirlo.</p>
     ${t.p ? `<h4>En el temario</h4><div class="familia"><div data-rol="padre">${enlace(t.p)}</div>
       <ul>${T[t.p].h.map(x=>`<li data-rol="${rol(x)}"${x===k?' aria-current="page"':''}>${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}
-    ${t.h.length ? `<h4>Subtemas</h4><div class="familia"><ul>${t.h.map(x=>`<li data-rol="hijo">${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}`
+    ${t.h.length ? `<h4>${t.k === "raiz" ? "Secciones" : t.k === "grupo" ? "Temario" : "Subtemas"}</h4><div class="familia"><ul>${t.h.map(x=>`<li data-rol="hijo">${enlace(x)}${marca(x)}</li>`).join('')}</ul></div>` : ''}`
+  if (t.cruces?.length) relaciones.insertAdjacentHTML('beforeend', '<h4>Áreas compartidas</h4><ul>'+t.cruces.map(x=>'<li>'+enlace(x)+'</li>').join('')+'</ul>')
   const destino=relaciones.querySelector('.destino-mapa')
   const indicar=(x)=>{
     x ??= k
@@ -758,7 +787,7 @@ arbol.addEventListener('keydown', ev => {
 const actualId = () => {
   try {
     const k = decodeURIComponent(location.hash.replace(/^#\/?/, ''))
-    return Object.hasOwn(T,k) ? k : D.raiz
+    return Object.hasOwn(T,k) || Object.hasOwn(D.anteriores || {},k) ? k : D.raiz
   } catch { return D.raiz }
 }
 function mostrar() {
@@ -778,7 +807,7 @@ function mostrar() {
     document.body.classList.remove('arbol-abierto')
     $('#ver-arbol').setAttribute('aria-expanded','false')
     pagina.focus({ preventScroll: true })
-    document.title = 'Biblioteca de investigación de Ciencias de la Computación'
+    document.title = 'Atlas · Enciclopedia del conocimiento computacional'
     pintarArbol(D.raiz)
     window.scrollTo(0, 0)
     const ref = new URLSearchParams(location.hash.split('?')[1]).get('ref')
@@ -793,9 +822,20 @@ function mostrar() {
   document.body.classList.remove('modo-mapa')
   vistaMapa?.destruir(); vistaMapa = null
   const k = actualId()
+  if (Object.hasOwn(D.anteriores || {}, k)) {
+    vistaAnterior(k)
+    $('#ver-red').href = '#/-/red'
+    document.title = D.anteriores[k].t + ' · Atlas'
+    pintarArbol(D.raiz)
+    window.scrollTo(0, 0)
+    pagina.focus({preventScroll:true})
+    document.body.classList.remove('arbol-abierto')
+    $('#ver-arbol').setAttribute('aria-expanded','false')
+    return
+  }
   $('#ver-red').href = k === D.raiz ? "#/-/red" : "#/-/red?tema=" + k
   k === D.raiz ? portada() : tema(k)
-  document.title = k === D.raiz ? 'Biblioteca de investigación de Ciencias de la Computación' : T[k].t + ' · Biblioteca de investigación'
+  document.title = k === D.raiz ? 'Atlas · Enciclopedia del conocimiento computacional' : T[k].t + ' · Atlas'
   pintarArbol(k)
   window.scrollTo(0, 0)
   pagina.focus({ preventScroll: true })
@@ -847,7 +887,7 @@ $('#saltar').onclick = () => {
   $('#ver-arbol').setAttribute('aria-expanded','false')
   pagina.focus()
 }
-const local = document.body.dataset.local ? documentos({T,N,esc,enlace,actualizar(indice) {
+const local = document.body.dataset.local ? documentos({T:etiquetas,N,esc,enlace,actualizar(indice) {
   vistaMapa?.actualizar?.(indice)
   // Actualizar el lector sin desmontar el lienzo ni reconstruir la navegación.
   if (location.hash.startsWith('#/-/cobertura')) local.cobertura(pagina)

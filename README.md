@@ -1,6 +1,11 @@
-# Biblioteca de investigación de Ciencias de la Computación
+# Atlas · Enciclopedia del conocimiento computacional
 
-Una biblioteca de investigación: un mapa en desarrollo de una carrera de Ciencias de la Computación, desglosado como un árbol de directorios, desde los números y el transistor hasta la investigación. Son 11 grupos, 77 áreas y 491 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación) y se desglosa en conceptos: 19.054 nodos contando la raíz, con 718 fuentes. El árbol sirve de índice.
+Atlas es un índice temático y bibliográfico de **Computación (Computing)**, desde los fundamentos de la realidad física y del conocimiento hasta disciplinas, aplicaciones e investigación. Las siete disciplinas curriculares de CC2020 son pares, no subramas obligatorias de Ciencias de la Computación.
+
+La clasificación reúne **seis ejes**: Fundamentos, Disciplinas de la computación, Campos transversales, Aplicaciones, Tecnologías y plataformas, e Investigación. Cada área tiene una ubicación principal y puede aparecer enlazada en otras ramas sin duplicar los temas. Son 33 grupos, 79 áreas y 497 subtemas. Cada subtema sube por cinco niveles (básico, intermedio, avanzado, especialización e investigación): 19.234 nodos contando la raíz, con 722 fuentes.
+
+El temario y las fuentes orientan el estudio; **solo el estudiante escribe los apuntes**. Consulta los [criterios y alcance](temario/_clasificacion.md). La estructura se define en [relaciones/clasificacion.json](relaciones/clasificacion.json), sin mover los archivos históricos ni recalcular sus identificadores.
+
 
 ## Investigar en Obsidian
 
@@ -32,7 +37,7 @@ Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las d
 ## Buscar y explorar
 
 Pulsa **Ctrl + K** o **⌘ + K**. La búsqueda rápida se abre en el centro. Pasa el puntero por un resultado o usa ↑ y ↓ para ver su ficha. Abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra el buscador. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.
-En escritorio, pasa el puntero por el temario para ver los títulos completos. Usa la chincheta para fijar el panel. Arrastra su borde derecho o enfócalo y usa ← y →. El doble clic o Intro recupera el ajuste automático. El navegador recuerda el ancho y la fijación.
+En escritorio, los títulos completos se ajustan en varias líneas sin abreviaturas. El temario tiene por defecto el mismo ancho que el panel derecho. Usa la chincheta para fijar una columna más ancha; arrastra su borde derecho o enfócalo y usa ← y →. El doble clic o Intro restablece el ancho. El navegador recuerda el ajuste.
 
 
 | Consulta | Resultado |
@@ -68,7 +73,7 @@ Para buscar fuentes de un tema por identificador, ejecuta `python3 herramientas/
 
 ## Red de conocimiento
 
-En el lateral, **Red de conocimiento** abre el entorno del tema actual. Desde la portada muestra las conexiones entre las 77 áreas. En **Mapa completo**, los iconos y colores corresponden a las once ramas del árbol. Pasa el puntero por **!** o tócalo para desplegar la leyenda. Selecciona una rama para centrarla. Busca un tema en el campo central y elige una coincidencia con las flechas e Intro. El enlace inferior abre el tema. **Ver todo** recupera el encuadre inicial. El mapa respeta la preferencia de movimiento reducido del sistema. Los apuntes se escriben en Obsidian.
+En el lateral, **Red de conocimiento** abre el entorno del tema actual. Desde la portada muestra las conexiones entre las 79 áreas. En **Mapa completo**, los iconos y colores corresponden a los seis ejes del árbol. Pasa el puntero por **!** o tócalo para desplegar la leyenda. Selecciona una rama para centrarla. Busca un tema en el campo central y elige una coincidencia con las flechas e Intro. El enlace inferior abre el tema. **Ver todo** recupera el encuadre inicial. El mapa respeta la preferencia de movimiento reducido del sistema. Los apuntes se escriben en Obsidian.
 
 - Busca por título, traducción inglesa o identificador. Al pulsar un nodo se abre su entorno local. **Abrir en el temario** vuelve a la hoja.
 - En **Prerrequisitos**, el orden completo incluye el destino y visita cada requisito una sola vez. Activa las sugerencias para incorporar las bases recomendadas y la progresión por niveles. Desde un concepto puedes abrir los cinco niveles de su subtema.
@@ -122,14 +127,16 @@ El comando opcional `python3 atlas.py obsidian` crea un índice compacto en `exp
 
 | Ruta | Qué contiene |
 |---|---|
+| `relaciones/clasificacion.json` | Jerarquía de navegación, fuentes de clasificación, áreas principales y cruces |
+| `temario/_clasificacion.md` | Criterios editoriales y límites de cobertura |
 | `temario/<grupo>/<NN-área>.md` | Un área por archivo: cabecera con base recomendada, prueba de dominio y materiales; después, la lista de subtemas, sus niveles y sus conceptos |
 | `temario/_itinerario.md` | Niveles, proyectos integradores, rutas de profundización y referencias |
-| `temario/_fuentes.md` | Las 718 fuentes numeradas del catálogo |
+| `temario/_fuentes.md` | Las 722 fuentes numeradas del catálogo |
 | `notas/` | Documentos Markdown, con cero, una o varias asociaciones |
 | `atlas.py` | Valida el temario, imprime el árbol y sirve la web |
 | `web/` | La web, al estilo de la documentación del kernel de Linux |
 
-Un área se escribe así (dos espacios por nivel, el nombre en inglés tras `|`):
+Los directorios de temario conservan su orden de lectura histórico para estabilizar identificadores. Agrega áreas nuevas con un número nuevo y una única ubicación principal en la clasificación. No es necesario mover las hojas para cambiar la navegación. Un área se escribe así (dos espacios por nivel, el nombre en inglés tras `|`):
 
 ```markdown
 ---

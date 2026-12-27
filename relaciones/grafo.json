@@ -340,5 +340,7 @@
   ["maquina-de-turing", "alternativa", "calculo-lambda", null],
   ["tesis-de-church-turing", "documenta", "@576", null],
   ["tabla-de-paginas", "aplica", "paginacion", null],
-  ["probabilidad-condicional", "aplica", "teorema-de-bayes", null]
+  ["probabilidad-condicional", "aplica", "teorema-de-bayes", null],
+  ["78", "aplica", "16", 719],
+  ["79", "aplica", "01", 720]
 ]

@@ -1,16 +1,16 @@
 # Auditoría por área
 
-Se examinaron 77 áreas y 491 subtemas. Se validan el orden de los cinco niveles y la ausencia de ciclos entre bases. Hay [490 títulos coincidentes](coincidencias.md) que suman 517 apariciones adicionales.
+Se examinaron 79 áreas y 497 subtemas. Se validan el orden de los cinco niveles y la ausencia de ciclos entre bases. Hay [490 títulos coincidentes](coincidencias.md) que suman 517 apariciones adicionales.
 
 La revisión contextual distingue 295 grupos de concepto compartido, 62 grupos de sentidos distintos, 133 grupos de usos relacionados. Cada ruta conserva su identificador y sus notas independientemente de la clasificación.
 
-Hay referencias seleccionadas en 491 de los 491 encabezados de subtema. Se cuentan únicamente enlaces asignados a ese nivel, sin herencia automática. Un recurso puede cubrir solo una parte de la rama.
+Hay referencias seleccionadas en 497 de los 497 encabezados de subtema. Se cuentan únicamente enlaces asignados a ese nivel, sin herencia automática. Un recurso puede cubrir solo una parte de la rama.
 
 Las 15 [matrices](cobertura.md) se cuentan por destino declarado. Una asignación curricular es una pista de revisión. Algunas son heredadas y no acreditan una equivalencia académica.
 
-Hay 723 temas con referencias seleccionadas y 2225 con coincidencias de texto en 106 PDF (3359 páginas). Al descontar solapamientos quedan 2677 temas distintos. La comparación usa palabras inglesas consecutivas normalizadas. Comprueba el contexto y la edición antes de citar.
+Hay 729 temas con referencias seleccionadas y 2225 con coincidencias de texto en 106 PDF (3359 páginas). Al descontar solapamientos quedan 2683 temas distintos. La comparación usa palabras inglesas consecutivas normalizadas. Comprueba el contexto y la edición antes de citar.
 
-Se encontraron enlaces específicos o menciones en 491 de 491 subtemas. Las fuentes generales de área se excluyen. La última columna indica cuántas entradas de cada matriz remiten al área.
+Se encontraron enlaces específicos o menciones en 497 de 497 subtemas. Las fuentes generales de área se excluyen. La última columna indica cuántas entradas de cada matriz remiten al área.
 
 | Área | Bases transitivas incluidas | Temas con referencia | Temas con menciones | Subtemas con alguna pista | Matrices |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -91,6 +91,8 @@ Se encontraron enlaces específicos o menciones en 491 de 491 subtemas. Las fuen
 | 75 · Personas, organizaciones y tecnologías | 3 | 10 | 27 | 6/6 | [indices](matrices/indices.md) 11 |
 | 76 · Información geográfica y computación espacial | 8 | 8 | 2 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 6 |
 | 77 · Investigación de operaciones y planificación | 9 | 8 | 21 | 6/6 | [acm-ccs](matrices/acm-ccs.md) 16 · [ce2016](matrices/ce2016.md) 1 · [msc2020](matrices/msc2020.md) 30 |
+| 78 · Fundamentos de la realidad física | 0 | 3 | 0 | 3/3 | Sin destino |
+| 79 · Fundamentos filosóficos del conocimiento | 0 | 3 | 0 | 3/3 | Sin destino |
 
 ## Pendientes sin referencia directa ni coincidencia en el subárbol
 

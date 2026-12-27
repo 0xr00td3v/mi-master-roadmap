@@ -1,0 +1,85 @@
+---
+area: 78
+prueba: Selecciona un sistema físico capaz de almacenar información. Distingue la materia, las magnitudes medibles y las leyes que restringen su evolución, citando las secciones consultadas.
+materiales: 719, 86, 50
+---
+# Fundamentos de la realidad física | Foundations of physical reality
+
+- Materia y constitución física | Matter and physical constitution {materia-constitucion-a78}
+  - 1 · Estructura de la materia | Structure of matter {estructura-materia-a78}
+    - Hipótesis atómica | Atomic hypothesis
+    - Movimiento térmico de las moléculas | Thermal motion of molecules
+    - Agitación térmica | Thermal agitation
+    - Materia en estado gaseoso | Matter in gaseous state
+  - 2 · Interacciones entre constituyentes | Interactions between constituents {interacciones-constituyentes-a78}
+    - Fuerzas entre átomos | Interatomic forces
+    - Agregación molecular | Molecular aggregation
+    - Atracción intermolecular | Intermolecular attraction
+    - Repulsión a corta distancia | Short-range repulsion
+  - 3 · Del nivel macroscópico al microscópico | Macroscopic and microscopic descriptions {escalas-materia-a78}
+    - Descripción macroscópica de la materia | Macroscopic description of matter
+    - Descripción microscópica de la materia | Microscopic description of matter
+    - Presión como magnitud macroscópica | Pressure as a macroscopic quantity
+    - Temperatura como magnitud macroscópica | Temperature as a macroscopic quantity
+  - 4 · Constitución y modelos físicos | Physical constitution and models {modelos-materia-a78}
+    - Modelo de partículas de la materia | Particle model of matter
+    - Idealización física de un sistema | Physical idealization of a system
+    - Modelo molecular de un gas ideal | Molecular model of an ideal gas
+    - Modelo atómico de un sólido | Atomic model of a solid
+  - 5 · Contrastar una descripción física con evidencia | Testing a physical description against evidence {contrastar-materia-a78}
+    - Predicción observable de un modelo microscópico | Observable prediction of a microscopic model
+    - Límites de validez de un modelo físico | Limits of validity of a physical model
+    - Movimiento browniano como evidencia atómica | Brownian motion as atomic evidence
+    - Difusión como fenómeno microscópico | Diffusion as a microscopic phenomenon
+- Espacio, tiempo y medición | Space, time and measurement {espacio-tiempo-medicion-a78}
+  - 1 · Magnitudes espaciales y temporales | Spatial and temporal quantities {magnitudes-espaciotemporales-a78}
+    - Intervalo de tiempo medido | Measured time interval
+    - Distancia espacial medida | Measured spatial distance
+    - Longitud de un objeto físico | Length of a physical object
+    - Duración de un fenómeno físico | Duration of a physical phenomenon
+  - 2 · Referencias espaciales y temporales | Spatial and temporal references {referencias-espaciotemporales-a78}
+    - Estándar de longitud | Length standard
+    - Estándar de tiempo | Time standard
+    - Segundo como unidad temporal | Second as a unit of time
+    - Metro como unidad de longitud | Metre as a unit of length
+  - 3 · Descripción física del movimiento | Physical description of motion {descripcion-movimiento-a78}
+    - Trayectoria en un sistema de referencia | Trajectory in a reference frame
+    - Escala temporal de un proceso físico | Time scale of a physical process
+    - Coordenadas de un evento físico | Coordinates of a physical event
+    - Velocidad relativa entre observadores | Relative velocity between observers
+  - 4 · Relatividad de las mediciones | Relativity of measurements {relatividad-mediciones-a78}
+    - Simultaneidad relativa | Relativity of simultaneity
+    - Intervalo espaciotemporal invariante | Invariant spacetime interval
+    - Dilatación temporal relativista | Relativistic time dilation
+    - Contracción de longitud relativista | Relativistic length contraction
+  - 5 · Comparar procedimientos de medición | Comparing measurement procedures {comparar-mediciones-a78}
+    - Resolución temporal de un instrumento | Temporal resolution of an instrument
+    - Incertidumbre en la medición de una duración | Uncertainty in duration measurement
+    - Sincronización de relojes mediante señales | Clock synchronization using signals
+    - Tiempo de vuelo de una señal | Signal time of flight
+- Leyes físicas, energía y sistemas | Physical laws, energy and systems {leyes-energia-sistemas-a78}
+  - 1 · Magnitudes y estados físicos | Physical quantities and states {magnitudes-estados-a78}
+    - Estado de un sistema físico | State of a physical system
+    - Magnitud física observable | Observable physical quantity
+    - Variables de estado físico | Physical state variables
+    - Sistema físico y entorno | Physical system and surroundings
+  - 2 · Transferencia y conservación | Transfer and conservation {transferencia-conservacion-a78}
+    - Balance energético de un sistema | Energy balance of a system
+    - Intercambio de energía con el entorno | Energy exchange with surroundings
+    - Energía mecánica total de un sistema | Total mechanical energy of a system
+    - Transferencia de energía mediante calor | Energy transfer by heat
+  - 3 · Leyes y modelos de evolución | Laws and models of evolution {leyes-evolucion-a78}
+    - Condiciones iniciales de un modelo físico | Initial conditions of a physical model
+    - Ley de evolución de un sistema físico | Evolution law of a physical system
+    - Condiciones de frontera físicas | Physical boundary conditions
+    - Dinámica determinista de un modelo | Deterministic dynamics of a model
+  - 4 · Restricciones de una realización física | Constraints of a physical implementation {restricciones-realizacion-a78}
+    - Grados de libertad físicos | Physical degrees of freedom
+    - Distinguibilidad de estados físicos | Distinguishability of physical states
+    - Estado físico estable para almacenamiento | Stable physical state for storage
+    - Transición físicamente realizable | Physically realizable transition
+  - 5 · Criterios de computación física | Criteria for physical computation {criterios-computacion-fisica-a78}
+    - Correspondencia entre estados físicos y abstractos | Correspondence between physical and abstract states
+    - Restricciones físicas de una implementación computacional | Physical constraints on a computational implementation
+    - Mapeo entre estados físicos y computacionales | Mapping between physical and computational states
+    - Implementación causal de transiciones | Causal implementation of transitions

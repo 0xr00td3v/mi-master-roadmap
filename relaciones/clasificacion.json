@@ -1,0 +1,729 @@
+{
+  "version": 1,
+  "fuentes": [
+    "2",
+    "223"
+  ],
+  "grupos": [
+    {
+      "id": "atlas-fundamentos",
+      "t": "Fundamentos",
+      "en": "Foundations",
+      "fuentes": [
+        "49",
+        "50",
+        "53",
+        "68",
+        "75",
+        "86"
+      ],
+      "areas": [],
+      "cruces": [],
+      "grupos": [
+        {
+          "id": "atlas-realidad",
+          "t": "Realidad física y leyes naturales",
+          "en": "Physical reality and natural laws",
+          "fuentes": [
+            "50",
+            "86",
+            "618",
+            "719"
+          ],
+          "areas": [
+            "78",
+            "16"
+          ],
+          "cruces": [
+            "46"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-filosofia",
+          "t": "Filosofía, conocimiento e historia",
+          "en": "Philosophy, knowledge and history",
+          "fuentes": [
+            "49",
+            "50",
+            "52",
+            "61",
+            "720",
+            "721",
+            "722"
+          ],
+          "areas": [
+            "79",
+            "01"
+          ],
+          "cruces": [
+            "47",
+            "48"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-logica",
+          "t": "Lógica formal y demostración",
+          "en": "Formal logic and proof",
+          "fuentes": [
+            "53",
+            "78",
+            "79",
+            "68"
+          ],
+          "areas": [
+            "03"
+          ],
+          "cruces": [
+            "26"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-matematicas",
+          "t": "Matemáticas",
+          "en": "Mathematics",
+          "fuentes": [
+            "56",
+            "57",
+            "67",
+            "68",
+            "69",
+            "73",
+            "229"
+          ],
+          "areas": [
+            "02",
+            "04",
+            "05",
+            "06",
+            "07",
+            "49",
+            "50",
+            "08"
+          ],
+          "cruces": [
+            "77"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-informacion",
+          "t": "Información y representación",
+          "en": "Information and representation",
+          "fuentes": [
+            "52",
+            "75"
+          ],
+          "areas": [
+            "09"
+          ],
+          "cruces": [
+            "17"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-computacion-formal",
+          "t": "Computabilidad y complejidad",
+          "en": "Computability and complexity",
+          "fuentes": [
+            "51",
+            "80",
+            "222"
+          ],
+          "areas": [
+            "13"
+          ],
+          "cruces": [
+            "12",
+            "14",
+            "26",
+            "67"
+          ],
+          "grupos": []
+        }
+      ]
+    },
+    {
+      "id": "atlas-disciplinas",
+      "t": "Disciplinas de la computación",
+      "en": "Computing disciplines",
+      "fuentes": [
+        "2"
+      ],
+      "areas": [],
+      "cruces": [],
+      "grupos": [
+        {
+          "id": "atlas-cs",
+          "t": "Ciencias de la Computación (CS)",
+          "en": "Computer Science",
+          "fuentes": [
+            "1",
+            "222",
+            "223"
+          ],
+          "areas": [
+            "10",
+            "12",
+            "14",
+            "15",
+            "20",
+            "21",
+            "23",
+            "24",
+            "52",
+            "55"
+          ],
+          "cruces": [
+            "03",
+            "04",
+            "09",
+            "13",
+            "19",
+            "22",
+            "26",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "51",
+            "62",
+            "67"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-ce",
+          "t": "Ingeniería de Computadores (CE)",
+          "en": "Computer Engineering",
+          "fuentes": [
+            "2",
+            "3"
+          ],
+          "areas": [
+            "17",
+            "18",
+            "19",
+            "53",
+            "42"
+          ],
+          "cruces": [
+            "16",
+            "20",
+            "21",
+            "43",
+            "46",
+            "54",
+            "55",
+            "56",
+            "70"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-se",
+          "t": "Ingeniería de Software (SE)",
+          "en": "Software Engineering",
+          "fuentes": [
+            "2",
+            "4",
+            "293"
+          ],
+          "areas": [
+            "25",
+            "26",
+            "56",
+            "57"
+          ],
+          "cruces": [
+            "10",
+            "12",
+            "14",
+            "24",
+            "27",
+            "28",
+            "31",
+            "58",
+            "71"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-is",
+          "t": "Sistemas de Información (IS)",
+          "en": "Information Systems",
+          "fuentes": [
+            "2",
+            "227",
+            "12"
+          ],
+          "areas": [
+            "59"
+          ],
+          "cruces": [
+            "23",
+            "25",
+            "27",
+            "28",
+            "30",
+            "31",
+            "47",
+            "65",
+            "66",
+            "74",
+            "75"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-it",
+          "t": "Tecnologías de la Información (IT)",
+          "en": "Information Technology",
+          "fuentes": [
+            "2",
+            "292"
+          ],
+          "areas": [
+            "22",
+            "28"
+          ],
+          "cruces": [
+            "20",
+            "23",
+            "25",
+            "27",
+            "29",
+            "59",
+            "68",
+            "69",
+            "70",
+            "73",
+            "74",
+            "75"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-ds",
+          "t": "Ciencia de Datos (DS)",
+          "en": "Data Science",
+          "fuentes": [
+            "2",
+            "228"
+          ],
+          "areas": [
+            "30"
+          ],
+          "cruces": [
+            "07",
+            "08",
+            "09",
+            "12",
+            "23",
+            "31",
+            "33",
+            "34",
+            "35",
+            "36",
+            "38",
+            "40",
+            "41",
+            "64",
+            "76"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-csec",
+          "t": "Ciberseguridad (CSEC)",
+          "en": "Cybersecurity",
+          "fuentes": [
+            "2",
+            "226",
+            "7"
+          ],
+          "areas": [
+            "29",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74"
+          ],
+          "cruces": [
+            "20",
+            "22",
+            "25",
+            "26",
+            "28",
+            "39",
+            "59"
+          ],
+          "grupos": []
+        }
+      ]
+    },
+    {
+      "id": "atlas-transversales",
+      "t": "Campos transversales",
+      "en": "Cross-cutting fields",
+      "fuentes": [
+        "223"
+      ],
+      "areas": [],
+      "cruces": [],
+      "grupos": [
+        {
+          "id": "atlas-ia",
+          "t": "Inteligencia artificial y aprendizaje",
+          "en": "Artificial intelligence and learning",
+          "fuentes": [
+            "1",
+            "222",
+            "228"
+          ],
+          "areas": [
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "62"
+          ],
+          "cruces": [
+            "07",
+            "12",
+            "30",
+            "44"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-interaccion",
+          "t": "Interacción, gráficos y medios",
+          "en": "Human-computer interaction, graphics and media",
+          "fuentes": [
+            "1",
+            "222",
+            "223"
+          ],
+          "areas": [
+            "31",
+            "32",
+            "60",
+            "61"
+          ],
+          "cruces": [
+            "27",
+            "40",
+            "75"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-ingenieria-sistemas",
+          "t": "Ingeniería de Sistemas y proyectos",
+          "en": "Systems engineering and projects",
+          "fuentes": [
+            "238",
+            "284",
+            "294"
+          ],
+          "areas": [
+            "58",
+            "43"
+          ],
+          "cruces": [
+            "19",
+            "25",
+            "42",
+            "56",
+            "57",
+            "59",
+            "75"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-interdisciplinaria",
+          "t": "Computación interdisciplinaria",
+          "en": "Interdisciplinary computing",
+          "fuentes": [
+            "54",
+            "179",
+            "223"
+          ],
+          "areas": [
+            "44",
+            "45",
+            "46",
+            "64",
+            "77"
+          ],
+          "cruces": [
+            "08",
+            "43",
+            "63",
+            "76"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-sociedad",
+          "t": "Sociedad, ética y organizaciones",
+          "en": "Society, ethics and organizations",
+          "fuentes": [
+            "55",
+            "2",
+            "223"
+          ],
+          "areas": [
+            "47",
+            "75"
+          ],
+          "cruces": [
+            "01",
+            "39",
+            "59",
+            "65",
+            "66",
+            "74"
+          ],
+          "grupos": []
+        }
+      ]
+    },
+    {
+      "id": "atlas-aplicaciones",
+      "t": "Aplicaciones",
+      "en": "Applications",
+      "fuentes": [
+        "223"
+      ],
+      "areas": [],
+      "cruces": [],
+      "grupos": [
+        {
+          "id": "atlas-productos",
+          "t": "Aplicaciones web, móviles y digitales",
+          "en": "Web, mobile and digital applications",
+          "fuentes": [
+            "48",
+            "293"
+          ],
+          "areas": [
+            "27"
+          ],
+          "cruces": [
+            "25",
+            "31",
+            "36",
+            "60",
+            "61"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-ciencias-aplicadas",
+          "t": "Ciencias, ingeniería y territorio",
+          "en": "Science, engineering and geography",
+          "fuentes": [
+            "223",
+            "229"
+          ],
+          "areas": [
+            "63",
+            "76"
+          ],
+          "cruces": [
+            "08",
+            "30",
+            "42",
+            "43",
+            "45",
+            "46",
+            "64",
+            "77"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-sectores",
+          "t": "Información, educación, derecho y salud",
+          "en": "Information, education, law and health",
+          "fuentes": [
+            "223",
+            "227"
+          ],
+          "areas": [
+            "65",
+            "66"
+          ],
+          "cruces": [
+            "27",
+            "30",
+            "47",
+            "59",
+            "75"
+          ],
+          "grupos": []
+        }
+      ]
+    },
+    {
+      "id": "atlas-tecnologias",
+      "t": "Tecnologías y plataformas",
+      "en": "Technologies and platforms",
+      "fuentes": [
+        "223"
+      ],
+      "areas": [],
+      "cruces": [],
+      "grupos": [
+        {
+          "id": "atlas-lenguajes",
+          "t": "Lenguajes y programación de sistemas",
+          "en": "Languages and systems programming",
+          "fuentes": [
+            "43",
+            "44",
+            "93"
+          ],
+          "areas": [
+            "11",
+            "51"
+          ],
+          "cruces": [
+            "10",
+            "14",
+            "15",
+            "20"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-infraestructura",
+          "t": "Infraestructura, redes y plataformas",
+          "en": "Infrastructure, networks and platforms",
+          "fuentes": [
+            "90",
+            "95",
+            "292"
+          ],
+          "areas": [],
+          "cruces": [
+            "20",
+            "22",
+            "23",
+            "24",
+            "28",
+            "42",
+            "55"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-emergentes",
+          "t": "Tecnologías emergentes",
+          "en": "Emerging technologies",
+          "fuentes": [
+            "3",
+            "177",
+            "179"
+          ],
+          "areas": [
+            "54"
+          ],
+          "cruces": [
+            "37",
+            "38",
+            "46",
+            "53"
+          ],
+          "grupos": []
+        }
+      ]
+    },
+    {
+      "id": "atlas-investigacion",
+      "t": "Investigación",
+      "en": "Research",
+      "fuentes": [
+        "127",
+        "669"
+      ],
+      "areas": [],
+      "cruces": [],
+      "grupos": [
+        {
+          "id": "atlas-metodos",
+          "t": "Métodos y comunicación científica",
+          "en": "Scientific methods and communication",
+          "fuentes": [
+            "127",
+            "669"
+          ],
+          "areas": [
+            "48"
+          ],
+          "cruces": [
+            "01",
+            "03"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-evidencia",
+          "t": "Evidencia y reproducibilidad",
+          "en": "Evidence and reproducibility",
+          "fuentes": [
+            "127",
+            "669"
+          ],
+          "areas": [],
+          "cruces": [
+            "07",
+            "48",
+            "55"
+          ],
+          "grupos": []
+        },
+        {
+          "id": "atlas-experimentacion",
+          "t": "Experimentación y práctica",
+          "en": "Experimentation and practice",
+          "fuentes": [
+            "127",
+            "71",
+            "80"
+          ],
+          "areas": [],
+          "cruces": [
+            "08",
+            "26",
+            "63",
+            "77"
+          ],
+          "grupos": []
+        }
+      ]
+    }
+  ]
+}

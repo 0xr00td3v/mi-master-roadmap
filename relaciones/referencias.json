@@ -721,5 +721,11 @@
   "lote-economico": [635],
   "sparql": [716],
   "sparql-a51": [716],
-  "modelo-de-conceptos-skos": [573]
+  "modelo-de-conceptos-skos": [573],
+  "materia-constitucion-a78": [719],
+  "espacio-tiempo-medicion-a78": [719],
+  "leyes-energia-sistemas-a78": [719,50],
+  "metafisica-ontologia-a79": [720],
+  "epistemologia-justificacion-a79": [721],
+  "verdad-representacion-a79": [722]
 }

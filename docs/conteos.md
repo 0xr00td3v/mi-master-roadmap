@@ -4,44 +4,64 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 
 | Métrica | Cantidad |
 | --- | ---: |
-| Temas sin la raíz | 19.053 |
-| Nodos con la raíz | 19.054 |
-| Grupos | 11 |
-| Áreas | 77 |
-| Subtemas | 491 |
-| Entradas de nivel | 2.455 |
-| Conceptos | 16.019 |
-| Profundidad máxima | 11 |
+| Temas sin la raíz | 19.233 |
+| Nodos con la raíz | 19.234 |
+| Grupos | 33 |
+| Áreas | 79 |
+| Subtemas | 497 |
+| Entradas de nivel | 2.485 |
+| Conceptos | 16.139 |
+| Profundidad máxima | 12 |
 | Entradas de nivel con menos de tres hijos | 0 |
 | Nodos con más de 12 hijos | 0 |
 | Subtemas bajo 25 nodos | 0 |
 | Subtemas con al menos 60 nodos | 47 |
-| Áreas fuera de 150–600 nodos | 2 |
+| Áreas fuera de 150–600 nodos | 4 |
 | Apariciones adicionales del mismo título de concepto | 517 |
-| Fuentes del catálogo | 718 |
-| Temas con lectura específica editorial | 723 |
+| Fuentes del catálogo | 722 |
+| Temas con lectura específica editorial | 729 |
 | Relaciones de prerrequisito explícitas | 168 |
 
 | Área | Rama | Nodos | Con lectura directa |
 | --- | --- | ---: | ---: |
-| Grupo | **Fundamentos filosóficos y matemáticos** | 2339 | 98 |
+| Grupo | **Fundamentos** | 2837 | 114 |
+| Grupo | **Realidad física y leyes naturales** | 368 | 12 |
+| 78 | **Fundamentos de la realidad física** | 79 | 3 |
+| 78 | Materia y constitución física | 26 | 1 |
+| 78 | Espacio, tiempo y medición | 26 | 1 |
+| 78 | Leyes físicas, energía y sistemas | 26 | 1 |
+| 16 | **Física, electricidad y electrónica** | 288 | 9 |
+| 16 | Mecánica y unidades | 54 | 2 |
+| 16 | Electricidad | 37 | 1 |
+| 16 | Electromagnetismo | 36 | 1 |
+| 16 | Física moderna | 26 | 1 |
+| 16 | Semiconductores | 57 | 1 |
+| 16 | Electrónica analógica | 37 | 1 |
+| 16 | Instrumentación | 40 | 2 |
+| Grupo | **Filosofía, conocimiento e historia** | 238 | 9 |
+| 79 | **Fundamentos filosóficos del conocimiento** | 79 | 3 |
+| 79 | Metafísica y ontología | 26 | 1 |
+| 79 | Epistemología y justificación | 26 | 1 |
+| 79 | Verdad, lenguaje y representación | 26 | 1 |
 | 01 | **Filosofía e historia de la computación** | 158 | 6 |
 | 01 | Objeto de estudio | 39 | 2 |
 | 01 | Historia | 49 | 1 |
 | 01 | Conocimiento | 33 | 1 |
 | 01 | Información y significado | 36 | 2 |
-| 02 | **Aritmética, álgebra y funciones** | 408 | 7 |
-| 02 | Aritmética | 97 | 2 |
-| 02 | Magnitudes | 73 | 1 |
-| 02 | Álgebra | 81 | 1 |
-| 02 | Funciones | 80 | 1 |
-| 02 | Geometría | 76 | 2 |
+| Grupo | **Lógica formal y demostración** | 155 | 7 |
 | 03 | **Lógica, demostración y razonamiento científico** | 154 | 7 |
 | 03 | Lógica proposicional | 32 | 2 |
 | 03 | Primer orden | 28 | 1 |
 | 03 | Demostración | 32 | 1 |
 | 03 | Lógica para computación | 33 | 2 |
 | 03 | Razonamiento científico | 28 | 1 |
+| Grupo | **Matemáticas** | 1707 | 71 |
+| 02 | **Aritmética, álgebra y funciones** | 408 | 7 |
+| 02 | Aritmética | 97 | 2 |
+| 02 | Magnitudes | 73 | 1 |
+| 02 | Álgebra | 81 | 1 |
+| 02 | Funciones | 80 | 1 |
+| 02 | Geometría | 76 | 2 |
 | 04 | **Matemática discreta y álgebra abstracta** | 222 | 9 |
 | 04 | Conjuntos | 36 | 2 |
 | 04 | Aplicaciones | 27 | 1 |
@@ -72,19 +92,6 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 07 | Modelos | 26 | 1 |
 | 07 | Procesos estocásticos | 26 | 1 |
 | 07 | Causalidad | 32 | 2 |
-| 08 | **Optimización y computación científica** | 196 | 11 |
-| 08 | Optimización continua | 36 | 4 |
-| 08 | Optimización discreta | 26 | 1 |
-| 08 | Métodos numéricos | 27 | 1 |
-| 08 | Álgebra numérica | 26 | 1 |
-| 08 | Simulación | 27 | 1 |
-| 08 | Monte Carlo | 27 | 2 |
-| 08 | Optimización experimental | 26 | 1 |
-| 09 | **Información, codificación y compresión** | 159 | 6 |
-| 09 | Información | 37 | 2 |
-| 09 | Codificación de fuente | 38 | 1 |
-| 09 | Compresión | 38 | 1 |
-| 09 | Canales | 45 | 2 |
 | 49 | **Análisis y estructuras avanzadas** | 160 | 8 |
 | 49 | Análisis real | 27 | 2 |
 | 49 | Teoría de la medida | 26 | 1 |
@@ -99,14 +106,30 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 50 | Álgebra computacional | 28 | 2 |
 | 50 | Aritmética multiprecisión | 26 | 1 |
 | 50 | Software matemático | 26 | 1 |
-| 77 | **Investigación de operaciones y planificación** | 161 | 8 |
-| 77 | Modelos de decisión | 26 | 1 |
-| 77 | Asignación de recursos | 26 | 1 |
-| 77 | Programación de tareas | 28 | 2 |
-| 77 | Rutas de vehículos | 26 | 1 |
-| 77 | Inventarios | 28 | 2 |
-| 77 | Optimización con restricciones | 26 | 1 |
-| Grupo | **Programación, algoritmos y teoría** | 2850 | 91 |
+| 08 | **Optimización y computación científica** | 196 | 11 |
+| 08 | Optimización continua | 36 | 4 |
+| 08 | Optimización discreta | 26 | 1 |
+| 08 | Métodos numéricos | 27 | 1 |
+| 08 | Álgebra numérica | 26 | 1 |
+| 08 | Simulación | 27 | 1 |
+| 08 | Monte Carlo | 27 | 2 |
+| 08 | Optimización experimental | 26 | 1 |
+| Grupo | **Información y representación** | 160 | 6 |
+| 09 | **Información, codificación y compresión** | 159 | 6 |
+| 09 | Información | 37 | 2 |
+| 09 | Codificación de fuente | 38 | 1 |
+| 09 | Compresión | 38 | 1 |
+| 09 | Canales | 45 | 2 |
+| Grupo | **Computabilidad y complejidad** | 208 | 9 |
+| 13 | **Teoría de la computación** | 207 | 9 |
+| 13 | Lenguajes formales | 31 | 2 |
+| 13 | Autómatas | 32 | 1 |
+| 13 | Computabilidad | 37 | 2 |
+| 13 | Complejidad | 47 | 1 |
+| 13 | Modelos de cálculo | 33 | 2 |
+| 13 | Información algorítmica | 26 | 1 |
+| Grupo | **Disciplinas de la computación** | 8352 | 310 |
+| Grupo | **Ciencias de la Computación (CS)** | 3095 | 105 |
 | 10 | **Programación y herramientas** | 416 | 12 |
 | 10 | Control de flujo | 90 | 3 |
 | 10 | Datos | 55 | 1 |
@@ -114,13 +137,6 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 10 | Depuración | 70 | 2 |
 | 10 | Herramientas | 81 | 3 |
 | 10 | Scripting | 75 | 2 |
-| 11 | **C y programación de sistemas** | 661 | 12 |
-| 11 | Lenguaje C | 220 | 3 |
-| 11 | Memoria | 86 | 3 |
-| 11 | Texto y números | 84 | 1 |
-| 11 | Memoria dinámica | 80 | 1 |
-| 11 | Interfaces del sistema | 99 | 3 |
-| 11 | Calidad en C | 91 | 1 |
 | 12 | **Estructuras de datos y algoritmos** | 382 | 14 |
 | 12 | Análisis | 38 | 2 |
 | 12 | Secuencias | 36 | 2 |
@@ -133,13 +149,6 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 12 | Algoritmos algebraicos | 30 | 1 |
 | 12 | Geometría algorítmica | 32 | 2 |
 | 12 | Algoritmos avanzados | 29 | 1 |
-| 13 | **Teoría de la computación** | 207 | 9 |
-| 13 | Lenguajes formales | 31 | 2 |
-| 13 | Autómatas | 32 | 1 |
-| 13 | Computabilidad | 37 | 2 |
-| 13 | Complejidad | 47 | 1 |
-| 13 | Modelos de cálculo | 33 | 2 |
-| 13 | Información algorítmica | 26 | 1 |
 | 14 | **Paradigmas y semántica de lenguajes** | 172 | 8 |
 | 14 | Paradigmas | 52 | 3 |
 | 14 | Tipos | 35 | 1 |
@@ -154,18 +163,37 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 15 | Optimización | 39 | 1 |
 | 15 | Generación | 41 | 1 |
 | 15 | Ejecución | 38 | 2 |
-| 51 | **Lenguajes de programación** | 600 | 19 |
-| 51 | Ensamblador | 47 | 3 |
-| 51 | Familia C y sistemas | 57 | 2 |
-| 51 | Máquinas virtuales gestionadas | 49 | 1 |
-| 51 | Guiones y lenguajes dinámicos | 77 | 2 |
-| 51 | Lenguajes funcionales | 84 | 2 |
-| 51 | Lógicos y de restricciones | 42 | 1 |
-| 51 | Lenguajes científicos | 56 | 1 |
-| 51 | Datos y consulta | 49 | 3 |
-| 51 | Descripción de hardware | 42 | 1 |
-| 51 | Marcado y configuración | 65 | 2 |
-| 51 | Genealogía e historia de los lenguajes | 31 | 1 |
+| 20 | **Sistemas operativos y Linux** | 634 | 18 |
+| 20 | Fundamentos | 92 | 3 |
+| 20 | Procesos | 111 | 1 |
+| 20 | Planificación | 58 | 1 |
+| 20 | Memoria virtual | 95 | 7 |
+| 20 | Archivos | 73 | 1 |
+| 20 | Entrada y salida | 60 | 2 |
+| 20 | Linux | 98 | 2 |
+| 20 | Virtualización | 46 | 1 |
+| 21 | **Concurrencia, paralelismo y HPC** | 274 | 10 |
+| 21 | Concurrencia | 45 | 2 |
+| 21 | Sincronización | 63 | 1 |
+| 21 | Modelos | 38 | 1 |
+| 21 | Paralelismo de datos | 32 | 2 |
+| 21 | GPU | 40 | 1 |
+| 21 | HPC | 55 | 3 |
+| 23 | **Bases de datos y motores de almacenamiento** | 385 | 10 |
+| 23 | Modelo relacional | 56 | 1 |
+| 23 | SQL | 87 | 1 |
+| 23 | Almacenamiento | 40 | 1 |
+| 23 | Consultas | 48 | 2 |
+| 23 | Transacciones | 59 | 3 |
+| 23 | Otros modelos | 61 | 1 |
+| 23 | Bases distribuidas | 33 | 1 |
+| 24 | **Sistemas distribuidos** | 237 | 8 |
+| 24 | Comunicación | 60 | 2 |
+| 24 | Tiempo | 31 | 1 |
+| 24 | Replicación | 39 | 1 |
+| 24 | Consenso | 44 | 2 |
+| 24 | Partición | 31 | 1 |
+| 24 | Resiliencia | 31 | 1 |
 | 52 | **Teoría de juegos algorítmica y economía computacional** | 159 | 8 |
 | 52 | Juegos estratégicos | 27 | 2 |
 | 52 | Equilibrios | 26 | 1 |
@@ -173,15 +201,14 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 52 | Subastas | 26 | 1 |
 | 52 | Elección social | 26 | 1 |
 | 52 | Mercados computacionales | 27 | 2 |
-| Grupo | **Física, electrónica y arquitectura** | 1825 | 60 |
-| 16 | **Física, electricidad y electrónica** | 288 | 9 |
-| 16 | Mecánica y unidades | 54 | 2 |
-| 16 | Electricidad | 37 | 1 |
-| 16 | Electromagnetismo | 36 | 1 |
-| 16 | Física moderna | 26 | 1 |
-| 16 | Semiconductores | 57 | 1 |
-| 16 | Electrónica analógica | 37 | 1 |
-| 16 | Instrumentación | 40 | 2 |
+| 55 | **Rendimiento y evaluación de sistemas** | 183 | 8 |
+| 55 | Teoría de colas | 34 | 2 |
+| 55 | Modelado analítico | 26 | 1 |
+| 55 | Simulación discreta | 33 | 1 |
+| 55 | Medición y benchmarks | 29 | 1 |
+| 55 | Capacidad | 26 | 1 |
+| 55 | Diagnóstico del rendimiento | 34 | 2 |
+| Grupo | **Ingeniería de Computadores (CE)** | 1604 | 52 |
 | 17 | **Señales, audio y comunicaciones** | 204 | 7 |
 | 17 | Señales | 36 | 1 |
 | 17 | Sistemas lineales | 34 | 2 |
@@ -218,69 +245,14 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 53 | Prueba de circuitos | 26 | 1 |
 | 53 | Placas y encapsulado | 28 | 1 |
 | 53 | Potencia y fiabilidad de circuitos | 29 | 2 |
-| 54 | **Tecnologías de computación emergentes** | 187 | 9 |
-| 54 | Computación neuromórfica | 28 | 2 |
-| 54 | Fotónica computacional | 26 | 1 |
-| 54 | Modelos moleculares de cómputo | 26 | 1 |
-| 54 | Computación en memoria | 26 | 1 |
-| 54 | Computación reversible | 28 | 2 |
-| 54 | Computación analógica moderna | 26 | 1 |
-| 54 | Espintrónica | 26 | 1 |
-| Grupo | **Sistemas, redes y almacenamiento** | 2321 | 75 |
-| 20 | **Sistemas operativos y Linux** | 634 | 18 |
-| 20 | Fundamentos | 92 | 3 |
-| 20 | Procesos | 111 | 1 |
-| 20 | Planificación | 58 | 1 |
-| 20 | Memoria virtual | 95 | 7 |
-| 20 | Archivos | 73 | 1 |
-| 20 | Entrada y salida | 60 | 2 |
-| 20 | Linux | 98 | 2 |
-| 20 | Virtualización | 46 | 1 |
-| 21 | **Concurrencia, paralelismo y HPC** | 274 | 10 |
-| 21 | Concurrencia | 45 | 2 |
-| 21 | Sincronización | 63 | 1 |
-| 21 | Modelos | 38 | 1 |
-| 21 | Paralelismo de datos | 32 | 2 |
-| 21 | GPU | 40 | 1 |
-| 21 | HPC | 55 | 3 |
-| 22 | **Redes e Internet** | 424 | 13 |
-| 22 | Capas | 38 | 1 |
-| 22 | Física y enlace | 48 | 1 |
-| 22 | Red | 62 | 1 |
-| 22 | Transporte | 81 | 3 |
-| 22 | Aplicación | 129 | 5 |
-| 22 | Rendimiento | 32 | 1 |
-| 22 | Redes modernas | 33 | 1 |
-| 23 | **Bases de datos y motores de almacenamiento** | 385 | 10 |
-| 23 | Modelo relacional | 56 | 1 |
-| 23 | SQL | 87 | 1 |
-| 23 | Almacenamiento | 40 | 1 |
-| 23 | Consultas | 48 | 2 |
-| 23 | Transacciones | 59 | 3 |
-| 23 | Otros modelos | 61 | 1 |
-| 23 | Bases distribuidas | 33 | 1 |
-| 24 | **Sistemas distribuidos** | 237 | 8 |
-| 24 | Comunicación | 60 | 2 |
-| 24 | Tiempo | 31 | 1 |
-| 24 | Replicación | 39 | 1 |
-| 24 | Consenso | 44 | 2 |
-| 24 | Partición | 31 | 1 |
-| 24 | Resiliencia | 31 | 1 |
-| 55 | **Rendimiento y evaluación de sistemas** | 183 | 8 |
-| 55 | Teoría de colas | 34 | 2 |
-| 55 | Modelado analítico | 26 | 1 |
-| 55 | Simulación discreta | 33 | 1 |
-| 55 | Medición y benchmarks | 29 | 1 |
-| 55 | Capacidad | 26 | 1 |
-| 55 | Diagnóstico del rendimiento | 34 | 2 |
-| 56 | **Sistemas confiables y críticos** | 183 | 8 |
-| 56 | Fiabilidad | 28 | 2 |
-| 56 | Disponibilidad | 26 | 1 |
-| 56 | Tolerancia a fallos | 26 | 1 |
-| 56 | Seguridad funcional | 35 | 1 |
-| 56 | Análisis de peligros | 32 | 2 |
-| 56 | Certificación | 35 | 1 |
-| Grupo | **Ingeniería de software, infraestructura y datos** | 1841 | 71 |
+| 42 | **Sistemas embebidos, tiempo real e IoT** | 254 | 10 |
+| 42 | Microcontroladores | 55 | 2 |
+| 42 | Sensores y actuadores | 41 | 1 |
+| 42 | Buses | 41 | 1 |
+| 42 | Tiempo real | 32 | 2 |
+| 42 | Firmware | 32 | 2 |
+| 42 | IoT | 52 | 2 |
+| Grupo | **Ingeniería de Software (SE)** | 886 | 34 |
 | 25 | **Ingeniería y arquitectura de software** | 342 | 11 |
 | 25 | Requisitos | 45 | 2 |
 | 25 | Diseño modular | 47 | 1 |
@@ -296,13 +268,37 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 26 | Verificación de modelos | 41 | 2 |
 | 26 | Análisis estático | 33 | 1 |
 | 26 | Demostración asistida | 52 | 1 |
-| 27 | **Desarrollo web, móvil y de aplicaciones** | 257 | 9 |
-| 27 | Web | 73 | 3 |
-| 27 | Frontend | 40 | 1 |
-| 27 | Backend | 36 | 1 |
-| 27 | API | 34 | 1 |
-| 27 | Móvil | 39 | 1 |
-| 27 | Escritorio | 34 | 2 |
+| 56 | **Sistemas confiables y críticos** | 183 | 8 |
+| 56 | Fiabilidad | 28 | 2 |
+| 56 | Disponibilidad | 26 | 1 |
+| 56 | Tolerancia a fallos | 26 | 1 |
+| 56 | Seguridad funcional | 35 | 1 |
+| 56 | Análisis de peligros | 32 | 2 |
+| 56 | Certificación | 35 | 1 |
+| 57 | **Gestión, calidad y economía del software** | 168 | 8 |
+| 57 | Configuración del software | 28 | 2 |
+| 57 | Dirección de proyectos | 31 | 1 |
+| 57 | Calidad del producto | 27 | 1 |
+| 57 | Métricas del software | 28 | 2 |
+| 57 | Economía del software | 26 | 1 |
+| 57 | Madurez del proceso | 27 | 1 |
+| Grupo | **Sistemas de Información (IS)** | 177 | 8 |
+| 59 | **Sistemas y tecnologías de la información** | 176 | 8 |
+| 59 | Servicios de TI | 28 | 2 |
+| 59 | Gobierno de TI | 31 | 1 |
+| 59 | Sistemas empresariales | 32 | 1 |
+| 59 | Procesos de negocio | 32 | 2 |
+| 59 | Comercio electrónico | 26 | 1 |
+| 59 | Gestión del conocimiento | 26 | 1 |
+| Grupo | **Tecnologías de la Información (IT)** | 718 | 23 |
+| 22 | **Redes e Internet** | 424 | 13 |
+| 22 | Capas | 38 | 1 |
+| 22 | Física y enlace | 48 | 1 |
+| 22 | Red | 62 | 1 |
+| 22 | Transporte | 81 | 3 |
+| 22 | Aplicación | 129 | 5 |
+| 22 | Rendimiento | 32 | 1 |
+| 22 | Redes modernas | 33 | 1 |
 | 28 | **Infraestructura, nube y fiabilidad** | 293 | 10 |
 | 28 | Administración | 57 | 1 |
 | 28 | Contenedores | 54 | 1 |
@@ -311,6 +307,7 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 28 | Entrega | 33 | 2 |
 | 28 | SRE | 48 | 3 |
 | 28 | Sostenibilidad | 26 | 1 |
+| Grupo | **Ciencia de Datos (DS)** | 238 | 10 |
 | 30 | **Ingeniería y ciencia de datos** | 237 | 10 |
 | 30 | Adquisición | 36 | 2 |
 | 30 | Ingeniería de datos | 38 | 1 |
@@ -319,56 +316,72 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 30 | Exploración | 28 | 1 |
 | 30 | Series temporales | 35 | 2 |
 | 30 | Gobierno de datos | 29 | 2 |
-| 57 | **Gestión, calidad y economía del software** | 168 | 8 |
-| 57 | Configuración del software | 28 | 2 |
-| 57 | Dirección de proyectos | 31 | 1 |
-| 57 | Calidad del producto | 27 | 1 |
-| 57 | Métricas del software | 28 | 2 |
-| 57 | Economía del software | 26 | 1 |
-| 57 | Madurez del proceso | 27 | 1 |
-| 58 | **Ingeniería de sistemas y de proyectos** | 175 | 8 |
-| 58 | Ciclo de vida de sistemas | 28 | 2 |
-| 58 | Requisitos de sistema | 26 | 1 |
-| 58 | Ingeniería basada en modelos | 35 | 1 |
-| 58 | Integración de sistemas | 27 | 1 |
-| 58 | Verificación y validación de sistemas | 30 | 1 |
-| 58 | Decisiones de ingeniería | 28 | 2 |
-| 59 | **Sistemas y tecnologías de la información** | 176 | 8 |
-| 59 | Servicios de TI | 28 | 2 |
-| 59 | Gobierno de TI | 31 | 1 |
-| 59 | Sistemas empresariales | 32 | 1 |
-| 59 | Procesos de negocio | 32 | 2 |
-| 59 | Comercio electrónico | 26 | 1 |
-| 59 | Gestión del conocimiento | 26 | 1 |
-| Grupo | **Interacción, gráficos y medios** | 798 | 34 |
-| 31 | **Interacción humano-computador y visualización** | 199 | 9 |
-| 31 | Investigación de usuarios | 31 | 1 |
-| 31 | Interacción | 36 | 1 |
-| 31 | Diseño | 31 | 1 |
-| 31 | Accesibilidad | 40 | 4 |
-| 31 | Visualización | 31 | 1 |
-| 31 | Usabilidad | 29 | 1 |
-| 32 | **Gráficos, simulación y entornos interactivos** | 234 | 8 |
-| 32 | Imagen digital | 41 | 1 |
-| 32 | Geometría 3D | 34 | 1 |
-| 32 | Rasterización | 52 | 2 |
-| 32 | Iluminación | 39 | 2 |
-| 32 | Animación y juegos | 38 | 1 |
-| 32 | Realidad extendida | 29 | 1 |
-| 60 | **Multimedia, imagen y sonido por computador** | 187 | 8 |
-| 60 | Procesamiento de imagen | 33 | 2 |
-| 60 | Codificación de vídeo | 31 | 1 |
-| 60 | Contenedores multimedia | 28 | 1 |
-| 60 | Distribución de medios | 27 | 1 |
-| 60 | Síntesis de sonido | 39 | 2 |
-| 60 | Música computacional | 28 | 1 |
-| 61 | **Computación colaborativa, social y ubicua** | 177 | 9 |
-| 61 | Trabajo cooperativo | 28 | 3 |
-| 61 | Edición simultánea | 27 | 1 |
-| 61 | Plataformas sociales | 28 | 1 |
-| 61 | Computación ubicua | 34 | 1 |
-| 61 | Informática vestible | 31 | 1 |
-| 61 | Contexto computacional | 28 | 2 |
+| Grupo | **Ciberseguridad (CSEC)** | 1633 | 78 |
+| 29 | **Seguridad, criptografía aplicada y privacidad** | 335 | 13 |
+| 29 | Principios | 30 | 3 |
+| 29 | Criptografía aplicada | 35 | 1 |
+| 29 | Identidad | 60 | 1 |
+| 29 | Seguridad de software | 26 | 1 |
+| 29 | Sistemas y redes | 61 | 1 |
+| 29 | Privacidad | 60 | 2 |
+| 29 | Gobierno y respuesta | 62 | 4 |
+| 67 | **Criptografía teórica** | 161 | 8 |
+| 67 | Definiciones de seguridad | 28 | 2 |
+| 67 | Secreto de la información | 26 | 1 |
+| 67 | Cifrado autenticado | 26 | 1 |
+| 67 | Autenticidad criptográfica | 26 | 1 |
+| 67 | Protocolos criptográficos | 28 | 2 |
+| 67 | Pruebas y composición | 26 | 1 |
+| 68 | **Autenticación, autorización y rendición de cuentas** | 168 | 8 |
+| 68 | Identidad digital | 30 | 2 |
+| 68 | Autenticadores | 29 | 1 |
+| 68 | Control de acceso | 27 | 1 |
+| 68 | Federación de identidad | 26 | 1 |
+| 68 | Sesiones y delegación | 29 | 2 |
+| 68 | Responsabilidad y auditoría | 26 | 1 |
+| 69 | **Seguridad de redes y telecomunicaciones** | 161 | 8 |
+| 69 | Arquitectura defensiva | 28 | 2 |
+| 69 | Seguridad de protocolos | 26 | 1 |
+| 69 | Infraestructura de Internet | 26 | 1 |
+| 69 | Redes inalámbricas | 26 | 1 |
+| 69 | Telecomunicaciones | 26 | 1 |
+| 69 | Protección de la capa física | 28 | 2 |
+| 70 | **Seguridad de sistemas operativos, virtualización y hardware** | 161 | 8 |
+| 70 | Seguridad del núcleo | 28 | 2 |
+| 70 | Virtualización segura | 26 | 1 |
+| 70 | Raíces de confianza | 26 | 1 |
+| 70 | Seguridad ciberfísica | 28 | 2 |
+| 70 | Métodos formales de seguridad | 26 | 1 |
+| 70 | Seguridad distribuida | 26 | 1 |
+| 71 | **Seguridad del software, web y móvil, y ciclo de vida seguro** | 163 | 9 |
+| 71 | Desarrollo seguro | 29 | 2 |
+| 71 | Seguridad de memoria | 26 | 1 |
+| 71 | Seguridad web | 26 | 1 |
+| 71 | Seguridad móvil | 27 | 1 |
+| 71 | Cadena de suministro de software | 28 | 3 |
+| 71 | Garantía de software | 26 | 1 |
+| 72 | **Malware, comportamientos adversarios y seguridad ofensiva** | 161 | 8 |
+| 72 | Taxonomía de software malicioso | 26 | 1 |
+| 72 | Comportamiento adversario | 26 | 1 |
+| 72 | Inteligencia de amenazas | 26 | 1 |
+| 72 | Análisis defensivo | 28 | 2 |
+| 72 | Evaluación autorizada | 26 | 1 |
+| 72 | Mitigación y detección | 28 | 2 |
+| 73 | **Operaciones de seguridad, respuesta a incidentes y forense** | 161 | 8 |
+| 73 | Centro de operaciones | 28 | 2 |
+| 73 | Gestión de alertas | 26 | 1 |
+| 73 | Respuesta a incidentes | 26 | 1 |
+| 73 | Evidencia digital | 26 | 1 |
+| 73 | Informática forense | 26 | 1 |
+| 73 | Continuidad operativa | 28 | 2 |
+| 74 | **Riesgo, gobierno, derecho, privacidad y factores humanos** | 161 | 8 |
+| 74 | Riesgo de seguridad | 28 | 2 |
+| 74 | Gobierno de seguridad | 26 | 1 |
+| 74 | Derecho digital | 26 | 1 |
+| 74 | Privacidad y derechos en línea | 26 | 1 |
+| 74 | Factores humanos en seguridad | 28 | 2 |
+| 74 | Cultura de seguridad | 26 | 1 |
+| Grupo | **Campos transversales** | 5335 | 209 |
 | Grupo | **Inteligencia artificial y aprendizaje** | 2477 | 99 |
 | 33 | **Inteligencia artificial y razonamiento** | 247 | 9 |
 | 33 | Agentes | 38 | 2 |
@@ -445,14 +458,43 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 62 | Inteligencia de enjambre | 26 | 1 |
 | 62 | Vida artificial | 30 | 1 |
 | 62 | Computación flexible | 27 | 2 |
-| Grupo | **Sistemas físicos y ciencias interdisciplinarias** | 1562 | 68 |
-| 42 | **Sistemas embebidos, tiempo real e IoT** | 254 | 10 |
-| 42 | Microcontroladores | 55 | 2 |
-| 42 | Sensores y actuadores | 41 | 1 |
-| 42 | Buses | 41 | 1 |
-| 42 | Tiempo real | 32 | 2 |
-| 42 | Firmware | 32 | 2 |
-| 42 | IoT | 52 | 2 |
+| Grupo | **Interacción, gráficos y medios** | 798 | 34 |
+| 31 | **Interacción humano-computador y visualización** | 199 | 9 |
+| 31 | Investigación de usuarios | 31 | 1 |
+| 31 | Interacción | 36 | 1 |
+| 31 | Diseño | 31 | 1 |
+| 31 | Accesibilidad | 40 | 4 |
+| 31 | Visualización | 31 | 1 |
+| 31 | Usabilidad | 29 | 1 |
+| 32 | **Gráficos, simulación y entornos interactivos** | 234 | 8 |
+| 32 | Imagen digital | 41 | 1 |
+| 32 | Geometría 3D | 34 | 1 |
+| 32 | Rasterización | 52 | 2 |
+| 32 | Iluminación | 39 | 2 |
+| 32 | Animación y juegos | 38 | 1 |
+| 32 | Realidad extendida | 29 | 1 |
+| 60 | **Multimedia, imagen y sonido por computador** | 187 | 8 |
+| 60 | Procesamiento de imagen | 33 | 2 |
+| 60 | Codificación de vídeo | 31 | 1 |
+| 60 | Contenedores multimedia | 28 | 1 |
+| 60 | Distribución de medios | 27 | 1 |
+| 60 | Síntesis de sonido | 39 | 2 |
+| 60 | Música computacional | 28 | 1 |
+| 61 | **Computación colaborativa, social y ubicua** | 177 | 9 |
+| 61 | Trabajo cooperativo | 28 | 3 |
+| 61 | Edición simultánea | 27 | 1 |
+| 61 | Plataformas sociales | 28 | 1 |
+| 61 | Computación ubicua | 34 | 1 |
+| 61 | Informática vestible | 31 | 1 |
+| 61 | Contexto computacional | 28 | 2 |
+| Grupo | **Ingeniería de Sistemas y proyectos** | 383 | 20 |
+| 58 | **Ingeniería de sistemas y de proyectos** | 175 | 8 |
+| 58 | Ciclo de vida de sistemas | 28 | 2 |
+| 58 | Requisitos de sistema | 26 | 1 |
+| 58 | Ingeniería basada en modelos | 35 | 1 |
+| 58 | Integración de sistemas | 27 | 1 |
+| 58 | Verificación y validación de sistemas | 30 | 1 |
+| 58 | Decisiones de ingeniería | 28 | 2 |
 | 43 | **Control, robótica y autonomía** | 207 | 12 |
 | 43 | Control | 50 | 4 |
 | 43 | Cinemática | 33 | 3 |
@@ -460,6 +502,7 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 43 | Localización | 35 | 2 |
 | 43 | Movimiento | 33 | 1 |
 | 43 | Manipulación | 26 | 1 |
+| Grupo | **Computación interdisciplinaria** | 870 | 37 |
 | 44 | **Ciencias cognitivas y neurociencia computacional** | 179 | 7 |
 | 44 | Cognición | 42 | 2 |
 | 44 | Neurona | 34 | 1 |
@@ -478,6 +521,45 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 46 | Información cuántica | 32 | 1 |
 | 46 | Ruido | 33 | 1 |
 | 46 | Simulación cuántica | 32 | 2 |
+| 64 | **Ciencia de redes** | 161 | 8 |
+| 64 | Redes complejas | 26 | 1 |
+| 64 | Centralidad | 28 | 2 |
+| 64 | Grafos aleatorios | 26 | 1 |
+| 64 | Comunidades | 28 | 2 |
+| 64 | Difusión de información | 26 | 1 |
+| 64 | Redes de información | 26 | 1 |
+| 77 | **Investigación de operaciones y planificación** | 161 | 8 |
+| 77 | Modelos de decisión | 26 | 1 |
+| 77 | Asignación de recursos | 26 | 1 |
+| 77 | Programación de tareas | 28 | 2 |
+| 77 | Rutas de vehículos | 26 | 1 |
+| 77 | Inventarios | 28 | 2 |
+| 77 | Optimización con restricciones | 26 | 1 |
+| Grupo | **Sociedad, ética y organizaciones** | 806 | 19 |
+| 47 | **Sociedad, ética y economía de la computación** | 208 | 9 |
+| 47 | Ética profesional | 37 | 2 |
+| 47 | Derechos y licencias | 36 | 2 |
+| 47 | Equidad e inclusión | 32 | 1 |
+| 47 | Economía digital | 34 | 2 |
+| 47 | Computación social | 34 | 1 |
+| 47 | Educación informática | 34 | 1 |
+| 75 | **Personas, organizaciones y tecnologías** | 597 | 10 |
+| 75 | Pioneros de la computación | 92 | 3 |
+| 75 | Premio Turing por décadas | 104 | 1 |
+| 75 | Laboratorios de investigación | 99 | 1 |
+| 75 | Organizaciones industriales | 97 | 1 |
+| 75 | Normalización de tecnologías | 101 | 2 |
+| 75 | Productos históricos | 103 | 2 |
+| Grupo | **Aplicaciones** | 1015 | 46 |
+| Grupo | **Aplicaciones web, móviles y digitales** | 258 | 9 |
+| 27 | **Desarrollo web, móvil y de aplicaciones** | 257 | 9 |
+| 27 | Web | 73 | 3 |
+| 27 | Frontend | 40 | 1 |
+| 27 | Backend | 36 | 1 |
+| 27 | API | 34 | 1 |
+| 27 | Móvil | 39 | 1 |
+| 27 | Escritorio | 34 | 2 |
+| Grupo | **Ciencias, ingeniería y territorio** | 393 | 17 |
 | 63 | **Computación aplicada a las ciencias y la ingeniería** | 188 | 9 |
 | 63 | Física computacional | 28 | 2 |
 | 63 | Química computacional | 26 | 1 |
@@ -486,13 +568,6 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 63 | Astronomía computacional | 27 | 1 |
 | 63 | Economía y finanzas computacionales | 26 | 1 |
 | 63 | Mecánica y gemelos digitales | 28 | 2 |
-| 64 | **Ciencia de redes** | 161 | 8 |
-| 64 | Redes complejas | 26 | 1 |
-| 64 | Centralidad | 28 | 2 |
-| 64 | Grafos aleatorios | 26 | 1 |
-| 64 | Comunidades | 28 | 2 |
-| 64 | Difusión de información | 26 | 1 |
-| 64 | Redes de información | 26 | 1 |
 | 76 | **Información geográfica y computación espacial** | 204 | 8 |
 | 76 | Referencia espacial | 34 | 2 |
 | 76 | Datos geográficos | 42 | 1 |
@@ -500,22 +575,7 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 76 | Análisis territorial | 34 | 1 |
 | 76 | Teledetección | 28 | 1 |
 | 76 | Infraestructuras geoespaciales | 29 | 2 |
-| Grupo | **Sociedad, información e investigación** | 809 | 39 |
-| 47 | **Sociedad, ética y economía de la computación** | 208 | 9 |
-| 47 | Ética profesional | 37 | 2 |
-| 47 | Derechos y licencias | 36 | 2 |
-| 47 | Equidad e inclusión | 32 | 1 |
-| 47 | Economía digital | 34 | 2 |
-| 47 | Computación social | 34 | 1 |
-| 47 | Educación informática | 34 | 1 |
-| 48 | **Investigación y comunicación científica** | 238 | 10 |
-| 48 | Búsqueda académica | 38 | 2 |
-| 48 | Lectura de artículos | 32 | 1 |
-| 48 | Diseño experimental | 34 | 2 |
-| 48 | Evaluación de sistemas | 32 | 1 |
-| 48 | Trabajo teórico | 32 | 1 |
-| 48 | Ciencia abierta | 34 | 2 |
-| 48 | Comunicación | 35 | 1 |
+| Grupo | **Información, educación, derecho y salud** | 363 | 20 |
 | 65 | **Bibliotecas digitales y gestión documental** | 183 | 11 |
 | 65 | Descripción documental | 39 | 3 |
 | 65 | Organización del conocimiento | 28 | 3 |
@@ -530,76 +590,46 @@ Generado con `python3 herramientas/recuento.py`. Cada rama incluye su cabecera. 
 | 66 | Gobierno electrónico | 26 | 1 |
 | 66 | Tecnología para el desarrollo | 29 | 2 |
 | 66 | Servicios de interés público | 26 | 1 |
-| Grupo | **Ciberseguridad** | 1633 | 78 |
-| 29 | **Seguridad, criptografía aplicada y privacidad** | 335 | 13 |
-| 29 | Principios | 30 | 3 |
-| 29 | Criptografía aplicada | 35 | 1 |
-| 29 | Identidad | 60 | 1 |
-| 29 | Seguridad de software | 26 | 1 |
-| 29 | Sistemas y redes | 61 | 1 |
-| 29 | Privacidad | 60 | 2 |
-| 29 | Gobierno y respuesta | 62 | 4 |
-| 67 | **Criptografía teórica** | 161 | 8 |
-| 67 | Definiciones de seguridad | 28 | 2 |
-| 67 | Secreto de la información | 26 | 1 |
-| 67 | Cifrado autenticado | 26 | 1 |
-| 67 | Autenticidad criptográfica | 26 | 1 |
-| 67 | Protocolos criptográficos | 28 | 2 |
-| 67 | Pruebas y composición | 26 | 1 |
-| 68 | **Autenticación, autorización y rendición de cuentas** | 168 | 8 |
-| 68 | Identidad digital | 30 | 2 |
-| 68 | Autenticadores | 29 | 1 |
-| 68 | Control de acceso | 27 | 1 |
-| 68 | Federación de identidad | 26 | 1 |
-| 68 | Sesiones y delegación | 29 | 2 |
-| 68 | Responsabilidad y auditoría | 26 | 1 |
-| 69 | **Seguridad de redes y telecomunicaciones** | 161 | 8 |
-| 69 | Arquitectura defensiva | 28 | 2 |
-| 69 | Seguridad de protocolos | 26 | 1 |
-| 69 | Infraestructura de Internet | 26 | 1 |
-| 69 | Redes inalámbricas | 26 | 1 |
-| 69 | Telecomunicaciones | 26 | 1 |
-| 69 | Protección de la capa física | 28 | 2 |
-| 70 | **Seguridad de sistemas operativos, virtualización y hardware** | 161 | 8 |
-| 70 | Seguridad del núcleo | 28 | 2 |
-| 70 | Virtualización segura | 26 | 1 |
-| 70 | Raíces de confianza | 26 | 1 |
-| 70 | Seguridad ciberfísica | 28 | 2 |
-| 70 | Métodos formales de seguridad | 26 | 1 |
-| 70 | Seguridad distribuida | 26 | 1 |
-| 71 | **Seguridad del software, web y móvil, y ciclo de vida seguro** | 163 | 9 |
-| 71 | Desarrollo seguro | 29 | 2 |
-| 71 | Seguridad de memoria | 26 | 1 |
-| 71 | Seguridad web | 26 | 1 |
-| 71 | Seguridad móvil | 27 | 1 |
-| 71 | Cadena de suministro de software | 28 | 3 |
-| 71 | Garantía de software | 26 | 1 |
-| 72 | **Malware, comportamientos adversarios y seguridad ofensiva** | 161 | 8 |
-| 72 | Taxonomía de software malicioso | 26 | 1 |
-| 72 | Comportamiento adversario | 26 | 1 |
-| 72 | Inteligencia de amenazas | 26 | 1 |
-| 72 | Análisis defensivo | 28 | 2 |
-| 72 | Evaluación autorizada | 26 | 1 |
-| 72 | Mitigación y detección | 28 | 2 |
-| 73 | **Operaciones de seguridad, respuesta a incidentes y forense** | 161 | 8 |
-| 73 | Centro de operaciones | 28 | 2 |
-| 73 | Gestión de alertas | 26 | 1 |
-| 73 | Respuesta a incidentes | 26 | 1 |
-| 73 | Evidencia digital | 26 | 1 |
-| 73 | Informática forense | 26 | 1 |
-| 73 | Continuidad operativa | 28 | 2 |
-| 74 | **Riesgo, gobierno, derecho, privacidad y factores humanos** | 161 | 8 |
-| 74 | Riesgo de seguridad | 28 | 2 |
-| 74 | Gobierno de seguridad | 26 | 1 |
-| 74 | Derecho digital | 26 | 1 |
-| 74 | Privacidad y derechos en línea | 26 | 1 |
-| 74 | Factores humanos en seguridad | 28 | 2 |
-| 74 | Cultura de seguridad | 26 | 1 |
-| Grupo | **Tecnología y personas** | 598 | 10 |
-| 75 | **Personas, organizaciones y tecnologías** | 597 | 10 |
-| 75 | Pioneros de la computación | 92 | 3 |
-| 75 | Premio Turing por décadas | 104 | 1 |
-| 75 | Laboratorios de investigación | 99 | 1 |
-| 75 | Organizaciones industriales | 97 | 1 |
-| 75 | Normalización de tecnologías | 101 | 2 |
-| 75 | Productos históricos | 103 | 2 |
+| Grupo | **Tecnologías y plataformas** | 1452 | 40 |
+| Grupo | **Lenguajes y programación de sistemas** | 1262 | 31 |
+| 11 | **C y programación de sistemas** | 661 | 12 |
+| 11 | Lenguaje C | 220 | 3 |
+| 11 | Memoria | 86 | 3 |
+| 11 | Texto y números | 84 | 1 |
+| 11 | Memoria dinámica | 80 | 1 |
+| 11 | Interfaces del sistema | 99 | 3 |
+| 11 | Calidad en C | 91 | 1 |
+| 51 | **Lenguajes de programación** | 600 | 19 |
+| 51 | Ensamblador | 47 | 3 |
+| 51 | Familia C y sistemas | 57 | 2 |
+| 51 | Máquinas virtuales gestionadas | 49 | 1 |
+| 51 | Guiones y lenguajes dinámicos | 77 | 2 |
+| 51 | Lenguajes funcionales | 84 | 2 |
+| 51 | Lógicos y de restricciones | 42 | 1 |
+| 51 | Lenguajes científicos | 56 | 1 |
+| 51 | Datos y consulta | 49 | 3 |
+| 51 | Descripción de hardware | 42 | 1 |
+| 51 | Marcado y configuración | 65 | 2 |
+| 51 | Genealogía e historia de los lenguajes | 31 | 1 |
+| Grupo | **Infraestructura, redes y plataformas** | 1 | 0 |
+| Grupo | **Tecnologías emergentes** | 188 | 9 |
+| 54 | **Tecnologías de computación emergentes** | 187 | 9 |
+| 54 | Computación neuromórfica | 28 | 2 |
+| 54 | Fotónica computacional | 26 | 1 |
+| 54 | Modelos moleculares de cómputo | 26 | 1 |
+| 54 | Computación en memoria | 26 | 1 |
+| 54 | Computación reversible | 28 | 2 |
+| 54 | Computación analógica moderna | 26 | 1 |
+| 54 | Espintrónica | 26 | 1 |
+| Grupo | **Investigación** | 242 | 10 |
+| Grupo | **Métodos y comunicación científica** | 239 | 10 |
+| 48 | **Investigación y comunicación científica** | 238 | 10 |
+| 48 | Búsqueda académica | 38 | 2 |
+| 48 | Lectura de artículos | 32 | 1 |
+| 48 | Diseño experimental | 34 | 2 |
+| 48 | Evaluación de sistemas | 32 | 1 |
+| 48 | Trabajo teórico | 32 | 1 |
+| 48 | Ciencia abierta | 34 | 2 |
+| 48 | Comunicación | 35 | 1 |
+| Grupo | **Evidencia y reproducibilidad** | 1 | 0 |
+| Grupo | **Experimentación y práctica** | 1 | 0 |

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Atlas · biblioteca de investigación de Ciencias de la Computación.
+"""Atlas · enciclopedia del conocimiento computacional.
 
 El temario vive en temario/<grupo>/<NN-área>.md. Cada área lleva una cabecera con sus
 datos (base, prueba de dominio, materiales) y una lista anidada: subtemas, sus cinco
@@ -43,7 +43,9 @@ NOTAS = ROOT/"notas"
 EXPLORAR = ROOT/"explorar"
 FUENTES_TEMAS = ROOT/"datos"/"fuentes-temas.json"
 WEB = ROOT/"web"
-RAIZ = dict(id="ciencias-de-la-computacion", t="Ciencias de la computación", en="Computer science")
+# El identificador histórico de la portada se mantiene por compatibilidad con notas y enlaces.
+RAIZ = dict(id="ciencias-de-la-computacion", t="Computación", en="Computing")
+RAIZ_LEGADA = dict(id=RAIZ["id"], t="Ciencias de la computación", en="Computer science")
 ITEM = re.compile(r"^( *)- (.+?)\s*$")
 NIVEL = re.compile(r"^([1-5]) · (.+)$")
 NIVELES = {1: "Básico", 2: "Intermedio", 3: "Avanzado", 4: "Especialización", 5: "Investigación"}
@@ -111,13 +113,13 @@ def sentidos(nodes):
     return datos
 
 
-def load():
+def cargar_catalogo():
     """Devuelve (nodos por id, orden de recorrido).
 
     Cada nodo: t, en, padre, hijos, prof, k (raiz, grupo, area, subtema, nivel, concepto),
     n (nivel de estudio 1-5, solo en k=nivel), a (número de área) y, en las áreas, meta.
     """
-    nodes = {RAIZ["id"]: dict(t=RAIZ["t"], en=RAIZ["en"], padre=None, hijos=[], prof=0, k="raiz", a="")}
+    nodes = {RAIZ["id"]: dict(t=RAIZ_LEGADA["t"], en=RAIZ_LEGADA["en"], padre=None, hijos=[], prof=0, k="raiz", a="")}
     order = [RAIZ["id"]]
     errors = []
     groups = sorted(d for d in TEMARIO.iterdir() if d.is_dir()) if TEMARIO.exists() else []
@@ -171,6 +173,8 @@ def load():
             ak = add(*parse_line(head[2:]), gk, "area", where, a=num, meta=meta)
             if not ak:
                 continue
+            if num in areas:
+                errors.append(f"{where}: número de área repetido ({num})")
             areas[num] = ak
             stack = [(-1, ak)]
             for n, line in enumerate(lines, 1):
@@ -217,6 +221,83 @@ def load():
     return nodes, order
 
 
+def clasificar(nodes, config, fuentes_catalogo):
+    """Proyecta el catálogo sin recalcular los IDs de áreas, subtemas ni conceptos.
+
+    La clasificación principal es un árbol; los cruces son referencias, nunca copias
+    ni prerrequisitos. El orden de lectura de los Markdown sigue siendo estable.
+    """
+    raiz = RAIZ["id"]
+    areas = {n["a"]: k for k, n in nodes.items() if n["k"] == "area"}
+    anteriores = {k: {"t": n["t"], "h": n["hijos"][:]}
+                  for k, n in nodes.items() if n["k"] == "grupo"}
+    reservados = set(nodes)
+    for k in anteriores:
+        del nodes[k]
+    nodes[raiz].update(t=RAIZ["t"], en=RAIZ["en"], hijos=[], anteriores=anteriores)
+    usados = set()
+    compartidas = {}
+
+    def fuentes_validas(ids):
+        if not ids or len(ids) != len(set(ids)) or any(i not in fuentes_catalogo for i in ids):
+            raise ValueError("Fuentes de clasificación inválidas: " + str(ids))
+        return ids
+
+    if config.get("version") != 1:
+        raise ValueError("Versión de clasificación no reconocida")
+    nodes[raiz]["fuentes_clasificacion"] = fuentes_validas(config["fuentes"])
+
+    def agregar(g, padre):
+        k = g["id"]
+        if not re.fullmatch(r"atlas-[a-z0-9-]+", k) or k in reservados or k in nodes:
+            raise ValueError("ID de clasificación inválido o repetido: " + k)
+        propias, cruces = g["areas"], g["cruces"]
+        if (len(set(propias)) != len(propias) or len(set(cruces)) != len(cruces)
+                or set(propias) & set(cruces) or set(propias) & usados
+                or (set(propias) | set(cruces)) - areas.keys()):
+            raise ValueError("Áreas inválidas, repetidas o con dos padres: " + k)
+        usados.update(propias)
+        nodes[k] = dict(t=g["t"], en=g["en"], padre=padre, hijos=[], prof=0, k="grupo", a="",
+                        fuentes_clasificacion=fuentes_validas(g["fuentes"]),
+                        cruces=[areas[a] for a in cruces])
+        nodes[padre]["hijos"].append(k)
+        for hijo in g["grupos"]:
+            agregar(hijo, k)
+        for num in propias:
+            a = areas[num]
+            nodes[k]["hijos"].append(a)
+            nodes[a]["padre"] = k
+        for num in cruces:
+            compartidas.setdefault(areas[num], []).append(k)
+        if not (propias or cruces or g["grupos"]):
+            raise ValueError("Rama de clasificación vacía: " + k)
+
+    for g in config["grupos"]:
+        agregar(g, raiz)
+    if usados != areas.keys():
+        raise ValueError("Áreas sin clasificación principal: " + ", ".join(sorted(areas.keys() - usados)))
+    for k, grupos in compartidas.items():
+        nodes[k]["clasificaciones_relacionadas"] = grupos
+    order = []
+    def recorrer(k, prof):
+        nodes[k]["prof"] = prof
+        order.append(k)
+        for h in nodes[k]["hijos"]:
+            recorrer(h, prof + 1)
+    recorrer(raiz, 0)
+    if len(order) != len(nodes):
+        raise ValueError("Clasificación no conexa")
+    return {k: nodes[k] for k in order}, order
+
+
+def load():
+    nodes, order = cargar_catalogo()
+    archivo = TEMARIO.parent / "relaciones/clasificacion.json"
+    if archivo.is_file():
+        return clasificar(nodes, json.loads(archivo.read_text(encoding="utf8")), fuentes())
+    return nodes, order
+
+
 def fuentes_temas():
     """Fuentes resueltas por tema (herramientas/resolver_fuentes.py): {id: {w: {es, en}, q: QID, p: [[título, año, url, revisión]]}}."""
     if not FUENTES_TEMAS.exists():
@@ -240,6 +321,14 @@ def tree(args):
     start = RAIZ["id"]
     if args.tema:
         wanted = slug(args.tema)
+        if wanted in ("computacion", "computing"):
+            wanted = RAIZ["id"]
+        anterior = nodes[start].get("anteriores", {}).get(wanted)
+        if anterior:
+            print(anterior["t"] + " (índice anterior · áreas en su nueva ubicación)")
+            for k in anterior["h"]:
+                print(f"  {label(nodes[k])} → {nodes[nodes[k]['padre']]['t']}")
+            return
         start = next((k for k in nodes if k == wanted or slug(nodes[k]["t"]) == wanted
                       or (nodes[k]["k"] == "area" and nodes[k]["a"] == args.tema.zfill(2))), None)
         if not start:
@@ -263,6 +352,10 @@ def tree(args):
 
     print(label(nodes[start]) + "/")
     walk(start, "", 0)
+    if nodes[start].get("cruces"):
+        print("\nÁreas compartidas (enlaces a su ubicación principal):")
+        for k in nodes[start]["cruces"]:
+            print(f"  {label(nodes[k])} → {nodes[nodes[k]['padre']]['t']}")
     print(f"\n{counts['dirs']} temas con subtemas, {counts['hojas']} temas finales")
 
 
@@ -355,6 +448,9 @@ def data():
         t = dict(t=n["t"], en=n["en"], p=n["padre"], h=n["hijos"], d=n["prof"], k=n["k"], a=n["a"])
         if "n" in n:
             t["n"] = n["n"]
+        for campo in ("fuentes_clasificacion", "cruces", "clasificaciones_relacionadas"):
+            if campo in n:
+                t[campo] = n[campo]
         if "meta" in n:
             t["m"] = {campo: valor for campo, valor in n["meta"].items() if campo != "prueba"}
         if nombres[k] != n["t"]:
@@ -377,7 +473,8 @@ def data():
                                                                          if not l.startswith("# "))))
     payload = dict(generado=datetime.now().isoformat(timespec="minutes"), raiz=RAIZ["id"], orden=order,
                    red=red_semantica(nodes, directas, grupos_titulos),
-                   temas=temas, fuentes=fuentes(), paginas=pages, niveles=NIVELES, notas={}, vault=None)
+                   temas=temas, fuentes=fuentes(), paginas=pages, niveles=NIVELES, notas={}, vault=None,
+                   anteriores=nodes[RAIZ["id"]].get("anteriores", {}))
     return payload
 
 
@@ -397,7 +494,8 @@ def build(out=None):
 
 
 MATRICES = ROOT/"docs/matrices"
-MARCOS = {"CS2023": [1, 222], "CE2016": [3]}
+MARCOS = {"CS2023": [1, 222], "CE2016": [3], "SE2014": [293, 4],
+          "IS2020": [227], "IT2017": [292], "DS2021": [228], "CSEC2017": [226, 7]}
 
 
 def marcos():
@@ -492,7 +590,12 @@ class PaginaLocal:
             self.nombres = _nombres(nodes)
             self.destinos = {v: k for k, v in self.nombres.items()}
             self.destinos.update({k: k for k in nodes})
-            self.inventario = Inventario(NOTAS, set(nodes), ROOT/"recursos")
+            anteriores = nodes[RAIZ["id"]].get("anteriores", {})
+            for i, (k, anterior) in enumerate(anteriores.items(), 1):
+                self.destinos[k] = k
+                self.destinos.setdefault(anterior["t"], k)
+                self.destinos.setdefault(f"{i:02d} {anterior['t']}", k)
+            self.inventario = Inventario(NOTAS, set(nodes) | set(anteriores), ROOT/"recursos")
             self.catalogo = huella(repr(firma).encode())
             self.pagina = pagina
             self.firma = firma
@@ -728,7 +831,7 @@ def _nombres(nodes):
         if n["k"] == "grupo":
             return f"{n['orden']:02d} {t}"
         return t
-    grupos = nodes[RAIZ["id"]]["hijos"]
+    grupos = [k for k, n in nodes.items() if n["k"] == "grupo"]
     for i, g in enumerate(grupos, 1):
         nodes[g]["orden"] = i
     limpio = {k: base(n) or k for k, n in nodes.items()}
@@ -771,7 +874,8 @@ def obsidian(puerto=4321):
     base = f"http://127.0.0.1:{puerto}/#/"
     cuerpo = ["# Atlas", "", f"[Biblioteca local]({base})", "", "## Apuntes", ""]
     from vault import Inventario
-    inventario = Inventario(NOTAS, nodes)
+    anteriores = nodes[RAIZ["id"]].get("anteriores", {})
+    inventario = Inventario(NOTAS, set(nodes) | set(anteriores))
     inventario.actualizar()
     if inventario.errores:
         raise SystemExit("Revisa los diagnósticos de apuntes antes de generar el índice")
@@ -782,7 +886,10 @@ def obsidian(puerto=4321):
     for k in order:
         n = nodes[k]
         if n["k"] == "grupo":
-            cuerpo.extend(["", "### " + texto(n["t"]), ""])
+            cuerpo.extend(["", "#" * min(6, n["prof"]+2) + " " + texto(n["t"]), ""])
+            if n.get("cruces"):
+                cuerpo.append("Áreas compartidas: " + " · ".join(
+                    f'[{texto(nodes[x]["t"])}]({base}{quote(x)})' for x in n["cruces"]))
         if n["k"] == "area" or k in mias:
             cuerpo.append(f'- [{texto(n["t"])}]({base}{quote(k)})')
         if k not in mias:
@@ -799,6 +906,11 @@ def obsidian(puerto=4321):
             exactas.append(f"- [{texto(titulo_p)}]({url})" + (f" ({anio})" if anio else "") + (" · revisión" if rev else ""))
         if exactas:
             cuerpo += ["#### Fuentes de este tema", "", *exactas, ""]
+    if mias & anteriores.keys():
+        cuerpo += ["", "## Asociaciones con índices anteriores", ""]
+        for k in anteriores:
+            if k in mias:
+                cuerpo.append(f'- [{texto(anteriores[k]["t"])}]({base}{quote(k)})')
     contenido = ("\n".join(cuerpo) + "\n").encode()
     EXPLORAR.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=EXPLORAR) as tmp:

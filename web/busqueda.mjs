@@ -21,7 +21,15 @@ const alias = {
   'estructuras-de-datos-y-algoritmos': 'dsa',
   'bases-de-datos-y-motores-de-almacenamiento': 'bd|bbdd|databases',
   'vision-por-computador': 'computer vision|vision artificial',
-  'ciencias-de-la-computacion': 'cs|computer science|ciencias de la computacion',
+  'ciencias-de-la-computacion': 'computing|computacion|atlas',
+  'atlas-cs': 'cs|computer science|ciencias de la computacion',
+  'atlas-ce': 'ce|computer engineering|ingenieria de computadores',
+  'atlas-se': 'se|software engineering|ingenieria de software',
+  'atlas-is': 'is|information systems|sistemas de informacion',
+  'atlas-it': 'it|information technology|tecnologias de la informacion',
+  'atlas-ds': 'ds|data science|ciencia de datos',
+  'atlas-csec': 'csec|cybersecurity|ciberseguridad',
+  'atlas-ingenieria-sistemas': 'ingenieria de sistemas|systems engineering|ingenieria de sistemas y computacion',
 }
 const normal = x => String(x ?? '').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim()
 const plano = x => normal(x).replace(/[-_‐‑–]+/g, ' ').replace(/\s+/g, ' ')

@@ -716,3 +716,7 @@
 716. [W3C · SPARQL 1.1 Query Language](https://www.w3.org/TR/sparql11-query/) — web · Inglés
 717. [Wikipedia · Algorithmic Information Theory](https://en.wikipedia.org/wiki/Algorithmic_information_theory) — web · Inglés
 718. [Wikipedia · DNA Computing](https://en.wikipedia.org/wiki/DNA_computing) — web · Inglés
+719. [Feynman, Leighton y Sands · The Feynman Lectures on Physics, Vol. I, índice](https://www.feynmanlectures.caltech.edu/I_toc.html) — libro · Inglés
+720. [Stanford Encyclopedia of Philosophy · Metaphysics](https://plato.stanford.edu/entries/metaphysics/) — web · Inglés
+721. [Stanford Encyclopedia of Philosophy · Epistemology](https://plato.stanford.edu/entries/epistemology/) — web · Inglés
+722. [Stanford Encyclopedia of Philosophy · Truth](https://plato.stanford.edu/entries/truth/) — web · Inglés
