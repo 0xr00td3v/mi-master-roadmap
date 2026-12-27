@@ -32,6 +32,8 @@ Para editar dibujos, fórmulas y experimentos dentro de un apunte, instala las d
 ## Buscar y explorar
 
 Pulsa **Ctrl + K** o **⌘ + K**. La búsqueda rápida se abre en el centro. Pasa el puntero por un resultado o usa ↑ y ↓ para ver su ficha. Abre con Intro y usa Mayús + Intro para ver todos los resultados. Escape cierra el buscador. Dentro del árbol, enfoca un enlace y usa ↑ y ↓ para moverte, → para desplegar o bajar al primer hijo y ← para cerrar o subir al padre. Inicio y Fin saltan a los extremos visibles.
+En escritorio, pasa el puntero por el temario para ver los títulos completos. Usa la chincheta para fijar el panel. Arrastra su borde derecho o enfócalo y usa ← y →. El doble clic o Intro recupera el ajuste automático. El navegador recuerda el ancho y la fijación.
+
 
 | Consulta | Resultado |
 |---|---|

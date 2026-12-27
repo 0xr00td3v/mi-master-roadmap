@@ -99,6 +99,18 @@ def navegacion_mapa(page, origen):
     page.goto(origen+"/#/-/mapa")
     page.locator("#mapa-buscar").wait_for()
     assert page.locator(".rama-raiz > .fila svg").count()==11
+    panel=page.locator("#panel-temario")
+    page.mouse.move(800,200)
+    assert panel.bounding_box()["width"]==280
+    x=page.locator("#pagina").bounding_box()["x"]
+    page.locator("#arbol a").first.hover()
+    assert panel.bounding_box()["width"]>280
+    assert page.locator("#pagina").bounding_box()["x"]==x
+    page.locator("#fijar").click()
+    page.mouse.move(800,200)
+    assert panel.bounding_box()["width"]>280
+    page.locator("#fijar").click()
+    assert panel.bounding_box()["width"]==280
     ayuda=page.get_by_role("button",name="Leyenda de ramas")
     assert not page.locator("#ramas-mapa").is_visible()
     ayuda.hover()

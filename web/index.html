@@ -13,6 +13,7 @@
 <button id="saltar">Saltar al contenido</button>
 <button type="button" id="ver-arbol" aria-controls="lateral" aria-expanded="false">☰ Temario</button>
 <div class="documento">
+  <div id="panel-temario">
   <nav id="lateral" aria-label="Temario">
     <a href="#/" class="logo">
       <img src="/*LOGO*/" alt="" width="104" height="140">
@@ -28,8 +29,17 @@
       <a href="#/-/mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg>Mapa completo</a>
       <a href="#/-/red" id="ver-red"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10.5 8-4 7m7-7 4 7M8 18h8"/></svg>Red de conocimiento</a>
     </div>
+    <div class="cabecera-arbol">
+      <h3>Temario</h3>
+      <button class="colapsar" type="button">Colapsar todo</button>
+      <button id="fijar" type="button" aria-label="Fijar temario" title="Fijar temario" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8M9 3v7l-4 4v1h14v-1l-4-4V3M12 15v7"/></svg>
+      </button>
+    </div>
     <div id="arbol"></div>
   </nav>
+  <div id="ancho-temario" role="separator" tabindex="0" aria-label="Ancho del temario" aria-controls="lateral" aria-orientation="vertical" title="Arrastra para ajustar · Doble clic para adaptar al contenido"></div>
+  </div>
   <main id="pagina" tabindex="-1"></main>
   <aside id="relaciones" aria-label="Relaciones"></aside>
 </div>

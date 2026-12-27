@@ -1,4 +1,5 @@
 // Atlas · el contenido personal se escribe en Obsidian.
+import { configurarTemario, abreviar } from './temario.mjs'
 import { documentos } from './documentos.mjs'
 import { iconoRama, colorRama, lupa } from './ramas.mjs'
 import { grafo } from './grafo.mjs'
@@ -15,11 +16,11 @@ const $ = (s) => document.querySelector(s)
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
 const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 const NIV = D.niveles || {}
-const etiqueta = (k) => {
+const etiqueta = (k, texto=T[k].t) => {
   const t = T[k]
-  if (t.k === 'area') return `<span class="num">${t.a}</span> ${esc(t.t)}`
-  if (t.k === 'nivel') return `<span class="niv n${t.n}" title="${esc(NIV[t.n])}">${t.n}</span> ${esc(t.t)}`
-  return esc(t.t)
+  if (t.k === 'area') return `<span class="num">${t.a}</span> ${esc(texto)}`
+  if (t.k === 'nivel') return `<span class="niv n${t.n}" title="${esc(NIV[t.n])}">${t.n}</span> ${esc(texto)}`
+  return esc(texto)
 }
 const enlace = (k, texto) => `<a href="#/${k}" data-k="${k}">${texto === undefined ? etiqueta(k) : esc(texto)}</a>`
 const areaDe = (k) => { for (let x = k; x; x = T[x].p) if (T[x].k === 'area') return x; return null }
@@ -50,9 +51,11 @@ const lineaDe = (k) => arbol.querySelector(`a[data-k="${CSS.escape(k)}"]`)?.clos
 function fila(k) {
   const t = T[k]
   const abierto = abiertos.has(k)
+  const breve=abreviar(k,t)
+  const rotulo=breve ? `<a data-k="${k}" href="#/${k}" title="${esc(t.t)}" aria-label="${esc(t.t)}"><span class="breve">${etiqueta(k,breve)}</span><span class="completo">${etiqueta(k)}</span></a>` : enlace(k)
   const hijos = abierto && t.h.length ? `<ul>${t.h.map(fila).join('')}</ul>` : ''
   const clase = [t.d === 1 ? 'rama-raiz' : '', enCamino.has(k) ? 'camino' : ''].filter(Boolean).join(' ')
-  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${t.d===1?iconoRama(k):"▸"}</button>${enlace(k)}${marca(k)}</div>${hijos}</li>`
+  return `<li class="${clase}"><div class="fila"><button data-k="${k}" ${t.h.length ? '' : 'disabled'} aria-expanded="${abierto}" aria-label="${abierto ? 'Cerrar' : 'Abrir'} ${esc(t.t)}">${t.d===1?iconoRama(k):"▸"}</button>${rotulo}${marca(k)}</div>${hijos}</li>`
 }
 
 /* Pinta el árbol sin mover la barra: solo se reconstruye si hay que abrir ramas nuevas,
@@ -65,7 +68,7 @@ function pintarArbol(actual) {
   enCamino = new Set(ruta)
   const y = lateral.scrollTop
   if (nuevas || !arbol.querySelector('ul')) {
-    arbol.innerHTML = `<h3>Temario <button class="colapsar" type="button" title="Cerrar todas las ramas">Colapsar todo</button></h3><ul>${T[D.raiz].h.map(fila).join('')}</ul>`
+    arbol.innerHTML = `<ul>${T[D.raiz].h.map(fila).join('')}</ul>`
   } else {
     arbol.querySelectorAll('li.camino').forEach((li) => li.classList.remove('camino'))
     arbol.querySelectorAll('a.actual').forEach((a) => a.classList.remove('actual'))
@@ -115,8 +118,9 @@ function colapsarTodo() {
   abiertos.clear()
   lateral.scrollTo({ top: 0, behavior: suave ? 'smooth' : 'auto' })
 }
+$('.colapsar').onclick=colapsarTodo
+configurarTemario(arbol)
 arbol.addEventListener('click', (ev) => {
-  if (ev.target.closest('.colapsar')) return colapsarTodo()
   const b = ev.target.closest('button[data-k]')
   if (!b) return
   const k = b.dataset.k, li = b.closest('li')
@@ -141,7 +145,7 @@ function barraDiscreta(el,contenido=null) {
     const r = zona.getBoundingClientRect()
     const alto = Math.max(32, altura() * clientHeight / scrollHeight)
     const y = (contenido?0:r.top) + (scrollTop / (scrollHeight - clientHeight)) * (altura() - alto)
-    barra.style.cssText = `top:${y}px;left:${r.right - 8}px;height:${alto}px`
+    barra.style.cssText = `top:${y}px;left:${r.right - (el===lateral?15:8)}px;height:${alto}px`
     return true
   }
   const mostrar = () => {
